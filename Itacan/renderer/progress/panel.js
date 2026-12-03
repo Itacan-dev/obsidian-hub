@@ -2,21 +2,20 @@ import {createHeatmap} from './heatmap.js';
 import {el,button} from '../ui/elements.js';
 import {dailyReport,progressEditor,localDay,eventLabel} from './report.js';
 import {taskEditor} from '../tasks/tasks.js';
-import './progress.css';
 
 export function progressPanel(ctx,owner) {
   const root=el('section','panel bounded-panel progress-panel');
   const heading=el('header','section-heading');
-  heading.append(el('h2','','Progress'));
+  heading.append(el('h2','type-panel','Progress'));
   if (!owner) heading.append(button('Statistics',async()=>{const {statistics}=await import('./statistics.js');return statistics(ctx);}));
   let year=new Date().getFullYear();
   const nav=el('div','actions progress-years'), label=el('strong');
   function changeYear(delta){year+=delta;calendar();if(tab==='Oaths')renderHistory();}
-  const prev=button('‹',()=>changeYear(-1)),next=button('›',()=>changeYear(1));
+  const prev=button('',()=>changeYear(-1),{variant:'compact-command',symbol:'previousPeriod'}),next=button('',()=>changeYear(1),{variant:'compact-command',symbol:'nextPeriod'});
   prev.setAttribute('aria-label','Previous year');next.setAttribute('aria-label','Next year');nav.append(prev,label,next);
   const heat=createHeatmap(day=>dailyReport(ctx,day,owner));
-  const selectors=el('div','segmented-controls'),history=el('header','section-heading progress-history-heading'),body=el('div','scroll-body progress-history');
-  history.append(el('h3','','History'),selectors);
+  const selectors=el('div','segmented-controls'),history=el('header','section-heading'),body=el('div','scroll-body progress-history');
+  history.append(el('h3','type-section','History'),selectors);
   const key=owner?'workspace-progress':'home-progress';
   let historyLimit=50;
   let tab=sessionStorage.getItem(key) || 'Reports';
@@ -32,38 +31,11 @@ export function progressPanel(ctx,owner) {
     prev.disabled=year<=1900;next.disabled=year>=Number(now.slice(0,4));
     heat.refresh(year,now,ctx.progress.reports().filter(matches));
   }
-  function historyRows() {
-    if (tab === 'Oaths') return ctx.oaths.history();
-    if (tab === 'Reports') {
-      return [...ctx.progress.reports()].sort((a, b) =>
-        b.day.localeCompare(a.day) || b.updated.localeCompare(a.updated));
-    }
-    return ctx.progress.activity().filter(event => {
-      const isTask = event.action === 'task' || event.action === 'step';
-      return !event.reopened && isTask === (tab === 'Tasks');
-    });
-  }
-
-  function openHistoryItem(record) {
-    if (tab === 'Reports') {
-      return record.removed ? dailyReport(ctx, record.day) : progressEditor(ctx, record.day, record.owner);
-    }
-    if (record.taskId) {
-      const task = ctx.tasks.find(record.taskId);
-      if (task) return taskEditor(ctx, task);
-    } else if (record.action.startsWith('project-')) {
-      return ctx.openFolder(record.owner);
-    } else {
-      return ctx.openNote(record.path);
-    }
-  }
-
-  function renderHistory() {
-    for (const control of selectors.children) {
-      control.setAttribute('aria-pressed', String(control.textContent === tab));
-    }
-    const fragment = document.createDocumentFragment();
-    const rows = historyRows();
+  function renderHistory(){
+    for(const b of selectors.children)b.setAttribute('aria-pressed',String(b.textContent===tab));
+    const fragment=document.createDocumentFragment();
+    const rows=tab==='Oaths'?ctx.oaths.history():tab==='Reports'?[...ctx.progress.reports()].sort((a,b)=>b.day.localeCompare(a.day)||b.updated.localeCompare(a.updated)):
+      ctx.progress.activity().filter(e=>!e.reopened && (tab==='Tasks')===['task','step'].includes(e.action));
     const visible=rows.filter(r=>matches(r) && (tab!=='Oaths' || r.day?.startsWith(year+'-')));
     if(tab==='Oaths' && visible.length){
       const sessions=visible.filter(r=>r.startedAt || ['fulfilled','broken','interrupted'].includes(r.status));
@@ -82,17 +54,11 @@ export function progressPanel(ctx,owner) {
         row.append(details);fragment.append(row);continue;
       }
       const text=tab==='Reports'?r.summary || 'No reflection':eventLabel(r);
-      const available = tab === 'Reports' || (!r.removed && (r.taskId
-        ? !!ctx.tasks.find(r.taskId) : r.action.startsWith('project-') || /\.md$/i.test(r.path)));
-      const label = available ? button(text, () => openHistoryItem(r), { variant: 'quiet' }) : el('span', '', text);
-      const metadata = el('small', 'progress-metadata muted');
-      const detail = tab === 'Reports'
-        ? (r.score == null ? 'Unrated' : r.score + '/4')
-        : new Date(r.at).toLocaleTimeString();
-      metadata.append(el('span', 'progress-workspace', r.owner), ' ',
-        el('span', 'progress-day', r.day), ' ',
-        el('span', tab === 'Reports' ? 'progress-rating' : 'progress-time', detail));
-      row.append(label, metadata);
+      const open=tab==='Reports'?()=>r.removed?dailyReport(ctx,r.day):progressEditor(ctx,r.day,r.owner):
+        r.taskId?()=>{const task=ctx.tasks.find(r.taskId);return task && taskEditor(ctx,task);}:
+        ()=>r.action.startsWith('project-')?ctx.openFolder(r.owner):ctx.openNote(r.path);
+      const available=tab==='Reports' || (!r.removed && (r.taskId?!!ctx.tasks.find(r.taskId):r.action.startsWith('project-') || /\.md$/i.test(r.path)));
+      row.append(available?button(text,open,{variant:'quiet type-body'}):el('span','',text),el('small','muted',[r.owner,r.day,tab==='Reports'?(r.score==null?'Unrated':r.score+'/4'):new Date(r.at).toLocaleTimeString()].join(' · ')));
       fragment.append(row);
     }
     if(visible.length>historyLimit)fragment.append(button('Show more',()=>{
@@ -104,11 +70,8 @@ export function progressPanel(ctx,owner) {
     body.replaceChildren(fragment);
   }
   function refresh(group){
-    if (!group || group === 'progress') calendar();
-    const changedTab = (group === 'progress' && tab === 'Reports')
-      || (group === 'task' && ['Tasks', 'Oaths'].includes(tab))
-      || (group === 'files' && tab === 'Activity');
-    if (!group || group === 'oath' || changedTab) renderHistory();
+    if (!group || group==='progress')calendar();
+    if (!group || group==='progress' && tab==='Reports' || group==='task' && ['Tasks','Oaths'].includes(tab) || group==='oath' && tab==='Oaths' || group==='files' && tab==='Activity')renderHistory();
   }
   refresh();return {root,refresh};
 }

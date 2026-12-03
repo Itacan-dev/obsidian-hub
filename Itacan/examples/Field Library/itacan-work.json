@@ -279,7 +279,7 @@
     "workspace": "Resources/Research",
     "railClosed": false
   },
-  "lastFolder": "Projects/Forest survey",
+  "lastFolder": "Resources/Explorations",
   "explorers": {
     "Projects/Forest survey": {
       "folder": "Projects/Forest survey",
@@ -292,9 +292,13 @@
       "folder": "Resources/Research/Papers",
       "expanded": []
     },
+    "Projects/Test": {
+      "expanded": [],
+      "folder": "Projects/Test"
+    },
     "Resources/Explorations": {
       "expanded": [],
-      "folder": "Resources/Explorations/New folder"
+      "folder": "Resources/Explorations"
     },
     "Resources/Inspiration": {
       "expanded": [],
@@ -303,16 +307,20 @@
     "Resources/Knowledge": {
       "expanded": [],
       "folder": "Resources/Knowledge"
+    },
+    "Projects/test": {
+      "expanded": [],
+      "folder": "Projects/test"
     }
   },
   "activity": [
     {
-      "day": "2026-12-03",
-      "at": "2026-12-03T07:55:59.520Z",
-      "action": "created",
-      "owner": "Resources/Explorations",
-      "path": "Resources/Explorations/New folder/New note.md",
-      "title": "New note.md"
+      "day": "2026-11-28",
+      "at": "2026-11-28T15:14:01.541Z",
+      "action": "project-created",
+      "owner": "Projects/test",
+      "path": "Projects/test",
+      "title": "test"
     },
     {
       "day": "2026-11-27",
@@ -359,6 +367,14 @@
       "owner": "Resources/Research",
       "path": "Resources/Research/Papers/Hello.md",
       "title": "Hello.md"
+    },
+    {
+      "day": "2026-11-25",
+      "at": "2026-11-25T11:44:40.278Z",
+      "action": "project-created",
+      "owner": "Projects/Test",
+      "path": "Projects/Test",
+      "title": "Test"
     },
     {
       "day": "2026-11-25",
@@ -411,7 +427,7 @@
     "musicEnabled": false,
     "websites": []
   },
-  "revision": 189,
+  "revision": 186,
   "workspaceLayouts": {
     "Resources/Research": {
       "active": 1,
@@ -563,7 +579,7 @@
       "workspace": "Projects/Forest survey"
     }
   },
-  "lastWorkspace": "Projects/Forest survey",
+  "lastWorkspace": "Resources/Explorations",
   "oath": null,
   "oathHistory": [
     {
@@ -662,7 +678,8 @@
   ],
   "projectOrder": {
     "Active": [
-      "Projects/Forest survey"
+      "Projects/Forest survey",
+      "Projects/test"
     ]
   },
   "roadmaps": {

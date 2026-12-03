@@ -1,39 +1,20 @@
-import './document.css';
 import { el, button, report } from '../ui/elements.js';
 import { askName, confirmAction } from '../ui/dialog.js';
 import { renderPreview, scrollToHeading } from './preview.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
-const saveLabels = {
-  conflict: 'Disk conflict or save failure',
-  recovered: 'Recovered draft',
-  saving: 'Saving…',
-  dirty: 'Unsaved changes',
-  saved: 'Saved'
-};
-
-function saveState(buffer) {
-  if (buffer.failed) return 'conflict';
-  if (buffer.recovered) return 'recovered';
-  if (buffer.pending) return 'saving';
-  return buffer.dirty ? 'dirty' : 'saved';
-}
-
 export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder }) {
   const root = el('section', 'document-pane panel');
-  const parts = buffer.path.replace(/\.md$/i, '').split('/');
-  const name = parts.pop();
-  const heading = el('h1', 'note-name');
+  const heading = el('h1', 'note-name', buffer.path.split('/').at(-1).replace(/\.md$/i, ''));
+  const name = heading.textContent;
   heading.setAttribute('aria-label',name);
-  heading.title = [...parts, name].join(' / ');
-  if (parts.length) heading.append(el('span', 'note-location', parts.join(' / ') + ' / '));
-  heading.append(el('span', 'note-leaf', name));
+  heading.textContent = buffer.path.replace(/\.md$/i,'').split('/').join(' / ');
+  heading.tabIndex=0;
+  heading.title = heading.textContent;
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
   const toolbar = el('div', 'document-tools');
   const modes = el('div', 'switcher');
-  modes.setAttribute('role', 'group');
-  modes.setAttribute('aria-label', 'Document mode');
   const actions = el('div', 'actions');
   const preview = el('article', 'prose');
   const source = el('div', 'source');
@@ -68,7 +49,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     await openNote(path, true);
   });
   const reload=button('Reload from disk',async()=>{
-    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload'))return;
+    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload',{destructive:true}))return;
     const draft=buffer.text;
     const record=await window.itacan.readNote(buffer.session,buffer.path);
     if (draft!==buffer.text) throw Error('The draft changed. Review it before reloading.');
@@ -91,9 +72,8 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       displayed = buffer.text;
     }
     save.disabled = !buffer.dirty;
-    const state = saveState(buffer);
-    status.dataset.state = state;
-    status.textContent = saveLabels[state];
+    status.dataset.state = buffer.failed ? 'error' : buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
+    status.textContent = buffer.failed ? 'Disk conflict or save failure' : buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved';
     copy.hidden = !buffer.failed;
     reload.hidden = !buffer.failed;
   }
@@ -121,8 +101,8 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     read.setAttribute('aria-pressed', String(!editing));
     edit.setAttribute('aria-pressed', String(editing===true));
     live.setAttribute('aria-pressed',String(editing==='live'));
+    source.classList.toggle('is-live',editing==='live');
     source.hidden = !editing;
-    source.classList.toggle('live-source', editing === 'live');
     preview.hidden = editing;
     if (editing) {
       if (!editor) editor=makeEditor(source,buffer,position.selection,editing==='live');
