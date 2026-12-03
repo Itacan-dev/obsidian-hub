@@ -1,0 +1,40 @@
+[
+  {
+    "scheme": "Light",
+    "running": [
+      [
+        "CSSAnimation",
+        180
+      ],
+      [
+        "Animation",
+        240
+      ]
+    ],
+    "settled": "Stored System · OS Ordinary · Effective Ordinary\n\nSelected Active (2) · Focus Run test-only probe · Settled\n\nInspect selection\nInspect menu\nRun test-only probe\n\nCSS transition 0.2s · delay 0.07s · animation lab-motion-test · guarded Web Animation 240 ms"
+  },
+  {
+    "scheme": "Light",
+    "entry": "false",
+    "title": "Sort notebooks"
+  },
+  {
+    "scheme": "Dark",
+    "running": [
+      [
+        "CSSAnimation",
+        180
+      ],
+      [
+        "Animation",
+        240
+      ]
+    ],
+    "settled": "Stored Reduced · OS Ordinary · Effective Reduced\n\nSelected Active (2) · Focus Run test-only probe · Settled\n\nInspect selection\nInspect menu\nRun test-only probe\n\nCSS transition 0s · delay 0s · animation none · guarded Web Animation skipped"
+  },
+  {
+    "scheme": "Dark",
+    "entry": "false",
+    "title": "Sort notebooks"
+  }
+]

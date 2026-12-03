@@ -1,0 +1,57 @@
+✔ new preset stays modal through persistence and renderer installation, including retry (2912.978ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2917.972
+
+Exit 0
+✖ new preset stays modal through persistence and renderer installation, including retry (9665.8663ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 9978.8432
+
+✖ failing tests:
+
+test at [eval1]:9:1
+✖ new preset stays modal through persistence and renderer installation, including retry (9665.8663ms)
+  locator.click: Timeout 8000ms exceeded.
+  Call log:
+  [2m  - waiting for getByRole('menuitem', { name: 'Save as new preset', exact: true })[22m
+
+      at TestContext.<anonymous> (C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\[eval1]:47:36) {
+    log: [ "  - waiting for getByRole('menuitem', { name: 'Save as new preset', exact: true })" ],
+    name: 'TimeoutError'
+  }
+
+Exit 1
+✔ new preset stays modal through persistence and renderer installation, including retry (2016.6288ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2022.5574
+
+Exit 0
+✔ new preset stays modal through persistence and renderer installation, including retry (1867.4966ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1870.599
+
+Exit 0

@@ -1,0 +1,144 @@
+
+> itacan@0.4.0-internal.1 test
+> node --test test/*.test.mjs
+
+✔ task-based Oath binds real tasks; retry, step completion and reopening preserve outcomes (116.5136ms)
+✔ timed Oath fulfils only by time; ending manual Oath supports deliberate Break and rest (63.6229ms)
+✔ scheduled and interrupted sessions recover once without imposing restrictions (55.7443ms)
+✔ Project roadmaps follow a rename independently of the daily Plan (94.8998ms)
+✔ desired completion creates one successor and preserves scheduling date offsets (112.1903ms)
+✔ production and laboratory import the same UI and the lab has no application services (616.4968ms)
+✔ one ordered style entry, CSS accent mappings and shared foundation owners (2.1685ms)
+✔ fresh library, real workspace folders, exclusive creation and reopen (134.1082ms)
+✔ document paths preserve the identity provided by the filesystem (80.8408ms)
+✔ stale saves preserve external edits and overlapping revisions commit once (255.8047ms)
+✔ unrelated folders, invalid names and paths are protected (93.8551ms)
+✔ the entire workday reopens together after a managed note move and a library relocation (696.6779ms)
+✔ interrupted physical move completes its metadata once on reopening (122.5678ms)
+✔ recover a managed rename after the writer process stops between the filesystem and metadata writes (345.7432ms)
+✔ an interrupted move preserves the previous work file and journal when the proposed state is malformed (50.6036ms)
+✔ interrupted filing acknowledges written bytes and preserves divergent external edits (60.6438ms)
+✔ first structured change backs up v1 metadata and upgrades the marker (56.1074ms)
+✔ external rename repair keeps identity and a saved note survives a failed activity write (72.074ms)
+✔ device drafts and scoped search do not write to the portable record (53.4202ms)
+✔ an active Oath searches its Project and attached folder across physical workspace roots (49.5349ms)
+✔ valid older Plans and layouts open, damaged nested records remain byte-for-byte intact (411.4274ms)
+✔ detached tasks retain their original workspace and document through another move (165.063ms)
+✔ a captured Project task retains its owner through changes inside its attached Resource (232.6271ms)
+✔ recurring capture task has one successor and finished Plan labels survive later edits (91.8946ms)
+✔ folder moves repair nested task, Plan and named layout references (102.5923ms)
+✔ filing collisions retain Inbox originals, successful filing persists (110.3472ms)
+✔ a failed first write removes only the partially created note (10.5649ms)
+✔ a plan open at midnight can save its notes before the next day opens (31.5ms)
+✔ daily ratings, reflections and report evidence survive later task and file changes (116.0662ms)
+✔ previous days can be reported independently and a failed multi-workspace save is atomic (23.0537ms)
+✔ dropped files preserve colliding originals and roll back an incomplete import (28.1871ms)
+✔ Literature on new, legacy and ambiguous libraries (134.692ms)
+✔ attachment survives managed move, detaching preserves files, Settings reject conflicting bindings (325.3832ms)
+✔ existing appearance migrates once in the library transaction and retains every saved accent (405.3855ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1625.9755
+
+Exit 0
+
+> itacan@0.4.0-internal.1 test
+> node --test test/*.test.mjs
+
+✔ task-based Oath binds real tasks; retry, step completion and reopening preserve outcomes (77.0235ms)
+✔ timed Oath fulfils only by time; ending manual Oath supports deliberate Break and rest (122.9565ms)
+✔ scheduled and interrupted sessions recover once without imposing restrictions (186.9044ms)
+✔ Project roadmaps follow a rename independently of the daily Plan (176.8624ms)
+✔ desired completion creates one successor and preserves scheduling date offsets (56.2359ms)
+✔ production and laboratory import the same UI and the lab has no application services (751.7716ms)
+✔ one ordered style entry, CSS accent mappings and shared foundation owners (2.8602ms)
+✔ fresh library, real workspace folders, exclusive creation and reopen (212.7901ms)
+✔ document paths preserve the identity provided by the filesystem (67.2862ms)
+✔ stale saves preserve external edits and overlapping revisions commit once (292.3663ms)
+✔ unrelated folders, invalid names and paths are protected (78.476ms)
+✔ the entire workday reopens together after a managed note move and a library relocation (851.2274ms)
+✔ interrupted physical move completes its metadata once on reopening (459.8077ms)
+✔ recover a managed rename after the writer process stops between the filesystem and metadata writes (250.274ms)
+✔ an interrupted move preserves the previous work file and journal when the proposed state is malformed (150.1584ms)
+✔ interrupted filing acknowledges written bytes and preserves divergent external edits (45.582ms)
+✔ first structured change backs up v1 metadata and upgrades the marker (47.9779ms)
+✔ external rename repair keeps identity and a saved note survives a failed activity write (46.9024ms)
+✔ device drafts and scoped search do not write to the portable record (53.8758ms)
+✔ an active Oath searches its Project and attached folder across physical workspace roots (43.1335ms)
+✔ valid older Plans and layouts open, damaged nested records remain byte-for-byte intact (509.5064ms)
+✔ detached tasks retain their original workspace and document through another move (152.8012ms)
+✔ a captured Project task retains its owner through changes inside its attached Resource (297.3455ms)
+✔ recurring capture task has one successor and finished Plan labels survive later edits (83.0264ms)
+✔ folder moves repair nested task, Plan and named layout references (113.2924ms)
+✔ filing collisions retain Inbox originals, successful filing persists (117.2299ms)
+✔ a failed first write removes only the partially created note (12.9759ms)
+✔ a plan open at midnight can save its notes before the next day opens (40.4487ms)
+✔ daily ratings, reflections and report evidence survive later task and file changes (150.9684ms)
+✔ previous days can be reported independently and a failed multi-workspace save is atomic (27.862ms)
+✔ dropped files preserve colliding originals and roll back an incomplete import (18.2876ms)
+✔ Literature on new, legacy and ambiguous libraries (92.6779ms)
+✔ attachment survives managed move, detaching preserves files, Settings reject conflicting bindings (455.6764ms)
+✔ existing appearance migrates once in the library transaction and retains every saved accent (470.0636ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1804.2541
+
+Exit 0
+
+> itacan@0.4.0-internal.1 test
+> node --test test/*.test.mjs
+
+✔ task-based Oath binds real tasks; retry, step completion and reopening preserve outcomes (48.584ms)
+✔ timed Oath fulfils only by time; ending manual Oath supports deliberate Break and rest (23.5283ms)
+✔ scheduled and interrupted sessions recover once without imposing restrictions (32.9566ms)
+✔ Project roadmaps follow a rename independently of the daily Plan (40.1167ms)
+✔ desired completion creates one successor and preserves scheduling date offsets (121.1207ms)
+✔ production and laboratory import the same UI and the lab has no application services (191.1798ms)
+✔ one ordered style entry, CSS accent mappings and shared foundation owners (1.1447ms)
+✔ fresh library, real workspace folders, exclusive creation and reopen (54.2088ms)
+✔ document paths preserve the identity provided by the filesystem (34.7578ms)
+✔ stale saves preserve external edits and overlapping revisions commit once (171.9224ms)
+✔ unrelated folders, invalid names and paths are protected (26.8461ms)
+✔ the entire workday reopens together after a managed note move and a library relocation (415.3353ms)
+✔ interrupted physical move completes its metadata once on reopening (197.7118ms)
+✔ recover a managed rename after the writer process stops between the filesystem and metadata writes (158.1171ms)
+✔ an interrupted move preserves the previous work file and journal when the proposed state is malformed (40.7194ms)
+✔ interrupted filing acknowledges written bytes and preserves divergent external edits (67.1935ms)
+✔ first structured change backs up v1 metadata and upgrades the marker (61.4373ms)
+✔ external rename repair keeps identity and a saved note survives a failed activity write (43.1787ms)
+✔ device drafts and scoped search do not write to the portable record (38.698ms)
+✔ an active Oath searches its Project and attached folder across physical workspace roots (31.7244ms)
+✔ valid older Plans and layouts open, damaged nested records remain byte-for-byte intact (146.996ms)
+✔ detached tasks retain their original workspace and document through another move (92.1007ms)
+✔ a captured Project task retains its owner through changes inside its attached Resource (206.9919ms)
+✔ recurring capture task has one successor and finished Plan labels survive later edits (80.1571ms)
+✔ folder moves repair nested task, Plan and named layout references (80.6152ms)
+✔ filing collisions retain Inbox originals, successful filing persists (86.6421ms)
+✔ a failed first write removes only the partially created note (10.351ms)
+✔ a plan open at midnight can save its notes before the next day opens (29.097ms)
+✔ daily ratings, reflections and report evidence survive later task and file changes (101.0979ms)
+✔ previous days can be reported independently and a failed multi-workspace save is atomic (20.2829ms)
+✔ dropped files preserve colliding originals and roll back an incomplete import (16.3801ms)
+✔ Literature on new, legacy and ambiguous libraries (44.5554ms)
+✔ attachment survives managed move, detaching preserves files, Settings reject conflicting bindings (220.4221ms)
+✔ existing appearance migrates once in the library transaction and retains every saved accent (326.9872ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1055.3051
+
+Exit 0

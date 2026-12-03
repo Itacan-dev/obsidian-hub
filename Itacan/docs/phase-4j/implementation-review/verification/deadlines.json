@@ -1,0 +1,20 @@
+[
+  {
+    "motion": "System",
+    "scheduled": "scheduled",
+    "deadline": "2026-09-07T08:04:00.000Z",
+    "fulfillment": "2026-09-07T08:04:00.000Z",
+    "planEnd": "2026-09-07T22:00:00.000Z",
+    "newDay": "2026-09-08",
+    "archived": 1
+  },
+  {
+    "motion": "Reduced",
+    "scheduled": "scheduled",
+    "deadline": "2026-09-07T08:04:00.000Z",
+    "fulfillment": "2026-09-07T08:04:00.000Z",
+    "planEnd": "2026-09-07T22:00:00.000Z",
+    "newDay": "2026-09-08",
+    "archived": 1
+  }
+]

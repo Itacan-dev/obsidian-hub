@@ -1,0 +1,3426 @@
+{
+  "identity": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-iFq4AV\\light\\profile",
+    "pid": 29800,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "f65fc6a351c119d47969747ee1c626429b40119e9ea0401a6f857c254c0922e5",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "cases": [
+    {
+      "root": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "osReduced": false,
+      "before": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "isolatedTrial": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0.2s",
+        "animation": "0.18s",
+        "delay": "0.09s",
+        "count": "3",
+        "scroll": "smooth",
+        "focus": false,
+        "transitionDelay": "0.07s",
+        "waapi": {
+          "delay": 35,
+          "direction": "normal",
+          "duration": 240,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "auto",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      "restored": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "scrollTrial": {
+        "range": 1362,
+        "before": 0,
+        "start": 0,
+        "intermediate": 2,
+        "settled": 200,
+        "instant": 200
+      }
+    },
+    {
+      "root": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "osReduced": true,
+      "before": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "isolatedTrial": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false,
+        "transitionDelay": "0s",
+        "waapi": {
+          "delay": 35,
+          "direction": "normal",
+          "duration": 240,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "auto",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      "restored": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "scrollTrial": {
+        "range": 1362,
+        "before": 0,
+        "start": 0,
+        "intermediate": 2,
+        "settled": 200,
+        "instant": 200
+      }
+    },
+    {
+      "root": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "Reduced",
+        "readingWidth": "Standard"
+      },
+      "osReduced": false,
+      "before": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "isolatedTrial": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false,
+        "transitionDelay": "0s",
+        "waapi": {
+          "delay": 35,
+          "direction": "normal",
+          "duration": 240,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "auto",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      "restored": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "scrollTrial": {
+        "range": 1362,
+        "before": 0,
+        "start": 0,
+        "intermediate": 2,
+        "settled": 200,
+        "instant": 200
+      }
+    },
+    {
+      "root": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "Reduced",
+        "readingWidth": "Standard"
+      },
+      "osReduced": true,
+      "before": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "isolatedTrial": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false,
+        "transitionDelay": "0s",
+        "waapi": {
+          "delay": 35,
+          "direction": "normal",
+          "duration": 240,
+          "easing": "linear",
+          "endDelay": 0,
+          "fill": "auto",
+          "iterationStart": 0,
+          "iterations": 1
+        }
+      },
+      "restored": {
+        "icon": 16,
+        "selected": null,
+        "pageScroll": 0,
+        "size": [
+          215,
+          130
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "transition": "0s",
+        "animation": "0s",
+        "delay": "0s",
+        "count": "1",
+        "scroll": "auto",
+        "focus": false
+      },
+      "scrollTrial": {
+        "range": 1362,
+        "before": 0,
+        "start": 0,
+        "intermediate": 0,
+        "settled": 200,
+        "instant": 200
+      }
+    }
+  ],
+  "traces": [
+    {
+      "label": "Local calendar week reveal",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 306,
+          "animations": []
+        },
+        {
+          "ms": 13,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 306,
+          "animations": []
+        },
+        {
+          "ms": 22,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 33,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 45,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 61,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 76,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 93,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 111,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 125,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 141,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 157,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Mounted notice via fixture IPC",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 3,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": true,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 173,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": true,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 4,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": true,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 19,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Next week",
+          "notice": true,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 21,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 39,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 51,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 66,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 82,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 100,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 116,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 130,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 147,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 162,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Home context and Escape",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 178,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 11,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 19,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Open",
+          "notice": false,
+          "menu": "Canopy survey actions",
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 26,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Open",
+          "notice": false,
+          "menu": "Canopy survey actions",
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 28,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 46,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 59,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 75,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 91,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 106,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 122,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 140,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 156,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Settings dialog open and Escape",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 18,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Theme",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 21,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Theme",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 29,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 36,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 48,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 65,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 82,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 98,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 113,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 129,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 145,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Workspace navigation",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 161,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 6,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Settings",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 20,
+          "reason": "mutation",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Canopy survey",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 27,
+          "reason": "frame",
+          "surface": "home-panels dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 370,
+          "agenda": 1588,
+          "animations": []
+        },
+        {
+          "ms": 36,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 43,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 56,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 70,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 85,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 103,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 117,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 134,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 150,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 166,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 181,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Files checked sort choice",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 197,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 9,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 19,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Name · Ascending",
+          "notice": false,
+          "selection": "Name · Ascending",
+          "menu": "Files sort order",
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 25,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Name · Ascending",
+          "notice": false,
+          "selection": "Name · Ascending",
+          "menu": "Files sort order",
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 40,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 43,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 48,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 57,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 66,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Name · Ascending",
+          "notice": false,
+          "selection": "Created · Newest",
+          "menu": "Files sort order",
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 69,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 77,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 89,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 106,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 122,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 137,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 155,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 169,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 186,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Keyboard folder reorder and return",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Sort by",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 13,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 23,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 27,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 32,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 45,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 64,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 68,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Archive",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 74,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 77,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 97,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 108,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 125,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 141,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 157,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 172,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 189,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 205,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 220,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Replacement menu and return",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 236,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 8,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            475.03125,
+            1361,
+            736
+          ],
+          "focus": "Reorder Samples",
+          "notice": false,
+          "scroll": 0,
+          "animations": []
+        },
+        {
+          "ms": 16,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Add selected files to plan",
+          "notice": false,
+          "menu": "Observations.md actions",
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 25,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Open in…",
+          "notice": false,
+          "menu": "Observations.md actions",
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 29,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "New tab",
+          "notice": false,
+          "menu": "Open in…",
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 35,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Open in…",
+          "notice": false,
+          "menu": "Observations.md actions",
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 41,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 43,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 59,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 73,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 89,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 104,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 121,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 137,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 153,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 169,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Open document",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 8,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "Observations.md12/3/202612/3/2026",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 14,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 34,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 46,
+          "reason": "frame",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 53,
+          "reason": "mutation",
+          "surface": "workspace-work dashboard-panels",
+          "box": [
+            32,
+            105.03125,
+            1361,
+            736
+          ],
+          "focus": "HomeWorkspaceLast FilePresetsField s",
+          "notice": false,
+          "scroll": 370,
+          "animations": []
+        },
+        {
+          "ms": 59,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 62,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 63,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 78,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 94,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 113,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 125,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 141,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 158,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 173,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 189,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 208,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 223,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 238,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Rail collapse and rapid return",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 254,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 5,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Canopy survey\n      HomeWorkspaceLas",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 18,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "focus": "Show workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 0,
+          "animations": []
+        },
+        {
+          "ms": 22,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "focus": "Show workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 0,
+          "animations": []
+        },
+        {
+          "ms": 36,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "focus": "Show workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 0,
+          "animations": []
+        },
+        {
+          "ms": 40,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 57,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 68,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 84,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 101,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 116,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 132,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 149,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 165,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 180,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        }
+      ]
+    },
+    {
+      "label": "Direct rail resize and Escape cancellation",
+      "frames": [
+        {
+          "ms": 0,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 196,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Hide workspace rail",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 14,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            554,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 554,
+          "animations": []
+        },
+        {
+          "ms": 17,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            554,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 554,
+          "animations": []
+        },
+        {
+          "ms": 20,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            544,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 544,
+          "animations": []
+        },
+        {
+          "ms": 27,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            534,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 534,
+          "animations": []
+        },
+        {
+          "ms": 34,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            524,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 524,
+          "animations": []
+        },
+        {
+          "ms": 35,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            524,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 524,
+          "animations": []
+        },
+        {
+          "ms": 38,
+          "reason": "mutation",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 52,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 65,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 80,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 97,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 114,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 128,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 144,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        },
+        {
+          "ms": 161,
+          "reason": "frame",
+          "surface": "desk-rail",
+          "box": [
+            0,
+            0,
+            564,
+            855
+          ],
+          "focus": "Workspace rail width",
+          "notice": false,
+          "scroll": 0,
+          "rail": 564,
+          "animations": []
+        }
+      ]
+    }
+  ],
+  "liveAppChange": {
+    "before": {
+      "setting": "System",
+      "phase": "running",
+      "duration": 5000,
+      "opacity": "1"
+    },
+    "after": {
+      "setting": "Reduced",
+      "phase": "running",
+      "duration": 5000,
+      "opacity": "0.999911"
+    }
+  },
+  "settlement": [
+    {
+      "kind": "transition-delay",
+      "time": 25,
+      "before": {
+        "opacity": "0.5",
+        "transform": "none",
+        "count": 1,
+        "ms": 3093
+      },
+      "settled": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3102
+      },
+      "returned": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3110
+      }
+    },
+    {
+      "kind": "transition-active",
+      "time": 160,
+      "before": {
+        "opacity": "0.725",
+        "transform": "none",
+        "count": 1,
+        "ms": 3130
+      },
+      "settled": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3140
+      },
+      "returned": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3151
+      }
+    },
+    {
+      "kind": "animation-active",
+      "time": 145,
+      "before": {
+        "opacity": "0.5",
+        "transform": "matrix(1, 0, 0, 1, 8.33333, 0)",
+        "count": 2,
+        "ms": 3171
+      },
+      "settled": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3180
+      },
+      "returned": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3194
+      }
+    },
+    {
+      "kind": "animation-repeat",
+      "time": 335,
+      "before": {
+        "opacity": "0.5",
+        "transform": "matrix(1, 0, 0, 1, 7.66667, 0)",
+        "count": 2,
+        "ms": 3214
+      },
+      "settled": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3222
+      },
+      "returned": {
+        "opacity": "1",
+        "transform": "none",
+        "count": 0,
+        "ms": 3231
+      }
+    }
+  ],
+  "reopened": {
+    "motion": "Reduced",
+    "root": "Reduced"
+  },
+  "folderOrder": {
+    "initial": [
+      "Projects/Canopy survey/Archive",
+      "Projects/Canopy survey/Samples"
+    ],
+    "first": [
+      "Projects/Canopy survey/Samples",
+      "Projects/Canopy survey/Archive"
+    ],
+    "last": [
+      "Projects/Canopy survey/Archive",
+      "Projects/Canopy survey/Samples"
+    ]
+  },
+  "reorderCommands": [
+    "workspace/explorer",
+    "workspace/explorer"
+  ],
+  "cancelCommands": [],
+  "divider": {
+    "initial": 564,
+    "tracking": 532,
+    "accepted": 532,
+    "restored": 564
+  },
+  "acceptCommands": [
+    "layout/remember",
+    "layout/remember"
+  ],
+  "scope": {
+    "measurements": [
+      [
+        "none",
+        "0s",
+        "0s"
+      ],
+      [
+        "none",
+        "0s",
+        "0s"
+      ],
+      [
+        "none",
+        "0s",
+        "0s"
+      ],
+      [
+        "none",
+        "0s",
+        "0s"
+      ],
+      [
+        "scopeTrial",
+        "0.2s",
+        "0.07s"
+      ]
+    ],
+    "before": {
+      "box": {
+        "x": 532,
+        "y": 6,
+        "width": 26,
+        "height": 26,
+        "top": 6,
+        "right": 558,
+        "bottom": 32,
+        "left": 532
+      },
+      "icon": {
+        "x": 537,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "top": 11,
+        "right": 553,
+        "bottom": 27,
+        "left": 537
+      },
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "ink": "rgb(34, 34, 34)",
+      "focus": true,
+      "expanded": "true",
+      "scroll": 0
+    },
+    "during": {
+      "box": {
+        "x": 532,
+        "y": 6,
+        "width": 26,
+        "height": 26,
+        "top": 6,
+        "right": 558,
+        "bottom": 32,
+        "left": 532
+      },
+      "icon": {
+        "x": 537,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "top": 11,
+        "right": 553,
+        "bottom": 27,
+        "left": 537
+      },
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "ink": "rgb(34, 34, 34)",
+      "focus": true,
+      "expanded": "true",
+      "scroll": 0
+    },
+    "restored": {
+      "box": {
+        "x": 532,
+        "y": 6,
+        "width": 26,
+        "height": 26,
+        "top": 6,
+        "right": 558,
+        "bottom": 32,
+        "left": 532
+      },
+      "icon": {
+        "x": 537,
+        "y": 11,
+        "width": 16,
+        "height": 16,
+        "top": 11,
+        "right": 553,
+        "bottom": 27,
+        "left": 537
+      },
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "ink": "rgb(34, 34, 34)",
+      "focus": true,
+      "expanded": "true",
+      "scroll": 0
+    }
+  },
+  "freshProcess": {
+    "pid": 3212,
+    "motion": "Reduced",
+    "root": "Reduced"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "branch": "investigation/phase-4j-motion",
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "build": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "launcher": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\Open Itacan.cmd",
+  "checkedJSON": [
+    "examples/Field Library/.itacan-recovery/before-format-2.json",
+    "examples/Field Library/itacan-library.json",
+    "examples/Field Library/itacan-work.json",
+    "package.json"
+  ],
+  "buildFiles": 326,
+  "publicFiles": 292,
+  "sessions": [
+    {
+      "step": "fresh",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 31992,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "f65fc6a351c119d47969747ee1c626429b40119e9ea0401a6f857c254c0922e5",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\Field Library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "choose",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 12772,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "f65fc6a351c119d47969747ee1c626429b40119e9ea0401a6f857c254c0922e5",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "reopen",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 33956,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "f65fc6a351c119d47969747ee1c626429b40119e9ea0401a6f857c254c0922e5",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-KAwdMS\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    }
+  ]
+}
