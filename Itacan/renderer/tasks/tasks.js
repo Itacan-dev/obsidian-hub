@@ -2,14 +2,8 @@ import { el, button, icon, report } from '../ui/elements.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
-import { field } from '../ui/field.js';
+import { checkTarget, field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
-
-function checkTarget(input) {
-  const target = el('label','check-target');
-  target.append(input);
-  return target;
-}
 
 function propertyControl(parent, label, symbol, render, display) {
   const group = el('div','task-property');
@@ -220,7 +214,7 @@ export function taskRow(ctx,task,afterChange = () => {}) {
         try { await ctx.tasks.setStepCompleted({id:task.id,index,stepId:step.id,done:box.checked}); afterChange(); }
         catch(error){ box.checked=step.done; report(error); }
       };
-      label.append(box,step.text); steps.append(label);
+      label.append(checkTarget(box,'span'),step.text); steps.append(label);
     });
     row.append(steps);
   }

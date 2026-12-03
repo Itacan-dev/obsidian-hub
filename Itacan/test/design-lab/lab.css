@@ -55,3 +55,8 @@
 
 .lab-icons {grid-column:1 / -1;}
 #button-specimen details img, .lab-icons details img {max-width:100%;height:auto;}
+
+.input-captures {overflow:auto;}
+.input-captures img {display:block;max-width:none;}
+:root[data-scheme=dark] .input-captures img[data-scheme=light],
+:root[data-scheme=light] .input-captures img[data-scheme=dark] {display:none;}

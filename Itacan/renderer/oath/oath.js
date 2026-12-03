@@ -1,6 +1,6 @@
 import {button,el,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
-import { field } from '../ui/field.js';
+import { checkTarget, field } from '../ui/field.js';
 import {taskEditor} from '../tasks/tasks.js';
 import './oath.css';
 
@@ -31,7 +31,7 @@ async function setup(ctx) {
       const row=el('label'), box=el('input');
       box.type='checkbox'; box.checked=selected.has(t.id);
       box.onchange=()=>box.checked?selected.add(t.id):selected.delete(t.id);
-      row.append(box,t.title); list.append(row);
+      row.append(checkTarget(box,'span'),t.title); list.append(row);
     }
     if(list.children.length===1) list.append(el('p','empty','Create a task for this session.'));
   }
@@ -94,7 +94,7 @@ async function activeDialog(ctx,oath) {
         try {await ctx.tasks.setCompleted({id:t.id,done:check.checked});render();}
         catch(error){check.checked=t.done;check.disabled=false;report(error);}
       };
-      row.append(check,t?.title || 'Task unavailable');list.append(row);
+      row.append(checkTarget(check,'span'),t?.title || 'Task unavailable');list.append(row);
     }
     actions.replaceChildren();
     const candidates=taskCandidates(ctx,current.owner).filter(t=>!current.taskIds.includes(t.id));

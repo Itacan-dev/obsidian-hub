@@ -1,3 +1,4 @@
+import { field } from './field.js';
 import { el, button, icon } from './elements.js';
 
 // Measure at the group's own width. max-content includes text, icons, padding and borders.
@@ -120,13 +121,10 @@ export function confirmAction(title, description, label, {destructive = false} =
 }
 
 export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit) {
-  const label = el('label', 'field', 'Name');
-  const input = el('input');
+  const input = field(document.createDocumentFragment(), 'Name', 'text', initial);
   input.required = true;
   input.maxLength = 180;
-  input.value = initial;
-  label.append(input);
-  const answer = showDialog({ title, content: label, actions: [
+  const answer = showDialog({ title, content: input.parentElement, actions: [
     { label: 'Cancel', value: null },
     { label: submitLabel, value: true, primary: true, run: onSubmit && (() => onSubmit(input.value.trim())) }
   ] });

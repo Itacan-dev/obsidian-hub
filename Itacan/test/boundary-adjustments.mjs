@@ -46,7 +46,9 @@ export function measureBoundaryEdits() {
   const footer=dialog?.querySelector('footer');
   function metrics({node,edge,name}){
     const css=getComputedStyle(node),r=node.getBoundingClientRect();
-    const m={radius:css.borderTopLeftRadius,width:css['border'+edge+'Width'],shadow:css.boxShadow,outline:css.outline,
+    const joined=node.matches('.scoped-search > input');
+    if(joined && css.borderStartStartRadius!=='0px')throw Error('Search join lost its square inner corner');
+    const m={radius:joined ? css.borderStartEndRadius : css.borderTopLeftRadius,width:css['border'+edge+'Width'],shadow:css.boxShadow,outline:css.outline,
       rect:[r.x,r.y,r.width,r.height],inner:node.clientWidth,minHeight:css.minBlockSize};
     if(node.matches('.dashboard-panels .panel') && node.firstElementChild?.matches('header')){
       m.headerInset=node.firstElementChild.getBoundingClientRect().left-r.left;

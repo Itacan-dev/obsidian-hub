@@ -57,7 +57,8 @@ export function showBoundaries(host,heatmap) {
     }
   }
   host.addEventListener('focusin',event=>{
-    const s=getComputedStyle(event.target);
+    const owner=event.target.closest('.check-target') || event.target;
+    const s=getComputedStyle(owner);
     reading('Focused target',s.outline+' · offset '+s.outlineOffset);
   });
   refresh();

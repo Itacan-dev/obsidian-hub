@@ -81,6 +81,12 @@ try {
       const faces={};
       const {root}=await cdp.send('DOM.getDocument');
       for(const role of ['page','card','body','control']){
+        const sample=specimen.locator('.type-'+role).first();
+        await sample.scrollIntoViewIfNeeded();
+        await sample.evaluate(async e=>{
+          await document.fonts.load(getComputedStyle(e).font,e.textContent);
+          await new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve)));
+        });
         const {nodeId}=await cdp.send('DOM.querySelector',{nodeId:root.nodeId,selector:'#type-specimen .type-'+role});
         const {fonts}=await cdp.send('CSS.getPlatformFontsForNode',{nodeId});
         faces[role]=fonts.map(font=>font.postScriptName);
@@ -177,6 +183,20 @@ try {
     }
     await tab('Components');
     await capture(stem+'-components');
+    if(screenshots && !metadata.candidate){
+      await select('Density','Comfortable');await select('Text size','Standard');await select('Accent colour','Theme default');
+      const fields=page.getByRole('heading',{name:'Fields',exact:true}).locator('..');
+      const checkbox=fields.getByRole('checkbox',{name:'Reviewed note'});
+      await checkbox.focus();await checkbox.press('Tab');await page.keyboard.press('Shift+Tab');
+      assert.ok(await checkbox.evaluate(e=>e.matches(':focus-visible') && getComputedStyle(e.parentElement).outlineWidth==='2px'));
+      const day=fields.getByLabel('Start date',{exact:true}),time=fields.getByLabel('Start time',{exact:true});
+      await day.fill('2026-11-29');assert.ok(await time.isEnabled());await day.fill('');assert.ok(await time.isDisabled());
+      await checkbox.focus();await fields.screenshot({path:path.join(screenshots,stem+'-fields.png')});
+      const gallery=fields.locator('.input-captures');await gallery.locator('summary').click();
+      assert.equal(await gallery.locator('img:visible').count(),2);
+      await gallery.locator('img:visible').evaluateAll(imgs=>Promise.all(imgs.map(img=>img.decode())));
+      await gallery.evaluate(e=>e.open=false);
+    }
     const save = button('Save note');
     const examples = page.locator('#components .specimen').first();
     await examples.scrollIntoViewIfNeeded();

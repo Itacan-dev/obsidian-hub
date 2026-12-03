@@ -126,12 +126,14 @@ export async function settingsDialog(ctx,initial='Appearance') {
     panel.append(host);
   }
   function bindings(local=false) {
-    panel.append(el('h3','type-section',local?'Device keyboard overrides':'Keyboard shortcuts'),
-      el('p','muted',local?'An override takes precedence on this device. Press Backspace to use the library binding again.':'Select a binding and press its new key combination.'));
+    const help=el('p','muted',local?'An override takes precedence on this device. Press Backspace to use the library binding again.':'Select a binding and press its new key combination.');
+    help.id='binding-help-'+crypto.randomUUID();
+    panel.append(el('h3','type-section',local?'Device keyboard overrides':'Keyboard shortcuts'),help);
     for (const [name,[label,standard]] of Object.entries(shortcuts)) {
       const input = field(panel,local?label+' override':label,'text',local?localBindings[name] || '':values.shortcuts?.[name] || standard);
       if (local)input.placeholder=values.shortcuts?.[name] || standard;
       input.readOnly = true;
+      input.setAttribute('aria-describedby',help.id);
       input.onkeydown = event => {
         if (event.key === 'Escape' || event.key === 'Tab' && !event.ctrlKey && !event.metaKey && !event.altKey) return;
         event.preventDefault();

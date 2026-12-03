@@ -1,11 +1,11 @@
 import {button,el} from '../ui/elements.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
-import { field } from '../ui/field.js';
+import { checkTarget, field } from '../ui/field.js';
 import {taskRow} from '../tasks/tasks.js';
 import {openPlan} from './plan.js';
 
 async function editItem(ctx,owner,kind,item={}) {
-  const body=el('div','daily-plan');
+  const body=el('div','daily-plan roadmap-fields');
   const title=field(body,'Name','text',item.title || ''); title.required=true;
   const start=field(body,kind==='phase'?'Start date':'Milestone date','date',item.start || '');start.required=true;
   let end,achieved;
@@ -16,7 +16,7 @@ async function editItem(ctx,owner,kind,item={}) {
     for(const t of ctx.tasks.list().filter(t=>t.owner===owner)) {
       const row=el('label','field'),check=el('input');check.type='checkbox';check.checked=linked.has(t.id);
       check.onchange=()=>check.checked?linked.add(t.id):linked.delete(t.id);
-      row.append(t.title,check);tasks.append(row);
+      row.append(t.title,checkTarget(check,'span'));tasks.append(row);
     }
     body.append(tasks);
   } else {

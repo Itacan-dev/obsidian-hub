@@ -1,4 +1,5 @@
 import '../../renderer/ui/shared.css';
+import '../../renderer/tasks/tasks.css';
 import './lab.css';
 import {showIcons} from './icons.js';
 import {showBoundaries} from './boundaries.js';
@@ -233,9 +234,31 @@ consumers.append(el('summary','','Production command groups · Classic Dark'),sc
 buttons.append(row,secondary,status,inspect,button('Inspect responsive footer',inspectFooter),consumers);
 const fields=specimen(components,'Fields');
 field(fields,'Note title','text','North transect observations');
+field(fields,'Author','text');
 field(fields,'Destination','select','Field notes',['Field notes','Literature','Archive']);
 field(fields,'Reflection','textarea','Paired readings are ready for review.');
 const locked=field(fields,'Archived identifier','text','FS-012');locked.disabled=true;
+
+const filter=field(fields,'Filter notes','search');filter.placeholder='Search by name';
+const interval=field(fields,'Repeat interval','number','1');interval.min=1;interval.max=366;interval.step=1;
+const pair=el('div','task-dates');fields.append(pair);
+const date=field(pair,'Start date','date');
+const time=field(pair,'Start time','time');time.disabled=true;
+date.onchange=()=>{time.disabled=!date.value;if(time.disabled)time.value='';};
+field(fields,'Unreviewed','checkbox');
+field(fields,'Reviewed note','checkbox').checked=true;
+const identifier=field(fields,'Reference identifier','text','FS-012');identifier.readOnly=true;
+
+const inputCaptures=el('details','input-captures');
+inputCaptures.append(el('summary','','Compare production fields'));
+for(const scheme of ['light','dark']){
+  for(const sheet of ['classic','specialized']){
+    const image=el('img');image.dataset.scheme=scheme;image.src='./input-'+sheet+'-'+scheme+'.png';
+    image.alt=sheet==='classic'?'Before and after field, checkbox, workspace search and Roadmap crops.':'Quick Add, Progress Report and Plan textareas at native scale.';
+    inputCaptures.append(image);
+  }
+}
+fields.append(inputCaptures);
 
 const menus=specimen(components,'Menus');
 const menuStatus=el('p','muted','No destination selected.');menuStatus.setAttribute('role','status');

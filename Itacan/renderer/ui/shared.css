@@ -141,11 +141,18 @@ h1, h2, h3, p { margin: 0; }
 .dialog .picker-list { align-content:start; min-height:0; scrollbar-gutter:stable; }
 @media(max-height:560px) { .dialog { padding-block:var(--s3); } }
 .dialog-actions, .global-tools { flex-wrap:wrap; }
-label:has(> input[type=checkbox]) {min-inline-size:var(--check-target-min); min-block-size:var(--check-target-min);}
-.check-target {display:inline-grid; place-items:center; cursor:pointer;}
-.check-target input {margin:0;}
-.field :is(input:not([type=checkbox]),select,textarea), .text-input { min-height:var(--command-min); border:var(--control-frame-width) solid var(--control-line); border-radius:var(--control-radius); }
-.field :is(input,select,textarea), .text-input { width:100%; min-width:0; font:var(--type-body); color:var(--ink); background:var(--field); padding:var(--s2) var(--s3); }
+.check-target {
+  display:inline-grid; place-items:center; justify-self:start; flex:none;
+  inline-size:var(--check-target-min); block-size:var(--check-target-min); cursor:pointer;
+}
+.check-target > input[type=checkbox] {margin:0; accent-color:var(--accent-fill);}
+.check-target:has(> input:focus-visible) {outline:2px solid var(--focus-ring); outline-offset:-2px;}
+.check-target > input:focus-visible {outline:none;}
+.field :where(input:not([type=checkbox]),select,textarea), .text-input {
+  width:100%; min-width:0; font:var(--type-body); color:var(--ink); background:var(--field);
+  padding:var(--s2) var(--s3); border:var(--control-frame-width) solid var(--control-line); border-radius:var(--control-radius);
+}
+.field :where(input:not([type=checkbox]),select), .text-input {min-height:var(--command-min);}
 .field textarea { min-height:78px; resize:vertical; }
 .form-error { color:var(--error); }
 .form-error:empty { display:none; }
