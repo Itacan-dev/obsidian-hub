@@ -115,6 +115,7 @@ try {
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await button('Presets').click();await item('Save as new preset').click();
   await dialog().getByLabel('Name',{exact:true}).fill('Literature desk');await choose('Save').click();
+  await page.getByRole('dialog',{name:'Save preset',exact:true}).waitFor({state:'hidden'});
   const normal=await app.evaluate(async({BrowserWindow,screen})=>{
     const win=BrowserWindow.getAllWindows()[0];
     if(win.isMaximized())await new Promise(resolve=>{win.once('unmaximize',resolve);win.unmaximize();});
@@ -166,6 +167,8 @@ try {
   const sampleParent=path.join(temporary,'samples');
   await fs.mkdir(path.join(sampleParent,'Field Library'),{recursive:true});
   await launch('sample-profile',sampleParent,true);
+  assert.equal(await page.getByRole('heading',{name:'Library recovery',exact:true}).count(),0,
+    'Try Field Library opened the bundled example in recovery');
   const example=path.join(sampleParent,'Field Library (2)');
   assert.deepEqual(await fs.readdir(path.join(sampleParent,'Field Library')),[]);
   assert.equal(await fs.readFile(path.join(example,'Projects/Forest survey/Field notes.md'),'utf8'),
