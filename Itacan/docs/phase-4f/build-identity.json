@@ -1,0 +1,30 @@
+{
+  "builds": [
+    {
+      "path": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+      "files": 326,
+      "sha256": "91155824eb8ec21bb16151e4e190df037052d7bda74c7009e7ff2ce68a141e2a"
+    },
+    {
+      "path": "C:\\Users\\El_Baraka 2025\\source\\itacan-4f-investigation\\Itacan\\build\\app",
+      "files": 326,
+      "sha256": "2fb891e8632208f80cae56cf3e35b4e97f850df298ab50885a7b528e8b7edfa5"
+    }
+  ],
+  "byteIdentical": 324,
+  "exampleLineEndings": [
+    {
+      "file": "examples/Field Library/Resources/Research/Papers/Hello.md",
+      "launcherBytes": 13,
+      "investigationBytes": 18,
+      "difference": "LF/CRLF only"
+    },
+    {
+      "file": "examples/Field Library/itacan-library.json",
+      "launcherBytes": 49,
+      "investigationBytes": 53,
+      "difference": "LF/CRLF only"
+    }
+  ],
+  "identicalPublicFiles": 292
+}

@@ -1,0 +1,6523 @@
+[
+  {
+    "view": "Task editing",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Add start date"
+      ],
+      [
+        "button",
+        "Add due date"
+      ],
+      [
+        "button",
+        "Set importance"
+      ],
+      [
+        "button",
+        "Add description"
+      ],
+      [
+        "button",
+        "Delete task"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save"
+      ],
+      [
+        "checkbox",
+        "Complete task: Task"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Add steps"
+      ],
+      [
+        "button",
+        "Change task location: Fixture / Folder / Note.md"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-task-dialog-actions": true,
+      ".hub-task-dialog-actions button": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal textarea": true,
+      ".modal button.mod-cta": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          963,
+          235.38,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "hub-button-plain hub-task-location-trigger",
+        "chain": "hub-button-plain hub-task-location-trigger < project-task-location < project-task-info < project-task-row hub-planned-task-row",
+        "text": "Folder / Note.md",
+        "label": "Change task location: Fixture / Folder / Note.md",
+        "title": "Fixture / Folder / Note.md",
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          510,
+          378.63,
+          108.13,
+          14
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "0px 3px 0px 0px",
+        "gap": "5px",
+        "font": "10.56px / 13.728px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "10.56px",
+        "lineHeight": "13.728px",
+        "whiteSpace": "nowrap",
+        "contentHeight": 15.86,
+        "icons": [
+          {
+            "role": "svg-icon lucide-map-pin-pen",
+            "box": [
+              14,
+              14
+            ],
+            "viewBox": "0 0 24 24"
+          },
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              10,
+              10
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "inline-flex",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(40, 40, 40)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Change task location: Fixture / Folder / Note.md",
+        "axState": {}
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "hub-task-steps-toggle is-empty-steps",
+        "chain": "hub-task-steps-toggle is-empty-steps < hub-task-steps < project-task-row hub-planned-task-row < hub-task-card-container",
+        "text": "Add steps",
+        "label": "Add steps",
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": "false",
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          476,
+          396.63,
+          489,
+          28
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "28px"
+        ],
+        "padding": "3px 0px 3px 6px",
+        "gap": "8px",
+        "font": "11.52px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "11.52px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-list-tree",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(40, 40, 40)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add steps",
+        "axState": {
+          "expanded": false
+        }
+      },
+      {
+        "id": "5",
+        "tag": "button",
+        "cls": "hub-task-config-action",
+        "chain": "#hub-task-configuration-1-heading < hub-task-config-group < hub-task-config-actions < hub-task-live-fields",
+        "text": "Add start date",
+        "label": "Add start date",
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": "false",
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          476,
+          449.63,
+          488,
+          32
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "32px"
+        ],
+        "padding": "4px 6px",
+        "gap": "12px",
+        "font": "13.44px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "lineHeight": "normal",
+        "whiteSpace": "normal",
+        "contentHeight": 19,
+        "icons": [
+          {
+            "role": "svg-icon lucide-calendar",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          },
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "grid",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add start date",
+        "axState": {
+          "expanded": false
+        }
+      },
+      {
+        "id": "6",
+        "tag": "button",
+        "cls": "hub-task-config-action",
+        "chain": "#hub-task-configuration-2-heading < hub-task-config-group < hub-task-config-actions < hub-task-live-fields",
+        "text": "Add due date",
+        "label": "Add due date",
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": "false",
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          476,
+          481.63,
+          488,
+          32
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "32px"
+        ],
+        "padding": "4px 6px",
+        "gap": "12px",
+        "font": "13.44px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "lineHeight": "normal",
+        "whiteSpace": "normal",
+        "contentHeight": 19,
+        "icons": [
+          {
+            "role": "svg-icon lucide-calendar-clock",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          },
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "grid",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add due date",
+        "axState": {
+          "expanded": false
+        }
+      },
+      {
+        "id": "7",
+        "tag": "button",
+        "cls": "hub-task-config-action",
+        "chain": "#hub-task-configuration-3-heading < hub-task-config-group < hub-task-config-actions < hub-task-live-fields",
+        "text": "Set importance",
+        "label": "Set importance",
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": "false",
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          476,
+          513.63,
+          488,
+          32
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "32px"
+        ],
+        "padding": "4px 6px",
+        "gap": "12px",
+        "font": "13.44px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "lineHeight": "normal",
+        "whiteSpace": "normal",
+        "contentHeight": 19,
+        "icons": [
+          {
+            "role": "svg-icon lucide-flag",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          },
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "grid",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Set importance",
+        "axState": {
+          "expanded": false
+        }
+      },
+      {
+        "id": "8",
+        "tag": "button",
+        "cls": "hub-task-config-action",
+        "chain": "#hub-task-configuration-4-heading < hub-task-config-group < hub-task-config-actions < hub-task-live-fields",
+        "text": "Add description",
+        "label": "Add description",
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": "false",
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          476,
+          545.63,
+          488,
+          32
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "32px"
+        ],
+        "padding": "4px 6px",
+        "gap": "12px",
+        "font": "13.44px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "lineHeight": "normal",
+        "whiteSpace": "normal",
+        "contentHeight": 19,
+        "icons": [
+          {
+            "role": "svg-icon lucide-text-align-start",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          },
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "grid",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add description",
+        "axState": {
+          "expanded": false
+        }
+      },
+      {
+        "id": "10",
+        "tag": "button",
+        "cls": "hub-task-remove",
+        "chain": "hub-task-remove < hub-task-dialog-actions hub-modal-footer-region < hub-modal-form < modal-content hub-button-scope hub-task-form hub-capture-form-scope hub-capture-content hub-modal-layout",
+        "text": "Delete task",
+        "label": null,
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          681.77,
+          618.63,
+          95.08,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(251, 70, 76)",
+        "outline": "rgb(251, 70, 76) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(251, 70, 76)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(251, 70, 76)",
+            "0px",
+            "0px",
+            null
+          ],
+          "hover": [
+            "rgb(251, 70, 76)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(251, 70, 76)",
+            "0px",
+            "0px",
+            null
+          ],
+          "pressed": [
+            "rgb(251, 70, 76)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(251, 70, 76)",
+            "0px",
+            "0px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(251, 70, 76)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(251, 70, 76)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(251, 70, 76)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Delete task",
+        "axState": {}
+      },
+      {
+        "id": "11",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-task-dialog-actions hub-modal-footer-region < hub-modal-form < modal-content hub-button-scope hub-task-form hub-capture-form-scope hub-capture-content hub-modal-layout",
+        "text": "Cancel",
+        "label": null,
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          784.84,
+          618.63,
+          95.08,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(218, 218, 218)",
+            "0px",
+            "0px",
+            null
+          ],
+          "hover": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(218, 218, 218)",
+            "0px",
+            "0px",
+            null
+          ],
+          "pressed": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(218, 218, 218)",
+            "0px",
+            "0px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Cancel",
+        "axState": {}
+      },
+      {
+        "id": "12",
+        "tag": "button",
+        "cls": "mod-cta",
+        "chain": "mod-cta < hub-task-dialog-actions hub-modal-footer-region < hub-modal-form < modal-content hub-button-scope hub-task-form hub-capture-form-scope hub-capture-content hub-modal-layout",
+        "text": "Save",
+        "label": null,
+        "title": null,
+        "region": "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          887.92,
+          618.63,
+          95.08,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "0px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(124, 73, 243)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(124, 73, 243)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "hover": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "pressed": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Save",
+        "axState": {}
+      }
+    ]
+  },
+  {
+    "view": "Settings",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Reset colors to Default"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Custom colors are not available yet"
+      ],
+      [
+        "button",
+        "System"
+      ],
+      [
+        "button",
+        "Light"
+      ],
+      [
+        "button",
+        "Dark"
+      ],
+      [
+        "button",
+        "Small"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Large"
+      ],
+      [
+        "button",
+        "Comfortable"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Compact"
+      ],
+      [
+        "button",
+        "Full"
+      ],
+      [
+        "button",
+        "Reduced"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-settings-header": true,
+      ".hub-settings-body": true,
+      ".hub-settings-panel": true,
+      ".hub-modal-separator": true,
+      ".modal select": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-settings-dialog < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1173,
+          74.5,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-general < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "General",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          183.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "General",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-appearance < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Appearance",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "true",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": true,
+        "opacity": "1",
+        "rect": [
+          249,
+          214.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "color(srgb 0.54032 0.3608 0.9592 / 0.14)",
+        "foreground": "rgb(138, 92, 245)",
+        "outline": "rgb(138, 92, 245) solid 2px",
+        "offset": "-2px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "color(srgb 0.54032 0.3608 0.9592 / 0.14)",
+            "solid"
+          ],
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Appearance",
+        "axState": {
+          "selected": true
+        }
+      },
+      {
+        "id": "3",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-homepage < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Homepage",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          245.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Homepage",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "4",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-workspaces < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Workspaces",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          276.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Workspaces",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "5",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-notes < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Notes & Editor",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          307.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Notes & Editor",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "6",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-tasks < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Tasks",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          338.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Tasks",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "7",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-atlas < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Atlas",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          369.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Atlas",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "8",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-athena < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Athena",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          400.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Athena",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "9",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-music < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Music",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          431.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Music",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "10",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-oath < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "The Oath",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          462.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "The Oath",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "11",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-history < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "History",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          493.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "History",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "12",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-statistics < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Statistics",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          524.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Statistics",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "13",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-integrations < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Integrations",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          555.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Integrations",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "14",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-files < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Files & Data",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          586.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Files & Data",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "15",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-shortcuts < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Shortcuts",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          617.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Shortcuts",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "16",
+        "tag": "button",
+        "cls": "hub-settings-category",
+        "chain": "#hub-settings-1-advanced < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "Advanced",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          648.22,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "Advanced",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "17",
+        "tag": "button",
+        "cls": "hub-settings-category hub-settings-about",
+        "chain": "#hub-settings-1-about < hub-settings-categories < hub-settings-sidebar < hub-settings-body",
+        "text": "About",
+        "label": null,
+        "title": null,
+        "region": "modal hub-settings-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": "false",
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          249,
+          784.5,
+          171,
+          29
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "29px"
+        ],
+        "padding": "5px 10px",
+        "gap": "normal",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "16.224px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "2px",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "6px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "tab",
+        "axName": "About",
+        "axState": {
+          "selected": false
+        }
+      },
+      {
+        "id": "18",
+        "tag": "button",
+        "cls": "hub-settings-swatch is-selected",
+        "chain": "hub-settings-swatch is-selected < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "",
+        "label": "Default — Purple",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": "background-color: var(--hub-color-preview-purple);",
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          998,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(139, 92, 246)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) solid 2px",
+        "offset": "2px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(139, 92, 246)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "radio",
+        "axName": "Default — Purple",
+        "axState": {}
+      },
+      {
+        "id": "19",
+        "tag": "button",
+        "cls": "hub-settings-swatch",
+        "chain": "hub-settings-swatch < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "",
+        "label": "Blue",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": "background-color: var(--hub-color-preview-blue);",
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1028,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(82, 141, 215)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(82, 141, 215)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "radio",
+        "axName": "Blue",
+        "axState": {}
+      },
+      {
+        "id": "20",
+        "tag": "button",
+        "cls": "hub-settings-swatch",
+        "chain": "hub-settings-swatch < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "",
+        "label": "Green",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": "background-color: var(--hub-color-preview-green);",
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1058,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(84, 157, 122)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(84, 157, 122)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "radio",
+        "axName": "Green",
+        "axState": {}
+      },
+      {
+        "id": "21",
+        "tag": "button",
+        "cls": "hub-settings-swatch",
+        "chain": "hub-settings-swatch < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "",
+        "label": "Amber",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": "background-color: var(--hub-color-preview-amber);",
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1088,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(187, 145, 74)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(187, 145, 74)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "radio",
+        "axName": "Amber",
+        "axState": {}
+      },
+      {
+        "id": "22",
+        "tag": "button",
+        "cls": "hub-settings-swatch",
+        "chain": "hub-settings-swatch < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "",
+        "label": "Gray",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": "background-color: var(--hub-color-preview-gray);",
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1118,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(144, 148, 156)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(144, 148, 156)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "radio",
+        "axName": "Gray",
+        "axState": {}
+      },
+      {
+        "id": "23",
+        "tag": "button",
+        "cls": "hub-settings-custom-color",
+        "chain": "hub-settings-custom-color < hub-settings-swatches < hub-settings-row-control hub-settings-palette-control < hub-settings-row",
+        "text": "+",
+        "label": "Custom colors are not available yet",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1148,
+          465.98,
+          22,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "22px",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "50%",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Custom colors are not available yet",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "24",
+        "tag": "button",
+        "cls": "checkbox-container hub-settings-toggle hub-settings-color-toggle is-enabled",
+        "chain": "checkbox-container hub-settings-toggle hub-settings-color-toggle is-enabled < hub-settings-row-control < hub-settings-row < hub-settings-section",
+        "text": "",
+        "label": "Coordinate interface colors",
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1133,
+          517.09,
+          40,
+          22
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 0,
+        "icons": [],
+        "display": "inline-block",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "0px none rgb(218, 218, 218)",
+        "radius": "18px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(85, 85, 85) solid 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": {
+          "size": [
+            "40px",
+            "22px"
+          ],
+          "background": "rgba(0, 0, 0, 0)"
+        },
+        "equivalents": 1,
+        "axRole": "switch",
+        "axName": "Coordinate interface colors",
+        "axState": {}
+      },
+      {
+        "id": "25",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-row-control < hub-settings-row < hub-settings-section",
+        "text": "Reset colors to Default",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1022.63,
+          569.72,
+          150.38,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "inline-flex",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Reset colors to Default",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "26",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "System",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1006.69,
+          705.67,
+          61.11,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "System",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "27",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Light",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1071.8,
+          705.67,
+          49.55,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Light",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "28",
+        "tag": "button",
+        "cls": "is-selected",
+        "chain": "is-selected < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Dark",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "true",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1125.34,
+          705.67,
+          47.66,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Dark",
+        "axState": {
+          "disabled": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "id": "29",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Small",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          998.91,
+          921.47,
+          51.78,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Small",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "30",
+        "tag": "button",
+        "cls": "is-selected",
+        "chain": "is-selected < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Default",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "true",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1054.69,
+          921.47,
+          61.86,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Default",
+        "axState": {
+          "disabled": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "id": "31",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Large",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1120.55,
+          921.47,
+          52.45,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Large",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "32",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Comfortable",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          940.84,
+          1037.27,
+          90.81,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Comfortable",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "33",
+        "tag": "button",
+        "cls": "is-selected",
+        "chain": "is-selected < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Default",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "true",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1035.66,
+          1037.27,
+          61.86,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Default",
+        "axState": {
+          "disabled": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "id": "34",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Compact",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1101.52,
+          1037.27,
+          71.48,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Compact",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "35",
+        "tag": "button",
+        "cls": "is-selected",
+        "chain": "is-selected < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Full",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "true",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1058.11,
+          1137.27,
+          41.2,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Full",
+        "axState": {
+          "disabled": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "id": "36",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-settings-segments < hub-settings-row-control < hub-settings-row",
+        "text": "Reduced",
+        "label": null,
+        "title": null,
+        "region": "hub-settings-section",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          1103.31,
+          1137.27,
+          69.69,
+          30
+        ],
+        "centerHit": false,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 10px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Reduced",
+        "axState": {
+          "disabled": true,
+          "pressed": "false"
+        }
+      }
+    ]
+  },
+  {
+    "view": "Confirmation",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Remove"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-capture-confirmation": true,
+      ".modal button.mod-warning": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-capture-confirmation < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-capture-confirmation",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          893,
+          355.14,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-capture-actions hub-modal-footer-region < modal-content hub-button-scope hub-capture-content hub-capture-form-scope < modal hub-capture-confirmation",
+        "text": "Cancel",
+        "label": null,
+        "title": null,
+        "region": "modal hub-capture-confirmation",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": true,
+        "opacity": "1",
+        "rect": [
+          748.59,
+          498.86,
+          78.2,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(153, 153, 153) solid 2px",
+        "offset": "2px",
+        "shadow": "rgba(255, 255, 255, 0.16) 0px 0.5px 1px 0.5px inset, rgba(0, 0, 0, 0.3) 0px 2px 3px 0px, rgba(0, 0, 0, 0.2) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.4) 0px 1px 2px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hover": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressed": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Cancel",
+        "axState": {}
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "mod-warning",
+        "chain": "mod-warning < hub-capture-actions hub-modal-footer-region < modal-content hub-button-scope hub-capture-content hub-capture-form-scope < modal hub-capture-confirmation",
+        "text": "Remove",
+        "label": null,
+        "title": null,
+        "region": "modal hub-capture-confirmation",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          834.8,
+          498.86,
+          78.2,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(251, 70, 76)",
+        "radius": "6px",
+        "background": "rgb(251, 70, 76)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(251, 70, 76)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "hover": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "pressed": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(251, 70, 76)",
+            "rgb(251, 70, 76)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Remove",
+        "axState": {}
+      }
+    ]
+  },
+  {
+    "view": "Planner",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "New Plan"
+      ],
+      [
+        "button",
+        "Focused"
+      ],
+      [
+        "button",
+        "Full day"
+      ],
+      [
+        "button",
+        "Previous day"
+      ],
+      [
+        "button",
+        "Next day"
+      ],
+      [
+        "button",
+        "Mostrar el selector de fechas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-planner-window": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal button.mod-cta": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-plans-window hub-planner-window < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-plans-window hub-planner-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1093,
+          74.5,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "is-active",
+        "chain": "is-active < hub-panel-selectors hub-equal-selectors hub-planner-modes < hub-planner-controls hub-modal-footer-region < hub-plans hub-planner hub-button-scope",
+        "text": "Focused",
+        "label": null,
+        "title": null,
+        "region": "hub-planner-controls hub-modal-footer-region",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": "true",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          335,
+          781,
+          63.92,
+          23
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "23px"
+        ],
+        "padding": "1px 10px",
+        "gap": "normal",
+        "font": "11.52px / 11.52px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "11.52px",
+        "lineHeight": "11.52px",
+        "whiteSpace": "nowrap",
+        "contentHeight": 15,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "4px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(138, 92, 245)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(138, 92, 245)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Focused",
+        "axState": {
+          "pressed": "true"
+        }
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-panel-selectors hub-equal-selectors hub-planner-modes < hub-planner-controls hub-modal-footer-region < hub-plans hub-planner hub-button-scope",
+        "text": "Full day",
+        "label": null,
+        "title": null,
+        "region": "hub-planner-controls hub-modal-footer-region",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": "false",
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          402.92,
+          781,
+          63.92,
+          23
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "23px"
+        ],
+        "padding": "1px 10px",
+        "gap": "normal",
+        "font": "11.52px / 11.52px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "11.52px",
+        "lineHeight": "11.52px",
+        "whiteSpace": "nowrap",
+        "contentHeight": 15,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Full day",
+        "axState": {
+          "pressed": "false"
+        }
+      },
+      {
+        "id": "3",
+        "tag": "button",
+        "cls": "hub-planner-day-button",
+        "chain": "hub-planner-day-button < hub-plans-day-navigation < hub-planner-controls hub-modal-footer-region < hub-plans hub-planner hub-button-scope",
+        "text": "",
+        "label": "Previous day",
+        "title": "Previous day",
+        "region": "hub-planner-controls hub-modal-footer-region",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          639.83,
+          777.5,
+          25,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 3px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 15,
+        "icons": [
+          {
+            "role": "svg-icon lucide-chevron-left",
+            "box": [
+              15,
+              15
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Previous day",
+        "axState": {}
+      },
+      {
+        "id": "4",
+        "tag": "button",
+        "cls": "hub-planner-day-button",
+        "chain": "hub-planner-day-button < hub-plans-day-navigation < hub-planner-controls hub-modal-footer-region < hub-plans hub-planner hub-button-scope",
+        "text": "",
+        "label": "Next day",
+        "title": "Next day",
+        "region": "hub-planner-controls hub-modal-footer-region",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          775.16,
+          777.5,
+          25,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 3px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 15,
+        "icons": [
+          {
+            "role": "svg-icon lucide-chevron-right",
+            "box": [
+              15,
+              15
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "4px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Next day",
+        "axState": {}
+      },
+      {
+        "id": "5",
+        "tag": "button",
+        "cls": "mod-cta hub-planner-create",
+        "chain": "mod-cta hub-planner-create < hub-planner-controls hub-modal-footer-region < hub-plans hub-planner hub-button-scope < modal-content",
+        "text": "New Plan",
+        "label": null,
+        "title": null,
+        "region": "hub-planner-controls hub-modal-footer-region",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1008.25,
+          777.5,
+          96.73,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 12px",
+        "gap": "5px",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-plus",
+            "box": [
+              14,
+              14
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(124, 73, 243)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(124, 73, 243)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "New Plan",
+        "axState": {}
+      }
+    ]
+  },
+  {
+    "view": "Project wizard",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Physics Research"
+      ],
+      [
+        "button",
+        "Manage Physics Research"
+      ],
+      [
+        "button",
+        "Nonfiction Book"
+      ],
+      [
+        "button",
+        "Manage Nonfiction Book"
+      ],
+      [
+        "button",
+        "Fiction Book"
+      ],
+      [
+        "button",
+        "Manage Fiction Book"
+      ],
+      [
+        "button",
+        "Add category"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-project-wizard": true,
+      ".hub-project-wizard button": true,
+      ".hub-modal-separator": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-modal-window < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          963,
+          326.88,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-button",
+        "chain": "hub-project-wizard-category-button < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "Physics Research",
+        "label": null,
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": true,
+        "opacity": "1",
+        "rect": [
+          457,
+          413.13,
+          484,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Physics Research",
+        "axState": {}
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-menu",
+        "chain": "hub-project-wizard-category-menu < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "⋯",
+        "label": "Manage Physics Research",
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          947,
+          413.13,
+          36,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "16px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 21,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Manage Physics Research",
+        "axState": {}
+      },
+      {
+        "id": "3",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-button",
+        "chain": "hub-project-wizard-category-button < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "Nonfiction Book",
+        "label": null,
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          457,
+          451.13,
+          484,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Nonfiction Book",
+        "axState": {}
+      },
+      {
+        "id": "4",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-menu",
+        "chain": "hub-project-wizard-category-menu < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "⋯",
+        "label": "Manage Nonfiction Book",
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          947,
+          451.13,
+          36,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "16px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 21,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Manage Nonfiction Book",
+        "axState": {}
+      },
+      {
+        "id": "5",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-button",
+        "chain": "hub-project-wizard-category-button < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "Fiction Book",
+        "label": null,
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          457,
+          489.13,
+          484,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "4px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Fiction Book",
+        "axState": {}
+      },
+      {
+        "id": "6",
+        "tag": "button",
+        "cls": "hub-project-wizard-category-menu",
+        "chain": "hub-project-wizard-category-menu < hub-project-wizard-category-row < hub-project-wizard-options < hub-modal-body hub-scrollbar",
+        "text": "⋯",
+        "label": "Manage Fiction Book",
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          947,
+          489.13,
+          36,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "0px",
+        "gap": "normal",
+        "font": "16px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 21,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "6px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Manage Fiction Book",
+        "axState": {}
+      },
+      {
+        "id": "7",
+        "tag": "button",
+        "cls": "hub-project-wizard-new-category",
+        "chain": "hub-project-wizard-new-category < hub-project-wizard-options < hub-modal-body hub-scrollbar < modal-content hub-project-wizard hub-button-scope hub-modal-layout",
+        "text": "Add category",
+        "label": null,
+        "title": null,
+        "region": "modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          457,
+          533.13,
+          526,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "padding": "10px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add category",
+        "axState": {}
+      }
+    ]
+  },
+  {
+    "view": "Quick Add",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Choose files"
+      ],
+      [
+        "button",
+        "Clear"
+      ],
+      [
+        "button",
+        "Send to Inbox"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Create task..."
+      ],
+      [
+        "button",
+        "Create note..."
+      ],
+      [
+        "button",
+        "Add to note..."
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-quick-add-dialog": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true,
+      ".modal textarea": true,
+      ".modal button.mod-cta": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-quick-add-dialog < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          963,
+          235.41,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "hub-capture-destination",
+        "chain": "hub-capture-destination < hub-quick-capture-actions < hub-quick-text-capture < hub-quick-capture-region is-sized",
+        "text": "Create task...",
+        "label": null,
+        "title": null,
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.65",
+        "rect": [
+          462,
+          460.13,
+          166.66,
+          68.47
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "44px"
+        ],
+        "padding": "12px",
+        "gap": "8px",
+        "font": "12.48px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "17.472px",
+        "whiteSpace": "normal",
+        "contentHeight": 42.47,
+        "icons": [
+          {
+            "role": "svg-icon lucide-square-plus",
+            "box": [
+              17,
+              17
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "column",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Create task...",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "hub-capture-destination",
+        "chain": "hub-capture-destination < hub-quick-capture-actions < hub-quick-text-capture < hub-quick-capture-region is-sized",
+        "text": "Create note...",
+        "label": null,
+        "title": null,
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.65",
+        "rect": [
+          636.66,
+          460.13,
+          166.67,
+          68.47
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "44px"
+        ],
+        "padding": "12px",
+        "gap": "8px",
+        "font": "12.48px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "17.472px",
+        "whiteSpace": "normal",
+        "contentHeight": 42.47,
+        "icons": [
+          {
+            "role": "svg-icon notebook-plus",
+            "box": [
+              17,
+              17
+            ],
+            "viewBox": "0 0 100 100"
+          }
+        ],
+        "display": "flex",
+        "direction": "column",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Create note...",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "3",
+        "tag": "button",
+        "cls": "hub-capture-destination",
+        "chain": "hub-capture-destination < hub-quick-capture-actions < hub-quick-text-capture < hub-quick-capture-region is-sized",
+        "text": "Add to note...",
+        "label": null,
+        "title": null,
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.65",
+        "rect": [
+          811.33,
+          460.13,
+          166.67,
+          68.47
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "44px"
+        ],
+        "padding": "12px",
+        "gap": "8px",
+        "font": "12.48px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "17.472px",
+        "whiteSpace": "normal",
+        "contentHeight": 42.47,
+        "icons": [
+          {
+            "role": "svg-icon lucide-notebook-pen",
+            "box": [
+              17,
+              17
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "column",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Add to note...",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "4",
+        "tag": "button",
+        "cls": "hub-capture-attach",
+        "chain": "hub-capture-attach < hub-capture-body < modal-content hub-button-scope hub-capture-content hub-capture-form-scope < modal hub-quick-add-dialog",
+        "text": "Choose files",
+        "label": null,
+        "title": null,
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          462,
+          536.59,
+          516,
+          44
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "44px"
+        ],
+        "padding": "8px 12px",
+        "gap": "8px",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 17,
+        "icons": [
+          {
+            "role": "svg-icon lucide-paperclip",
+            "box": [
+              17,
+              17
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "5px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(255, 255, 255, 0.09) 0px 0.5px 0.5px 0.5px inset, rgba(0, 0, 0, 0.15) 0px 2px 4px 0px, rgba(0, 0, 0, 0.1) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.2) 0px 1px 2px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Choose files",
+        "axState": {}
+      },
+      {
+        "id": "5",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-capture-actions hub-modal-footer-region < modal-content hub-button-scope hub-capture-content hub-capture-form-scope < modal hub-quick-add-dialog",
+        "text": "Clear",
+        "label": null,
+        "title": "Discard this draft",
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          757.56,
+          618.59,
+          108.72,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Clear",
+        "axState": {
+          "disabled": true
+        }
+      },
+      {
+        "id": "7",
+        "tag": "button",
+        "cls": "mod-cta",
+        "chain": "mod-cta < hub-capture-actions hub-modal-footer-region < modal-content hub-button-scope hub-capture-content hub-capture-form-scope < modal hub-quick-add-dialog",
+        "text": "Send to Inbox",
+        "label": null,
+        "title": "",
+        "region": "modal hub-quick-add-dialog",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          874.28,
+          618.59,
+          108.72,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "0px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(124, 73, 243)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(124, 73, 243)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Send to Inbox",
+        "axState": {
+          "disabled": true
+        }
+      }
+    ]
+  },
+  {
+    "view": "Oath setup",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Open Plans"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-oath-dialog": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-modal-separator": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-oath-dialog < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-oath-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1053,
+          371.42,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < modal-content hub-button-scope < modal hub-oath-dialog < modal-container hub-color-scope mod-dim",
+        "text": "Open Plans",
+        "label": null,
+        "title": null,
+        "region": "modal hub-oath-dialog",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": true,
+        "opacity": "1",
+        "rect": [
+          367,
+          488.58,
+          88.48,
+          30
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px 12px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "inline-flex",
+        "direction": "row",
+        "layout": "block",
+        "peerGap": "normal",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "button",
+        "axName": "Open Plans",
+        "axState": {}
+      }
+    ]
+  },
+  {
+    "view": "Log progress",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save progress"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-progress-editor": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-modal-separator": true,
+      ".modal button.mod-cta": true
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "prefs": {
+      "rootFont": "16px",
+      "hostScheme": "dark"
+    },
+    "controls": [
+      {
+        "id": "0",
+        "tag": "div",
+        "cls": "modal-header-button mod-raised clickable-icon",
+        "chain": "modal-header-button mod-raised clickable-icon < modal hub-progress-editor hub-project-advancement-modal hub-modal-window < modal-container hub-color-scope mod-dim < theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+        "text": "",
+        "label": null,
+        "title": null,
+        "region": "modal hub-progress-editor hub-project-advancement-modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "1",
+        "rect": [
+          1043,
+          334.64,
+          24,
+          24
+        ],
+        "centerHit": true,
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "padding": "4px",
+        "gap": "normal",
+        "font": "15px / 19.5px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "15px",
+        "lineHeight": "19.5px",
+        "whiteSpace": "normal",
+        "contentHeight": 16,
+        "icons": [
+          {
+            "role": "svg-icon lucide-x",
+            "box": [
+              16,
+              16
+            ],
+            "viewBox": "0 0 24 24"
+          }
+        ],
+        "display": "flex",
+        "direction": "row",
+        "layout": "flex",
+        "peerGap": "normal",
+        "border": "0px none rgb(179, 179, 179)",
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "foreground": "rgb(179, 179, 179)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "axRole": "generic",
+        "axName": "",
+        "axState": {}
+      },
+      {
+        "id": "1",
+        "tag": "button",
+        "cls": "",
+        "chain": "button < hub-project-advancement-actions hub-modal-footer-region < modal-content hub-button-scope hub-modal-layout < modal hub-progress-editor hub-project-advancement-modal hub-modal-window",
+        "text": "Cancel",
+        "label": null,
+        "title": null,
+        "region": "modal hub-progress-editor hub-project-advancement-modal hub-modal-window",
+        "inline": null,
+        "disabled": false,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": true,
+        "opacity": "1",
+        "rect": [
+          837.59,
+          519.36,
+          108.7,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "radius": "6px",
+        "background": "rgb(28, 28, 28)",
+        "foreground": "rgb(218, 218, 218)",
+        "outline": "rgb(153, 153, 153) solid 2px",
+        "offset": "2px",
+        "shadow": "rgba(255, 255, 255, 0.16) 0px 0.5px 1px 0.5px inset, rgba(0, 0, 0, 0.3) 0px 2px 3px 0px, rgba(0, 0, 0, 0.2) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.4) 0px 1px 2px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "surfaces": [
+          [
+            "rgb(28, 28, 28)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hover": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressed": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(218, 218, 218)",
+            "rgb(28, 28, 28)",
+            "rgb(28, 28, 28)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(218, 218, 218)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "oklab(0.22644 0.0000103116 0.00000452995)",
+            "rgb(153, 153, 153)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Cancel",
+        "axState": {}
+      },
+      {
+        "id": "2",
+        "tag": "button",
+        "cls": "mod-cta",
+        "chain": "mod-cta < hub-project-advancement-actions hub-modal-footer-region < modal-content hub-button-scope hub-modal-layout < modal hub-progress-editor hub-project-advancement-modal hub-modal-window",
+        "text": "Save progress",
+        "label": null,
+        "title": null,
+        "region": "modal hub-progress-editor hub-project-advancement-modal hub-modal-window",
+        "inline": null,
+        "disabled": true,
+        "inert": false,
+        "pressed": null,
+        "expanded": null,
+        "selected": null,
+        "current": null,
+        "destructive": false,
+        "hover": false,
+        "active": false,
+        "focus": false,
+        "opacity": "0.7",
+        "rect": [
+          954.3,
+          519.36,
+          108.7,
+          36
+        ],
+        "centerHit": true,
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "padding": "4px 16px",
+        "gap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "lineHeight": "normal",
+        "whiteSpace": "nowrap",
+        "contentHeight": 16,
+        "icons": [],
+        "display": "flex",
+        "direction": "row",
+        "layout": "grid",
+        "peerGap": "8px",
+        "border": "0px solid rgb(138, 92, 245)",
+        "radius": "6px",
+        "background": "rgb(124, 73, 243)",
+        "foreground": "rgb(255, 255, 255)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "surfaces": [
+          [
+            "rgb(124, 73, 243)",
+            "solid"
+          ]
+        ],
+        "before": null,
+        "equivalents": 1,
+        "forced": {
+          "rest": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "hover": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "pressed": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(255, 255, 255)",
+            "0px",
+            "0px",
+            null
+          ],
+          "keyboardFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ],
+          "hoverFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ],
+          "pressedFocus": [
+            "rgb(255, 255, 255)",
+            "rgb(124, 73, 243)",
+            "rgb(124, 73, 243)",
+            "rgb(179, 179, 179)",
+            "2px",
+            "2px",
+            null
+          ]
+        },
+        "axRole": "button",
+        "axName": "Save progress",
+        "axState": {
+          "disabled": true
+        }
+      }
+    ]
+  }
+]

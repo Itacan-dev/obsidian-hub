@@ -1,0 +1,97 @@
+scheme,viewport_width,viewport_height,text_size,footer_width,peer_gap,allocation,button,width,height,top,center_hit,inside_viewport
+dark,1440,650,Standard,526,8px,intrinsic,Delete task,99.546875,36,545.140625,True,True
+dark,1440,650,Standard,526,8px,intrinsic,Cancel,72.875,36,545.140625,True,True
+dark,1440,650,Standard,526,8px,intrinsic,Save,61.265625,36,545.140625,True,True
+dark,1440,650,Standard,526,8px,equal,Delete task,99.546875,36,545.140625,True,True
+dark,1440,650,Standard,526,8px,equal,Cancel,99.546875,36,545.140625,True,True
+dark,1440,650,Standard,526,8px,equal,Save,99.546875,36,545.140625,True,True
+dark,1440,650,Extra large,526,8px,intrinsic,Delete task,117,37.046875,547.203125,True,True
+dark,1440,650,Extra large,526,8px,intrinsic,Cancel,83.21875,37.046875,547.203125,True,True
+dark,1440,650,Extra large,526,8px,intrinsic,Save,68.53125,37.046875,547.203125,True,True
+dark,1440,650,Extra large,526,8px,equal,Delete task,117,37.046875,547.203125,True,True
+dark,1440,650,Extra large,526,8px,equal,Cancel,117,37.046875,547.203125,True,True
+dark,1440,650,Extra large,526,8px,equal,Save,117,37.046875,547.203125,True,True
+dark,752,650,Standard,526,8px,intrinsic,Delete task,99.546875,36,545.140625,True,True
+dark,752,650,Standard,526,8px,intrinsic,Cancel,72.875,36,545.140625,True,True
+dark,752,650,Standard,526,8px,intrinsic,Save,61.265625,36,545.140625,True,True
+dark,752,650,Standard,526,8px,equal,Delete task,99.546875,36,545.140625,True,True
+dark,752,650,Standard,526,8px,equal,Cancel,99.546875,36,545.140625,True,True
+dark,752,650,Standard,526,8px,equal,Save,99.546875,36,545.140625,True,True
+dark,752,650,Extra large,526,8px,intrinsic,Delete task,117,37.046875,547.203125,True,True
+dark,752,650,Extra large,526,8px,intrinsic,Cancel,83.21875,37.046875,547.203125,True,True
+dark,752,650,Extra large,526,8px,intrinsic,Save,68.53125,37.046875,547.203125,True,True
+dark,752,650,Extra large,526,8px,equal,Delete task,117,37.046875,547.203125,True,True
+dark,752,650,Extra large,526,8px,equal,Cancel,117,37.046875,547.203125,True,True
+dark,752,650,Extra large,526,8px,equal,Save,117,37.046875,547.203125,True,True
+dark,380,650,Standard,297,8px,intrinsic,Delete task,99.546875,36,537.640625,True,True
+dark,380,650,Standard,297,8px,intrinsic,Cancel,72.875,36,537.640625,True,True
+dark,380,650,Standard,297,8px,intrinsic,Save,61.265625,36,537.640625,True,True
+dark,380,650,Standard,297,8px,equal,Delete task,99.546875,36,496.75,True,True
+dark,380,650,Standard,297,8px,equal,Cancel,99.546875,36,496.75,True,True
+dark,380,650,Standard,297,8px,equal,Save,99.546875,36,540.75,True,True
+dark,380,650,Extra large,290,8px,intrinsic,Delete task,117,37.046875,539.703125,True,True
+dark,380,650,Extra large,290,8px,intrinsic,Cancel,83.21875,37.046875,539.703125,True,True
+dark,380,650,Extra large,290,8px,intrinsic,Save,68.53125,37.046875,539.703125,True,True
+dark,380,650,Extra large,290,8px,equal,Delete task,117,37.046875,494.65625,True,True
+dark,380,650,Extra large,290,8px,equal,Cancel,117,37.046875,494.65625,True,True
+dark,380,650,Extra large,290,8px,equal,Save,117,37.046875,539.703125,True,True
+dark,320,650,Standard,237,8px,intrinsic,Delete task,99.546875,36,496.75,True,True
+dark,320,650,Standard,237,8px,intrinsic,Cancel,72.875,36,496.75,True,True
+dark,320,650,Standard,237,8px,intrinsic,Save,61.265625,36,540.75,True,True
+dark,320,650,Standard,237,8px,equal,Delete task,99.546875,36,496.75,True,True
+dark,320,650,Standard,237,8px,equal,Cancel,99.546875,36,496.75,True,True
+dark,320,650,Standard,237,8px,equal,Save,99.546875,36,540.75,True,True
+dark,320,650,Extra large,230,8px,intrinsic,Delete task,117,37.046875,494.65625,True,True
+dark,320,650,Extra large,230,8px,intrinsic,Cancel,83.21875,37.046875,494.65625,True,True
+dark,320,650,Extra large,230,8px,intrinsic,Save,68.53125,37.046875,539.703125,True,True
+dark,320,650,Extra large,230,8px,equal,Delete task,117,37.046875,449.609375,True,True
+dark,320,650,Extra large,230,8px,equal,Cancel,117,37.046875,494.65625,True,True
+dark,320,650,Extra large,230,8px,equal,Save,117,37.046875,539.703125,True,True
+light,1440,650,Standard,526,8px,intrinsic,Delete task,99.546875,36,545.140625,True,True
+light,1440,650,Standard,526,8px,intrinsic,Cancel,72.875,36,545.140625,True,True
+light,1440,650,Standard,526,8px,intrinsic,Save,61.265625,36,545.140625,True,True
+light,1440,650,Standard,526,8px,equal,Delete task,99.546875,36,545.140625,True,True
+light,1440,650,Standard,526,8px,equal,Cancel,99.546875,36,545.140625,True,True
+light,1440,650,Standard,526,8px,equal,Save,99.546875,36,545.140625,True,True
+light,1440,650,Extra large,526,8px,intrinsic,Delete task,117,37.046875,547.203125,True,True
+light,1440,650,Extra large,526,8px,intrinsic,Cancel,83.21875,37.046875,547.203125,True,True
+light,1440,650,Extra large,526,8px,intrinsic,Save,68.53125,37.046875,547.203125,True,True
+light,1440,650,Extra large,526,8px,equal,Delete task,117,37.046875,547.203125,True,True
+light,1440,650,Extra large,526,8px,equal,Cancel,117,37.046875,547.203125,True,True
+light,1440,650,Extra large,526,8px,equal,Save,117,37.046875,547.203125,True,True
+light,752,650,Standard,526,8px,intrinsic,Delete task,99.546875,36,545.140625,True,True
+light,752,650,Standard,526,8px,intrinsic,Cancel,72.875,36,545.140625,True,True
+light,752,650,Standard,526,8px,intrinsic,Save,61.265625,36,545.140625,True,True
+light,752,650,Standard,526,8px,equal,Delete task,99.546875,36,545.140625,True,True
+light,752,650,Standard,526,8px,equal,Cancel,99.546875,36,545.140625,True,True
+light,752,650,Standard,526,8px,equal,Save,99.546875,36,545.140625,True,True
+light,752,650,Extra large,526,8px,intrinsic,Delete task,117,37.046875,547.203125,True,True
+light,752,650,Extra large,526,8px,intrinsic,Cancel,83.21875,37.046875,547.203125,True,True
+light,752,650,Extra large,526,8px,intrinsic,Save,68.53125,37.046875,547.203125,True,True
+light,752,650,Extra large,526,8px,equal,Delete task,117,37.046875,547.203125,True,True
+light,752,650,Extra large,526,8px,equal,Cancel,117,37.046875,547.203125,True,True
+light,752,650,Extra large,526,8px,equal,Save,117,37.046875,547.203125,True,True
+light,380,650,Standard,297,8px,intrinsic,Delete task,99.546875,36,537.640625,True,True
+light,380,650,Standard,297,8px,intrinsic,Cancel,72.875,36,537.640625,True,True
+light,380,650,Standard,297,8px,intrinsic,Save,61.265625,36,537.640625,True,True
+light,380,650,Standard,297,8px,equal,Delete task,99.546875,36,496.75,True,True
+light,380,650,Standard,297,8px,equal,Cancel,99.546875,36,496.75,True,True
+light,380,650,Standard,297,8px,equal,Save,99.546875,36,540.75,True,True
+light,380,650,Extra large,290,8px,intrinsic,Delete task,117,37.046875,539.703125,True,True
+light,380,650,Extra large,290,8px,intrinsic,Cancel,83.21875,37.046875,539.703125,True,True
+light,380,650,Extra large,290,8px,intrinsic,Save,68.53125,37.046875,539.703125,True,True
+light,380,650,Extra large,290,8px,equal,Delete task,117,37.046875,494.65625,True,True
+light,380,650,Extra large,290,8px,equal,Cancel,117,37.046875,494.65625,True,True
+light,380,650,Extra large,290,8px,equal,Save,117,37.046875,539.703125,True,True
+light,320,650,Standard,237,8px,intrinsic,Delete task,99.546875,36,496.75,True,True
+light,320,650,Standard,237,8px,intrinsic,Cancel,72.875,36,496.75,True,True
+light,320,650,Standard,237,8px,intrinsic,Save,61.265625,36,540.75,True,True
+light,320,650,Standard,237,8px,equal,Delete task,99.546875,36,496.75,True,True
+light,320,650,Standard,237,8px,equal,Cancel,99.546875,36,496.75,True,True
+light,320,650,Standard,237,8px,equal,Save,99.546875,36,540.75,True,True
+light,320,650,Extra large,230,8px,intrinsic,Delete task,117,37.046875,494.65625,True,True
+light,320,650,Extra large,230,8px,intrinsic,Cancel,83.21875,37.046875,494.65625,True,True
+light,320,650,Extra large,230,8px,intrinsic,Save,68.53125,37.046875,539.703125,True,True
+light,320,650,Extra large,230,8px,equal,Delete task,117,37.046875,449.609375,True,True
+light,320,650,Extra large,230,8px,equal,Cancel,117,37.046875,494.65625,True,True
+light,320,650,Extra large,230,8px,equal,Save,117,37.046875,539.703125,True,True

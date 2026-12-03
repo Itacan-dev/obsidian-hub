@@ -1,0 +1,35 @@
+{
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "sourceCommit": "5e34df60b0356fd066e7d0d449264a041632ba23",
+  "tree": "c6b5d26a3d8ca1076b591889ce297127f870a0fd",
+  "launcher": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\Open Itacan.cmd",
+  "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launch-V8ayYe\\profile",
+  "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launch-V8ayYe\\Library",
+  "url": "itacan://app/index.html",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Itacan/0.4.0-internal.1 Chrome/156.0.8078.100 Electron/45.4.1 Safari/537.36",
+  "servedSha256": {
+    "app.js": "901fe0dbb6558b632d0aad1db271d679a2f968f2d8ce9dbff7d340fa4304d9bc",
+    "app.css": "8a106adfcadf09129560ae1f51f5f9b7ceec9dc0421529cbcdb228c8a84130e8",
+    "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+  },
+  "appearance": {
+    "prefs": {
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "font": "system-ui, \"Segoe UI\", sans-serif",
+    "minHeight": "36px",
+    "padding": "6px 12px",
+    "gap": "8px",
+    "border": "1px solid rgb(53, 53, 53)",
+    "radius": "6px",
+    "iconIntent": "add",
+    "icon": "16px",
+    "stroke": "2px"
+  }
+}

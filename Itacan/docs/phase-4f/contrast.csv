@@ -1,0 +1,241 @@
+scheme,view,AX name,condition,pair,foreground,effective background,ratio,threshold,result
+dark,Home,Add task,rest,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Home,Add task,hover,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Add task,pressed,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Add task,keyboardFocus,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Home,Add task,keyboardFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 48, 48)",6.024,3,pass
+dark,Home,Add task,hoverFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Add task,hoverFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,Add task,pressedFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Add task,pressedFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,App shortcuts,rest,text,"rgb(224, 224, 224)","rgb(28, 28, 28)",12.91,4.5,pass
+dark,Home,App shortcuts,hover,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,App shortcuts,pressed,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,App shortcuts,keyboardFocus,text,"rgb(224, 224, 224)","rgb(28, 28, 28)",12.91,4.5,pass
+dark,Home,App shortcuts,keyboardFocus,inset focus,"rgb(187, 160, 255)","rgb(28, 28, 28)",7.779,3,pass
+dark,Home,App shortcuts,hoverFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,App shortcuts,hoverFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,App shortcuts,pressedFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,App shortcuts,pressedFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,Reports,rest,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,hover,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,pressed,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,keyboardFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,keyboardFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,Reports,hoverFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,hoverFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Home,Reports,pressedFocus,text,"rgb(195, 167, 255)","rgb(48, 44, 56)",6.67,4.5,pass
+dark,Home,Reports,pressedFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Task editor,Save,rest,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Save,hover,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Task editor,Save,pressed,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Task editor,Save,keyboardFocus,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Save,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,3,pass
+dark,Task editor,Save,hoverFocus,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Task editor,Save,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,3,pass
+dark,Task editor,Save,pressedFocus,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Task editor,Save,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,3,pass
+dark,Destructive confirmation,Delete,rest,text,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,4.5,pass
+dark,Destructive confirmation,Delete,hover,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Destructive confirmation,Delete,pressed,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Destructive confirmation,Delete,keyboardFocus,text,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,4.5,pass
+dark,Destructive confirmation,Delete,keyboardFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,3,pass
+dark,Destructive confirmation,Delete,hoverFocus,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Destructive confirmation,Delete,hoverFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,3,pass
+dark,Destructive confirmation,Delete,pressedFocus,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Destructive confirmation,Delete,pressedFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,3,pass
+dark,Break Oath confirmation,Keep Oath,rest,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Break Oath confirmation,Keep Oath,hover,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Break Oath confirmation,Keep Oath,pressed,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Break Oath confirmation,Keep Oath,keyboardFocus,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Break Oath confirmation,Keep Oath,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,3,pass
+dark,Break Oath confirmation,Keep Oath,hoverFocus,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Break Oath confirmation,Keep Oath,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,3,pass
+dark,Break Oath confirmation,Keep Oath,pressedFocus,text,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,4.5,pass
+dark,Break Oath confirmation,Keep Oath,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(134, 87, 235)",4.589,3,pass
+dark,Break Oath confirmation,Break Oath,rest,text,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,4.5,pass
+dark,Break Oath confirmation,Break Oath,hover,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Break Oath confirmation,Break Oath,pressed,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Break Oath confirmation,Break Oath,keyboardFocus,text,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,4.5,pass
+dark,Break Oath confirmation,Break Oath,keyboardFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 173, 181)",9.741,3,pass
+dark,Break Oath confirmation,Break Oath,hoverFocus,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Break Oath confirmation,Break Oath,hoverFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,3,pass
+dark,Break Oath confirmation,Break Oath,pressedFocus,text,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,4.5,pass
+dark,Break Oath confirmation,Break Oath,pressedFocus,inset focus,"rgb(50, 16, 22)","rgb(255, 195, 200)",11.375,3,pass
+dark,Saved Compact Extra large Blue,Add task,rest,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,hover,text,"rgb(155, 199, 250)","rgb(48, 44, 56)",7.74,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,pressed,text,"rgb(155, 199, 250)","rgb(48, 44, 56)",7.74,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,keyboardFocus,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,keyboardFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 48, 48)",6.024,3,pass
+dark,Saved Compact Extra large Blue,Add task,hoverFocus,text,"rgb(155, 199, 250)","rgb(48, 44, 56)",7.74,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,hoverFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Saved Compact Extra large Blue,Add task,pressedFocus,text,"rgb(155, 199, 250)","rgb(48, 44, 56)",7.74,4.5,pass
+dark,Saved Compact Extra large Blue,Add task,pressedFocus,inset focus,"rgb(187, 160, 255)","rgb(48, 44, 56)",6.212,3,pass
+dark,Task editor,Close dialog,Comfortable / Standard / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Standard / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Standard / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Standard / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Comfortable / Standard / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Standard / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Standard / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Standard / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+dark,Task editor,Close dialog,Comfortable / Large / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Comfortable / Large / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Large / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+dark,Task editor,Close dialog,Comfortable / Extra large / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Extra large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Extra large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Extra large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Comfortable / Extra large / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Comfortable / Extra large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Comfortable / Extra large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Comfortable / Extra large / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+dark,Task editor,Close dialog,Compact / Standard / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Standard / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Standard / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Standard / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Compact / Standard / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Standard / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Standard / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Standard / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+dark,Task editor,Close dialog,Compact / Large / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Compact / Large / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Large / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+dark,Task editor,Close dialog,Compact / Extra large / Theme default,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Extra large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Extra large / Theme default,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Extra large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+dark,Task editor,Close dialog,Compact / Extra large / Blue,glyph,"rgb(224, 224, 224)","rgb(40, 40, 40)",11.168,3,pass
+dark,Task editor,Delete task,Compact / Extra large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Cancel,Compact / Extra large / Blue,text,"rgb(224, 224, 224)","rgb(48, 48, 48)",9.998,4.5,pass
+dark,Task editor,Save,Compact / Extra large / Blue,text,"rgb(16, 33, 53)","rgb(135, 183, 231)",7.713,4.5,pass
+light,Home,Add task,rest,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Home,Add task,hover,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Add task,pressed,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Add task,keyboardFocus,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Home,Add task,keyboardFocus,inset focus,"rgb(104, 67, 188)","rgb(255, 255, 255)",6.736,3,pass
+light,Home,Add task,hoverFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Add task,hoverFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,Add task,pressedFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Add task,pressedFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,App shortcuts,rest,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Home,App shortcuts,hover,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,App shortcuts,pressed,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,App shortcuts,keyboardFocus,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Home,App shortcuts,keyboardFocus,inset focus,"rgb(104, 67, 188)","rgb(255, 255, 255)",6.736,3,pass
+light,Home,App shortcuts,hoverFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,App shortcuts,hoverFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,App shortcuts,pressedFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,App shortcuts,pressedFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,Reports,rest,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,hover,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,pressed,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,keyboardFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,keyboardFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,Reports,hoverFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,hoverFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Home,Reports,pressedFocus,text,"rgb(101, 64, 189)","rgb(239, 235, 250)",5.935,4.5,pass
+light,Home,Reports,pressedFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Task editor,Save,rest,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Save,hover,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Task editor,Save,pressed,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Task editor,Save,keyboardFocus,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Save,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,3,pass
+light,Task editor,Save,hoverFocus,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Task editor,Save,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,3,pass
+light,Task editor,Save,pressedFocus,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Task editor,Save,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,3,pass
+light,Destructive confirmation,Delete,rest,text,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,4.5,pass
+light,Destructive confirmation,Delete,hover,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Destructive confirmation,Delete,pressed,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Destructive confirmation,Delete,keyboardFocus,text,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,4.5,pass
+light,Destructive confirmation,Delete,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,3,pass
+light,Destructive confirmation,Delete,hoverFocus,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Destructive confirmation,Delete,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,3,pass
+light,Destructive confirmation,Delete,pressedFocus,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Destructive confirmation,Delete,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,3,pass
+light,Break Oath confirmation,Keep Oath,rest,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Break Oath confirmation,Keep Oath,hover,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Break Oath confirmation,Keep Oath,pressed,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Break Oath confirmation,Keep Oath,keyboardFocus,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Break Oath confirmation,Keep Oath,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,3,pass
+light,Break Oath confirmation,Keep Oath,hoverFocus,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Break Oath confirmation,Keep Oath,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,3,pass
+light,Break Oath confirmation,Keep Oath,pressedFocus,text,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,4.5,pass
+light,Break Oath confirmation,Keep Oath,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(117, 70, 215)",5.811,3,pass
+light,Break Oath confirmation,Break Oath,rest,text,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,4.5,pass
+light,Break Oath confirmation,Break Oath,hover,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Break Oath confirmation,Break Oath,pressed,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Break Oath confirmation,Break Oath,keyboardFocus,text,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,4.5,pass
+light,Break Oath confirmation,Break Oath,keyboardFocus,inset focus,"rgb(255, 255, 255)","rgb(155, 49, 64)",7.224,3,pass
+light,Break Oath confirmation,Break Oath,hoverFocus,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Break Oath confirmation,Break Oath,hoverFocus,inset focus,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,3,pass
+light,Break Oath confirmation,Break Oath,pressedFocus,text,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,4.5,pass
+light,Break Oath confirmation,Break Oath,pressedFocus,inset focus,"rgb(255, 255, 255)","rgb(126, 37, 52)",9.54,3,pass
+light,Saved Compact Extra large Blue,Add task,rest,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Saved Compact Extra large Blue,Add task,hover,text,"rgb(35, 88, 140)","rgb(239, 235, 250)",6.301,4.5,pass
+light,Saved Compact Extra large Blue,Add task,pressed,text,"rgb(35, 88, 140)","rgb(239, 235, 250)",6.301,4.5,pass
+light,Saved Compact Extra large Blue,Add task,keyboardFocus,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Saved Compact Extra large Blue,Add task,keyboardFocus,inset focus,"rgb(104, 67, 188)","rgb(255, 255, 255)",6.736,3,pass
+light,Saved Compact Extra large Blue,Add task,hoverFocus,text,"rgb(35, 88, 140)","rgb(239, 235, 250)",6.301,4.5,pass
+light,Saved Compact Extra large Blue,Add task,hoverFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Saved Compact Extra large Blue,Add task,pressedFocus,text,"rgb(35, 88, 140)","rgb(239, 235, 250)",6.301,4.5,pass
+light,Saved Compact Extra large Blue,Add task,pressedFocus,inset focus,"rgb(104, 67, 188)","rgb(239, 235, 250)",5.752,3,pass
+light,Task editor,Close dialog,Comfortable / Standard / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Standard / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Standard / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Standard / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Comfortable / Standard / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Standard / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Standard / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Standard / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass
+light,Task editor,Close dialog,Comfortable / Large / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Comfortable / Large / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Large / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass
+light,Task editor,Close dialog,Comfortable / Extra large / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Extra large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Extra large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Extra large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Comfortable / Extra large / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Comfortable / Extra large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Comfortable / Extra large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Comfortable / Extra large / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass
+light,Task editor,Close dialog,Compact / Standard / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Standard / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Standard / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Standard / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Compact / Standard / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Standard / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Standard / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Standard / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass
+light,Task editor,Close dialog,Compact / Large / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Compact / Large / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Large / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass
+light,Task editor,Close dialog,Compact / Extra large / Theme default,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Extra large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Extra large / Theme default,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Extra large / Theme default,text,"rgb(255, 255, 255)","rgb(130, 84, 232)",4.792,4.5,pass
+light,Task editor,Close dialog,Compact / Extra large / Blue,glyph,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,3,pass
+light,Task editor,Delete task,Compact / Extra large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Cancel,Compact / Extra large / Blue,text,"rgb(34, 34, 34)","rgb(255, 255, 255)",15.91,4.5,pass
+light,Task editor,Save,Compact / Extra large / Blue,text,"rgb(255, 255, 255)","rgb(52, 103, 152)",5.933,4.5,pass

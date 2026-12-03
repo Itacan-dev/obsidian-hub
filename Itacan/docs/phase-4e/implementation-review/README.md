@@ -1,10 +1,10 @@
 # Phase 4E · Implemented iconography
 
-**2–3 December 2026 · Implementation complete, final visual review pending.** Standalone uses one local catalogue, 21 semantic intents, four independent viewport sizes and one proportional stroke. The change covers the existing icon-bearing commands, task properties, object pickers, tree, document rail and Quick Add. Product’s implementation decisions supersede the candidates in the [investigation](../README.md).
+**2–3 December 2026 · Final visual approval recorded, Phase 4E closed.** Standalone uses one local catalogue, 21 semantic intents, four independent viewport sizes and one proportional stroke. The change covers the existing icon-bearing commands, task properties, object pickers, tree, document rail and Quick Add. Product’s implementation decisions supersede the candidates in the [investigation](../README.md).
 
 ![Before and after at native scale in Classic Dark and Classic Light](drawing-comparison.png)
 
-Before is the pre-migration standalone renderer. Dark and Light are the implemented Classic themes. The cells show the actual SVG viewport, or the old button when the glyph was a font character. The enabled Create note example comes from Quick Add. Native-scale inspection shows distinct openings in the note-plus, folder-plus, page-and-pen and repeat drawings. The small cross and chevrons retain clear directional or diagonal strokes. All local drawings use the approved weight. Final aesthetic judgment belongs to product review.
+Before is the pre-migration standalone renderer. Dark and Light are the implemented Classic themes. The cells show the actual SVG viewport, or the old button when the glyph was a font character. The enabled Create note example comes from Quick Add. Native-scale inspection shows distinct openings in the note-plus, folder-plus, page-and-pen and repeat drawings. The small cross and chevrons retain clear directional or diagonal strokes. All local drawings use the approved weight. Product approved the implemented treatment after reviewing all thirteen screenshots listed below. This closes ICON-01 through ICON-06 and all nine associated product decisions. The mapping, target corrections, seven reversible trials and scoped exceptions in this record form the approved baseline.
 
 ## Drawing and mapping owners
 

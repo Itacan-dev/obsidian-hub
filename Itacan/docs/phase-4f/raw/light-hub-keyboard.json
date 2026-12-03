@@ -1,0 +1,9 @@
+{
+  "reached": {
+    "label": "Save",
+    "focus": true,
+    "outline": "rgb(92, 92, 92) solid 2px",
+    "offset": "2px"
+  },
+  "cancelBySpace": true
+}
