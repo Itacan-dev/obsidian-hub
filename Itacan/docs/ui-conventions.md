@@ -179,7 +179,7 @@ On 3 December 2026, Product gave final visual approval to INPUT-01 through INPUT
 
 ## Approved menus and supplementary information
 
-Product approved the following Phase 4I conventions and decisions A–G for implementation. Final visual review is pending. The [implementation review](phase-4i/implementation-review/README.md) records the release evidence and the [manual guide](ui.md#adjust-menus-and-supplementary-information) identifies the adjustment points.
+On 3 December 2026, Product gave final visual approval after reviewing the implementation report, verification evidence and all fourteen requested screenshots. MENU-01 through MENU-07, TIP-01 through TIP-02 and decisions A–G are closed. The [implementation review](phase-4i/implementation-review/README.md) records the release evidence and the [manual guide](ui.md#adjust-menus-and-supplementary-information) identifies the adjustment points.
 
 | ID | Approved rule and scope | Owner and acceptance |
 | --- | --- | --- |

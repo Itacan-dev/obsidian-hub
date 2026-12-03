@@ -1,6 +1,6 @@
 # Phase 4I · Menus and tooltips implementation review
 
-**Ready for Product visual review.** MENU-01–07, TIP-01–02 and decisions A–G are implemented on `investigation/phase-4i-menus`. The ordinary Home menu retains its 36.30 px single-line entry. Files and Inbox identify the committed sort, and the corrected edge fixture displays its entire menu with 4 px clearance. Product’s approval of the implementation specification is recorded in the [convention registry](../../ui-conventions.md#approved-menus-and-supplementary-information). Final visual approval is pending.
+**Phase 4I is closed.** On 3 December 2026, Product gave final visual approval after reviewing the implementation report, verification evidence and all fourteen requested screenshots. MENU-01 through MENU-07, TIP-01 through TIP-02 and decisions A–G are closed. MENU-01–07, TIP-01–02 and decisions A–G are implemented on `investigation/phase-4i-menus`. The ordinary Home menu retains its 36.30 px single-line entry. Files and Inbox identify the committed sort, and the corrected edge fixture displays its entire menu with 4 px clearance. Product’s approval of the implementation specification is recorded in the [convention registry](../../ui-conventions.md#approved-menus-and-supplementary-information).
 
 [Matched Classic state sheet](classic-states.png) · [Investigation and retained baseline](../README.md) · [Manual adjustment guide](../../ui.md#adjust-menus-and-supplementary-information) · [Architecture](../../design-system.md#phase-4i-menu-ownership)
 
