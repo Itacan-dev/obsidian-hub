@@ -177,3 +177,17 @@ Product reviewed the implementation evidence and all sixteen requested screensho
 The Windows input review replays the same disposable library against the pre-change release and the candidate. It checks loaded-asset correspondence with the normal launcher, actual native and accessible states, focus on each search constituent, checkbox contrast and restoration after local stylesheet edits. The complete desktop command and independent affected workflows have separate transcripts.
 
 [Review package, commands and limitations](phase-4g/implementation-review/README.md)
+
+### Shared-main integration, 3 December 2026
+
+The ordinary Windows checkout fast-forwarded from `083a9f3b99cfa74d834dec3ad4e55f928cb1c9d5` through the approved candidate and product closure. The production entries match implementation `f25fee488542f499d4d5fd5f5315dee112f0d3bb`, including renderer tree `a6383a3e615cb2708dece2e2ff2172cffebd6e85`. The original investigation, trial data and review captures remain the evidence for product approval. [Production source objects](phase-4g/implementation-review/provenance.json)
+
+| Verification on integrated main | Result |
+| --- | --- |
+| Build and normal Windows launcher | The independent main build and launcher rebuild matched byte for byte across 326 files. Against the approved implementation build, 324 files matched byte for byte, including all 292 public assets. Only the sample’s `Hello.md` and `itacan-library.json` differed in CRLF/LF encoding. The integrated byte-manifest SHA-256 was `0cf163ba5b023a4edda799b119b811bd52255e682b3c69696237a9a80d92ed35`. |
+| Startup and sample library | All four bundled JSON files parsed and passed conflict-marker checks. Three separate Electron 45.4.1 processes verified fresh onboarding, choosing a copied library and reopening after restart. Each served the approved JavaScript, CSS and HTML. After closing an older worktree window, the ordinary checkout’s unmodified, no-argument `Open Itacan.cmd` opened Field Library Home using its own Electron executable and default profile. |
+| Domain and foundation | 34/34 passed. The first run exposed an outdated exact dependency list in the foundation test. It now includes the approved Fields specimen’s production Task stylesheet and still checks the exact graph and the application-service boundary. |
+| Inputs and persistence | Both Classic schemes passed the release replay and persistence workflows. All 778 field contrast relationships and 84 native-pixel samples met their applicable thresholds. The first historical Plan replay timed out. The successful replay waited for the working Plan field before advancing the synthetic clock. |
+| Earlier conventions | The 120-combination lab matrix, production appearance, typography, spacing, boundaries, icons and deterministic Preset-save checks passed. All 24 Phase 4F footer samples in each Classic scheme, bottom-bar wrapping and focus defaults matched the approved observations. |
+
+The historical issues and accessibility qualifications above remain open under their original scope.
