@@ -1,0 +1,68 @@
+{
+  "reference": "c44b695994a06124ecb9b100002ccc75d66de633",
+  "candidateCode": "4ae39a9b609bf9b5ffdf9a9cd0cead78e4f78f5e",
+  "images": {
+    "dark/confirmation.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/home.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/laboratory.png": {"size":[539,277],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/project.png": {"size":[1440,900],"changedPixels":117,"maxRgbChannelDelta":1,"differenceBounds":[510,58,1386,254]},
+    "dark/quick-add.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-danger-focus.png": {"size":[74,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-danger-held-focus.png": {"size":[74,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-entry.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-ordinary-hover-focus.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-ordinary-pointer-held.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-ordinary-space-focus.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-ordinary.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-primary-focus.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-primary-space-focus.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/state-quiet.png": {"size":[28,29],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/task-narrow.png": {"size":[340,620],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "dark/task-property.png": {"size":[1440,900],"changedPixels":2964,"maxRgbChannelDelta":1,"differenceBounds":[32,255,1392,291]},
+    "dark/task.png": {"size":[1440,900],"changedPixels":2961,"maxRgbChannelDelta":1,"differenceBounds":[32,255,1392,291]},
+    "light/confirmation.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/creation.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/home.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/laboratory.png": {"size":[539,277],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/settings.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-danger-focus.png": {"size":[74,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-danger-held-focus.png": {"size":[74,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-entry.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-ordinary-hover-focus.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-ordinary-pointer-held.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-ordinary-space-focus.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-ordinary.png": {"size":[102,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-primary-focus.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-primary-space-focus.png": {"size":[100,37],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/state-quiet.png": {"size":[28,29],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null},
+    "light/task-extra-large.png": {"size":[1440,900],"changedPixels":2965,"maxRgbChannelDelta":1,"differenceBounds":[32,255,1392,291]},
+    "light/task.png": {"size":[1440,900],"changedPixels":0,"maxRgbChannelDelta":0,"differenceBounds":null}
+  },
+  "measurements": {
+    "dark": {
+      "footers": {"records":125,"observed":125,"differentValues":0},
+      "states": {"records":19,"observed":19,"differentValues":0},
+      "trials": {"records":24,"observed":24,"differentValues":0},
+      "accessibility": {"records":5,"observed":5,"differentValues":0},
+      "captures": {"records":3,"observed":3,"differentValues":0}
+    },
+    "light": {
+      "footers": {"records":125,"observed":125,"differentValues":0},
+      "states": {"records":19,"observed":19,"differentValues":0},
+      "trials": {"records":24,"observed":24,"differentValues":0},
+      "accessibility": {"records":5,"observed":5,"differentValues":0},
+      "captures": {"records":3,"observed":3,"differentValues":0}
+    }
+  },
+  "productionAppearance": {"records":10,"observed":10,"differentValues":0},
+  "laboratoryContrast": {"records":20,"observed":20,"differentValues":0},
+  "backToBackProductionControl": {
+    "reference": "fresh disposable c44b695 build",
+    "productionImagesCompared": 33,
+    "pixelIdentical": 33,
+    "completedReversibleTrialsPerBuild": 48,
+    "measurementDifferences": [
+      {"theme":"dark","state":"ordinary-space-focus","field":"state.hover","reference":true,"candidate":false}
+    ]
+  }
+}
