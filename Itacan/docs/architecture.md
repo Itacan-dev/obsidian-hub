@@ -1,5 +1,13 @@
 # Product and source map
 
+For shared renderer ownership, consult the [design-system architecture](design-system.md), [convention registry](ui-conventions.md), and [manual adjustment guide](ui.md).
+
+Phase 4B routes UI text through the active theme’s nine typography roles. The document renderer owns the separate prose, heading and source mappings. [Typography ownership and review](phase-4b/implementation/README.md)
+
+Phase 4D assigns frames, corners, separators and elevation to their semantic owners. The full-dashboard frame protects the 15 px outer header inset. The rail owns its corner value independently. [Boundary geometry](ui.md#adjust-boundary-geometry)
+
+Phase 4C gives the three full dashboards a common canvas, heading and search allocations, responsive grid tracks and one panel-gap owner. Home and the workspaces place their panels inside that grid. The document desk owns its rail and splits. [Dimensional owners](ui.md#adjust-spacing-and-sizing)
+
 Itacan opens on Home. Workspaces own folders and notes. The document desk shows tabs and resizable nested splits. Quick Add and Inbox open over the current view. Home presents the daily Plan and opens its editor.
 
 | Location | Responsibility |
@@ -9,7 +17,8 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 | `renderer/document/` | Markdown source, Live Preview and Read share one text buffer and undo history per open path. Selections and scroll offsets belong to the pane. Local PDF and image tabs use the same desk and store page, zoom or pan in the layout. |
 | `renderer/home/` | Dashboard greeting, offline task agenda, project status selectors, resource cards and panels from Tasks, Plan and Progress. |
 | `renderer/tasks/`, `renderer/capture/`, `renderer/plan/` | Task editor and lists, Quick Add and Inbox destinations, and the ordered daily Plan and history. Each directory owns its window composition and layout. |
-| `renderer/progress/panel.js` | Scoped Home/workspace calendar, multi-workspace daily intensity and paged history. Opens reports, live sources and Statistics. |
+| `renderer/progress/panel.js` | Scopes the calendar and paged history to Home or the workspace. Opens reports, live sources and Statistics. |
+| `renderer/progress/heatmap.js`, `heatmap.css` | The production and lab calendar share daily intensity calculation, cell layout, year rendering and keyboard movement. Theme CSS owns all heat colours and opacity weights. |
 | `renderer/progress/report.js`, `statistics.js` | Report editor, daily viewer, evidence, workspace selection and Statistics. Reports use Plan’s existing presentation. Statistics reads current note metadata on opening and applies filters to that snapshot. |
 | `renderer/workspace/desk.js`, `splits.js`, `divider.js`, `presets.js` | Tab placement and transfer, a tree of horizontal/vertical split proportions, keyboard and pointer resizing, and preset commands. The desk snapshots view positions from the document component. |
 | `renderer/ui/` | Buttons, icons, fields, filters, hierarchical destination picker, native dialogs, feedback and shared CSS. |
@@ -29,6 +38,14 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 ## Dependencies
 
 Electron supplies the shell, native dialogs, local protocol and sandboxed preload. CodeMirror 6 and its Markdown language package provide the editor. Markdown-it, markdown-it-texmath and KaTeX render previews. The build bundles PDF.js, its worker and fonts for offline papers. Fontsource supplies local interface fonts. esbuild bundles the renderer, Playwright drives the desktop tests and Node's test runner exercises the filesystem and domain operations. Dashboard and dialog sizing use CSS Grid, Flexbox and container queries. The offline agenda reads task dates from the current library.
+
+## Appearance and the developer laboratory
+
+Both renderers import `renderer/ui/shared.css`. Its first two imports load [foundations](../renderer/ui/foundations.css) and [theme roles](../renderer/ui/themes.css) before component paint. The normal renderer adds feature styles. The laboratory adds only its specimen layout. [appearance.js](../renderer/ui/appearance.js) applies concrete identity, intrinsic color scheme and preference attributes in both renderers. The [catalog](../contracts/preferences.cjs) supplies scheme metadata and production availability. [LibraryWork](../main/work.cjs) migrates a stored legacy appearance during a normal serialized transaction. Electron supplies OS lightness solely when migration needs it. [Settings](../renderer/settings/settings.js) owns library cover resolution, placement, persistence orchestration and device operations.
+
+The [laboratory entry](../test/design-lab/lab.js) runs under a [separate Electron host](../test/design-lab/host.cjs) without a preload. The [launcher](../test/design-lab/launch.mjs) builds and opens it in a disposable directory. The production app retains its ordinary entry, navigation, preload and IPC sender checks. See the [Phase 3 evidence](phase-3/README.md) for bundle boundaries and verification.
+
+Within a theme, CSS owns aesthetic values. A theme selector can override foundation defaults such as font families, radii and border width. Phase 4A varies colours and shadows. Density, text size, reading width and motion remain separate usability attributes. Components own structure, interaction and geometry. See the [colour ownership and migration record](phase-4a/2026-11-29/README.md).
 
 ## Storage decisions
 

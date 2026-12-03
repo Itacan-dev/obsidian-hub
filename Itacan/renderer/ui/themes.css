@@ -1,0 +1,251 @@
+/* Foundations load first. Each named theme may override their aesthetic defaults.
+   The initial document uses Classic Light until its library preferences are applied. */
+:root {
+  color-scheme: light;
+  --body: var(--platform-sans);
+  --display: var(--body);
+  --prose-family: var(--body);
+  --title-weight: var(--bold);
+  --card-weight: var(--bold);
+  --prose-bold: var(--bold);
+  --type-tracking: normal;
+  --type-page: var(--title-weight) var(--size-26)/1.2 var(--display);
+  --type-window: var(--title-weight) var(--size-22)/1.25 var(--display);
+  --type-panel: var(--title-weight) var(--size-16)/1.25 var(--display);
+  --type-card: var(--card-weight) var(--size-16)/1.25 var(--body);
+  --type-section: var(--semibold) var(--size-14)/1.35 var(--body);
+  --type-body: var(--regular) var(--size-14)/1.45 var(--body);
+  --type-control: var(--semibold) var(--size-13)/1.4 var(--body);
+  --type-support: var(--regular) var(--size-13)/1.45 var(--body);
+  --type-meta: var(--regular) var(--size-12)/1.4 var(--body);
+  /* Shared prototype opacity stops. Level 4 uses the activity colour directly. */
+  --heat-opacity-1: 10%;
+  --heat-opacity-2: 30%;
+  --heat-opacity-3: 60%;
+  --heat-1: color-mix(in srgb, var(--heat-activity) var(--heat-opacity-1), var(--panel));
+  --heat-2: color-mix(in srgb, var(--heat-activity) var(--heat-opacity-2), var(--panel));
+  --heat-3: color-mix(in srgb, var(--heat-activity) var(--heat-opacity-3), var(--panel));
+  --heat-4: var(--heat-activity);
+  --cover-shade-start: #131313bb;
+  --cover-shade-end: #13131308;
+  --pdf-paper: white;
+  --pdf-selection: rgb(75 125 205 / 40%);
+  --dialog-backdrop: #15151566;
+  --dialog-shadow: #15151535;
+  --notice-shadow: #15151522;
+  --menu-shadow: #0002;
+}
+:root[data-scheme="dark"] { color-scheme: dark; }
+
+/* Classic Light */
+:root {
+  --paper: #ffffff;
+  --panel: #f6f6f6;
+  --card: #ffffff;
+  --field: #ffffff;
+  --button: #ffffff;
+  --floating: #ffffff;
+  --menu: #ffffff;
+  --ink: #222222;
+  --muted: #666666;
+  --line: #e2e2e2;
+  --control-line: #888888;
+  --tint: #efebfa;
+  --focus-ring: #6843bc;
+  --error: #9e2f3b;
+  --warning: #805006;
+  --success: #276441;
+  --priority-should: #775207;
+  --priority-must: #9f303b;
+  --danger: #9b3140;
+  --danger-hover: #7e2534;
+  --on-danger: #ffffff;
+  --series-primary: #172e43;
+  --series-secondary: #99734f;
+  --heat-0: #e8e8e8;
+  --heat-activity: #00732a;
+  --accent-text: #6540bd;
+  --accent-fill: #8254e8;
+  --accent-hover: #7546d7;
+  --on-accent: #ffffff;
+  --accent-indicator: #7850cb;
+}
+
+/* Classic Dark */
+:root[data-theme="Classic Dark"] {
+  --paper: #1c1c1c;
+  --panel: #282828;
+  --card: #1c1c1c;
+  --field: #1c1c1c;
+  --button: #303030;
+  --floating: #282828;
+  --menu: #282828;
+  --ink: #e0e0e0;
+  --muted: #a0a0a0;
+  --line: #353535;
+  --control-line: #797979;
+  --tint: #302c38;
+  --focus-ring: #bba0ff;
+  --error: #ffadb5;
+  --warning: #f3c17c;
+  --success: #91d7aa;
+  --priority-should: #eec080;
+  --priority-must: #ffadb5;
+  --danger: #ffadb5;
+  --danger-hover: #ffc3c8;
+  --on-danger: #321016;
+  --series-primary: #4e8493;
+  --series-secondary: #ffe1aa;
+  --heat-0: #343434;
+  --heat-activity: #0dc94f;
+  --accent-text: #c3a7ff;
+  --accent-fill: #8254e8;
+  --accent-hover: #8657eb;
+  --on-accent: #ffffff;
+  --accent-indicator: #ad88ff;
+}
+
+/* Both candidates use the faces bundled with the application. */
+:root:is([data-theme="Forest Light"], [data-theme="Forest Dark"]) {
+  --body: var(--instrument);
+  --display: var(--baskervville);
+  --title-weight: var(--regular);
+  --card-weight: var(--semibold);
+  --prose-bold: var(--semibold);
+}
+
+/* Forest Light */
+:root[data-theme="Forest Light"] {
+  --paper: #f7f6f0;
+  --panel: #fffefa;
+  --card: #fffefa;
+  --field: #fffefa;
+  --button: #fffefa;
+  --floating: #fffefa;
+  --menu: #fffefa;
+  --ink: #242d29;
+  --muted: #626c65;
+  --line: #d6dbd1;
+  --control-line: #7a817b;
+  --tint: #e8eee6;
+  --focus-ring: #547563;
+  --error: #9e2f3b;
+  --warning: #763e25;
+  --success: #286144;
+  --priority-should: #775207;
+  --priority-must: #9f303b;
+  --danger: #9b3140;
+  --danger-hover: #7e2534;
+  --on-danger: #ffffff;
+  --series-primary: #172e43;
+  --series-secondary: #99734f;
+  --heat-0: #e2e7de;
+  --heat-activity: #315c4b;
+  --accent-text: #315c4b;
+  --accent-fill: #315c4b;
+  --accent-hover: #214635;
+  --on-accent: #ffffff;
+  --accent-indicator: #315c4b;
+  --cover-shade-start: #0d221cbb;
+  --cover-shade-end: #13291a08;
+  --dialog-backdrop: #14251f66;
+  --dialog-shadow: #14251f35;
+  --notice-shadow: #14251f22;
+}
+
+/* Forest Dark */
+:root[data-theme="Forest Dark"] {
+  --paper: #19221f;
+  --panel: #232e2a;
+  --card: #232e2a;
+  --field: #232e2a;
+  --button: #232e2a;
+  --floating: #232e2a;
+  --menu: #232e2a;
+  --ink: #f1f1e8;
+  --muted: #bcc7bd;
+  --line: #4d5b53;
+  --control-line: #88998e;
+  --tint: #36443c;
+  --focus-ring: #aedcc2;
+  --error: #ffadb5;
+  --warning: #ffbf96;
+  --success: #91d7aa;
+  --priority-should: #eec080;
+  --priority-must: #ffadb5;
+  --danger: #ffadb5;
+  --danger-hover: #ffc3c8;
+  --on-danger: #321016;
+  --series-primary: #4e8493;
+  --series-secondary: #ffe1aa;
+  --heat-0: #313d36;
+  --heat-activity: #c2e2ca;
+  --accent-text: #b7c6c0;
+  --accent-fill: #b7c6c0;
+  --accent-hover: #ced6d3;
+  --on-accent: #17201c;
+  --accent-indicator: #b7c6c0;
+  --cover-shade-start: #0d221cbb;
+  --cover-shade-end: #13291a08;
+  --dialog-backdrop: #14251f66;
+  --dialog-shadow: #14251f35;
+  --notice-shadow: #14251f22;
+}
+
+/* Overrides only replace interactive colors. Theme default inherits the theme above. */
+:root[data-scheme="light"][data-accent="Forest"] {
+  --accent-text: #315c4b;
+  --accent-fill: #315c4b;
+  --accent-hover: #214635;
+  --on-accent: #ffffff;
+  --accent-indicator: #315c4b;
+}
+:root[data-scheme="dark"][data-accent="Forest"] {
+  --accent-text: #a1ceb7;
+  --accent-fill: #90baa4;
+  --accent-hover: #a8cfba;
+  --on-accent: #17201c;
+  --accent-indicator: #a1ceb7;
+}
+:root[data-scheme="light"][data-accent="Blue"] {
+  --accent-text: #23588c;
+  --accent-fill: #346798;
+  --accent-hover: #254f7b;
+  --on-accent: #ffffff;
+  --accent-indicator: #346798;
+}
+:root[data-scheme="dark"][data-accent="Blue"] {
+  --accent-text: #9bc7fa;
+  --accent-fill: #87b7e7;
+  --accent-hover: #a6cff6;
+  --on-accent: #102135;
+  --accent-indicator: #87b7e7;
+}
+:root[data-scheme="light"][data-accent="Plum"] {
+  --accent-text: #79436e;
+  --accent-fill: #844f7a;
+  --accent-hover: #693b60;
+  --on-accent: #ffffff;
+  --accent-indicator: #844f7a;
+}
+:root[data-scheme="dark"][data-accent="Plum"] {
+  --accent-text: #e4aed5;
+  --accent-fill: #d19fc3;
+  --accent-hover: #e2b2d6;
+  --on-accent: #311a2b;
+  --accent-indicator: #d19fc3;
+}
+:root[data-scheme="light"][data-accent="Amber"] {
+  --accent-text: #77521f;
+  --accent-fill: #805a22;
+  --accent-hover: #654515;
+  --on-accent: #ffffff;
+  --accent-indicator: #805a22;
+}
+:root[data-scheme="dark"][data-accent="Amber"] {
+  --accent-text: #efca89;
+  --accent-fill: #d5b374;
+  --accent-hover: #eaca90;
+  --on-accent: #2b2112;
+  --accent-indicator: #d5b374;
+}

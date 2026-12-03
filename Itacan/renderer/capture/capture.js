@@ -4,7 +4,7 @@ import { fileCapturedText, fileAttachments } from './actions.js';
 export { inbox } from './inbox.js';
 
 export function quickAdd(ctx) {
-  const body = el('div','capture-form');
+  const body = el('div','capture-form divided-body');
   const editor = el('div','capture-editor');
   const input = el('textarea','text-input'); input.setAttribute('aria-label','Capture text');
   input.value=ctx.capture.text(); editor.append(input);
@@ -41,7 +41,7 @@ export function quickAdd(ctx) {
   for (const [kind,label] of [['task','Create task…'],['note','Create note…'],['append','Add to note…']]) {
     actions.append(button(label,() => run(async () => {
       if (await fileCapturedText(ctx,kind,[{text:input.value}],true)) input.value = '';
-    }),{symbol:kind==='task'?'plus':kind==='note'?'notePlus':'note'}));
+    }),{symbol:kind==='task'?'add':kind==='note'?'createNote':'appendToNote'}));
   }
   function sync() {
     const attached = records().length > 0, text = !!input.value.trim();

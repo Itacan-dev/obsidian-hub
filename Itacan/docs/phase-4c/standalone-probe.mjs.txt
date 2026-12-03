@@ -1,0 +1,69 @@
+    const dest=process.env.SPACING_REPORT, observe=await fs.readFile(path.join(dest,'observe.js'),'utf8');
+    const detail=[],matrix=[];
+    const sel='.view-width|.dashboard-cover|.app-bar|#routes|#routes button|.dashboard-heading|.dashboard-heading h1|.dashboard-heading p|.context-search|.context-search input|.home-panels|.workspace-work|.workspace-summary|#capture-bar|.calendar-panel|.calendar-panel header|.calendar-panel .scroll-body|.agenda-day|.agenda-day > strong|.agenda-day .button|.plan-panel|.plan-panel header|.plan-entry|.work-panel:has(.task-list)|.work-panel:has(.task-list) > header|.task-list|.task-row|.task-row input|.task-row .type-body|.task-row small|.progress-panel|.progress-panel > header|.progress-years|.compact-command|.progress-history|.progress-row|.home-section.panel|.home-section > header|.segmented-controls|.segmented-controls button|.project-grid|.project-grid .collection-card|.project-grid img|.project-grid .card-caption|.resource-grid|.resource-grid .collection-card|.resource-grid img|.resource-grid .card-caption|.files|.files > header|.file-row|.file-name|.file-tree|.tree-rows|.tree-line|.folder-browser|.desk-rail|.rail-panels|.tabs|.document-tools|.pane|.split-divider|.action-menu|.action-menu .button|dialog[open]|.dialog form|.dialog header|.dialog-description|.dialog-body|.dialog footer|.dialog-actions|.dialog footer button|.dialog .icon-button|.dialog .icon-button svg|.field|.field input|.field select|.task-properties|.task-property > button|.settings-fields|.home-section > header h2|.progress-panel > header h2|.files > header h2|.work-panel:has(.task-list) > header h2|.calendar-panel h2|.plan-panel h2|.tree-rows .button|.tree-line .button|.dashboard-date|.project-grid .card-caption > span|.resource-grid .card-caption > span|.panel .section-heading .button|.calendar-panel .button|.rail-heading|.rail-navigation|.task-row-title|.task-row-title .button|.settings-fields label|.folder-contents > .actions|.progress-panel .segmented-controls button';
+    async function headerStrip(view,left,right){
+      const a=await page.locator(left).first().boundingBox(),b=await page.locator(right).first().boundingBox();
+      await page.screenshot({path:path.join(dest,view+'.png'),clip:{x:a.x,y:a.y,width:b.x+b.width-a.x,height:80}});
+    }
+    async function record(view){
+      await settle();
+      const scroll=await page.evaluate(()=>[...document.querySelectorAll('.scroll-body,.home-section.panel,.file-list,.tree-rows,.dialog-body,.settings-fields')].filter(e=>e.checkVisibility()&&e.clientHeight).map(e=>{
+        const outer=document.querySelector('#view'),y=outer.scrollTop,old=e.scrollTop;
+        e.scrollTop=old?0:30;const result={region:e.className,client:e.clientHeight,content:e.scrollHeight,moved:old!==e.scrollTop,outerDelta:outer.scrollTop-y};e.scrollTop=old;return result;
+      }));
+      detail.push({view,scroll,...await page.evaluate('('+observe+')('+JSON.stringify(sel)+')')});
+    }
+    async function preferences(density,textSize){
+      await page.locator('html').evaluate((el,v)=>Object.assign(el.dataset,v),{density,textSize});await settle();
+    }
+    async function sample(view){
+      for(const density of ['Comfortable','Compact'])for(const textSize of ['Standard','Large','Extra large']){
+        await preferences(density,textSize);
+        matrix.push(await page.evaluate(({view,density,textSize})=>{
+          const rect=e=>{const b=e.getBoundingClientRect();return [b.x,b.y,b.width,b.height].map(n=>+n.toFixed(2));};
+          const grid=document.querySelector('.home-panels,.workspace-work,.rail-panels'),outer=document.querySelector('#view');
+          const panel=document.querySelector('.task-list'),before=panel.scrollTop,pageY=outer.scrollTop;panel.scrollTop=before===0?30:0;
+          const local=before!==panel.scrollTop&&outer.scrollTop===pageY;panel.scrollTop=before;
+          const long=panel.querySelector('.task-row .type-body'),line=document.createRange();line.selectNodeContents(long);
+          const first=line.getClientRects()[0],c=long.closest('.task-row').querySelector('input').getBoundingClientRect();
+          const labels=[...document.querySelectorAll('.segmented-controls button,.resource-grid .card-caption > span')].filter(n=>n.checkVisibility());
+          const singleLine=labels.every(n=>{const r=document.createRange();r.selectNodeContents(n);return new Set([...r.getClientRects()].map(i=>i.top)).size===1;});
+          return {view,width:innerWidth,height:innerHeight,density,textSize,grid:rect(grid),columns:getComputedStyle(grid).gridTemplateColumns,
+            panels:[...grid.children].map(rect),local,pageOverflow:outer.scrollWidth-outer.clientWidth,checkboxBeside:c.right<=first.left&&c.bottom>=first.top&&c.top<=first.bottom,singleLine,
+            titleLines:line.getClientRects().length,paneWidths:[...document.querySelectorAll('.pane')].map(e=>e.clientWidth)};
+        },{view,density,textSize}));
+      }
+      await preferences('Comfortable','Standard');
+    }
+    await size(1920,1280);await openLibrary('Choose a folder',empty);await record('Home empty');await btn('Literature').click();await record('Resource empty wide');await btn('Home').click();
+    await openLibrary('Empty library',populated);await record('Home wide');await headerStrip('home-headers','.home-section.panel','.progress-panel');await size(1440,900);await record('Home');
+    await btn(task).first().click();await record('Task editing');await size(752,530);await preferences('Compact','Extra large');await record('Task constrained');await size(1440,900);await preferences('Comfortable','Standard');
+    await page.getByLabel('Title',{exact:true}).fill('Calibrate the light meter and compare all afternoon reference readings at the western sampling station');
+    await db('Save').click();
+    for(const width of [1440,1920,1069,1068,754,752]){
+      await size(width,width===1920?1280:width===1440?900:800);await sample('Home');
+    }
+    await size(1440,900);
+    for(const name of ['New project','Settings']){
+      await btn(name).click();await record(name);await size(752,530);await preferences('Compact','Extra large');await record(name+' constrained');
+      await close();await size(1440,900);await preferences('Comfortable','Standard');
+    }
+    await btn('Literature').click();await record('Resource');await size(1920,1280);await record('Resource wide');await size(1440,900);await btn('Home').click();await btn('Canopy survey').click();
+    await record('Project');await sample('Project');await size(1920,1280);await record('Project wide');await headerStrip('workspace-headers','.files','.workspace-summary .work-panel');await size(1440,900);
+    const file=page.getByRole('option').filter({hasText:'Western sampling station afternoon calibration and reference Observations.md'});
+    await file.click({button:'right'});await record('Menu');await page.keyboard.press('Escape');await file.dblclick();
+    await page.locator('.reading-title').waitFor();await record('Desk');await sample('Desk');
+    const disclosures=[];
+    for(const density of ['Comfortable','Compact'])for(const textSize of ['Standard','Large','Extra large']){
+      await preferences(density,textSize);
+      const name=page.locator('.note-name');await name.focus();await name.press('Tab');await page.keyboard.press('Shift+Tab');
+      disclosures.push({density,textSize,...await name.evaluate(e=>({focus:e.matches(':focus-visible'),fits:e.scrollWidth<=e.clientWidth+1&&e.scrollHeight<=e.clientHeight+1,text:e.textContent}))});
+    }
+    await preferences('Comfortable','Standard');
+    await page.locator('.tabs [aria-pressed=true]').click({button:'right'});await page.getByRole('menuitem',{name:'Split right'}).click();
+    const split=page.getByRole('separator',{name:'Resize document split'});
+    await split.press('ArrowRight');await settle();
+    const layout=async()=>JSON.parse(await fs.readFile(path.join(populated,'itacan-work.json'),'utf8')).lastLayout.split;
+    const saved=await layout();await sample('Adjusted split');const after=await layout();
+    await fs.writeFile(path.join(dest,'standalone.json'),JSON.stringify({detail,matrix,disclosures,split:{saved,after},errors},null,2));
+    if(errors.length)throw Error(JSON.stringify(errors));

@@ -1,0 +1,590 @@
+[
+  {
+    "theme": "Classic Light",
+    "preference": "Standard",
+    "sizes": [
+      12,
+      13,
+      14,
+      16,
+      22,
+      26
+    ],
+    "mapping": {
+      "before": [
+        "16px",
+        "16px"
+      ],
+      "panel": [
+        "23px",
+        "16px"
+      ],
+      "card": [
+        "16px",
+        "21px"
+      ],
+      "restored": [
+        "16px",
+        "16px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Classic Light",
+    "preference": "Large",
+    "sizes": [
+      13.6,
+      14.7333,
+      15.8667,
+      18.1333,
+      24.9333,
+      29.4667
+    ],
+    "mapping": {
+      "before": [
+        "18.1333px",
+        "18.1333px"
+      ],
+      "panel": [
+        "23px",
+        "18.1333px"
+      ],
+      "card": [
+        "18.1333px",
+        "21px"
+      ],
+      "restored": [
+        "18.1333px",
+        "18.1333px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Classic Light",
+    "preference": "Extra large",
+    "sizes": [
+      15.2,
+      16.4667,
+      17.7333,
+      20.2667,
+      27.8667,
+      32.9333
+    ],
+    "mapping": {
+      "before": [
+        "20.2667px",
+        "20.2667px"
+      ],
+      "panel": [
+        "23px",
+        "20.2667px"
+      ],
+      "card": [
+        "20.2667px",
+        "21px"
+      ],
+      "restored": [
+        "20.2667px",
+        "20.2667px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Classic Dark",
+    "preference": "Standard",
+    "sizes": [
+      12,
+      13,
+      14,
+      16,
+      22,
+      26
+    ],
+    "mapping": {
+      "before": [
+        "16px",
+        "16px"
+      ],
+      "panel": [
+        "23px",
+        "16px"
+      ],
+      "card": [
+        "16px",
+        "21px"
+      ],
+      "restored": [
+        "16px",
+        "16px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Classic Dark",
+    "preference": "Large",
+    "sizes": [
+      13.6,
+      14.7333,
+      15.8667,
+      18.1333,
+      24.9333,
+      29.4667
+    ],
+    "mapping": {
+      "before": [
+        "18.1333px",
+        "18.1333px"
+      ],
+      "panel": [
+        "23px",
+        "18.1333px"
+      ],
+      "card": [
+        "18.1333px",
+        "21px"
+      ],
+      "restored": [
+        "18.1333px",
+        "18.1333px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Classic Dark",
+    "preference": "Extra large",
+    "sizes": [
+      15.2,
+      16.4667,
+      17.7333,
+      20.2667,
+      27.8667,
+      32.9333
+    ],
+    "mapping": {
+      "before": [
+        "20.2667px",
+        "20.2667px"
+      ],
+      "panel": [
+        "23px",
+        "20.2667px"
+      ],
+      "card": [
+        "20.2667px",
+        "21px"
+      ],
+      "restored": [
+        "20.2667px",
+        "20.2667px"
+      ]
+    },
+    "families": {
+      "type-page": "system-ui, \"Segoe UI\", sans-serif",
+      "type-card": "system-ui, \"Segoe UI\", sans-serif",
+      "type-body": "system-ui, \"Segoe UI\", sans-serif"
+    },
+    "faces": {
+      "page": [
+        "SegoeUI-Bold"
+      ],
+      "card": [
+        "SegoeUI-Bold"
+      ],
+      "body": [
+        "SegoeUI"
+      ],
+      "control": [
+        "SegoeUI-Semibold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Light",
+    "preference": "Standard",
+    "sizes": [
+      12,
+      13,
+      14,
+      16,
+      22,
+      26
+    ],
+    "mapping": {
+      "before": [
+        "16px",
+        "16px"
+      ],
+      "panel": [
+        "23px",
+        "16px"
+      ],
+      "card": [
+        "16px",
+        "21px"
+      ],
+      "restored": [
+        "16px",
+        "16px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Light",
+    "preference": "Large",
+    "sizes": [
+      13.6,
+      14.7333,
+      15.8667,
+      18.1333,
+      24.9333,
+      29.4667
+    ],
+    "mapping": {
+      "before": [
+        "18.1333px",
+        "18.1333px"
+      ],
+      "panel": [
+        "23px",
+        "18.1333px"
+      ],
+      "card": [
+        "18.1333px",
+        "21px"
+      ],
+      "restored": [
+        "18.1333px",
+        "18.1333px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Light",
+    "preference": "Extra large",
+    "sizes": [
+      15.2,
+      16.4667,
+      17.7333,
+      20.2667,
+      27.8667,
+      32.9333
+    ],
+    "mapping": {
+      "before": [
+        "20.2667px",
+        "20.2667px"
+      ],
+      "panel": [
+        "23px",
+        "20.2667px"
+      ],
+      "card": [
+        "20.2667px",
+        "21px"
+      ],
+      "restored": [
+        "20.2667px",
+        "20.2667px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Dark",
+    "preference": "Standard",
+    "sizes": [
+      12,
+      13,
+      14,
+      16,
+      22,
+      26
+    ],
+    "mapping": {
+      "before": [
+        "16px",
+        "16px"
+      ],
+      "panel": [
+        "23px",
+        "16px"
+      ],
+      "card": [
+        "16px",
+        "21px"
+      ],
+      "restored": [
+        "16px",
+        "16px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Dark",
+    "preference": "Large",
+    "sizes": [
+      13.6,
+      14.7333,
+      15.8667,
+      18.1333,
+      24.9333,
+      29.4667
+    ],
+    "mapping": {
+      "before": [
+        "18.1333px",
+        "18.1333px"
+      ],
+      "panel": [
+        "23px",
+        "18.1333px"
+      ],
+      "card": [
+        "18.1333px",
+        "21px"
+      ],
+      "restored": [
+        "18.1333px",
+        "18.1333px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  },
+  {
+    "theme": "Forest Dark",
+    "preference": "Extra large",
+    "sizes": [
+      15.2,
+      16.4667,
+      17.7333,
+      20.2667,
+      27.8667,
+      32.9333
+    ],
+    "mapping": {
+      "before": [
+        "20.2667px",
+        "20.2667px"
+      ],
+      "panel": [
+        "23px",
+        "20.2667px"
+      ],
+      "card": [
+        "20.2667px",
+        "21px"
+      ],
+      "restored": [
+        "20.2667px",
+        "20.2667px"
+      ]
+    },
+    "families": {
+      "type-page": "Baskervville, Georgia, serif",
+      "type-card": "\"Instrument Sans\", system-ui, sans-serif",
+      "type-body": "\"Instrument Sans\", system-ui, sans-serif"
+    },
+    "faces": {
+      "page": [
+        "Baskervville-Regular"
+      ],
+      "card": [
+        "InstrumentSans-SemiBold"
+      ],
+      "body": [
+        "InstrumentSans-Regular"
+      ],
+      "control": [
+        "InstrumentSans-SemiBold"
+      ]
+    }
+  }
+]

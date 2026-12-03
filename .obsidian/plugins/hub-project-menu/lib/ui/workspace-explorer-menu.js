@@ -45,6 +45,11 @@ function createExplorerHost(plugin, { FolderPicker, confirm }) {
                 menu.onHide(() => {
                     trigger.setAttribute("aria-expanded", "false");
                     anchorObserver?.disconnect();
+                    const doc = trigger.ownerDocument;
+                    if (trigger.isConnected && trigger.getClientRects().length &&
+                        (doc.activeElement === doc.body || menu.dom?.contains(doc.activeElement))) {
+                        trigger.focus({ preventScroll: true });
+                    }
                 });
             }
             const target = event.currentTarget?.getBoundingClientRect?.() ?? event.target?.getBoundingClientRect?.();

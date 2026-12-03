@@ -1,0 +1,1 @@
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 868, filename: 214, repeatBody: 838, repeatFilename: 213 }

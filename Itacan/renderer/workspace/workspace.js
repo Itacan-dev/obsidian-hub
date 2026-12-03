@@ -1,9 +1,9 @@
-import { el, button, report, dashboardDate, icon } from '../ui/elements.js';
+import { el, button, report, dashboardDate } from '../ui/elements.js';
 import { menu, onContext } from '../ui/menu.js';
 import { progressPanel } from '../progress/panel.js';
 import { taskPanel } from '../tasks/tasks.js';
-import { pickPath, confirmAction } from '../ui/forms.js';
-import { askName } from '../ui/dialog.js';
+import { pickPath } from '../ui/forms.js';
+import { askName, confirmAction } from '../ui/dialog.js';
 import { contextSearch } from '../ui/context-search.js';
 import { fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
@@ -16,23 +16,23 @@ import { roadmapDialog, workspacePlan } from '../plan/project.js';
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
   const go = (path,options={}) => ctx.openFolder(path,{workspace:owner,...options});
-  const root = el('section','workspace view-width');
+  const root = el('section','workspace dashboard view-width');
   const isProject = owner.startsWith('Projects/');
   const cover = el('div','dashboard-cover workspace-cover');
   const title = el('header','dashboard-heading');
   const titleBox = el('div');
   titleBox.append(el('h1','',workspaceName(library,owner)),el('p','context-label',isProject ? 'Project' : 'Resource'));
   title.append(titleBox,dashboardDate());
-  const shortcuts = el('div','workspace-shortcuts');
+  const shortcuts = el('div','dashboard-context');
   if (isProject) shortcuts.append(el('strong','context-label','Work'));
   shortcuts.append(contextSearch(ctx,owner,()=>folder));
   if (isProject) shortcuts.append(button('Roadmap', () => roadmapDialog(ctx,owner)),button('Today’s plan', () => workspacePlan(ctx,owner)));
   shortcuts.append(launchShortcuts(ctx));
   root.append(cover,title);
-  const work = el('div','workspace-work');
+  const work = el('div','workspace-work dashboard-panels');
   const files = el('section','files panel');
   const heading = el('header','section-heading');
-  heading.append(el('h2','','Files'));
+  heading.append(el('h2','type-panel','Files'));
   const tools = el('div','actions explorer-tools');
   const browser = el('div','folder-browser');
   const content = el('div','folder-contents');
@@ -134,7 +134,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       if (first!==owner) return go(parent,{rename:first,selected:first});
       name = await askName('Rename workspace',name,'Rename');
     }
-    if (!name || action === 'Delete' && !await confirmAction('Delete selection?',paths.join('\n'),'Delete')) return;
+    if (!name || action === 'Delete' && !await confirmAction('Delete selection?',paths.join('\n'),'Delete',{destructive:true})) return;
     try {
       for (const path of paths) {
         if (!await ctx.changeFile(path,destination,action === 'Rename' ? name : path.split('/').at(-1),action === 'Delete')) break;
@@ -274,20 +274,21 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       label:label+' · '+order, run:() => applySort(key,index===0 ? 1 : -1)
     }));
   }
-  const sortButton = button('Sort by', () => menu(sortButton,sortChoices));
-  const newNote = button('New note', () => create('note'));
-
-  tools.append(newNote, button('New folder', () => create('folder')), sortButton);
-  if (isProject) onContext(titleBox,()=>manageOptions([owner]));
-  for (const [i,control] of [...tools.children].entries()) {
-    const name=control.textContent;
-    control.setAttribute('aria-label',name); control.title=control.title || name;
-    control.replaceChildren(icon(['notePlus','folderPlus','sort'][i]));
+  function fileTool(label, symbol, run) {
+    const control = button('',run,{variant:'icon-command',symbol});
+    control.setAttribute('aria-label',label);
+    control.title=label;
+    return control;
   }
+  const newNote = fileTool('New note','createNote',() => create('note'));
+  const newFolder = fileTool('New folder','createFolder',() => create('folder'));
+  const sortButton = fileTool('Sort by','sortFiles',() => menu(sortButton,sortChoices));
+  tools.append(newNote,newFolder,sortButton);
+  if (isProject) onContext(titleBox,()=>manageOptions([owner]));
   tree.root.prepend(tools);
   if (isProject) heading.append(button('Attach Resource folder',async()=>{
     if (await attachFolder(ctx,owner)) await tree.refresh();
-  },{variant:'quiet',symbol:'plus'}));
+  },{variant:'quiet',symbol:'add'}));
   content.append(location,columns,list);
   browser.append(tree.root,divider,content); files.append(heading,browser);
   const tasks = taskPanel(ctx,owner);

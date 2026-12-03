@@ -40,15 +40,38 @@ function renderCalendarEvent(parent, event) {
     row.createSpan({ cls: "home-calendar-time", text: event.allDay ? "All day" : formatTime(event.start) });
     const details = row.createDiv({ cls: "home-calendar-info" });
     details.createSpan({ cls: "home-calendar-title", text: event.title, attr: { title: event.title } });
-    if (event.location) details.createDiv({ cls: "home-calendar-location", text: event.location });
+    if (event.location) details.createDiv({ cls: "home-calendar-location", text: event.location, attr: { title: event.location } });
+}
+
+function groupEvents(events, days = new Map()) {
+    for (const event of [...events].sort((a, b) => a.start.valueOf() - b.start.valueOf())) {
+        const date = event.start.format("YYYY-MM-DD");
+        if (!days.has(date)) days.set(date, []);
+        days.get(date).push(event);
+    }
+    return days;
 }
 
 function createCalendarEventReader(app, win, changed) {
     let current, disposed = false;
+    const getProvider = () => {
+        const provider = app.plugins?.plugins?.["google-calendar-agenda"];
+        return provider?.runQuery && win.moment ? provider : null;
+    };
     return {
+        async readWeek(start, end) {
+            const provider = getProvider();
+            if (!provider) return { days: new Map(), warnings: ["Google Calendar Agenda is unavailable."] };
+            try {
+                const result = await queryCalendarEvents(provider, win.moment(localISODate(start)), win.moment(localISODate(end)));
+                return { days: groupEvents(result.events ?? []), warnings: result.warnings ?? [] };
+            } catch {
+                return { days: new Map(), warnings: ["Could not load calendar events."] };
+            }
+        },
         read(days) {
-            const provider = app.plugins?.plugins?.["google-calendar-agenda"];
-            if (!provider?.runQuery || !win.moment) return { days: new Map(), message: "External calendar unavailable." };
+            const provider = getProvider();
+            if (!provider) return { days: new Map(), message: "External calendar unavailable." };
             const from = localISODate(days[0]), to = localISODate(days.at(-1));
             const key = from + "/" + to;
             if (current?.key === key && current.provider === provider) return current;
@@ -71,12 +94,7 @@ function createCalendarEventReader(app, win, changed) {
                     }
                 }
                 result.message = [...messages].join(" ") || (loading ? "Loading calendar events…" : "");
-                events.sort((a, b) => a.start.valueOf() - b.start.valueOf());
-                for (const event of events) {
-                    const date = event.start.format("YYYY-MM-DD");
-                    if (!result.days.has(date)) result.days.set(date, []);
-                    result.days.get(date).push(event);
-                }
+                groupEvents(events, result.days);
             }
             const cached = requested.filter(query => query.result !== undefined);
             receive(cached.map(query => ({ status: "fulfilled", value: query.result })), cached.length < requested.length);

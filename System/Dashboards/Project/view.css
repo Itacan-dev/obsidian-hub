@@ -1938,14 +1938,6 @@
     content: ""; position: absolute; top: 39px; left: 0; right: 0;
     border-bottom: 1px solid var(--background-modifier-border); pointer-events: none;
 }
-.hub-explorer-toolbar { display: flex; align-items: center; justify-content: center; grid-column: 1; grid-row: 1; padding: 0 8px; gap: 4px; }
-.hub-workspace-explorer .hub-explorer-toolbar > button {
-    display: flex; align-items: center; justify-content: center; flex: 0 0 32px;
-    width: 32px; height: 32px; min-width: 32px; margin: 0; padding: 0; border: 0; border-radius: 4px;
-    background: transparent; box-shadow: none; color: var(--text-muted);
-}
-.hub-workspace-explorer .hub-explorer-toolbar > button:hover:not(:disabled) { background: var(--background-modifier-hover); color: var(--text-normal); }
-.hub-workspace-explorer .hub-explorer-toolbar > button:disabled { opacity: .4; cursor: default; }
 .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-location { grid-column: 3; grid-row: 1; border: 0; padding: 7px 10px; min-width: 0; }
 .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-breadcrumb { overflow-x: auto; white-space: nowrap; scrollbar-width: thin; }
 .hub-workspace-explorer:not(.is-note-explorer) button.hub-explorer-crumb { display: inline-flex; align-items: center; flex: 0 0 auto; }
@@ -1976,7 +1968,7 @@
 }
 .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:focus-visible { border-color: var(--interactive-accent); outline: 1px solid var(--interactive-accent); outline-offset: 0; }
 .hub-explorer-draft .hub-explorer-create-error { grid-column: 1 / -1; padding: 0 8px; }
-.hub-workspace-explorer.is-note-explorer :is(.hub-explorer-toolbar, .hub-explorer-location, .hub-explorer-splitter) { display: none; }
+.hub-workspace-explorer.is-note-explorer :is(.hub-explorer-location, .hub-explorer-splitter) { display: none; }
 .hub-workspace-explorer.is-note-explorer .hub-explorer-body { display: flex; flex-direction: column; }
 .hub-workspace-explorer.is-note-explorer .hub-explorer-details { display: none; }
 .hub-workspace-explorer.is-note-explorer .hub-explorer-tree { flex: 1 1 0; }

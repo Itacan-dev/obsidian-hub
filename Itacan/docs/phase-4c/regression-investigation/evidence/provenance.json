@@ -1,0 +1,127 @@
+{
+  "gitHead": "38746122468b6d87995b1e213dc5127a5d7fb3aa",
+  "olderControl": "0365163b32736e25cd8d0fe549d040456859d117",
+  "recordedEditTimesUTC": [
+    "18:35:22",
+    "18:36:06",
+    "18:41:02",
+    "18:43:06",
+    "18:47:29",
+    "18:47:41"
+  ],
+  "dateUTC": "2026-11-30",
+  "sourceReadTimesUTC": [
+    "18:33:20",
+    "18:33:37",
+    "18:33:47"
+  ],
+  "forwardReplayRendererFiles": 58,
+  "forwardReplayMismatches": 0,
+  "preEditDimensionalDeclarationsMatchedWithLines": 698,
+  "sourceOverlaysLF_SHA256": {
+    "pre": {
+      "renderer/capture/capture.css": "1c16127d82a19f564db98c8034891da179bc937eb262b8d3de8e53f506ebaa0a",
+      "renderer/capture/capture.js": "0cd31e4fc58c278e5764163b6129b88a3f2b0562dd30846b074101e1098e8036",
+      "renderer/capture/inbox.js": "3bf9178b7f54ae7b9f1c5557ca3fbce3c5c46cbefc7643ad2051132f9511c8a3",
+      "renderer/home/home.css": "034a53c8c4d2ad28cde767928b70e476362c98936641eee2c0f93929953bcf95",
+      "renderer/home/home.js": "f0377aff23884d6f05b82edb1309926b4cc02b2f37fecaba1c040a8afc47daec",
+      "renderer/music/music.js": "78985008279c092f94263644d9daedf18d0a410e906ce37bd37606e5a4fb91d6",
+      "renderer/plan/plan.css": "8969491060d3b100662e8f759d1a0b232795e0f7ed9ecd6b95fde89afb77991e",
+      "renderer/progress/progress.css": "79299a20f859505b98a2a021921faa44c0054a5b16c5c73274d3e150d36bd1d2",
+      "renderer/tasks/tasks.css": "90501ad88a4a7a892d92a9aff858fd8a691a7b0b34fbc6ce8fe303716e5cba8d",
+      "renderer/tasks/tasks.js": "b696f5c9be04c2c2c9d951f449b9b2880823352c46584f56e631b9efaaf37024",
+      "renderer/ui/foundations.css": "3e96e531eafdd98735bb46a5c20e5ea9f96ed9212ff52922dcb729945cdf56bc",
+      "renderer/ui/reorder.js": "33f298fb5def6bcc86d3d386b23fac8a98e20cafcbcc3482f8d34fafe16bc56c",
+      "renderer/ui/shared.css": "fd5340e6b20d3e812dbd0f4ce0c981aff0ff8e0864063be260403213edafa245",
+      "renderer/workspace/desk.css": "aca76b7c1317dc55e0f02e7e8d2c6e353ed4ee882330cfb0c98d35bba93e4dbf",
+      "renderer/workspace/recovery.js": "07c7f0eda7996932dc5ccd4656bff2a897f5d7ed190bf2675b2c9e78fbb18b6c",
+      "renderer/workspace/tree.js": "13852dc72b832842fa15ebe7ee0af96b2ec2d86b47e3b6ab7ae5d280f6b3b3dc",
+      "renderer/workspace/workspace.css": "4af7af5ec70485e3e078b1b8ba8b69bc596cd310aa9da5157285ed3ec17f13e4",
+      "renderer/workspace/workspace.js": "2f497c91a3cc71adf508437cdea7a5b22220e764dc2b98f674cf059eea526ad3"
+    },
+    "concurrent-build": {
+      "renderer/music/music.js": "78985008279c092f94263644d9daedf18d0a410e906ce37bd37606e5a4fb91d6",
+      "renderer/ui/reorder.js": "33f298fb5def6bcc86d3d386b23fac8a98e20cafcbcc3482f8d34fafe16bc56c",
+      "renderer/ui/shared.css": "8fb88d69f1c65f8e15f6fc76c224b725b37b87f041ae7fe714d2bbb24eeecf36",
+      "renderer/workspace/tree.js": "13852dc72b832842fa15ebe7ee0af96b2ec2d86b47e3b6ab7ae5d280f6b3b3dc",
+      "renderer/workspace/workspace.css": "db9d2d458698ab63b51df2e86ea3b2c5c8bf5dab382c524e8b2c2637210e0d2a",
+      "renderer/workspace/workspace.js": "b6ce1d7d0d63bce294df3415c387f5e2083c45dedc54df4b55186b63d9b6441b"
+    }
+  },
+  "treesSHA256": {
+    "current": {
+      "main": "832da6ebb28fa8e29bc8809a638c58134fa5307736f9b09357d85de1aa26453d",
+      "renderer": "c1da03cff7fa249850cd7d144f601ca949ecff731ac7d94faaebf1b5d82719b7",
+      "contracts": "ea353b3252fb7f68a655cb821b8c651f7f7e262a49ce72b37f2ad7575e0b79ac",
+      "assets": "e753fa96cf2695d9c5c2483f819badf32d4de0ed1b9d5965676bcc10ee70e842",
+      "examples": "3c8e01606c2ede8b9958d336310903b4fad7e333e97f8044beb74f7260db0a66",
+      "scripts": "844c0277d58868ed10167790175653abfc101a96f243444a9559ad7c0f75eef7",
+      "test": "30a009005215743ab3140fb51fe8d22f8d68bfb6075a12e328d473c0bca605b1",
+      "package-lock.json": "88a2e25ce8ae707136e7c7155a0cd5f6b6497177dda674f582700c0de1c7ee23",
+      "test/desktop.mjs": "f7de64047f048d5a0181b39c9ac201e8373419206b8fd138d12d34f16549c8bf",
+      "build/app": "473f0f0badb8627352770447ce6b548515431487cd6e9a559db52600ca3c60e5"
+    },
+    "pre": {
+      "main": "832da6ebb28fa8e29bc8809a638c58134fa5307736f9b09357d85de1aa26453d",
+      "renderer": "f69224164ab0cbc226b193750814e2e26c6558b7148bf6e6b97487bfc6d6e0d1",
+      "contracts": "ea353b3252fb7f68a655cb821b8c651f7f7e262a49ce72b37f2ad7575e0b79ac",
+      "assets": "e753fa96cf2695d9c5c2483f819badf32d4de0ed1b9d5965676bcc10ee70e842",
+      "examples": "3c8e01606c2ede8b9958d336310903b4fad7e333e97f8044beb74f7260db0a66",
+      "scripts": "844c0277d58868ed10167790175653abfc101a96f243444a9559ad7c0f75eef7",
+      "test": "30a009005215743ab3140fb51fe8d22f8d68bfb6075a12e328d473c0bca605b1",
+      "package-lock.json": "88a2e25ce8ae707136e7c7155a0cd5f6b6497177dda674f582700c0de1c7ee23",
+      "test/desktop.mjs": "f7de64047f048d5a0181b39c9ac201e8373419206b8fd138d12d34f16549c8bf",
+      "build/app": "f14e92aa21350465b53ab9e5cd1fc5faeeb8402aa5de69c49ba53bf48b21f1d1"
+    },
+    "older": {
+      "main": "151196ed1ad83fd28e029e60a9211468a8885e7524cdf3a26356d671048b5830",
+      "renderer": "02557580372637030cb799c102cccfe32b2cbc61b9f0bfa45db51868865ff99c",
+      "contracts": "61a0e2230e992810c49c622375ce307f2d0041032e8f86416906b402e6ad99ae",
+      "assets": "e753fa96cf2695d9c5c2483f819badf32d4de0ed1b9d5965676bcc10ee70e842",
+      "examples": "1adc3801919bde85caec5574dd0d220b5b85543dcdee739086b8481369cfbdae",
+      "scripts": "844c0277d58868ed10167790175653abfc101a96f243444a9559ad7c0f75eef7",
+      "test": "8d99e26a0ef0cbc1f7bc242020423839a2cf722bdbdb29f8b0b1d03ef64e8973",
+      "package-lock.json": "88a2e25ce8ae707136e7c7155a0cd5f6b6497177dda674f582700c0de1c7ee23",
+      "test/desktop.mjs": "f7de64047f048d5a0181b39c9ac201e8373419206b8fd138d12d34f16549c8bf",
+      "build/app": "4802ceec07d1ea89d2c9d8740c0375b815fcbbfe76b33115334e00acab870d8a"
+    },
+    "concurrent-build": {
+      "main": "832da6ebb28fa8e29bc8809a638c58134fa5307736f9b09357d85de1aa26453d",
+      "renderer": "26a2cc683b144d692315c1f62d5c8bbd6026da459b9d9d565dbb546a62b63d0c",
+      "contracts": "ea353b3252fb7f68a655cb821b8c651f7f7e262a49ce72b37f2ad7575e0b79ac",
+      "assets": "e753fa96cf2695d9c5c2483f819badf32d4de0ed1b9d5965676bcc10ee70e842",
+      "examples": "3c8e01606c2ede8b9958d336310903b4fad7e333e97f8044beb74f7260db0a66",
+      "scripts": "844c0277d58868ed10167790175653abfc101a96f243444a9559ad7c0f75eef7",
+      "test": "30a009005215743ab3140fb51fe8d22f8d68bfb6075a12e328d473c0bca605b1",
+      "package-lock.json": "88a2e25ce8ae707136e7c7155a0cd5f6b6497177dda674f582700c0de1c7ee23",
+      "test/desktop.mjs": "f7de64047f048d5a0181b39c9ac201e8373419206b8fd138d12d34f16549c8bf",
+      "build/app": "40cf75b9aa9d6cd85ac54ad088177405cac50ac2fe561ec1c2d85acfed1d376a"
+    }
+  },
+  "livePreservationHashes": {
+    "main": "832da6ebb28fa8e29bc8809a638c58134fa5307736f9b09357d85de1aa26453d",
+    "renderer": "c1da03cff7fa249850cd7d144f601ca949ecff731ac7d94faaebf1b5d82719b7",
+    "contracts": "ea353b3252fb7f68a655cb821b8c651f7f7e262a49ce72b37f2ad7575e0b79ac",
+    "assets": "e753fa96cf2695d9c5c2483f819badf32d4de0ed1b9d5965676bcc10ee70e842",
+    "examples": "3c8e01606c2ede8b9958d336310903b4fad7e333e97f8044beb74f7260db0a66",
+    "scripts": "844c0277d58868ed10167790175653abfc101a96f243444a9559ad7c0f75eef7",
+    "test": "30a009005215743ab3140fb51fe8d22f8d68bfb6075a12e328d473c0bca605b1",
+    "build": "22253e633ffb5bb8f148abcc038543acdb598898a8cfaa1b17ee6261a47a2def",
+    "existingDocs": "e2bbd03a7146aaaafa4b6ca3d1e4066a41d97d5a155049b365b3fe90f23971dd"
+  },
+  "existingBuildComparison": {
+    "cssByteEqual": true,
+    "jsFilesEqualAfterMappingChunkFilenames": 12,
+    "sameFileContentsForMain": true,
+    "differences": "Dependency junction changes hash-derived chunk names and package notice paths. Example itacan-work.json in existing build differs. Targets use the separately created empty library."
+  },
+  "finalCheck": {
+    "liveProductionBuildTestExampleAndPriorEvidenceHashesUnchanged": true,
+    "freshPreparationReproducedInputTrees": [
+      "current",
+      "pre",
+      "concurrent-build"
+    ],
+    "priorSourceRecord": "November 30 standalone development task, pre-edit terminal reads and production write batches. Source overlays include only the affected production files. Application code hashes exclude terminal logs."
+  }
+}

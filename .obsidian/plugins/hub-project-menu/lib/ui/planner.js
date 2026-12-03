@@ -14,7 +14,7 @@ const { planFeedback, showPlanFeedback } = require("./plan-feedback");
 
 function mountPlanner({ root, component, plugin, context = {} }) {
     const plan = plugin.globalPlan;
-    let startPicker, creating = false, createId, contextualDay = false;
+    let startPicker, creating = false, createId, createDate, contextualDay = false;
     const today = () => localISODate(plan.now());
     const cards = new Map();
     const viewKey = "itacan-planner-location:" + plugin.app.vault.adapter.getBasePath();
@@ -52,21 +52,25 @@ function mountPlanner({ root, component, plugin, context = {} }) {
         else date.value = day;
     };
     dayButton("Next day", "chevron-right", 1);
-    const create = button(footer, "", () => run(async () => {
-        if (creating) return;
+    function createNew(date = null) {
+        if (creating || plan.busy) return;
+        if (createDate !== date) { createId = null; createDate = date; }
         creating = true;
-        createId ??= window.crypto.randomUUID();
-        render();
-        try {
-            const id = await plan.createPlannerPlan({ date: contextualDay || day !== today() ? day : null, id: createId });
-            createId = null;
-            reveal({ planId: id });
-            cards.get(id)?.note?.focus({ preventScroll: true });
-        } finally {
-            creating = false;
+        run(async () => {
+            createId ??= window.crypto.randomUUID();
             render();
-        }
-    }), "mod-cta hub-planner-create");
+            try {
+                const id = await plan.createPlannerPlan({ date, id: createId });
+                createId = null;
+                reveal({ planId: id });
+                cards.get(id)?.note?.focus({ preventScroll: true });
+            } finally {
+                creating = false;
+                render();
+            }
+        });
+    }
+    const create = button(footer, "", () => createNew(contextualDay || day !== today() ? day : null), "mod-cta hub-planner-create");
     setHubIcon(create.createSpan({ cls: "hub-capture-icon", attr: { "aria-hidden": "true" } }), "plus");
     create.createSpan({ text: "New Plan" });
 
@@ -314,7 +318,7 @@ function mountPlanner({ root, component, plugin, context = {} }) {
         } else revealInStack(cards.get(selectedId)?.heading);
     }
     return {
-        reveal,
+        reveal, createNew,
         dismissTimePopover() { if (!startPicker) return false; startPicker.close(); return true; },
         rememberLocation() {
             const location = { day, planId: selectedId, fullDay, scrollTop: stack.scrollTop };

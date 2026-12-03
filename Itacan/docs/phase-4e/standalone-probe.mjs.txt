@@ -1,0 +1,50 @@
+    const dest=process.env.SPACING_REPORT, observe=await fs.readFile(path.join(dest,'observe.js'),'utf8'), samples=[];
+    const home='', modal='dialog[open]', workspace='.files';
+    async function record(view, selectors='', shot){
+      await settle();
+      const mounted=await page.evaluate('('+observe+')('+JSON.stringify(selectors)+(selectors===modal?',document.querySelectorAll("dialog[open]")[document.querySelectorAll("dialog[open]").length-1]':'')+')');
+      const scope=selectors===modal?dlg():page.locator('body');
+      const ax=[];
+      for(const b of await scope.locator('button:visible').all()){
+        if(await b.evaluate(n=>n.matches('.heat-day')?false:!n.textContent.trim() || /^[‹›↑↓↕▸▾]$/.test(n.textContent.trim())))ax.push(await b.ariaSnapshot());
+      }
+      samples.push({view,...mounted,iconOnlyButtonAX:[...new Set(ax)]});
+      await fs.writeFile(path.join(dest,'standalone-'+theme+'.json'),JSON.stringify(samples));
+      if(shot)await page.screenshot({path:path.join(dest,theme+'-'+shot+'.png'),caret:'hide'});
+    }
+    await size(1440,900);
+    await openLibrary('Choose a folder',empty);await record('Empty Home');
+    await openLibrary('Empty library',populated);await record('Home',home,'home');
+    const card=page.locator('.project-grid .collection-card').first();
+    await card.hover();await record('Card hover');
+    for(const density of ['Comfortable','Compact']){
+      for(const textSize of ['Standard','Large','Extra large']){
+        await page.locator('html').evaluate((e,s)=>Object.assign(e.dataset,s),{density,textSize});
+        await record('Preferences '+density+' '+textSize);
+        await btn(task).first().click();await record('Properties '+density+' '+textSize,modal);await close();
+      }
+    }
+    await size(752,800);
+    await btn('Add task').focus();await page.keyboard.press('Shift+Tab');await page.keyboard.press('Tab');await record('Narrow keyboard');
+    await size(1440,900);
+    await page.locator('html').evaluate(e=>Object.assign(e.dataset,{density:'Comfortable',textSize:'Standard',accent:'Blue'}));
+    await record('Blue Home');await btn('Add task').hover();await record('Blue action hover');await btn(task).first().click();await record('Blue properties',modal);await close();
+    await page.locator('html').evaluate(e=>e.dataset.accent='Theme default');
+    await btn('Add task').hover();await record('Default action hover');await btn(task).first().click();await record('Task editor',modal,'task');
+    await db('Start date').click();await record('Expanded property',modal);await page.keyboard.press('Escape');await db('Delete task').click();await record('Destructive confirmation',modal);await close();await close();
+    for(const name of ['New project','Quick Add','Inbox','Settings','Log progress','Statistics']){
+      await btn(name).click();await record(name,modal);await close();
+    }
+    await btn('Edit plan').click();await record('Plan',modal);
+    await db('Add to plan').click();await record('Plan picker',modal);await close();await db('Done').click();
+    await btn('Literature').click();await page.locator('.files').waitFor();await page.locator('.workspace-heading,.dashboard-heading').filter({hasText:'Literature'}).first().waitFor();await record('Resource',workspace);
+    await btn('Home').click();await btn('Canopy survey').click();await page.locator('.files .file-row').first().waitFor();await page.locator('.dashboard-heading').filter({hasText:'Canopy survey'}).waitFor();await record('Project',workspace,'project');
+    const file=page.getByRole('option').filter({hasText:'Observations.md'});
+    await file.click();await record('Selected file');
+    await file.click({button:'right'});await record('File menu');await page.keyboard.press('Escape');
+    await file.dblclick();await page.locator('.reading-title').waitFor();
+    await record('Desk','.desk-grid > .divider|.pane-divider|.rail-toggle|.tab-close');
+    await btn('Workspace').click();await record('Workspace menu');await btn('The Oath').click();await record('Oath setup',modal);await close();
+    await btn('Home').click();const search=page.locator('.dashboard-context input');
+    await search.fill('Canopy');await page.locator('.search-results [role=option]').first().waitFor();await record('Search suggestions');
+    if(errors.length)throw Error(JSON.stringify(errors));

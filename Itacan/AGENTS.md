@@ -1,10 +1,18 @@
 # Developing Itacan
 
-Itacan is a private, offline desktop application for everyday personal work. Use Obsidian Hub as the functional and visual reference when refining a workflow. Keep the standalone implementation, assets and runtime dependencies inside `Itacan/`.
+Itacan is a private, offline desktop application for everyday personal work. Use Obsidian Hub as the primary source of visual and interaction design knowledge when refining a workflow. Keep the standalone implementation, assets and runtime dependencies inside `Itacan/`.
 
+Before adding a shared control, changing a shared style, or overriding one in a feature, read the [UI architecture rules](docs/design-system.md#governing-rules). Find the applicable ID, owner and approval status in the [convention registry](docs/ui-conventions.md), then follow the [manual adjustment guide](docs/ui.md) to the source. Search actual consumers before adding another implementation.
+
+Change the owner for shared behavior. Record a scoped exception when one is necessary. Update the registry, guide and verification references in the same change that moves ownership or replaces a convention. Product and shared design decisions need product-owner approval. Implementers may make routine choices within an approved convention. The standalone baseline records observed behavior. Use the developer laboratory as a visual reference for a convention once its standalone treatment has explicit product approval.
+
+- Follow COL-01 through COL-10 for shared colour changes. Choose a semantic role from the active theme, keep accent overrides confined to interactive roles, and use the production component in every theme. Run the lab contrast matrix and check a real consumer. Classic neutral surfaces, text and decorative edges are approved. Classic action, field and heatmap values are approved under COL-09 and COL-10. Forest themes are laboratory-only.
+- Apply TYPO-01 through TYPO-08 when changing text. Choose the semantic role at its owner, verify all text sizes and document any local exception.
+- Follow ICON-01 through ICON-06 for application-owned glyphs. Select semantic intent in the feature, edit the shared catalogue or role at its owner, and verify the actual command target separately.
+- Follow BORDER-01 through BORDER-07 for boundary geometry. Edit the semantic family owner, preserve the protected dashboard frame and verify the corresponding production consumer and scoped exceptions.
 - During development, run and verify the source with the development launchers. Keep release archives out of the repository.
-- Preserve Hub’s user-facing composition, placement, contextual controls and workflow outcomes. Apply simplification to the implementation and identify intentional product differences explicitly.
-- Preserve Hub’s spatial proportions, relative panel sizes, responsive layout rules and distribution of working space. Let shared components provide consistent behavior while each feature determines its dimensions. Identify and justify intentional departures.
+- Where approved or intentionally retained, preserve Hub’s user-facing composition, placement, contextual controls and workflow outcomes. Apply simplification to the implementation and identify intentional product differences explicitly.
+- Where approved or intentionally retained, preserve Hub’s spatial proportions, relative panel sizes, responsive layout rules and distribution of working space. Let shared components provide consistent behavior while each feature determines its dimensions. Identify and justify intentional departures.
 - Prefer simple, conventional code. Keep features easy to find by name and give each module a clear responsibility. Read the implementation for the workflow you are changing.
 - Let each feature own its composition and content. Use shared CSS variables, classes and components for common appearance, controls and interactions. Reuse document, task and filing operations across entry points.
 - Keep startup, navigation, editing and dialogs responsive. Measure a real interaction before adding optimization machinery. Introduce abstractions for demonstrated needs.

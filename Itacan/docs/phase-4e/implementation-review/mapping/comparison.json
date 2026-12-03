@@ -1,0 +1,263 @@
+{
+  "source": "renderer/ui/elements.js",
+  "from": "discloseClosed: ['chevron',",
+  "to": "discloseClosed: ['left',",
+  "affected": [
+    "closed",
+    "tree-right"
+  ],
+  "comparisons": {
+    "add": {
+      "before": "M12 5v14 M5 12h14",
+      "during": "M12 5v14 M5 12h14",
+      "target": [
+        101.89,
+        36
+      ],
+      "accessibility": "- button \"Add task\""
+    },
+    "new-project": {
+      "before": "M12 5v14 M5 12h14",
+      "during": "M12 5v14 M5 12h14",
+      "target": [
+        121.7,
+        36
+      ],
+      "accessibility": "- button \"New project\""
+    },
+    "period-previous": {
+      "before": "m15 5-7 7 7 7",
+      "during": "m15 5-7 7 7 7",
+      "target": [
+        24,
+        24.19
+      ],
+      "accessibility": "- button \"Previous year\""
+    },
+    "period-next": {
+      "before": "m9 5 7 7-7 7",
+      "during": "m9 5 7 7-7 7",
+      "target": [
+        24,
+        24.19
+      ],
+      "accessibility": "- button \"Next year\" [disabled]"
+    },
+    "calendar": {
+      "before": "M3 5h18v16H3z M7 3v5m10-5v5M3 11h18",
+      "during": "M3 5h18v16H3z M7 3v5m10-5v5M3 11h18",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Start date\""
+    },
+    "closed": {
+      "before": "m9 5 7 7-7 7",
+      "during": "m15 5-7 7 7 7",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Start date\""
+    },
+    "flag": {
+      "before": "M5 21V4q4-3 8 0t7 0v9q-4 3-7 0t-8 0",
+      "during": "M5 21V4q4-3 8 0t7 0v9q-4 3-7 0t-8 0",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Set importance\""
+    },
+    "repeat": {
+      "before": "m17 2 4 4-4 4M21 6H7a4 4 0 0 0-4 4m4 12-4-4 4-4m-4 4h14a4 4 0 0 0 4-4",
+      "during": "m17 2 4 4-4 4M21 6H7a4 4 0 0 0-4 4m4 12-4-4 4-4m-4 4h14a4 4 0 0 0 4-4",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Repeat task\""
+    },
+    "description": {
+      "before": "M4 6h16M4 12h16M4 18h10",
+      "during": "M4 6h16M4 12h16M4 18h10",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Description\""
+    },
+    "dismiss": {
+      "before": "m6 6 12 12 M18 6 6 18",
+      "during": "m6 6 12 12 M18 6 6 18",
+      "target": [
+        28,
+        28
+      ],
+      "accessibility": "- button \"Close dialog\""
+    },
+    "open": {
+      "before": "m5 9 7 7 7-7",
+      "during": "m5 9 7 7 7-7",
+      "target": [
+        526,
+        36
+      ],
+      "accessibility": "- button \"Start date\" [expanded]"
+    },
+    "task-folder": {
+      "before": "M3 7V5h7l2 2h9v12H3Z",
+      "during": "M3 7V5h7l2 2h9v12H3Z",
+      "target": [
+        166.88,
+        24
+      ],
+      "accessibility": "- button \"Projects/Canopy survey\""
+    },
+    "picker-folder": {
+      "before": "M3 7V5h7l2 2h9v12H3Z",
+      "during": "M3 7V5h7l2 2h9v12H3Z",
+      "target": [
+        621,
+        35
+      ],
+      "accessibility": "- button \"Samples\""
+    },
+    "changed-location": {
+      "before": "M3 7V5h7l2 2h9v12H3Z",
+      "during": "M3 7V5h7l2 2h9v12H3Z",
+      "target": [
+        215.7,
+        24
+      ],
+      "accessibility": "- button \"Projects/Canopy survey/Samples\""
+    },
+    "quick-task": {
+      "before": "M12 5v14 M5 12h14",
+      "during": "M12 5v14 M5 12h14",
+      "target": [
+        166.66,
+        66
+      ],
+      "accessibility": "- button \"Create task…\""
+    },
+    "quick-create": {
+      "before": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "during": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "target": [
+        166.67,
+        66
+      ],
+      "accessibility": "- button \"Create note…\""
+    },
+    "append": {
+      "before": "M13 21H4V3h9l4 4v2 M12 3v5h5 M10 19l1-4 8-8 3 3-8 8z",
+      "during": "M13 21H4V3h9l4 4v2 M12 3v5h5 M10 19l1-4 8-8 3 3-8 8z",
+      "target": [
+        166.67,
+        66
+      ],
+      "accessibility": "- button \"Add to note…\""
+    },
+    "sort": {
+      "before": "M7 20V4m-4 4 4-4 4 4 M17 4v16m-4-4 4 4 4-4",
+      "during": "M7 20V4m-4 4 4-4 4 4 M17 4v16m-4-4 4 4 4-4",
+      "target": [
+        41,
+        36
+      ],
+      "accessibility": "- button \"Sort by\""
+    },
+    "new-note": {
+      "before": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "during": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "target": [
+        41,
+        36
+      ],
+      "accessibility": "- button \"New note\" [disabled]"
+    },
+    "new-folder": {
+      "before": "M3 7V5h7l2 2h9v12H3ZM12 10v6m-3-3h6",
+      "during": "M3 7V5h7l2 2h9v12H3ZM12 10v6m-3-3h6",
+      "target": [
+        41,
+        36
+      ],
+      "accessibility": "- button \"New folder\""
+    },
+    "rail-hide": {
+      "before": "M3 4h18v16H3z M9 4v16 M17 9l-3 3 3 3",
+      "during": "M3 4h18v16H3z M9 4v16 M17 9l-3 3 3 3",
+      "target": [
+        26,
+        26
+      ],
+      "accessibility": "- button \"Hide workspace rail\" [expanded]"
+    },
+    "rail-show": {
+      "before": "M3 4h18v16H3z M9 4v16 M13 9l3 3-3 3",
+      "during": "M3 4h18v16H3z M9 4v16 M13 9l3 3-3 3",
+      "target": [
+        26,
+        26
+      ],
+      "accessibility": "- button \"Show workspace rail\""
+    },
+    "tree-down": {
+      "before": "m5 9 7 7 7-7",
+      "during": "m5 9 7 7 7-7",
+      "target": [
+        36,
+        36
+      ],
+      "accessibility": "- button \"Collapse Samples\" [expanded]"
+    },
+    "tree-right": {
+      "before": "m9 5 7 7-7 7",
+      "during": "m15 5-7 7 7 7",
+      "target": [
+        36,
+        36
+      ],
+      "accessibility": "- button \"Expand Archive\""
+    },
+    "folder": {
+      "before": "M3 7V5h7l2 2h9v12H3Z",
+      "during": "M3 7V5h7l2 2h9v12H3Z",
+      "target": [
+        100.52,
+        35
+      ],
+      "accessibility": "- button \"Samples\""
+    },
+    "note": {
+      "before": "M6 3h8l4 4v14H6Z M14 3v5h4 M9 12h6 M9 16h6",
+      "during": "M6 3h8l4 4v14H6Z M14 3v5h4 M9 12h6 M9 16h6",
+      "target": [
+        137.8,
+        35
+      ],
+      "accessibility": "- button \"Notebook.md\""
+    },
+    "file": {
+      "before": "M6 3h8l4 4v14H6Z M14 3v5h4",
+      "during": "M6 3h8l4 4v14H6Z M14 3v5h4",
+      "target": [
+        101.09,
+        35
+      ],
+      "accessibility": "- button \"Field.jpg\""
+    },
+    "tab-close": {
+      "before": "m6 6 12 12 M18 6 6 18",
+      "during": "m6 6 12 12 M18 6 6 18",
+      "target": [
+        24,
+        24
+      ],
+      "accessibility": "- button \"Close Notebook.md\""
+    }
+  }
+}

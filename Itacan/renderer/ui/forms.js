@@ -1,20 +1,8 @@
+import { field } from './field.js';
 import { el, button, report } from './elements.js';
 import { showDialog } from './dialog.js';
 import {workspaceName} from '../workspace/context.js';
 
-export function field(parent, label, type = 'text', value = '', choices) {
-  const wrap = el('label', 'field', label);
-  const input = el(choices ? 'select' : type === 'textarea' ? 'textarea' : 'input');
-  input.setAttribute('aria-label', label);
-  if (choices) for (const choice of choices) input.add(new Option(choice || 'None', choice));
-  else if (input.tagName === 'INPUT') input.type = type;
-  input.value = value;
-  wrap.append(input); parent.append(wrap);
-  return input;
-}
-export function confirmAction(title, description, label) {
-  return showDialog({ title, description, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true }] });
-}
 // Walk one folder at a time, shared by filing, task references, Plan and moves.
 export async function pickPath(ctx, title, kind, start = '', { fields, onSelect, confirm = 'Choose', commit } = {}) {
   const body = el('div', kind === 'location' ? 'path-picker task-location-picker' : 'path-picker');
@@ -48,7 +36,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
           selected = item.path;
           for (const other of list.querySelectorAll('[aria-pressed]')) other.setAttribute('aria-pressed',String(other === row));
           await onSelect?.(selected);syncConfirm();
-        }, { symbol: 'note' });
+        }, { symbol: item.kind });
         row.setAttribute('aria-pressed', String(selected === item.path));
         list.append(row);
       }

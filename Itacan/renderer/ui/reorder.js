@@ -1,7 +1,7 @@
 import { button, report } from './elements.js';
 
 export function reorderHandle(label,variant='quiet') {
-  const handle=button('↕',()=>{},{variant});
+  const handle=button('↕',()=>{},{variant:variant+' icon-command'});
   handle.draggable=true;handle.dataset.reorder='';
   handle.setAttribute('aria-label',label);
   handle.title='Drag to reorder, or press Alt+Up or Alt+Down';

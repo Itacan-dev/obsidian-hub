@@ -261,48 +261,6 @@
     gap: 8px;
 }
 
-.home-project-tab-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px;
-}
-
-.hub-expansion-header .home-project-tab-buttons { flex-wrap: nowrap; }
-
-/* Equal button widths within each selector, sized to its widest label. */
-.home-project-tab-buttons > .hub-panel-selectors {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: 1fr;
-    width: max-content;
-}
-
-/* Shared project controls */
-
-.home-project-tab {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-
-    line-height: 1;
-
-    font-size: var(--hub-font-compact);
-    font-weight: 650;
-
-    color: var(--text-muted);
-    cursor: pointer;
-
-}
-
-
-/* Shared hover */
-
-.home-project-tab:where(:hover:not(:disabled)) {
-    color: var(--text-normal);
-}
-
-
 
 /* ---------- PROJECT CARDS ---------- */
 
@@ -472,17 +430,7 @@
     display: none;
 }
 
-.home-resource-toggle {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding-inline: 5px;
-}
 
-.home-resource-toggle svg {
-    width: 14px;
-    height: 14px;
-}
 
 .home-projects.is-resources-collapsed .home-resource-heading {
     color: var(--text-muted);
@@ -784,7 +732,7 @@
     justify-content: center;
 
     line-height: 0;
-    
+
     transform: translateY(1px);
 }
 
@@ -808,53 +756,6 @@
     --home-calendar-column-gap: var(--hub-task-card-gap, 12px);
 }
 
-.home-dashboard :is(
-    .home-focus-edit,
-    .home-task-clear-completed,
-    .home-calendar-today,
-    .hub-task-add
-) {
-    /* Native + Task icon, gap, label slot, and shared inline padding. */
-    width:calc(15px + 4px + 4ch + 20px);
-    height:var(--hub-panel-control-height);
-    min-height:var(--hub-panel-control-height);
-    box-sizing: border-box;
-    justify-content: center;
-    text-align: center;
-}
-
-.home-calendar-today {
-    margin-left: auto;
-    padding: 3px 9px;
-
-    color: var(--text-muted);
-    font-size: var(--hub-font-secondary);
-    font-weight: 600;
-}
-
-
-.home-calendar-today:hover:not(:disabled) {
-    color: var(--text-normal);
-}
-
-
-.home-calendar-today:disabled {
-    opacity: 0.42;
-    cursor: default;
-}
-
-
-.home-calendar-body {
-    display: flex;
-    flex-direction: column;
-}
-
-.home-calendar-body > .home-empty {
-    padding-inline: var(--home-calendar-row-inset);
-}
-
-
-.home-calendar-week + .home-calendar-week,
 .home-calendar-day + .home-calendar-day {
     margin-top: var(--size-4-2, 8px);
 }
@@ -937,14 +838,6 @@
     color: var(--text-warning);
 }
 
-
-.home-calendar-loading {
-    padding: 10px var(--home-calendar-row-inset) 4px;
-
-    color: var(--text-muted);
-    font-size: var(--hub-font-secondary);
-    text-align: center;
-}
 
 /* TODAY AT A GLANCE */
 

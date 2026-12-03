@@ -1,0 +1,4 @@
+> itacan@0.4.0-internal.1 design-lab
+> node test/design-lab/launch.mjs
+Observed window: Itacan · Design laboratory
+Window closed normally. Launcher exit code 0. Temporary build and profile removed.

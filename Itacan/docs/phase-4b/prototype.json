@@ -1,0 +1,518 @@
+[
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "greeting",
+    "selector": "h1.home-greeting",
+    "preference": "host default",
+    "tag": "H1",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "26.4px",
+    "weight": "700",
+    "line": "31.68px",
+    "tracking": "-0.396px",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "projectCard",
+    "selector": "div.home-project-title",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "20.8px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "hidden",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "resourceCard",
+    "selector": "div.home-resource-title",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "19.2px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "task",
+    "selector": "span.home-task-text",
+    "preference": "host default",
+    "tag": "SPAN",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "18.144px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "date",
+    "selector": "div.home-calendar-day-heading",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "12.48px",
+    "weight": "600",
+    "line": "17.472px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Semibold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "event",
+    "selector": "div.home-calendar-title",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "18.144px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "hidden",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "support",
+    "selector": "div.home-context",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "12.48px",
+    "weight": "600",
+    "line": "18.72px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Semibold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "history",
+    "selector": "div.home-recent-title",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "17.472px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "empty",
+    "selector": "div.home-calendar-day-empty",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "11.52px",
+    "weight": "400",
+    "line": "17.28px",
+    "tracking": "normal",
+    "style": "italic",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Italic"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "compact",
+    "selector": "button.home-progress-nav",
+    "preference": "host default",
+    "tag": "BUTTON",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "800",
+    "line": "16px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "nowrap",
+    "overflow": "visible",
+    "client": 28,
+    "scroll": 125,
+    "faces": [
+      "SegoeUIBlack"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "section",
+    "selector": "div.home-subtitle",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "14.4px",
+    "weight": "700",
+    "line": "21.6px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "root",
+    "selector": "html",
+    "preference": "host default",
+    "tag": "HTML",
+    "family": "\"Times New Roman\"",
+    "size": "16px",
+    "weight": "400",
+    "line": "normal",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1440,
+    "scroll": 1440,
+    "faces": []
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "panel",
+    "selector": ".hub-panel-heading-label",
+    "preference": "host default",
+    "tag": "H2",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 211,
+    "scroll": 211,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "workspace",
+    "selector": ".project-title",
+    "preference": "host default",
+    "tag": "H1",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "26.4px",
+    "weight": "700",
+    "line": "31.68px",
+    "tracking": "-0.396px",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "file",
+    "selector": ".hub-explorer-detail-name",
+    "preference": "host default",
+    "tag": "SPAN",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "20.16px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1101,
+    "scroll": 1101,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "timestamp",
+    "selector": ".hub-explorer-time",
+    "preference": "host default",
+    "tag": "SPAN",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "10.56px",
+    "weight": "400",
+    "line": "15.84px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "nowrap",
+    "overflow": "hidden",
+    "client": 122,
+    "scroll": 141,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "modal",
+    "selector": ".hub-window-title",
+    "preference": "host default",
+    "tag": "H2",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "21.93px",
+    "weight": "680",
+    "line": "26.316px",
+    "tracking": "-0.24123px",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 526,
+    "scroll": 526,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "input",
+    "selector": ".hub-task-title-input",
+    "preference": "host default",
+    "tag": "TEXTAREA",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "660",
+    "line": "20.8px",
+    "tracking": "-0.128px",
+    "style": "normal",
+    "whiteSpace": "pre-wrap",
+    "overflow": "hidden",
+    "client": 524,
+    "scroll": 524,
+    "faces": []
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "standard",
+    "selector": ".mod-cta",
+    "preference": "host default",
+    "tag": "BUTTON",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "12.48px",
+    "weight": "400",
+    "line": "normal",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "nowrap",
+    "overflow": "visible",
+    "client": 524,
+    "scroll": 524,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "label",
+    "selector": ".hub-capture-field-title",
+    "preference": "host default",
+    "tag": "LABEL",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "600",
+    "line": "17.472px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 526,
+    "scroll": 526,
+    "faces": [
+      "SegoeUI-Semibold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "menu",
+    "selector": ".menu-item-title",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13px",
+    "weight": "400",
+    "line": "16.9px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "nowrap",
+    "overflow": "visible",
+    "client": 159,
+    "scroll": 159,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "prose",
+    "selector": ".audit-prose",
+    "preference": "host default",
+    "tag": "P",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "docHeading",
+    "selector": ".audit-doc-heading",
+    "preference": "host default",
+    "tag": "H2",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "23.392px",
+    "weight": "680",
+    "line": "28.0704px",
+    "tracking": "-0.257312px",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 1361,
+    "scroll": 1361,
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "code",
+    "selector": ".audit-code",
+    "preference": "host default",
+    "tag": "CODE",
+    "family": "\"??\", \"??\", ui-monospace, SFMono-Regular, \"Cascadia Mono\", \"Roboto Mono\", \"DejaVu Sans Mono\", \"Liberation Mono\", Menlo, Monaco, Consolas, \"Source Code Pro\", monospace",
+    "size": "14px",
+    "weight": "400",
+    "line": "21px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 0,
+    "scroll": 0,
+    "faces": [
+      "CascadiaMonoRoman"
+    ]
+  },
+  {
+    "view": "Current host and Hub CSS fixture",
+    "role": "editor",
+    "selector": ".cm-line",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 0,
+    "scroll": 90,
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Live Preview fixture",
+    "role": "editor",
+    "selector": ".cm-line",
+    "preference": "host default",
+    "tag": "DIV",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "whiteSpace": "normal",
+    "overflow": "visible",
+    "client": 0,
+    "scroll": 90,
+    "faces": [
+      "SegoeUI"
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+npm.cmd : []
+En línea: 15 Carácter: 1
++ npm.cmd run test:desktop *> docs/phase-3/logs/desktop-final.txt
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 8000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })[22m
+
+    at C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\test\desktop.mjs:468:74 {
+  log: [
+    "  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1

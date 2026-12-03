@@ -1,0 +1,21 @@
+purpose,application,name_hint,parent,visual_element,path_bbox_without_stroke,target,stroke_css,glyph_center_minus_target_center_y,text_range,leading_icon_to_text
+Create task,Hub,Add task,span.hub-icon-action-glyph,16 × 16,9.33 × 9.33,28 × 26,1.33,0.0,—,
+Create task,Standalone,Add task,button.button,17 × 17,9.92 × 9.92,102.89 × 36,1.17,0.0,51.89 × 17,8.0
+Choose sort order,Hub,Sort by,span.hub-icon-action-glyph,16 × 16,12 × 10.67,28 × 26,1.33,0.0,—,
+Choose sort order,Standalone,Sort by,button.button.icon-command,17 × 17,11.33 × 8.5,41 × 36,1.17,0.0,—,
+Set task importance,Hub,Set importance,span,16 × 16,10.67 × 13.33,488 × 32,1.33,0.0,89.92 × 18,12
+Set task importance,Standalone,Set importance,button.button.quiet,17 × 17,10.63 × 13.1,526 × 36,1.17,0.0,90.05 × 17,9
+Disclose task importance,Hub,Set importance,span.hub-task-config-chevron,16 × 16,4 × 8,488 × 32,1.33,-1.5,89.92 × 18,
+Disclose task importance,Standalone,Set importance,button.button.quiet,17 × 17,4.96 × 9.92,526 × 36,1.17,0.0,90.05 × 17,
+Dismiss window,Hub,,div.modal-header-button.mod-raised.clickable-icon,16 × 16,8 × 8,24 × 24,1.33,0.0,—,
+Dismiss window,Standalone,Close dialog,button.button.icon-button,17 × 17,8.5 × 8.5,28 × 28,1.17,0.0,—,
+Document rail toggle,Hub,Close folder bar,button.hub-rail-toggle.clickable-icon,14 × 16,10.5 × 10.5,24 × 24,1.17,0.0,—,
+Document rail toggle,Standalone,Hide workspace rail,button.button.icon-button.rail-toggle,17 × 17,4.96 × 9.92,26 × 26,1.17,0.0,—,
+Document tab close,Hub,,div.workspace-tab-header-inner-close-button,16 × 16,8 × 8,—,1.33,,—,
+Document tab close,Standalone,Close Western sampling station afternoon calibration and reference Observations.md,button.button.tab-close,14 × 14,7 × 7,24 × 24,0.96,-2.09,—,
+Folder identity,Hub,Projects/Canopy survey,span.hub-explorer-icon,17 × 17,14.17 × 12.04,301 × 32,1.42,0.0,86.69 × 18,6
+Folder identity,Standalone,Canopy survey,button.button.type-body,17 × 17,12.75 × 9.92,141.3 × 36.3,1.17,-0.01,90.3 × 19,8.0
+Complete task,Hub,Complete task: Task,div.project-task-row.hub-planned-task-row,native box 16 × 16,—,16 × 16,,,—,
+Complete task,Standalone,Task complete,label.check-target,native box 13 × 13,—,24 × 24,,,—,
+Period navigation (week / year),Hub,Previous week,span.hub-icon-action-glyph,16 × 16,4 × 8,28 × 26,1.33,0.0,—,
+Period navigation (week / year),Standalone,Previous year,div.actions.progress-years,text range 4.28 × 17,—,24 × 24.19,,,4.28 × 17,

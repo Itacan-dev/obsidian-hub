@@ -73,7 +73,11 @@ export function livePreview(buffer) {
             return false;
           }
         }
-        if (/^ATXHeading/.test(name)) marks.push(Decoration.line({class:'live-heading'}).range(state.doc.lineAt(node.from).from));
+        const heading=/^(?:ATX|Setext)Heading([1-6])$/.exec(name);
+        if (heading) marks.push(Decoration.line({class:'live-heading live-h'+heading[1]}).range(state.doc.lineAt(node.from).from));
+        if (name==='InlineCode' || name==='FencedCode' || name==='CodeBlock') {
+          marks.push(Decoration.mark({class:'live-code'}).range(node.from,node.to));
+        }
         if (name==='Emphasis' || name==='StrongEmphasis') {
           marks.push(Decoration.mark({tagName:name==='Emphasis'?'em':'strong'}).range(node.from,node.to));
         }

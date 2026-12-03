@@ -1,0 +1,2124 @@
+[
+  {
+    "view": "Task editing",
+    "mounted": true,
+    "vars": {
+      "radius-s": "4px",
+      "radius-m": "8px",
+      "radius-l": "12px",
+      "radius-xl": "24px",
+      "button-radius": "5px",
+      "input-radius": "5px",
+      "checkbox-radius": "4px",
+      "modal-radius": "12px",
+      "input-border-width": "1px",
+      "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+      "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "scheme": "dark",
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "rootFont": "16px",
+    "dataset": {},
+    "rows": {
+      ".modal": {
+        "pseudo": {},
+        "box": {
+          "x": 440,
+          "y": 228.38,
+          "width": 560,
+          "height": 443.25
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "16px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal-content": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 256.63,
+          "width": 526,
+          "height": 398
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-window-title": {
+        "pseudo": {},
+        "box": {
+          "x": 505,
+          "y": 261.47,
+          "width": 478,
+          "height": 26.31
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-capture-header": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 256.63,
+          "width": 526,
+          "height": 36
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-task-dialog-actions": {
+        "pseudo": {},
+        "box": {
+          "x": 681.77,
+          "y": 618.63,
+          "width": 301.23,
+          "height": 36
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "hub-modal-form",
+            "clip",
+            {
+              "x": 457,
+              "y": 325.63,
+              "width": 526,
+              "height": 329
+            }
+          ],
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-task-dialog-actions button": {
+        "pseudo": {},
+        "box": {
+          "x": 681.77,
+          "y": 618.63,
+          "width": 95.08,
+          "height": 36
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)"
+        ],
+        "radius": [
+          "6px",
+          "6px",
+          "6px",
+          "6px"
+        ],
+        "outline": "rgb(251, 70, 76) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "auto",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "4px 16px",
+        "clip": [
+          [
+            "hub-modal-form",
+            "clip",
+            {
+              "x": 457,
+              "y": 325.63,
+              "width": 526,
+              "height": 329
+            }
+          ],
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-modal-separator": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 308.63,
+          "width": 526,
+          "height": 1
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal input": {
+        "pseudo": {},
+        "box": {
+          "x": 482,
+          "y": 366.63,
+          "width": 16,
+          "height": 16
+        },
+        "border": [
+          "1px solid rgb(102, 102, 102)",
+          "1px solid rgb(102, 102, 102)",
+          "1px solid rgb(102, 102, 102)",
+          "1px solid rgb(102, 102, 102)"
+        ],
+        "radius": [
+          "4px",
+          "4px",
+          "4px",
+          "4px"
+        ],
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "hub-modal-body hub-scrollbar",
+            "hidden auto",
+            {
+              "x": 452,
+              "y": 325.63,
+              "width": 548,
+              "height": 260
+            }
+          ],
+          [
+            "hub-modal-form",
+            "clip",
+            {
+              "x": 457,
+              "y": 325.63,
+              "width": 526,
+              "height": 329
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal textarea": {
+        "pseudo": {},
+        "box": {
+          "x": 510,
+          "y": 358.63,
+          "width": 455,
+          "height": 18
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "5px",
+          "5px",
+          "5px",
+          "5px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "auto",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "hub-modal-body hub-scrollbar",
+            "hidden auto",
+            {
+              "x": 452,
+              "y": 325.63,
+              "width": 548,
+              "height": 260
+            }
+          ],
+          [
+            "hub-modal-form",
+            "clip",
+            {
+              "x": 457,
+              "y": 325.63,
+              "width": 526,
+              "height": 329
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal button.mod-cta": {
+        "pseudo": {},
+        "box": {
+          "x": 887.92,
+          "y": 618.63,
+          "width": 95.08,
+          "height": 36
+        },
+        "border": [
+          "0px solid rgb(138, 92, 245)",
+          "0px solid rgb(138, 92, 245)",
+          "0px solid rgb(138, 92, 245)",
+          "0px solid rgb(138, 92, 245)"
+        ],
+        "radius": [
+          "6px",
+          "6px",
+          "6px",
+          "6px"
+        ],
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(124, 73, 243)",
+        "appearance": "auto",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "4px 16px",
+        "clip": [
+          [
+            "hub-modal-form",
+            "clip",
+            {
+              "x": 457,
+              "y": 325.63,
+              "width": 526,
+              "height": 329
+            }
+          ],
+          [
+            "modal hub-task-dialog hub-task-compact-dialog hub-task-live-dialog hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 228.38,
+              "width": 560,
+              "height": 443.25
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      }
+    }
+  },
+  {
+    "view": "Settings",
+    "mounted": true,
+    "vars": {
+      "radius-s": "4px",
+      "radius-m": "8px",
+      "radius-l": "12px",
+      "radius-xl": "24px",
+      "button-radius": "5px",
+      "input-radius": "5px",
+      "checkbox-radius": "4px",
+      "modal-radius": "12px",
+      "input-border-width": "1px",
+      "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+      "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "scheme": "dark",
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "rootFont": "16px",
+    "dataset": {},
+    "rows": {
+      ".modal": {
+        "pseudo": {},
+        "box": {
+          "x": 230,
+          "y": 67.5,
+          "width": 980,
+          "height": 765
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "16px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal-content": {
+        "pseudo": {},
+        "box": {
+          "x": 247,
+          "y": 95.75,
+          "width": 946,
+          "height": 719.75
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-window-title": {
+        "pseudo": {},
+        "box": {
+          "x": 305,
+          "y": 95.75,
+          "width": 864,
+          "height": 26.31
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ],
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-settings-header": {
+        "pseudo": {},
+        "box": {
+          "x": 247,
+          "y": 95.75,
+          "width": 946,
+          "height": 52.47
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ],
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-settings-body": {
+        "pseudo": {},
+        "box": {
+          "x": 247,
+          "y": 181.22,
+          "width": 946,
+          "height": 634.28
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ],
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-settings-panel": {
+        "pseudo": {},
+        "box": {
+          "x": 437,
+          "y": 181.22,
+          "width": 756,
+          "height": 634.28
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "auto",
+        "boxSizing": "border-box",
+        "padding": "4px 8px 20px 24px",
+        "clip": [
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ],
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-modal-separator": {
+        "pseudo": {},
+        "box": {
+          "x": 247,
+          "y": 164.22,
+          "width": 946,
+          "height": 1
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ],
+          [
+            "modal hub-settings-dialog",
+            "hidden",
+            {
+              "x": 230,
+              "y": 67.5,
+              "width": 980,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal select": {
+        "pseudo": {},
+        "box": {
+          "x": 999,
+          "y": 342.81,
+          "width": 174,
+          "height": 30
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "5px",
+          "5px",
+          "5px",
+          "5px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(255, 255, 255, 0.09) 0px 0.5px 0.5px 0.5px inset, rgba(0, 0, 0, 0.15) 0px 2px 4px 0px, rgba(0, 0, 0, 0.1) 0px 1px 1.5px 0px, rgba(0, 0, 0, 0.2) 0px 1px 2px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px",
+        "fill": "rgb(51, 51, 51)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px 29.952px 0px 9.984px",
+        "clip": [
+          [
+            "hub-settings-panel",
+            "auto",
+            {
+              "x": 437,
+              "y": 181.22,
+              "width": 756,
+              "height": 634.28
+            }
+          ],
+          [
+            "modal-content hub-settings-content hub-button-scope",
+            "hidden",
+            {
+              "x": 247,
+              "y": 95.75,
+              "width": 946,
+              "height": 719.75
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": true
+      }
+    }
+  },
+  {
+    "view": "Confirmation",
+    "mounted": true,
+    "vars": {
+      "radius-s": "4px",
+      "radius-m": "8px",
+      "radius-l": "12px",
+      "radius-xl": "24px",
+      "button-radius": "5px",
+      "input-radius": "5px",
+      "checkbox-radius": "4px",
+      "modal-radius": "12px",
+      "input-border-width": "1px",
+      "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+      "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "scheme": "dark",
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "rootFont": "16px",
+    "dataset": {},
+    "rows": {
+      ".hub-capture-confirmation": {
+        "pseudo": {},
+        "box": {
+          "x": 510,
+          "y": 348.14,
+          "width": 420,
+          "height": 203.72
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "auto",
+        "boxSizing": "border-box",
+        "padding": "16px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal button.mod-warning": {
+        "pseudo": {},
+        "box": {
+          "x": 834.8,
+          "y": 498.86,
+          "width": 78.2,
+          "height": 36
+        },
+        "border": [
+          "1px solid rgb(251, 70, 76)",
+          "1px solid rgb(251, 70, 76)",
+          "1px solid rgb(251, 70, 76)",
+          "1px solid rgb(251, 70, 76)"
+        ],
+        "radius": [
+          "6px",
+          "6px",
+          "6px",
+          "6px"
+        ],
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(251, 70, 76)",
+        "appearance": "auto",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "4px 16px",
+        "clip": [
+          [
+            "modal-content hub-button-scope hub-capture-content hub-capture-form-scope",
+            "hidden",
+            {
+              "x": 527,
+              "y": 376.39,
+              "width": 386,
+              "height": 158.47
+            }
+          ],
+          [
+            "modal hub-capture-confirmation",
+            "auto",
+            {
+              "x": 510,
+              "y": 348.14,
+              "width": 420,
+              "height": 203.72
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal": {
+        "pseudo": {},
+        "box": {
+          "x": 510,
+          "y": 348.14,
+          "width": 420,
+          "height": 203.72
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "auto",
+        "boxSizing": "border-box",
+        "padding": "16px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal-content": {
+        "pseudo": {},
+        "box": {
+          "x": 527,
+          "y": 376.39,
+          "width": 386,
+          "height": 158.47
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-capture-confirmation",
+            "auto",
+            {
+              "x": 510,
+              "y": 348.14,
+              "width": 420,
+              "height": 203.72
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-capture-header": {
+        "pseudo": {},
+        "box": {
+          "x": 527,
+          "y": 376.39,
+          "width": 386,
+          "height": 56.47
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-button-scope hub-capture-content hub-capture-form-scope",
+            "hidden",
+            {
+              "x": 527,
+              "y": 376.39,
+              "width": 386,
+              "height": 158.47
+            }
+          ],
+          [
+            "modal hub-capture-confirmation",
+            "auto",
+            {
+              "x": 510,
+              "y": 348.14,
+              "width": 420,
+              "height": 203.72
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-modal-separator": {
+        "pseudo": {},
+        "box": {
+          "x": 527,
+          "y": 448.86,
+          "width": 386,
+          "height": 1
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content hub-button-scope hub-capture-content hub-capture-form-scope",
+            "hidden",
+            {
+              "x": 527,
+              "y": 376.39,
+              "width": 386,
+              "height": 158.47
+            }
+          ],
+          [
+            "modal hub-capture-confirmation",
+            "auto",
+            {
+              "x": 510,
+              "y": 348.14,
+              "width": 420,
+              "height": 203.72
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      }
+    }
+  },
+  {
+    "view": "Planner",
+    "mounted": true,
+    "vars": {
+      "radius-s": "4px",
+      "radius-m": "8px",
+      "radius-l": "12px",
+      "radius-xl": "24px",
+      "button-radius": "5px",
+      "input-radius": "5px",
+      "checkbox-radius": "4px",
+      "modal-radius": "12px",
+      "input-border-width": "1px",
+      "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+      "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "scheme": "dark",
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "rootFont": "16px",
+    "dataset": {},
+    "rows": {
+      ".hub-planner-window": {
+        "pseudo": {},
+        "box": {
+          "x": 310,
+          "y": 67.5,
+          "width": 820,
+          "height": 765
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "clip",
+        "boxSizing": "border-box",
+        "padding": "24px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal": {
+        "pseudo": {},
+        "box": {
+          "x": 310,
+          "y": 67.5,
+          "width": 820,
+          "height": 765
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "clip",
+        "boxSizing": "border-box",
+        "padding": "24px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal-content": {
+        "pseudo": {},
+        "box": {
+          "x": 335,
+          "y": 103.75,
+          "width": 770,
+          "height": 703.75
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "clip",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-plans-window hub-planner-window",
+            "clip",
+            {
+              "x": 310,
+              "y": 67.5,
+              "width": 820,
+              "height": 765
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-window-title": {
+        "pseudo": {},
+        "box": {
+          "x": 385,
+          "y": 103.75,
+          "width": 692,
+          "height": 26.31
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content",
+            "clip",
+            {
+              "x": 335,
+              "y": 103.75,
+              "width": 770,
+              "height": 703.75
+            }
+          ],
+          [
+            "modal hub-plans-window hub-planner-window",
+            "clip",
+            {
+              "x": 310,
+              "y": 67.5,
+              "width": 820,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": true,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-capture-header": {
+        "pseudo": {},
+        "box": {
+          "x": 335,
+          "y": 103.75,
+          "width": 770,
+          "height": 54.81
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px 28px 0px 0px",
+        "clip": [
+          [
+            "modal-content",
+            "clip",
+            {
+              "x": 335,
+              "y": 103.75,
+              "width": 770,
+              "height": 703.75
+            }
+          ],
+          [
+            "modal hub-plans-window hub-planner-window",
+            "clip",
+            {
+              "x": 310,
+              "y": 67.5,
+              "width": 820,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-modal-separator": {
+        "pseudo": {},
+        "box": {
+          "x": 335,
+          "y": 174.56,
+          "width": 770,
+          "height": 1
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal-content",
+            "clip",
+            {
+              "x": 335,
+              "y": 103.75,
+              "width": 770,
+              "height": 703.75
+            }
+          ],
+          [
+            "modal hub-plans-window hub-planner-window",
+            "clip",
+            {
+              "x": 310,
+              "y": 67.5,
+              "width": 820,
+              "height": 765
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal input": {
+        "pseudo": {},
+        "box": {
+          "x": 668.83,
+          "y": 778.5,
+          "width": 102.33,
+          "height": 28
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)"
+        ],
+        "radius": [
+          "5px",
+          "5px",
+          "5px",
+          "5px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(46, 46, 46)",
+        "appearance": "auto",
+        "overflow": "clip",
+        "boxSizing": "border-box",
+        "padding": "4px 4px 4px 24px",
+        "clip": [
+          [
+            "hub-plans hub-planner hub-button-scope",
+            "hidden",
+            {
+              "x": 335,
+              "y": 191.56,
+              "width": 770,
+              "height": 615.94
+            }
+          ],
+          [
+            "modal-content",
+            "clip",
+            {
+              "x": 335,
+              "y": 103.75,
+              "width": 770,
+              "height": 703.75
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal button.mod-cta": {
+        "pseudo": {},
+        "box": {
+          "x": 1008.25,
+          "y": 777.5,
+          "width": 96.73,
+          "height": 30
+        },
+        "border": [
+          "1px solid rgb(138, 92, 245)",
+          "1px solid rgb(138, 92, 245)",
+          "1px solid rgb(138, 92, 245)",
+          "1px solid rgb(138, 92, 245)"
+        ],
+        "radius": [
+          "6px",
+          "6px",
+          "6px",
+          "6px"
+        ],
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(124, 73, 243)",
+        "appearance": "auto",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "4px 12px",
+        "clip": [
+          [
+            "hub-plans hub-planner hub-button-scope",
+            "hidden",
+            {
+              "x": 335,
+              "y": 191.56,
+              "width": 770,
+              "height": 615.94
+            }
+          ],
+          [
+            "modal-content",
+            "clip",
+            {
+              "x": 335,
+              "y": 103.75,
+              "width": 770,
+              "height": 703.75
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      }
+    }
+  },
+  {
+    "view": "Project wizard",
+    "mounted": true,
+    "vars": {
+      "radius-s": "4px",
+      "radius-m": "8px",
+      "radius-l": "12px",
+      "radius-xl": "24px",
+      "button-radius": "5px",
+      "input-radius": "5px",
+      "checkbox-radius": "4px",
+      "modal-radius": "12px",
+      "input-border-width": "1px",
+      "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+      "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+    },
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "scheme": "dark",
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "rootFont": "16px",
+    "dataset": {},
+    "rows": {
+      ".modal": {
+        "pseudo": {},
+        "box": {
+          "x": 440,
+          "y": 319.88,
+          "width": 560,
+          "height": 260.25
+        },
+        "border": [
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)",
+          "1px solid rgb(63, 63, 63)"
+        ],
+        "radius": [
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "rgba(0, 0, 0, 0.07) 0px 1.8px 7.3px 0px, rgba(0, 0, 0, 0.114) 0px 6.3px 24.7px 0px, rgba(0, 0, 0, 0.2) 0px 30px 90px 0px",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "none",
+        "overflow": "hidden",
+        "boxSizing": "border-box",
+        "padding": "16px",
+        "clip": [
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".modal-content": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 348.13,
+          "width": 526,
+          "height": 215
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 319.88,
+              "width": 560,
+              "height": 260.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-window-title": {
+        "pseudo": {},
+        "box": {
+          "x": 515,
+          "y": 350.97,
+          "width": 468,
+          "height": 26.31
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 319.88,
+              "width": 560,
+              "height": 260.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-project-wizard": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 348.13,
+          "width": 526,
+          "height": 215
+        },
+        "border": [
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 319.88,
+              "width": 560,
+              "height": 260.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-project-wizard button": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 413.13,
+          "width": 484,
+          "height": 30
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)",
+          "1px solid rgb(51, 51, 51)"
+        ],
+        "radius": [
+          "6px",
+          "6px",
+          "6px",
+          "6px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgb(28, 28, 28)",
+        "appearance": "auto",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "4px 12px",
+        "clip": [
+          [
+            "hub-modal-body hub-scrollbar",
+            "hidden auto",
+            {
+              "x": 452,
+              "y": 413.13,
+              "width": 536,
+              "height": 150
+            }
+          ],
+          [
+            "modal hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 319.88,
+              "width": 560,
+              "height": 260.25
+            }
+          ]
+        ],
+        "focused": true,
+        "pressed": null,
+        "disabled": false
+      },
+      ".hub-modal-separator": {
+        "pseudo": {},
+        "box": {
+          "x": 457,
+          "y": 396.13,
+          "width": 526,
+          "height": 1
+        },
+        "border": [
+          "1px solid rgb(51, 51, 51)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)",
+          "0px none rgb(218, 218, 218)"
+        ],
+        "radius": [
+          "0px",
+          "0px",
+          "0px",
+          "0px"
+        ],
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "shadow": "none",
+        "fill": "rgba(0, 0, 0, 0)",
+        "appearance": "none",
+        "overflow": "visible",
+        "boxSizing": "border-box",
+        "padding": "0px",
+        "clip": [
+          [
+            "modal hub-modal-window",
+            "hidden",
+            {
+              "x": 440,
+              "y": 319.88,
+              "width": 560,
+              "height": 260.25
+            }
+          ],
+          [
+            "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+            "clip",
+            {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900
+            }
+          ]
+        ],
+        "focused": false,
+        "pressed": null,
+        "disabled": false
+      }
+    }
+  }
+]

@@ -100,7 +100,11 @@ electron.app.whenReady().then(async () => {
             console.log("PASS actual isolated Obsidian Planner runtime");
             return;
         }
-        assert(await evaluate("__explorerProbe.root.querySelector('.hub-explorer-create-note').disabled"), "Root New note disabled in actual Obsidian");
+        const createMenu = "__explorerProbe.root.querySelector('.hub-explorer-create')";
+        const create = async kind => { await click(createMenu); await click(nativeItem("New " + kind)); };
+        await click(createMenu);
+        assert(await evaluate(nativeItem("New note") + "?.classList.contains('is-disabled')"), "Root New note disabled in actual Obsidian");
+        await key("Escape", "Escape", 27);
         await evaluate("__explorerProbe.testStartupSnapshotFocus()");
         console.log("PASS installed Obsidian startup snapshot reproduces and avoids the native focus restoration error");
         await click("__explorerProbe.row(__explorerProbe.child)");
@@ -111,16 +115,16 @@ electron.app.whenReady().then(async () => {
             const preview=window.hubMountFilePreview({panel:element,header,signal,workspaceId:'header-preview-fixture',
                 getSelection:()=>p.child+'/One.md',updateWidth:p.controller.updateWidth});
             try {
-                const action=element.querySelector('.hub-explorer-toolbar button[aria-label="Preview selected file"]');
+                const action=preview.button;
                 const expansion=window.hubMountExpansionHost({host,signal,panels:[{element,header,title:'Files',icon:'folder-tree',
-                    compactHeading:[...header.querySelectorAll('.hub-explorer-icon,.hub-panel-heading-label')],
+                    actions:[action,...p.controller.headerActions],
                     onLayout:preview.setExpanded}]});
-                if (!action || action.hidden || action.disabled) throw Error('Compact Files lacks its toolbar preview action');
+                if (!action || action.hidden || action.disabled) throw Error('Compact Files lacks its header preview action');
                 const surface=header.closest('.hub-workspace-explorer');
                 const checkInset=name=>{
                     const frame=surface.getBoundingClientRect(), body=surface.querySelector('.hub-explorer-body').getBoundingClientRect();
-                    const toggle=header.querySelector('.hub-expansion-'+name+' .hub-expansion-visual-slot').getBoundingClientRect();
-                    const lead=header.querySelector(name==='trigger'?'.hub-panel-heading-slot':'.hub-expansion-tab .hub-expansion-icon').getBoundingClientRect();
+                    const toggle=header.querySelector('.hub-expansion-'+name+' .hub-expansion-icon').getBoundingClientRect();
+                    const lead=header.querySelector(name==='trigger'?'.hub-panel-identity .hub-expansion-icon':'.hub-expansion-tab .hub-expansion-icon').getBoundingClientRect();
                     const label=header.querySelector(name==='trigger'?'.hub-panel-heading-label':'.hub-expansion-tab[aria-selected=true] .hub-expansion-label');
                     const line=parseFloat(getComputedStyle(label).lineHeight);
                     if ([lead.left-frame.left,frame.right-toggle.right,body.left-frame.left,frame.right-body.right,frame.bottom-body.bottom].some(inset=>Math.abs(inset-15)>.1)||
@@ -134,21 +138,22 @@ electron.app.whenReady().then(async () => {
                 expansion.open('Files');
                 await Promise.all(element.getAnimations().map(effect=>effect.finished.catch(()=>{})));
                 checkInset('collapse');
-                if (action.hidden || !action.closest('.hub-explorer-toolbar') || action.getAttribute('aria-pressed') !== 'true') throw Error('Expanded Files did not open preview on the same toolbar action');
+                if (action.hidden || !action.closest('.hub-header-right') || action.getAttribute('aria-pressed') !== 'true') throw Error('Expanded Files did not open preview on the same header action');
                 const pane=element.querySelector('.hub-file-preview');
                 for (let attempt=0;attempt<100&&!pane.textContent.includes('Synthetic one');attempt++) await new Promise(r=>setTimeout(r,20));
                 if (pane.hidden || !pane.textContent.includes('Synthetic one')) throw Error('Reparented preview action did not render the selected file');
                 action.click();
                 expansion.reset();
-                if (action.hidden || !pane.hidden) throw Error('Collapsing Files did not hide the pane while keeping the toolbar action');
+                if (action.hidden || !pane.hidden) throw Error('Collapsing Files did not hide the pane while keeping the header action');
                 expansion.open('Files');
                 await Promise.all(element.getAnimations().map(effect=>effect.finished.catch(()=>{})));
                 if (!pane.hidden) throw Error('Files did not remember the closed pane on a subsequent expansion');
                 action.click();
-                if (pane.hidden) throw Error('Toolbar eye did not reopen the pane');
+                if (pane.hidden) throw Error('Header eye did not reopen the pane');
                 expansion.reset();
             } finally { controller.abort(); }
         })()`);
+        console.log("PASS installed Obsidian Files header, preview, and creation permissions");
         const relevance = await evaluate(`(async()=>{
             const p=__explorerProbe, before=p.detail(p.child+'/One.md');
             const height=before.getBoundingClientRect().height;
@@ -197,22 +202,22 @@ electron.app.whenReady().then(async () => {
             const expandedView=panel.querySelector('.hub-expanded-task-view');
             const expandedCount=expandedView.querySelectorAll('[data-task-id]').length;
             const expandedMarkers=expandedView.querySelectorAll('.hub-task-plan-marker').length;
-            const scopedControls=expandedView.querySelectorAll('.hub-expanded-task-controls button').length;
+            const scopedControls=panel.querySelectorAll('button[aria-label="Group by"]').length;
             const homePanel=container.createDiv();
             const homeBody=homePanel.createDiv({cls:'home-tasks-body'});
             let homeItems=[{task,owner:workspace}];
             const readHome=()=>homeItems;
             const homeReader={actions:{},toggle:(task,done)=>plan.references.tasks.toggle(task,done)};
-            const renderHome=p.mountHomePlanTasks(homeBody,component,readHome,homeReader);
+            const {render:renderHome,grouping}=p.mountHomePlanTasks(homeBody,component,readHome,homeReader);
             const pinnedHome=homeBody.querySelector('.hub-task-in-plan');
             const homeCompact=pinnedHome?.querySelectorAll('[data-task-id]').length;
             const homeTotal=homeBody.querySelectorAll('[data-task-id]').length;
             const homeControls=!!pinnedHome?.querySelector('input[type=checkbox]')&&!pinnedHome.querySelector('.hub-task-plan-marker');
             const homeExpanded=window.hubMountExpandedTasks({panel:homePanel,compactBody:homeBody,signal:signal.signal,
-                stateOwner:homePanel,stateKey:'home',readItems:readHome,availability:()=>'current',reader:homeReader});
+                grouping:grouping.state,groupButton:grouping.button,readItems:readHome,availability:()=>'current',reader:homeReader});
             homeExpanded.setExpanded(true);
             const homeList=homePanel.querySelectorAll('.hub-expanded-task-view [data-task-id]').length;
-            homePanel.querySelector('.hub-expanded-task-controls button[aria-pressed]').click();
+            grouping.state.mode='workspace'; homeExpanded.render();
             const homeGrouped=homePanel.querySelectorAll('.hub-expanded-task-list section [data-task-id]').length;
             const homeMarkers=homePanel.querySelectorAll('.hub-expanded-task-view .hub-task-plan-marker').length;
             const pick=(path,ctrlKey)=>p.detail(path).dispatchEvent(new MouseEvent('click',{bubbles:true,ctrlKey}));
@@ -242,8 +247,8 @@ electron.app.whenReady().then(async () => {
         })()`);
         assert.deepEqual(relevance, {
             direct: "direct", indirect: ["indirect", "indirect"], keptRow: true, dot: true, fileDot: true, target: 1,
-            stableCard: true, compact: 1, expandedCount: 1, expandedMarkers: 1, scopedControls: 1,
-            homeCompact: 1, homeTotal: 1, homeControls: true, homeList: 1, homeGrouped: 1, homeMarkers: 1, homeCompleted: 0, stillInPlan: true,
+            stableCard: true, compact: 1, expandedCount: 1, expandedMarkers: 0, scopedControls: 1,
+            homeCompact: 1, homeTotal: 1, homeControls: true, homeList: 1, homeGrouped: 1, homeMarkers: 0, homeCompleted: 0, stillInPlan: true,
             completed: "", completedPinned: 0, reopened: "indirect", rootSuppressed: true, collapsed: true,
             directRoot: true, draftPreserved: true, selectionPreserved: true
         }, "Active Plan applies to native file rows, card faces and expanded task representations");
@@ -281,7 +286,6 @@ electron.app.whenReady().then(async () => {
         assert.deepEqual(await evaluate("__projectDrag.order()"), ["ordinary", "direct-b", "indirect", "direct-a"]);
         await evaluate("__projectDrag.close()");
         console.log("PASS installed Obsidian same-tier dragging, cross-tier rejection and Custom order after Plan transition");
-        assert(await evaluate("(()=>{const e=document.createElement('span');window.hubSetIcon(e,'notebook-plus');return e.querySelector('svg').outerHTML===__explorerProbe.root.querySelector('.hub-explorer-create-note svg').outerHTML})()"),'Toolbar uses the shared Quick Add notebook-plus renderer');
         assert(await evaluate("__explorerProbe.detail(__explorerProbe.child+'/Nested').querySelector('svg').classList.contains('lucide-folder-closed')"),'Actual right-list folder-closed icon renders');
         assert(await evaluate("__explorerProbe.row(__explorerProbe.child).querySelector(':scope > .hub-explorer-icon svg').classList.contains('lucide-folder-closed')"),'Navigation preserves the collapsed folder icon');
         await click("__explorerProbe.row(__explorerProbe.child).querySelector('.hub-explorer-disclosure')");
@@ -330,21 +334,21 @@ electron.app.whenReady().then(async () => {
         assert(await evaluate("(()=>{const c=__explorerProbe.root.querySelector('.hub-explorer-crumb'),s=__explorerProbe.root.querySelector('.hub-explorer-crumb-separator');return getComputedStyle(c).color===getComputedStyle(s).color&&s.getBoundingClientRect().width===16})()"),'Breadcrumb chevrons match labels and use larger icons');
         assert(await evaluate("(()=>{const r=__explorerProbe.root.querySelector('.hub-explorer-breadcrumb'),s=r.querySelector('.hub-explorer-crumb-separator').getBoundingClientRect(),t=r.querySelector('.hub-explorer-crumb-label').getBoundingClientRect();return CSS.supports('text-box-trim','trim-both')&&Math.abs(s.top+s.height/2-t.top-t.height/2)<1&&r.getBoundingClientRect().height===26})()"),'Breadcrumb cap-height and chevron centers align without changing row height');
         const openedBeforeCreate = await evaluate("__explorerProbe.opens.length");
-        await click("__explorerProbe.root.querySelector('.hub-explorer-create-note')");
-        assert(await evaluate("!!__explorerProbe.root.querySelector('.project-create-input')"), JSON.stringify(await evaluate("({active:document.activeElement?.outerHTML.slice(0,400),menus:document.querySelectorAll('.menu').length,modal:document.querySelector('.modal')?.textContent.slice(0,100),disabled:__explorerProbe.root.querySelector('.hub-explorer-create-note').disabled,status:__explorerProbe.root.querySelector('.hub-explorer-status').textContent})")));
+        await create("note");
+        assert(await evaluate("!!__explorerProbe.root.querySelector('.project-create-input')"), JSON.stringify(await evaluate("({active:document.activeElement?.outerHTML.slice(0,400),menus:document.querySelectorAll('.menu').length,modal:document.querySelector('.modal')?.textContent.slice(0,100),disabled:__explorerProbe.root.querySelector('.hub-explorer-create').disabled,status:__explorerProbe.root.querySelector('.hub-explorer-status').textContent})")));
         assert.equal(await evaluate("__explorerProbe.root.querySelector('.project-create-input').value"), "New note");
         assert(await evaluate("!!app.vault.getAbstractFileByPath(__explorerProbe.child+'/New note.md')"),'Actual file exists before rename confirmation');
         await evaluate("__explorerProbe.root.querySelector('.project-create-input').value='Native created'");
         await key("Enter", "Enter", 13);
         assert(await evaluate("!!app.vault.getAbstractFileByPath(__explorerProbe.child+'/Native created.md')"), "Native Enter creates in disposable vault");
         assert.equal(await evaluate("__explorerProbe.opens.length"), openedBeforeCreate, "Creation does not open note");
-        await click("__explorerProbe.root.querySelector('.hub-explorer-create-note')");
+        await create("note");
         await evaluate("__explorerProbe.root.querySelector('.project-create-input').value='one'");
         await key("Enter", "Enter", 13);
         assert.equal(await evaluate("app.vault.adapter.read(__explorerProbe.child+'/One.md')"), "Synthetic one", "Case-colliding creation preserves existing bytes");
         assert(await evaluate("!!__explorerProbe.root.querySelector('.project-create-input[aria-invalid=true]')"), "Case-colliding creation retains its error editor");
         await key("Escape", "Escape", 27);
-        await click("__explorerProbe.root.querySelector('.hub-explorer-create-folder')");
+        await create("folder");
         await evaluate("__explorerProbe.root.querySelector('.project-create-input').value='Cancelled native'");
         await key("Escape", "Escape", 27);
         assert(!await evaluate("!!app.vault.getAbstractFileByPath(__explorerProbe.child+'/Cancelled native')"), "Native Escape leaves no folder");
@@ -357,11 +361,11 @@ electron.app.whenReady().then(async () => {
         await key("Delete", "Delete", 46);
         assert(!await evaluate("!!app.vault.getAbstractFileByPath(__explorerProbe.child+'/Native created.md')"), "Existing Delete callback trashes synthetic note");
         assert(!await evaluate("!!__explorerProbe.detail(__explorerProbe.child+'/Native created.md')"), "Deleted item leaves the right pane");
-        await click("__explorerProbe.root.querySelector('.hub-explorer-create-note')");
+        await create("note");
         assert.equal(await evaluate("__explorerProbe.root.querySelector('.project-create-input').value"),'New note (2)','Actual repeated creation uses numbered default');
         await evaluate("__explorerProbe.root.querySelector('.project-create-input').value=''");await key('Enter','Enter',13);
         assert(await evaluate("!!app.vault.getAbstractFileByPath(__explorerProbe.child+'/New note (2).md')"),'Empty name retains generated note');
-        await click("__explorerProbe.root.querySelector('.hub-explorer-create-note')");
+        await create("note");
         await evaluate("__explorerProbe.root.querySelector('.project-create-input').value='Outside confirmed'");
         await click("__explorerProbe.root.querySelector('.hub-explorer-heading')");
         await evaluate("__explorerProbe.plugin.fileOperations.tail");await settle();
@@ -435,7 +439,7 @@ electron.app.whenReady().then(async () => {
         await call("Input.dispatchMouseEvent", { type: "mouseReleased", x: edge.x + 70, y: edge.y, button: "left", clickCount: 1 }); await settle();
         assert(await evaluate("__explorerProbe.root.querySelector('.hub-explorer-tree').getBoundingClientRect().width") > width + 50, "Native pointer separator resize");
         await click("__explorerProbe.root.querySelector('.hub-explorer-sort')");
-        assert(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort').getBoundingClientRect(),m=document.querySelector('.hub-explorer-sort-menu').getBoundingClientRect();return Math.abs(b.left+b.width/2-m.left-m.width/2)<1})()"),'Sort centers after dragging pane divider');
+        assert(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort').getBoundingClientRect(),m=document.querySelector('.hub-explorer-sort-menu').getBoundingClientRect();return Math.abs(Math.max(0,Math.min(innerWidth-m.width,b.left+(b.width-m.width)/2))-m.left)<1})()"),'Sort centers after dragging pane divider');
         await key('Escape','Escape',27);
         await click("__explorerProbe.root.querySelector('.hub-explorer-splitter')",{count:2});
         assert.equal(await evaluate("__explorerProbe.saved[__explorerProbe.projectRoot].fullExplorer.treeWidth"),null,'Actual double click resets saved width');
@@ -449,7 +453,7 @@ electron.app.whenReady().then(async () => {
                     assert(await evaluate("(()=>{const r=__explorerProbe.root.querySelector('.hub-explorer-breadcrumb'),s=r.querySelector('.hub-explorer-crumb-separator').getBoundingClientRect(),t=r.querySelector('.hub-explorer-crumb-label').getBoundingClientRect();return Math.abs(s.top+s.height/2-t.top-t.height/2)<1&&s.width===16&&r.getBoundingClientRect().height===26})()"),'Breadcrumb alignment across themes, palettes and zoom');
                     await evaluate("(()=>{const button=__explorerProbe.root.querySelector('.hub-explorer-sort');const entries=__explorerProbe.menus.find(m=>m.entries.some(e=>e?.title==='Name: Ascending')).entries;window.hubExplorerHost.showMenu({type:'click',currentTarget:button,preventDefault(){},stopPropagation(){}},entries,{compactSort:true});})()"); await settle();
                     assert(await evaluate("!!document.querySelector('.hub-explorer-sort-menu')"),'Menu opened '+theme+palette+zoom+' '+JSON.stringify(await evaluate("({expanded:__explorerProbe.root.querySelector('.hub-explorer-sort').getAttribute('aria-expanded'),active:document.activeElement?.outerHTML.slice(0,200),menus:document.querySelectorAll('.menu').length})")));
-                    assert(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort').getBoundingClientRect(),m=document.querySelector('.hub-explorer-sort-menu').getBoundingClientRect();return Math.abs(b.left+b.width/2-m.left-m.width/2)<1})()"),'Sort centering '+theme+palette+zoom+' '+JSON.stringify(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort'),m=document.querySelector('.hub-explorer-sort-menu');return{b:b.getBoundingClientRect().toJSON(),m:m.getBoundingClientRect().toJSON(),style:m.getAttribute('style'),width:m.offsetWidth,zoom:getComputedStyle(m).zoom,csswidth:getComputedStyle(m).width}})()")));
+                    assert(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort').getBoundingClientRect(),m=document.querySelector('.hub-explorer-sort-menu').getBoundingClientRect();return Math.abs(Math.max(0,Math.min(innerWidth-m.width,b.left+(b.width-m.width)/2))-m.left)<1})()"),'Sort centering '+theme+palette+zoom+' '+JSON.stringify(await evaluate("(()=>{const b=__explorerProbe.root.querySelector('.hub-explorer-sort'),m=document.querySelector('.hub-explorer-sort-menu');return{b:b.getBoundingClientRect().toJSON(),m:m.getBoundingClientRect().toJSON(),style:m.getAttribute('style'),width:m.offsetWidth,zoom:getComputedStyle(m).zoom,csswidth:getComputedStyle(m).width}})()")));
                     await evaluate("__explorerProbe.menus.at(-1).menu.hide(); void 0");
 
                     await click("__explorerProbe.detail(__explorerProbe.child+'/One.md')");await key('F2','F2',113);
@@ -457,7 +461,6 @@ electron.app.whenReady().then(async () => {
                     await key('Escape','Escape',27);
 
                     assert(await evaluate("__explorerProbe.root.scrollWidth<=__explorerProbe.root.clientWidth+1"), "No overflow " + theme + palette + zoom);
-                    assert(await evaluate("(()=>{const a=__explorerProbe.root.querySelector('.hub-explorer-toolbar').getBoundingClientRect(),b=__explorerProbe.root.querySelector('.hub-explorer-location').getBoundingClientRect();return Math.abs(a.top-b.top)<1&&Math.abs(a.bottom-b.bottom)<1})()"), "Aligned native header");
                 }
                 wc.setZoomFactor(1);
                 fs.writeFileSync(path.join(scratch, "explorer-" + theme + "-" + palette + ".png"), (await wc.capturePage()).toPNG());

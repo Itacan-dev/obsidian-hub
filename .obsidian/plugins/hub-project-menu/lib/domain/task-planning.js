@@ -1,5 +1,5 @@
 "use strict";
-const { parseLocalISODate, validLocalTime, localDateTime, taskDateLabel, taskDateRangeLabel } = require("./dates");
+const { localISODate, parseLocalISODate, validLocalTime, localDateTime, taskDateLabel, taskDateRangeLabel } = require("./dates");
 function taskCaptureSource(value) {
     if (!value || typeof value !== "object" || Array.isArray(value))
         return null;
@@ -87,4 +87,27 @@ function taskGroups(items, now = new Date()) {
     future.sort((a, b) => a.task.fromDate.localeCompare(b.task.fromDate) || compare(a, b));
     return { active: active.map(x => x.item), future: future.map(x => x.item), completed: completed.map(x => x.item) };
 }
-module.exports = { taskCaptureSource, taskStartDate, taskIsFuture, taskDatePresentation, taskIsOverdue, taskMetadata, validateTaskMetadata, taskGroups };
+function groupPanelTasks(items, mode, now) {
+    if (mode === "none") return [{ items }];
+    const today = localISODate(now);
+    const nextDay = new Date(now);
+    nextDay.setDate(now.getDate() + 1);
+    const tomorrow = localISODate(nextDay);
+    const byDue = ["Overdue", "Today", "Tomorrow", "Later", "No due date"];
+    const groups = new Map();
+    for (const item of items) {
+        const task = item.task ?? item;
+        const due = task.dueDate;
+        const owner = task.nativeReference?.owner;
+        const label = mode === "workspace" ? (item.owner?.name ?? item.owner?.label ?? owner?.id ?? "Workspace") :
+            !due ? "No due date" : taskIsOverdue(task, now) ? "Overdue" : due === today ? "Today" :
+                due === tomorrow ? "Tomorrow" : "Later";
+        const key = mode === "workspace" ? JSON.stringify([owner?.type, owner?.id]) : label;
+        if (!groups.has(key)) groups.set(key, { label, items: [] });
+        groups.get(key).items.push(item);
+    }
+    return [...groups.values()].sort((a, b) => mode === "workspace" ? a.label.localeCompare(b.label) :
+        byDue.indexOf(a.label) - byDue.indexOf(b.label));
+}
+
+module.exports = { groupPanelTasks, taskCaptureSource, taskStartDate, taskIsFuture, taskDatePresentation, taskIsOverdue, taskMetadata, validateTaskMetadata, taskGroups };

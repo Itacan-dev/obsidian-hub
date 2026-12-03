@@ -1,0 +1,345 @@
+{
+  "phase1": "../baselines/0.4.0-internal.1/screens",
+  "measurementsMatch": true,
+  "images": [
+    {
+      "file": "dark/desk.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/home-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/home.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/inbox-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/inbox.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/oath-active.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/oath-setup.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/oath-workspace.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/plan-picker.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/plan.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/project-create.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/project.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/quick-add.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/report-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/report.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/resource.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/settings.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/statistics.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/task-create.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "dark/task-edit.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/desk.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/home-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/home-narrow.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/home.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/inbox-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/inbox.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/oath-active.png",
+      "changedPixels": 8,
+      "bounds": [
+        32,
+        282,
+        1393,
+        290
+      ],
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "firstMaxChannelDelta": 1,
+      "firstSHA256": "d2413763c82366c9581c450023208a329b853ed05f63912a2cac060dccb59bd8",
+      "baselineSHA256": "bb30ac8444818a322c3cc11bfd9a4a2025f887af0c6ca43308b813c19e4a42dc",
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/oath-setup.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/oath-workspace.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/plan-picker.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/plan.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/project-create.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/project.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/quick-add.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/report-empty.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/report.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/resource.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/settings.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 8,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/statistics.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/task-create.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    },
+    {
+      "file": "light/task-edit.png",
+      "changedPixels": 0,
+      "bounds": null,
+      "repeatChangedPixels": 0,
+      "finalChangedPixels": 0,
+      "finalRepeatChangedPixels": 0
+    }
+  ],
+  "repeatMeasurementsMatch": true,
+  "finalMeasurementsMatch": true,
+  "finalRepeatMeasurementsMatch": true
+}

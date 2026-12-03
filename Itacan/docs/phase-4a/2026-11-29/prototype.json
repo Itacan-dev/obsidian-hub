@@ -1,0 +1,26 @@
+{
+  "light": {
+    "background-primary": "rgb(255, 255, 255)",
+    "background-secondary": "rgb(246, 246, 246)",
+    "background-modifier-border": "rgb(228, 228, 228)",
+    "text-normal": "rgb(34, 34, 34)",
+    "text-muted": "rgb(92, 92, 92)",
+    "interactive-accent": "rgb(152, 115, 247)",
+    "text-accent": "rgb(138, 92, 245)",
+    "text-on-accent": "rgb(255, 255, 255)",
+    "panel": "rgb(246, 246, 246)",
+    "card": "rgb(255, 255, 255)"
+  },
+  "dark": {
+    "background-primary": "rgb(28, 28, 28)",
+    "background-secondary": "rgb(40, 40, 40)",
+    "background-modifier-border": "rgb(51, 51, 51)",
+    "text-normal": "rgb(218, 218, 218)",
+    "text-muted": "rgb(179, 179, 179)",
+    "interactive-accent": "rgb(138, 92, 245)",
+    "text-accent": "rgb(166, 138, 249)",
+    "text-on-accent": "rgb(255, 255, 255)",
+    "panel": "rgb(40, 40, 40)",
+    "card": "rgb(28, 28, 28)"
+  }
+}

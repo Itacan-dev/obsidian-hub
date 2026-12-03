@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { randomUUID } = require('node:crypto');
-const { choices, shortcuts, periods, coverArt } = require('../contracts/preferences.cjs');
+const { defaults, choices, shortcuts, periods, coverArt } = require('../contracts/preferences.cjs');
 const { imageTypes, atomicReplace } = require('./library.cjs');
 const syncFs = require('node:fs');
 
@@ -22,7 +22,7 @@ function validateBindings(values, partial=false) {
 }
 
 async function setPreferences(state, values, library) {
-  const next = { ...state.settings };
+  const next = { theme:defaults.theme, accent:defaults.accent, ...state.settings };
   for (const [key, options] of Object.entries(choices)) {
     if (!(key in values)) continue;
     if (!options.includes(values[key])) throw Error('Unsupported preference: '+key);

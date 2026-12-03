@@ -6,7 +6,7 @@ const { createModalHeader, mountModalSeparators } = require("./window-title");
 const { mountPlanPresentation } = require("./plan-presentation");
 const { mountFinishPlan } = require("./plan-finish");
 const { localISODate, formatDate } = require("../domain/dates");
-const { planDay, shiftDay, orderPlans, planLabel, planTime, planClockTime } = require("../domain/plan-timeline");
+const { planDay, orderPlans, planLabel, planTime, planClockTime } = require("../domain/plan-timeline");
 
 const { setHubIcon } = require("./icons");
 const { createIconAction } = require("./controls");
@@ -27,32 +27,17 @@ function mountPlanDetails({ root, component, plan, record, scroller, interactive
     });
 }
 
-function mountPlans({ root, header, component, plugin, plannerButton, visible = true }) {
+function mountPlans({ root, component, plugin, plannerButton, visible = true }) {
     const plan = plugin.globalPlan;
     const today = () => localISODate(plan.now());
-    const modes = header.createDiv({ cls: "hub-panel-selectors hub-equal-selectors hub-plan-browser-modes", attr: { role: "group", "aria-label": "Plan browser layout" } });
-    const byPlan = button(modes, "Plans", () => switchMode("plans"));
-    const byDay = button(modes, "Days", () => switchMode("days"));
-    header.insertBefore(modes, plannerButton.parentElement);
     plannerButton.onclick = () => openPlanner(plugin, {
-        ...(showing ? (mode === "plans" && selectedId ? { planId: selectedId } : { date: day }) : {}),
+        ...(showing && selectedId ? { planId: selectedId } : {}),
         returnFocus: plannerButton
     });
     const columns = root.createDiv({ cls: "hub-plans-columns" });
     root.classList.add("hub-plans");
-    let mode = "plans", day = today(), selectedId = null, records = [], initialized = false;
-    let showing = visible, mounted, layoutKey, creating = false, createId;
-
-    function switchMode(next) {
-        if (next === mode) return;
-        const selected = records.find(record => record.id === selectedId);
-        if (next === "days" && selected) day = planDay(selected);
-        if (next === "plans" && (!selected || planDay(selected) !== day)) {
-            selectedId = records.find(record => planDay(record) === day)?.id ?? null;
-        }
-        mode = next;
-        refresh();
-    }
+    let day = today(), selectedId = null, records = [], initialized = false;
+    let showing = visible, mounted, layoutKey;
 
     function showPlan(id) {
         selectedId = id;
@@ -60,19 +45,11 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
         columns.querySelector(".hub-plans-center h3")?.focus({ preventScroll: true });
     }
 
-    function pane(label, cls = "", recenter) {
+    function pane(label, cls = "") {
         const section = columns.createEl("section", { cls: "hub-plans-pane " + cls, attr: { "aria-label": label } });
         const headerRow = section.createDiv({ cls: "hub-plan-date-row" });
         const heading = headerRow.createEl("h3", { attr: { tabindex: "-1" } });
-        if (recenter) {
-            section.classList.add("hub-plans-side-day");
-            const control = button(heading, label, recenter, "hub-button-plain hub-plans-day-heading");
-            control.setAttribute("aria-label", "Center " + label);
-            section.onclick = event => {
-                if (!event.target.closest("button, a, input, [role=button]") && root.ownerDocument.getSelection()?.isCollapsed !== false) recenter();
-            };
-        }
-        else heading.textContent = label;
+        heading.textContent = label;
         const body = section.createDiv({ cls: "hub-plans-scroll hub-scrollbar" });
         return { headerRow, body };
     }
@@ -128,12 +105,8 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
     }
 
     function refresh() {
-        root.hidden = modes.hidden = !showing;
+        root.hidden = !showing;
         if (!showing) return;
-        for (const [control, pressed] of [[byPlan, mode === "plans"], [byDay, mode === "days"]]) {
-            control.setAttribute("aria-pressed", String(pressed));
-            control.classList.toggle("is-active", pressed);
-        }
         const state = plan.published();
         records = orderPlans(Object.values(state.plansById).filter(record => planDay(record)));
         if (!initialized && records.length) {
@@ -141,21 +114,18 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
             selectedId = state.activePlanId ?? records.find(record => record.status === "scheduled")?.id ?? records.at(-1).id;
         }
         let index = records.findIndex(record => record.id === selectedId);
-        if (mode === "plans" && selectedId && index < 0) {
+        if (selectedId && index < 0) {
             selectedId = records.find(record => planDay(record) === day)?.id ?? null;
             index = records.findIndex(record => record.id === selectedId);
         }
         const selected = records[index];
-        if (mode === "plans" && selected) day = planDay(selected);
-        const dates = [shiftDay(day, -1), day, shiftDay(day, 1)];
-        const visibleRecords = mode === "days" ? records.filter(record => dates.includes(planDay(record))) : records;
-        const key = JSON.stringify([mode, day, today(), selectedId, visibleRecords.map(record => [
+        if (selected) day = planDay(selected);
+        const key = JSON.stringify([day, today(), selectedId, records.map(record => [
             record.id, record.status, record.scheduledAt, planDay(record),
-            mode === "plans" && record.id !== selectedId ? (record.content ?? record.snapshot).note : null
+            record.id !== selectedId ? (record.content ?? record.snapshot).note : null
         ])]);
         if (key === layoutKey) return;
-        const layoutClass = mode === "days" ? "is-by-day" : "is-by-plan";
-        const sameLayout = columns.classList.contains(layoutClass) && columns.dataset.anchor === (mode === "days" ? day : selectedId ?? day);
+        const sameLayout = columns.dataset.anchor === (selectedId ?? day);
         const scroll = sameLayout ? [...columns.querySelectorAll(".hub-plans-scroll")].map(body => body.scrollTop) : [];
         const focus = root.ownerDocument.activeElement;
         const focusedId = columns.contains(focus) ? focus?.closest("[data-record]")?.dataset.record : null;
@@ -164,47 +134,15 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
         mounted = new Component();
         mounted.load();
         columns.empty();
-        columns.className = "hub-plans-columns " + layoutClass;
-        columns.dataset.anchor = mode === "days" ? day : selectedId ?? day;
-        if (mode === "plans") {
-            const earlier = index < 0 ? records.filter(record => planDay(record) < day) : records.slice(0, index);
-            const later = index < 0 ? records.filter(record => planDay(record) > day) : records.slice(index + 1);
-            summaries(pane("Earlier").body, earlier.reverse(), "No earlier Plans");
-            const center = pane(formatDate(day, "full"), "hub-plans-center");
-            if (selected) details(center.body, selected);
-            else center.body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
-            summaries(pane("Later").body, later, "No later Plans");
-        } else {
-            for (const date of dates) {
-                const recenter = date === day ? undefined : () => {
-                    day = date;
-                    refresh();
-                    columns.querySelector(".hub-plans-center h3")?.focus({ preventScroll: true });
-                };
-                const cls = [date === today() ? "is-today" : "", date === day ? "hub-plans-center" : ""].join(" ");
-                const { headerRow, body } = pane(formatDate(date, "full"), cls, recenter);
-                if (date >= today()) {
-                    const add = createIconAction(headerRow, "Create Plan for " + formatDate(date, "full"), "plus", async () => {
-                        if (creating) return;
-                        creating = true;
-                        createId ??= crypto.randomUUID();
-                        try {
-                            const id = await plan.createPlannerPlan({ date, id: createId });
-                            createId = null;
-                            const returnFocus = columns.querySelector('[aria-label="' + add.getAttribute("aria-label") + '"]');
-                            openPlanner(plugin, { planId: id, returnFocus });
-                        } catch (error) {
-                            ownNoticeColors(new Notice(error.message));
-                        } finally {
-                            creating = false;
-                        }
-                    });
-                }
-                const entries = visibleRecords.filter(record => planDay(record) === date);
-                if (!entries.length) body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
-                for (const record of entries) details(body, record, { interactive: date === day });
-            }
-        }
+        columns.classList.add("is-by-plan");
+        columns.dataset.anchor = selectedId ?? day;
+        const earlier = index < 0 ? records.filter(record => planDay(record) < day) : records.slice(0, index);
+        const later = index < 0 ? records.filter(record => planDay(record) > day) : records.slice(index + 1);
+        summaries(pane("Earlier").body, earlier.reverse(), "No earlier Plans");
+        const center = pane(formatDate(day, "full"), "hub-plans-center");
+        if (selected) details(center.body, selected);
+        else center.body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
+        summaries(pane("Later").body, later, "No later Plans");
         [...columns.querySelectorAll(".hub-plans-scroll")].forEach((body, index) => { body.scrollTop = scroll[index] ?? 0; });
         if (focusedId && sameLayout) [...columns.querySelectorAll("button[data-record]")]
             .find(control => control.dataset.record === focusedId)?.focus({ preventScroll: true });
@@ -216,7 +154,15 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
     component.register(() => { win.clearInterval(clock); mounted?.unload(); });
     refresh();
     return {
-        setVisible(value) { showing = value; refresh(); }
+        setVisible(value) {
+            if (showing === value) return;
+            showing = value;
+            if (value) {
+                const presented = plan.active() ?? plan.readPlan(plan.finishedPreviewPlanId);
+                if (presented && planDay(presented)) { selectedId = presented.id; initialized = true; }
+            }
+            refresh();
+        }
     };
 }
 
@@ -242,6 +188,7 @@ class PlanModal extends Modal {
         });
         mountModalSeparators(this, { footer: this.contentEl.querySelector(".hub-planner-controls") });
         this.heading.focus({ preventScroll: true });
+        if (this.context.createNew) this.presentation.createNew();
     }
     onEscapeKey(event) {
         if (!event.defaultPrevented && this.presentation?.dismissTimePopover()) {
@@ -281,6 +228,7 @@ function openPlanner(plugin, context = {}) {
         // Ordinary repeated opens bring back the same window and its work.
         if (context.planId || context.date) plugin.planModal.presentation.reveal(context);
         plugin.planModal.heading.focus({ preventScroll: true });
+        if (context.createNew) plugin.planModal.presentation.createNew();
         return plugin.planModal;
     }
     const modal = plugin.planModal = new PlanModal(plugin, context);

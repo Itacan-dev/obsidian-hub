@@ -1,11 +1,11 @@
 import { el, button, report } from '../ui/elements.js';
-import { field, confirmAction } from '../ui/forms.js';
-import { showDialog } from '../ui/dialog.js';
+import { field } from '../ui/field.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
 import { menu } from '../ui/menu.js';
 import { fileAttachments, fileCapturedText } from './actions.js';
 
 export function inbox(ctx) {
-  const body = el('div','inbox');
+  const body = el('div','inbox divided-body');
   const aside = el('aside','inbox-sidebar');
   const toolbar = el('div','actions');
   const list = el('div','inbox-list');
@@ -95,7 +95,7 @@ export function inbox(ctx) {
     const picks = items.filter(i=>selected.has(i.id));
     if (!picks.length) { detail.append(el('p','empty',items.length?'Select an item to organize.':'No captures to show.')); return; }
     const first=picks[0], bulk=picks.length>1;
-    detail.append(el('h3','',bulk ? picks.length+(first.name?' files selected':' texts selected') : first.name ? 'File' : 'Text'));
+    detail.append(el('h3','type-section',bulk ? picks.length+(first.name?' files selected':' texts selected') : first.name ? 'File' : 'Text'));
     if (bulk) {
       if (first.name) for (const item of picks) detail.append(button('Deselect '+(item.name||item.text.split('\n')[0]),() => select(item,{ctrlKey:true})));
     } else if (first.name) {
@@ -110,7 +110,7 @@ export function inbox(ctx) {
       actions.append(button(text,() => act(() => fileCapturedText(ctx,kind,picks.map(p=>ctx.inbox.list().find(i=>i.id===p.id))))));
     }
     const remove=button('Delete',() => act(async () => {
-      if (!await confirmAction('Remove captures?',picks.map(i=>i.name || i.text).join('\n'),'Remove')) return;
+      if (!await confirmAction('Remove captures?',picks.map(i=>i.name || i.text).join('\n'),'Remove',{destructive:true})) return;
       for(const p of picks) {
         if(p.name) await fileAttachments(ctx,[p],false,true);
         else await ctx.inbox.remove({id:p.id});

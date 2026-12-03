@@ -9,7 +9,7 @@ export function showDialog({ title, description, content, actions, footerControl
   const form = el('form');
   const header = el('header', 'section-heading');
   const close = button('', () => submit({ value: null }), { variant: 'icon-button' });
-  close.append(icon('close'));
+  close.append(icon('dismissWindow'));
   close.setAttribute('aria-label', 'Close dialog');
   const titles = el('div','dialog-titles');
   titles.append(heading);
@@ -54,6 +54,7 @@ export function showDialog({ title, description, content, actions, footerControl
   }
   for (const action of actions) {
     const control = button(action.label, () => submit(action), { variant: action.primary ? 'primary' : '' });
+    if (action.destructive) control.dataset.destructive = '';
     footer.append(control);
   }
   form.onsubmit = event => { event.preventDefault(); if (primary) void submit(primary); };
@@ -68,7 +69,11 @@ export function showDialog({ title, description, content, actions, footerControl
   return answer;
 }
 
-export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create') {
+export function confirmAction(title, description, label, {destructive = false} = {}) {
+  return showDialog({ title, description, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, destructive }] });
+}
+
+export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit) {
   const label = el('label', 'field', 'Name');
   const input = el('input');
   input.required = true;
@@ -76,7 +81,8 @@ export async function askName(title, initial = '', submitLabel = initial ? 'Save
   input.value = initial;
   label.append(input);
   const answer = showDialog({ title, content: label, actions: [
-    { label: 'Cancel', value: null }, { label: submitLabel, value: true, primary: true }
+    { label: 'Cancel', value: null },
+    { label: submitLabel, value: true, primary: true, run: onSubmit && (() => onSubmit(input.value.trim())) }
   ] });
   input.select();
   return await answer ? input.value.trim() : null;

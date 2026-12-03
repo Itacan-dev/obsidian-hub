@@ -1,6 +1,5 @@
 import { el,button,report } from '../ui/elements.js';
-import { showDialog } from '../ui/dialog.js';
-import { confirmAction } from '../ui/forms.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
 import { taskRow,taskEditor,replaceTaskRow } from '../tasks/tasks.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { planPicker } from './picker.js';
@@ -31,7 +30,7 @@ function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=a
       const open=button(entry.label,async()=>{
         await before();
         if(await openEntry(ctx,entry)) leave();
-      },{variant:'quiet'});
+      },{variant:'quiet type-body'});
       open.disabled=!!entry.missing || entry.kind==='task' && !task;
       const status = entry.kind === 'task' ? entry.done == null ? 'State at day end unknown' : entry.done ? 'Completed' : 'Open' : '';
       const route = entry.kind === 'workspace' ? entry.ref.startsWith('Projects/')?'Project':'Resource' : entry.ref.split('/').slice(0,-1).join(' / ');
@@ -143,7 +142,7 @@ export function planPanel(ctx) {
     if(!ctx.plans.current())await ctx.plans.start({});
     await editor(ctx);
   });
-  header.append(el('h2','','Plan'),configure);
+  header.append(el('h2','type-panel','Plan'),configure);
   const excerpt=el('p','plan-excerpt multiline'), footer=el('footer','actions plan-footer');
   root.append(header,excerpt,body,footer);
   let historyOpen=false;

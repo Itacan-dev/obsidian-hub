@@ -1,0 +1,4766 @@
+[
+  {
+    "view": "Home",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Plan",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Projects",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 107.6875
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Home",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--list-row-padding",
+    "original": "var(--s2)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".plan-list li": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 68.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          562.4375,
+          585.4375
+        ],
+        "checkbox": [
+          568.4375,
+          581.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Inbox",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--list-row-padding",
+    "original": "var(--s2)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        },
+        ".inbox-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 63.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".plan-list li": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 68.703125
+        },
+        ".inbox-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 73.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          562.4375,
+          585.4375
+        ],
+        "checkbox": [
+          568.4375,
+          581.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".plan-list li": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 58.703125
+        },
+        ".inbox-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 63.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.4375,
+          580.4375
+        ],
+        "checkbox": [
+          563.4375,
+          576.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.390625,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Home",
+    "density": "Compact",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Plan",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Projects",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 99.6875
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Home",
+    "density": "Compact",
+    "owner": ":root[data-density=\"Compact\"]",
+    "property": "--list-row-padding",
+    "original": "var(--s1)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".plan-list li": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 68.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          559.4375,
+          582.4375
+        ],
+        "checkbox": [
+          565.4375,
+          578.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Inbox",
+    "density": "Compact",
+    "owner": ":root[data-density=\"Compact\"]",
+    "property": "--list-row-padding",
+    "original": "var(--s1)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        },
+        ".inbox-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 55.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".plan-list li": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 68.703125
+        },
+        ".inbox-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 73.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          559.4375,
+          582.4375
+        ],
+        "checkbox": [
+          565.4375,
+          578.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Calendar",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Plan",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Projects",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".plan-list li": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 50.703125
+        },
+        ".inbox-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 55.984375
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.4375,
+          573.4375
+        ],
+        "checkbox": [
+          556.4375,
+          569.4375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "calendar-agenda scroll-body",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.390625,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Resource",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Resource",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--list-row-padding",
+    "original": "var(--s2)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".file-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 52.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          562.40625,
+          585.40625
+        ],
+        "checkbox": [
+          568.40625,
+          581.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Resource",
+    "density": "Compact",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Resource",
+    "density": "Compact",
+    "owner": ":root[data-density=\"Compact\"]",
+    "property": "--list-row-padding",
+    "original": "var(--s1)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".file-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 52.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          559.40625,
+          582.40625
+        ],
+        "checkbox": [
+          565.40625,
+          578.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Project",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 107.6875
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Project",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--list-row-padding",
+    "original": "var(--s2)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".file-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 52.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          562.40625,
+          585.40625
+        ],
+        "checkbox": [
+          568.40625,
+          581.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 139.390625
+        },
+        ".progress-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 81.984375
+        },
+        ".file-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 42.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          557.40625,
+          580.40625
+        ],
+        "checkbox": [
+          563.40625,
+          576.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          32,
+          488.359375,
+          1361,
+          736
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Project",
+    "density": "Compact",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Tasks",
+          "left": 20,
+          "right": 20
+        },
+        {
+          "name": "Progress",
+          "left": 20,
+          "right": 20
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 99.6875
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Project",
+    "density": "Compact",
+    "owner": ":root[data-density=\"Compact\"]",
+    "property": "--list-row-padding",
+    "original": "var(--s1)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 149.390625
+        },
+        ".progress-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 91.984375
+        },
+        ".file-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 52.703125
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          559.40625,
+          582.40625
+        ],
+        "checkbox": [
+          565.40625,
+          578.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Files",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Tasks",
+          "left": 14,
+          "right": 14
+        },
+        {
+          "name": "Progress",
+          "left": 14,
+          "right": 14
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 131.390625
+        },
+        ".progress-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 73.984375
+        },
+        ".file-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 42.6875
+        }
+      },
+      "lines": {
+        "count": 3,
+        "first": [
+          550.40625,
+          573.40625
+        ],
+        "checkbox": [
+          556.40625,
+          569.40625
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "file-list",
+          "local": true
+        },
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        },
+        {
+          "owner": "scroll-body progress-history",
+          "local": true
+        }
+      ],
+      "controls": [
+        "3px 12px",
+        107.953125,
+        33
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 39.52px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          32,
+          485.359375,
+          1361,
+          733
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Desk",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 113.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          763.609375,
+          786.609375
+        ],
+        "checkbox": [
+          769.609375,
+          782.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 113.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          763.609375,
+          786.609375
+        ],
+        "checkbox": [
+          769.609375,
+          782.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 113.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          763.609375,
+          786.609375
+        ],
+        "checkbox": [
+          769.609375,
+          782.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Desk",
+    "density": "Comfortable",
+    "owner": ":root",
+    "property": "--list-row-padding",
+    "original": "var(--s2)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 113.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          763.609375,
+          786.609375
+        ],
+        "checkbox": [
+          769.609375,
+          782.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 123.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          768.609375,
+          791.609375
+        ],
+        "checkbox": [
+          774.609375,
+          787.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            8,
+            8
+          ],
+          "height": 113.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          763.609375,
+          786.609375
+        ],
+        "checkbox": [
+          769.609375,
+          782.609375
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "12px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Desk",
+    "density": "Compact",
+    "owner": ":root",
+    "property": "--panel-inset",
+    "original": "14px",
+    "value": "20px",
+    "before": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 105.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          758.703125,
+          781.703125
+        ],
+        "checkbox": [
+          764.703125,
+          777.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 105.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          758.703125,
+          781.703125
+        ],
+        "checkbox": [
+          764.703125,
+          777.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 105.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          758.703125,
+          781.703125
+        ],
+        "checkbox": [
+          764.703125,
+          777.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    }
+  },
+  {
+    "view": "Desk",
+    "density": "Compact",
+    "owner": ":root[data-density=\"Compact\"]",
+    "property": "--list-row-padding",
+    "original": "var(--s1)",
+    "value": "13px",
+    "before": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 105.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          758.703125,
+          781.703125
+        ],
+        "checkbox": [
+          764.703125,
+          777.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "during": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            13,
+            13
+          ],
+          "height": 123.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          767.703125,
+          790.703125
+        ],
+        "checkbox": [
+          773.703125,
+          786.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    },
+    "after": {
+      "headers": [
+        {
+          "name": "Tasks",
+          "left": 12,
+          "right": 12
+        }
+      ],
+      "rows": {
+        ".task-row": {
+          "block": [
+            4,
+            4
+          ],
+          "height": 105.6875
+        }
+      },
+      "lines": {
+        "count": 2,
+        "first": [
+          758.703125,
+          781.703125
+        ],
+        "checkbox": [
+          764.703125,
+          777.703125
+        ],
+        "beside": true,
+        "intact": true,
+        "fits": true
+      },
+      "scroll": [
+        {
+          "owner": "task-list scroll-body",
+          "local": true
+        }
+      ],
+      "controls": [
+        "5px 8px",
+        99.953125,
+        36
+      ],
+      "fieldPadding": "8px 12px",
+      "fonts": [
+        "700 32.9333px / 41.1667px system-ui, \"Segoe UI\", sans-serif",
+        "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif"
+      ],
+      "panelGap": "9px",
+      "allocation": [
+        [
+          0,
+          0,
+          564,
+          953.953125
+        ],
+        [
+          569,
+          0,
+          856,
+          953.953125
+        ]
+      ]
+    }
+  }
+]

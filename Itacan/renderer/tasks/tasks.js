@@ -1,8 +1,15 @@
 import { el, button, icon, report } from '../ui/elements.js';
-import { showDialog } from '../ui/dialog.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
-import { field, pickPath, confirmAction } from '../ui/forms.js';
+import { field } from '../ui/field.js';
+import { pickPath } from '../ui/forms.js';
+
+function checkTarget(input) {
+  const target = el('label','check-target');
+  target.append(input);
+  return target;
+}
 
 function propertyControl(parent, label, symbol, render, display) {
   const group = el('div','task-property');
@@ -14,22 +21,25 @@ function propertyControl(parent, label, symbol, render, display) {
     const open = section.hidden;
     if (!open) return close();
     parent.querySelector('button[aria-expanded=true]')?.click();
-    section.hidden = false;
-    trigger.setAttribute('aria-expanded','true');
+    setExpanded(true);
     render(section, close);
     section.querySelector('input,textarea,select')?.focus();
   }, {variant:'quiet'});
   function close() {
-    section.hidden = true;
+    setExpanded(false);
     section.replaceChildren();
-    trigger.setAttribute('aria-expanded','false');
     caption.textContent = display() || label;
     trigger.focus({preventScroll:true});
   }
   section.onkeydown = event => {
     if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); close(); }
   };
-  trigger.append(icon(symbol),caption,icon('chevron'));
+  function setExpanded(expanded) {
+    section.hidden = !expanded;
+    trigger.setAttribute('aria-expanded', String(expanded));
+    trigger.lastElementChild.replaceWith(icon(expanded ? 'discloseOpen' : 'discloseClosed'));
+  }
+  trigger.append(icon(symbol),caption,icon('discloseClosed'));
   trigger.setAttribute('aria-label',label);
   trigger.setAttribute('aria-controls',section.id);
   trigger.setAttribute('aria-expanded','false');
@@ -50,25 +60,27 @@ async function chooseSource(ctx,task,title) {
 }
 
 export async function taskEditor(ctx, original = {}, captureId) {
-  const body = el('div','task-form');
+  const body = el('div','task-form divided-body');
   const task = structuredClone(original);
   if(!task.id) task.owner ||= ctx.oaths.current()?.owner || ctx.workspaces.lastWorkspace() || ctx.workspaces.lastFolder()?.split('/').slice(0,2).join('/') || [...ctx.library.projects,...ctx.library.resources][0]?.path;
-  const card = el('section','task-preview panel');
+  const card = el('section','task-preview panel content-card');
   const title = el('input','text-input'); title.setAttribute('aria-label','Title'); title.value = task.title || '';
   const done = el('input'); done.type='checkbox'; done.checked=!!task.done;
   done.setAttribute('aria-label','Task complete');
-  const titleRow = el('div','task-title'); card.prepend(titleRow); titleRow.append(done,title);
+  const titleRow = el('div','task-title'); card.prepend(titleRow); titleRow.append(checkTarget(done),title);
   title.autofocus = true;
   title.required = true; title.placeholder = 'What needs doing?';
-  const location = button(task.location || task.owner || 'Choose workspace',async () => {
+  const locationLabel = el('span','',task.location || task.owner || 'Choose workspace');
+  const location = button('',async () => {
     const source=await chooseSource(ctx,task,'Task location');
     if (!source) return;
     Object.assign(task,source);
-    location.textContent = task.location || task.owner;
-  },{variant:'quiet',symbol:'folder'});
+    locationLabel.textContent = task.location || task.owner;
+  },{variant:'quiet type-meta',symbol:'folder'});
+  location.append(locationLabel);
   card.append(location);
   const checklist = el('details','task-checklist'); checklist.open = !!task.steps?.length;
-  const summary = el('summary','','Steps');
+  const summary = el('summary','label-nowrap','Steps');
   const steps = el('div','task-steps');
   reorderRows(steps,'.task-step',(row,index,items)=>{
     if(index>items.indexOf(row))items[index].after(row);else items[index].before(row);
@@ -84,14 +96,14 @@ export async function taskEditor(ctx, original = {}, captureId) {
     if (step.id) row.dataset.step=step.id;
     const check = el('input'); check.type = 'checkbox'; check.checked = !!step.done; check.setAttribute('aria-label','Step complete');
     const input = el('input','text-input'); input.value = step.text || ''; input.setAttribute('aria-label','Step text');
-    row.append(grip,check,input,button('Remove',() => { row.remove(); updateCount(); }));
+    row.append(grip,checkTarget(check),input,button('Remove',() => { row.remove(); updateCount(); }));
     check.onchange = updateCount; steps.append(row); updateCount(); return input;
   }
   (task.steps || []).forEach(addStep); updateCount();
   checklist.append(summary,steps,button('Add step',() => addStep().focus())); card.append(checklist);
   const props = el('div','task-properties');
   for (const [key,label] of [['start','Start date'],['due','Due date'],['until','Until date'],['planned','Planned date']]) {
-    propertyControl(props,label,'calendar',(pop,close) => {
+    propertyControl(props,label,'setDate',(pop,close) => {
       const fields=el('div','task-dates'); pop.append(fields);
       const date = field(fields,label,'date',task[key]);
       const time = field(fields,label.replace('date','time'),'time',task[key+'Time']);
@@ -101,13 +113,13 @@ export async function taskEditor(ctx, original = {}, captureId) {
     },() => task[key] && [task[key],task[key+'Time']].filter(Boolean).join(' '));
   }
   for (const [key,label] of [['importance','Set importance'],['description','Description']]) {
-    propertyControl(props,label,key==='importance'?'flag':'lines',(pop,close) => {
+    propertyControl(props,label,key==='importance'?'importance':'description',(pop,close) => {
       const input = field(pop,label,key === 'importance' ? 'select' : 'textarea',task[key] || '',
         key === 'importance' ? ['','Should do','Must do'] : undefined);
       pop.append(button('Cancel',close),button('Apply',() => { task[key] = input.value; close(); }));
     },() => task[key]);
   }
-  const repeatGroup = propertyControl(props,'Repeat task','repeat',(pop,close) => {
+  const repeatGroup = propertyControl(props,'Repeat task','recurrence',(pop,close) => {
     const repeat = field(pop,'Repeat frequency','select',task.repeat || '',['','daily','weekly']);
     const interval = field(pop,'Repeat interval','number',task.interval || 1);
     interval.min = 1; interval.max = 366; interval.step = 1;
@@ -122,7 +134,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
   body.append(card,props);
   const actions = [{label:'Cancel',value:false}];
   if (task.id) actions.unshift({label:'Delete task',value:true,run:async () => {
-    if (!await confirmAction('Delete task?',task.title,'Delete')) return false;
+    if (!await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) return false;
     await ctx.tasks.remove({id:task.id});
   }});
   actions.push({label:task.id ? 'Save' : 'Add task',primary:true,value:true,run:() => ctx.tasks.save({
@@ -145,10 +157,21 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     try { await ctx.tasks.setCompleted({id:task.id,done:check.checked}); afterChange(); }
     catch (e) { check.checked = task.done; report(e); } finally { toggling = false; }
   };
-  row.append(check,button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{variant:'quiet'}));
+  const entry=el('div','task-row-title');
+  row.append(entry);
+  entry.append(checkTarget(check),button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{variant:'quiet type-body'}));
   const schedule = [['start','From'],['until','Until'],['planned','Planned'],['due','Due']]
     .filter(([key])=>task[key]).map(([key,label])=>[label,task[key],task[key+'Time']].filter(Boolean).join(' '));
-  row.append(el('small','muted',[task.owner?.split('/').at(-1),task.importance,...schedule].filter(Boolean).join(' · ')));
+  const metadata = el('small','muted');
+  const owner = task.owner?.split('/').at(-1);
+  if (owner) metadata.append(owner);
+  if (task.importance) {
+    const importance = el('span','',task.importance);
+    importance.dataset.importance = task.importance;
+    metadata.append(owner ? ' · ' : '',importance);
+  }
+  if (schedule.length) metadata.append(metadata.hasChildNodes() ? ' · ' : '',schedule.join(' · '));
+  row.append(metadata);
   async function relink() {
     const source=await chooseSource(ctx,task,'Relink task source');
     if(!source)return;
@@ -182,14 +205,14 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     {label:'Add to plan',run:()=>ctx.plans.add({kind:'task',ref:task.id})},
     {label:'Relink source',run:relink},
     {label:'Edit',run:async()=>{await taskEditor(ctx,task);afterChange();}},
-    {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete')) {await ctx.tasks.remove({id:task.id});afterChange();}}}
+    {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
   ]);
   if (task.description) {
     const description=el('details'); description.append(el('summary','','Description'),el('p','multiline',task.description)); row.append(description);
   }
   if (task.steps?.length) {
     const steps = el('details','task-row-steps');
-    steps.append(el('summary','','Steps · '+task.steps.filter(s=>s.done).length+'/'+task.steps.length));
+    steps.append(el('summary','label-nowrap','Steps · '+task.steps.filter(s=>s.done).length+'/'+task.steps.length));
     task.steps.forEach((step,index) => {
       const label = el('label');
       const box = el('input'); box.type='checkbox'; box.checked=step.done;
@@ -219,16 +242,16 @@ export function replaceTaskRow(ctx,task,previous,active = document.activeElement
 export function taskPanel(ctx,owner,source) {
   const root = el('section','panel work-panel bounded-panel');
   const header = el('header','section-heading');
-  header.append(el('h2','','Tasks'),button('Add task',() => {
+  header.append(el('h2','type-panel','Tasks'),button('Add task',() => {
     const path=typeof source==='function' ? source() : source;
     return taskEditor(ctx,path ? {owner:ctx.workspaces.contextFor(path,owner),location:path} : {owner});
-  },{symbol:'plus'}));
+  },{symbol:'add'}));
   const list = el('div','task-list scroll-body'); root.append(header,list);
   const groups = new Map();
   for (const label of ['Oath','Open','Future','Window ended','Completed']) {
     const section = el(['Open','Oath'].includes(label) ? 'div' : 'details');
     if (label === 'Oath') section.append(el('strong','',label));
-    else if (label !== 'Open') section.append(el('summary'));
+    else if (label !== 'Open') section.append(el('summary','label-nowrap'));
     const rows = el('div');
     section.append(rows); list.append(section);
     groups.set(label,{section,rows});

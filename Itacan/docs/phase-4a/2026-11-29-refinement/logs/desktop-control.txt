@@ -1,0 +1,32 @@
+node : []
+En línea: 6 Carácter: 7
++ try { node $testEntry *> $controlLog } finally { Pop-Location }
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    height: 34,
+    width: 957.8125,
+    x: 25.59375,
++   y: 305
+-   y: 0
+  }
+
+    at file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/desktop.mjs:139:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { x: 25.59375, y: 305, width: 957.8125, height: 34 },
+  expected: { x: 25.59375, y: 0, width: 957.8125, height: 34 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

@@ -1,15 +1,16 @@
+import { bindAppearance } from '../ui/appearance.js';
 import preferences from '../../contracts/preferences.cjs';
 import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
-import { field, pickPath } from '../ui/forms.js';
+import { field } from '../ui/field.js';
+import { pickPath } from '../ui/forms.js';
 import { menu } from '../ui/menu.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
-const appearance = {theme:'Theme',accent:'Accent',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
+const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
   editorMode:'Default document mode',saveMode:'Saving'};
-const accentColors = { Forest:['#315c4b','#214635'], Blue:['#315c86','#23496e'], Plum:['#784f76','#5b385a'], Amber:['#846027','#674a1e'] };
-const systemTheme = window.matchMedia('(prefers-color-scheme: dark)');
-let activeAppearance;
+const applyAppearance = bindAppearance(document.documentElement);
+applyAppearance(defaults);
 let coverTimer;
 let devicePreferences={};
 let loadingDevice;
@@ -18,22 +19,10 @@ function loadDevice() {
     .catch(error=>{loadingDevice=null;report(error);});
   return loadingDevice;
 }
-systemTheme.addEventListener('change',()=>{ if(activeAppearance)applyPreferences(...activeAppearance); });
-
 export function applyPreferences(values,session) {
-  activeAppearance = [values,session];
+  applyAppearance(values);
   if(session)void loadDevice();
-  const settings = {...defaults,...values};
   const root = document.documentElement;
-  root.dataset.theme = settings.theme === 'system' ? (systemTheme.matches?'dark':'light') : settings.theme;
-  root.dataset.density = settings.density;
-  root.dataset.motion = settings.motion;
-  root.style.fontSize = ({'Extra large':'19px',Large:'17px',Standard:'15px'})[settings.textSize];
-  const colors = accentColors[settings.accent] || accentColors.Forest;
-  const dark = root.dataset.theme === 'dark';
-  root.style.setProperty('--accent',dark ? 'color-mix(in srgb,'+colors[0]+' 35%,white)' : colors[0]);
-  root.style.setProperty('--accent-hover',dark ? 'color-mix(in srgb,'+colors[1]+' 22%,white)' : colors[1]);
-  root.style.setProperty('--reading-width',({Narrow:'600px',Wide:'900px',Standard:'700px'})[settings.readingWidth]);
   const now = new Date();
   const hour = now.getHours();
   const period = hour < 5 ? 'Night' : hour < 12 ? 'Morning' : hour < 18 ? 'Afternoon' : hour < 22 ? 'Evening' : 'Night';
@@ -46,7 +35,7 @@ export function applyPreferences(values,session) {
   if (values?.covers) {
     const next = new Date(now);
     next.setHours([5,12,18,22].find(limit=>limit>hour) ?? 29,0,0,0);
-    coverTimer=setTimeout(()=>applyPreferences(...activeAppearance),next-now);
+    coverTimer=setTimeout(()=>applyPreferences(values,session),next-now);
   }
 }
 
@@ -137,7 +126,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
     panel.append(host);
   }
   function bindings(local=false) {
-    panel.append(el('h3','',local?'Device keyboard overrides':'Keyboard shortcuts'),
+    panel.append(el('h3','type-section',local?'Device keyboard overrides':'Keyboard shortcuts'),
       el('p','muted',local?'An override takes precedence on this device. Press Backspace to use the library binding again.':'Select a binding and press its new key combination.'));
     for (const [name,[label,standard]] of Object.entries(shortcuts)) {
       const input = field(panel,local?label+' override':label,'text',local?localBindings[name] || '':values.shortcuts?.[name] || standard);
@@ -154,7 +143,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   }
   function websites() {
     const sites = values.websites ||= [];
-    panel.append(el('h3','','Website shortcuts'));
+    panel.append(el('h3','type-section','Website shortcuts'));
     const list = el('div','settings-fields');
     panel.append(list,button('Add website',()=>{sites.push({label:'',url:''});render();list.lastElementChild.querySelector('input').focus();}));
     function render() {
@@ -186,7 +175,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
       panel.append(el('p','muted','Enable Music to play local audio from Projects and Resources.'));
     } else {
       bindings(true);
-      panel.append(el('h3','','Local applications'),el('p','muted','Application bindings are saved immediately on this device.'));
+      panel.append(el('h3','type-section','Local applications'),el('p','muted','Application bindings are saved immediately on this device.'));
       const list = el('div','settings-fields');
       panel.append(list,button('Choose application',async()=>render(await window.itacan.chooseDeviceApp())));
       function render(rows) {

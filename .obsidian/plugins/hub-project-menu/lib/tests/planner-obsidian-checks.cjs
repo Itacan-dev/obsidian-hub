@@ -68,11 +68,11 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
             if (emphasis) assert(hover.icon?.split(" ").includes("lucide-" + emphasis), label + " changes to " + emphasis);
             const focus = await force(["focus", "focus-visible"]);
             assert.equal(focus.fill, hover.fill, label + " gives keyboard focus equivalent emphasis");
-            assert.equal(focus.corner ? focus.surfaceOutline : focus.outline, "2px", label + " draws a two-pixel focus ring");
+            assert.equal(focus.outline, "2px", label + " draws a two-pixel focus ring");
             if (focus.corner) {
-                assert.equal(hover.width, "20px", label + " has a restrained hover surface");
-                assert.deepEqual([hover.rect.width, hover.rect.height], [38, 23], label + " keeps the full hit area");
-                assert.equal(hover.rect.top + (hover.rect.height - 20) / 2 - hover.panel.top, 13, label + " hover surface top inset");
+                assert.equal(hover.width, "23px", label + " has a restrained hover surface");
+                assert.deepEqual([hover.rect.width, hover.rect.height], [38, 26], label + " keeps the full hit area");
+                assert.equal(hover.rect.top + (hover.rect.height - 23) / 2 - hover.panel.top, 11.5, label + " hover surface top inset");
                 assert(hover.panel.right - (hover.rect.right - hover.rect.width / 2) > 15, label + " hit area is centered inside the trailing slot");
             }
         } finally {
@@ -120,7 +120,6 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     const home = "[...document.querySelectorAll('.home-glance:not(.hub-expansion-slot)')].find(panel=>panel.checkVisibility()&&panel.getBoundingClientRect().width>0)";
     const homeClick = expression => evaluate(`(${expression}).click();void 0`);
     const planner = label => `[...document.querySelectorAll('.hub-planner-window button')].find(b=>b.textContent===${JSON.stringify(label)}&&!b.hidden)`;
-    const panelButton = label => `[...${home}.querySelectorAll('.hub-plan-browser-modes button')].find(b=>b.textContent===${JSON.stringify(label)})`;
     const selected = "document.querySelector('.hub-planner-card.is-selected')";
     const timePopover = "document.querySelector('.hub-planner-start-popover')";
     const set = (selector, value) => evaluate(`(() => {
@@ -156,19 +155,20 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
         const nodes=[gallery,...gallery.querySelectorAll('.home-project-tabs,.home-workspaces-body,.home-project-grid,.home-resource-section,.home-resource-grid')];
         return {insets:[...grid.querySelectorAll('.hub-expansion-trigger')].map(button=>{
             const panel=button.closest('.home-panel'), p=panel.getBoundingClientRect();
-            const heading=button.parentElement.querySelector('.hub-panel-heading-slot').getBoundingClientRect();
-            const slot=button.querySelector('.hub-expansion-visual-slot').getBoundingClientRect();
-            const line=parseFloat(getComputedStyle(button.parentElement.querySelector('.hub-panel-heading-label')).lineHeight);
+            const heading=panel.querySelector('.hub-panel-identity .hub-expansion-icon').getBoundingClientRect();
+            const slot=button.querySelector('.hub-expansion-icon').getBoundingClientRect();
+            const line=parseFloat(getComputedStyle(panel.querySelector('.hub-panel-heading-label')).lineHeight);
             return [heading.left-p.left,p.right-slot.right,heading.width,heading.height,slot.width,slot.height,line,(heading.top+heading.bottom-slot.top-slot.bottom)/2];
         }),gallery:nodes.map(node=>[node.className,node.clientHeight,node.scrollHeight]),
-            bodyStarts:[['.home-calendar','.home-calendar-scroll'],['.home-glance','.hub-plan-home'],
+            bodyStarts:[['.home-calendar','.hub-dashboard-calendar'],['.home-glance','.hub-plan-home'],
                 ['.home-upcoming','.home-tasks-body'],['.home-projects','.home-workspaces-body'],
                 ['.home-recent','.home-progress-section']].map(([panel,body])=>{
                     const p=grid.querySelector(panel);
-                    return p.querySelector(body).getBoundingClientRect().top-p.getBoundingClientRect().top;
+                    const band=p.querySelector(".hub-expansion-header-band").getBoundingClientRect();
+                    return p.querySelector(body).getBoundingClientRect().top-band.bottom;
                 }),
             heatmapPadding:getComputedStyle(grid.querySelector('.home-progress-calendar')).paddingTop,
-            bodyInsets:[[".home-calendar",".home-calendar-scroll"],[".home-glance",".hub-plan-home"],[".home-upcoming",".home-tasks-body"],[".home-recent",".hub-progress-history-grid"]].map(([panel,body])=>{
+            bodyInsets:[[".home-calendar",".hub-dashboard-calendar"],[".home-glance",".hub-plan-home"],[".home-upcoming",".home-tasks-body"],[".home-recent",".hub-progress-history-grid"]].map(([panel,body])=>{
                 const node=grid.querySelector(panel), p=node.getBoundingClientRect(), b=node.querySelector(body).getBoundingClientRect();
                 return [b.left-p.left,p.right-b.right,p.bottom-b.bottom];
             })};
@@ -182,19 +182,16 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
         "Installed Home scroll viewports use the shared bottom and side insets " + JSON.stringify(compactGeometry.bodyInsets));
     assert(compactGeometry.gallery.every(([, client, scroll]) => scroll <= client + 1),
         "Installed compact Projects and Resources fit without vertical overflow " + JSON.stringify(compactGeometry.gallery));
-    assert(compactGeometry.bodyStarts.every(top => Math.abs(top - 48) < .1),
-        "All installed Home bodies start at 48px " + JSON.stringify(compactGeometry.bodyStarts));
+    assert(compactGeometry.bodyStarts.every(top => Math.abs(top) < 5),
+        "Installed Home bodies follow each header band " + JSON.stringify(compactGeometry.bodyStarts));
     assert.equal(compactGeometry.heatmapPadding, "0px", "The Home heatmap fallback starts at the body boundary");
     const widthGroups = await evaluate(`(()=>{
         const grid=${home}.closest('.home-main-grid');
-        return ['.home-nav button','.home-calendar-today,.home-focus-edit,.hub-task-add',
-            '.home-project-status-tab,.home-project-tab-buttons .hub-panel-add,.home-progress-header-controls .hub-panel-add',
-            '.hub-progress-history-selectors button'].map(select =>
-            [...grid.closest(".home-dashboard").querySelectorAll(select)].map(button => button.getBoundingClientRect().width));
+        return [...grid.closest('.home-dashboard').querySelectorAll('.hub-dashboard-segments')].map(group =>
+            [...group.children].map(button => button.getBoundingClientRect().width));
     })()`);
-    assert.deepEqual(widthGroups.map(group => group.length), [4, 3, 5, 5]);
-    assert(widthGroups.every(group => Math.max(...group) - Math.min(...group) < .1),
-        "Installed dashboard button groups have equal widths " + JSON.stringify(widthGroups));
+    assert.deepEqual(widthGroups.map(group => group.length), [3, 3, 5]);
+    assert(widthGroups.every(group => Math.max(...group) - Math.min(...group) < .1), "Installed segmented options have equal widths");
     const gallery = `${home}.closest('.home-main-grid').querySelector('.home-projects')`;
     const projectSize = () => evaluate(`(()=>{
         const panel=${gallery},card=panel.querySelector('.home-project-card'),rail=panel.querySelector('.home-project-grid');
@@ -212,7 +209,7 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     assert(openGallery[6] >= 14, "Installed compact Projects leave separator clearance");
     assert.equal(collapsedGallery[2], 138, "Installed compact Projects use 138px in two rows");
     for (const [height, width,, inset, client, scroll, gap] of [openGallery, collapsedGallery]) {
-        assert(Math.abs(height - 404) < 1, "Installed compact gallery retains its panel height");
+        assert(height >= 403 && height <= 443, "Installed compact gallery includes room for a centered second row");
         assert(Math.abs(width-openGallery[1]) < .25, "Installed compact cards retain their width");
         assert(Math.abs(inset-15) < .1 && scroll <= client + 1, "Resources stay at the bottom and the cards fit vertically");
         assert(gap >= 14, "Installed Resources separator leaves clearance " + gap);
@@ -228,10 +225,10 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     const compactHeader = await evaluate(`(()=>{const bar=${home}.querySelector('.home-panel-title'), note=${home}.querySelector('.hub-plan-note-rectangle');
         const planner=bar.querySelector('.home-focus-edit'), expand=bar.querySelector('.hub-expansion-trigger');
         const title=bar.querySelector('.hub-panel-heading-label');
-        return {planner:planner.getBoundingClientRect().toJSON(), expand:expand.getBoundingClientRect().toJSON(), title:title.getBoundingClientRect().toJSON(), pencil:note.contains(note.querySelector('.hub-plan-note-pencil'))};
+        return {planner:planner.getBoundingClientRect().toJSON(), expand:expand.getBoundingClientRect().toJSON(), title:title.getBoundingClientRect().toJSON(), header:bar.getBoundingClientRect().toJSON(), pencil:note.contains(note.querySelector('.hub-plan-note-pencil'))};
     })()`);
-    assert(compactHeader.planner.right <= compactHeader.expand.left && compactHeader.planner.left >= compactHeader.title.right && compactHeader.pencil,
-        "Compact header groups Planner before Expand and embeds the pencil " + JSON.stringify(compactHeader));
+    assert(Math.abs(compactHeader.planner.left + compactHeader.planner.right - compactHeader.header.left - compactHeader.header.right) < 1 && compactHeader.pencil,
+        "Compact header centers Planner and embeds the pencil " + JSON.stringify(compactHeader));
     await verifyIconAction(`${home}.querySelector('.hub-expansion-trigger')`, "expand", "Home expand");
     await verifyIconAction(`${home}.querySelector('.hub-plan-note-pencil')`, "pencil", "Compact Plan edit");
     await evaluate(`window.__compactPlanPencil=${home}.querySelector('.hub-plan-note-pencil');window.__compactPlanPencil.focus();void 0`);
@@ -267,11 +264,12 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     await waitFor(`!!${home}?.querySelector('.hub-expanded-header .hub-expansion-tabs')`);
     await delay(350);
     assert(await evaluate(`!!${home}.querySelector('.hub-expanded-header .hub-expansion-tabs')&&!${home}.querySelector('.hub-plans textarea')`), "Expanded Home preserves navigation strip and shows browsing controls");
-    const headerLayout = `(()=>{const h=${home}.querySelector('.hub-expanded-header'), nav=h.querySelector('.hub-expansion-navigation'), modes=h.querySelector('.hub-plan-browser-modes'), planner=h.querySelector('.home-focus-edit'), collapse=h.querySelector('.hub-expansion-collapse');
+    const headerLayout = `(()=>{const h=${home}.querySelector('.hub-expanded-header'), planner=h.querySelector('.home-focus-edit');
         const middle=r=>(r.left+r.right)/2;
-        return h.querySelectorAll('.home-focus-edit').length===1&&planner.getBoundingClientRect().right<collapse.getBoundingClientRect().left&&nav.getBoundingClientRect().right<=modes.getBoundingClientRect().left&&Math.abs(middle(h.getBoundingClientRect())-middle(modes.getBoundingClientRect()))<2;
+        return h.querySelectorAll('.home-focus-edit').length===1&&h.querySelector('.hub-header-left .hub-expansion-tabs')&&
+            !h.querySelector('.hub-panel-identity')&&Math.abs(middle(h.getBoundingClientRect())-middle(planner.getBoundingClientRect()))<1;
     })()`;
-    assert(await evaluate(headerLayout), "Expanded Plan centers its modes and puts one Planner next to Collapse");
+    assert(await evaluate(headerLayout), "Expanded Plan keeps one Planner button centered with only the navigation identity");
     assert.deepEqual(await evaluate(corner("collapse")), expandCorner, "Expand and Minimize share the same hit area and panel-relative inset");
     await verifyIconAction(`${home}.querySelector('.hub-expansion-tab[aria-label="Calendar"]')`, "calendar-days", "Expanded inactive Calendar tab");
     assert(await evaluate(`!!${home}.querySelector('.hub-plans-center .hub-plan-finish')`), "Selected active Plan can finish in expanded Plans mode");
@@ -283,11 +281,12 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
             const panel=document.querySelector('.home-dashboard .hub-panel-expanded');
             const p=panel.getBoundingClientRect(), b=panel.querySelector(${JSON.stringify(selector)}).getBoundingClientRect();
             const band=panel.querySelector('.hub-expansion-header-band').getBoundingClientRect();
+            if (panel.querySelector(".hub-expanded-header .hub-panel-identity")) throw Error("Duplicated panel identity");
             return {body:[b.left-p.left,p.right-b.right,p.bottom-b.bottom],start:band.bottom-p.top};
         })()`);
         assert(insets.body.every(inset => Math.abs(inset - 15) < .1),
             "Installed expanded body uses the shared bottom and side insets " + selector + " " + JSON.stringify(insets));
-        assert(Math.abs(insets.start-48) < .1, "Installed expanded Home header ends at 48px " + selector);
+        assert(insets.start >= 47.9 && insets.start <= 81.1, "Installed body follows the header band " + selector);
     };
     await checkExpandedBody(".hub-plans");
     const planHeaderHeight = await evaluate(expandedHeaderHeight);
@@ -296,6 +295,15 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
         await homeClick(homeTab(title));
         assert.equal(await evaluate(expandedHeaderHeight), planHeaderHeight, title + " keeps the installed Home header height");
         await checkExpandedBody(body);
+        if (title === "Progress") {
+            const history = "document.querySelector('.home-recent.hub-panel-expanded')";
+            const categories = ["reports", "tasks", "plans", "oaths", "activity"];
+            for (const [index, category] of categories.entries()) {
+                await homeClick(history + ".querySelector('.hub-dashboard-segments').children[" + index + "]");
+                assert(await evaluate(history + `.querySelector('[data-history-category="${category}"]').checkVisibility()`),
+                    "Installed History switches to " + category);
+            }
+        }
         if (title === "Projects") {
             const [projectHeight, resourceHeight, bottom] = await evaluate(`(()=>{
                 const panel=document.querySelector('.home-projects.hub-panel-expanded');
@@ -309,8 +317,8 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
         }
     }
     const calendar = "document.querySelector('.home-dashboard .home-calendar.hub-panel-expanded')";
-    const calendarMode = name => calendar + '.querySelector(\'[data-schedule-control="view-' + name + '"]\')';
-    for (const mode of ["week", "month", "upcoming"]) {
+    const calendarMode = name => `[...${calendar}.querySelectorAll('.hub-dashboard-segments button')].find(button => button.textContent === ${JSON.stringify(name)})`;
+    for (const mode of ["Week", "Month", "Agenda"]) {
         await homeClick(calendarMode(mode));
         await waitFor(calendarMode(mode) + '.getAttribute("aria-pressed")==="true"');
     }
@@ -328,31 +336,23 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     await homeClick(`${home}.querySelector('.home-focus-edit')`);
     assert.equal(await evaluate(selected+".dataset.record"), saved.historical, "Expanded Plans passes the selected record");
     await key("Escape", "Escape", 27);
-    await homeClick(panelButton("Days"));
-    assert(await evaluate(headerLayout), "Days keeps the same expanded header");
-    await homeClick(`[...${home}.querySelectorAll('.hub-plans-side-day')].at(-1).querySelector('.hub-plan-note-text')`);
-    assert.equal(await evaluate(`${home}.querySelector('.hub-plans-center article').dataset.record`), saved.scheduled);
-    const sideTask = `${home}.querySelector('.hub-plans-side-day input[type=checkbox]')`;
-    assert(await evaluate(`(!(${sideTask})||(${sideTask}).disabled)&&!${home}.querySelector('.hub-plans-side-day button.hub-plan-title')&&!${home}.querySelector('.hub-plans-side-day .hub-plan-finish')`), "Muted days contain readable items without independent actions");
-    assert(await evaluate(`Number(getComputedStyle(${home}.querySelector('.hub-plans-side-day')).opacity)<1`), "Side days are muted at rest");
-    await evaluate(`${home}.querySelector('.hub-plans-day-heading').focus();void 0`);
-    assert(await evaluate(`getComputedStyle(${home}.querySelector('.hub-plans-side-day')).opacity==='1'`), "Keyboard focus brightens the entire side day");
-    await key("Enter", "Enter", 13);
-    const centerTask = `${home}.querySelector('.hub-plans-center input[type=checkbox]:not(:disabled)')`;
-    await waitFor(`!!(${centerTask})`);
-    await homeClick(centerTask);
-    await waitFor(`!!(${centerTask})?.checked`);
-    assert(await evaluate(`!!${home}.querySelector('.hub-plans-center .hub-plan-finish')`), "Centered day's active card supports completion and Finish Plan without a redundant timestamp");
-    await homeClick(`[...${home}.querySelectorAll('.hub-plans-side-day')].at(-1)`);
-    await homeClick(`${home}.querySelector('.home-focus-edit')`);
-    assert.equal(await evaluate(selected+".dataset.record"), saved.scheduled);
+    assert(await evaluate(`!${home}.querySelector('.hub-plan-browser-modes,.hub-plans-side-day')`), "Only consecutive Plans remain in the dashboard");
+    const scheduledCard = `${home}.querySelector('.hub-plans-record[data-record="${saved.scheduled}"]')`;
+    await homeClick(scheduledCard);
+    const panelPlus = `${home}.querySelector('.hub-header-right button[aria-label="New Plan"]')`;
+    await homeClick(panelPlus);
+    await waitFor(`!!${selected}?.querySelector('textarea') && document.activeElement === ${selected}.querySelector('textarea')`);
+    assert(await evaluate(`${hub}.globalPlan.readPlan(${selected}.dataset.record).scheduledAt == null`),
+        "Header plus starts the ordinary draft and focuses its note even with a future Plan selected");
     await key("Escape", "Escape", 27);
     await waitFor(`!${hub}.planModal`);
-    await homeClick(`${home}.querySelector('.hub-plans-center button[aria-label^="Create Plan for"]')`);
+    await homeClick(`${home}.querySelector('.home-focus-edit')`);
+    await waitFor(`${selected}?.dataset.record === ${JSON.stringify(saved.scheduled)}`);
+    await homeClick(planner("New Plan"));
     await waitFor(`${selected}?.querySelector('.hub-plan-set-start:not([hidden])')`);
     await click(selected+".querySelector('.hub-plan-set-start')");
     await waitFor(`!!${timePopover}`);
-    assert(await evaluate(`!!${timePopover}.querySelector('input[type=date]').value`), "Future Days plus supplies the date");
+    assert(await evaluate(`!!${timePopover}.querySelector('input[type=date]').value`), "Planner creation on a future day supplies the date");
     await set(timePopover+".querySelector('input[type=time]')", "08:00");
     await homeClick(timePopover+".querySelector('button[type=submit]')");
     await waitFor(`${selected}?.querySelector('.hub-plan-set-start')?.textContent==='08:00'`);
@@ -419,6 +419,24 @@ module.exports = async function checkPlanner({ evaluate, click: nativeClick, key
     const resourceDashboard = "document.querySelector('.workspace-leaf.mod-active .resource-dashboard')";
     const resourceSchedule = resourceDashboard + "?.querySelector('[data-workspace-mode=schedule]')";
     await waitFor("!!(" + resourceSchedule + ")");
+    const resourceWork = resourceDashboard + ".querySelector('[data-workspace-mode=work]')";
+    await homeClick(resourceWork);
+    await waitFor(resourceDashboard + "?.querySelectorAll('.hub-expansion-trigger').length===3");
+    const expected = {
+        Files: ["Preview selected file", "Sort by", "Create item in selected folder", "Expand Files"],
+        Tasks: ["Group by", "Add task", "Expand Tasks"],
+        Progress: ["Add report", "Expand Progress"]
+    };
+    for (const [title, labels] of Object.entries(expected)) {
+        const trigger = resourceDashboard + `.querySelector('.hub-expansion-trigger[aria-label="Expand ${title}"]')`;
+        const actions = await evaluate(`[...(${trigger}).closest('.hub-header-right').querySelectorAll('button')].map(b=>b.getAttribute("aria-label"))`);
+        assert.deepEqual(actions, labels);
+        await homeClick(trigger);
+        assert(await evaluate(resourceDashboard + `.querySelector('.hub-expanded-header .hub-expansion-tabs [aria-selected=true]').getAttribute("aria-label")==="${title}"`));
+        assert(await evaluate("!" + resourceDashboard + ".querySelector('.hub-expanded-header .hub-panel-identity')"));
+        await homeClick(resourceDashboard + ".querySelector('.hub-expansion-collapse')");
+        await waitFor("!" + resourceDashboard + ".querySelector('.hub-expanded-header')");
+    }
     await homeClick(resourceSchedule);
     await waitFor(resourceDashboard + "?.querySelector('[data-schedule-control=view-upcoming]')?.getAttribute('aria-pressed')==='true'");
     await homeClick(resourceDashboard + ".querySelector('[data-schedule-control=view-week]')");

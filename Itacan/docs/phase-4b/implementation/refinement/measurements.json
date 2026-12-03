@@ -1,0 +1,1763 @@
+{
+  "productionFontRowsMatched": {
+    "Classic Light": 138,
+    "Classic Dark": 54
+  },
+  "matchedAppearanceSnapshots": 10,
+  "matchedColourCombinations": 20,
+  "matchedContrastPairs": 2140,
+  "wrapping": [
+    {
+      "view": "Home",
+      "width": 1920,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1920,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1920,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1069,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 4,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1069,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 4,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1069,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 4,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1068,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1068,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 1068,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 3,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 754,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 3,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 754,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 4,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 754,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 4,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 752,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 752,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Home",
+      "width": 752,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Active (2)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Knowledge",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Literature",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Explorations",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inspiration",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Project",
+      "width": 1920,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Project",
+      "width": 1920,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Project",
+      "width": 1920,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Reports",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Desk",
+      "width": 1440,
+      "value": "Standard",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Desk",
+      "width": 1440,
+      "value": "Large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "view": "Desk",
+      "width": 1440,
+      "value": "Extra large",
+      "labels": [
+        {
+          "name": "Home",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Workspace",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Last File",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Presets",
+          "lines": 1,
+          "fits": true
+        },
+        {
+          "name": "Inbox (2)",
+          "lines": 1,
+          "fits": true
+        }
+      ],
+      "taskLines": 2,
+      "beside": true,
+      "accessible": true,
+      "intactWords": true,
+      "unbrokenFits": true,
+      "independent": true,
+      "pageOverflow": 0
+    }
+  ],
+  "homeExtraLarge": [
+    {
+      "width": 1069,
+      "columns": "325.516px 325.516px 325.531px",
+      "taskWidth": 251,
+      "taskScroll": 251,
+      "height": 117,
+      "panelWidth": 281,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "width": 1068,
+      "columns": "493.812px 493.812px",
+      "taskWidth": 419,
+      "taskScroll": 419,
+      "height": 91,
+      "panelWidth": 449,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "width": 754,
+      "columns": "344.656px 344.656px",
+      "taskWidth": 270,
+      "taskScroll": 270,
+      "height": 117,
+      "panelWidth": 300,
+      "independent": true,
+      "pageOverflow": 0
+    },
+    {
+      "width": 752,
+      "columns": "699.406px",
+      "taskWidth": 624,
+      "taskScroll": 624,
+      "height": 65,
+      "panelWidth": 654,
+      "independent": true,
+      "pageOverflow": 0
+    }
+  ],
+  "menu": {
+    "visible": 89,
+    "content": 89,
+    "height": 1556,
+    "leading": 25.7133
+  }
+}

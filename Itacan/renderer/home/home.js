@@ -1,7 +1,6 @@
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder, reorderRows } from '../ui/reorder.js';
-import { confirmAction } from '../ui/forms.js';
-import { askName, showDialog } from '../ui/dialog.js';
+import { askName, showDialog, confirmAction } from '../ui/dialog.js';
 
 import { taskPanel } from '../tasks/tasks.js';
 import { progressPanel } from '../progress/panel.js';
@@ -14,9 +13,9 @@ import { launchShortcuts } from '../settings/settings.js';
 const resourceArt = { Knowledge: 'knowledge', Literature: 'research', Explorations: 'explorations', Inspiration: 'inspiration' };
 function libraryGuide() {
   const body = el('section','settings-fields');
-  body.append(el('h3','','Open or create'),el('p','','Choose an empty folder to start, or choose the folder containing itacan-library.json to open existing work. Projects hold your own work. Resources hold material you can reuse in Projects.'),
-    el('h3','','Try the Field Library'),el('p','','Choose Try Field Library and select a location for your copy. Open Forest survey → Field notes.md to read a sample note with an image and an equation.'),
-    el('h3','','Move and recover'),el('p','','Save your documents, close Itacan, then copy the whole library folder. Choose its new location when you reopen. Keep a separate backup and use one writer when the folder is synchronized.'));
+  body.append(el('h3','type-section','Open or create'),el('p','','Choose an empty folder to start, or choose the folder containing itacan-library.json to open existing work. Projects hold your own work. Resources hold material you can reuse in Projects.'),
+    el('h3','type-section','Try the Field Library'),el('p','','Choose Try Field Library and select a location for your copy. Open Forest survey → Field notes.md to read a sample note with an image and an equation.'),
+    el('h3','type-section','Move and recover'),el('p','','Save your documents, close Itacan, then copy the whole library folder. Choose its new location when you reopen. Keep a separate backup and use one writer when the folder is synchronized.'));
   return showDialog({title:'Library guide',content:body,actions:[{label:'Done',primary:true}]});
 }
 function card(entry, image, open) {
@@ -26,7 +25,7 @@ function card(entry, image, open) {
   picture.src = '/assets/' + image + '.jpg';
   picture.alt = ''; picture.draggable=false;
   const caption = el('span', 'card-caption');
-  caption.append(el('span', '', entry.name), icon('arrow'));
+  caption.append(el('span', '', entry.name), icon('openItem'));
   control.append(picture, caption);
   control.onclick = () => open(entry.path);
   return control;
@@ -41,7 +40,7 @@ export function homeView(library, ctx) {
       report('The last folder is unavailable: '+saved);
     }
   };
-  const root = el('section', 'home view-width');
+  const root = el('section', 'home dashboard view-width');
   const hero = el('header', 'dashboard-heading');
   const now = new Date();
   const cover = el('div','dashboard-cover home-cover');
@@ -52,7 +51,7 @@ export function homeView(library, ctx) {
   root.append(hero);
   if (!library) {
     const welcome = el('section', 'welcome panel');
-    welcome.append(el('h2', '', 'Open your library'), el('p', 'muted', 'Choose your Itacan folder, or select an empty folder to start a library on this device.'),
+    welcome.append(el('h2', 'type-panel', 'Open your library'), el('p', 'muted', 'Choose your Itacan folder, or select an empty folder to start a library on this device.'),
       button('Choose a folder', chooseLibrary, { variant: 'primary', symbol: 'folder' }),button('Try Field Library',ctx.chooseSample),button('Library guide',libraryGuide,{variant:'quiet'}));
     root.append(welcome);
     return { root };
@@ -60,14 +59,14 @@ export function homeView(library, ctx) {
 
   const projects = el('section', 'home-section panel');
   const projectHeader = el('header', 'section-heading');
-  projectHeader.append(el('h2', '', 'Projects'), button('New project', async () => {
+  projectHeader.append(el('h2', 'type-panel', 'Projects'), button('New project', async () => {
     const name = await askName('New project');
     if (!name) return;
     await window.itacan.create(library.session, 'Projects', name, 'folder');
     library.projects = (await window.itacan.home()).library.projects;
     await ctx.reloadWork();
     renderProjects();
-  }, { symbol: 'plus' }));
+  }, { symbol: 'add' }));
   projects.append(projectHeader);
   const projectGrid = el('div', 'project-grid');
   const selectors = el('div','segmented-controls');
@@ -105,7 +104,7 @@ export function homeView(library, ctx) {
           const name=await askName('Rename workspace',p.name,'Rename');
           if(name && name!==p.name && await ctx.changeFile(p.path,'Projects',name)) await ctx.refresh();
         }},{label:'Delete',run:async()=>{
-          if(await confirmAction('Delete workspace?',p.name,'Delete') && await ctx.changeFile(p.path,'Projects',p.name,true)) await ctx.refresh();
+          if(await confirmAction('Delete workspace?',p.name,'Delete',{destructive:true}) && await ctx.changeFile(p.path,'Projects',p.name,true)) await ctx.refresh();
         }}]);
         projectGrid.append(tile);
       }
@@ -114,7 +113,7 @@ export function homeView(library, ctx) {
   }
   renderProjects(); projectHeader.lastElementChild.before(selectors); projects.append(projectGrid);
   const resources = el('section', 'home-section');
-  resources.append(el('h2', '', 'Resources'));
+  resources.append(el('h2', 'type-panel', 'Resources'));
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
     const tile=card(resource, resourceArt[resource.name] || 'research', openFolder);
@@ -126,17 +125,17 @@ export function homeView(library, ctx) {
     others.append(el('summary','','Other folders in Resources'));
     if (library.extraResources.some(entry=>entry.name==='Research'))
       others.append(el('p','muted','Literature and the older Research folder both exist. Open Research here to review its files.'));
-    for (const entry of library.extraResources) others.append(button(entry.name,()=>openFolder(entry.path),{symbol:'folder'}));
+    for (const entry of library.extraResources) others.append(button(entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));
     resources.append(others);
   }
   const tasks = taskPanel(ctx);
   const plan = planPanel(ctx);
   const calendar=calendarPanel(ctx);
-  const panels=el('div','home-panels');
+  const panels=el('div','home-panels dashboard-panels');
   projects.append(resources);
   const progress=progressPanel(ctx);
   panels.append(calendar.root,plan.root,tasks.root,projects,progress.root);
-  const commands = el('div','home-commands');
+  const commands = el('div','dashboard-context');
   commands.append(contextSearch(ctx),launchShortcuts(ctx));
   root.append(commands,panels);
   function refreshContext() {

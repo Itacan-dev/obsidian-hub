@@ -76,7 +76,7 @@ test('the entire workday reopens together after a managed note move and a librar
   };
   await store.command('layout', 'preset', {name:'Field desk', layout});
   await store.command('layout', 'remember', {layout});
-  const settings = {theme:'dark', saveMode:'manual', editorMode:'source'};
+  const settings = {theme:'Classic Dark', accent:'Theme default', saveMode:'manual', editorMode:'source'};
   await store.command('settings', 'save', settings);
 
   const startOath = (condition, task) => store.command('oath', 'start', {

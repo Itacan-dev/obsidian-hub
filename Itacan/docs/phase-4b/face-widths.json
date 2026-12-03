@@ -1,0 +1,34 @@
+[
+  {
+    "label": "Good afternoon",
+    "size": 26,
+    "weight": 600,
+    "Segoe UI": 189.083984375,
+    "Instrument Sans": 193.9339141845703,
+    "Baskervville": 182.28587341308594
+  },
+  {
+    "label": "Save settings",
+    "size": 13,
+    "weight": 600,
+    "Segoe UI": 77.162109375,
+    "Instrument Sans": 82.21189880371094,
+    "Baskervville": 72.83889770507812
+  },
+  {
+    "label": "2026-11-29 14:05",
+    "size": 12,
+    "weight": 400,
+    "Segoe UI": 93.111328125,
+    "Instrument Sans": 92.00386047363281,
+    "Baskervville": 76.97990417480469
+  },
+  {
+    "label": "North transect observations.md",
+    "size": 14,
+    "weight": 400,
+    "Segoe UI": 194.9404296875,
+    "Instrument Sans": 204.18978881835938,
+    "Baskervville": 193.7737579345703
+  }
+]

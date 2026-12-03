@@ -1,0 +1,24 @@
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 357,
+  openWorkspace: 55,
+  switchTab: 47,
+  openQuickAdd: 19,
+  openPlan: 62,
+  completeTask: 48,
+  restoreTwoPanes: 47,
+  openProgress: 25,
+  openStatistics: 58,
+  openDocument: 84
+}
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+Verified relocated shared folders, mixed preferences, local audio, screen geometry, portable covers, sample-copy onboarding and keyboard focus. Layouts: [{"client":744,"columns":1,"pageWidth":744,"navWidth":691.8125},{"client":1304,"columns":3,"pageWidth":1304,"navWidth":1225}]
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 876, filename: 213, repeatBody: 835, repeatFilename: 217 }
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 482 ms; input through two mounted panes 21 ms. Cross-pane undo and independent scrolling passed.

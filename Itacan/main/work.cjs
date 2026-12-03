@@ -12,6 +12,7 @@ const { workspaceContext } = require('../contracts/workspace.cjs');
 const { recoverMove, serialize } = require('./recovery.cjs');
 const { oathAction, advanceOath, moveOath } = require('./oath.cjs');
 const { roadmapAction, moveRoadmaps } = require('./project-planning.cjs');
+const { migrateAppearance } = require('../contracts/preferences.cjs');
 const { setPreferences } = require('./settings.cjs');
 const { workspaceAction, relinkDestination, rewriteWorkspaceRefs } = require('./workspaces.cjs');
 const { updateLayout } = require('./presets.cjs');
@@ -108,7 +109,8 @@ async function applyTaskChange(state, action, data, library) {
 }
 
 class LibraryWork {
-  constructor(library) {
+  constructor(library, systemIsDark) {
+    this.systemIsDark = systemIsDark;
     this.library = library;
     this.file = path.join(library.root, 'itacan-work.json');
     this.queue = Promise.resolve();
@@ -130,11 +132,12 @@ class LibraryWork {
     const run = async () => {
       await recoverMove(this.library);
       const { state, raw } = await this.load();
+      const appearanceChanged = migrateAppearance(state.settings, this.systemIsDark);
       const oathChanged = advanceOath(state,{recover:this.firstRead});
       const expiredPreview = state.finishedPreview && state.history.find(p=>p.id===state.finishedPreview)?.day !== today();
       const rollover = !change && expired(state.plan);
       if (expiredPreview) state.finishedPreview=null;
-      if (!change && !rollover && !expiredPreview && !oathChanged) { this.firstRead = false; this.latest = state; return state; }
+      if (!change && !rollover && !expiredPreview && !oathChanged && !appearanceChanged) { this.firstRead = false; this.latest = state; return state; }
       if (state.revision === Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
       if (rollover) finish(state);
       await protectFormat(this.library,raw,atomicReplace);

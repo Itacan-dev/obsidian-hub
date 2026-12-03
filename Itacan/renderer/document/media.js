@@ -6,6 +6,7 @@ export function mediaView(record,position) {
   const toolbar=el('header','document-tools media-tools');
   const area=el('div','media-area');
   const title=el('h1','note-name',record.path.split('/').at(-1));
+  title.tabIndex=0;
   title.title=record.path;
   const pageInput=el('input','media-page-number');
   pageInput.type='number';pageInput.min='1';pageInput.setAttribute('aria-label','PDF page');

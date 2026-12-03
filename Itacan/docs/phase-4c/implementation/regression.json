@@ -1,0 +1,15 @@
+{
+  "typography": {
+    "light": {
+      "matchedFontSamples": 138,
+      "wrappingProbes": 21
+    },
+    "dark": {
+      "matchedFontSamples": 54,
+      "wrappingProbes": 0
+    }
+  },
+  "matchedPalettes": 20,
+  "matchedContrastPairs": 2140,
+  "productionAppearanceSnapshots": 10
+}

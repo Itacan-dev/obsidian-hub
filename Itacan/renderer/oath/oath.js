@@ -1,6 +1,6 @@
 import {button,el,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
-import {field} from '../ui/forms.js';
+import { field } from '../ui/field.js';
 import {taskEditor} from '../tasks/tasks.js';
 import './oath.css';
 
@@ -57,7 +57,7 @@ export async function confirmBreak(ctx) {
   if (!oath) return true;
   return showDialog({title:'Break this Oath?',description:'Breaking ends this commitment and records the outcome in Oath history.',actions:[
     {label:'Keep Oath',value:false,primary:true},
-    {label:'Break Oath',value:true,run:()=>ctx.oaths.break({id:oath.id})}
+    {label:'Break Oath',value:true,destructive:true,run:()=>ctx.oaths.break({id:oath.id})}
   ]});
 }
 
@@ -137,7 +137,9 @@ export function oathControl(ctx) {
     root.hidden=!ctx.library;
     const oath=ctx.oaths.current();
     root.textContent=oath?'The Oath · '+oath.status:'The Oath';
-    root.classList.toggle('active',!!oath && oath.status!=='scheduled');
+    const active = !!oath && oath.status!=='scheduled';
+    root.classList.toggle('active',active);
+    root.classList.toggle('primary',active);
   }
   return {root,refresh};
 }

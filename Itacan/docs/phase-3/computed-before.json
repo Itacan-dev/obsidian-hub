@@ -1,0 +1,642 @@
+[
+  {
+    "theme": "light",
+    "accent": "Forest",
+    "density": "Comfortable",
+    "textSize": "Standard",
+    "result": {
+      "html": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(247, 246, 240)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(49, 92, 75)",
+        "borderTopColor": "rgb(49, 92, 75)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 12px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(255, 255, 255)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 12px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(84, 117, 99)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "light",
+    "accent": "Blue",
+    "density": "Compact",
+    "textSize": "Large",
+    "result": {
+      "html": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(247, 246, 240)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(49, 92, 134)",
+        "borderTopColor": "rgb(49, 92, 134)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 9px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(255, 255, 255)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 9px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(84, 117, 99)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "light",
+    "accent": "Plum",
+    "density": "Comfortable",
+    "textSize": "Extra large",
+    "result": {
+      "html": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(247, 246, 240)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(120, 79, 118)",
+        "borderTopColor": "rgb(120, 79, 118)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 12px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(255, 255, 255)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 12px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(84, 117, 99)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "light",
+    "accent": "Amber",
+    "density": "Compact",
+    "textSize": "Standard",
+    "result": {
+      "html": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(247, 246, 240)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgb(132, 96, 39)",
+        "borderTopColor": "rgb(132, 96, 39)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 9px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(255, 255, 255)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(255, 254, 250)",
+        "borderTopColor": "rgb(214, 219, 209)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 9px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(84, 117, 99)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(36, 45, 41)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(36, 45, 41)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(36, 45, 41)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "dark",
+    "accent": "Forest",
+    "density": "Comfortable",
+    "textSize": "Standard",
+    "result": {
+      "html": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(25, 34, 31)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(23, 32, 28)",
+        "backgroundColor": "color(srgb 0.717255 0.776275 0.752941)",
+        "borderTopColor": "color(srgb 0.717255 0.776275 0.752941)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 12px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(23, 32, 28)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 12px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(174, 220, 194)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "dark",
+    "accent": "Blue",
+    "density": "Compact",
+    "textSize": "Large",
+    "result": {
+      "html": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(25, 34, 31)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(23, 32, 28)",
+        "backgroundColor": "color(srgb 0.717255 0.776275 0.833922)",
+        "borderTopColor": "color(srgb 0.717255 0.776275 0.833922)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 9px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(23, 32, 28)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 9px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(174, 220, 194)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "17px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "dark",
+    "accent": "Plum",
+    "density": "Comfortable",
+    "textSize": "Extra large",
+    "result": {
+      "html": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(25, 34, 31)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(23, 32, 28)",
+        "backgroundColor": "color(srgb 0.814706 0.758431 0.811961)",
+        "borderTopColor": "color(srgb 0.814706 0.758431 0.811961)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 12px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(23, 32, 28)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 12px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(174, 220, 194)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "19px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      }
+    }
+  },
+  {
+    "theme": "dark",
+    "accent": "Amber",
+    "density": "Compact",
+    "textSize": "Standard",
+    "result": {
+      "html": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(25, 34, 31)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "0px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      ".calendar-panel": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "14px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      },
+      "dialog[open]": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "13px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "26px 16px 16px",
+        "minHeight": "0px",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "rgba(20, 37, 31, 0.208) 0px 18px 70px 0px"
+      },
+      "dialog[open] .primary": {
+        "color": "rgb(23, 32, 28)",
+        "backgroundColor": "color(srgb 0.831176 0.781765 0.703529)",
+        "borderTopColor": "color(srgb 0.831176 0.781765 0.703529)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "7px 9px",
+        "minHeight": "35px",
+        "outlineColor": "rgb(23, 32, 28)",
+        "boxShadow": "none"
+      },
+      "dialog[open] input": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(35, 46, 42)",
+        "borderTopColor": "rgb(77, 91, 83)",
+        "borderRadius": "7px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "13px",
+        "padding": "8px 9px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(174, 220, 194)",
+        "boxShadow": "none"
+      },
+      ".heat-day": {
+        "color": "rgb(241, 241, 232)",
+        "backgroundColor": "rgb(226, 231, 222)",
+        "borderTopColor": "rgb(241, 241, 232)",
+        "borderRadius": "1px",
+        "fontFamily": "\"Instrument Sans\", system-ui, sans-serif",
+        "fontSize": "15px",
+        "padding": "0px",
+        "minHeight": "auto",
+        "outlineColor": "rgb(241, 241, 232)",
+        "boxShadow": "none"
+      }
+    }
+  }
+]

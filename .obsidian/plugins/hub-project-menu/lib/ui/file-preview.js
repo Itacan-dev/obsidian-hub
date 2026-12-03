@@ -76,10 +76,11 @@ class FilePreviewModal extends Modal {
     onClose() { this.renderer?.clear(); this.onDone(); }
 }
 
-function mountFilePreview({ app, oath, panel, signal, workspaceId, getSelection, updateWidth }) {
+function mountFilePreview({ app, oath, panel, header, signal, workspaceId, getSelection, updateWidth }) {
     const doc = panel.ownerDocument;
     const body = panel.querySelector(".hub-explorer-body");
-    const button = createIconAction(body.querySelector(".hub-explorer-toolbar"), "Preview selected file", "eye");
+    const button = createIconAction(header, "Preview selected file", "eye");
+    button.classList.add("hub-file-preview-action");
     const host = body.createEl("aside", { cls: "hub-file-preview hub-scrollbar", attr: {
         "aria-label": "File preview", tabindex: "0"
     } });
@@ -160,7 +161,7 @@ function mountFilePreview({ app, oath, panel, signal, workspaceId, getSelection,
     signal.addEventListener("abort", dispose, { once: true });
     path = getSelection();
     sync();
-    return { show, dispose, setExpanded(active) {
+    return { button, show, dispose, setExpanded(active) {
         if (events.signal.aborted) return;
         expanded = active; path = getSelection(); sync();
     } };

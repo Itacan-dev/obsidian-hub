@@ -39,8 +39,8 @@ interface TaskInput {
 }
 
 interface Preferences {
-  theme?: 'system' | 'light' | 'dark'
-  accent?: 'Forest' | 'Blue' | 'Plum' | 'Amber'
+  theme?: 'Classic Light' | 'Classic Dark'
+  accent?: 'Theme default' | 'Forest' | 'Blue' | 'Plum' | 'Amber'
   textSize?: 'Standard' | 'Large' | 'Extra large'
   density?: 'Comfortable' | 'Compact'
   motion?: 'System' | 'Reduced'

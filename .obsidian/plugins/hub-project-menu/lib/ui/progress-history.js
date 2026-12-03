@@ -6,6 +6,8 @@ const { lifecycleHistory, oathMode, oathOutcome, planOutcome } = require("../dom
 const { createHistoryPager } = require("./history-pager");
 const { createHubMarkdown } = require("./markdown");
 const { ownModalColors } = require("./color-system");
+const { createDashboardSegments } = require("./controls");
+const { mountHeaderLayout } = require("./expanded-panels");
 const { setHubIcon } = require("./icons");
 const { createWindowTitle, layoutModal } = require("./window-title");
 
@@ -70,27 +72,24 @@ function mountProgressHistory({ plugin, root, panel, heatmap, toolbar, container
     const closeOath = () => { if (oathModal?.containerEl.isConnected) oathModal.close(); };
     const painters = { ...renderers, plans: body => renderTimeline(body, "plan"),
         oaths: body => renderTimeline(body, "oath") };
-    const selectorLane = toolbar.createDiv({ cls: "hub-progress-history-selector-lane" });
-    const selectors = selectorLane.createDiv({ cls: "hub-panel-selectors hub-equal-selectors hub-progress-history-selectors",
-        attr: { role: "group", "aria-label": "History category" } });
-    heatmap.classList.add("hub-progress-heatmap");
-    container.classList.add("hub-progress-history-grid");
-    for (const [key, label] of categories) {
-        const button = selectors.createEl("button", { text: label, attr: { type: "button",
-            "aria-pressed": String(key === category) } });
-        button.classList.toggle("is-active", key === category);
-        button.addEventListener("click", () => {
-            if (key === category) return;
+    const heading = toolbar.firstElementChild;
+    const selectors = createDashboardSegments(toolbar, { label: "History category", options: categories,
+        selected: category, choose(key) {
             remember();
             category = key;
             storage.setItem(storageKey, category);
             layout();
-        }, { signal });
+        } });
+    toolbar.classList.add("hub-header-subsection");
+    mountHeaderLayout(toolbar, { left: [heading], center: selectors.group, right: [] }, signal);
+    heatmap.classList.add("hub-progress-heatmap");
+    container.classList.add("hub-progress-history-grid");
+    for (const [key, label] of categories) {
         const column = container.createEl("section", { cls: "hub-progress-history-column", attr: { "data-history-category": key } });
         const body = column.createDiv({ cls: bodyClass + " hub-scrollbar hub-progress-history-scroll",
             attr: { tabindex: "0", role: "region", "aria-label": label + " history" } });
         const pager = createHistoryPager(body, component);
-        const entry = { column, button, body, pager, dirty: true, top: 0, minimum: 50 };
+        const entry = { column, body, pager, dirty: true, top: 0, minimum: 50 };
         body.hubHistoryPager = {
             reset: pager.reset,
             render: (items, renderRow) => pager.render(items, renderRow, entry.minimum)
@@ -120,10 +119,9 @@ function mountProgressHistory({ plugin, root, panel, heatmap, toolbar, container
     }
     function layout() {
         panel.classList.toggle("is-progress-expanded", expanded);
+        selectors.select(category);
         for (const [key, entry] of entries) {
             entry.column.hidden = !isVisible(key);
-            entry.button.classList.toggle("is-active", isVisible(key));
-            entry.button.setAttribute("aria-pressed", String(isVisible(key)));
             if (isVisible(key)) {
                 paint(key);
                 entry.body.scrollTop = entry.top;

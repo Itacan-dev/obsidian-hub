@@ -4,6 +4,8 @@ const { workspaceTree, filterWorkspaceTree, displayedPlanNodes, sortExplorerChil
 const { availableDefaultItemPath } = require("../domain/files");
 const { fileIcon } = require("./file-icons");
 const { formatDateTime } = require("../domain/dates");
+const { createIconAction } = require("./controls");
+const { bindMenuToggle } = require("./menu-toggle");
 const { paintPlanMarker, describePlanMarker } = require("./plan-marker");
 
 function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboardPath, descriptors, getByPath,
@@ -35,8 +37,6 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     const shell = el(parent, "section", "project-panel hub-workspace-explorer");
     shell.setAttribute("aria-label", "Workspace files");
     const heading = el(shell, "div", "project-panel-title hub-explorer-heading");
-    icon(heading, "folder-tree");
-    el(heading, "h2", "hub-panel-heading-label", "Files");
     const searchBox = el(shell, "div", "hub-explorer-search");
     icon(searchBox, "search");
     const search = el(searchBox, "input", "hub-explorer-search-input");
@@ -44,11 +44,14 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     search.placeholder = "Search files...";
     search.setAttribute("aria-label", "Search files in this workspace");
     const body = el(shell, "div", "hub-explorer-body");
-    const toolbar = el(body, "div", "hub-explorer-toolbar");
-    const createNote = button(toolbar, "hub-explorer-create-note", "New note", "notebook-plus");
-    const createFolder = button(toolbar, "hub-explorer-create-folder", "New folder", "folder-plus");
-    const sortButton = button(toolbar, "hub-explorer-sort", "Sort by", "arrow-up-down");
-    sortButton.setAttribute("aria-haspopup", "menu"); sortButton.setAttribute("aria-expanded", "false");
+    const sortButton = createIconAction(heading, "Sort by", "arrow-up-down");
+    sortButton.classList.add("hub-explorer-sort");
+    const createButton = createIconAction(heading, "Create item in selected folder", "plus");
+    createButton.classList.add("hub-explorer-create");
+    for (const trigger of [sortButton, createButton]) {
+        trigger.setAttribute("aria-haspopup", "menu");
+        trigger.setAttribute("aria-expanded", "false");
+    }
     const tree = el(body, "div", "hub-explorer-tree hub-scrollbar");
     tree.setAttribute("role", "tree");
     tree.setAttribute("aria-label", "Workspace folders and files");
@@ -450,13 +453,12 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     }
     function showError(error) { status.textContent = error?.message ?? "Could not open this file."; }
     function syncToolbar() {
-        const busy = creating || !!editing?.committing, allowed = canCreateNote(currentPath ?? workspacePath);
-        createNote.disabled = busy || !allowed; createFolder.disabled = busy; sortButton.disabled = busy;
-        createNote.title = allowed ? "New note" : "Create notes inside a workspace folder";
+        const busy = creating || !!editing?.committing;
+        createButton.disabled = sortButton.disabled = busy;
         shell.setAttribute("aria-busy", String(busy));
     }
     function beginCreate(kind, path = currentPath ?? workspacePath) {
-        if (creating || editing?.committing) return;
+        if (creating || editing?.committing || (kind === "note" && !canCreateNote(path))) return;
         if (!isNoteView()) {
             void createAndRename(kind, path);
             return;
@@ -677,17 +679,20 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         preferredWidth = applyWidth(); commitWidth();
     });
     const resize = new doc.defaultView.ResizeObserver(applyWidth); resize.observe(body);
-    createNote.addEventListener("click", () => beginCreate("note"));
-    createFolder.addEventListener("click", () => beginCreate("folder"));
-    let sortMenu = null, sortOpenAtPointerDown = false;
-    // Native Menu dismisses on outside press, before the trigger's click.
-    doc.addEventListener("pointerdown", event => {
-        sortOpenAtPointerDown = sortButton.contains(event.target) && sortButton.getAttribute("aria-expanded") === "true";
-    }, { capture: true, signal: events.signal });
+    let sortMenu = null, createMenu = null;
+    const menuOpen = trigger => trigger.getAttribute("aria-expanded") === "true";
+    const stopSortToggle = bindMenuToggle(sortButton, { isOpen: () => menuOpen(sortButton), close: () => sortMenu?.hide() });
+    const stopCreateToggle = bindMenuToggle(createButton, { isOpen: () => menuOpen(createButton), close: () => createMenu?.hide() });
+    createButton.addEventListener("click", event => {
+        if (menuOpen(createButton)) { createMenu?.hide(); return; }
+        const path = currentPath ?? workspacePath;
+        createMenu = showMenu(event, [
+            { title: "New note", icon: "notebook-plus", disabled: !canCreateNote(path), run: () => beginCreate("note", path) },
+            { title: "New folder", icon: "folder-plus", run: () => beginCreate("folder", path) }
+        ]);
+    }, { signal: events.signal });
     sortButton.addEventListener("click", event => {
-        const wasOpen = event.detail ? sortOpenAtPointerDown : sortButton.getAttribute("aria-expanded") === "true";
-        sortOpenAtPointerDown = false;
-        if (wasOpen) { sortMenu?.hide(); return; }
+        if (menuOpen(sortButton)) { sortMenu?.hide(); return; }
         const current = sortState(), entries = [];
         for (const [sortKey, label] of [["name", "Name"], ["modified", "Modified"], ["created", "Created"]]) {
             for (const sortDirection of ["asc", "desc"]) entries.push({
@@ -697,7 +702,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
             });
         }
         sortMenu = showMenu(event, entries, { compactSort: true });
-    });
+    }, { signal: events.signal });
     contents.tabIndex = 0;
     shell.addEventListener("focusin", event => {
         if (isNoteView()) return;
@@ -824,7 +829,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         paintDetailsPlan(snapshot);
     });
     refresh({ restore: true });
-    return { refresh, beginCreate, beginRename, syncSelection, syncMode, updateWidth: applyWidth, selectedFilePath: () => previewSelection,
+    return { heading, headerActions: [sortButton, createButton], refresh, beginCreate, beginRename, syncSelection, syncMode, updateWidth: applyWidth, selectedFilePath: () => previewSelection,
         selectFolderPath(path) {
             const node = model.byPath.get(path);
             if (!node?.folder) return false;
@@ -854,7 +859,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         },
         isFullView: () => !isNoteView(),
         reportError: showError,
-        destroy() { disposed = true; stopPlan?.(); sortMenu?.hide(); events.abort(); resize.disconnect(); shell.remove(); }
+        destroy() { disposed = true; stopPlan?.(); sortMenu?.hide(); createMenu?.hide(); stopSortToggle(); stopCreateToggle(); events.abort(); resize.disconnect(); shell.remove(); }
     };
 }
 

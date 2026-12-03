@@ -1,7 +1,6 @@
 import { reorderRows } from '../ui/reorder.js';
 import { menu } from '../ui/menu.js';
-import { askName } from '../ui/dialog.js';
-import { confirmAction } from '../ui/forms.js';
+import { askName, confirmAction } from '../ui/dialog.js';
 
 export function presetMenu(ctx, anchor, inDesk) {
   const items = ctx.presets.list();
@@ -12,10 +11,11 @@ export function presetMenu(ctx, anchor, inDesk) {
   const save = async () => {
     let number=1;
     while(items.some(p=>p.name==='Preset '+number)) number++;
-    const name = await askName('Save preset', 'Preset '+number, 'Save');
-    if (!name) return;
-    if (items.some(p => p.name === name)) throw Error('A preset already has that name.');
-    await ctx.presets.save({name, layout:snapshot()});
+    await askName('Save preset', 'Preset '+number, 'Save', async name => {
+      if (!name) throw Error('Enter a preset name.');
+      if (ctx.presets.list().some(p => p.name === name)) throw Error('A preset already has that name.');
+      await ctx.presets.save({name, layout:snapshot()});
+    });
   };
   const options = items.map((preset,index) => ({
     label:preset.name, run:() => ctx.restore(preset),
@@ -28,7 +28,7 @@ export function presetMenu(ctx, anchor, inDesk) {
       ...['up','down'].map((dir,i) => ({label:'Move '+dir, disabled:i ? index === items.length-1 : index === 0,
         run:() => (dir==='up'?ctx.presets.moveUp:ctx.presets.moveDown)({name:preset.name})})),
       {label:'Delete', run:async () => {
-        if (await confirmAction('Delete preset?',preset.name,'Delete')) await ctx.presets.remove({name:preset.name});
+        if (await confirmAction('Delete preset?',preset.name,'Delete',{destructive:true})) await ctx.presets.remove({name:preset.name});
       }}
     ]
   }));

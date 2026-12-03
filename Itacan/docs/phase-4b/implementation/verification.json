@@ -1,0 +1,112 @@
+{
+  "phase4aComparison": {
+    "baseline": "../../phase-4a/2026-11-29-final/contrast.json",
+    "themeAccentCombinations": 20,
+    "semanticColorsPerCombination": 32,
+    "equalContrastPairs": 2140,
+    "equalHeatLevelsPerCombination": 5,
+    "identityChecks": [
+      "border-width",
+      "control-radius",
+      "cover-shade-end",
+      "cover-shade-start",
+      "dialog-backdrop",
+      "dialog-shadow",
+      "line",
+      "mono",
+      "panel-radius",
+      "pdf-paper",
+      "pdf-selection",
+      "scheme"
+    ],
+    "matchedProductionSnapshots": 10,
+    "matchedSelectorsPerSnapshot": 6,
+    "matchedProperties": [
+      "color",
+      "backgroundColor",
+      "borderTopColor",
+      "outlineColor",
+      "boxShadow",
+      "borderRadius",
+      "padding",
+      "minHeight"
+    ]
+  },
+  "typography": {
+    "productionMeasurements": {
+      "Classic Light": 138,
+      "Classic Dark": 54
+    },
+    "matchingClassicHomeMeasurements": 54,
+    "laboratoryThemeSizeSamples": 12,
+    "standardLabFaces": {
+      "Classic Light": {
+        "page": [
+          "SegoeUI-Bold"
+        ],
+        "card": [
+          "SegoeUI-Bold"
+        ],
+        "body": [
+          "SegoeUI"
+        ],
+        "control": [
+          "SegoeUI-Semibold"
+        ]
+      },
+      "Classic Dark": {
+        "page": [
+          "SegoeUI-Bold"
+        ],
+        "card": [
+          "SegoeUI-Bold"
+        ],
+        "body": [
+          "SegoeUI"
+        ],
+        "control": [
+          "SegoeUI-Semibold"
+        ]
+      },
+      "Forest Light": {
+        "page": [
+          "Baskervville-Regular"
+        ],
+        "card": [
+          "InstrumentSans-SemiBold"
+        ],
+        "body": [
+          "InstrumentSans-Regular"
+        ],
+        "control": [
+          "InstrumentSans-SemiBold"
+        ]
+      },
+      "Forest Dark": {
+        "page": [
+          "Baskervville-Regular"
+        ],
+        "card": [
+          "InstrumentSans-SemiBold"
+        ],
+        "body": [
+          "InstrumentSans-Regular"
+        ],
+        "control": [
+          "InstrumentSans-SemiBold"
+        ]
+      }
+    },
+    "standardDocTextFaces": {
+      "Live Preview": [
+        "SegoeUI"
+      ],
+      "Edit": [
+        "Consolas"
+      ]
+    },
+    "nativeSelectLeading": [
+      "normal"
+    ]
+  }
+}

@@ -1,6 +1,8 @@
-.task-form,.task-steps {display:grid;gap:var(--s3)}
-.task-dates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
-.task-row {display:flex;align-items:center;flex-wrap:wrap;gap:var(--s2);padding:var(--s2) 0;border-bottom:1px solid var(--line)}
+.task-steps {display:grid;gap:var(--related-gap)}
+.task-dates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--related-gap)}
+.task-row {display:flex;align-items:center;flex-wrap:wrap;gap:var(--s2);padding:var(--list-row-padding) 0;border-bottom:var(--separator-width) solid var(--line)}
+.task-row-title {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:var(--s2);min-width:0;max-width:100%;}
+.task-row-title .type-body {min-width:0;justify-content:flex-start;}
 .task-row small {margin-left:auto}
 .work-panel > .field {max-width:12rem;margin-block:var(--s3)}
 .task-steps input:not([type=checkbox]) {flex:1}
@@ -14,17 +16,18 @@
 .task-title {display:flex;align-items:center;gap:var(--s2);}
 
 .dialog:has(.task-form) {--dialog-width:560px;}
-.dialog:has(.task-form) form {gap:10px;}
-.task-form {gap:8px;align-content:start;}
+.task-form {display:grid;gap:8px;align-content:start;}
 .task-title .text-input {padding:2px 6px;}
-.task-preview > .button {justify-self:start;min-height:22px;padding:2px 6px;margin-left:25px;}
+.task-preview > .button {justify-self:start;min-height:var(--command-compact-min);padding:2px var(--s2);margin-left:25px;}
 .task-preview summary {padding:2px;}
-.task-property > .button {display:grid;grid-template-columns:18px minmax(0,1fr) 16px;text-align:left;width:100%;min-height:34px;padding:3px 22px;}
+.task-property > .button {display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:left;width:100%;min-height:var(--command-min);padding:3px 22px;}
 .task-property > .button span {overflow:hidden;text-overflow:ellipsis;}
-.task-form {padding-top:16px;border-top:1px solid var(--line);}
 .task-property > .button[aria-expanded=true] {background:var(--tint);}
 .task-property-fields {padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;}
 .task-property-fields > :is(.field,.task-dates) {flex:1 0 100%;}
 
 .dialog:has(.task-location-picker) {--dialog-width:680px;}
-.task-location-picker .picker-list {flex:0 1 272px;min-height:64px;padding:4px;border:1px solid var(--line);border-radius:var(--control-radius);}
+.task-location-picker .picker-list {flex:0 1 272px;min-height:64px;padding:4px;border:var(--surface-frame-width) solid var(--line);border-radius:7px;}
+
+[data-importance="Should do"] { color:var(--priority-should); }
+[data-importance="Must do"] { color:var(--priority-must); }

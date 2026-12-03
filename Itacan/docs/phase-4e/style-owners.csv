@@ -1,0 +1,224 @@
+application,source,selector,properties
+standalone,renderer/home/home.css:32,.card-caption .icon,color:var(--muted);
+standalone,renderer/ui/shared.css:60,[data-insert],position:relative;
+standalone,renderer/ui/shared.css:61,[data-insert]::after,content:'';position:absolute;pointer-events:none;background:var(--accent-indicator);z-index:1;
+standalone,renderer/ui/shared.css:62,"[data-insert=before]::after,[data-insert=after]::after",height:2px;inset:0 0 auto;
+standalone,renderer/ui/shared.css:63,[data-insert=after]::after,top:auto;bottom:0;
+standalone,renderer/ui/shared.css:64,"[data-insert=left]::after,[data-insert=right]::after",width:2px;inset:0 auto 0 0;
+standalone,renderer/ui/shared.css:65,[data-insert=right]::after,left:auto;right:0;
+standalone,renderer/ui/shared.css:79,.icon,width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round;
+standalone,renderer/ui/shared.css:88,".button.quiet, .button.icon-button",background: transparent; border-color: transparent;
+standalone,renderer/ui/shared.css:89,".button.icon-button, .button.icon-command",min-width:var(--command-min);
+standalone,renderer/ui/shared.css:90,.button.icon-button,padding:var(--s2);
+standalone,renderer/ui/shared.css:106,.dialog form > header > .icon-button,position:absolute;top:6px;right:6px;min-width:28px;min-height:28px;padding:4px;
+standalone,renderer/ui/shared.css:209,.divider,width:8px; align-self:stretch; cursor:col-resize; touch-action:none; border-inline-start:var(--divider-stroke-width) solid var(--line);
+standalone,renderer/ui/shared.css:210,".divider:hover,.divider:focus-visible",background:var(--tint);
+standalone,renderer/workspace/desk.css:13,.desk-grid > .divider,width:5px;
+standalone,renderer/workspace/desk.css:15,".closed-rail > :is(.desk-rail,.divider)",display:none;
+standalone,renderer/workspace/desk.css:25,.tab-close .icon,width:14px;height:14px;
+standalone,renderer/workspace/desk.css:27,.pane[data-drop]::after,"content:'';position:absolute;inset:40px 0 0;pointer-events:none;z-index:4;background:color-mix(in srgb,var(--accent-text) 12%,transparent);box-shadow:inset 0 0 0 2px var(--accent-indicator);"
+standalone,renderer/workspace/desk.css:28,.pane[data-drop=strip]::after,inset:0 0 auto;height:40px;
+standalone,renderer/workspace/desk.css:29,.pane[data-drop=left]::after,right:50%;
+standalone,renderer/workspace/desk.css:30,.pane[data-drop=right]::after,left:50%;
+standalone,renderer/workspace/desk.css:31,.pane[data-drop=top]::after,bottom:50%;
+standalone,renderer/workspace/desk.css:32,.pane[data-drop=bottom]::after,top:50%;
+standalone,renderer/workspace/desk.css:37,.split-divider,flex:0 0 5px;
+standalone,renderer/workspace/desk.css:38,.stacked > .split-divider,width:auto;cursor:row-resize;border-inline-start:0;border-top:var(--divider-stroke-width) solid var(--line);
+standalone,renderer/workspace/workspace.css:19,.folder-browser > .divider,width:5px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:429,.hub-progress-rating-guidance + .hub-project-advancement-divider,margin-top: 12px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:483,.hub-button-scope button.hub-panel-action-icon,width: var(--hub-panel-control-height); padding: 0;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:536,":where(.home-dashboard, .project-dashboard) .hub-history-icon",display: flex; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:541,":where(.home-dashboard, .project-dashboard) .hub-history-icon svg",width: 16px; height: 16px; stroke-width: 2;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:590,.hub-oath-icon,display: inline-flex; flex: 0 0 auto;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:591,.hub-oath-icon svg,width: 17px; height: 17px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:642,".hub-oath-workspace-change, .hub-oath-start-disclosure > .hub-presets-chevron",position: absolute; right: 12px; top: 50%; transform: translateY(-50%); pointer-events: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:643,.hub-oath-start-disclosure > .hub-presets-chevron,color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:665,.hub-oath-custom-disclosure > .hub-presets-chevron,position: absolute; right: 8px; top: 50%; transform: translateY(-50%); color: inherit; pointer-events: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:666,.hub-oath-custom-disclosure > .hub-presets-chevron svg,width: 12px; height: 12px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:667,.hub-oath-custom-disclosure:not(:has(input:checked)) > .hub-presets-chevron,visibility: hidden;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:681,.hub-oath-duration-unit .hub-presets-chevron svg,width: 12px; height: 12px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:703,.hub-oath-selected > .hub-oath-row-icon,pointer-events: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:711,.hub-oath-remove-task .hub-oath-row-icon,color: inherit; pointer-events: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:728,.hub-oath-row-icon,display: flex; align-items: center; justify-content: center; color: var(--text-muted); flex: 0 0 20px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:729,.hub-oath-row-icon svg,width: 20px; height: 20px; stroke-width: 1.7;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:736,.hub-oath-pledge > .hub-oath-row-icon,"align-self: stretch; border-right: 1px solid color-mix(in srgb, var(--hub-oath-pledge-divider, #9c80f2) 35%, transparent); padding-right: 20px; color: var(--hub-oath-pledge-icon, #a780f5);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:761,.hub-oath-pledge > .hub-oath-row-icon,padding-right: 12px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:864,.hub-task-steps-chevron,display: inline-flex; flex: 0 0 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:865,.hub-task-steps-chevron svg,width: 16px; height: 16px; stroke-width: 1.5;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:866,.hub-task-steps-toggle:not(.is-empty-steps) .hub-task-steps-chevron,color: var(--text-faint);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:867,.hub-task-steps-toggle:not(.is-empty-steps) .hub-task-steps-chevron svg,"stroke-width: var(--icon-stroke, 2);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:901,.hub-task-panel-steps .hub-task-steps-chevron,"flex-basis: var(--checkbox-size, 16px); justify-content: center;"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:938,.hub-task-group-chevron,display: inline-flex; flex: 0 0 14px; color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:939,.hub-task-group-chevron svg,width: 14px; height: 14px; stroke-width: 1.5;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:942,.hub-task-add-icon,display: inline-flex;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:943,.hub-task-add-icon svg,width: 15px; height: 15px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1012,".hub-task-live-dialog .hub-window-header > .hub-window-title-icon,
+.hub-task-live-dialog .hub-window-header > .hub-window-title-icon > svg",width: var(--hub-task-header-icon); height: var(--hub-task-header-icon); flex-basis: var(--hub-task-header-icon);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1056,.hub-task-config-chevron,justify-self: end; color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1204,.hub-task-live-dialog .hub-task-steps-chevron,flex-basis: var(--hub-task-card-checkbox-size); justify-content: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1279,.hub-date-time-trigger > .hub-capture-icon,"margin-left: var(--size-4-2, 8px); color: var(--text-muted);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1401,.hub-task-property-icon,display: inline-flex; align-items: center; flex: 0 0 auto;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1402,.hub-task-property-icon svg,width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1448,.hub-task-date-unavailable-icon,position: absolute; left: 6px; top: 50%; transform: translateY(-50%); display: inline-flex; color: var(--text-faint); pointer-events: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1449,.hub-task-date-unavailable-icon svg,width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1542,.hub-capture-icon,display: inline-flex; flex: 0 0 auto; align-items: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1543,.hub-capture-icon svg,width: 17px; height: 17px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1654,.hub-task-select-control > .hub-capture-icon,"position: absolute; right: var(--hub-task-picker-padding, 10px); top: 50%; transform: translateY(-50%); pointer-events: none; color: var(--text-muted);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1659,.hub-capture-workspace-thumbnail.hub-capture-icon,display: inline-flex; justify-content: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1661,.hub-capture-picker-trigger > .hub-capture-icon:last-child,margin-left: auto; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1697,.hub-inbox-sort-button > .hub-capture-icon,color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1712,.hub-inbox-row > .hub-capture-icon,flex: 0 0 32px; width: 32px; height: 32px; justify-content: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1713,.hub-inbox-row > .hub-capture-icon svg,width: 30px; height: 30px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1714,.hub-inbox-row > .hub-inbox-unsorted-icon,color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1718,.hub-inbox-completion-label .hub-capture-icon svg,width: 12px; height: 12px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1786,.hub-capture-location-picker .hub-explorer-icon,display: inline-flex; width: 16px; height: 16px; flex: 0 0 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1793,.hub-capture-location-row .hub-explorer-icon,display: inline-flex; flex: 0 0 auto;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1797,.hub-capture-tree-chevron,display: inline-flex; flex: 0 0 14px; width: 14px; height: 14px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1798,.hub-capture-tree-chevron svg,width: 14px; height: 14px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1805,.hub-note-position-select > .hub-capture-icon,color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1900,button.hub-icon-action,position: relative; isolation: isolate; display: inline-flex; align-items: center; justify-content: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1907,.hub-button-scope button.hub-icon-action,"border: var(--hub-icon-action-border-width, 0px) solid transparent; border-radius: var(--radius-s, 4px); background: transparent; box-shadow: none; color: var(--text-muted); transition: color 120ms ease;"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1915,button.hub-icon-action::before,"content: """"; position: absolute; inset: 0; inline-size: var(--hub-icon-action-surface-size, auto); block-size: var(--hub-icon-action-surface-size, auto); margin: auto; border-radius: inherit; background-color: transparent; pointer-events: none; z-index: -1; transition: background-color 120ms ease;"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1928,".hub-button-scope button.hub-icon-action:enabled:is(:hover, :focus-visible, :active)",background: transparent; border-color: transparent; box-shadow: none; color: var(--text-normal); transform: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1935,"button.hub-icon-action:enabled:is(:hover, :focus-visible, :active)::before",background-color: var(--background-modifier-hover);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1938,button.hub-icon-action:enabled:active::before,"background-color: color-mix(in srgb, var(--background-modifier-hover), var(--text-normal) 8%);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1941,.hub-button-scope button.hub-icon-action:focus-visible,"outline: 2px solid var(--hub-color-focus-ring, var(--interactive-accent)); outline-offset: -2px;"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1945,.hub-icon-action-glyph,"display: grid; place-items: center; flex: none; width: var(--hub-icon-action-glyph-size, 16px); height: var(--hub-icon-action-glyph-size, 16px);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1952,.hub-icon-action-glyph svg,display: block; width: 100%; height: 100%;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1953,.hub-icon-action-glyph > span,grid-area: 1 / 1; width: 100%; height: 100%;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1955,".hub-icon-action-emphasis,
+.hub-icon-action:enabled:is(:hover, :focus-visible, :active) .hub-icon-action-default",display: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1956,".hub-icon-action:enabled:is(:hover, :focus-visible, :active) .hub-icon-action-emphasis",display: block;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:1958,".hub-button-scope button.hub-icon-action, button.hub-icon-action::before",transition: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2548,.hub-presets-chevron,display: flex; flex: 0 0 1em; color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2549,.hub-presets-chevron svg,width: 1em; height: 1em; stroke-width: 2;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2551,".hub-disclosure[aria-expanded=""false""] .hub-presets-chevron.is-open,
+.hub-disclosure[aria-expanded=""true""] .hub-presets-chevron.is-closed",display: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2677,.hub-preset-icon,display: flex; flex: 0 0 14px; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2678,.hub-preset-icon svg,width: 14px; height: 14px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2721,.hub-preset-create-icon,display: flex; align-items: center; justify-content: center; flex: 0 0 14px; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2722,.hub-preset-create-icon svg,display: block; width: 14px; height: 14px; stroke-width: 2;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2977,.home-resource-icon,display: inline-flex; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:2982,.home-resource-icon svg,width: 22px; height: 22px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3208,.hub-oath-add-tasks .hub-oath-row-icon svg,width: 24px; height: 24px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3341,.hub-project-wizard-shortcut-icon,width: 18px; height: 18px; flex: 0 0 18px; display: inline-flex; align-items: center; justify-content: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3354,".hub-project-wizard-shortcut-icon img,
+.hub-project-wizard-shortcut-icon svg",width: 18px; height: 18px; display: block; object-fit: contain;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3454,.hub-project-advancement-divider,margin: 18px 0 16px; border-top: 1px solid var(--background-modifier-border);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3471,".hub-project-advancement-projects
+.hub-project-advancement-divider.is-context-divider",width: 100%; margin: 0;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3677,.hub-report-section-icon,display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 16px; flex: 0 0 16px; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3681,.hub-report-section-icon svg,width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3710,".hub-report-check, .hub-report-activity-icon",display: inline-flex; align-self: flex-start; flex: 0 0 16px; margin-top: 2px; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3714,".hub-report-check.is-step-progress,
+.home-recent-action-icon.is-step-progress,
+.project-activity-icon.is-step-progress",color: var(--interactive-accent);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3715,".hub-report-check svg, .hub-report-activity-icon svg, .hub-report-chevron svg",width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3738,.hub-report-chevron,display: inline-flex; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3739,.hub-report-activity[open] > summary .hub-report-chevron,transform: rotate(90deg);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3742,".hub-report-activity-icon.is-created, .hub-report-activity-icon.is-project-created",color: var(--color-green);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3743,.hub-report-activity-icon.is-edited,"color: var(--hub-color-activity-edited, var(--color-blue));"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3744,".hub-report-activity-icon.is-deleted, .hub-report-activity-icon.is-project-deleted",color: var(--color-red);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:3894,.hub-lifecycle-history-icon svg,display: block; width: 14px; height: 14px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4171,.hub-expansion-icon,"display: inline-grid; place-items: center; flex: none; inline-size: var(--hub-panel-title-line, 20px); block-size: var(--hub-panel-title-line, 20px);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4178,.hub-expansion-icon svg,"inline-size: var(--hub-expansion-glyph-size, 16px); block-size: var(--hub-expansion-glyph-size, 16px);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4190,.hub-button-scope .hub-header-right button.hub-icon-action .hub-icon-action-glyph,"--hub-icon-action-glyph-size: var(--hub-expansion-glyph-size, 16px);"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4194,".hub-button-scope button.hub-icon-action.is-enabled,
+.hub-button-scope button.hub-icon-action[aria-pressed=""true""].hub-file-preview-action",color: var(--interactive-accent);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4287,".hub-task-plan-glyph, .hub-task-plan-glyph svg",display: block; width: 13px; height: 13px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4331,.hub-context-search-icon,display: flex; flex: 0 0 auto; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4332,.hub-context-search-icon svg,width: 18px; height: 18px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4433,.hub-task-date-toolbar .hub-task-icon-button,width: 28px; padding: 0; display: grid; place-items: center;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4445,.hub-task-calendar-day-heading .hub-task-icon-button,display: grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 0; box-shadow: none; background: transparent; color: var(--text-muted); opacity: .3;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4446,".hub-task-calendar-day:hover .hub-task-icon-button, .hub-task-calendar-day:focus-within .hub-task-icon-button",opacity: 1;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4481,".hub-shell-shortcut-icon, .hub-shell-shortcut-icon img, .hub-shell-shortcut-icon svg",width: 14px; height: 14px; display: block;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4514,".hub-planning-toolbar .hub-task-icon-button, .hub-roadmap-axis-navigation .hub-task-icon-button",width: var(--hub-panel-control-height); min-width: var(--hub-panel-control-height); padding: 0;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4605,.hub-planning-toolbar .project-tasks-title-icon svg,width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4609,.hub-task-column.is-past .hub-overview-heading-icon,color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4660,.hub-window-header > .hub-window-title-icon,/* Center the visual anchor independently of layout height. This preserves title-only header footprints and the positions of content below them. */ position: absolute; top: 50%; left: 0; transform: translateY(-50%); display: flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4673,.hub-window-header > .hub-window-title-icon > svg,display: block; flex: 0 0 44px; width: 44px; height: 44px; color: inherit;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4712,.hub-music-row > .hub-music-source-icon,position: relative; flex: 0 0 38px; width: 38px; height: 38px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4988,.hub-task-location-icon,display: inline-flex; flex-shrink: 0; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:4989,".hub-task-location-icon svg, .hub-task-location-trigger svg",width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5005,.hub-task-location-edit-icon,display: inline-flex; flex: 0 0 auto; color: var(--text-normal);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5006,.hub-task-location-trigger .hub-task-location-edit-icon svg,width: 14px; height: 14px; color: inherit; opacity: 1;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5112,.hub-shell-icons-only > .hub-oath-button > span:not(.hub-oath-icon),display: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5169,.hub-plan-scope-chevron,margin-left:auto;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5212,.hub-plan-add > .hub-capture-icon,display:inline-flex; align-items:center; justify-content:center; flex:0 0 16px; width:16px; height:16px; line-height:0;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5213,.hub-plan-add > .hub-capture-icon svg,display:block; width:16px; height:16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5241,.hub-plan-picker .hub-plan-icon,flex:0 0 18px; margin-top:2px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5242,.hub-plan-picker .hub-plan-icon svg,width:16px; height:16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5272,.hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)),"display:inline-flex; align-items:center; justify-content:center; gap:8px; width:auto; min-height:32px; height:auto; padding:6px 10px; margin:0; border:0; border-radius:var(--radius-s); background:transparent; box-shadow:none; color:var(--text-muted); font-size:var(--hub-font-secondary); line-height:1.4; transform:none; transition:color 120ms ease,background-color 120ms ease;"
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5274,".hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)):enabled:is(:hover,:focus,:active)",color:var(--text-normal); background:var(--background-modifier-hover); border:0; box-shadow:none; transform:none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5432,.hub-planner-window .hub-window-header > .hub-window-title-icon,position: static; transform: none; width: 38px; height: 38px; line-height: 1;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5433,.hub-planner-window .hub-window-title-icon > svg,flex: none; width: 34px; height: 34px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5445,.hub-planner-create .hub-capture-icon,display:flex;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5522,.hub-button-scope button.hub-control-icon,inline-size: 28px; block-size: 26px; padding: 0; flex: none; --hub-icon-action-surface-size: 23px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5546,.hub-details-chevron,display: inline-flex; flex: none;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5547,.hub-details-chevron svg,display: block; width: 16px; height: 16px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5554,".hub-plan-date-row > :is(.hub-control-icon,.hub-plan-status-icon)",position: absolute; inset-inline-end: 0; inset-block-start: 0;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5564,.hub-plan-status-icon,display: grid; place-items: center; width: 25px; height: 25px; color: var(--text-muted);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5565,.hub-plan-status-icon svg,width: 18px; height: 18px;
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5566,.hub-plan-status-icon.is-finished,color: var(--interactive-accent);
+prototype,.obsidian/plugins/hub-project-menu/styles.css:5597,.hub-lifecycle-history-row.is-finished-plan .hub-lifecycle-history-icon,color: var(--interactive-accent);
+prototype,System/Dashboards/Daily/view.css:40,.daily-project-icon,width: 14px; height: 14px; flex: 0 0 14px; display: inline-flex; align-items: center; justify-content: center; color: var(--text-muted);
+prototype,System/Dashboards/Daily/view.css:55,.daily-project-icon svg,width: 14px; height: 14px;
+prototype,System/Dashboards/Home/view.css:224,".home-recent
+.home-heading-icon",line-height: 0;
+prototype,System/Dashboards/Home/view.css:230,".home-recent
+.home-heading-icon svg",display: block;
+prototype,System/Dashboards/Home/view.css:672,.home-shortcuts-title-icon,width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; line-height: 0;
+prototype,System/Dashboards/Home/view.css:684,.home-shortcuts-title-icon svg,width: 16px; height: 16px;
+prototype,System/Dashboards/Home/view.css:724,.home-shortcut-icon,width: 16px; height: 16px; flex: 0 0 16px; display: inline-flex; align-items: center; justify-content: center; line-height: 0; transform: translateY(1px);
+prototype,System/Dashboards/Home/view.css:741,".home-shortcut-icon img,
+.home-shortcut-icon svg",display: block; width: 16px; height: 16px; object-fit: contain;
+prototype,System/Dashboards/Home/view.css:965,.home-task-divider,margin: 6px 5px; border-top: 1px solid var(--background-modifier-border);
+prototype,System/Dashboards/Home/view.css:1238,.home-heading-icon,"display: inline-flex; align-items: center; justify-content: center; width: var(--hub-panel-heading-icon-size, 16px); height: var(--hub-panel-heading-icon-size, 16px); flex: 0 0 var(--hub-panel-heading-icon-size, 16px);"
+prototype,System/Dashboards/Home/view.css:1248,.home-heading-icon svg,display: block; width: 100%; height: 100%;
+prototype,System/Dashboards/Home/view.css:1333,.home-recent-action-icon.is-completed-task,"color: var(--hub-color-success, var(--color-green));"
+prototype,System/Dashboards/Home/view.css:1337,.home-recent-action-icon.is-progress-report,color: var(--interactive-accent); margin-top: 0;
+prototype,System/Dashboards/Home/view.css:1425,.home-recent-action-icon,display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; margin-top: 2px;
+prototype,System/Dashboards/Home/view.css:1435,.home-recent-action-icon svg,width: 14px; height: 14px;
+prototype,System/Dashboards/Home/view.css:1444,".home-recent-action-icon.is-created,
+.home-recent-action-icon.is-project-created",color: var(--color-green);
+prototype,System/Dashboards/Home/view.css:1451,.home-recent-action-icon.is-edited,"color: var(--hub-color-activity-edited, var(--color-blue));"
+prototype,System/Dashboards/Home/view.css:1461,".home-recent-action-icon.is-deleted,
+.home-recent-action-icon.is-project-deleted",color: var(--color-red);
+prototype,System/Dashboards/Project/view.css:206,.project-shortcuts-title-icon,width: 16px; height: 16px; display: inline-flex; align-items: center; justify-content: center; line-height: 0;
+prototype,System/Dashboards/Project/view.css:218,.project-shortcuts-title-icon svg,width: 16px; height: 16px;
+prototype,System/Dashboards/Project/view.css:259,.project-shortcut-icon,width: 16px; height: 16px; flex: 0 0 16px; display: inline-flex; align-items: center; justify-content: center;
+prototype,System/Dashboards/Project/view.css:272,".project-shortcut-icon img,
+.project-shortcut-icon svg",display: block; width: 16px; height: 16px; object-fit: contain;
+prototype,System/Dashboards/Project/view.css:501,.project-folder-icon,width: 15px; height: 15px; flex: 0 0 15px; display: inline-flex; align-items: center; justify-content: center;
+prototype,System/Dashboards/Project/view.css:513,.project-folder-toggle-icon,width: 15px; height: 15px; display: inline-flex; align-items: center; justify-content: center;
+prototype,System/Dashboards/Project/view.css:523,.project-folder-toggle-icon.is-hidden,display: none;
+prototype,System/Dashboards/Project/view.css:936,.project-browser-icon,width: 14px; height: 14px; flex: 0 0 14px; display: inline-flex; align-items: center; justify-content: center; color: var(--text-muted);
+prototype,System/Dashboards/Project/view.css:951,.project-browser-icon svg,width: 14px; height: 14px;
+prototype,System/Dashboards/Project/view.css:995,.project-create-row-icon svg,width: 14px; height: 14px;
+prototype,System/Dashboards/Project/view.css:1021,.project-create-row-icon,width: 14px; height: 14px; display: inline-flex; align-items: center; justify-content: center; color: var(--interactive-accent);
+prototype,System/Dashboards/Project/view.css:1231,.project-tasks-title-icon,"width: var(--hub-panel-heading-icon-size, 16px); height: var(--hub-panel-heading-icon-size, 16px); flex: 0 0 var(--hub-panel-heading-icon-size, 16px); display: inline-flex; align-items: center; justify-content: center;"
+prototype,System/Dashboards/Project/view.css:1243,.project-tasks-title-icon svg,display: block; width: 100%; height: 100%;
+prototype,System/Dashboards/Project/view.css:1263,.project-task-divider,margin: 6px 5px; border-top: 1px solid var(--background-modifier-border);
+prototype,System/Dashboards/Project/view.css:1375,.project-progress-title-icon,"width: var(--hub-panel-heading-icon-size, 16px); height: var(--hub-panel-heading-icon-size, 16px); flex: 0 0 var(--hub-panel-heading-icon-size, 16px); display: inline-flex; align-items: center; justify-content: center; line-height: 0;"
+prototype,System/Dashboards/Project/view.css:1389,.project-progress-title-icon svg,width: 100%; height: 100%; display: block;
+prototype,System/Dashboards/Project/view.css:1476,.project-activity-icon,width: 14px; height: 14px; margin-top: 2px; display: inline-flex; align-items: center; justify-content: center;
+prototype,System/Dashboards/Project/view.css:1488,.project-activity-icon svg,width: 14px; height: 14px;
+prototype,System/Dashboards/Project/view.css:1495,".project-activity-icon.is-created,
+.project-activity-icon.is-project-created",color: var(--color-green);
+prototype,System/Dashboards/Project/view.css:1501,.project-activity-icon.is-edited,"color: var(--hub-color-activity-edited, var(--color-blue));"
+prototype,System/Dashboards/Project/view.css:1508,".project-activity-icon.is-deleted,
+.project-activity-icon.is-project-deleted",color: var(--color-red);
+prototype,System/Dashboards/Project/view.css:1669,.project-activity-icon.is-completed-task,"color: var(--hub-color-success, var(--color-green));"
+prototype,System/Dashboards/Project/view.css:1673,.project-activity-icon.is-progress-report,flex: 0 0 auto; margin-top: 0; color: var(--interactive-accent);
+prototype,System/Dashboards/Project/view.css:1767,.hub-explorer-heading .hub-explorer-icon,"width: var(--hub-panel-heading-icon-size, 16px); height: var(--hub-panel-heading-icon-size, 16px); flex-basis: var(--hub-panel-heading-icon-size, 16px);"
+prototype,System/Dashboards/Project/view.css:1846,".hub-explorer-item:focus-visible > .hub-explorer-tree-row,
+.hub-workspace-explorer :is(button, .hub-explorer-detail-row):focus-visible:where(:not(.hub-icon-action))",outline: 1px solid var(--interactive-accent); outline-offset: -1px;
+prototype,System/Dashboards/Project/view.css:1849,.hub-workspace-explorer button.hub-button-plain:where(:not(.hub-icon-action)),box-shadow: none; border: 0; background: transparent; color: inherit; font: inherit;
+prototype,System/Dashboards/Project/view.css:1863,".hub-explorer-icon, .hub-explorer-crumb-separator",display: inline-flex; align-items: center; justify-content: center; width: 17px; height: 17px; flex: 0 0 17px;
+prototype,System/Dashboards/Project/view.css:1867,".hub-explorer-icon svg, .hub-explorer-crumb-separator svg",display: block; width: 100%; height: 100%;
+prototype,System/Dashboards/Project/view.css:1869,".hub-explorer-tree-row > .hub-explorer-icon, .hub-explorer-detail-name > .hub-explorer-icon,
+.hub-explorer-breadcrumb > .hub-explorer-icon",color: var(--text-muted);
+prototype,System/Dashboards/Project/view.css:1870,.hub-explorer-disclosure .hub-explorer-icon,width: 14px; height: 14px; flex-basis: 14px; color: var(--text-faint);
+prototype,System/Dashboards/Project/view.css:1894,.hub-explorer-column .hub-explorer-icon,width: 12px; height: 12px; flex-basis: 12px;
+prototype,System/Dashboards/Project/view.css:1954,.hub-explorer-sort-menu .menu-item-icon:not(.mod-checked),display: none;
+prototype,System/Dashboards/Project/view.css:1955,.hub-explorer-sort-menu .menu-item-icon.mod-checked,position: absolute; inset-inline-end: 8px;

@@ -1,0 +1,19 @@
+Inspected production Home and New project across 10 saved appearance combinations.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'900px' !== '700px'
+
+    at file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/design-appearance.desktop.mjs:95:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '900px',
+  expected: '700px',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

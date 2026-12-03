@@ -14,7 +14,7 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
   const filter = el('input','text-input');
   filter.type = 'search'; filter.placeholder = 'Search files…'; filter.setAttribute('aria-label','Search workspace files');
   const tree = el('div','tree-rows');
-  const header = button(workspaceName(ctx.library,workspace), () => ctx.openFolder(workspace,{workspace}), {symbol:'folder'});
+  const header = button(workspaceName(ctx.library,workspace), () => ctx.openFolder(workspace,{workspace}), {variant:'type-body',symbol:'folder'});
   header.dataset.folder = workspace;
   fileDrag?.target(header,workspace);
   rail.append(header);
@@ -64,15 +64,15 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
         const line = el('div','tree-line');
         const nested = el('div','tree-children');
         const open = expanded.includes(entry.path) || !!query;
-        const toggle = button(open ? '▾' : '▸', async () => {
+        const toggle = button('', async () => {
           const index = expanded.indexOf(entry.path);
           if (index >= 0) expanded.splice(index,1); else expanded.push(entry.path);
           await changed(); await render();
-        });
+        },{variant:'icon-command',symbol:open ? 'discloseOpen' : 'discloseClosed'});
         toggle.setAttribute('aria-label',(open ? 'Collapse ' : 'Expand ')+entry.name);
         toggle.dataset.toggle = entry.path;
         toggle.setAttribute('aria-expanded',String(open));
-        const folder = button(entry.name,() => select ? select(entry.path) : toggle.click(),{symbol:'folder'});
+        const folder = button(entry.name,() => select ? select(entry.path) : toggle.click(),{variant:'type-body',symbol:'folder'});
         bindFolder(folder,entry.path); fileDrag?.target(folder,entry.path);
         if (!entry.shared) fileDrag?.source(folder,()=>[entry.path]);
         folder.dataset.folder = entry.path;
@@ -92,7 +92,7 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
           if (query && !nested.children.length && !entry.name.toLowerCase().includes(query)) group.remove();
         }
       } else if (!foldersOnly && entry.name.toLowerCase().includes(query) && (entry.kind === 'note' || entry.openable)) {
-        const b = button(entry.name,() => ctx.openNote(entry.path,undefined,'','replace',workspace),{symbol:entry.kind});
+        const b = button(entry.name,() => ctx.openNote(entry.path,undefined,'','replace',workspace),{variant:'type-body',symbol:entry.kind});
         b.dataset.path = entry.path;
         if (entry.path===activeFile?.()) b.setAttribute('aria-current','page');
         fileDrag?.source(b,()=>[entry.path]);

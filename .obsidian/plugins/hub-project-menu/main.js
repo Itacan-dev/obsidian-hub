@@ -9505,7 +9505,7 @@ module.exports = { TASK_FORM_ORDER, TASK_FIELD_LABELS, taskFormValues, validTask
 },
 "lib/domain/task-planning.js": function (module, exports, __hubRequire) {
 "use strict";
-const { parseLocalISODate, validLocalTime, localDateTime, taskDateLabel, taskDateRangeLabel } = __hubRequire("lib/domain/dates.js");
+const { localISODate, parseLocalISODate, validLocalTime, localDateTime, taskDateLabel, taskDateRangeLabel } = __hubRequire("lib/domain/dates.js");
 function taskCaptureSource(value) {
     if (!value || typeof value !== "object" || Array.isArray(value))
         return null;
@@ -9593,7 +9593,30 @@ function taskGroups(items, now = new Date()) {
     future.sort((a, b) => a.task.fromDate.localeCompare(b.task.fromDate) || compare(a, b));
     return { active: active.map(x => x.item), future: future.map(x => x.item), completed: completed.map(x => x.item) };
 }
-module.exports = { taskCaptureSource, taskStartDate, taskIsFuture, taskDatePresentation, taskIsOverdue, taskMetadata, validateTaskMetadata, taskGroups };
+function groupPanelTasks(items, mode, now) {
+    if (mode === "none") return [{ items }];
+    const today = localISODate(now);
+    const nextDay = new Date(now);
+    nextDay.setDate(now.getDate() + 1);
+    const tomorrow = localISODate(nextDay);
+    const byDue = ["Overdue", "Today", "Tomorrow", "Later", "No due date"];
+    const groups = new Map();
+    for (const item of items) {
+        const task = item.task ?? item;
+        const due = task.dueDate;
+        const owner = task.nativeReference?.owner;
+        const label = mode === "workspace" ? (item.owner?.name ?? item.owner?.label ?? owner?.id ?? "Workspace") :
+            !due ? "No due date" : taskIsOverdue(task, now) ? "Overdue" : due === today ? "Today" :
+                due === tomorrow ? "Tomorrow" : "Later";
+        const key = mode === "workspace" ? JSON.stringify([owner?.type, owner?.id]) : label;
+        if (!groups.has(key)) groups.set(key, { label, items: [] });
+        groups.get(key).items.push(item);
+    }
+    return [...groups.values()].sort((a, b) => mode === "workspace" ? a.label.localeCompare(b.label) :
+        byDue.indexOf(a.label) - byDue.indexOf(b.label));
+}
+
+module.exports = { groupPanelTasks, taskCaptureSource, taskStartDate, taskIsFuture, taskDatePresentation, taskIsOverdue, taskMetadata, validateTaskMetadata, taskGroups };
 
 },
 "lib/domain/task-views.js": function (module, exports, __hubRequire) {
@@ -17709,15 +17732,38 @@ function renderCalendarEvent(parent, event) {
     row.createSpan({ cls: "home-calendar-time", text: event.allDay ? "All day" : formatTime(event.start) });
     const details = row.createDiv({ cls: "home-calendar-info" });
     details.createSpan({ cls: "home-calendar-title", text: event.title, attr: { title: event.title } });
-    if (event.location) details.createDiv({ cls: "home-calendar-location", text: event.location });
+    if (event.location) details.createDiv({ cls: "home-calendar-location", text: event.location, attr: { title: event.location } });
+}
+
+function groupEvents(events, days = new Map()) {
+    for (const event of [...events].sort((a, b) => a.start.valueOf() - b.start.valueOf())) {
+        const date = event.start.format("YYYY-MM-DD");
+        if (!days.has(date)) days.set(date, []);
+        days.get(date).push(event);
+    }
+    return days;
 }
 
 function createCalendarEventReader(app, win, changed) {
     let current, disposed = false;
+    const getProvider = () => {
+        const provider = app.plugins?.plugins?.["google-calendar-agenda"];
+        return provider?.runQuery && win.moment ? provider : null;
+    };
     return {
+        async readWeek(start, end) {
+            const provider = getProvider();
+            if (!provider) return { days: new Map(), warnings: ["Google Calendar Agenda is unavailable."] };
+            try {
+                const result = await queryCalendarEvents(provider, win.moment(localISODate(start)), win.moment(localISODate(end)));
+                return { days: groupEvents(result.events ?? []), warnings: result.warnings ?? [] };
+            } catch {
+                return { days: new Map(), warnings: ["Could not load calendar events."] };
+            }
+        },
         read(days) {
-            const provider = app.plugins?.plugins?.["google-calendar-agenda"];
-            if (!provider?.runQuery || !win.moment) return { days: new Map(), message: "External calendar unavailable." };
+            const provider = getProvider();
+            if (!provider) return { days: new Map(), message: "External calendar unavailable." };
             const from = localISODate(days[0]), to = localISODate(days.at(-1));
             const key = from + "/" + to;
             if (current?.key === key && current.provider === provider) return current;
@@ -17740,12 +17786,7 @@ function createCalendarEventReader(app, win, changed) {
                     }
                 }
                 result.message = [...messages].join(" ") || (loading ? "Loading calendar events…" : "");
-                events.sort((a, b) => a.start.valueOf() - b.start.valueOf());
-                for (const event of events) {
-                    const date = event.start.format("YYYY-MM-DD");
-                    if (!result.days.has(date)) result.days.set(date, []);
-                    result.days.get(date).push(event);
-                }
+                groupEvents(events, result.days);
             }
             const cached = requested.filter(query => query.result !== undefined);
             receive(cached.map(query => ({ status: "fulfilled", value: query.result })), cached.length < requested.length);
@@ -19012,13 +19053,31 @@ function createIconAction(host, label, icon, action) {
     return button;
 }
 
-function createPanelAction(host, label, action) {
-    const button = host.createEl("button", { cls: "hub-panel-action hub-panel-add",
-        attr: { type: "button", "aria-label": "Add " + label.toLowerCase(), "aria-haspopup": "dialog" } });
-    setHubIcon(button.createSpan({ attr: { "aria-hidden": "true" } }), "plus");
-    button.createSpan({ text: label });
-    button.addEventListener("click", action);
-    return button;
+function createDashboardSegments(host, { label, options, selected, choose }) {
+    const group = host.createDiv({ cls: "hub-dashboard-segments", attr: { role: "group", "aria-label": label } });
+    const buttons = new Map();
+    for (const [id, title] of options) {
+        const button = group.createEl("button", { text: title, attr: { type: "button" } });
+        button.addEventListener("click", () => { if (button.getAttribute("aria-pressed") !== "true") choose(id); });
+        buttons.set(id, button);
+    }
+    const select = value => {
+        for (const [id, button] of buttons) button.setAttribute("aria-pressed", String(id === value));
+    };
+    group.addEventListener("keydown", event => {
+        const keys = ["ArrowLeft", "ArrowRight", "Home", "End"];
+        if (!keys.includes(event.key)) return;
+        const controls = [...buttons.values()];
+        const index = controls.indexOf(event.target);
+        if (index < 0) return;
+        event.preventDefault();
+        const next = event.key === "Home" ? 0 : event.key === "End" ? controls.length - 1 :
+            (index + (event.key === "ArrowRight" ? 1 : -1) + controls.length) % controls.length;
+        controls[next].focus({ preventScroll: true });
+        controls[next].click();
+    });
+    select(selected);
+    return { group, select, setLabel: (id, title) => { buttons.get(id).textContent = title; } };
 }
 
 const projectStatuses = [["active", "Active"], ["future", "Future"], ["shelved", "Shelved"]];
@@ -19026,31 +19085,6 @@ const projectStatuses = [["active", "Active"], ["future", "Future"], ["shelved",
 function projectStatusLabels(projects) {
     return projectStatuses.map(([status, label]) =>
         label + " (" + projects.filter(project => !project.deleted && project.status === status).length + ")");
-}
-
-// These members may live in different panels or in different dashboards.
-function sizeDashboardButton(button, group, projects = []) {
-    if (!button) return;
-    const labels = group === "top-actions"
-        ? [["Today"], ["Planner"], ["Task", "plus"]]
-        : [...projectStatusLabels(projects).map(label => [label]), ["Project", "plus"], ["Report", "plus"]];
-    let content = button.querySelector(":scope > .hub-button-width-label");
-    if (!content) {
-        content = button.ownerDocument.createElement("span");
-        content.className = "hub-button-width-label";
-        content.append(...button.childNodes);
-        button.append(content);
-        button.classList.add("hub-button-width-member");
-    }
-    const key = JSON.stringify(labels);
-    if (button.dataset.hubWidthLabels === key) return;
-    button.dataset.hubWidthLabels = key;
-    for (const old of button.querySelectorAll(":scope > .hub-button-width-probe")) old.remove();
-    for (const [label, icon] of labels) {
-        const probe = button.createSpan({ cls: "hub-button-width-probe", attr: { "aria-hidden": "true", inert: "" } });
-        if (icon) setHubIcon(probe.createSpan(), icon);
-        probe.createSpan({ text: label });
-    }
 }
 
 function bindChoiceMenu(trigger, { options, selected, choose, label }) {
@@ -19073,7 +19107,7 @@ function bindChoiceMenu(trigger, { options, selected, choose, label }) {
             menu = null;
             trigger.setAttribute("aria-expanded", "false");
             const focused = trigger.ownerDocument.activeElement;
-            if (trigger.isConnected && (focused === trigger.ownerDocument.body || active.dom?.contains(focused))) {
+            if (trigger.isConnected && trigger.getClientRects().length && !trigger.closest("[inert]") && (focused === trigger.ownerDocument.body || active.dom?.contains(focused))) {
                 trigger.focus({ preventScroll: true });
             }
         });
@@ -19089,7 +19123,7 @@ function bindChoiceMenu(trigger, { options, selected, choose, label }) {
     };
 }
 
-module.exports = { createIconAction, createPanelAction, bindChoiceMenu, projectStatusLabels, sizeDashboardButton };
+module.exports = { createIconAction, createDashboardSegments, bindChoiceMenu, projectStatusLabels };
 
 },
 "lib/ui/daily-brief-control.js": function (module, exports, __hubRequire) {
@@ -19375,73 +19409,274 @@ module.exports = { reportTitle, DailyReportModal, renderDailyReport, renderRepor
 "lib/ui/dashboard-calendar.js": function (module, exports, __hubRequire) {
 "use strict";
 
-const { Component } = require("obsidian");
-const { createTaskUi } = __hubRequire("lib/ui/tasks.js");
-const { renderTaskSchedule } = __hubRequire("lib/ui/task-view-calendar.js");
-const { createCalendarEventReader } = __hubRequire("lib/ui/calendar-events.js");
-const { locationBreadcrumb } = __hubRequire("lib/domain/native-task-location.js");
-const { taskKey } = __hubRequire("lib/domain/oath-workspace.js");
+const { calendarRange, shiftDay } = __hubRequire("lib/domain/task-views.js");
+const { localISODate, parseLocalISODate, formatDate, formatDateRange, formatWeekday } = __hubRequire("lib/domain/dates.js");
+const { createDashboardSegments, createIconAction } = __hubRequire("lib/ui/controls.js");
+const { setHubTooltip } = __hubRequire("lib/ui/tooltips.js");
+const { createCalendarEventReader, renderCalendarEvent } = __hubRequire("lib/ui/calendar-events.js");
 
-function mountDashboardCalendar({ plugin, panel, compact, signal, readItems, reader, availability, onEdit, openTasks }) {
-    const component = new Component();
-    component.load();
-    const host = panel.createDiv({ cls: "hub-dashboard-calendar", attr: { hidden: "" } });
-    const doc = host.ownerDocument;
-    const state = { scheduleView: "upcoming", anchor: new Date() };
-    const pending = new Set();
-    const events = createCalendarEventReader(plugin.app, doc.defaultView, render);
-    const ui = createTaskUi({ app: plugin.app, component, body: host, onEdit, oath: plugin.oath, plan: plugin.globalPlan,
-        planRelevance: plugin.planRelevance, inlineOath: true,
-        mutate: reader?.actions?.mutate, editTask: reader?.actions?.editTask });
-    let active = false;
+const modes = [["agenda", "Agenda"], ["week", "Week"], ["month", "Month"]];
+const dateLabel = date => formatWeekday(date) + ", " + formatDate(date, "full");
+const weekStart = date => calendarRange(date, "week")[0];
 
-    function render() {
-        if (!active || !ui.beginRender(render)) return;
-        const focused = doc.activeElement;
-        const control = host.contains(focused) ? focused.dataset.scheduleControl : null;
-        const row = host.contains(focused) ? focused.closest("[data-task-key]") : null;
-        const focusIndex = row ? [...row.querySelectorAll("input, button")].indexOf(focused) : -1;
-        const scrollTop = host.querySelector(".hub-task-local-scroll")?.scrollTop ?? 0;
-        const scrollLeft = host.querySelector(".hub-task-local-scroll")?.scrollLeft ?? 0;
-        const items = readItems();
-        const owners = new Map(items.map(item => [taskKey(item.task), item.owner.name ?? item.owner.label]));
-        const status = availability();
-        host.empty();
-        if (status !== "current") host.createDiv({ cls: "hub-task-view-note", attr: { role: "status" },
-            text: status === "loading" ? "Loading tasks…" : "Some tasks are unavailable." });
-        renderTaskSchedule(host, items.map(item => item.task).filter(task => !task.completed), {
-            ui, pending, locationScope: null, now: new Date(), embeddedSchedule: true, events, openTasks,
-            create: options => plugin.openTaskCreator({ ...options, locationWorkspace: null }),
-            render, apply: onEdit, toggleTask: (task, done) => reader.toggle(task, done),
-            focusOrder: ui.focusOrder,
-            locationLabel: task => locationBreadcrumb(task, null)?.label ?? owners.get(taskKey(task)) ?? "",
-            phaseLabel: task => plugin.planning?.phaseFor(task)?.name
-        }, state);
-        host.querySelector(".hub-task-local-scroll")?.scrollTo(scrollLeft, scrollTop);
-        if (control) host.querySelector('[data-schedule-control="' + control + '"]')?.focus({ preventScroll: true });
-        if (row) {
-            const replacement = [...host.querySelectorAll("[data-task-key]")].find(item => item.dataset.taskKey === row.dataset.taskKey);
-            replacement?.querySelectorAll("input, button")[focusIndex]?.focus({ preventScroll: true });
-        }
+function mountDashboardCalendar({ plugin, panel, header, signal, onTodayCount, now = () => new Date() }) {
+    const win = panel.ownerDocument.defaultView;
+    const events = createCalendarEventReader(plugin.app, win);
+    let mode = "agenda", anchor = now(), today = localISODate(anchor);
+    let generation = 0, agenda, animationFrame, timer, started = false, summaryRevision = 0;
+    const controls = createDashboardSegments(header, { label: "Calendar view", options: modes, selected: mode,
+        choose(value) {
+            if (mode === "agenda" && agenda?.ready) updateVisibleDay();
+            mode = value;
+            controls.select(mode);
+            render();
+        } });
+    const host = panel.createDiv({ cls: "hub-dashboard-calendar" });
+    const period = host.createDiv({ cls: "hub-calendar-period" });
+    const previous = createIconAction(period, "Previous week", "chevron-left", () => move(-1));
+    const heading = period.createEl("h3");
+    const next = createIconAction(period, "Next week", "chevron-right", () => move(1));
+    const status = host.createDiv({ cls: "home-calendar-warning", attr: { role: "status", hidden: "" } });
+    const scroll = host.createDiv({ cls: "home-calendar-scroll hub-scrollbar", attr: {
+        tabindex: "0", role: "region", "aria-label": "Calendar events"
+    } });
+    const content = scroll.createDiv({ cls: "hub-calendar-content" });
+    const footer = host.createEl("footer", { cls: "hub-calendar-footer" });
+    const back = footer.createEl("button", { text: "Back to today", cls: "hub-panel-action", attr: { type: "button" } });
+
+    function labelStatus(messages) {
+        status.textContent = [...new Set(messages.filter(Boolean))].join(" ");
+        status.hidden = !status.textContent;
     }
 
-    signal.addEventListener("abort", () => {
-        active = false;
-        events.dispose();
-        host.remove();
-        compact.hidden = false;
-        component.unload();
-    }, { once: true });
-    return { render, setExpanded(value) {
-        if (active === value) return;
-        active = value;
-        host.hidden = !active;
-        compact.hidden = active;
-        if (active) { events.reset(); render(); }
-    }, today() {
-        state.anchor = new Date();
+    function syncChrome() {
+        const isAgenda = mode === "agenda", isWeek = mode === "week";
+        const start = weekStart(anchor), current = now();
+        heading.textContent = isAgenda ? dateLabel(anchor) : isWeek ?
+            formatDateRange(start, shiftDay(start, 6), true, current) : formatDate(anchor, "month");
+        for (const [button, direction] of [[previous, "Previous"], [next, "Next"]]) {
+            const label = direction + " " + mode;
+            button.hidden = isAgenda;
+            button.setAttribute("aria-label", label);
+            setHubTooltip(button, label);
+        }
+        const away = isAgenda ? localISODate(anchor) !== today :
+            isWeek ? localISODate(start) !== localISODate(weekStart(current)) :
+                anchor.getMonth() !== current.getMonth() || anchor.getFullYear() !== current.getFullYear();
+        if (!away && win.document.activeElement === back) scroll.focus({ preventScroll: true });
+        back.style.visibility = away ? "" : "hidden";
+    }
+
+    const loadWeek = start => events.readWeek(start, shiftDay(start, 6));
+
+    function paintEvents(parent, events) {
+        for (const event of events) renderCalendarEvent(parent, event);
+        if (!events.length) parent.createDiv({ cls: "home-calendar-day-empty", text: "No events" });
+    }
+
+    function daySection(date, events) {
+        const section = panel.ownerDocument.createElement("section");
+        const key = localISODate(date);
+        section.className = "hub-calendar-event-day home-calendar-day";
+        section.dataset.calendarDate = key;
+        section.classList.toggle("is-today", key === today);
+        section.createEl("h4", { cls: "home-calendar-day-heading", text: dateLabel(date) });
+        paintEvents(section, events);
+        return section;
+    }
+
+    function visibleDay() {
+        const children = content.children, edge = scroll.getBoundingClientRect().top;
+        let start = 0, end = children.length;
+        while (start < end) {
+            const index = (start + end) >>> 1;
+            if (children[index].getBoundingClientRect().bottom <= edge + 1) start = index + 1;
+            else end = index;
+        }
+        return children[start] ?? children[children.length - 1];
+    }
+
+    function updateVisibleDay() {
+        const day = visibleDay();
+        if (!day) return;
+        anchor = parseLocalISODate(day.dataset.calendarDate);
+        syncChrome();
+    }
+
+    function offsetInScroll(element) {
+        return (element.getBoundingClientRect().top - scroll.getBoundingClientRect().top) / (scroll.currentCSSZoom || 1);
+    }
+
+    function alignDay(day) {
+        scroll.scrollTop += offsetInScroll(day);
+    }
+
+    async function appendAgenda(start, direction, current) {
+        if (current.pending.has(direction)) return;
+        current.pending.add(direction);
+        const result = await loadWeek(start);
+        if (current !== agenda || signal.aborted) return;
+        const preserve = direction < 0 ? visibleDay() : null;
+        const offset = preserve ? offsetInScroll(preserve) : 0;
+        const block = panel.ownerDocument.createDocumentFragment();
+        for (const date of calendarRange(start, "week")) {
+            block.append(daySection(date, result.days.get(localISODate(date)) ?? []));
+        }
+        if (direction < 0) {
+            content.prepend(block);
+            current.first = start;
+        } else {
+            content.append(block);
+            current.last = start;
+        }
+        current.pending.delete(direction);
+        if (preserve) scroll.scrollTop += offsetInScroll(preserve) - offset;
+        labelStatus(result.warnings);
+    }
+
+    async function renderAgenda(position) {
+        const week = weekStart(position);
+        const current = agenda = { first: week, last: week, pending: new Set(), ready: false };
+        labelStatus(["Loading calendar events?"]);
+        await appendAgenda(week, 0, current);
+        if (current !== agenda || signal.aborted) return;
+        // A trailing week makes the selected day alignable even near the end of a week.
+        const positionDay = content.querySelector(`[data-calendar-date="${localISODate(position)}"]`);
+        alignDay(positionDay);
+        await appendAgenda(shiftDay(week, 7), 1, current);
+        if (current !== agenda || signal.aborted) return;
+        alignDay(positionDay);
+        current.ready = true;
+        updateVisibleDay();
+    }
+
+    function renderMonth(days, events) {
+        const grid = content.createDiv({ cls: "hub-calendar-month-grid" });
+        for (const label of ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]) {
+            grid.createSpan({ cls: "hub-calendar-weekday", text: label });
+        }
+        const buttons = new Map();
+        const details = panel.ownerDocument.createElement("section");
+        details.className = "hub-calendar-month-events";
+        function select(date, reveal = false) {
+            anchor = date;
+            const key = localISODate(date);
+            for (const [id, button] of buttons) button.setAttribute("aria-pressed", String(id === key));
+            details.replaceChildren(daySection(date, events.get(key) ?? []));
+            if (reveal && details.getBoundingClientRect().bottom > scroll.getBoundingClientRect().bottom) alignDay(details);
+        }
+        for (const date of days) {
+            const key = localISODate(date), list = events.get(key) ?? [];
+            const button = grid.createEl("button", { cls: "hub-calendar-month-day hub-button-plain", attr: {
+                type: "button", "data-calendar-date": key,
+                "aria-label": dateLabel(date) + ", " + list.length + (list.length === 1 ? " event" : " events")
+            } });
+            button.classList.toggle("is-other-month", date.getMonth() !== anchor.getMonth());
+            button.classList.toggle("is-today", key === today);
+            button.createSpan({ text: String(date.getDate()) });
+            if (list.length) {
+                button.createSpan({ cls: "hub-calendar-event-count", text: String(list.length), attr: { "aria-hidden": "true" } });
+                button.createSpan({ cls: "hub-calendar-month-summary", text: list.map(event => event.title).join(" ? "),
+                    attr: { "aria-hidden": "true" } });
+            }
+            button.addEventListener("click", () => {
+                if (date.getMonth() !== anchor.getMonth()) { anchor = date; render(); }
+                else select(date, true);
+            });
+            buttons.set(key, button);
+        }
+        content.append(details);
+        select(anchor);
+    }
+
+    async function renderPeriod(view, position, revision) {
+        const days = calendarRange(position, view);
+        labelStatus(["Loading calendar events?"]);
+        const results = await Promise.all(days.filter((_, index) => index % 7 === 0).map(loadWeek));
+        if (revision !== generation || signal.aborted) return;
+        const events = new Map(results.flatMap(result => [...result.days]));
+        labelStatus(results.flatMap(result => result.warnings));
+        if (view === "week") {
+            for (const date of days) content.append(daySection(date, events.get(localISODate(date)) ?? []));
+        } else renderMonth(days, events);
+    }
+
+    function render() {
+        if (!started) return;
+        const revision = ++generation;
+        agenda = null;
+        syncChrome();
+        content.replaceChildren();
+        content.className = "hub-calendar-content is-" + mode;
+        scroll.scrollTop = 0;
+        if (mode === "agenda") void renderAgenda(anchor);
+        else void renderPeriod(mode, anchor, revision);
+    }
+
+    function move(direction) {
+        anchor = mode === "week" ? shiftDay(anchor, 7 * direction) :
+            new Date(anchor.getFullYear(), anchor.getMonth() + direction, 1);
         render();
-    } };
+    }
+
+    scroll.addEventListener("scroll", () => {
+        if (animationFrame || !agenda?.ready) return;
+        animationFrame = win.requestAnimationFrame(() => {
+            animationFrame = 0;
+            const current = agenda;
+            if (!current?.ready || panel.classList.contains("hub-panel-moving") || panel.inert) return;
+            updateVisibleDay();
+            if (scroll.scrollTop < 45) void appendAgenda(shiftDay(current.first, -7), -1, current);
+            if (content.lastElementChild.getBoundingClientRect().bottom < scroll.getBoundingClientRect().bottom + 75) {
+                void appendAgenda(shiftDay(current.last, 7), 1, current);
+            }
+        });
+    }, { passive: true, signal });
+    back.addEventListener("click", () => {
+        anchor = now();
+        if (agenda?.ready) {
+            const day = content.querySelector(`[data-calendar-date="${today}"]`);
+            if (day) { alignDay(day); syncChrome(); return; }
+        }
+        render();
+    }, { signal });
+
+    async function updateToday() {
+        const current = now(), key = localISODate(current), revision = ++summaryRevision;
+        if (today !== key) {
+            today = key;
+            for (const node of content.querySelectorAll("[data-calendar-date]")) {
+                node.classList.toggle("is-today", node.dataset.calendarDate === today);
+            }
+            syncChrome();
+        }
+        const result = await loadWeek(weekStart(current));
+        if (signal.aborted || revision !== summaryRevision) return;
+        onTodayCount?.((result.days.get(key) ?? []).filter(event =>
+            event.allDay || (event.end ?? event.start).valueOf() >= current.valueOf()).length);
+    }
+
+    const resize = new win.ResizeObserver(() => {
+        const height = scroll.clientHeight;
+        if (height) scroll.style.setProperty("--hub-calendar-scroll-height", height + "px");
+    });
+    resize.observe(scroll);
+    signal.addEventListener("abort", () => {
+        resize.disconnect();
+        events.dispose();
+        win.clearInterval(timer);
+        win.cancelAnimationFrame(animationFrame);
+        host.remove();
+    }, { once: true });
+    return {
+        center: controls.group, scroll,
+        start() {
+            started = true;
+            render();
+            void updateToday();
+            timer = win.setInterval(updateToday, 60000);
+        }
+    };
 }
 
 module.exports = { mountDashboardCalendar };
@@ -20003,6 +20238,72 @@ const { createImmediateHubTooltip } = __hubRequire("lib/ui/tooltips.js");
 let hostId = 0;
 const selectedPanels = new WeakMap();
 
+function createPanelIdentity(doc, title, icon) {
+    const identity = doc.createElement("div");
+    identity.className = "hub-panel-identity";
+    const glyph = identity.appendChild(doc.createElement("span"));
+    glyph.className = "hub-expansion-icon";
+    glyph.setAttribute("aria-hidden", "true");
+    setHubIcon(glyph, icon);
+    const label = identity.appendChild(doc.createElement("h2"));
+    label.className = "hub-panel-heading-label";
+    label.textContent = title;
+    return identity;
+}
+
+function revealInLane(lane, control) {
+    const view = lane.getBoundingClientRect();
+    const box = control.getBoundingClientRect();
+    const offset = box.left < view.left ? box.left - view.left : Math.max(0, box.right - view.right);
+    if (offset) lane.scrollBy({ left: offset / (lane.currentCSSZoom || 1), behavior: "instant" });
+}
+function mountHeaderLayout(header, { left, center, right }, signal) {
+    const doc = header.ownerDocument;
+    const original = [...header.childNodes];
+    const controls = new Set([...left, center, ...right]);
+    const lane = (name, content) => {
+        const slot = doc.createElement("div");
+        slot.className = "hub-header-region hub-header-" + name;
+        const track = slot.appendChild(doc.createElement("div"));
+        track.className = "hub-header-track";
+        track.append(...content.filter(Boolean));
+        return slot;
+    };
+    const leading = lane("left", left);
+    const middle = lane("center", center ? [center] : []);
+    const trailing = lane("right", right);
+    header.replaceChildren(leading, middle, trailing);
+    header.classList.add("hub-panel-header-layout");
+    header.classList.toggle("hub-header-has-center", Boolean(center));
+    function measure() {
+        const width = header.clientWidth;
+        if (!center || !width) return;
+        const gap = parseFloat(doc.defaultView.getComputedStyle(header).columnGap) || 0;
+        const size = slot => slot.firstElementChild.offsetWidth;
+        const required = size(middle) + 2 * (Math.max(size(leading), size(trailing)) + gap);
+        header.classList.toggle("hub-header-stacked", width < required);
+    }
+    const observer = center && new doc.defaultView.ResizeObserver(measure);
+    if (observer) {
+        for (const node of [header, ...[leading, middle, trailing].map(slot => slot.firstElementChild)]) observer.observe(node);
+        measure();
+    }
+    const reveal = event => {
+        const region = event.target.closest(".hub-header-region");
+        if (region?.parentElement === header) revealInLane(region, event.target);
+    };
+    header.addEventListener("focusin", reveal);
+    function dispose() {
+        header.removeEventListener("focusin", reveal);
+        signal.removeEventListener("abort", dispose);
+        observer?.disconnect();
+        header.replaceChildren(...original.filter(node => !controls.has(node) || header.contains(node)));
+        header.classList.remove("hub-panel-header-layout", "hub-header-has-center", "hub-header-stacked");
+    }
+    signal.addEventListener("abort", dispose, { once: true });
+    return { leading: leading.firstElementChild, trailing: trailing.firstElementChild, measure, dispose };
+}
+
 function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey = null }) {
     const doc = host.ownerDocument;
     const win = doc.defaultView;
@@ -20016,17 +20317,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     nav.className = "hub-expansion-tabs";
     nav.setAttribute("role", "tablist");
     nav.setAttribute("aria-label", "Dashboard panels");
-    nav.style.setProperty("--hub-expansion-peer-count", panels.length - 1);
-
-    function createLane(name, track = doc.createElement("div")) {
-        const lane = doc.createElement("div");
-        lane.className = "hub-expansion-lane hub-expansion-" + name;
-        track.classList.add("hub-expansion-track");
-        lane.append(track);
-        return lane;
-    }
-
-    const navigation = createLane("navigation", nav);
 
     function button(className, label, icon) {
         const control = doc.createElement("button");
@@ -20035,7 +20325,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         control.setAttribute("aria-label", label);
         const artwork = control.appendChild(doc.createElement("span"));
         artwork.className = "hub-expansion-icon";
-        if (className.includes("hub-expansion-toggle")) artwork.classList.add("hub-expansion-visual-slot");
         artwork.setAttribute("aria-hidden", "true");
         setHubIcon(artwork, icon);
         return control;
@@ -20045,9 +20334,13 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     const collapseControl = button("hub-expansion-collapse" + toggleClasses, "Collapse panel", "minimize");
     const scrollPositions = new Map();
     let active = null, slot = null, phase = "compact", animation = null, cleanupMotion = null;
+    const originalTabIndex = host.getAttribute("tabindex");
+    host.setAttribute("tabindex", "-1");
+    host.classList.add("hub-expansion-host");
     const entries = panels.map((panel, index) => {
         const { element, header, surface = header.parentElement, title, icon, navigationLabel = title } = panel;
-        const trigger = button("hub-expansion-trigger" + toggleClasses, "Expand " + title, "expand");
+        const identity = createPanelIdentity(doc, navigationLabel, icon);
+        const trigger = button("hub-expansion-trigger" + toggleClasses, "Expand " + navigationLabel, "expand");
         const tab = button("hub-expansion-tab hub-button-plain hub-icon-action", navigationLabel, icon);
         const label = tab.appendChild(doc.createElement("span"));
         label.textContent = navigationLabel;
@@ -20059,47 +20352,27 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         if (generatedId) element.id = id + "-panel-" + index;
         for (const control of [tab, trigger]) control.setAttribute("aria-controls", element.id);
         trigger.setAttribute("aria-expanded", "false");
-        tooltips.bind(trigger, { title: "Expand " + title, description: "" });
+        tooltips.bind(trigger, { title: "Expand " + navigationLabel, description: "" });
         tooltips.bind(tab, { title: navigationLabel, description: "" });
-        const actions = createLane("actions");
-        actions.firstElementChild.append(...(panel.actions ?? []).filter(Boolean));
-        const center = panel.center && createLane("center");
-        if (center) {
-            panel.center.before(center);
-            center.firstElementChild.append(panel.center);
-            header.classList.add("hub-expansion-has-center");
-        }
         header.classList.add("hub-expansion-header");
         surface.classList.add("hub-dashboard-panel");
         const headerBand = doc.createElement("div");
         headerBand.className = "hub-expansion-header-band";
         header.before(headerBand);
         headerBand.append(header);
-        header.append(actions, trigger);
+        const layout = mountHeaderLayout(header, {
+            left: [identity], center: panel.center,
+            right: [...(panel.actions ?? []), trigger]
+        }, events.signal);
         nav.append(tab);
-        const entry = { ...panel, surface, headerBand, trigger, tab, actions, center, generatedId, scrollOwners: [element, ...(panel.scrollOwners ?? [])],
-            role: element.getAttribute("role"),
-            labelledBy: element.getAttribute("aria-labelledby") };
-        for (const heading of entry.compactHeading ?? []) {
-            heading.classList.add("hub-expansion-compact-heading");
-            const iconSlot = heading.querySelector("svg")?.parentElement;
-            if (iconSlot) iconSlot.classList.add("hub-panel-heading-slot");
-        }
+        const entry = { ...panel, surface, headerBand, trigger, tab, identity, layout, generatedId,
+            scrollOwners: [element, ...(panel.scrollOwners ?? [])],
+            role: element.getAttribute("role"), labelledBy: element.getAttribute("aria-labelledby") };
         listen(trigger, "click", () => select(entry));
         listen(tab, "click", () => select(entry));
         return entry;
     });
     tooltips.bind(collapseControl, { title: "Collapse panel", description: "" });
-    const originalTabIndex = host.getAttribute("tabindex");
-    host.setAttribute("tabindex", "-1");
-    host.classList.add("hub-expansion-host");
-
-    function revealInLane(lane, control) {
-        const view = lane.getBoundingClientRect();
-        const box = control.getBoundingClientRect();
-        const offset = box.left < view.left ? box.left - view.left : Math.max(0, box.right - view.right);
-        if (offset) lane.scrollBy({ left: offset / (lane.currentCSSZoom || 1), behavior: "instant" });
-    }
 
     function revealFocus(control) {
         if (doc.activeElement !== control) return;
@@ -20177,8 +20450,8 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         entry.element.classList.add("hub-panel-expanded");
         entry.header.classList.add("hub-expanded-header");
         entry.trigger.setAttribute("aria-expanded", "true");
-        entry.header.prepend(navigation);
-        entry.header.append(collapseControl);
+        showHeader(entry, true);
+        collapseControl.setAttribute("aria-controls", entry.element.id);
         entry.element.setAttribute("role", "tabpanel");
         entry.element.setAttribute("aria-labelledby", entry.tab.id);
     }
@@ -20188,6 +20461,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         slot = null;
         entry.element.classList.remove("hub-panel-expanded");
         entry.header.classList.remove("hub-expanded-header");
+        showHeader(entry, false);
         entry.trigger.setAttribute("aria-expanded", "false");
         for (const [name, value] of [["role", entry.role], ["aria-labelledby", entry.labelledBy]]) {
             if (value === null) entry.element.removeAttribute(name);
@@ -20208,9 +20482,17 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         return { top: box.top, left: box.left, width: box.width - right * scale, height: box.height - bottom * scale };
     }
 
+    function showHeader(entry, expanded) {
+        entry.layout.leading.replaceChildren(expanded ? nav : entry.identity);
+        const remove = expanded ? entry.trigger : collapseControl;
+        const add = expanded ? collapseControl : entry.trigger;
+        if (remove.parentNode === entry.layout.trailing) remove.replaceWith(add);
+        else entry.layout.trailing.append(add);
+        entry.layout.measure();
+    }
+
     function headerParts(entry, expanded) {
-        return expanded ? [navigation, collapseControl, entry.center].filter(Boolean)
-            : [...(entry.compactHeading ?? []), entry.trigger];
+        return expanded ? [nav, collapseControl] : [entry.identity, entry.trigger];
     }
 
     function snapshot(entry, nodes) {
@@ -20247,7 +20529,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         const styles = { width: element.style.width, height: element.style.height };
         element.style.width = width / scale + "px";
         element.style.height = height / scale + "px";
-        const gutters = [...element.querySelectorAll(".hub-scrollbar, .hub-expansion-lane, .home-project-grid, .home-resource-grid")]
+        const gutters = [...element.querySelectorAll(".hub-scrollbar, .hub-header-region, .home-project-grid, .home-resource-grid")]
             .filter(node => node.getClientRects().length).map(node => {
                 const computed = win.getComputedStyle(node);
                 const vertical = node.offsetWidth - node.clientWidth - parseFloat(computed.borderLeftWidth) - parseFloat(computed.borderRightWidth);
@@ -20283,8 +20565,9 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             fade(expanded, 1, 0);
             gate(expanded);
             midpoint = win.setTimeout(() => {
-                element.classList.add("hub-expansion-show-compact");
+
                 entry.header.style.inlineSize = Math.max(0, to.width / scale - headerEdgeSpace) + "px";
+                showHeader(entry, false);
                 if (bodies) entry.onExpandedChange?.(false);
                 const compact = [...headerParts(entry, false), bodies?.compact];
                 gate(compact);
@@ -20311,7 +20594,8 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             }
             Object.assign(element.style, styles);
             entry.header.style.removeProperty("inline-size");
-            element.classList.remove("hub-panel-moving", "hub-expansion-show-compact");
+            element.classList.remove("hub-panel-moving");
+            entry.layout.measure();
             host.classList.remove("hub-expansion-moving");
         };
         effect.onfinish = () => {
@@ -20344,7 +20628,9 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             }
             expandElement(entry);
         }
+        if (wasClosing && previous === entry) showHeader(entry, true);
         updateTabs();
+        entry.layout.measure();
         sizeHost();
         if (entry !== previous || wasClosing) entry.onExpandedChange?.(true);
         hideNeighbors(true, !quietly && !motion.matches && (!previous || wasClosing));
@@ -20355,12 +20641,12 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             sizeHost();
             if (!quietly) {
                 entry.tab.focus({ preventScroll: true });
-                revealInLane(navigation, entry.tab);
+                revealInLane(entry.layout.leading.parentElement, entry.tab);
                 revealFocus(entry.tab);
             }
             entry.onLayout?.(true);
         };
-        revealInLane(navigation, entry.tab);
+        revealInLane(entry.layout.leading.parentElement, entry.tab);
         for (const scroller of entry.scrollOwners) {
             const position = scrollPositions.get(scroller);
             if (position) scroller.scrollTo({ ...position, behavior: "instant" });
@@ -20379,7 +20665,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         active = null;
         phase = "compact";
         tooltips.dismiss();
-        navigation.remove();
+        nav.remove();
         collapseControl.remove();
         host.classList.remove("hub-has-expanded-panel", "hub-expansion-closing");
         host.style.removeProperty("--hub-expanded-height");
@@ -20417,10 +20703,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         entries[next].tab.focus({ preventScroll: true });
     });
     listen(collapseControl, "click", collapse);
-    listen(host, "focusin", event => {
-        const lane = event.target.closest(".hub-expansion-header > .hub-expansion-lane");
-        if (lane) revealInLane(lane, event.target);
-    });
     listen(host, "keydown", event => {
         if (event.key !== "Escape" || !active || event.defaultPrevented || event.isComposing) return;
         if (event.target.closest("input, textarea, select, [contenteditable=true], [role=dialog], [role=menu]")) return;
@@ -20447,27 +20729,20 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     function dispose() {
         if (events.signal.aborted) return;
         signal.removeEventListener("abort", dispose);
-        events.abort();
         resize.disconnect();
         stopMotion();
         finishCollapse(false);
+        events.abort();
         tooltips.dispose();
         host.classList.remove("hub-expansion-host");
         if (originalTabIndex === null) host.removeAttribute("tabindex");
         else host.setAttribute("tabindex", originalTabIndex);
         for (const entry of entries) {
-            const { element, header, headerBand, surface, trigger, actions, center, generatedId, compactHeading } = entry;
+            const { element, header, headerBand, surface, generatedId } = entry;
             surface.classList.remove("hub-dashboard-panel");
-            header.classList.remove("hub-expansion-header", "hub-expansion-has-center");
-            trigger.remove();
-            actions.replaceWith(...actions.firstElementChild.childNodes);
-            if (center) center.replaceWith(...center.firstElementChild.childNodes);
+            header.classList.remove("hub-expansion-header");
             headerBand.replaceWith(header);
             if (generatedId) element.removeAttribute("id");
-            for (const heading of compactHeading ?? []) {
-                heading.classList.remove("hub-expansion-compact-heading");
-                heading.querySelector("svg")?.parentElement.classList.remove("hub-panel-heading-slot");
-            }
         }
     }
     signal.addEventListener("abort", dispose, { once: true });
@@ -20493,7 +20768,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     };
 }
 
-module.exports = { mountExpansionHost };
+module.exports = { mountExpansionHost, mountHeaderLayout };
 
 },
 "lib/ui/expanded-tasks.js": function (module, exports, __hubRequire) {
@@ -20501,47 +20776,19 @@ module.exports = { mountExpansionHost };
 
 const { Component } = require("obsidian");
 const { createTaskUi } = __hubRequire("lib/ui/tasks.js");
-const { taskCard, button, empty } = __hubRequire("lib/ui/task-view-primitives.js");
-const { sortTasks } = __hubRequire("lib/domain/task-views.js");
+const { taskCard, empty } = __hubRequire("lib/ui/task-view-primitives.js");
 const { locationBreadcrumb } = __hubRequire("lib/domain/native-task-location.js");
 const { taskKey } = __hubRequire("lib/domain/oath-workspace.js");
 const { workspaceRef } = __hubRequire("lib/services/native-task-locations.js");
 
-const { bindChoiceMenu } = __hubRequire("lib/ui/controls.js");
-
-const viewStates = new WeakMap();
-const sorts = [["suggested", "Suggested order"], ["due", "Due date"], ["necessity", "Importance"], ["task", "Name"]];
 const controls = "button, input, select, [tabindex='0']";
-function mountExpandedTasks({ plugin, panel, compactBody, signal, stateOwner, stateKey, workspace = null,
-    readItems, availability, reader, onEdit }) {
+function mountExpandedTasks({ plugin, panel, compactBody, signal, grouping, groupButton, workspace = null,
+    readItems, availability, reader, onEdit, onDisclosure }) {
     const app = plugin.app, doc = panel.ownerDocument;
     const component = new Component();
     component.load();
-    let byScope = viewStates.get(stateOwner);
-    if (!byScope) viewStates.set(stateOwner, byScope = new Map());
-    if (!byScope.has(stateKey)) byScope.set(stateKey, {
-        sort: "suggested", grouped: false
-    });
-    const state = byScope.get(stateKey);
     const locationScope = workspace ? workspaceRef(workspace) : null;
     const host = panel.createDiv({ cls: "hub-expanded-task-view", attr: { hidden: "" } });
-    const bar = host.createDiv({ cls: "hub-expanded-task-controls" });
-    if (!workspace) {
-        const group = button(bar, "Group by workspace", () => {
-            state.grouped = !state.grouped;
-            group.setAttribute("aria-pressed", String(state.grouped));
-            group.classList.toggle("is-active", state.grouped);
-            render();
-        }, "hub-panel-action");
-        group.setAttribute("aria-pressed", String(state.grouped));
-        group.classList.toggle("is-active", state.grouped);
-    }
-    const sort = bar.createEl("button", { cls: "hub-panel-action hub-task-sort", attr: {
-        type: "button", "aria-label": "Sort tasks"
-    } });
-    const label = sort.createSpan({ text: sorts.find(([id]) => id === state.sort)[1] });
-    component.register(bindChoiceMenu(sort, { options: sorts, selected: () => state.sort,
-        choose: value => { state.sort = value; render(); }, label }));
     const status = host.createDiv({ cls: "hub-expanded-task-status", attr: { role: "status" } });
     const content = host.createDiv({ cls: "hub-expanded-task-content" });
     const pending = new Set();
@@ -20551,22 +20798,11 @@ function mountExpandedTasks({ plugin, panel, compactBody, signal, stateOwner, st
         inlineOath: true, mutate: reader?.actions?.mutate, editTask: reader?.actions?.editTask,
         phaseLabel: task => plugin.planning?.phaseFor(task)?.name });
 
-    function appendTasks(list, tasks, context) {
-        const { prioritized, ordinary } = ui.partitionPlan(tasks);
-        const groups = ui.groups(state.sort === "suggested" ? ordinary : tasks);
-        if (state.sort === "suggested") {
-            for (const task of prioritized) taskCard(list, task, context);
-            for (const task of [...groups.active, ...groups.future]) taskCard(list, task, context);
-        } else {
-            for (const task of sortTasks([...groups.active, ...groups.future], state.sort)) taskCard(list, task, context);
-        }
-        for (const task of groups.completed) taskCard(list, task, context);
-    }
-
     function render() {
         if (!active || disposed || !ui.beginRender(render)) return;
         const focused = doc.activeElement;
         const focusedRow = content.contains(focused) && focused.closest("[data-task-id]");
+        const disclosure = content.contains(focused) ? focused.dataset.taskDisclosure : null;
         const focusedIndex = focusedRow ? [...focusedRow.querySelectorAll(controls)].indexOf(focused) : -1;
         scrollTop = content.querySelector(".hub-expanded-task-list")?.scrollTop ?? scrollTop;
         const readState = availability();
@@ -20582,26 +20818,14 @@ function mountExpandedTasks({ plugin, panel, compactBody, signal, stateOwner, st
             phaseLabel: task => plugin.planning?.phaseFor(task)?.name
         };
         const list = content.createDiv({ cls: "hub-expanded-task-list hub-scrollbar" });
-        if (state.grouped && !workspace) {
-            const groups = new Map();
-            for (const task of tasks) {
-                const owner = task.nativeReference.owner;
-                const key = JSON.stringify([owner.type, owner.id]);
-                if (!groups.has(key)) groups.set(key, { label: owners.get(taskKey(task)) ?? owner.id, tasks: [] });
-                groups.get(key).tasks.push(task);
-            }
-            for (const group of [...groups.values()].sort((a, b) => a.label.localeCompare(b.label))) {
-                const section = list.createEl("section");
-                section.createEl("h3", { text: group.label });
-                appendTasks(section, group.tasks, context);
-            }
-        } else appendTasks(list, tasks, context);
+        ui.renderPanelTasks(list, items.map((item, index) => ({ ...item, task: tasks[index] })), grouping,
+            (target, item, inPlanSection) => taskCard(target, item.task, context, false, { inPlanSection }), onDisclosure);
         if (!tasks.length && readState === "current") empty(list, "No tasks.");
         list.scrollTop = scrollTop;
         if (focusedRow) {
             const replacement = [...content.querySelectorAll("[data-task-key]")].find(row => row.dataset.taskKey === focusedRow.dataset.taskKey);
-            (replacement?.querySelectorAll(controls)[focusedIndex] ?? sort).focus({ preventScroll: true });
-        }
+            (replacement?.querySelectorAll(controls)[focusedIndex] ?? groupButton).focus({ preventScroll: true });
+        } else if (disclosure) list.querySelector(`[data-task-disclosure="${disclosure}"]`)?.focus({ preventScroll: true });
     }
     function setExpanded(value) {
         if (disposed || active === value) return;
@@ -20755,10 +20979,11 @@ class FilePreviewModal extends Modal {
     onClose() { this.renderer?.clear(); this.onDone(); }
 }
 
-function mountFilePreview({ app, oath, panel, signal, workspaceId, getSelection, updateWidth }) {
+function mountFilePreview({ app, oath, panel, header, signal, workspaceId, getSelection, updateWidth }) {
     const doc = panel.ownerDocument;
     const body = panel.querySelector(".hub-explorer-body");
-    const button = createIconAction(body.querySelector(".hub-explorer-toolbar"), "Preview selected file", "eye");
+    const button = createIconAction(header, "Preview selected file", "eye");
+    button.classList.add("hub-file-preview-action");
     const host = body.createEl("aside", { cls: "hub-file-preview hub-scrollbar", attr: {
         "aria-label": "File preview", tabindex: "0"
     } });
@@ -20839,7 +21064,7 @@ function mountFilePreview({ app, oath, panel, signal, workspaceId, getSelection,
     signal.addEventListener("abort", dispose, { once: true });
     path = getSelection();
     sync();
-    return { show, dispose, setExpanded(active) {
+    return { button, show, dispose, setExpanded(active) {
         if (events.signal.aborted) return;
         expanded = active; path = getSelection(); sync();
     } };
@@ -23978,7 +24203,7 @@ const { createModalHeader, mountModalSeparators } = __hubRequire("lib/ui/window-
 const { mountPlanPresentation } = __hubRequire("lib/ui/plan-presentation.js");
 const { mountFinishPlan } = __hubRequire("lib/ui/plan-finish.js");
 const { localISODate, formatDate } = __hubRequire("lib/domain/dates.js");
-const { planDay, shiftDay, orderPlans, planLabel, planTime, planClockTime } = __hubRequire("lib/domain/plan-timeline.js");
+const { planDay, orderPlans, planLabel, planTime, planClockTime } = __hubRequire("lib/domain/plan-timeline.js");
 
 const { setHubIcon } = __hubRequire("lib/ui/icons.js");
 const { createIconAction } = __hubRequire("lib/ui/controls.js");
@@ -23999,32 +24224,17 @@ function mountPlanDetails({ root, component, plan, record, scroller, interactive
     });
 }
 
-function mountPlans({ root, header, component, plugin, plannerButton, visible = true }) {
+function mountPlans({ root, component, plugin, plannerButton, visible = true }) {
     const plan = plugin.globalPlan;
     const today = () => localISODate(plan.now());
-    const modes = header.createDiv({ cls: "hub-panel-selectors hub-equal-selectors hub-plan-browser-modes", attr: { role: "group", "aria-label": "Plan browser layout" } });
-    const byPlan = button(modes, "Plans", () => switchMode("plans"));
-    const byDay = button(modes, "Days", () => switchMode("days"));
-    header.insertBefore(modes, plannerButton.parentElement);
     plannerButton.onclick = () => openPlanner(plugin, {
-        ...(showing ? (mode === "plans" && selectedId ? { planId: selectedId } : { date: day }) : {}),
+        ...(showing && selectedId ? { planId: selectedId } : {}),
         returnFocus: plannerButton
     });
     const columns = root.createDiv({ cls: "hub-plans-columns" });
     root.classList.add("hub-plans");
-    let mode = "plans", day = today(), selectedId = null, records = [], initialized = false;
-    let showing = visible, mounted, layoutKey, creating = false, createId;
-
-    function switchMode(next) {
-        if (next === mode) return;
-        const selected = records.find(record => record.id === selectedId);
-        if (next === "days" && selected) day = planDay(selected);
-        if (next === "plans" && (!selected || planDay(selected) !== day)) {
-            selectedId = records.find(record => planDay(record) === day)?.id ?? null;
-        }
-        mode = next;
-        refresh();
-    }
+    let day = today(), selectedId = null, records = [], initialized = false;
+    let showing = visible, mounted, layoutKey;
 
     function showPlan(id) {
         selectedId = id;
@@ -24032,19 +24242,11 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
         columns.querySelector(".hub-plans-center h3")?.focus({ preventScroll: true });
     }
 
-    function pane(label, cls = "", recenter) {
+    function pane(label, cls = "") {
         const section = columns.createEl("section", { cls: "hub-plans-pane " + cls, attr: { "aria-label": label } });
         const headerRow = section.createDiv({ cls: "hub-plan-date-row" });
         const heading = headerRow.createEl("h3", { attr: { tabindex: "-1" } });
-        if (recenter) {
-            section.classList.add("hub-plans-side-day");
-            const control = button(heading, label, recenter, "hub-button-plain hub-plans-day-heading");
-            control.setAttribute("aria-label", "Center " + label);
-            section.onclick = event => {
-                if (!event.target.closest("button, a, input, [role=button]") && root.ownerDocument.getSelection()?.isCollapsed !== false) recenter();
-            };
-        }
-        else heading.textContent = label;
+        heading.textContent = label;
         const body = section.createDiv({ cls: "hub-plans-scroll hub-scrollbar" });
         return { headerRow, body };
     }
@@ -24100,12 +24302,8 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
     }
 
     function refresh() {
-        root.hidden = modes.hidden = !showing;
+        root.hidden = !showing;
         if (!showing) return;
-        for (const [control, pressed] of [[byPlan, mode === "plans"], [byDay, mode === "days"]]) {
-            control.setAttribute("aria-pressed", String(pressed));
-            control.classList.toggle("is-active", pressed);
-        }
         const state = plan.published();
         records = orderPlans(Object.values(state.plansById).filter(record => planDay(record)));
         if (!initialized && records.length) {
@@ -24113,21 +24311,18 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
             selectedId = state.activePlanId ?? records.find(record => record.status === "scheduled")?.id ?? records.at(-1).id;
         }
         let index = records.findIndex(record => record.id === selectedId);
-        if (mode === "plans" && selectedId && index < 0) {
+        if (selectedId && index < 0) {
             selectedId = records.find(record => planDay(record) === day)?.id ?? null;
             index = records.findIndex(record => record.id === selectedId);
         }
         const selected = records[index];
-        if (mode === "plans" && selected) day = planDay(selected);
-        const dates = [shiftDay(day, -1), day, shiftDay(day, 1)];
-        const visibleRecords = mode === "days" ? records.filter(record => dates.includes(planDay(record))) : records;
-        const key = JSON.stringify([mode, day, today(), selectedId, visibleRecords.map(record => [
+        if (selected) day = planDay(selected);
+        const key = JSON.stringify([day, today(), selectedId, records.map(record => [
             record.id, record.status, record.scheduledAt, planDay(record),
-            mode === "plans" && record.id !== selectedId ? (record.content ?? record.snapshot).note : null
+            record.id !== selectedId ? (record.content ?? record.snapshot).note : null
         ])]);
         if (key === layoutKey) return;
-        const layoutClass = mode === "days" ? "is-by-day" : "is-by-plan";
-        const sameLayout = columns.classList.contains(layoutClass) && columns.dataset.anchor === (mode === "days" ? day : selectedId ?? day);
+        const sameLayout = columns.dataset.anchor === (selectedId ?? day);
         const scroll = sameLayout ? [...columns.querySelectorAll(".hub-plans-scroll")].map(body => body.scrollTop) : [];
         const focus = root.ownerDocument.activeElement;
         const focusedId = columns.contains(focus) ? focus?.closest("[data-record]")?.dataset.record : null;
@@ -24136,47 +24331,15 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
         mounted = new Component();
         mounted.load();
         columns.empty();
-        columns.className = "hub-plans-columns " + layoutClass;
-        columns.dataset.anchor = mode === "days" ? day : selectedId ?? day;
-        if (mode === "plans") {
-            const earlier = index < 0 ? records.filter(record => planDay(record) < day) : records.slice(0, index);
-            const later = index < 0 ? records.filter(record => planDay(record) > day) : records.slice(index + 1);
-            summaries(pane("Earlier").body, earlier.reverse(), "No earlier Plans");
-            const center = pane(formatDate(day, "full"), "hub-plans-center");
-            if (selected) details(center.body, selected);
-            else center.body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
-            summaries(pane("Later").body, later, "No later Plans");
-        } else {
-            for (const date of dates) {
-                const recenter = date === day ? undefined : () => {
-                    day = date;
-                    refresh();
-                    columns.querySelector(".hub-plans-center h3")?.focus({ preventScroll: true });
-                };
-                const cls = [date === today() ? "is-today" : "", date === day ? "hub-plans-center" : ""].join(" ");
-                const { headerRow, body } = pane(formatDate(date, "full"), cls, recenter);
-                if (date >= today()) {
-                    const add = createIconAction(headerRow, "Create Plan for " + formatDate(date, "full"), "plus", async () => {
-                        if (creating) return;
-                        creating = true;
-                        createId ??= crypto.randomUUID();
-                        try {
-                            const id = await plan.createPlannerPlan({ date, id: createId });
-                            createId = null;
-                            const returnFocus = columns.querySelector('[aria-label="' + add.getAttribute("aria-label") + '"]');
-                            openPlanner(plugin, { planId: id, returnFocus });
-                        } catch (error) {
-                            ownNoticeColors(new Notice(error.message));
-                        } finally {
-                            creating = false;
-                        }
-                    });
-                }
-                const entries = visibleRecords.filter(record => planDay(record) === date);
-                if (!entries.length) body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
-                for (const record of entries) details(body, record, { interactive: date === day });
-            }
-        }
+        columns.classList.add("is-by-plan");
+        columns.dataset.anchor = selectedId ?? day;
+        const earlier = index < 0 ? records.filter(record => planDay(record) < day) : records.slice(0, index);
+        const later = index < 0 ? records.filter(record => planDay(record) > day) : records.slice(index + 1);
+        summaries(pane("Earlier").body, earlier.reverse(), "No earlier Plans");
+        const center = pane(formatDate(day, "full"), "hub-plans-center");
+        if (selected) details(center.body, selected);
+        else center.body.createDiv({ cls: "hub-plans-empty", text: "No Plans for this day" });
+        summaries(pane("Later").body, later, "No later Plans");
         [...columns.querySelectorAll(".hub-plans-scroll")].forEach((body, index) => { body.scrollTop = scroll[index] ?? 0; });
         if (focusedId && sameLayout) [...columns.querySelectorAll("button[data-record]")]
             .find(control => control.dataset.record === focusedId)?.focus({ preventScroll: true });
@@ -24188,7 +24351,15 @@ function mountPlans({ root, header, component, plugin, plannerButton, visible = 
     component.register(() => { win.clearInterval(clock); mounted?.unload(); });
     refresh();
     return {
-        setVisible(value) { showing = value; refresh(); }
+        setVisible(value) {
+            if (showing === value) return;
+            showing = value;
+            if (value) {
+                const presented = plan.active() ?? plan.readPlan(plan.finishedPreviewPlanId);
+                if (presented && planDay(presented)) { selectedId = presented.id; initialized = true; }
+            }
+            refresh();
+        }
     };
 }
 
@@ -24214,6 +24385,7 @@ class PlanModal extends Modal {
         });
         mountModalSeparators(this, { footer: this.contentEl.querySelector(".hub-planner-controls") });
         this.heading.focus({ preventScroll: true });
+        if (this.context.createNew) this.presentation.createNew();
     }
     onEscapeKey(event) {
         if (!event.defaultPrevented && this.presentation?.dismissTimePopover()) {
@@ -24253,6 +24425,7 @@ function openPlanner(plugin, context = {}) {
         // Ordinary repeated opens bring back the same window and its work.
         if (context.planId || context.date) plugin.planModal.presentation.reveal(context);
         plugin.planModal.heading.focus({ preventScroll: true });
+        if (context.createNew) plugin.planModal.presentation.createNew();
         return plugin.planModal;
     }
     const modal = plugin.planModal = new PlanModal(plugin, context);
@@ -24348,7 +24521,7 @@ const { planFeedback, showPlanFeedback } = __hubRequire("lib/ui/plan-feedback.js
 
 function mountPlanner({ root, component, plugin, context = {} }) {
     const plan = plugin.globalPlan;
-    let startPicker, creating = false, createId, contextualDay = false;
+    let startPicker, creating = false, createId, createDate, contextualDay = false;
     const today = () => localISODate(plan.now());
     const cards = new Map();
     const viewKey = "itacan-planner-location:" + plugin.app.vault.adapter.getBasePath();
@@ -24386,21 +24559,25 @@ function mountPlanner({ root, component, plugin, context = {} }) {
         else date.value = day;
     };
     dayButton("Next day", "chevron-right", 1);
-    const create = button(footer, "", () => run(async () => {
-        if (creating) return;
+    function createNew(date = null) {
+        if (creating || plan.busy) return;
+        if (createDate !== date) { createId = null; createDate = date; }
         creating = true;
-        createId ??= window.crypto.randomUUID();
-        render();
-        try {
-            const id = await plan.createPlannerPlan({ date: contextualDay || day !== today() ? day : null, id: createId });
-            createId = null;
-            reveal({ planId: id });
-            cards.get(id)?.note?.focus({ preventScroll: true });
-        } finally {
-            creating = false;
+        run(async () => {
+            createId ??= window.crypto.randomUUID();
             render();
-        }
-    }), "mod-cta hub-planner-create");
+            try {
+                const id = await plan.createPlannerPlan({ date, id: createId });
+                createId = null;
+                reveal({ planId: id });
+                cards.get(id)?.note?.focus({ preventScroll: true });
+            } finally {
+                creating = false;
+                render();
+            }
+        });
+    }
+    const create = button(footer, "", () => createNew(contextualDay || day !== today() ? day : null), "mod-cta hub-planner-create");
     setHubIcon(create.createSpan({ cls: "hub-capture-icon", attr: { "aria-hidden": "true" } }), "plus");
     create.createSpan({ text: "New Plan" });
 
@@ -24648,7 +24825,7 @@ function mountPlanner({ root, component, plugin, context = {} }) {
         } else revealInStack(cards.get(selectedId)?.heading);
     }
     return {
-        reveal,
+        reveal, createNew,
         dismissTimePopover() { if (!startPicker) return false; startPicker.close(); return true; },
         rememberLocation() {
             const location = { day, planId: selectedId, fullDay, scrollTop: stack.scrollTop };
@@ -25980,6 +26157,8 @@ const { lifecycleHistory, oathMode, oathOutcome, planOutcome } = __hubRequire("l
 const { createHistoryPager } = __hubRequire("lib/ui/history-pager.js");
 const { createHubMarkdown } = __hubRequire("lib/ui/markdown.js");
 const { ownModalColors } = __hubRequire("lib/ui/color-system.js");
+const { createDashboardSegments } = __hubRequire("lib/ui/controls.js");
+const { mountHeaderLayout } = __hubRequire("lib/ui/expanded-panels.js");
 const { setHubIcon } = __hubRequire("lib/ui/icons.js");
 const { createWindowTitle, layoutModal } = __hubRequire("lib/ui/window-title.js");
 
@@ -26044,27 +26223,24 @@ function mountProgressHistory({ plugin, root, panel, heatmap, toolbar, container
     const closeOath = () => { if (oathModal?.containerEl.isConnected) oathModal.close(); };
     const painters = { ...renderers, plans: body => renderTimeline(body, "plan"),
         oaths: body => renderTimeline(body, "oath") };
-    const selectorLane = toolbar.createDiv({ cls: "hub-progress-history-selector-lane" });
-    const selectors = selectorLane.createDiv({ cls: "hub-panel-selectors hub-equal-selectors hub-progress-history-selectors",
-        attr: { role: "group", "aria-label": "History category" } });
-    heatmap.classList.add("hub-progress-heatmap");
-    container.classList.add("hub-progress-history-grid");
-    for (const [key, label] of categories) {
-        const button = selectors.createEl("button", { text: label, attr: { type: "button",
-            "aria-pressed": String(key === category) } });
-        button.classList.toggle("is-active", key === category);
-        button.addEventListener("click", () => {
-            if (key === category) return;
+    const heading = toolbar.firstElementChild;
+    const selectors = createDashboardSegments(toolbar, { label: "History category", options: categories,
+        selected: category, choose(key) {
             remember();
             category = key;
             storage.setItem(storageKey, category);
             layout();
-        }, { signal });
+        } });
+    toolbar.classList.add("hub-header-subsection");
+    mountHeaderLayout(toolbar, { left: [heading], center: selectors.group, right: [] }, signal);
+    heatmap.classList.add("hub-progress-heatmap");
+    container.classList.add("hub-progress-history-grid");
+    for (const [key, label] of categories) {
         const column = container.createEl("section", { cls: "hub-progress-history-column", attr: { "data-history-category": key } });
         const body = column.createDiv({ cls: bodyClass + " hub-scrollbar hub-progress-history-scroll",
             attr: { tabindex: "0", role: "region", "aria-label": label + " history" } });
         const pager = createHistoryPager(body, component);
-        const entry = { column, button, body, pager, dirty: true, top: 0, minimum: 50 };
+        const entry = { column, body, pager, dirty: true, top: 0, minimum: 50 };
         body.hubHistoryPager = {
             reset: pager.reset,
             render: (items, renderRow) => pager.render(items, renderRow, entry.minimum)
@@ -26094,10 +26270,9 @@ function mountProgressHistory({ plugin, root, panel, heatmap, toolbar, container
     }
     function layout() {
         panel.classList.toggle("is-progress-expanded", expanded);
+        selectors.select(category);
         for (const [key, entry] of entries) {
             entry.column.hidden = !isVisible(key);
-            entry.button.classList.toggle("is-active", isVisible(key));
-            entry.button.setAttribute("aria-pressed", String(isVisible(key)));
             if (isVisible(key)) {
                 paint(key);
                 entry.body.scrollTop = entry.top;
@@ -29816,7 +29991,9 @@ const { ownMenuColors, ownNoticeColors } = __hubRequire("lib/ui/color-system.js"
 
 const { bindCompletionSound, playTaskCompletionSound } = __hubRequire("lib/ui/completion-audio.js");
 const { createHubMarkdown } = __hubRequire("lib/ui/markdown.js");
-const { taskGroups, taskIsFuture, taskStartDate } = __hubRequire("lib/domain/task-planning.js");
+const { createIconAction, bindChoiceMenu } = __hubRequire("lib/ui/controls.js");
+const { localDateTime } = __hubRequire("lib/domain/dates.js");
+const { groupPanelTasks, taskGroups, taskIsFuture, taskStartDate } = __hubRequire("lib/domain/task-planning.js");
 const { createTaskSteps } = __hubRequire("lib/ui/task-steps.js");
 const { createOathTaskSection } = __hubRequire("lib/ui/oath-tasks.js");
 const { createTaskFocus } = __hubRequire("lib/domain/task-views.js");
@@ -29846,6 +30023,26 @@ function renderReadOnlyTask(parent, task, markdown, { unavailable = false } = {}
     return row;
 }
 
+const panelTaskStates = new WeakMap();
+function mountTaskGrouping(header, { owner, key, workspace, render, signal }) {
+    let scopes = panelTaskStates.get(owner);
+    if (!scopes) panelTaskStates.set(owner, scopes = new Map());
+    if (!scopes.has(key)) scopes.set(key, { mode: "none", open: new Set() });
+    const state = scopes.get(key);
+    const button = createIconAction(header, "Group by", "layers");
+    const options = [["none", "No grouping"], ["due", "Due date"]];
+    if (!workspace) options.push(["workspace", "Workspace"]);
+    const sync = () => button.classList.toggle("is-enabled", state.mode !== "none");
+    const dispose = bindChoiceMenu(button, { options, selected: () => state.mode, choose: value => {
+        state.mode = value;
+        sync();
+        render();
+    } });
+    signal.addEventListener("abort", dispose, { once: true });
+    sync();
+    return { state, button };
+}
+
 function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTask, oath, phaseLabel,
     plan, inlineOath = false, planRelevance }) {
     const { Menu, Notice, setIcon, Component } = require("obsidian");
@@ -29865,7 +30062,7 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         return inSection ? "" : "In Plan";
     };
     const rows = __hubRequire("lib/ui/task-row-cache.js").createTaskRowCache(component, task =>
-        JSON.stringify([task, phaseLabel?.(task), label(task), Math.floor(renderNow.getTime() / 60000)]));
+        JSON.stringify([task, phaseLabel?.(task), label(task, false), Math.floor(renderNow.getTime() / 60000)]));
     const oathSection = createOathTaskSection(planRelevance ? null : oath, body, component);
     const refresh = () => { if (!disposed && body.isConnected) lastRender?.(); };
     if (planRelevance) {
@@ -29991,13 +30188,14 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
     });
     function group(kind, items, render, options = {}) {
         if (!items.length) return;
-        const button = body.createEl("button", { cls: "hub-task-group-toggle", attr: { type: "button" } });
-        const open = expanded.has(kind);
+        const host = options.host ?? body, sections = options.open ?? expanded;
+        const button = host.createEl("button", { cls: "hub-task-group-toggle", attr: { type: "button", "data-task-disclosure": kind } });
+        const open = sections.has(kind);
         const chevron = button.createSpan({ cls: "hub-task-group-chevron", attr: { "aria-hidden": "true" } });
         setIcon(chevron, open ? "chevron-down" : "chevron-right");
         button.createSpan({ text: `${items.length} ${kind} ${items.length === 1 ? "task" : "tasks"}` });
         button.setAttribute("aria-expanded", String(open));
-        button.addEventListener("click", () => { if (open) expanded.delete(kind); else expanded.add(kind); lastRender?.(); });
+        button.addEventListener("click", () => { if (open) sections.delete(kind); else sections.add(kind); lastRender?.(); options.onToggle?.(); });
         if (kind === "completed" && options.clear) {
             button.setAttribute("aria-haspopup", "menu");
             button.setAttribute("aria-keyshortcuts", "Shift+F10");
@@ -30029,8 +30227,42 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         }
         if (open) items.forEach(render);
     }
-    function addButton(header, options = {}) {
+    function renderPanelTasks(host, items, state, renderTask, onDisclosure) {
+        const unique = new Map();
+        for (const item of items) {
+            const task = item.task ?? item;
+            const ref = task.nativeReference;
+            const key = JSON.stringify([ref?.authorityId, ref?.owner?.type, ref?.owner?.id, ref?.taskId ?? task.id]);
+            if (!unique.has(key)) unique.set(key, item);
+        }
+        const source = [...unique.values()];
+        const { prioritized, ordinary } = relevance?.partition(source) ?? { prioritized: [], ordinary: source };
+        const ordered = groups(ordinary);
+        renderPlanTaskSection(host, prioritized, (section, item) => renderTask(section, item, true));
+        if (state.mode === "due") {
+            for (const item of ordered.active) {
+                const task = item.task ?? item;
+                const due = localDateTime(task.dueDate, task.dueTime);
+                if (due > renderNow) scheduleRefresh(due.getTime() + 1);
+            }
+        }
+        for (const section of groupPanelTasks(ordered.active, state.mode, renderNow)) {
+            const target = section.label ? host.createEl("section", { cls: "hub-task-panel-group" }) : host;
+            if (section.label) target.createEl("h3", { text: section.label });
+            section.items.forEach(item => renderTask(target, item));
+        }
+        const options = { host, open: state.open, onToggle: onDisclosure };
+        group("future", ordered.future, item => renderTask(host, item), options);
+        group("completed", ordered.completed, item => renderTask(host, item), options);
+    }
+
+    function addButton(header, options = {}, iconOnly = false) {
         if (!createTask) return;
+        if (iconOnly) {
+            const button = createIconAction(header, "Add task", "plus", () => createTask(options));
+            button.setAttribute("aria-haspopup", "dialog");
+            return button;
+        }
         const button = header.createEl("button", { cls: "hub-panel-action hub-panel-add hub-task-add",
             attr: { type: "button", "aria-label": "Add task", title: "Add task" } });
         setIcon(button.createSpan({ cls: "hub-task-add-icon", attr: { "aria-hidden": "true" } }), "plus");
@@ -30038,14 +30270,14 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         button.addEventListener("click", () => createTask(options));
         return button;
     }
-    return { bind, reuseRow: rows.reuse, beginRender, defer, groups, group, addButton,
+    return { bind, reuseRow: rows.reuse, beginRender, defer, groups, group, addButton, renderPanelTasks,
         focusOrder: tasks => relevance?.order(tasks) ?? focus.order(tasks),
         partitionPlan: tasks => relevance?.partition(tasks) ?? { prioritized: [], ordinary: tasks },
         renderPlan: renderPlanTaskSection,
         partitionOath: oathSection.partition, renderOath: oathSection.render };
 }
 
-module.exports = { createTaskUi, createTaskRow, renderReadOnlyTask, taskSourceLabel };
+module.exports = { createTaskUi, mountTaskGrouping, createTaskRow, renderReadOnlyTask, taskSourceLabel };
 
 },
 "lib/ui/text-field-focus.js": function (module, exports, __hubRequire) {
@@ -30621,6 +30853,11 @@ function createExplorerHost(plugin, { FolderPicker, confirm }) {
                 menu.onHide(() => {
                     trigger.setAttribute("aria-expanded", "false");
                     anchorObserver?.disconnect();
+                    const doc = trigger.ownerDocument;
+                    if (trigger.isConnected && trigger.getClientRects().length &&
+                        (doc.activeElement === doc.body || menu.dom?.contains(doc.activeElement))) {
+                        trigger.focus({ preventScroll: true });
+                    }
                 });
             }
             const target = event.currentTarget?.getBoundingClientRect?.() ?? event.target?.getBoundingClientRect?.();
@@ -30687,6 +30924,8 @@ const { workspaceTree, filterWorkspaceTree, displayedPlanNodes, sortExplorerChil
 const { availableDefaultItemPath } = __hubRequire("lib/domain/files.js");
 const { fileIcon } = __hubRequire("lib/ui/file-icons.js");
 const { formatDateTime } = __hubRequire("lib/domain/dates.js");
+const { createIconAction } = __hubRequire("lib/ui/controls.js");
+const { bindMenuToggle } = __hubRequire("lib/ui/menu-toggle.js");
 const { paintPlanMarker, describePlanMarker } = __hubRequire("lib/ui/plan-marker.js");
 
 function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboardPath, descriptors, getByPath,
@@ -30718,8 +30957,6 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     const shell = el(parent, "section", "project-panel hub-workspace-explorer");
     shell.setAttribute("aria-label", "Workspace files");
     const heading = el(shell, "div", "project-panel-title hub-explorer-heading");
-    icon(heading, "folder-tree");
-    el(heading, "h2", "hub-panel-heading-label", "Files");
     const searchBox = el(shell, "div", "hub-explorer-search");
     icon(searchBox, "search");
     const search = el(searchBox, "input", "hub-explorer-search-input");
@@ -30727,11 +30964,14 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     search.placeholder = "Search files...";
     search.setAttribute("aria-label", "Search files in this workspace");
     const body = el(shell, "div", "hub-explorer-body");
-    const toolbar = el(body, "div", "hub-explorer-toolbar");
-    const createNote = button(toolbar, "hub-explorer-create-note", "New note", "notebook-plus");
-    const createFolder = button(toolbar, "hub-explorer-create-folder", "New folder", "folder-plus");
-    const sortButton = button(toolbar, "hub-explorer-sort", "Sort by", "arrow-up-down");
-    sortButton.setAttribute("aria-haspopup", "menu"); sortButton.setAttribute("aria-expanded", "false");
+    const sortButton = createIconAction(heading, "Sort by", "arrow-up-down");
+    sortButton.classList.add("hub-explorer-sort");
+    const createButton = createIconAction(heading, "Create item in selected folder", "plus");
+    createButton.classList.add("hub-explorer-create");
+    for (const trigger of [sortButton, createButton]) {
+        trigger.setAttribute("aria-haspopup", "menu");
+        trigger.setAttribute("aria-expanded", "false");
+    }
     const tree = el(body, "div", "hub-explorer-tree hub-scrollbar");
     tree.setAttribute("role", "tree");
     tree.setAttribute("aria-label", "Workspace folders and files");
@@ -31133,13 +31373,12 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
     }
     function showError(error) { status.textContent = error?.message ?? "Could not open this file."; }
     function syncToolbar() {
-        const busy = creating || !!editing?.committing, allowed = canCreateNote(currentPath ?? workspacePath);
-        createNote.disabled = busy || !allowed; createFolder.disabled = busy; sortButton.disabled = busy;
-        createNote.title = allowed ? "New note" : "Create notes inside a workspace folder";
+        const busy = creating || !!editing?.committing;
+        createButton.disabled = sortButton.disabled = busy;
         shell.setAttribute("aria-busy", String(busy));
     }
     function beginCreate(kind, path = currentPath ?? workspacePath) {
-        if (creating || editing?.committing) return;
+        if (creating || editing?.committing || (kind === "note" && !canCreateNote(path))) return;
         if (!isNoteView()) {
             void createAndRename(kind, path);
             return;
@@ -31360,17 +31599,20 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         preferredWidth = applyWidth(); commitWidth();
     });
     const resize = new doc.defaultView.ResizeObserver(applyWidth); resize.observe(body);
-    createNote.addEventListener("click", () => beginCreate("note"));
-    createFolder.addEventListener("click", () => beginCreate("folder"));
-    let sortMenu = null, sortOpenAtPointerDown = false;
-    // Native Menu dismisses on outside press, before the trigger's click.
-    doc.addEventListener("pointerdown", event => {
-        sortOpenAtPointerDown = sortButton.contains(event.target) && sortButton.getAttribute("aria-expanded") === "true";
-    }, { capture: true, signal: events.signal });
+    let sortMenu = null, createMenu = null;
+    const menuOpen = trigger => trigger.getAttribute("aria-expanded") === "true";
+    const stopSortToggle = bindMenuToggle(sortButton, { isOpen: () => menuOpen(sortButton), close: () => sortMenu?.hide() });
+    const stopCreateToggle = bindMenuToggle(createButton, { isOpen: () => menuOpen(createButton), close: () => createMenu?.hide() });
+    createButton.addEventListener("click", event => {
+        if (menuOpen(createButton)) { createMenu?.hide(); return; }
+        const path = currentPath ?? workspacePath;
+        createMenu = showMenu(event, [
+            { title: "New note", icon: "notebook-plus", disabled: !canCreateNote(path), run: () => beginCreate("note", path) },
+            { title: "New folder", icon: "folder-plus", run: () => beginCreate("folder", path) }
+        ]);
+    }, { signal: events.signal });
     sortButton.addEventListener("click", event => {
-        const wasOpen = event.detail ? sortOpenAtPointerDown : sortButton.getAttribute("aria-expanded") === "true";
-        sortOpenAtPointerDown = false;
-        if (wasOpen) { sortMenu?.hide(); return; }
+        if (menuOpen(sortButton)) { sortMenu?.hide(); return; }
         const current = sortState(), entries = [];
         for (const [sortKey, label] of [["name", "Name"], ["modified", "Modified"], ["created", "Created"]]) {
             for (const sortDirection of ["asc", "desc"]) entries.push({
@@ -31380,7 +31622,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
             });
         }
         sortMenu = showMenu(event, entries, { compactSort: true });
-    });
+    }, { signal: events.signal });
     contents.tabIndex = 0;
     shell.addEventListener("focusin", event => {
         if (isNoteView()) return;
@@ -31507,7 +31749,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         paintDetailsPlan(snapshot);
     });
     refresh({ restore: true });
-    return { refresh, beginCreate, beginRename, syncSelection, syncMode, updateWidth: applyWidth, selectedFilePath: () => previewSelection,
+    return { heading, headerActions: [sortButton, createButton], refresh, beginCreate, beginRename, syncSelection, syncMode, updateWidth: applyWidth, selectedFilePath: () => previewSelection,
         selectFolderPath(path) {
             const node = model.byPath.get(path);
             if (!node?.folder) return false;
@@ -31537,7 +31779,7 @@ function mountWorkspaceExplorer({ parent, workspacePath, workspaceRef, dashboard
         },
         isFullView: () => !isNoteView(),
         reportError: showError,
-        destroy() { disposed = true; stopPlan?.(); sortMenu?.hide(); events.abort(); resize.disconnect(); shell.remove(); }
+        destroy() { disposed = true; stopPlan?.(); sortMenu?.hide(); createMenu?.hide(); stopSortToggle(); stopCreateToggle(); events.abort(); resize.disconnect(); shell.remove(); }
     };
 }
 
@@ -42465,18 +42707,20 @@ module.exports = class HubProjectMenu extends Plugin {
             });
             this.statisticsModal.open();
         };
-        const { createIconAction, createPanelAction, bindChoiceMenu, projectStatusLabels, sizeDashboardButton } = __hubRequire("lib/ui/controls.js");
+        const { createIconAction, createDashboardSegments, bindChoiceMenu, projectStatusLabels } = __hubRequire("lib/ui/controls.js");
         window.hubCreateIconAction = createIconAction;
-        window.hubCreatePanelAction = createPanelAction;
+        window.hubSetTooltip = setHubTooltip;
+        window.hubCreateDashboardSegments = createDashboardSegments;
+        window.hubMountHeaderLayout = __hubRequire("lib/ui/expanded-panels.js").mountHeaderLayout;
         window.hubProjectStatusLabels = projectStatusLabels;
-        window.hubSizeDashboardButton = sizeDashboardButton;
         window.hubBindChoiceMenu = bindChoiceMenu;
         window.hubLogProgress = () => __hubRequire("lib/ui/progress-editor.js").openProgress(this);
         this.register(() => {
             delete window.hubCreateIconAction;
-            delete window.hubCreatePanelAction;
+            delete window.hubSetTooltip;
+            delete window.hubCreateDashboardSegments;
+            delete window.hubMountHeaderLayout;
             delete window.hubProjectStatusLabels;
-            delete window.hubSizeDashboardButton;
             delete window.hubBindChoiceMenu;
             delete window.hubLogProgress;
         });
@@ -42559,15 +42803,10 @@ module.exports = class HubProjectMenu extends Plugin {
             editTask: actions.editTask, planRelevance: this.planRelevance,
             createTask: options => this.openTaskCreator(options)
         });
-        const { queryCalendarEvents, renderCalendarEvent } = __hubRequire("lib/ui/calendar-events.js");
-        window.hubQueryCalendarEvents = queryCalendarEvents;
-        window.hubRenderCalendarEvent = renderCalendarEvent;
         window.hubMountDashboardCalendar = options => __hubRequire("lib/ui/dashboard-calendar.js").mountDashboardCalendar({ ...options, plugin: this });
-        this.register(() => {
-            delete window.hubQueryCalendarEvents;
-            delete window.hubRenderCalendarEvent;
-            delete window.hubMountDashboardCalendar;
-        });
+        this.register(() => delete window.hubMountDashboardCalendar);
+        window.hubMountTaskGrouping = __hubRequire("lib/ui/tasks.js").mountTaskGrouping;
+        this.register(() => delete window.hubMountTaskGrouping);
         window.hubMountExpandedTasks = options => __hubRequire("lib/ui/expanded-tasks.js").mountExpandedTasks({ ...options, plugin: this });
         window.hubCreateMarkdown = component => createHubMarkdown({ app: this.app, component });
         this.planning = new (__hubRequire("lib/services/project-planning.js").ProjectPlanningService)(this);
@@ -42603,8 +42842,8 @@ module.exports = class HubProjectMenu extends Plugin {
             files: (paths, context) => this.globalPlan.directAdd(paths.map(path => this.app.vault.getAbstractFileByPath(path)).filter(f => f && !Array.isArray(f.children)).map(f => this.globalPlan.references.fileEntry(f, context))),
             workspace: context => this.globalPlan.directAdd([this.globalPlan.references.workspaceEntry(context)]),
             mountPresentation: (root, component) => __hubRequire("lib/ui/plan-home.js").mountPlanHome({root,component,plugin:this}),
-            mountPlans: (root, header, component, plannerButton) => __hubRequire("lib/ui/plan.js").mountPlans({
-                root, header, component, plugin: this, plannerButton, visible: false
+            mountPlans: (root, component, plannerButton) => __hubRequire("lib/ui/plan.js").mountPlans({
+                root, component, plugin: this, plannerButton, visible: false
             }),
             mount: (root, component) => __hubRequire("lib/ui/plan-list.js").mountPlanList({root,component,plan:this.globalPlan})
         };

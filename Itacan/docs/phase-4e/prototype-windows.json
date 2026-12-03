@@ -1,0 +1,3518 @@
+[
+  {
+    "view": "Task editing",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Add start date"
+      ],
+      [
+        "button",
+        "Add due date"
+      ],
+      [
+        "button",
+        "Set importance"
+      ],
+      [
+        "button",
+        "Add description"
+      ],
+      [
+        "button",
+        "Delete task"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save"
+      ],
+      [
+        "checkbox",
+        "Complete task: Task"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Add steps"
+      ],
+      [
+        "button",
+        "Change task location: Fixture / Folder / Note.md"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": [
+        440,
+        228.38,
+        560,
+        443.25
+      ],
+      ".modal-content": [
+        457,
+        256.63,
+        526,
+        398
+      ],
+      ".hub-window-title": [
+        505,
+        261.47,
+        478,
+        26.31
+      ],
+      ".hub-capture-header": [
+        457,
+        256.63,
+        526,
+        36
+      ],
+      ".hub-task-dialog-actions": [
+        681.77,
+        618.63,
+        301.23,
+        36
+      ],
+      ".hub-task-dialog-actions button": [
+        681.77,
+        618.63,
+        95.08,
+        36
+      ],
+      ".hub-modal-separator": [
+        457,
+        308.63,
+        526,
+        1
+      ],
+      ".modal input": [
+        482,
+        366.63,
+        16,
+        16
+      ],
+      ".modal textarea": [
+        510,
+        358.63,
+        455,
+        18
+      ],
+      ".modal button.mod-cta": [
+        887.92,
+        618.63,
+        95.08,
+        36
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          967,
+          239.38,
+          16,
+          16
+        ],
+        "targetRect": [
+          963,
+          235.38,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          971,
+          243.38,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-square-pen",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          457,
+          256.63,
+          36,
+          36
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          461.5,
+          259.63,
+          28.49,
+          28.49
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "input checkbox",
+        "parent": "div.project-task-row.hub-planned-task-row",
+        "target": "input.project-task-checkbox",
+        "nameHint": "Complete task: Task",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          366.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          482,
+          366.63,
+          16,
+          16
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(255, 255, 255)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": "12.48px Arial",
+        "cursor": "pointer",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-map-pin-pen",
+        "parent": "span.hub-task-location-edit-icon",
+        "target": "button.hub-button-plain.hub-task-location-trigger",
+        "nameHint": "Change task location: Fixture / Folder / Note.md",
+        "title": "Fixture / Folder / Note.md",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          510,
+          378.63,
+          14,
+          14
+        ],
+        "targetRect": [
+          510,
+          378.63,
+          108.13,
+          14
+        ],
+        "textRects": [
+          [
+            529,
+            377.77,
+            29.33,
+            14
+          ],
+          [
+            557.33,
+            376.77,
+            4.13,
+            14
+          ],
+          [
+            574.33,
+            377.77,
+            40.8,
+            14
+          ]
+        ],
+        "pathBounds": [
+          511.17,
+          379.79,
+          11.67,
+          11.67
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.17,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "pointer",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span.hub-route-separator",
+        "target": "button.hub-button-plain.hub-task-location-trigger",
+        "nameHint": "Change task location: Fixture / Folder / Note.md",
+        "title": "Fixture / Folder / Note.md",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          561.33,
+          381.13,
+          10,
+          10
+        ],
+        "targetRect": [
+          510,
+          378.63,
+          108.13,
+          14
+        ],
+        "textRects": [
+          [
+            529,
+            377.77,
+            29.33,
+            14
+          ],
+          [
+            557.33,
+            376.77,
+            4.13,
+            14
+          ],
+          [
+            574.33,
+            377.77,
+            40.8,
+            14
+          ]
+        ],
+        "pathBounds": [
+          565.08,
+          383.63,
+          2.5,
+          5
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 0.83,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "pointer",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-list-tree",
+        "parent": "span.hub-task-steps-chevron",
+        "target": "button.hub-task-steps-toggle.is-empty-steps",
+        "nameHint": "Add steps",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          402.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          396.63,
+          489,
+          28
+        ],
+        "textRects": [
+          [
+            506,
+            403.13,
+            50.64,
+            15
+          ]
+        ],
+        "pathBounds": [
+          484,
+          405.96,
+          12,
+          9.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "1.5px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "pointer",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-calendar",
+        "parent": "span",
+        "target": "button#hub-task-configuration-1-heading.hub-task-config-action",
+        "nameHint": "Add start date",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          457.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          449.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            456.63,
+            84.53,
+            18
+          ]
+        ],
+        "pathBounds": [
+          484,
+          458.96,
+          12,
+          13.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span.hub-task-config-chevron",
+        "target": "button#hub-task-configuration-1-heading.hub-task-config-action",
+        "nameHint": "Add start date",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          942,
+          456.13,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          449.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            456.63,
+            84.53,
+            18
+          ]
+        ],
+        "pathBounds": [
+          948,
+          460.13,
+          4,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-calendar-clock",
+        "parent": "span",
+        "target": "button#hub-task-configuration-2-heading.hub-task-config-action",
+        "nameHint": "Add due date",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          489.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          481.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            488.63,
+            80.75,
+            18
+          ]
+        ],
+        "pathBounds": [
+          484,
+          490.96,
+          12.67,
+          13.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span.hub-task-config-chevron",
+        "target": "button#hub-task-configuration-2-heading.hub-task-config-action",
+        "nameHint": "Add due date",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          942,
+          488.13,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          481.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            488.63,
+            80.75,
+            18
+          ]
+        ],
+        "pathBounds": [
+          948,
+          492.13,
+          4,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-flag",
+        "parent": "span",
+        "target": "button#hub-task-configuration-3-heading.hub-task-config-action",
+        "nameHint": "Set importance",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          521.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          513.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            520.63,
+            89.92,
+            18
+          ]
+        ],
+        "pathBounds": [
+          484.67,
+          522.96,
+          10.67,
+          13.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span.hub-task-config-chevron",
+        "target": "button#hub-task-configuration-3-heading.hub-task-config-action",
+        "nameHint": "Set importance",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          942,
+          520.13,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          513.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            520.63,
+            89.92,
+            18
+          ]
+        ],
+        "pathBounds": [
+          948,
+          524.13,
+          4,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-text-align-start",
+        "parent": "span",
+        "target": "button#hub-task-configuration-4-heading.hub-task-config-action",
+        "nameHint": "Add description",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          482,
+          553.63,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          545.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            552.63,
+            94.16,
+            18
+          ]
+        ],
+        "pathBounds": [
+          484,
+          556.96,
+          12,
+          9.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span.hub-task-config-chevron",
+        "target": "button#hub-task-configuration-4-heading.hub-task-config-action",
+        "nameHint": "Add description",
+        "title": "",
+        "state": [
+          null,
+          null,
+          "false",
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          942,
+          552.13,
+          16,
+          16
+        ],
+        "targetRect": [
+          476,
+          545.63,
+          488,
+          32
+        ],
+        "textRects": [
+          [
+            510,
+            552.63,
+            94.16,
+            18
+          ]
+        ],
+        "pathBounds": [
+          948,
+          556.13,
+          4,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "div.modal.hub-task-dialog.hub-task-compact-dialog.hub-task-live-dialog.hub-modal-window",
+    "focusVisible": false,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Settings",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Reset colors to Default"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Custom colors are not available yet"
+      ],
+      [
+        "button",
+        "System"
+      ],
+      [
+        "button",
+        "Light"
+      ],
+      [
+        "button",
+        "Dark"
+      ],
+      [
+        "button",
+        "Small"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Large"
+      ],
+      [
+        "button",
+        "Comfortable"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Compact"
+      ],
+      [
+        "button",
+        "Full"
+      ],
+      [
+        "button",
+        "Reduced"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": [
+        230,
+        67.5,
+        980,
+        765
+      ],
+      ".modal-content": [
+        247,
+        95.75,
+        946,
+        719.75
+      ],
+      ".hub-window-title": [
+        305,
+        95.75,
+        864,
+        26.31
+      ],
+      ".hub-settings-header": [
+        247,
+        95.75,
+        946,
+        52.47
+      ],
+      ".hub-settings-body": [
+        247,
+        181.22,
+        946,
+        634.28
+      ],
+      ".hub-settings-panel": [
+        437,
+        181.22,
+        756,
+        634.28
+      ],
+      ".hub-modal-separator": [
+        247,
+        164.22,
+        946,
+        1
+      ],
+      ".modal select": [
+        999,
+        342.81,
+        174,
+        30
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          1177,
+          78.5,
+          16,
+          16
+        ],
+        "targetRect": [
+          1173,
+          74.5,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          1181,
+          82.5,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-settings",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          247,
+          99.98,
+          44,
+          44
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          252.58,
+          103.68,
+          32.84,
+          36.6
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3.67,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "select select-one",
+        "parent": "div.hub-settings-row-control",
+        "target": "select.dropdown",
+        "nameHint": "Theme pack",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          999,
+          342.81,
+          174,
+          30
+        ],
+        "targetRect": [
+          999,
+          342.81,
+          174,
+          30
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(51, 51, 51)",
+        "opacity": [
+          "0.7",
+          "0.7"
+        ],
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "+",
+        "parent": "div.hub-settings-swatches",
+        "target": "button.hub-settings-custom-color",
+        "nameHint": "Custom colors are not available yet",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          1148,
+          465.98,
+          22,
+          22
+        ],
+        "targetRect": [
+          1148,
+          465.98,
+          22,
+          22
+        ],
+        "textRects": [
+          [
+            1154.72,
+            468.98,
+            8.55,
+            16
+          ]
+        ],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "0.7",
+          "0.7"
+        ],
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "select select-one",
+        "parent": "div.hub-settings-row-control",
+        "target": "select.dropdown",
+        "nameHint": "Interface font",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          999,
+          821.47,
+          174,
+          30
+        ],
+        "targetRect": [
+          999,
+          821.47,
+          174,
+          30
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(51, 51, 51)",
+        "opacity": [
+          "0.7",
+          "0.7"
+        ],
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "select select-one",
+        "parent": "div.hub-settings-row-control",
+        "target": "select.dropdown",
+        "nameHint": "Editor font",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          999,
+          871.47,
+          174,
+          30
+        ],
+        "targetRect": [
+          999,
+          871.47,
+          174,
+          30
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(51, 51, 51)",
+        "opacity": [
+          "0.7",
+          "0.7"
+        ],
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "select select-one",
+        "parent": "div.hub-settings-row-control",
+        "target": "select.dropdown",
+        "nameHint": "Corner style",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          999,
+          1087.27,
+          174,
+          30
+        ],
+        "targetRect": [
+          999,
+          1087.27,
+          174,
+          30
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(51, 51, 51)",
+        "opacity": [
+          "0.7",
+          "0.7"
+        ],
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "cursor": "default",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "button#hub-settings-1-appearance.hub-settings-category",
+    "focusVisible": false,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Confirmation",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Remove"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-capture-confirmation": [
+        510,
+        348.14,
+        420,
+        203.72
+      ],
+      ".modal button.mod-warning": [
+        834.8,
+        498.86,
+        78.2,
+        36
+      ],
+      ".modal": [
+        510,
+        348.14,
+        420,
+        203.72
+      ],
+      ".modal-content": [
+        527,
+        376.39,
+        386,
+        158.47
+      ],
+      ".hub-capture-header": [
+        527,
+        376.39,
+        386,
+        56.47
+      ],
+      ".hub-modal-separator": [
+        527,
+        448.86,
+        386,
+        1
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          897,
+          359.14,
+          16,
+          16
+        ],
+        "targetRect": [
+          893,
+          355.14,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          901,
+          363.14,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "button",
+    "focusVisible": false,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Planner",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "New Plan"
+      ],
+      [
+        "button",
+        "Focused"
+      ],
+      [
+        "button",
+        "Full day"
+      ],
+      [
+        "button",
+        "Previous day"
+      ],
+      [
+        "button",
+        "Next day"
+      ],
+      [
+        "button",
+        "Mostrar el selector de fechas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-planner-window": [
+        310,
+        67.5,
+        820,
+        765
+      ],
+      ".modal": [
+        310,
+        67.5,
+        820,
+        765
+      ],
+      ".modal-content": [
+        335,
+        103.75,
+        770,
+        703.75
+      ],
+      ".hub-window-title": [
+        385,
+        103.75,
+        692,
+        26.31
+      ],
+      ".hub-capture-header": [
+        335,
+        103.75,
+        770,
+        54.81
+      ],
+      ".hub-modal-separator": [
+        335,
+        174.56,
+        770,
+        1
+      ],
+      ".modal input": [
+        668.83,
+        778.5,
+        102.33,
+        28
+      ],
+      ".modal button.mod-cta": [
+        1008.25,
+        777.5,
+        96.73,
+        30
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          1097,
+          78.5,
+          16,
+          16
+        ],
+        "targetRect": [
+          1093,
+          74.5,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          1101,
+          82.5,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-goal",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          337,
+          114.16,
+          34,
+          34
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          341.25,
+          116.99,
+          25.5,
+          28.33
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 2.83,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-left",
+        "parent": "span",
+        "target": "button.hub-planner-day-button",
+        "nameHint": "Previous day",
+        "title": "Previous day",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          644.83,
+          785,
+          15,
+          15
+        ],
+        "targetRect": [
+          639.83,
+          777.5,
+          25,
+          30
+        ],
+        "textRects": [],
+        "pathBounds": [
+          650.45,
+          788.75,
+          3.75,
+          7.5
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.25,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "input date",
+        "parent": "div.hub-plans-day-navigation",
+        "target": "input",
+        "nameHint": "Planner date",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          668.83,
+          778.5,
+          102.33,
+          28
+        ],
+        "targetRect": [
+          668.83,
+          778.5,
+          102.33,
+          28
+        ],
+        "textRects": [],
+        "viewBox": null,
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": null,
+        "strokeWidth": null,
+        "cap": null,
+        "join": null,
+        "cssStroke": null,
+        "fill": null,
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(46, 46, 46)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": "",
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-chevron-right",
+        "parent": "span",
+        "target": "button.hub-planner-day-button",
+        "nameHint": "Next day",
+        "title": "Next day",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          780.16,
+          785,
+          15,
+          15
+        ],
+        "targetRect": [
+          775.16,
+          777.5,
+          25,
+          30
+        ],
+        "textRects": [],
+        "pathBounds": [
+          785.78,
+          788.75,
+          3.75,
+          7.5
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.25,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-plus",
+        "parent": "span.hub-capture-icon",
+        "target": "button.mod-cta.hub-planner-create",
+        "nameHint": "New Plan",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          1021.25,
+          785.5,
+          14,
+          14
+        ],
+        "targetRect": [
+          1008.25,
+          777.5,
+          96.73,
+          30
+        ],
+        "textRects": [
+          [
+            1040.25,
+            784.5,
+            51.73,
+            16
+          ]
+        ],
+        "pathBounds": [
+          1024.17,
+          788.42,
+          8.17,
+          8.17
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(255, 255, 255)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.17,
+        "fill": "none",
+        "color": "rgb(255, 255, 255)",
+        "targetPaint": "rgb(124, 73, 243)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "h2.hub-window-title",
+    "focusVisible": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Project wizard",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Physics Research"
+      ],
+      [
+        "button",
+        "Manage Physics Research"
+      ],
+      [
+        "button",
+        "Nonfiction Book"
+      ],
+      [
+        "button",
+        "Manage Nonfiction Book"
+      ],
+      [
+        "button",
+        "Fiction Book"
+      ],
+      [
+        "button",
+        "Manage Fiction Book"
+      ],
+      [
+        "button",
+        "Add category"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": [
+        440,
+        319.88,
+        560,
+        260.25
+      ],
+      ".modal-content": [
+        457,
+        348.13,
+        526,
+        215
+      ],
+      ".hub-window-title": [
+        515,
+        350.97,
+        468,
+        26.31
+      ],
+      ".hub-project-wizard": [
+        457,
+        348.13,
+        526,
+        215
+      ],
+      ".hub-project-wizard button": [
+        457,
+        413.13,
+        484,
+        30
+      ],
+      ".hub-modal-separator": [
+        457,
+        396.13,
+        526,
+        1
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          967,
+          330.88,
+          16,
+          16
+        ],
+        "targetRect": [
+          963,
+          326.88,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          971,
+          334.88,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-folder-plus",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          457,
+          342.13,
+          44,
+          44
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          460.67,
+          347.63,
+          36.67,
+          31.17
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3.67,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "button.hub-project-wizard-category-button",
+    "focusVisible": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Quick Add",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Choose files"
+      ],
+      [
+        "button",
+        "Clear"
+      ],
+      [
+        "button",
+        "Send to Inbox"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Create task..."
+      ],
+      [
+        "button",
+        "Create note..."
+      ],
+      [
+        "button",
+        "Add to note..."
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-quick-add-dialog": [
+        440,
+        228.41,
+        560,
+        443.19
+      ],
+      ".modal": [
+        440,
+        228.41,
+        560,
+        443.19
+      ],
+      ".modal-content": [
+        457,
+        256.66,
+        526,
+        397.94
+      ],
+      ".hub-window-title": [
+        515,
+        256.66,
+        444,
+        26.31
+      ],
+      ".hub-capture-header": [
+        457,
+        256.66,
+        526,
+        52.47
+      ],
+      ".hub-modal-separator": [
+        457,
+        325.13,
+        526,
+        1
+      ],
+      ".modal textarea": [
+        462,
+        358.13,
+        516,
+        90
+      ],
+      ".modal button.mod-cta": [
+        874.28,
+        618.59,
+        108.72,
+        36
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          967,
+          239.41,
+          16,
+          16
+        ],
+        "targetRect": [
+          963,
+          235.41,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          971,
+          243.41,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-zap",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          457,
+          260.89,
+          44,
+          44
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          462.49,
+          264.55,
+          33.01,
+          36.68
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3.67,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-square-plus",
+        "parent": "span.hub-capture-icon",
+        "target": "button.hub-capture-destination",
+        "nameHint": "Create task...",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          536.83,
+          473.13,
+          17,
+          17
+        ],
+        "targetRect": [
+          462,
+          460.13,
+          166.66,
+          68.47
+        ],
+        "textRects": [
+          [
+            510.67,
+            498.13,
+            69.31,
+            16
+          ]
+        ],
+        "pathBounds": [
+          538.95,
+          475.25,
+          12.75,
+          12.75
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.42,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "0.65"
+        ],
+        "font": null,
+        "cursor": "not-allowed",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "M17 10V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h5",
+        "parent": "span.hub-capture-icon",
+        "target": "button.hub-capture-destination",
+        "nameHint": "Create note...",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          711.48,
+          473.13,
+          17,
+          17
+        ],
+        "targetRect": [
+          636.66,
+          460.13,
+          166.67,
+          68.47
+        ],
+        "textRects": [
+          [
+            683.8,
+            498.13,
+            72.38,
+            16
+          ]
+        ],
+        "pathBounds": [
+          712.9,
+          474.54,
+          14.17,
+          14.17
+        ],
+        "viewBox": "0 0 100 100",
+        "authoredWH": [
+          null,
+          null
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.42,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "0.65"
+        ],
+        "font": null,
+        "cursor": "not-allowed",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-notebook-pen",
+        "parent": "span.hub-capture-icon",
+        "target": "button.hub-capture-destination",
+        "nameHint": "Add to note...",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          true,
+          false,
+          false
+        ],
+        "rect": [
+          886.16,
+          473.13,
+          17,
+          17
+        ],
+        "targetRect": [
+          811.33,
+          460.13,
+          166.67,
+          68.47
+        ],
+        "textRects": [
+          [
+            857.47,
+            498.13,
+            74.38,
+            16
+          ]
+        ],
+        "pathBounds": [
+          887.57,
+          474.54,
+          14.17,
+          14.17
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.42,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "0.65"
+        ],
+        "font": null,
+        "cursor": "not-allowed",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-paperclip",
+        "parent": "span.hub-capture-icon",
+        "target": "button.hub-capture-attach",
+        "nameHint": "Choose files",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          674.28,
+          550.09,
+          17,
+          17
+        ],
+        "targetRect": [
+          462,
+          536.59,
+          516,
+          44
+        ],
+        "textRects": [
+          [
+            699.28,
+            550.59,
+            66.44,
+            16
+          ]
+        ],
+        "pathBounds": [
+          676.41,
+          551.51,
+          13.21,
+          14.17
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.42,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": "rgb(28, 28, 28)",
+        "opacity": [
+          "1",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "textarea.hub-quick-add-input",
+    "focusVisible": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Oath setup",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Open Plans"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-oath-dialog": [
+        350,
+        364.42,
+        740,
+        171.16
+      ],
+      ".modal": [
+        350,
+        364.42,
+        740,
+        171.16
+      ],
+      ".modal-content": [
+        367,
+        392.67,
+        706,
+        125.91
+      ],
+      ".hub-window-title": [
+        425,
+        395.52,
+        648,
+        26.31
+      ],
+      ".hub-modal-separator": [
+        367,
+        440.67,
+        706,
+        1
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          1057,
+          375.42,
+          16,
+          16
+        ],
+        "targetRect": [
+          1053,
+          371.42,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          1061,
+          379.42,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-shield-user",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          367,
+          386.67,
+          44,
+          44
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          374.33,
+          390.34,
+          29.33,
+          36.67
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3.67,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "button",
+    "focusVisible": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  },
+  {
+    "view": "Log progress",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save progress"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-progress-editor": [
+        360,
+        338.89,
+        720,
+        222.22
+      ],
+      ".modal": [
+        360,
+        338.89,
+        720,
+        222.22
+      ],
+      ".modal-content": [
+        377,
+        367.14,
+        686,
+        176.97
+      ],
+      ".hub-window-title": [
+        435,
+        367.14,
+        469.34,
+        26.31
+      ],
+      ".hub-modal-separator": [
+        377,
+        435.61,
+        686,
+        1
+      ],
+      ".modal button.mod-cta": [
+        954.3,
+        508.11,
+        108.7,
+        36
+      ]
+    },
+    "icons": [
+      {
+        "glyph": "lucide-x",
+        "parent": "div.modal-header-button.mod-raised.clickable-icon",
+        "target": "div.modal-header-button.mod-raised.clickable-icon",
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          false,
+          false,
+          false
+        ],
+        "rect": [
+          1047,
+          349.89,
+          16,
+          16
+        ],
+        "targetRect": [
+          1043,
+          345.89,
+          24,
+          24
+        ],
+        "textRects": [],
+        "pathBounds": [
+          1051,
+          353.89,
+          8,
+          8
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(179, 179, 179)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 1.33,
+        "fill": "none",
+        "color": "rgb(179, 179, 179)",
+        "targetPaint": "rgba(0, 0, 0, 0)",
+        "opacity": [
+          "0.85",
+          "1"
+        ],
+        "font": null,
+        "cursor": "default",
+        "ariaHidden": null
+      },
+      {
+        "glyph": "lucide-clipboard-pen",
+        "parent": "span.hub-window-title-icon",
+        "target": null,
+        "nameHint": "",
+        "title": "",
+        "state": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "rect": [
+          377,
+          371.38,
+          44,
+          44
+        ],
+        "targetRect": null,
+        "textRects": [],
+        "pathBounds": [
+          384.33,
+          375.04,
+          32.93,
+          36.73
+        ],
+        "viewBox": "0 0 24 24",
+        "authoredWH": [
+          "24",
+          "24"
+        ],
+        "stroke": "rgb(218, 218, 218)",
+        "strokeWidth": "2px",
+        "cap": "round",
+        "join": "round",
+        "cssStroke": 3.67,
+        "fill": "none",
+        "color": "rgb(218, 218, 218)",
+        "targetPaint": null,
+        "opacity": [
+          "1",
+          null
+        ],
+        "font": null,
+        "cursor": "auto",
+        "ariaHidden": null
+      }
+    ],
+    "focused": "button",
+    "focusVisible": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "settings": {},
+    "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header"
+  }
+]

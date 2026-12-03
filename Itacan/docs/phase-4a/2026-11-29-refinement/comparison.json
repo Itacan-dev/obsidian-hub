@@ -1,0 +1,217 @@
+{
+  "screensMatched": 43,
+  "measurementRecordsCompared": 24,
+  "differences": [
+    {
+      "before": {
+        "view": "Active Oath",
+        "theme": "light",
+        "color": "rgb(255, 255, 255)",
+        "fill": "rgb(112, 71, 178)"
+      },
+      "refined": {
+        "view": "Active Oath",
+        "theme": "light",
+        "color": "rgb(255, 255, 255)",
+        "fill": "rgb(130, 84, 232)"
+      }
+    },
+    {
+      "before": {
+        "view": "Active Oath",
+        "theme": "dark",
+        "color": "rgb(35, 19, 52)",
+        "fill": "rgb(178, 147, 238)"
+      },
+      "refined": {
+        "view": "Active Oath",
+        "theme": "dark",
+        "color": "rgb(255, 255, 255)",
+        "fill": "rgb(130, 84, 232)"
+      }
+    }
+  ],
+  "productionGeometryAndType": {
+    "samples": 10,
+    "properties": [
+      "fontFamily",
+      "fontSize",
+      "padding",
+      "minHeight",
+      "borderRadius"
+    ],
+    "matched": 300
+  },
+  "labHistoricalComparisons": {
+    "cases": 20,
+    "stableColorRoles": [
+      "paper",
+      "panel",
+      "card",
+      "field",
+      "button",
+      "floating",
+      "menu",
+      "ink",
+      "muted",
+      "heat-0",
+      "error",
+      "warning",
+      "success",
+      "priority-should",
+      "priority-must",
+      "danger",
+      "danger-hover",
+      "on-danger",
+      "series-primary",
+      "series-secondary"
+    ],
+    "stableIdentity": [
+      "scheme",
+      "line",
+      "pdf-paper",
+      "pdf-selection",
+      "dialog-backdrop",
+      "dialog-shadow",
+      "cover-shade-start",
+      "cover-shade-end",
+      "body",
+      "display",
+      "mono",
+      "control-radius",
+      "panel-radius",
+      "border-width"
+    ],
+    "namedAccentRolesUnchanged": true
+  },
+  "worstDefaultPairs": {
+    "Classic Light": {
+      "accent-text": {
+        "foreground": "accent-text",
+        "background": "tint",
+        "minimum": 4.5,
+        "ratio": 5.935384498181659
+      },
+      "accent-indicator": {
+        "foreground": "accent-indicator",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 4.7089920117765445
+      },
+      "focus-ring": {
+        "foreground": "focus-ring",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 5.752394581045776
+      },
+      "control-line": {
+        "foreground": "control-line",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 3.027316337575517
+      },
+      "on-accent": {
+        "foreground": "on-accent",
+        "background": "accent-fill",
+        "minimum": 4.5,
+        "ratio": 4.791748509598354
+      }
+    },
+    "Classic Dark": {
+      "accent-text": {
+        "foreground": "accent-text",
+        "background": "button",
+        "minimum": 4.5,
+        "ratio": 6.468273344059067
+      },
+      "accent-indicator": {
+        "foreground": "accent-indicator",
+        "background": "button",
+        "minimum": 3,
+        "ratio": 4.8660251210269285
+      },
+      "focus-ring": {
+        "foreground": "focus-ring",
+        "background": "button",
+        "minimum": 3,
+        "ratio": 6.024172194625286
+      },
+      "control-line": {
+        "foreground": "control-line",
+        "background": "button",
+        "minimum": 3,
+        "ratio": 3.031815989729249
+      },
+      "on-accent": {
+        "foreground": "on-accent",
+        "background": "accent-hover",
+        "minimum": 4.5,
+        "ratio": 4.5885830661580735
+      }
+    },
+    "Forest Light": {
+      "accent-text": {
+        "foreground": "accent-text",
+        "background": "tint",
+        "minimum": 4.5,
+        "ratio": 6.443457978274286
+      },
+      "accent-indicator": {
+        "foreground": "accent-indicator",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 6.443457978274286
+      },
+      "focus-ring": {
+        "foreground": "focus-ring",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 4.340596995622202
+      },
+      "control-line": {
+        "foreground": "control-line",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 3.3888206670532823
+      },
+      "on-accent": {
+        "foreground": "on-accent",
+        "background": "accent-fill",
+        "minimum": 4.5,
+        "ratio": 7.600291255776746
+      }
+    },
+    "Forest Dark": {
+      "accent-text": {
+        "foreground": "accent-text",
+        "background": "tint",
+        "minimum": 4.5,
+        "ratio": 5.784540243514282
+      },
+      "accent-indicator": {
+        "foreground": "accent-indicator",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 5.784540243514282
+      },
+      "focus-ring": {
+        "foreground": "focus-ring",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 6.742971235101151
+      },
+      "control-line": {
+        "foreground": "control-line",
+        "background": "tint",
+        "minimum": 3,
+        "ratio": 3.413423547462301
+      },
+      "on-accent": {
+        "foreground": "on-accent",
+        "background": "accent-fill",
+        "minimum": 4.5,
+        "ratio": 9.408002293796295
+      }
+    }
+  }
+}

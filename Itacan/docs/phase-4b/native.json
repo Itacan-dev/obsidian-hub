@@ -1,0 +1,220 @@
+[
+  {
+    "view": "Installed Obsidian explorer",
+    "role": "root",
+    "selector": "html",
+    "family": "\"Times New Roman\"",
+    "size": "16px",
+    "weight": "400",
+    "line": "normal",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "HTML",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian explorer",
+    "role": "file",
+    "selector": ".hub-explorer-detail-name",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "17.472px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian explorer",
+    "role": "timestamp",
+    "selector": ".hub-explorer-time",
+    "family": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "10.56px",
+    "weight": "400",
+    "line": "13.728px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "SPAN",
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "greeting",
+    "selector": ".home-greeting",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "26.4px",
+    "weight": "700",
+    "line": "31.68px",
+    "tracking": "-0.396px",
+    "style": "normal",
+    "tag": "H1",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "panel",
+    "selector": ".home-panel .hub-panel-heading-label",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "20px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "H2",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "support",
+    "selector": ".home-context",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "12.48px",
+    "weight": "600",
+    "line": "18.72px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "task",
+    "selector": ".home-task-text",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "13.44px",
+    "weight": "400",
+    "line": "18.144px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "date",
+    "selector": ".home-calendar-day-heading",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "15.9667px",
+    "weight": "640",
+    "line": "22.3534px",
+    "tracking": "-0.0798336px",
+    "style": "normal",
+    "tag": "H4",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "projectCard",
+    "selector": ".home-project-title",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "20.8px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "resourceCard",
+    "selector": ".home-resource-title",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "700",
+    "line": "19.2px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian Home",
+    "role": "empty",
+    "selector": ".home-calendar-day-empty",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "11.52px",
+    "weight": "400",
+    "line": "17.28px",
+    "tracking": "normal",
+    "style": "italic",
+    "tag": "DIV",
+    "faces": []
+  },
+  {
+    "view": "Installed Obsidian reading",
+    "role": "docTitle",
+    "selector": ".workspace-leaf.mod-active .inline-title",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "25.888px",
+    "weight": "700",
+    "line": "31.0656px",
+    "tracking": "-0.38832px",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": [
+      "SegoeUI-Bold"
+    ]
+  },
+  {
+    "view": "Source",
+    "role": "editor",
+    "selector": ".workspace-leaf.mod-active .markdown-source-view .cm-line:not(.HyperMD-header)",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Live Preview",
+    "role": "editor",
+    "selector": ".workspace-leaf.mod-active .markdown-source-view .cm-line:not(.HyperMD-header)",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "line": "24px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": [
+      "SegoeUI"
+    ]
+  },
+  {
+    "view": "Synthetic host text preference 20",
+    "role": "root",
+    "selector": "html",
+    "family": "\"Times New Roman\"",
+    "size": "20px",
+    "weight": "400",
+    "line": "normal",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "HTML",
+    "faces": []
+  },
+  {
+    "view": "Synthetic host text preference 20",
+    "role": "editor",
+    "selector": ".workspace-leaf.mod-active .markdown-source-view .cm-line:not(.HyperMD-header)",
+    "family": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+    "size": "20px",
+    "weight": "400",
+    "line": "30px",
+    "tracking": "normal",
+    "style": "normal",
+    "tag": "DIV",
+    "faces": [
+      "SegoeUI"
+    ]
+  }
+]

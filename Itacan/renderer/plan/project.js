@@ -1,6 +1,6 @@
 import {button,el} from '../ui/elements.js';
-import {showDialog} from '../ui/dialog.js';
-import {confirmAction,field} from '../ui/forms.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
+import { field } from '../ui/field.js';
 import {taskRow} from '../tasks/tasks.js';
 import {openPlan} from './plan.js';
 
@@ -24,7 +24,7 @@ async function editItem(ctx,owner,kind,item={}) {
   }
   const actions=[{label:'Cancel',value:false}];
   if(item.id)actions.push({label:'Delete',value:true,run:async()=>{
-    if(!await confirmAction('Delete '+kind+'?',item.title,'Delete'))return false;
+    if(!await confirmAction('Delete '+kind+'?',item.title,'Delete',{destructive:true}))return false;
     await ctx.roadmaps.remove({owner,id:item.id});
   }});
   actions.push({label:'Save',primary:true,value:true,run:()=>ctx.roadmaps.save({
@@ -41,9 +41,9 @@ export function roadmapDialog(ctx,owner) {
     list.replaceChildren();
     const items=[...ctx.roadmaps.entries(owner)].sort((a,b)=>a.start.localeCompare(b.start));
     for(const item of items) {
-      const row=el('section','panel'),label=item.kind==='phase'?'Phase':'Milestone';
+      const row=el('section','panel content-card'),label=item.kind==='phase'?'Phase':'Milestone';
       row.append(el('small','muted',label+' · '+item.start+(item.end?' – '+item.end:'')+(item.achieved?' · Achieved':'')),
-        button(item.title,async()=>{await editItem(ctx,owner,item.kind,item);draw();},{variant:'quiet'}));
+        button(item.title,async()=>{await editItem(ctx,owner,item.kind,item);draw();},{variant:'quiet type-body'}));
       for(const id of item.taskIds || []){
         const t=ctx.tasks.find(id);
         if(t)row.append(taskRow(ctx,t,draw));
@@ -67,7 +67,7 @@ export function workspacePlan(ctx,owner) {
       else list.append(button(entry.label,async()=>{
         const opened=entry.kind==='workspace'?await ctx.openFolder(entry.ref):await ctx.openNote(entry.ref);
         if(opened)body.closest('dialog')?.close();
-      },{variant:'quiet'}));
+      },{variant:'quiet type-body'}));
     }
     if(!list.children.length)list.append(el('p','empty','No entries from this workspace in today’s plan.'));
   }

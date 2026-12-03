@@ -1,5 +1,5 @@
 import { el, button, report } from '../ui/elements.js';
-import { field } from '../ui/forms.js';
+import { field } from '../ui/field.js';
 import { showDialog } from '../ui/dialog.js';
 
 export async function attachFolder(ctx, project) {

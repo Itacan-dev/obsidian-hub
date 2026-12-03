@@ -1,0 +1,57 @@
+/* Layout of the specimen book. Specimens retain their production selectors. */
+.mast, .lab { padding-inline: clamp(16px, 5vw, 80px); }
+.mast { display:flex; align-items:center; gap:var(--s4); background:var(--panel); border-bottom:1px solid var(--line); min-height:62px; flex-wrap:wrap; }
+.mast strong { font:var(--type-page); }
+.mast > span { color:var(--muted); }
+.mast nav { display:flex; gap:var(--s4); margin-inline-start:auto; align-self:stretch; }
+.mast a { display:grid; align-items:center; color:var(--muted); text-decoration:none; padding-block:10px; }
+.mast a[aria-current] { color:var(--accent-text); box-shadow:inset 0 -2px var(--accent-text); }
+.lab { max-width:1500px; margin:auto; padding-bottom:var(--s7); }
+#preferences { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr)); gap:var(--s3); padding-block:var(--s5); border-bottom:1px solid var(--line); }
+.lab h1 { font:var(--type-page); margin-block:var(--s5); }
+.specimens { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--s5); align-items:start; }
+.specimen { border-top:1px solid var(--line); padding-block:var(--s4); min-width:0; }
+.specimen h2 { font:var(--type-panel); margin-bottom:var(--s4); }
+.specimen .examples { display:grid; gap:var(--s3); }
+.chips { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr)); gap:var(--s2); }
+.chip { display:flex; flex-direction:column; justify-content:space-between; min-height:74px; padding:var(--s3); border-radius:var(--card-radius); border:var(--surface-frame-width) solid var(--line); }
+.chip code { font:var(--type-meta); font-family:var(--mono); }
+.ramp,.row { display:flex; flex-wrap:wrap; gap:var(--s2); align-items:center; }
+.ramp i { flex:1; height:18px; }
+.space { display:grid; grid-template-columns:5ch var(--s7) auto; align-items:center; gap:var(--s3); }
+.space i { height:8px; background:var(--accent-text); }
+.primitive-sizes {display:flex;align-items:baseline;gap:var(--s3);}
+.sample-type { display:grid; gap:var(--s1); }
+.sample-type small { color:var(--muted); }
+.lab .examples > .row { overflow:auto; padding:2px; }
+.dialog .lab-form { display:grid; gap:var(--s3); }
+@media(max-width:720px) {
+  .specimens { grid-template-columns:minmax(0,1fr); gap:var(--s2); }
+  .mast nav { margin-inline-start:0; }
+}
+
+.surface-sample { padding:var(--s4); border:var(--surface-frame-width) solid var(--line); }
+.surface-sample > .surface-sample { margin-top:var(--s2); }
+
+.heat-palette { border-collapse:collapse; }
+.heat-palette :is(td,th) { text-align:start; padding:var(--s1); border-bottom:var(--separator-width) solid var(--line); }
+.heat-palette td i { display:inline-block; width:1em; height:1em; margin-right:var(--s2); vertical-align:middle; }
+.heat-preview { display:grid; gap:var(--s3); min-width:0; padding:var(--s3); }
+
+.boundary-readings {display:grid;grid-template-columns:max-content minmax(0,1fr);gap:var(--s1) var(--s3);margin:0;font:var(--type-support);}
+.boundary-readings dd {margin:0;overflow-wrap:anywhere;}
+#boundary-specimen .actions {flex-wrap:wrap;}
+#boundary-specimen .examples {grid-template-columns:minmax(0,1fr);}
+.boundary-captures {min-inline-size:0;max-inline-size:100%;overflow-x:auto;}
+.boundary-captures img {display:block;margin-block-start:var(--s2);}
+
+.lab-icons {padding:var(--s4);background:var(--panel);border-radius:var(--panel-radius);}
+.icon-specimens {display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:var(--s3);margin-top:var(--s4);}
+.icon-example {display:grid;align-content:start;justify-items:start;gap:var(--s2);padding:var(--s2);}
+.icon-example small {color:var(--muted);}
+.measure-icons .button {position:relative;box-shadow:0 0 0 1px var(--ink);}
+.measure-icons .button::after {content:'';position:absolute;inset:var(--slot-top) var(--slot-right) var(--slot-bottom) var(--slot-left);border:1px dashed var(--muted);pointer-events:none;}
+.measure-icons svg {outline:1px solid var(--accent-indicator);}
+
+.lab-icons {grid-column:1 / -1;}
+.lab-icons details img {max-width:100%;height:auto;}

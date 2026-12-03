@@ -1,9 +1,16 @@
+// Concrete identities. Candidate themes are available for developer review.
+const themes = {
+  'Classic Light': {scheme:'light'},
+  'Classic Dark': {scheme:'dark'},
+  'Forest Light': {scheme:'light', candidate:true},
+  'Forest Dark': {scheme:'dark', candidate:true}
+};
 const defaults = {
-  theme:'system', accent:'Forest', textSize:'Standard', density:'Comfortable', motion:'System',
+  theme:'Classic Light', accent:'Theme default', textSize:'Standard', density:'Comfortable', motion:'System',
   readingWidth:'Standard', editorMode:'read', saveMode:'auto'
 };
 const choices = {
-  theme:['system','light','dark'], accent:['Forest','Blue','Plum','Amber'],
+  theme:Object.keys(themes).filter(name=>!themes[name].candidate), accent:['Theme default','Forest','Blue','Plum','Amber'],
   textSize:['Standard','Large','Extra large'], density:['Comfortable','Compact'],
   motion:['System','Reduced'], readingWidth:['Standard','Wide','Narrow'],
   editorMode:['live','source','read'], saveMode:['auto','manual']
@@ -15,4 +22,13 @@ const shortcuts = {
 };
 const periods = ['Morning','Afternoon','Evening','Night'];
 const coverArt = ['horizon','project','knowledge','research','explorations','inspiration'];
-module.exports = { defaults, choices, shortcuts, periods, coverArt };
+// Old Settings saved Forest even when the user never touched the accent picker.
+function migrateAppearance(settings, systemIsDark) {
+  if (!settings || (settings.theme && !['system','light','dark'].includes(settings.theme))) return false;
+  const mode = settings.theme || 'system';
+  if (mode === 'system' && !systemIsDark) return false;
+  settings.theme = (mode === 'system' ? systemIsDark() : mode === 'dark') ? 'Classic Dark' : 'Classic Light';
+  settings.accent ??= defaults.accent;
+  return true;
+}
+module.exports = { themes, migrateAppearance, defaults, choices, shortcuts, periods, coverArt };

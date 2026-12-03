@@ -1,0 +1,1199 @@
+{
+ "activity": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "align-left": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "app-window": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "archive": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "arrow-down": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "arrow-left": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "arrow-right": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "arrow-up": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "arrow-up-down": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "audio-lines": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "book-open": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "calendar": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "calendar-clock": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "calendar-days": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "check": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "chevron-down": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "chevron-left": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "chevron-right": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "chevron-up": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "circle-check": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "circle-help": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "circle-plus": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clipboard-check": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clipboard-clock": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clipboard-list": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clipboard-paste": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clipboard-pen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clock": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "clock-alert": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "columns-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "compass": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "copy": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "edit-3": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "ellipsis": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "expand": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "external-link": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "eye": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-archive": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-audio": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-code": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-image": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-music": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-pen-line": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-play": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-plus-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-question-mark": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-spreadsheet": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "file-text": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "flag": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-closed": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-input": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-kanban": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-open": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-pen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-plus": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-search": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-symlink": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folder-tree": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "folders": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "forward": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "fullscreen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "globe": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "globe-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "goal": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "graduation-cap": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "grip": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "grip-vertical": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "hash": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "image": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "inbox": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "info": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "landmark": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "layers": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "library": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "list-plus": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "list-todo": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "list-tree": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "lock-keyhole": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "map-pin": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "map-pin-pen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "minimize": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "more-vertical": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "move": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "music": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "music-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "newspaper": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "notebook": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "notebook-pen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "notebook-text": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "panel-left-close": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "panel-left-open": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "panel-right-open": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "paperclip": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "pause": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "pencil": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "pencil-line": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "pin": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "play": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "plus": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "presentation": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "repeat": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "replace": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "rocket": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "route": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "save": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "scissors": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "scroll-text": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "search": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "settings": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "shield-user": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "skip-back": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "skip-forward": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "sparkles": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "square": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "square-check": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "square-pen": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "square-play": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "square-plus": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "tag": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "target": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "text-align-start": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "timer": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "timer-off": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "trash": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "trash-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "triangle-alert": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "undo-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "unlink": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "volume-2": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "x": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ],
+ "zap": [
+  "0 0 24 24",
+  "24",
+  "24",
+  "2",
+  "round",
+  "round",
+  "none"
+ ]
+}

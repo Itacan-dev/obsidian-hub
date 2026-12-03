@@ -1,0 +1,37 @@
+[
+  {
+    "name": "lab",
+    "start": 1796111743019,
+    "end": 1796111753618,
+    "exit": 0,
+    "tail": "Button/input radius and button/field gap: {\n  before: [ '7px', '7px', '8px', '8px' ],\n  changed: [ '19px', '19px', '13px', '13px' ],\n  restored: [ '7px', '7px', '8px', '8px' ],\n  initialDimensions: [ 116.484375, 26.1875 ],\n  measuredDimensions: [ 121.484375, 31.1875 ],\n  restoredDimensions: [ 116.484375, 26.1875 ]\n}\nPassed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts.\nCompared control paint and sizing with 10 production snapshots.\n"
+  },
+  {
+    "name": "prefix",
+    "start": 1796111743025,
+    "end": 1796111753837,
+    "exit": 0,
+    "tail": "concurrent-build prefix group3 0 pass pass\n"
+  },
+  {
+    "name": "commitments",
+    "start": 1796111743030,
+    "end": 1796111746740,
+    "exit": 0,
+    "tail": "Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.\n"
+  },
+  {
+    "name": "recovery",
+    "start": 1796111743035,
+    "end": 1796111749254,
+    "exit": 0,
+    "tail": "Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 1949, filename: 209, repeatBody: 1353, repeatFilename: 218 }\n"
+  },
+  {
+    "name": "manuscript",
+    "start": 1796111743040,
+    "end": 1796111746534,
+    "exit": 0,
+    "tail": "Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 643 ms; input through two mounted panes 33 ms. Cross-pane undo and independent scrolling passed.\n"
+  }
+]

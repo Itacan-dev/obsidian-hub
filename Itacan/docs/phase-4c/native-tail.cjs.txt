@@ -1,0 +1,55 @@
+    const out=process.env.SPACING_REPORT, read=fs.readFileSync(path.join(out,'observe.js'),'utf8');
+    const result={archive:path.basename(process.env.HUB_EXPLORER_OBSIDIAN_ARCHIVE),samples:[]};
+    const selectors='.workspace-leaf.mod-active|.markdown-preview-view|.home-dashboard|.home-cover|.home-header|.home-greeting|.home-context|.home-nav|.home-nav-button|.home-main-grid|.home-calendar|.home-glance|.home-upcoming|.home-projects|.home-recent|.hub-expansion-header-band|.hub-panel-identity|.hub-expansion-trigger|.hub-expansion-trigger svg|.home-calendar-row|.home-calendar-day-heading|.home-tasks-body|.home-task-row|.home-task-checkbox|.hub-plan-home|.hub-plan-title|.home-progress-header-controls|.home-progress-tabs button|.home-project-tabs button|.home-workspaces-body|.home-project-card|.home-project-card img|.home-resource-grid|.home-resource-card|.home-recent-row|.home-shortcuts|.hub-context-search input|.project-main-grid|.project-folder-stack|.hub-workspace-explorer|.hub-explorer-heading|.hub-explorer-body|.hub-explorer-detail-row|.project-tasks|.project-progress|.modal|.modal-title|.modal-content|.modal-close-button|.hub-modal-separator|.modal input|.modal select|.modal button|.modal .setting-item|.modal .setting-item-control|.modal .setting-item-description|.modal-button-container|.status-bar|.hub-context-bar|.hub-plan-home-footer|.hub-plan-home-footer button|.hub-calendar-footer|.hub-settings-header|.hub-settings-body|.hub-settings-panel|.hub-modal-separator.is-footer|.hub-capture-header|.hub-task-editor|.hub-task-compact-fields|.hub-task-property|.hub-task-actions|.hub-window-title|.hub-dialog-actions|.modal footer|.modal button.mod-cta|.modal input[type=text]|.modal input[type=checkbox]|.project-header|.project-cover|.hub-explorer-detail-name|.hub-explorer-tree-row|.hub-plan-entry|.hub-task-row|.hub-calendar-event|.hub-workspace-explorer button|.hub-project-rail-pane|.hub-project-rail .project-tasks-body|.hub-project-rail .hub-explorer-body|.home-upcoming .home-task-row|.home-project-card img|.home-project-card .home-project-name|.home-resource-card img|.home-progress-report-row|.home-resource-heading|.home-project-content|.home-project-surface|.home-resource-thumbnail|.home-resource-face|.resource-dashboard .hub-workspace-explorer|.resource-dashboard .project-tasks|.resource-dashboard .project-progress';
+    async function save(view){
+        await evaluate('document.fonts.ready.then(()=>true)');await delay(250);
+        const expected={Home:'.home-main-grid','Home wide':'.home-main-grid',Project:'.project-main-grid',Resource:'.resource-dashboard .hub-workspace-explorer',Desk:'.hub-project-rail .project-tasks-body',Planner:'.modal'}[view];
+        let data;
+        for(let attempt=0;attempt<80;attempt++){
+            data=await evaluate('('+read+')('+JSON.stringify(selectors)+')');
+            if(!expected || data.rows[expected])break;
+            await delay(150);
+        }
+        if(expected && !data.rows[expected])throw Error('Missing measured '+expected);
+        data.host=await evaluate("Object.fromEntries(['size-2-1','size-4-1','size-4-2','size-4-3','size-4-4','size-4-6','size-4-8','size-4-12','input-height','checkbox-size','input-padding','size-4-5'].map(k=>[k,getComputedStyle(document.body).getPropertyValue('--'+k).trim()]))");
+        const dialogs=await evaluate("[...document.querySelectorAll('.modal')].map(e=>[e.className,e.checkVisibility(),e.getBoundingClientRect().width,e.querySelector('h1,h2,h3,.modal-title')?.textContent])");
+        result.samples.push({view,dialogs,...data});console.log('Measured',view,dialogs);
+        // Persist completed runs after the last view.
+    }
+    await evaluate("app.workspace.leftSplit.collapse();app.workspace.rightSplit.collapse();void 0");await delay(600);
+    async function stableHome(){
+        await waitFor("[...document.querySelectorAll('.home-main-grid')].some(e=>e.checkVisibility() && e.querySelector('.home-project-card') && e.clientWidth>1000)");
+        await delay(300);
+    }
+    await stableHome();await save('Home');
+    await call('Emulation.setDeviceMetricsOverride',{width:1920,height:1280,deviceScaleFactor:1,mobile:false});
+    await stableHome();await save('Home wide');
+    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+    async function clearDialogs(){
+        for(let i=0;i<3 && await evaluate("!!document.querySelector('.modal-container')");i++){
+            await key('Escape','Escape',27);await delay(250);
+        }
+    }
+    await stableHome();await delay(700);await clearDialogs();
+    for(let i=0;i<25 && !await evaluate("!!document.querySelector('.hub-planner-window')");i++){
+        await evaluate("window.hubPlan.openPlanner();void 0");await delay(350);
+    }
+    if(await evaluate("!!document.querySelector('.hub-planner-window')"))await save('Planner');await key('Escape','Escape',27);
+    await evaluate(`(async()=>{const f=app.vault.getAbstractFileByPath('Projects/Canopy survey/Hub.md');await app.vault.modify(f,(await app.vault.read(f))+'\\n\`\`\`dataviewjs\\nawait dv.view("System/Dashboards/Project")\\n\`\`\`\\n');await app.workspace.getLeaf(false).openFile(f,{state:{mode:'preview'}})})()`);
+    await waitFor("!!document.querySelector('.project-main-grid .hub-explorer-body')");await save('Project');
+    await evaluate("document.querySelector('.hub-explorer-detail-row')?.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,clientX:420,clientY:415}));void 0");await delay(200);
+    if(await evaluate("!!document.querySelector('.menu-item')")){
+        const state=await evaluate('('+read+')(".menu|.menu-item|.menu-item-icon|.menu-item-title")');
+        result.samples.push({view:'File menu',...state});
+        // Persist completed runs after the last view.
+    }
+    await key('Escape','Escape',27);
+    async function optional(view,open,selector){
+        try{await evaluate(open);await waitFor(`!!document.querySelector(${JSON.stringify(selector)})`);await save(view);}
+        catch(error){(result.unavailable??=[]).push({view,reason:error.message});}
+    }
+    await optional('Desk',"window.hubOpenProjectNote('Projects/Canopy survey/Folder/Observations.md','replace',document.querySelector('.project-dashboard'))",'.hub-project-rail .project-tasks-body');
+    await optional('Resource',"(async()=>{await window.hubOpenHome();const r=window.hubGetResourceTypes().find(r=>r.name==='Literature') || window.hubGetResourceTypes()[0];await window.hubOpenResourceFull(r.id,document.querySelector('.home-dashboard'))})()",'.resource-dashboard .hub-explorer-body');
+    fs.writeFileSync(path.join(out,'prototype.json'),JSON.stringify(result,null,2));
+}
+

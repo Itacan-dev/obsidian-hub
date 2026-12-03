@@ -1,6 +1,7 @@
 import { taskEditor } from '../tasks/tasks.js';
 import { el } from '../ui/elements.js';
-import { field, pickPath } from '../ui/forms.js';
+import { field } from '../ui/field.js';
+import { pickPath } from '../ui/forms.js';
 
 export async function fileCapturedText(ctx,kind,items,quick = false) {
   const text = items.map(item => item.text).join('\n\n');

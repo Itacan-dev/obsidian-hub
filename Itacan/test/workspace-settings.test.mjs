@@ -43,14 +43,36 @@ test('attachment survives managed move, detaching preserves files, Settings reje
   await files.moveItem(work,folder,'Resources/Literature','Articles',false);
   const renamed='Resources/Literature/Articles';
   assert.deepEqual((await work.transaction()).sharedFolders[project],[renamed]);
-  await work.command('settings','save',{theme:'dark',shortcuts:{quickAdd:'Mod+Alt+I'}});
-  await assert.rejects(work.command('settings','save',{theme:'light',shortcuts:{quickAdd:'Mod+S'}}),/already assigned/);
+  await work.command('settings','save',{theme:'Classic Dark',shortcuts:{quickAdd:'Mod+Alt+I'}});
+  await assert.rejects(work.command('settings','save',{theme:'Classic Light',shortcuts:{quickAdd:'Mod+S'}}),/already assigned/);
   await work.command('workspace','detach',{project,folder:renamed});
   const fresh = new workModule.LibraryWork(await libraryModule.openLibrary(root));
   const state=await fresh.transaction();
   assert.equal(state.settings.covers.Morning.path,renamed+'/Field.jpg');
-  assert.equal(state.settings.theme,'dark');
+  assert.equal(state.settings.theme,'Classic Dark');
   assert.equal(state.settings.shortcuts.quickAdd,'Mod+Alt+I');
   assert.deepEqual(state.sharedFolders[project],[]);
   assert.equal((await fresh.library.readNote(note.replace(folder,renamed))).text,'shared bytes');
+});
+
+test('existing appearance migrates once in the library transaction and retains every saved accent',async t=>{
+  const {root,library} = await fixture(t);
+  const file = path.join(root,'itacan-work.json');
+  for (const [old,osDark,expected] of [['light',true,'Classic Light'],['dark',false,'Classic Dark'],
+    ['system',true,'Classic Dark'],['system',false,'Classic Light'],[undefined,true,'Classic Dark']]) {
+    for (const accent of [undefined,'Forest','Plum','Blue','Amber']) {
+      const settings = {theme:old,accent,density:'Compact',motion:'Reduced',readingWidth:'Wide',textSize:'Large'};
+      await fs.writeFile(file,JSON.stringify({version:1,tasks:[],inbox:[],settings}));
+      let reads=0;
+      const work = new workModule.LibraryWork(library,()=>{reads++;return osDark;});
+      const first = await work.transaction();
+      assert.deepEqual(first.settings,{...settings,theme:expected,accent:accent??'Theme default'});
+      assert.equal(reads,(!old || old==='system') ? 1 : 0);
+      const serialized = await fs.readFile(file,'utf8');
+      assert.deepEqual(JSON.parse(serialized).settings,first.settings);
+      const reopened = new workModule.LibraryWork(library,()=>{throw Error('Unexpected OS lookup on reopen');});
+      await reopened.transaction();
+      assert.equal(await fs.readFile(file,'utf8'),serialized);
+    }
+  }
 });

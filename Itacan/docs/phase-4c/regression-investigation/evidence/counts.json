@@ -1,0 +1,209 @@
+{
+  "trials": 229,
+  "prefixRuns": 20,
+  "byBuildAndCondition": {
+    "concurrent-build / group prefix / card": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "concurrent-build / group prefix / preset": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "concurrent-build / solo prefix / card": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "concurrent-build / solo prefix / preset": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "current / companion": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "current / earlier Git control / card": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "current / earlier Git control / preset": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "current / fast-preset": {
+      "attempts": 2,
+      "fail": 2,
+      "target fail": 2
+    },
+    "current / gated-preset": {
+      "attempts": 3,
+      "fail": 3,
+      "target fail": 3
+    },
+    "current / matched predecessor / card": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "current / matched predecessor / preset": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "current / paired-card": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "current / pilot / card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "current / pilot / preset": {
+      "attempts": 2,
+      "fail": 2,
+      "target unreached": 1,
+      "target pass": 1
+    },
+    "current / quick-preset": {
+      "attempts": 3,
+      "fail": 3,
+      "target fail": 3
+    },
+    "current / short-card": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "current / short-preset": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "current / solo prefix / card": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "current / solo prefix / preset": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "current / startup resize superseded / short-card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "current / startup resize superseded / short-preset": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "current / trace-card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "current / trace-preset": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "older / earlier Git control / card": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "older / earlier Git control / preset": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "older / pilot / card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "older / pilot / preset": {
+      "attempts": 1,
+      "fail": 1,
+      "target pass": 1
+    },
+    "pre / companion": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "pre / fast-preset": {
+      "attempts": 2,
+      "fail": 2,
+      "target fail": 2
+    },
+    "pre / gated-preset": {
+      "attempts": 3,
+      "fail": 3,
+      "target fail": 3
+    },
+    "pre / matched predecessor / card": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "pre / matched predecessor / preset": {
+      "attempts": 20,
+      "pass": 20,
+      "target pass": 20
+    },
+    "pre / paired-card": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "pre / quick-preset": {
+      "attempts": 3,
+      "fail": 3,
+      "target fail": 3
+    },
+    "pre / short-card": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "pre / short-preset": {
+      "attempts": 5,
+      "pass": 5,
+      "target pass": 5
+    },
+    "pre / solo prefix / card": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "pre / solo prefix / preset": {
+      "attempts": 5,
+      "pass": 5
+    },
+    "pre / startup resize superseded / short-card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "pre / startup resize superseded / short-preset": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "pre / trace-card": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    },
+    "pre / trace-preset": {
+      "attempts": 1,
+      "pass": 1,
+      "target pass": 1
+    }
+  }
+}

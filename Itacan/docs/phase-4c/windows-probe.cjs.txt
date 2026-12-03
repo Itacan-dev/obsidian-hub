@@ -1,0 +1,20 @@
+        const dir=process.env.SPACING_REPORT,read=fs.readFileSync(path.join(dir,'observe.js'),'utf8'),samples=[];
+        await evaluate('require('+JSON.stringify(FIXTURE)+')()');
+        const sel='.modal|.modal-content|.modal-close-button|.hub-window-title|.hub-task-compact-fields|.hub-capture-header|.hub-task-dialog-actions|.hub-task-dialog-actions button|.hub-project-wizard|.hub-project-wizard button|.hub-settings-header|.hub-settings-body|.hub-settings-panel|.hub-modal-separator|.modal input|.modal textarea|.modal select|.modal .setting-item|.modal .setting-item-control|.modal button.mod-cta';
+        async function snapshot(view,expected){
+            let result;
+            for(let i=0;i<45;i++){
+                result=await evaluate('(()=>{const e=[...document.querySelectorAll('+JSON.stringify(expected)+')].filter(n=>n.checkVisibility()).at(-1);return ('+read+')('+JSON.stringify(sel)+',e?.closest(".modal")||document.createDocumentFragment())})()');
+                if(result.rows[expected])break;
+                await delay(100);
+            }
+            samples.push({view,mounted:!!result.rows[expected],...result});
+            console.log('Window probe',view,!!result.rows[expected]);
+        }
+        await evaluate("__locationProbe.open('Edit','note')");await snapshot('Task editing','.hub-task-dialog-actions');await evaluate("__locationProbe.modal.close();void 0");await delay(200);
+        await evaluate("(()=>{const p=app.plugins.plugins['hub-project-menu'];window.__spacingSettings=new p.constructor.__spacingSettings(app,()=>{},p);__spacingSettings.open()})();void 0");await snapshot('Settings','.hub-settings-body');
+        await evaluate("__spacingSettings.close();void 0");await delay(200);
+        await evaluate("window.hubOpenProjectWizard(null,'active');void 0");await snapshot('Project wizard','.hub-project-wizard');await key('Escape','Escape',27);await delay(200);
+        fs.writeFileSync(path.join(dir,'prototype-windows.json'),JSON.stringify(samples,null,2));
+        console.log("PASS actual isolated Obsidian Planner runtime (window measurement adapter)");
+

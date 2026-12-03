@@ -1,0 +1,13 @@
+(node:11136) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/design-lab/contrast.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to \\?\C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Button/input radius and button/field gap: {
+  before: [ '7px', '7px', '8px', '8px' ],
+  changed: [ '19px', '19px', '13px', '13px' ],
+  restored: [ '7px', '7px', '8px', '8px' ],
+  initialDimensions: [ 116.828125, 27.5 ],
+  measuredDimensions: [ 121.828125, 32.5 ],
+  restoredDimensions: [ 116.828125, 27.5 ]
+}
+Passed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts.

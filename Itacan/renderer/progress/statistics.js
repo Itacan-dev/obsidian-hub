@@ -39,7 +39,7 @@ export async function statistics(ctx) {
   const grid=el('div','statistics-grid scroll-body');body.append(grid);filters.append(ranges);
   let range='All time',notes;
   const activity=ctx.progress.activity().filter(e=>!e.reopened),reports=ctx.progress.reports(),oaths=ctx.oaths.history();
-  const card=(title,wide=false)=>{const node=el('section',wide?'panel stat-card wide':'panel stat-card');node.append(el('h3','',title));grid.append(node);return node;};
+  const card=(title,wide=false)=>{const node=el('section',wide?'panel content-card stat-card wide':'panel content-card stat-card');node.append(el('h3','type-card',title));grid.append(node);return node;};
   function render(){
     if(!notes)return;
     for(const b of ranges.children)b.setAttribute('aria-pressed',String(b.textContent===range));

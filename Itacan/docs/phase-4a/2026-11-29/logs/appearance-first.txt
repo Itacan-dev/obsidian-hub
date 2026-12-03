@@ -1,0 +1,2 @@
+Inspected production Home and New project across 10 saved appearance combinations.
+Reopened saved appearance in a fresh Electron profile, preserved its concrete theme across OS changes, and checked all three widths in a real document.

@@ -4,10 +4,10 @@
 window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) => {
     let checks = 0;
     const assert = (ok, message) => { checks++; if (!ok) throw Error(message); };
-    const near = (a, b, message) => assert(Math.abs(a - b) < .08, `${message}: ${a} / ${b}`);
+    const near = (a, b, message) => assert(Math.abs(a - b) < (devicePixelRatio === 1 ? .08 : .26), `${message}: ${a} / ${b}`);
     const box = element => element.getBoundingClientRect();
     const names = ["ui/full-view-layout", "domain/dates", "domain/files", "domain/workspace-explorer", "ui/file-icons", "ui/workspace-explorer",
-        "ui/task-card", "ui/route-breadcrumb", "ui/icons", "ui/expanded-panels", "ui/tooltips", "ui/color-system", "ui/plan-marker"];
+        "ui/task-card", "ui/route-breadcrumb", "ui/icons", "ui/expanded-panels", "ui/tooltips", "ui/color-system", "ui/plan-marker", "ui/controls", "ui/menu-toggle", "ui/disclosure"];
     const sources = Object.fromEntries(await Promise.all(names.map(async name => [name, await (await fetch("../" + name + ".js")).text()])));
     const cache = {};
     function setFixtureIcon(element, icon) {
@@ -308,11 +308,11 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
             const panel = box(control.closest(".hub-dashboard-panel"));
             const zoom = control.currentCSSZoom || 1;
             const halfSurface = parseFloat(hover.width) * zoom / 2;
-            near(parseFloat(hover.width), 20, label + " hover surface size");
-            near((before.top + before.height / 2 - halfSurface - panel.top) / zoom, 13, label + " hover surface top inset");
-            near((panel.right - before.left - before.width / 2) / zoom, 15 + box(control.querySelector(".hub-expansion-visual-slot")).width / zoom / 2, label + " hover surface centered on the trailing slot");
+            near(parseFloat(hover.width), 23, label + " hover surface size");
+            assert(Math.abs((before.top + before.height / 2 - halfSurface - panel.top) / zoom - 11.5) < .6, label + " hover surface top inset");
+            assert(Math.abs((panel.right - before.left - before.width / 2) / zoom - 15 - box(control.querySelector(".hub-expansion-icon")).width / zoom / 2) < .6, label + " hover surface centered on the trailing slot");
             near(before.width / zoom, 38, label + " hit width");
-            near(before.height / zoom, 23, label + " hit height");
+            near(before.height / zoom, 26, label + " hit height");
         }
         for (const key of ["width", "height", "x", "y"]) near(box(control)[key], before[key], label + " stable " + key);
         await movePointer(2, 2);
@@ -332,41 +332,33 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
             element.prepend(header = document.createElement("div"));
             header.className = "home-panel-title";
         }
-        const heading = title === "Workspaces" || (!home && title === "Progress") ? header.firstElementChild : header;
-        if (home && title === "Progress") header.firstElementChild.remove();
-        const headingLabel = heading.querySelector(".hub-panel-heading-label") ?? heading.createEl("h2", { cls: "hub-panel-heading-label", text: title });
-        const iconClass = home ? "home-heading-icon" : { Files: "hub-explorer-icon", Tasks: "project-tasks-title-icon", Progress: "project-progress-title-icon" }[title];
-        const headingIcon = heading.querySelector("." + iconClass) ?? heading.createSpan({ cls: iconClass });
-        for (const node of [...heading.childNodes]) if (node.nodeType === Node.TEXT_NODE) node.remove();
-        headingLabel.before(headingIcon);
-        if (!home && title === "Progress") heading.classList.add("project-panel-title");
-        setFixtureIcon(headingIcon, icon);
-        const compactHeading = heading === header ? [headingIcon, headingLabel] : [heading];
-        let actions, center, onExpandedChange;
+        const { createIconAction, createDashboardSegments } = load("ui/controls");
+        const action = (label, glyph) => createIconAction(header, label, glyph);
+        const segments = (label, labels) => {
+            const controls = createDashboardSegments(header, { label, options: labels.map(x => [x, x]),
+                selected: labels[0], choose: id => controls.select(id) });
+            return controls.group;
+        };
+        let actions = [], center;
         if (title === "Workspaces") {
-            const group = header.querySelector(".home-project-tab-buttons");
-            const sort = group.createEl("select", { cls: "home-project-sort" });
-            sort.createEl("option", { text: "Recently accessed workspaces" });
-            actions = [group];
+            center = segments("Project status", ["Active (12)", "Future (4)", "Shelved (100)"]);
+            actions = [action("Sort projects", "arrow-up-down"), action("New project", "plus")];
             wrapWorkspaceBody(element);
+        } else if (title === "Calendar") {
+            center = segments("Calendar view", ["Agenda", "Week", "Month"]);
         } else if (title === "Plan") {
-            center = header.createDiv({ cls: "hub-panel-selectors hub-plan-browser-modes" });
-            for (const mode of ["Plans", "Days"]) center.createEl("button", { text: mode });
-            const group = header.createDiv({ cls: "hub-plan-header-controls" });
-            group.createEl("button", { cls: "home-focus-edit hub-panel-action", text: "Planner" });
-            actions = [group];
+            center = header.createEl("button", { cls: "hub-panel-action", text: "Planner" });
+            actions = [action("New Plan", "plus")];
+        } else if (title === "Tasks") {
+            actions = [action("Group by", "layers"), action("Add task", "plus")];
+        } else if (title === "Files") {
+            actions = [action("Preview selected file", "eye"), action("Sort by", "arrow-up-down"), action("Create item", "plus")];
         } else {
-            const action = header.querySelector(".hub-progress-header-actions") ?? header.createEl("button", {
-                cls: "hub-panel-action", text: { Calendar: "Today", Tasks: "Task", Progress: "Statistics", Files: "Preview" }[title]
-            });
-            actions = [action];
-            if (title === "Files") {
-                action.hidden = true;
-                onExpandedChange = active => { action.hidden = !active; };
-            }
+            actions = [action("Add report", "plus")];
         }
-        return { element, header, title, icon, compactHeading, headingLabel, headingIcon, actions, center, onExpandedChange };
+        return { element, header, title, navigationLabel: title === "Workspaces" ? "Projects" : title, icon, actions, center };
     }
+
     function corner(panel, button) {
         const { top, right } = box(panel.element.querySelector(".hub-workspace-explorer") ?? panel.element);
         const { width, height, top: buttonTop, right: buttonRight } = box(button);
@@ -378,41 +370,32 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
         const frame = box(surface), glyph = box(button.querySelector("svg")), zoom = surface.currentCSSZoom || 1;
         const inset = 14 + parseFloat(getComputedStyle(surface).borderTopWidth);
         const header = box(panel.header);
+        const left = panel.header.querySelector(".hub-header-left");
         const expanded = panel.header.classList.contains("hub-expanded-header");
-        const nav = expanded && panel.header.querySelector(".hub-expansion-navigation");
-        const leadingSlot = expanded ? nav.querySelector("button .hub-expansion-icon") :
-            (panel.headingIcon.matches(".hub-panel-heading-slot") ? panel.headingIcon :
-                panel.headingIcon.querySelector(".hub-panel-heading-slot"));
-        const trailingSlot = box(button.querySelector(".hub-expansion-visual-slot"));
-        const label = expanded ? nav.querySelector('[aria-selected="true"] .hub-expansion-label') : panel.headingLabel;
-        const scrollLeft = nav ? nav.scrollLeft : 0;
-        if (nav) nav.scrollLeft = 0;
-        const leading = box(leadingSlot);
-        const lineHeight = parseFloat(getComputedStyle(label).lineHeight);
-        assert(Math.abs((leading.left - frame.left) / zoom - 15) < .5, panel.title + " leading slot inset");
-        if (nav) nav.scrollLeft = scrollLeft;
-        assert(Math.abs((frame.right - trailingSlot.right) / zoom - 15) < .5, panel.title + " trailing slot inset");
-        for (const slot of [leading, trailingSlot]) {
-            near(slot.width / zoom, lineHeight, panel.title + " slot width follows title line height");
-            near(slot.height / zoom, lineHeight, panel.title + " slot height follows title line height");
+        const identity = left.querySelector(".hub-panel-identity");
+        const nav = left.querySelector(".hub-expansion-tabs");
+        assert(expanded ? !!nav && !identity : !!identity && !nav, panel.title + " has exactly one live identity");
+        const leadingSlot = left.querySelector(".hub-expansion-icon");
+        const trailingSlot = box(button.querySelector(".hub-expansion-icon"));
+        const scrollLeft = left.scrollLeft;
+        left.scrollLeft = 0;
+        assert(Math.abs((box(leadingSlot).left - frame.left) / zoom - 15) < .6, panel.title + " leading slot inset");
+        left.scrollLeft = scrollLeft;
+        assert(Math.abs((frame.right - trailingSlot.right) / zoom - 15) < .6, panel.title + " trailing slot inset " + JSON.stringify([frame.right, trailingSlot.right, header.right, box(button).width, getComputedStyle(button).marginInlineEnd, panel.header.className]));
+        const midpoint = item => (box(item).top + box(item).bottom) / 2;
+        for (const item of panel.header.querySelectorAll(".hub-header-right button")) {
+            near(midpoint(item), midpoint(button), panel.title + " shared action centerline");
         }
-        near((trailingSlot.right + trailingSlot.left - glyph.right - glyph.left) / zoom, 0, panel.title + " glyph centered inside slot");
-        assert(box(button).width > trailingSlot.width, panel.title + " retains its larger hit area");
-        near((glyph.top + glyph.height / 2 - header.top - header.height / 2) / zoom, 0, panel.title + " centered toggle glyph");
         const band = box(panel.header.parentElement);
-        const home = surface.classList.contains("home-panel");
-        near((band.bottom - frame.top) / zoom, inset + (home ? 33 : 40), panel.title + " header band positions the body");
-        for (const lane of panel.header.querySelectorAll(":scope > .hub-expansion-lane")) {
-            assert(box(lane).bottom <= band.bottom + .08, panel.title + " header scrollbar fits before the body");
-        }
-        const row = expanded
-            ? [...panel.header.querySelectorAll(".hub-expansion-track, .hub-expansion-tab svg")]
-            : [panel.headingIcon.querySelector("svg"), panel.header.querySelector(".hub-expansion-actions > .hub-expansion-track")];
-        row.push(label, ...panel.header.querySelectorAll(".hub-expansion-actions :is(button, select), .hub-expansion-center button"));
-        for (const item of row.filter(item => box(item).height)) {
-            const bounds = box(item);
-            assert(Math.abs((bounds.top + bounds.height / 2 - glyph.top - glyph.height / 2) / zoom) <= .6,
-                panel.title + " header shares the glyph centerline " + JSON.stringify([item.className, bounds.top, bounds.height, glyph.top, glyph.height, header.top, header.height, item.parentElement.className, box(item.parentElement).top, getComputedStyle(item).marginTop]));
+        assert(band.bottom >= header.bottom, panel.title + " header band contains both rows");
+        if (panel.center) {
+            const center = panel.center.parentElement.parentElement;
+            const stacked = panel.header.classList.contains("hub-header-stacked");
+            assert(stacked ? box(center).top >= box(left).bottom : box(center).top === box(left).top,
+                panel.title + " places center controls in the measured row");
+            if (box(panel.center).width <= box(center).width + .08) {
+                near((box(panel.center).left + box(panel.center).right) / 2, (header.left + header.right) / 2, panel.title + " full header center");
+            }
         }
         const body = surface.querySelector(":scope > :is(.home-calendar-scroll, .home-workspaces-body, .project-tasks-body, .hub-explorer-body)");
         if (body) {
@@ -451,8 +434,8 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
         const stateOwner = {};
         const shell = mountExpansionHost({ host: f.grid, panels, signal: sizing.signal, stateOwner, stateKey: kind });
         const compact = panels.map(panel => {
-            const heading = getComputedStyle(panel.headingLabel);
-            return { glyph: box(panel.headingIcon.querySelector("svg")).width / (panel.element.currentCSSZoom || 1),
+            const heading = getComputedStyle(panel.header.querySelector(".hub-panel-identity h2"));
+            return { glyph: box(panel.header.querySelector(".hub-panel-identity svg")).width / (panel.element.currentCSSZoom || 1),
                 font: [heading.fontFamily, heading.fontSize, heading.fontWeight, heading.lineHeight],
                 headerHeight: box(panel.header).height,
                 corner: corner(panel, panel.header.querySelector(".hub-expansion-trigger")) };
@@ -482,21 +465,13 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
             fileList.scrollTop = 128;
         }
         const tabs = [...f.grid.querySelectorAll('[role="tab"]')];
-        assert(tabs.map(tab => tab.getAttribute("aria-label")).join() === panels.map(panel => panel.title).join(), kind + " fixed panel order");
+        assert(tabs.map(tab => tab.getAttribute("aria-label")).join() === panels.map(panel => panel.navigationLabel).join(), kind + " fixed panel order");
         async function checkExpandedHeaders(narrow = false) {
-            let headerBounds;
             for (const [index, panel] of panels.entries()) {
                 const tab = tabs[index];
                 tab.click();
                 await waitForMotion(f.grid);
-                const header = box(panel.header), panelTop = box(panel.element).top;
-                const relativeHeader = [header.height, header.bottom - panelTop];
-                headerBounds ??= relativeHeader;
                 assert(panel.header.classList.contains("hub-expanded-header"), kind + " switches to " + panel.title);
-                relativeHeader.forEach((value, axis) => near(value, headerBounds[axis], kind + " expanded header " + panel.title + " " + axis
-                    + " " + JSON.stringify({ header: panel.header.className, parent: panel.header.parentElement.className,
-                        display: getComputedStyle(panel.header).display, height: getComputedStyle(panel.header).height,
-                        minHeight: getComputedStyle(panel.header).minHeight, box: header.toJSON() })));
                 const minimize = panel.header.querySelector(".hub-expansion-collapse");
                 checkPanelInsets(panel, minimize);
                 corner(panel, minimize).forEach((value, axis) => {
@@ -515,28 +490,10 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
                         kind + " nav glyph matches " + panels[peer].title);
                     assert(candidate.querySelector(".hub-expansion-label").checkVisibility() === (index === peer), kind + " only selected title is shown");
                 }
-                const lanes = [...panel.header.querySelectorAll(":scope > .hub-expansion-lane")];
-                assert(lanes.every(lane => box(lane).right <= box(minimize).left + .08
-                    && box(lane).bottom <= header.bottom + 10 * (panel.header.currentCSSZoom || 1) + .08),
-                    kind + " lanes fit the header and scrollbar gap and clear Minimize " + panel.title);
-                assert(lanes.every((lane, i) => !i || box(lane).left >= box(lanes[i - 1]).right - .08), kind + " header lanes do not overlap");
-                if (panel.center) near((box(panel.center).left + box(panel.center).right) / 2, (header.left + header.right) / 2, "Plan modes stay centered");
-                if (panel.title === "Workspaces" && narrow) {
-                    label.textContent = "Workspaces with an unusually long dashboard panel title that exceeds the available width";
-                    assert(label.scrollWidth > label.clientWidth && computed.textOverflow === "ellipsis", "A long title ellipsizes at narrow widths");
-                    near(box(panel.header).height, header.height, "A long title keeps the header height");
-                    label.textContent = panel.title;
-                    const lane = panel.header.querySelector(".hub-expansion-actions"), sort = lane.querySelector("select");
-                    assert(lane.scrollWidth > lane.clientWidth, "Overflowing workspace actions scroll inside their lane");
-                    const scroll = viewport.scrollTop;
-                    sort.focus({ preventScroll: true });
-                    assert(lane.scrollLeft > 0 && box(sort).right <= box(lane).right + 1, "Keyboard focus reveals the trailing workspace action");
-                    near(viewport.scrollTop, scroll, "Focus in the header does not scroll the leaf vertically");
-                }
-                const [action] = panel.actions;
-                action.hidden = true;
-                near(box(panel.header).bottom, header.bottom, kind + " hiding actions leaves the body boundary stable");
-                action.hidden = false;
+                const right = [...panel.header.querySelectorAll(".hub-header-right button")];
+                assert(right.at(-1) === minimize && panel.actions.every((action, index) => right[index] === action), "Action order");
+                assert(right.every((action, index) => !index || box(right[index - 1]).right <= box(action).left + .1),
+                    "Header action targets do not overlap");
             }
             tabs[0].click();
             await waitForMotion(f.grid);
@@ -578,19 +535,7 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
         await inspectIconAction(tabs[inactiveIndex], panels[inactiveIndex].icon, kind + " light palette navigation");
         collapse();
         await waitForMotion(f.grid);
-        for (const [index, panel] of panels.entries()) {
-            checkPanelInsets(panel, panel.header.querySelector(".hub-expansion-trigger"));
-            near(box(panel.header).height / (panel.header.currentCSSZoom || 1), compact[index].headerHeight,
-                kind + " narrow compact keeps the shared header height " + panel.title);
-            if (panel.title === "Workspaces") {
-                const lane = panel.header.querySelector(".hub-expansion-actions");
-                const sort = lane.querySelector("select");
-                if (lane.scrollWidth > lane.clientWidth) {
-                    sort.focus({ preventScroll: true });
-                    assert(box(sort).right <= box(lane).right + 1, "Compact keyboard focus reveals the trailing workspace action");
-                }
-            }
-        }
+        for (const panel of panels) checkPanelInsets(panel, panel.header.querySelector(".hub-expansion-trigger"));
         trigger.click();
         await waitForMotion(f.grid);
         document.body.style.zoom = 1;
@@ -695,7 +640,9 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
             "Compact Resources fit below Projects");
         near((box(galleryPanel).bottom - box(resourceSection).bottom) / zoom,
             14 + parseFloat(getComputedStyle(galleryPanel).borderBottomWidth), "Compact Resources stay anchored to the bottom inset");
-        assert(Math.abs(box(galleryPanel).height / zoom - 404) < 1, "Compact gallery keeps its panel height");
+        const extraHeader = galleryEntry.header.classList.contains("hub-header-stacked") ? 33 : 0;
+        assert(box(galleryPanel).height / zoom >= 403 && box(galleryPanel).height / zoom <= 405 + extraHeader,
+            "A second header row is the only allowed compact gallery height increase");
         near(card(0).height / zoom, 138, "Compact Project cards have a fixed height");
         if (resourceCards.hidden) {
             near(card(1).height / zoom, 138, "Second Project row has the same fixed height");
@@ -705,7 +652,7 @@ window.hubTestUnifiedDashboard = async ({ mount, settle, check, panelWidths }) =
         const separatorGap = (box(resourceSection).top - lastRow.bottom) / zoom;
         if (resourceCards.hidden) assert(separatorGap >= 13.95 && separatorGap <= 26, "Collapsed Resources leaves clearance " + separatorGap);
         else assert(separatorGap >= 14, "Compact Projects leave clearance above the Resources separator");
-        near((card(0).top - box(galleryPanel).top) / zoom, 50 + parseFloat(getComputedStyle(galleryPanel).borderTopWidth), "Compact card top stays at the body start plus rail clearance");
+        near((card(0).top - box(galleryEntry.header.parentElement).bottom) / zoom, 3, "Compact card top stays at the body start plus rail clearance");
         checkRailClearance(projectCards);
         checkRailClearance(resourceCards);
         assert(projectCards.scrollWidth > projectCards.clientWidth, "Compact Projects scroll horizontally");

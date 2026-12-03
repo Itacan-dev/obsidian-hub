@@ -52,32 +52,23 @@ window.onload = async () => {
         const controlsModule = { exports: {} };
         new Function("module", "require", controlsSource)(controlsModule, id => id === "./icons" ? {
             setHubIcon(host) { host.append(document.createElementNS("http://www.w3.org/2000/svg", "svg")); }
-        } : {});
+        } : id === "./tooltips" ? { setHubTooltip() {} } : {});
         const controls = controlsModule.exports;
-        window.hubCreatePanelAction = controls.createPanelAction;
+        window.hubCreateIconAction = controls.createIconAction;
         const widthSandbox = document.body.createDiv({ cls: "hub-button-scope" });
         widthSandbox.style.cssText = "position:absolute;visibility:hidden;width:600px";
-        const homeWidths = widthSandbox.createDiv({ cls: "home-dashboard" });
-        const workspaceWidths = widthSandbox.createDiv({ cls: "project-dashboard resource-dashboard" });
-        const panelAction = (host, label) => controls.createPanelAction(host, label, () => {});
-        const topActions = [
-            homeWidths.createEl("button", { cls: "hub-panel-action", text: "Today" }),
-            homeWidths.createEl("button", { cls: "hub-panel-action", text: "Planner" }),
-            panelAction(homeWidths, "Task"), panelAction(workspaceWidths, "Task")
-        ];
-        for (const action of topActions) controls.sizeDashboardButton(action, "top-actions");
-        assert(topActions.every(action => Math.abs(rect(action).width - rect(topActions[0]).width) < .04),
-            "Home and Resource share the top-action width");
-        const projectSelectors = homeWidths.createDiv({ cls: "hub-panel-selectors" });
-        const statusButtons = ["Active (0)", "Future (0)", "Shelved (0)"].map(text => projectSelectors.createEl("button", { text }));
-        const projectButtons = [...statusButtons, panelAction(homeWidths, "Project"), panelAction(homeWidths, "Report"), panelAction(workspaceWidths, "Report")];
-        for (const action of projectButtons) controls.sizeDashboardButton(action, "project-progress");
-        const initialWidth = rect(projectButtons.at(-1)).width;
-        const changedProjects = Array.from({ length: 112 }, () => ({ status: "shelved" }));
-        for (const action of projectButtons) controls.sizeDashboardButton(action, "project-progress", changedProjects);
-        assert(rect(projectButtons.at(-1)).width > initialWidth &&
-            projectButtons.every(action => Math.abs(rect(action).width - rect(projectButtons.at(-1)).width) < .04),
-            "Three-digit project counts resize Home and Resource controls together " + JSON.stringify({ initialWidth, widths: projectButtons.map(action => rect(action).width) }));
+        const statuses = controls.createDashboardSegments(widthSandbox, {
+            label: "Project status", options: [["active", "Active (0)"], ["future", "Future (0)"], ["shelved", "Shelved (0)"]],
+            selected: "active", choose: value => statuses.select(value)
+        });
+        const widths = () => [...statuses.group.children].map(button => rect(button).width);
+        const initial = widths()[0];
+        statuses.setLabel("shelved", "Shelved (112)");
+        const resized = widths();
+        assert(resized[0] > initial && resized.every(width => width === resized[0]), "Count labels resize only the equal segments");
+        statuses.group.lastElementChild.click();
+        assert(widths().every((width, index) => width === resized[index]) &&
+            statuses.group.querySelectorAll('[aria-pressed="true"]').length === 1, "Selection keeps segment dimensions");
         widthSandbox.remove();
         const entries = Array.from({ length: 28 }, (_, day) => ({ date: `2026-09-${String(day + 1).padStart(2, "0")}`, intensity: day % 4 + 1 }));
         const host = document.getElementById("fixture"), viewport = host.closest(".markdown-preview-view");
@@ -123,8 +114,8 @@ window.onload = async () => {
             const heading = create("div", { cls: home ? "home-panel-title" : "project-progress-header", parent: panel });
             create("div", { cls: home ? "" : "project-progress-title", text: "Progress", parent: heading });
             if (home) {
-                const controls = homeSource.slice(homeSource.indexOf("const progressHeaderControls ="), homeSource.indexOf("const progressToolbar ="));
-                new Function("progressHeader", "projectCountPeers", "renderProjectTabCounts", controls)(heading, [], () => {});
+                const controls = homeSource.slice(homeSource.indexOf("const reportAction ="), homeSource.indexOf("const progressToolbar ="));
+                new Function("progressHeader", controls)(heading);
                 assert(!heading.querySelector(".home-progress-scope-controls"), "No workspace scope selector");
             }
             const section = home ? create("div", { cls: "home-progress-section", parent: panel }) : panel;
@@ -292,8 +283,8 @@ window.onload = async () => {
             for (const panel of f.root.querySelectorAll(home ? ".home-calendar,.home-glance,.home-upcoming,.home-recent" : ".project-tasks,.project-progress")) near(rect(panel).width, unit, "Shared equal-width panel unit");
             near(parseFloat(getComputedStyle(f.grid).gap), 12, "Panel gutter remains 12px");
             if (!home) return;
-            const report = f.heading.querySelector(".hub-panel-add"), controls = report.parentElement;
-            near(rect(report).right, rect(f.heading).right - parseFloat(getComputedStyle(f.heading).paddingRight) * zoom, "Report remains right-aligned");
+            const report = f.heading.querySelector("[aria-label='Add report']");
+            assert(report.classList.contains("hub-icon-action"), "Report uses a quiet icon action");
             for (const [selector, count, minimum, gap] of [["project", 3, 220, 12], ["resource", 4, 205, 16]]) {
                 const rail = f.root.querySelector(`.home-${selector}-grid`), style = getComputedStyle(rail);
                 const cards = [...rail.children], padding = parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);

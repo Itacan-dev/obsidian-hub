@@ -30,7 +30,7 @@ window.onerror = (message, source, line, column, error) => runtimeErrors.push(er
 window.addEventListener("unhandledrejection", event => runtimeErrors.push(String(event.reason?.stack ?? event.reason)));
 window.onload = async () => { try {
     const names = ["ui/color-system", "domain/dates", "domain/files", "domain/workspace-explorer", "domain/plan-relevance",
-        "domain/oath-workspace", "ui/file-icons", "ui/icons", "ui/workspace-explorer", "ui/note-rail", "ui/tooltips", "ui/plan-marker"];
+        "domain/oath-workspace", "ui/file-icons", "ui/icons", "ui/workspace-explorer", "ui/note-rail", "ui/tooltips", "ui/plan-marker", "ui/controls", "ui/menu-toggle", "ui/disclosure"];
     const sources = Object.fromEntries(await Promise.all(names.map(async name => [name, await (await fetch("../" + name + ".js")).text()]))), cache = {};
     function load(name) {
         if (name === "obsidian") return { setIcon, getIcon, addIcon: name => { icons[name] = "M3 5h18"; } };
@@ -176,8 +176,17 @@ window.onload = async () => { try {
     const click = (element, options = {}) => element.dispatchEvent(new MouseEvent('click', {bubbles:true,cancelable:true,...options}));
     const titles = entries => entries.filter(Boolean).map(e => e.title);
     const fullMenu = (element, title) => { element.dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,cancelable:true})); const entries=fullMenus.at(-1); return title ? entries.find(e=>e?.title===title) : entries; };
+    function createEntry(kind) {
+        root.querySelector(".hub-explorer-create").click();
+        return fullMenus.at(-1).find(entry => entry.title === "New " + kind);
+    }
+    function chooseCreate(kind) {
+        const entry = createEntry(kind);
+        assert(!entry.disabled, entry.title + " is available");
+        entry.run();
+    }
     const input = () => root.querySelector('.project-create-input');
-    const create = async (button, name) => { button.click(); await settle(); input().value=name; key(input(),'Enter'); await settle(); };
+    const create = async (kind, name) => { chooseCreate(kind); await settle(); input().value=name; key(input(),'Enter'); await settle(); };
     const current = path => row(path)?.classList.contains('is-current-folder');
     const marker = element => element?.querySelector(".hub-explorer-plan-marker")?.dataset.planLevel;
     const homework = assignments + "/Homework.md", lecture = course + "/Lecture plan.md";
@@ -214,18 +223,14 @@ window.onload = async () => { try {
     assert(treeItem(resourcePath)?.getAttribute('aria-expanded')==='true','Explicit root is expanded initially');
     assert(!row(resourcePath+'/Knowledge.md'),'Dashboard excluded');
     assert(!root.querySelector('.hub-explorer-tree [data-path$=".md"]'),'Full tree contains folders only');
-    assert(root.querySelector('.hub-explorer-create-note').disabled,'Root New note disabled');
+    assert(createEntry('note').disabled && !createEntry('folder').disabled,'Root permits folder creation and disables new notes');
     assert(getComputedStyle(root.querySelector('.hub-explorer-new-folder')).display==='none','Old bottom creation button absent in Full');
     assert(getComputedStyle(root.querySelector('.hub-explorer-search')).display==='none','Full keeps Files heading without Note search');
-    const toolbar=root.querySelector('.hub-explorer-toolbar').getBoundingClientRect(), location=root.querySelector('.hub-explorer-location').getBoundingClientRect();
-    assert(Math.abs(toolbar.top-location.top)<1&&Math.abs(toolbar.bottom-location.bottom)<1,'Toolbar and breadcrumbs share one row');
-    assert(root.querySelector('.hub-explorer-breadcrumb').firstElementChild.matches('.hub-explorer-crumb'),'Resource breadcrumb begins with workspace text');
-    assert(root.querySelectorAll('.hub-explorer-toolbar > button').length===3&&!root.querySelector('.hub-explorer-toolbar').textContent,'Three centered icon-only actions');
-    const buttons=[...root.querySelectorAll('.hub-explorer-toolbar > button')].map(e=>e.getBoundingClientRect());
-    assert(buttons.every(b=>b.width===32&&b.height===32),'Toolbar interaction areas stay fixed');
-    assert(buttons[1].left-buttons[0].right===4&&buttons[2].left-buttons[1].right===4,'Toolbar has fixed 4px gaps');
-    assert(root.querySelector('.hub-explorer-create-note .hub-explorer-icon').dataset.icon==='notebook-plus','New note reuses Quick Add icon');
-    assert(root.querySelector('.hub-explorer-sort .hub-explorer-icon').dataset.icon==='arrow-up-down','Sort uses arrow-up-down');
+    assert(!root.querySelector(".hub-explorer-toolbar"), "Secondary Files toolbar removed");
+    assert(root.querySelector('.hub-explorer-breadcrumb').firstElementChild.matches('.hub-explorer-crumb'), 'Selected folder breadcrumb remains');
+    const actions = [...root.querySelectorAll(".hub-explorer-heading button")];
+    assert(actions.map(x => x.firstElementChild.dataset.icon).join() === "arrow-up-down,plus", "Explorer owns sort and creation in the header");
+    assert(createEntry("note").icon === "notebook-plus" && createEntry("folder").icon === "folder-plus", "Menu entries use existing creation icons");
     const width=root.querySelector('.hub-explorer-tree').getBoundingClientRect().width;
     const separator=root.querySelector('.hub-explorer-splitter'); separator.focus(); key(separator,'ArrowRight'); await settle();
     assert(root.querySelector('.hub-explorer-tree').getBoundingClientRect().width>width,'Keyboard separator resizes navigation');
@@ -283,18 +288,18 @@ window.onload = async () => { try {
     assert(titles(fullMenu(row(assignments))).includes('Copy paths'),'Ancestor/descendant selection keeps batch menu semantics after deduplication');
     row(assignments).click();
     const count=opens.length;
-    root.querySelector('.hub-explorer-create-note').click(); await settle(); assert(input().value==='New note'&&input().selectionStart===0,'New note default selected inline');
+    chooseCreate('note'); await settle(); assert(input().value==='New note'&&input().selectionStart===0,'New note default selected inline');
     assert(objects.has(assignments+'/New note.md'),'Note exists before rename confirmation');
     input().value='Cancelled'; key(input(),'Escape'); await settle(); assert(!objects.has(assignments+'/Cancelled.md')&&!input(),'Escape does not apply typed name'); assert(objects.has(assignments+'/New note.md'),'Escape retains generated default file');
-    await create(root.querySelector('.hub-explorer-create-note'),'Created here');
+    await create('note','Created here');
     assert(objects.has(assignments+'/Created here.md')&&current(assignments),'Toolbar targets current folder');
     assert(opens.length===count&&detail(assignments+'/Created here.md').classList.contains('is-selected'),'Created note remains selected and closed');
-    await create(root.querySelector('.hub-explorer-create-folder'),'New child');
+    await create('folder','New child');
     assert(objects.has(assignments+'/New child')&&current(assignments)&&detail(assignments+'/New child').classList.contains('is-selected'),'Folder created selected without entering');
     assert(row(assignments+'/New child'),'New folder appears in navigation tree');
-    root.querySelector('.hub-explorer-create-folder').click(); await settle(); input().value='New child'; key(input(),'Enter'); await settle();
+    chooseCreate('folder'); await settle(); input().value='New child'; key(input(),'Enter'); await settle();
     assert(input()?.getAttribute('aria-invalid')==='true','Duplicate name retains inline error: '+input()?.outerHTML+' '+root.querySelector('.hub-explorer-create-error')?.textContent+' '+runtimeErrors.join(';')); key(input(),'Escape');
-    root.querySelector('.hub-explorer-create-note').click(); await settle(); input().value='Blur cancellation'; root.querySelector('.hub-explorer-sort').focus(); await settle();
+    chooseCreate('note'); await settle(); input().value='Blur cancellation'; root.querySelector('.hub-explorer-sort').focus(); await settle();
     assert(!input()&&objects.has(assignments+'/Blur cancellation.md'),'Genuine blur commits the new filename');
     fullMenu(row(course),'New folder').run(); await settle(); assert(current(course),'Context creation navigates to target');
     input().value='Context child'; key(input(),'Enter'); await settle(); assert(objects.has(course+'/Context child'),'Context creation uses target folder');
@@ -320,7 +325,7 @@ window.onload = async () => { try {
     const renamed=course+'/Assignments renamed'; assert(current(renamed)&&row(renamed),'Folder rename preserves selected navigation');
     // Full/Note renderer regression: mixed files, old menus, search, toggles, split opening.
     await setMode(true);
-    assert(getComputedStyle(root.querySelector('.hub-explorer-toolbar')).display==='none','Note view hides Full toolbar');
+    assert(getComputedStyle(root.querySelector('.hub-explorer-heading')).display==='none','Note view hides Full header');
     search('Homework'); assert(row(renamed+'/Homework.md')&&row(math)&&row(course),'Note search retains matching files and ancestors');
     assert(!row(resourcePath+'/Physics'),'Note search excludes unrelated branch'); search('');
     if(treeItem(renamed).getAttribute('aria-expanded')!=='true')toggle(renamed);
@@ -355,8 +360,8 @@ window.onload = async () => { try {
     for(const theme of ['dark','light']) for(const size of [1000,660,450,330]) {
         host.style.width=size+'px'; document.body.style.setProperty('--background-primary',theme==='dark'?'#1e1e1e':'#fff'); await settle();
         assert(root.scrollWidth<=root.clientWidth+1,'Full layout bounded at '+theme+' '+size);
-        const compact=[...root.querySelectorAll('.hub-explorer-toolbar > button')].map(b=>b.getBoundingClientRect());
-        assert(compact.every(b=>b.width===32)&&compact[1].left-compact[0].right===4,'Fixed toolbar spacing at '+size);
+        assert([...root.querySelectorAll(".hub-explorer-heading button")].every(button => button.offsetWidth >= 26),
+            "Existing icon targets at " + size);
         assert(root.querySelector('.hub-explorer-tree').clientWidth>0&&root.querySelector('.hub-explorer-contents').clientWidth>0,'Both panes usable');
     }
     host.style.width='460px'; host.classList.add('hub-project-rail','hub-project-rail-pane'); await setMode(true);
@@ -365,7 +370,7 @@ window.onload = async () => { try {
     rail.destroy(); host.classList.remove('hub-project-rail','hub-project-rail-pane'); host.style.width='1000px'; await setMode(false);
     add('Resources/Literature'); add('Resources/Literature/Knowledge.md',false); mount('empty'); await settle();
     assert(treeItem('Resources/Literature')&&root.textContent.includes('This folder is empty'),'Empty workspace has explicit root');
-    await create(root.querySelector('.hub-explorer-create-folder'),'First folder'); assert(row('Resources/Literature/First folder'),'Empty root creates first folder');
+    await create('folder','First folder'); assert(row('Resources/Literature/First folder'),'Empty root creates first folder');
     mount('project'); await settle(); assert(root.querySelector('.hub-explorer-breadcrumb').firstElementChild.matches('.hub-explorer-crumb'),'Project breadcrumb begins with workspace text'); assert(row(projectPath)&&row(projectPath+'/Meta')&&row(math),'Project root, local and shared hierarchies coexist');
     assert(row(math).textContent.includes('Shared resource'),'Shared origin retained');
     showPlan({ tasks: [homework], direct: true });
@@ -376,10 +381,9 @@ window.onload = async () => { try {
     row(math).click(); toggle(math); row(course).click();
     fullMenu(row(course),'New note').run(); await settle(); input().value='Shared edit'; key(input(),'Enter'); await settle();
     assert(objects.has(course+'/Shared edit.md'),'Shared creation uses original Resource location');
-    const newNoteButton=root.querySelector('.hub-explorer-create-note');
-    newNoteButton.click();await settle();const generated=input().value;
+    chooseCreate('note');await settle();const generated=input().value;
     input().value='';key(input(),'Enter');await settle();assert(objects.has(course+'/'+generated+'.md')&&!input(),'Empty submission keeps generated file');
-    newNoteButton.click();await settle();const repaintPath=course+'/'+input().value+'.md';
+    chooseCreate('note');await settle();const repaintPath=course+'/'+input().value+'.md';
     input().value='Survives repaint';input().dispatchEvent(new Event('input',{bubbles:true}));controller.refresh();await settle();
     assert(input()?.value==='Survives repaint'&&objects.has(repaintPath),'Vault repaint preserves editing without committing');
     const geometry=input().getBoundingClientRect(),nameCell=input().parentElement.getBoundingClientRect(),normalRow=detail(course+'/Shared edit.md').getBoundingClientRect();
@@ -388,9 +392,9 @@ window.onload = async () => { try {
     input().value='Bad/name';key(input(),'Enter');await settle();assert(input()?.getAttribute('aria-invalid')==='true'&&objects.has(repaintPath),'Invalid rename preserves newly created data');key(input(),'Escape');await settle();
     const originalCreate=app.vault.create;let compete=true;
     app.vault.create=async path=>{if(compete){compete=false;add(path,false);throw Object.assign(Error('File already exists.'),{code:'EEXIST'});}return originalCreate(path);};
-    newNoteButton.click();await settle();assert(input()?.value==='New note (4)','Competing creator advances to first available default');key(input(),'Escape');await settle();app.vault.create=originalCreate;
-    app.vault.create=async()=>{throw Error('Synthetic create failure');};newNoteButton.click();await settle();assert(!input()&&root.querySelector('.hub-explorer-status').textContent.includes('Synthetic create failure'),'Creation failure reports error without phantom editor');app.vault.create=originalCreate;
-    newNoteButton.click();await settle();const retainedPath=course+'/'+input().value+'.md',originalRename=window.hubFileOperations.rename;
+    chooseCreate('note');await settle();assert(input()?.value==='New note (4)','Competing creator advances to first available default');key(input(),'Escape');await settle();app.vault.create=originalCreate;
+    app.vault.create=async()=>{throw Error('Synthetic create failure');};chooseCreate('note');await settle();assert(!input()&&root.querySelector('.hub-explorer-status').textContent.includes('Synthetic create failure'),'Creation failure reports error without phantom editor');app.vault.create=originalCreate;
+    chooseCreate('note');await settle();const retainedPath=course+'/'+input().value+'.md',originalRename=window.hubFileOperations.rename;
     window.hubFileOperations.rename=async()=>{throw Error('Synthetic rename failure');};input().value='Recovered rename';key(input(),'Enter');await settle();assert(objects.has(retainedPath)&&input()?.getAttribute('aria-invalid')==='true','Failed rename retains generated item and editor');
     window.hubFileOperations.rename=originalRename;key(input(),'Enter');await settle();assert(objects.has(course+'/Recovered rename.md')&&!objects.has(retainedPath),'Retry renames retained item once');
 

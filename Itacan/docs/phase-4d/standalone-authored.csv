@@ -1,0 +1,107 @@
+source,line,scope,selector,property,authored
+Itacan/renderer/capture/capture.css,8,,.inbox-row,border,0
+Itacan/renderer/capture/capture.css,8,,.inbox-row,border-bottom,1px solid var(--line)
+Itacan/renderer/capture/capture.css,8,,.inbox-row,min-block-size,calc(1lh + 2 * var(--s2) + var(--border-width))
+Itacan/renderer/capture/capture.css,27,,.inbox-detail,border-left,1px solid var(--line)
+Itacan/renderer/document/document.css,16,,.document-tools,border-bottom,1px solid var(--line)
+Itacan/renderer/document/document.css,19,,.switcher .button,border-color,transparent
+Itacan/renderer/document/document.css,34,,.prose img,border-radius,var(--control-radius)
+Itacan/renderer/document/document.css,38,,.prose table,border-collapse,collapse
+Itacan/renderer/document/document.css,39,,".prose th, .prose td",border,1px solid var(--line)
+Itacan/renderer/document/document.css,41,,.source .cm-editor,outline,none
+Itacan/renderer/document/document.css,63,,.source:has(.cm-content:focus-visible) .cm-scroller,box-shadow,inset 2px 0 var(--focus-ring)
+Itacan/renderer/document/document.css,69,,.source .cm-gutters,border-color,var(--line)
+Itacan/renderer/home/home.css,13,,.project-grid .empty,border,1px dashed var(--line)
+Itacan/renderer/home/home.css,13,,.project-grid .empty,border-radius,var(--panel-radius)
+Itacan/renderer/home/home.css,21,,.collection-card,border-radius,var(--panel-radius)
+Itacan/renderer/home/home.css,21,,.collection-card,border,1px solid var(--line)
+Itacan/renderer/home/home.css,22,,.collection-card:hover,border-color,var(--accent-indicator)
+Itacan/renderer/home/home.css,37,,.agenda-day,border-top,1px solid var(--line)
+Itacan/renderer/plan/plan.css,4,,".plan-list li, .plan-history",border-top,1px solid var(--line)
+Itacan/renderer/progress/heatmap.css,7,,.heat-day,border,0
+Itacan/renderer/progress/heatmap.css,7,,.heat-day,border-radius,1px
+Itacan/renderer/progress/progress.css,4,,.progress-row,border-top,1px solid var(--line)
+Itacan/renderer/progress/progress.css,20,,.stat-bars,border-bottom,1px solid var(--line)
+Itacan/renderer/progress/progress.css,24,,.stat-ring,border-radius,50%
+Itacan/renderer/tasks/tasks.css,3,,.task-row,border-bottom,1px solid var(--line)
+Itacan/renderer/tasks/tasks.css,30,,.task-location-picker .picker-list,border,1px solid var(--line)
+Itacan/renderer/tasks/tasks.css,30,,.task-location-picker .picker-list,border-radius,var(--control-radius)
+Itacan/renderer/ui/foundations.css,17,,:root,--control-radius,7px
+Itacan/renderer/ui/foundations.css,18,,:root,--panel-radius,13px
+Itacan/renderer/ui/foundations.css,19,,:root,--border-width,1px
+Itacan/renderer/ui/shared.css,12,,:root,--separator-clearance,var(--s4)
+Itacan/renderer/ui/shared.css,40,,":root[data-density=""Compact""]",--separator-clearance,var(--s3)
+Itacan/renderer/ui/shared.css,49,,.settings-cover,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,49,,.settings-cover,border-radius,var(--control-radius)
+Itacan/renderer/ui/shared.css,56,,:focus-visible,outline,2px solid var(--focus-ring)
+Itacan/renderer/ui/shared.css,56,,:focus-visible,outline-offset,-2px
+Itacan/renderer/ui/shared.css,57,,":is(input:not([type=checkbox]),textarea,select):focus-visible",outline,1px solid var(--focus-ring)
+Itacan/renderer/ui/shared.css,57,,":is(input:not([type=checkbox]),textarea,select):focus-visible",outline-offset,-1px
+Itacan/renderer/ui/shared.css,58,,:focus:not(:focus-visible),outline,none
+Itacan/renderer/ui/shared.css,62,,"[data-insert=before]::after,[data-insert=after]::after",height,2px
+Itacan/renderer/ui/shared.css,64,,"[data-insert=left]::after,[data-insert=right]::after",width,2px
+Itacan/renderer/ui/shared.css,67,,.drop-folder,box-shadow,inset 0 0 0 2px var(--accent-indicator)
+Itacan/renderer/ui/shared.css,79,,.icon,stroke,currentColor
+Itacan/renderer/ui/shared.css,79,,.icon,stroke-width,1.65
+Itacan/renderer/ui/shared.css,79,,.icon,stroke-linecap,round
+Itacan/renderer/ui/shared.css,79,,.icon,stroke-linejoin,round
+Itacan/renderer/ui/shared.css,80,,.app-bar,border-bottom,1px solid var(--line)
+Itacan/renderer/ui/shared.css,83,,#view:focus,outline,none
+Itacan/renderer/ui/shared.css,84,,.button,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,84,,.button,border-radius,var(--control-radius)
+Itacan/renderer/ui/shared.css,86,,.button.primary,border-color,var(--accent-fill)
+Itacan/renderer/ui/shared.css,88,,".button.quiet, .button.icon-button",border-color,transparent
+Itacan/renderer/ui/shared.css,93,,.panel,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,93,,.panel,border-radius,var(--panel-radius)
+Itacan/renderer/ui/shared.css,98,,.dialog,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,98,,.dialog,border-radius,var(--panel-radius)
+Itacan/renderer/ui/shared.css,98,,.dialog,box-shadow,0 18px 70px var(--dialog-shadow)
+Itacan/renderer/ui/shared.css,109,,.dialog form > .divided-body,border-top,1px solid var(--line)
+Itacan/renderer/ui/shared.css,111,,.dialog-actions,border-top,1px solid var(--line)
+Itacan/renderer/ui/shared.css,113,,#message,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,113,,#message,border-radius,var(--control-radius)
+Itacan/renderer/ui/shared.css,113,,#message,box-shadow,0 3px 18px var(--notice-shadow)
+Itacan/renderer/ui/shared.css,129,,".field :is(input,select,textarea), .text-input",border,var(--border-width) solid var(--control-line)
+Itacan/renderer/ui/shared.css,129,,".field :is(input,select,textarea), .text-input",border-radius,var(--control-radius)
+Itacan/renderer/ui/shared.css,145,,#capture-bar,border-top,1px solid var(--line)
+Itacan/renderer/ui/shared.css,193,,.dashboard-cover,border-radius,var(--panel-radius)
+Itacan/renderer/ui/shared.css,194,,.action-menu,border,var(--border-width) solid var(--line)
+Itacan/renderer/ui/shared.css,194,,.action-menu,border-radius,var(--control-radius)
+Itacan/renderer/ui/shared.css,194,,.action-menu,box-shadow,0 6px 20px var(--menu-shadow)
+Itacan/renderer/ui/shared.css,204,,.divider,border-inline-start,1px solid var(--line)
+Itacan/renderer/ui/shared.css,206,,[aria-selected=true],box-shadow,inset 2px 0 var(--accent-indicator)
+Itacan/renderer/ui/shared.css,219,,.segmented-controls > .button:not(:first-child),border-start-start-radius,0
+Itacan/renderer/ui/shared.css,219,,.segmented-controls > .button:not(:first-child),border-end-start-radius,0
+Itacan/renderer/ui/shared.css,220,,.segmented-controls > .button:not(:last-child),border-start-end-radius,0
+Itacan/renderer/ui/shared.css,220,,.segmented-controls > .button:not(:last-child),border-end-end-radius,0
+Itacan/renderer/ui/shared.css,223,,".button[aria-pressed=""true""]",border-color,var(--accent-indicator)
+Itacan/renderer/ui/shared.css,224,,.button.primary:focus-visible,outline-color,var(--on-accent)
+Itacan/renderer/ui/shared.css,225,,.dialog .button[data-destructive],border-color,var(--danger)
+Itacan/renderer/ui/shared.css,227,,.dialog .button[data-destructive]:focus-visible,outline-color,var(--on-danger)
+Itacan/renderer/ui/themes.css,34,,:root,--dialog-shadow,#15151535
+Itacan/renderer/ui/themes.css,35,,:root,--notice-shadow,#15151522
+Itacan/renderer/ui/themes.css,36,,:root,--menu-shadow,#0002
+Itacan/renderer/ui/themes.css,54,,:root,--focus-ring,#6843bc
+Itacan/renderer/ui/themes.css,88,,":root[data-theme=""Classic Dark""]",--focus-ring,#bba0ff
+Itacan/renderer/ui/themes.css,131,,":root[data-theme=""Forest Light""]",--focus-ring,#547563
+Itacan/renderer/ui/themes.css,152,,":root[data-theme=""Forest Light""]",--dialog-shadow,#14251f35
+Itacan/renderer/ui/themes.css,153,,":root[data-theme=""Forest Light""]",--notice-shadow,#14251f22
+Itacan/renderer/ui/themes.css,170,,":root[data-theme=""Forest Dark""]",--focus-ring,#aedcc2
+Itacan/renderer/ui/themes.css,191,,":root[data-theme=""Forest Dark""]",--dialog-shadow,#14251f35
+Itacan/renderer/ui/themes.css,192,,":root[data-theme=""Forest Dark""]",--notice-shadow,#14251f22
+Itacan/renderer/workspace/desk.css,24,,.document-tab .tab-close,border,0
+Itacan/renderer/workspace/desk.css,27,,.pane[data-drop]::after,box-shadow,inset 0 0 0 2px var(--accent-indicator)
+Itacan/renderer/workspace/desk.css,33,,.selected-pane .tabs .button[aria-pressed=true],border-color,var(--accent-indicator)
+Itacan/renderer/workspace/desk.css,38,,.stacked > .split-divider,border-inline-start,0
+Itacan/renderer/workspace/desk.css,38,,.stacked > .split-divider,border-top,1px solid var(--line)
+Itacan/renderer/workspace/desk.css,45,,.rail-navigation #navigation,border,0
+Itacan/renderer/workspace/workspace.css,4,,.folder-browser,border-top,1px solid var(--line)
+Itacan/renderer/workspace/workspace.css,8,,.file-row,border,0
+Itacan/renderer/workspace/workspace.css,8,,.file-row,border-bottom,1px solid var(--line)
+Itacan/renderer/workspace/workspace.css,8,,.file-row,min-block-size,calc(1lh + 2 * var(--s2) + var(--border-width))
+Itacan/renderer/workspace/workspace.css,15,,.folder-browser > .file-tree,border,0
+Itacan/renderer/workspace/workspace.css,15,,.folder-browser > .file-tree,border-radius,0
+Itacan/renderer/workspace/workspace.css,46,,.file-tree .button,border,0
+Itacan/renderer/workspace/workspace.css,47,,.tree-children,border-left,1px solid var(--line)
+Itacan/renderer/workspace/workspace.css,49,,.scoped-search .search-scope,border,1px solid var(--control-line)
+Itacan/renderer/workspace/workspace.css,49,,.scoped-search .search-scope,border-radius,var(--control-radius)

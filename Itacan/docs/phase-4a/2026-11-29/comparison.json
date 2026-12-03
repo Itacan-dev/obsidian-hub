@@ -1,0 +1,79 @@
+{
+  "originalScreenRecordsMatched": 41,
+  "newAccentComparisons": 2,
+  "measurementRecordsCompared": 24,
+  "measurementDifferences": [
+    {
+      "view": "Active Oath",
+      "scheme": "light",
+      "property": "fill",
+      "before": "rgb(49, 92, 75)",
+      "after": "rgb(112, 71, 178)"
+    },
+    {
+      "view": "Active Oath",
+      "scheme": "dark",
+      "property": "color",
+      "before": "rgb(255, 255, 255)",
+      "after": "rgb(35, 19, 52)"
+    },
+    {
+      "view": "Active Oath",
+      "scheme": "dark",
+      "property": "fill",
+      "before": "color(srgb 0.717255 0.776275 0.752941)",
+      "after": "rgb(178, 147, 238)"
+    }
+  ],
+  "computedPropertiesCompared": [
+    "fontFamily",
+    "fontSize",
+    "padding",
+    "minHeight",
+    "borderRadius"
+  ],
+  "computedGeometryAndTypeMatches": 300,
+  "semanticContrastChecks": 2240,
+  "themes": {
+    "Classic Light": {
+      "heatContrastAgainstPanel": [
+        1.133764276343485,
+        3.417310541083572,
+        5.116566941601346,
+        7.587040293022987,
+        11.306568217593487
+      ],
+      "actionTextContrast": 6.4952845171693525
+    },
+    "Classic Dark": {
+      "heatContrastAgainstPanel": [
+        1.1842316589827189,
+        3.687150104366145,
+        5.394296968595059,
+        7.909567279666978,
+        10.768581647890418
+      ],
+      "actionTextContrast": 6.836672830227646
+    },
+    "Forest Light": {
+      "heatContrastAgainstPanel": [
+        1.2446481880392466,
+        3.7398933211491063,
+        5.290459593340254,
+        6.919858176658398,
+        7.531219055766924
+      ],
+      "actionTextContrast": 7.600291255776746
+    },
+    "Forest Dark": {
+      "heatContrastAgainstPanel": [
+        1.2377908071446126,
+        3.744429610810904,
+        5.210346909389097,
+        7.751287203261613,
+        10.045663238332272
+      ],
+      "actionTextContrast": 9.408002293796295
+    }
+  }
+}

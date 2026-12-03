@@ -10874,18 +10874,20 @@ module.exports = class HubProjectMenu extends Plugin {
             });
             this.statisticsModal.open();
         };
-        const { createIconAction, createPanelAction, bindChoiceMenu, projectStatusLabels, sizeDashboardButton } = require("./lib/ui/controls");
+        const { createIconAction, createDashboardSegments, bindChoiceMenu, projectStatusLabels } = require("./lib/ui/controls");
         window.hubCreateIconAction = createIconAction;
-        window.hubCreatePanelAction = createPanelAction;
+        window.hubSetTooltip = setHubTooltip;
+        window.hubCreateDashboardSegments = createDashboardSegments;
+        window.hubMountHeaderLayout = require("./lib/ui/expanded-panels").mountHeaderLayout;
         window.hubProjectStatusLabels = projectStatusLabels;
-        window.hubSizeDashboardButton = sizeDashboardButton;
         window.hubBindChoiceMenu = bindChoiceMenu;
         window.hubLogProgress = () => require("./lib/ui/progress-editor").openProgress(this);
         this.register(() => {
             delete window.hubCreateIconAction;
-            delete window.hubCreatePanelAction;
+            delete window.hubSetTooltip;
+            delete window.hubCreateDashboardSegments;
+            delete window.hubMountHeaderLayout;
             delete window.hubProjectStatusLabels;
-            delete window.hubSizeDashboardButton;
             delete window.hubBindChoiceMenu;
             delete window.hubLogProgress;
         });
@@ -10968,15 +10970,10 @@ module.exports = class HubProjectMenu extends Plugin {
             editTask: actions.editTask, planRelevance: this.planRelevance,
             createTask: options => this.openTaskCreator(options)
         });
-        const { queryCalendarEvents, renderCalendarEvent } = require("./lib/ui/calendar-events");
-        window.hubQueryCalendarEvents = queryCalendarEvents;
-        window.hubRenderCalendarEvent = renderCalendarEvent;
         window.hubMountDashboardCalendar = options => require("./lib/ui/dashboard-calendar").mountDashboardCalendar({ ...options, plugin: this });
-        this.register(() => {
-            delete window.hubQueryCalendarEvents;
-            delete window.hubRenderCalendarEvent;
-            delete window.hubMountDashboardCalendar;
-        });
+        this.register(() => delete window.hubMountDashboardCalendar);
+        window.hubMountTaskGrouping = require("./lib/ui/tasks").mountTaskGrouping;
+        this.register(() => delete window.hubMountTaskGrouping);
         window.hubMountExpandedTasks = options => require("./lib/ui/expanded-tasks").mountExpandedTasks({ ...options, plugin: this });
         window.hubCreateMarkdown = component => createHubMarkdown({ app: this.app, component });
         this.planning = new (require("./lib/services/project-planning").ProjectPlanningService)(this);
@@ -11012,8 +11009,8 @@ module.exports = class HubProjectMenu extends Plugin {
             files: (paths, context) => this.globalPlan.directAdd(paths.map(path => this.app.vault.getAbstractFileByPath(path)).filter(f => f && !Array.isArray(f.children)).map(f => this.globalPlan.references.fileEntry(f, context))),
             workspace: context => this.globalPlan.directAdd([this.globalPlan.references.workspaceEntry(context)]),
             mountPresentation: (root, component) => require("./lib/ui/plan-home").mountPlanHome({root,component,plugin:this}),
-            mountPlans: (root, header, component, plannerButton) => require("./lib/ui/plan").mountPlans({
-                root, header, component, plugin: this, plannerButton, visible: false
+            mountPlans: (root, component, plannerButton) => require("./lib/ui/plan").mountPlans({
+                root, component, plugin: this, plannerButton, visible: false
             }),
             mount: (root, component) => require("./lib/ui/plan-list").mountPlanList({root,component,plan:this.globalPlan})
         };

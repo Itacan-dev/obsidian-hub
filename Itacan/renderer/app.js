@@ -28,7 +28,7 @@ const view = document.querySelector('#view');
 const libraryButton = document.querySelector('#library-button');
 const bar = document.querySelector('#navigation');
 const tools = document.querySelector('#capture-bar');
-const inboxButton = button('Inbox', () => inbox(ctx));
+const inboxButton = button('Inbox', () => inbox(ctx), {variant:'label-nowrap'});
 function captureCount() {
   const count = state?.inbox.length || 0;
   inboxButton.textContent = count ? 'Inbox (' + count + ')' : 'Inbox';

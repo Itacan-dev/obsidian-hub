@@ -1,0 +1,781 @@
+{
+  "rows": [
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".dashboard-heading h1",
+      "role": "page",
+      "size": 26,
+      "weight": 700,
+      "line": "31.2px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".calendar-panel h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".home-section > header h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".home-section .home-section > h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".plan-panel h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".work-panel:has(.task-row) h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".progress-panel h2",
+      "role": "panel",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".card-caption",
+      "role": "card",
+      "size": 16,
+      "weight": 700,
+      "line": "20px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".progress-panel h3",
+      "role": "section",
+      "size": 14,
+      "weight": 600,
+      "line": "18.9px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".task-row button.quiet",
+      "role": "body",
+      "size": 14,
+      "weight": 400,
+      "line": "20.3px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".agenda-day button",
+      "role": "body",
+      "size": 14,
+      "weight": 400,
+      "line": "20.3px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".progress-years button",
+      "role": "control",
+      "size": 13,
+      "weight": 600,
+      "line": "18.2px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".progress-row button",
+      "role": "body",
+      "size": 14,
+      "weight": 400,
+      "line": "20.3px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".dashboard-heading .muted",
+      "role": "support",
+      "size": 13,
+      "weight": 400,
+      "line": "18.85px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".dashboard-date",
+      "role": "meta",
+      "size": 12,
+      "weight": 400,
+      "line": "16.8px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".agenda-day > strong",
+      "role": "section",
+      "size": 14,
+      "weight": 600,
+      "line": "18.9px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".agenda-day > small",
+      "role": "support",
+      "size": 13,
+      "weight": 400,
+      "line": "18.85px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Standard",
+      "selector": ".task-row small",
+      "role": "meta",
+      "size": 12,
+      "weight": 400,
+      "line": "16.8px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".dashboard-heading h1",
+      "role": "page",
+      "size": 29.4667,
+      "weight": 700,
+      "line": "35.36px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".calendar-panel h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".home-section > header h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".home-section .home-section > h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".plan-panel h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".work-panel:has(.task-row) h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".progress-panel h2",
+      "role": "panel",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".card-caption",
+      "role": "card",
+      "size": 18.1333,
+      "weight": 700,
+      "line": "22.6667px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".progress-panel h3",
+      "role": "section",
+      "size": 15.8667,
+      "weight": 600,
+      "line": "21.42px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".task-row button.quiet",
+      "role": "body",
+      "size": 15.8667,
+      "weight": 400,
+      "line": "23.0067px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".agenda-day button",
+      "role": "body",
+      "size": 15.8667,
+      "weight": 400,
+      "line": "23.0067px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".progress-years button",
+      "role": "control",
+      "size": 14.7333,
+      "weight": 600,
+      "line": "20.6267px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".progress-row button",
+      "role": "body",
+      "size": 15.8667,
+      "weight": 400,
+      "line": "23.0067px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".dashboard-heading .muted",
+      "role": "support",
+      "size": 14.7333,
+      "weight": 400,
+      "line": "21.3633px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".dashboard-date",
+      "role": "meta",
+      "size": 13.6,
+      "weight": 400,
+      "line": "19.04px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".agenda-day > strong",
+      "role": "section",
+      "size": 15.8667,
+      "weight": 600,
+      "line": "21.42px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".agenda-day > small",
+      "role": "support",
+      "size": 14.7333,
+      "weight": 400,
+      "line": "21.3633px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Large",
+      "selector": ".task-row small",
+      "role": "meta",
+      "size": 13.6,
+      "weight": 400,
+      "line": "19.04px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".dashboard-heading h1",
+      "role": "page",
+      "size": 32.9333,
+      "weight": 700,
+      "line": "39.52px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".calendar-panel h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".home-section > header h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".home-section .home-section > h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".plan-panel h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".work-panel:has(.task-row) h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".progress-panel h2",
+      "role": "panel",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".card-caption",
+      "role": "card",
+      "size": 20.2667,
+      "weight": 700,
+      "line": "25.3333px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Bold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".progress-panel h3",
+      "role": "section",
+      "size": 17.7333,
+      "weight": 600,
+      "line": "23.94px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".task-row button.quiet",
+      "role": "body",
+      "size": 17.7333,
+      "weight": 400,
+      "line": "25.7133px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".agenda-day button",
+      "role": "body",
+      "size": 17.7333,
+      "weight": 400,
+      "line": "25.7133px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".progress-years button",
+      "role": "control",
+      "size": 16.4667,
+      "weight": 600,
+      "line": "23.0533px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".progress-row button",
+      "role": "body",
+      "size": 17.7333,
+      "weight": 400,
+      "line": "25.7133px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".dashboard-heading .muted",
+      "role": "support",
+      "size": 16.4667,
+      "weight": 400,
+      "line": "23.8767px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".dashboard-date",
+      "role": "meta",
+      "size": 15.2,
+      "weight": 400,
+      "line": "21.28px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".agenda-day > strong",
+      "role": "section",
+      "size": 17.7333,
+      "weight": 600,
+      "line": "23.94px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI-Semibold"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".agenda-day > small",
+      "role": "support",
+      "size": 16.4667,
+      "weight": 400,
+      "line": "23.8767px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    },
+    {
+      "view": "Home",
+      "value": "Extra large",
+      "selector": ".task-row small",
+      "role": "meta",
+      "size": 15.2,
+      "weight": 400,
+      "line": "21.28px",
+      "tracking": "normal",
+      "family": "system-ui, \"Segoe UI\", sans-serif",
+      "faces": [
+        "SegoeUI"
+      ]
+    }
+  ],
+  "edits": {
+    "before": [
+      "16px",
+      "16px"
+    ],
+    "panel": [
+      "23px",
+      "16px"
+    ],
+    "card": [
+      "16px",
+      "21px"
+    ],
+    "restored": [
+      "16px",
+      "16px"
+    ]
+  },
+  "layouts": [],
+  "details": {},
+  "wrapping": []
+}

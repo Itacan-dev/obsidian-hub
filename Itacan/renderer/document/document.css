@@ -1,42 +1,70 @@
-.document-pane { display:grid; grid-template-rows:38px minmax(0,1fr); min-height:0; min-width:0; overflow:hidden; }
-.note-name { flex:1;text-align:center;min-width:4ch;font:600 14px var(--body); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.document-tools { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding: 2px 8px; overflow-x:auto; border-bottom: 1px solid var(--line); }
+:root {
+  --reading-width: 700px;
+  --doc-base: calc(16rem / 15);
+  --doc-prose: var(--regular) var(--doc-base)/1.6 var(--prose-family);
+  --doc-source: var(--regular) var(--doc-base)/1.6 var(--mono);
+  --doc-title: var(--prose-bold) calc(var(--doc-base) * 26 / 16)/1.25 var(--prose-family);
+  --doc-h1: var(--prose-bold) calc(var(--doc-base) * 26 / 16)/1.25 var(--prose-family);
+  --doc-h2: var(--prose-bold) calc(var(--doc-base) * 22 / 16)/1.3 var(--prose-family);
+  --doc-h3: var(--semibold) calc(var(--doc-base) * 18 / 16)/1.35 var(--prose-family);
+  --doc-minor-heading: var(--semibold) var(--doc-base)/1.4 var(--prose-family);
+}
+:root[data-reading-width="Wide"] { --reading-width: 900px; }
+:root[data-reading-width="Narrow"] { --reading-width: 600px; }
+.document-pane { border-radius:13px; display:grid; grid-template-rows:minmax(38px,max-content) minmax(0,1fr); min-height:0; min-width:0; overflow:hidden; }
+.note-name { flex:1;text-align:center;min-width:4ch;font:var(--type-meta); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.document-tools { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding: 2px 8px; overflow-x:auto; border-bottom: var(--separator-width) solid var(--line); }
 .switcher, .document-tools .actions { flex:none; }
 .switcher { display: flex; gap: var(--s1); }
 .switcher .button { border-color: transparent; }
-.save-status { min-width:6.5em; text-align:right; font-size: 12px; color: var(--muted); }
+.document-tools:has(.note-name:focus-visible) { flex-wrap:wrap; }
+.note-name:focus-visible { flex-basis:100%; white-space:normal; overflow-wrap:anywhere; }
+.save-status { min-width:6.5em; text-align:right; font:var(--type-meta); color: var(--muted); }
 .prose, .source { min-height:0; min-width:0; }
 .prose { overflow:auto; scrollbar-gutter:stable; padding:var(--s6) var(--s4); }
-.prose { line-height: 1.75; overflow-wrap: anywhere; }
-.prose > * {max-width:700px;margin-inline:auto;}
+.prose { font:var(--doc-prose); overflow-wrap: anywhere; }
+.prose > * {max-width:var(--reading-width);margin-inline:auto;}
 .prose > * + * { margin-top: 1em; }
-.reading-title {font:600 26px/1.35 var(--body);}
-.prose h1 { font-size: 35px; }
-.prose h2 { font-size: 27px; }
-.prose img { display: block; max-width: 100%; max-height: 60vh; object-fit: contain; border-radius: var(--control-radius); }
-.prose a { color: var(--accent); text-underline-offset: .15em; }
+.reading-title {font:var(--doc-title);}
+.prose h1, .source .live-h1 {font:var(--doc-h1);}
+.prose h2, .source .live-h2 {font:var(--doc-h2);}
+.prose h3, .source .live-h3 {font:var(--doc-h3);}
+.prose :is(h4,h5,h6), .source :is(.live-h4,.live-h5,.live-h6) {font:var(--doc-minor-heading);}
+.prose :is(code,pre), pre.prose, .source .live-code {font-family:var(--mono);}
+.prose img { display: block; max-width: 100%; max-height: 60vh; object-fit: contain; border-radius: 7px; }
+.prose a { color: var(--accent-text); text-underline-offset: .15em; }
 .prose pre, .prose .katex-display { overflow-x: auto; }
 .prose pre, .prose blockquote { padding: var(--s3); background: var(--paper); }
 .prose table { border-collapse: collapse; }
 .prose th, .prose td { border: 1px solid var(--line); padding: var(--s2); }
 .prose eqn { display: block; }
 .source .cm-editor { height:100%; outline: none; }
-.source .cm-scroller { overflow:auto; scrollbar-gutter:stable; padding:var(--s2); font: 15px/1.65 var(--mono); }
+.source .cm-scroller { overflow:auto; scrollbar-gutter:stable; padding:var(--s2); font:var(--doc-source); }
 .document-tools .button {min-height:28px;padding:3px 8px;}
-.source .cm-content {width:100%;max-width:700px;margin-inline:auto; caret-color: var(--accent); }
+.source .cm-content {width:100%;max-width:var(--reading-width);margin-inline:auto; caret-color: var(--accent-text); }
 
 .media-tools {justify-content:flex-start;}
 .media-page-number {width:5em;}
 .media-area {min-width:0;min-height:0;overflow:auto;padding:10px;background:var(--paper);}
-.media-paper {position:relative;margin:0 auto;background:white;}
+.media-paper {position:relative;margin:0 auto;background:var(--pdf-paper);}
 .media-paper canvas {display:block;width:100%;height:100%;}
 .pdf-text-layer {position:absolute;inset:0;overflow:clip;line-height:1;letter-spacing:normal;word-spacing:normal;text-align:initial;--min-font-size:1;--text-scale-factor:calc(var(--total-scale-factor) * var(--min-font-size));}
 .pdf-text-layer :is(span,br) {position:absolute;color:transparent;white-space:pre;cursor:text;transform-origin:0 0;user-select:text;}
 .pdf-text-layer span:not(.markedContent) {font-size:calc(var(--text-scale-factor) * var(--font-height));transform:rotate(var(--rotate,0deg)) scaleX(var(--scale-x,1)) scale(calc(1 / var(--min-font-size)));}
 .pdf-text-layer .markedContent {display:contents;}
-.pdf-text-layer ::selection {background:rgb(75 125 205 / 40%);}
+.pdf-text-layer ::selection {background:var(--pdf-selection);}
 .media-image {display:block;max-width:100%;max-height:100%;margin:auto;object-fit:contain;}
 .media-image.scaled-image {max-width:none;max-height:none;}
 .live-image {max-width:100%;max-height:16rem;vertical-align:middle;}
-.live-heading {font:600 1.35em/1.4 var(--body);}
+.source.is-live .cm-scroller {font:var(--doc-prose);}
+/* CodeMirror wraps heading text in a bold syntax span. The line owns heading weight;
+   nested strong/em decorations and embedded math retain their own typography. */
+.source .live-heading > span {font-weight:inherit;}
 .source:has(.cm-content:focus-visible) .cm-scroller {box-shadow:inset 2px 0 var(--focus-ring);}
+
+.save-status[data-state=saved] { color:var(--success); }
+.save-status[data-state=warning] { color:var(--warning); }
+.save-status[data-state=error] { color:var(--error); }
+
+.source .cm-gutters { background:var(--panel); color:var(--muted); border-color:var(--line); }
+.source :is(.cm-activeLine,.cm-activeLineGutter) { background:var(--tint); }

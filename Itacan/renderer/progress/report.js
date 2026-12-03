@@ -1,5 +1,5 @@
 import {el,button} from '../ui/elements.js';
-import {field} from '../ui/forms.js';
+import { field } from '../ui/field.js';
 import {showDialog} from '../ui/dialog.js';
 import {reportPlan} from '../plan/plan.js';
 
@@ -56,7 +56,7 @@ async function chooseWorkspace(ctx) {
   function render(){
     list.replaceChildren();
     for(const type of ['Projects','Resources']){
-      list.append(el('h3','',type));
+      list.append(el('h3','type-section',type));
       for(const w of workspaces(ctx).filter(w=>w.path.startsWith(type+'/') && w.name.toLowerCase().includes(search.value.toLowerCase())))
         list.append(button(w.name,()=>{selected=w.path;body.closest('dialog').close();}));
     }
@@ -81,7 +81,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
   function add(owner,expanded=true){
     if (rows.has(owner)) {rows.get(owner).card.open=true;return;}
     const initial=reports.find(r=>r.owner===owner);
-    const card=el('details','panel report-card');card.open=expanded;
+    const card=el('details','panel content-card report-card');card.open=expanded;
     const head=el('summary'), status=el('small','muted');
     head.append(el('strong','',owner),status);
     const controls=el('div','actions rating-controls');
@@ -148,13 +148,13 @@ export async function dailyReport(ctx,day,scope=null) {
   const body=el('div','report-body');
   const {renderPreview}=await import('../document/preview.js');
   for (const r of reports) {
-    const card=el('section','panel report-card');
+    const card=el('section','panel content-card report-card');
     const reflection=el('div','report-reflection');
     if (r.summary) renderPreview(reflection,r.summary,r.owner+'/',ctx.library.session,async (...args)=>{
       if(await ctx.openNote(...args)) body.closest('dialog')?.close();
     },ctx.report);
     else reflection.textContent='No reflection';
-    card.append(el('h3','',r.owner+(r.removed?' (removed)':'')),el('strong','',r.score===null?'Unrated':r.score+'/4'),
+    card.append(el('h3','type-card',r.owner+(r.removed?' (removed)':'')),el('strong','',r.score===null?'Unrated':r.score+'/4'),
       reflection,evidence(ctx,day,r.owner,r.evidence));body.append(card);
   }
   body.append(reportPlan(ctx,day));

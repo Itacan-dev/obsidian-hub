@@ -1,0 +1,78 @@
+[
+  {
+    "scheme": "light",
+    "panel": "rgb(246, 246, 246)",
+    "grid": "rgba(0, 0, 0, 0)",
+    "activityRgb": "13, 201, 79",
+    "levels": [
+      {
+        "level": 0,
+        "fill": "rgb(255, 255, 255)",
+        "effective": "#ffffff",
+        "contrast": 1.0807118239354239
+      },
+      {
+        "level": 1,
+        "fill": "rgba(13, 201, 79, 0.1)",
+        "effective": "#def1e5",
+        "contrast": 1.0904724466031668
+      },
+      {
+        "level": 2,
+        "fill": "rgba(13, 201, 79, 0.3)",
+        "effective": "#b0e9c4",
+        "contrast": 1.2701503028222747
+      },
+      {
+        "level": 3,
+        "fill": "rgba(13, 201, 79, 0.6)",
+        "effective": "#6adb91",
+        "contrast": 1.598744808346667
+      },
+      {
+        "level": 4,
+        "fill": "rgb(13, 201, 79)",
+        "effective": "#0dc94f",
+        "contrast": 2.0487407692581163
+      }
+    ]
+  },
+  {
+    "scheme": "dark",
+    "panel": "rgb(40, 40, 40)",
+    "grid": "rgba(0, 0, 0, 0)",
+    "activityRgb": "13, 201, 79",
+    "levels": [
+      {
+        "level": 0,
+        "fill": "rgb(28, 28, 28)",
+        "effective": "#1c1c1c",
+        "contrast": 1.1559229852480375
+      },
+      {
+        "level": 1,
+        "fill": "rgba(13, 201, 79, 0.1)",
+        "effective": "#24372b",
+        "contrast": 1.162872479058051
+      },
+      {
+        "level": 2,
+        "fill": "rgba(13, 201, 79, 0.3)",
+        "effective": "#1f5833",
+        "contrast": 1.7565211453749991
+      },
+      {
+        "level": 3,
+        "fill": "rgba(13, 201, 79, 0.6)",
+        "effective": "#18893f",
+        "contrast": 3.291872759046397
+      },
+      {
+        "level": 4,
+        "fill": "rgb(13, 201, 79)",
+        "effective": "#0dc94f",
+        "contrast": 6.658807369893123
+      }
+    ]
+  }
+]

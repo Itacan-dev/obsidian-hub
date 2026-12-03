@@ -1,0 +1,437 @@
+PASS  npm run build
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+PASS  npm test
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1968.2606
+
+PASS  Production spacing review
+Baseline output directory: docs\phase-4c\implementation
+light 108 dashboard and 36 modal measurements passed
+dark 18 dashboard and 36 modal measurements passed
+
+PASS  Production typography review
+Baseline output directory: %TEMP%\itacan-phase4c-type
+
+PASS  Production appearance and persistence
+Inspected production Home and New project across 10 saved appearance combinations.
+Reopened saved appearance in a fresh Electron profile, preserved its concrete theme across OS changes, and checked all three widths in a real document.
+Legacy System resolved to Classic Dark on first open and survived reopening on a light OS with its Forest accent.
+
+PASS  Design laboratory with production reference
+Button/input radius and button/field gap: {
+  before: [ '7px', '7px', '8px', '8px' ],
+  changed: [ '19px', '19px', '13px', '13px' ],
+  restored: [ '7px', '7px', '8px', '8px' ],
+  initialDimensions: [ 116.484375, 26.1875 ],
+  measuredDimensions: [ 121.484375, 31.1875 ],
+  restoredDimensions: [ 116.484375, 26.1875 ]
+}
+Passed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts.
+Compared control paint and sizing with 10 production snapshots.
+
+PASS  Commitments desktop
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+
+PASS  Recovery desktop
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 1951, filename: 226, repeatBody: 1351, repeatFilename: 223 }
+
+PASS  Manuscript desktop
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 637 ms; input through two mounted panes 28 ms. Cross-pane undo and independent scrolling passed.
+
+FAIL  Desktop / original run
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })
+
+    at test\desktop.mjs:468:74 {
+  log: [
+    "  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+FAIL  Desktop / concurrent retry
+page.waitForFunction: Timeout 8000ms exceeded.
+    at test\desktop.mjs:358:14 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+PASS  Desktop / isolated retry
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 377,
+  openWorkspace: 61,
+  switchTab: 60,
+  openQuickAdd: 18,
+  openPlan: 59,
+  completeTask: 56,
+  restoreTwoPanes: 54,
+  openProgress: 26,
+  openStatistics: 53,
+  openDocument: 52
+}
+
+FAIL  Desktop / release run
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('menuitem', { name: 'Field desk', exact: true })
+
+    at context (test\desktop.mjs:95:19)
+    at test\desktop.mjs:199:39 {
+  log: [
+    "  - waiting for getByRole('menuitem', { name: 'Field desk', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+FAIL  Desktop / final isolated retry
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    height: 34,
+    width: 957.8125,
+    x: 25.59375,
++   y: 303
+-   y: 0
+  }
+
+    at file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/desktop.mjs:139:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { x: 25.59375, y: 303, width: 957.8125, height: 34 },
+  expected: { x: 25.59375, y: 0, width: 957.8125, height: 34 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+FAIL  Navigation / original run
+locator.waitFor: Timeout 6000ms exceeded.
+En línea: 4 Carácter: 1
++ node test/navigation-desktop.mjs *> (Join-Path $env:TEMP 'itacan-phas ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (locator.waitFor...000ms exceeded.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+lunes, 30 de noviembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+▸
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+‹
+2026
+›
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+FAIL  Navigation / retry
+locator.waitFor: Timeout 6000ms exceeded.
+En línea: 4 Carácter: 1
++ node test/navigation-desktop.mjs *> (Join-Path $env:TEMP 'itacan-phas ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (locator.waitFor...000ms exceeded.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+lunes, 30 de noviembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+▸
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+‹
+2026
+›
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+FAIL  Navigation / isolated retry
+locator.waitFor: Timeout 6000ms exceeded.
+En línea: 4 Carácter: 1
++ node test/navigation-desktop.mjs *> (Join-Path $env:TEMP 'itacan-phas ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (locator.waitFor...000ms exceeded.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+lunes, 30 de noviembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+▸
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+‹
+2026
+›
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible
+
+    at test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be 
+visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1

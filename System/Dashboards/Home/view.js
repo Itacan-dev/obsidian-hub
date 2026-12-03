@@ -211,26 +211,11 @@ function heading(
 }
 
 
-function panel(
-    parent,
-    title,
-    cls = "",
-    icon = null
-) {
-    const box = parent.createDiv({
-        cls: `home-panel ${cls}`
-    });
-
-    heading(
-        box,
-        "home-panel-title",
-        title,
-        icon
-    );
-
+function panel(parent, cls) {
+    const box = parent.createDiv({ cls: "home-panel " + cls });
+    box.createDiv({ cls: "home-panel-title" });
     return box;
 }
-
 
 async function getSectionItems(path, heading) {
     const file = app.vault.getAbstractFileByPath(path);
@@ -529,12 +514,7 @@ const grid = root.createDiv({
 
 // ---------- Today's Focus ----------
 
-const glance = panel(
-    grid,
-    "Plan",
-    "home-glance",
-    "goal"
-);
+const glance = panel(grid, "home-glance");
 
 markDashboardRow(
     glance,
@@ -548,9 +528,8 @@ const focusHeader =
     );
 
 
-const planActions = focusHeader.createDiv({ cls: "hub-plan-header-controls" });
 const plansButton =
-    planActions.createEl(
+    focusHeader.createEl(
         "button",
         {
             cls:
@@ -575,16 +554,14 @@ const focusBody =
 const plansLifecycle = { register: dispose => frame.signal.addEventListener("abort", dispose, { once: true }) };
 window.hubPlan?.mountPresentation(focusBody, plansLifecycle);
 let plans;
+const addPlanButton = window.hubCreateIconAction(focusHeader, "New Plan", "plus", () =>
+    window.hubPlan?.openPlanner({ createNew: true, returnFocus: addPlanButton }));
+addPlanButton.setAttribute("aria-haspopup", "dialog");
 plansButton.onclick = () => window.hubPlan?.openPlanner({ returnFocus: plansButton });
 
 // ---------- Tasks to Do ----------
 
-const upcoming = panel(
-    grid,
-    "Tasks",
-    "home-upcoming",
-    "list-todo"
-);
+const upcoming = panel(grid, "home-upcoming");
 
 markDashboardRow(
     upcoming,
@@ -644,7 +621,9 @@ function reconcileHomeTaskEdit(edit) {
     if (!homeTaskDisposed && root.isConnected) renderTaskContext();
 }
 upcomingBody.hubTaskUi = window.hubCreateTaskUi?.(dv.component, upcomingBody, reconcileHomeTaskEdit, homeTaskRead?.actions);
-const addTaskButton = upcomingBody.hubTaskUi?.addButton(upcomingHeader, { locationWorkspace: null });
+const addTaskButton = upcomingBody.hubTaskUi?.addButton(upcomingHeader, { locationWorkspace: null }, true);
+const taskGrouping = window.hubMountTaskGrouping(upcomingHeader, { owner: dv.container, key: "home",
+    render: renderTaskContext, signal: frame.signal });
 
 function renderTasksToDo(projectItems, resourceItems = []) {
 
@@ -660,26 +639,7 @@ function renderTasksToDo(projectItems, resourceItems = []) {
 
 
     const homeTasks = [...projectItems, ...resourceItems];
-    const { prioritized, ordinary: ordinaryTasks } = upcomingBody.hubTaskUi?.partitionPlan?.(homeTasks)
-        ?? { prioritized: [], ordinary: homeTasks };
-    const groups = upcomingBody.hubTaskUi?.groups(ordinaryTasks) ?? window.hubTaskGroups?.(ordinaryTasks);
-    const openTasks = groups?.active ?? ordinaryTasks.filter(item => !item.task.completed);
-    const futureTasks = groups?.future ?? [];
-
-
-    const completedTasks =
-        ordinaryTasks.filter(item =>
-            item.task.completed
-        );
-
-
-    
-
-
-    if (
-        openTasks.length === 0 &&
-        completedTasks.length === 0 && futureTasks.length === 0 && !prioritized.length
-    ) {
+    if (!homeTasks.length) {
         el(
             upcomingBody,
             "div",
@@ -691,7 +651,7 @@ function renderTasksToDo(projectItems, resourceItems = []) {
     }
 
 
-    function renderTask(item, completed = false, target = upcomingBody) {
+    function renderTask(target, item, inPlanSection) {
 
         const {
             task,
@@ -700,10 +660,10 @@ function renderTasksToDo(projectItems, resourceItems = []) {
 
 
         if (upcomingBody.hubTaskUi?.reuseRow(target, task)) return;
-        const { row, checkbox, textEl } = window.hubCreateTaskRow(target, task, completed, { variant: "home" });
+        const { row, checkbox, textEl } = window.hubCreateTaskRow(target, task, task.completed, { variant: "home" });
         row.homeTaskKey = JSON.stringify([task.nativeReference.authorityId, task.nativeReference.owner, task.nativeReference.taskId]);
         upcomingBody.hubTaskUi?.bind(row, textEl, task, () => "", {
-            sourceLabel: owner.name, locationWorkspace: null, inPlanSection: target !== upcomingBody
+            sourceLabel: owner.name, locationWorkspace: null, inPlanSection
         });
         row.querySelector(".home-task-location")?.setAttribute("aria-disabled", "true");
 
@@ -728,38 +688,7 @@ function renderTasksToDo(projectItems, resourceItems = []) {
     }
 
 
-    upcomingBody.hubTaskUi?.renderPlan?.(upcomingBody, prioritized, (section, item) => renderTask(item, false, section));
-
-    // Open tasks first
-
-    for (const item of openTasks) {
-        renderTask(item, false);
-    }
-
-
-    if (upcomingBody.hubTaskUi?.group) {
-        upcomingBody.hubTaskUi.group("future", futureTasks, item => renderTask(item, false));
-        upcomingBody.hubTaskUi.group("completed", completedTasks, item => renderTask(item, true));
-        return;
-    }
-
-    // Divider only when both groups exist
-
-    if (
-        openTasks.length > 0 &&
-        completedTasks.length > 0
-    ) {
-        upcomingBody.createDiv({
-            cls: "home-task-divider"
-        });
-    }
-
-
-    // Completed tasks underneath
-
-    for (const item of completedTasks) {
-        renderTask(item, true);
-    }
+    upcomingBody.hubTaskUi?.renderPanelTasks(upcomingBody, homeTasks, taskGrouping.state, renderTask);
     } finally {
         upcomingBody.scrollTop = scrollTop;
         if (focusKey && !focused.isConnected) {
@@ -774,12 +703,7 @@ function renderTasksToDo(projectItems, resourceItems = []) {
 
 // ---------- CALENDAR ----------
 
-const calendar = panel(
-    grid,
-    "Calendar",
-    "home-calendar hub-scrollbar",
-    "calendar-days"
-);
+const calendar = panel(grid, "home-calendar");
 
 // Keep the existing grid slots: Calendar | Today's Focus | Tasks to Do.
 grid.prepend(calendar);
@@ -796,471 +720,13 @@ const calendarHeader =
     );
 
 
-const calendarTodayButton =
-    calendarHeader.createEl(
-        "button",
-        {
-            cls:
-                "home-calendar-today hub-panel-action",
-
-            text:
-                "Today"
-        }
-    );
-
-
-for (const action of [calendarTodayButton, plansButton, addTaskButton]) {
-    window.hubSizeDashboardButton?.(action, "top-actions");
-}
-
-calendarTodayButton.setAttribute(
-    "aria-label",
-    "Return calendar to today"
-);
-
-
-calendarTodayButton.disabled = true;
-
-
-const gcal =
-    app.plugins.plugins[
-        "google-calendar-agenda"
-    ];
-
-
-const calendarScroll = calendar.createDiv({ cls: "home-calendar-scroll hub-scrollbar" });
-const calendarBody =
-    calendarScroll.createDiv({
-        cls:
-            "home-calendar-body"
-    });
-
-
-calendarScroll.setAttribute(
-    "aria-label",
-    "Scrollable weekly calendar"
-);
-
-
-let calendarNextWeekStart =
-    moment()
-        .startOf("isoWeek");
-
-
-let calendarLoading = false;
-let calendarCanLoadMore = true;
-let calendarHasPositionedToday = false;
-
-// One clock per rendered Home view, including Dataview replacing a frame on
-// the same component. Separate leaves retain their own Calendar and clock.
-dv.container.hubCalendarClockDispose?.();
-let calendarClock = null;
-let dashboardCalendar, panelExpansion;
-const calendarResizeObserver = new ResizeObserver(() => {
-    if (frame.current()) {
-        updateCalendarTodayButton();
-    }
+const dashboardCalendar = window.hubMountDashboardCalendar({
+    panel: calendar, header: calendarHeader, signal: frame.signal,
+    onTodayCount(count) { homeCalendarEventCount = count; updateHomeContext(); }
 });
-calendarResizeObserver.observe(calendarScroll);
-const disposeCalendarClock = () => {
-    clearInterval(calendarClock);
-    calendarResizeObserver.disconnect();
-    if (dv.container.hubCalendarClockDispose === disposeCalendarClock) {
-        delete dv.container.hubCalendarClockDispose;
-    }
-};
-dv.container.hubCalendarClockDispose = disposeCalendarClock;
-dv.component.register(disposeCalendarClock);
+let panelExpansion;
+frame.defer(dashboardCalendar.start);
 
-function updateCalendarDates() {
-    const now = moment();
-    const todayDate = now.format("YYYY-MM-DD");
-    const tomorrowDate = now.clone().add(1, "days").format("YYYY-MM-DD");
-    const scrollTop = calendarScroll.scrollTop;
-
-    for (const group of calendarBody.querySelectorAll(".home-calendar-day")) {
-        const date = group.dataset.calendarDate;
-        const day = moment(date);
-        const isToday = date === todayDate;
-        const prefix = isToday ? "Today \u00b7 " : date === tomorrowDate ? "Tomorrow \u00b7 " : "";
-        const label = prefix + formatWeekday(day, true) + " " +
-            formatDate(day, "compact", day.year() !== now.year());
-        const heading = group.querySelector(".home-calendar-day-heading");
-        group.classList.toggle("is-today", isToday);
-        if (heading.textContent !== label) heading.textContent = label;
-    }
-
-    // Relative labels can change height at midnight. Preserve the reader's position.
-    calendarScroll.scrollTop = scrollTop;
-    updateCalendarTodayButton();
-}
-
-async function refreshCalendarDates() {
-    if (!frame.current()) return;
-    updateCalendarDates();
-    // A midnight rollover or wake can put today beyond the loaded weeks.
-    while (frame.current() && gcal && !calendarLoading && calendarCanLoadMore &&
-        calendarNextWeekStart.valueOf() <= moment().valueOf() &&
-        !calendarBody.querySelector(".home-calendar-day.is-today")) {
-        await loadNextCalendarWeek();
-    }
-}
-
-function updateCalendarTodayButton() {
-    if (calendarScroll.hidden || calendar.closest(".hub-expansion-moving")) return;
-    const heading = calendarBody.querySelector(
-        ".home-calendar-day.is-today .home-calendar-day-heading"
-    );
-    if (!heading) {
-        calendarTodayButton.disabled = true;
-        return;
-    }
-
-    const scrollRect = calendarScroll.getBoundingClientRect();
-    const todayRect = heading.getBoundingClientRect();
-    calendarTodayButton.disabled =
-        todayRect.top >= scrollRect.top && todayRect.bottom <= scrollRect.bottom;
-}
-
-function scrollCalendarToToday(behavior = "auto") {
-    const heading = calendarBody.querySelector(
-        ".home-calendar-day.is-today .home-calendar-day-heading"
-    );
-    if (!heading) return;
-
-    const scrollRect = calendarScroll.getBoundingClientRect();
-    const todayRect = heading.getBoundingClientRect();
-    const scale = calendarScroll.currentCSSZoom || 1;
-    const targetTop = calendarScroll.scrollTop + (todayRect.top - scrollRect.top) / scale - 4;
-    calendarScroll.scrollTo({ top: Math.max(0, targetTop), behavior });
-    updateCalendarTodayButton();
-}
-
-calendarTodayButton.addEventListener("click", () => {
-    if (calendarScroll.hidden) { dashboardCalendar?.today(); return; }
-    updateCalendarDates();
-    scrollCalendarToToday();
-});
-
-function renderCalendarWeek(
-    weekStart,
-    events,
-    warnings = []
-) {
-    const week =
-        calendarBody.createDiv({
-            cls:
-                "home-calendar-week"
-        });
-
-    const eventsByDate =
-        new Map();
-
-
-    for (const event of events) {
-
-        const key =
-            event.start.format(
-                "YYYY-MM-DD"
-            );
-
-
-        if (!eventsByDate.has(key)) {
-            eventsByDate.set(
-                key,
-                []
-            );
-        }
-
-
-        eventsByDate.get(key)
-            .push(event);
-    }
-
-
-    for (
-        let dayOffset = 0;
-        dayOffset < 7;
-        dayOffset += 1
-    ) {
-
-        const day =
-            weekStart.clone()
-                .add(
-                    dayOffset,
-                    "days"
-                );
-
-
-        const key =
-            day.format(
-                "YYYY-MM-DD"
-            );
-
-
-        const dayGroup =
-            week.createDiv({
-                cls:
-                    "home-calendar-day"
-            });
-
-
-        dayGroup.dataset.calendarDate = key;
-
-        dayGroup.createDiv({ cls: "home-calendar-day-heading" });
-
-
-        const dayEvents =
-            eventsByDate.get(key)
-            ?? [];
-
-
-        if (dayEvents.length === 0) {
-            el(
-                dayGroup,
-                "div",
-                "home-calendar-day-empty",
-                "No events"
-            );
-        } else {
-            dayEvents
-                .sort(
-                    (a, b) =>
-                        a.start.valueOf() -
-                        b.start.valueOf()
-                )
-                .forEach(event =>
-                    window.hubRenderCalendarEvent?.(
-                        dayGroup,
-                        event
-                    )
-                );
-        }
-    }
-
-
-    for (const warning of warnings) {
-        el(
-            week,
-            "div",
-            "home-calendar-warning",
-            warning
-        );
-    }
-
-
-    updateCalendarDates();
-
-
-    if (
-        !calendarHasPositionedToday &&
-        week.querySelector(
-            ".home-calendar-day.is-today"
-        )
-    ) {
-        calendarHasPositionedToday = true;
-
-        requestAnimationFrame(
-            () => {
-                if (!frame.current()) return;
-                scrollCalendarToToday(
-                    "auto"
-                );
-                updateCalendarTodayButton();
-            }
-        );
-    }
-}
-
-
-async function loadNextCalendarWeek() {
-
-    if (!gcal) {
-
-        homeCalendarEventCount = 0;
-        updateHomeContext();
-
-
-        el(
-            calendarBody,
-            "div",
-            "home-empty",
-            "Google Calendar Agenda is not enabled."
-        );
-
-        calendarCanLoadMore = false;
-        return;
-    }
-
-
-    if (
-        calendarLoading ||
-        !calendarCanLoadMore
-    ) {
-        return;
-    }
-
-
-    calendarLoading = true;
-
-
-    const loading =
-        calendarBody.createDiv({
-            cls:
-                "home-calendar-loading",
-
-            text:
-                "Loading next week…"
-        });
-
-
-    try {
-
-        const weekStart =
-            calendarNextWeekStart.clone();
-
-
-        const weekEnd =
-            weekStart.clone()
-                .add(6, "days");
-
-        const result = await window.hubQueryCalendarEvents?.(gcal, weekStart, weekEnd);
-        if (!result) return;
-        if (!frame.current()) return;
-
-
-        const events =
-            result.events ?? [];
-
-
-        /*
-        * The first loaded week contains today.
-        * Use it to update the Home summary.
-        */
-        const calendarTodayISO = moment().format("YYYY-MM-DD");
-        if (
-            calendarTodayISO >=
-                weekStart.format("YYYY-MM-DD") &&
-            calendarTodayISO <=
-                weekEnd.format("YYYY-MM-DD")
-        ) {
-
-            const now =
-                moment();
-
-
-            homeCalendarEventCount =
-                events.filter(event => {
-
-                    if (
-                        event.start.format(
-                            "YYYY-MM-DD"
-                        ) !== calendarTodayISO
-                    ) {
-                        return false;
-                    }
-
-
-                    /*
-                    * All-day events count throughout
-                    * the day.
-                    */
-                    if (event.allDay) {
-                        return true;
-                    }
-
-
-                    /*
-                    * Count an event until it ends.
-                    * Fall back to its start time if
-                    * no end time is available.
-                    */
-                    const end =
-                        event.end ??
-                        event.start;
-
-
-                    return (
-                        end.valueOf() >=
-                        now.valueOf()
-                    );
-                }).length;
-
-
-            updateHomeContext();
-        }
-
-
-        renderCalendarWeek(
-            weekStart,
-            events,
-            result.warnings ?? []
-        );
-
-
-        calendarNextWeekStart =
-            weekStart.clone()
-                .add(7, "days");
-
-    } catch (error) {
-
-        console.error(
-            "Home calendar error:",
-            error
-        );
-
-
-        const message =
-            error instanceof Error
-                ? error.message
-                : String(error);
-
-
-        el(
-            calendarBody,
-            "div",
-            "home-empty",
-            `Could not load calendar: ${message}`
-        );
-
-
-        calendarCanLoadMore = false;
-
-    } finally {
-
-        loading.remove();
-        calendarLoading = false;
-    }
-}
-
-
-calendarScroll.addEventListener(
-    "scroll",
-    () => {
-
-        updateCalendarTodayButton();
-
-        const distanceFromBottom =
-            calendarScroll.scrollHeight -
-            calendarScroll.scrollTop -
-            calendarScroll.clientHeight;
-
-
-        if (distanceFromBottom <= 72) {
-            loadNextCalendarWeek();
-        }
-    },
-    {
-        passive:
-            true
-    }
-);
-
-
-frame.defer(() => {
-    void loadNextCalendarWeek().then(refreshCalendarDates);
-    calendarClock = setInterval(() => { void refreshCalendarDates(); }, 60000);
-});
 // ---------- PROJECTS ----------
 
 const projectPanel = grid.createDiv({
@@ -1295,19 +761,6 @@ const projectTabs = projectPanel.createDiv({
     cls: "home-project-tabs"
 });
 
-heading(
-    projectTabs,
-    "home-project-heading",
-    "Projects",
-    "folder-kanban"
-);
-
-const projectTabButtons = projectTabs.createDiv({
-    cls: "home-project-tab-buttons"
-});
-const projectStatusSelectors = projectTabButtons.createDiv({ cls: 'hub-panel-selectors' });
-projectStatusSelectors.setAttribute('role', 'group');
-projectStatusSelectors.setAttribute('aria-label', 'Project status');
 const projectSorts = [
     ["custom", "Custom"],
     ["recent", "Recently accessed"],
@@ -1316,7 +769,7 @@ const projectSorts = [
 ];
 const savedSort = sessionStorage.getItem("obsidian-hub::home-project-sort");
 let projectSort = projectSorts.some(([value]) => value === savedSort) ? savedSort : "custom";
-const sortButton = window.hubCreateIconAction(projectTabButtons, "Sort projects", "arrow-up-down");
+const sortButton = window.hubCreateIconAction(projectTabs, "Sort projects", "arrow-up-down");
 const sortMenu = window.hubBindChoiceMenu(sortButton, {
     options: projectSorts, selected: () => projectSort,
     choose: value => {
@@ -1387,9 +840,12 @@ const resourceGrid = resourceSection.createDiv({
     cls: "home-resource-grid", attr: { id: "hub-home-resources-" + (dv.container.id || crypto.randomUUID()) }
 });
 
-const resourceToggle = resourceHeading.createEl("button", { cls: "home-resource-toggle hub-panel-action", attr: {
-    type: "button", "aria-controls": resourceGrid.id
-} });
+const resourceToggle = window.hubCreateIconAction(resourceHeading, "Show Resources", "chevron-right");
+resourceToggle.classList.add("home-resource-toggle");
+resourceToggle.setAttribute("aria-controls", resourceGrid.id);
+resourceHeading.classList.add("hub-header-subsection");
+window.hubMountHeaderLayout(resourceHeading, { left: [...resourceHeading.children].filter(child => child !== resourceToggle),
+    right: [resourceToggle] }, frame.signal);
 function setResourcesCollapsed(collapsed) {
     cancelProjectCardDrag?.();
     stopProjectEdgeScroll();
@@ -1397,8 +853,9 @@ function setResourcesCollapsed(collapsed) {
     projectPanel.classList.toggle("is-resources-collapsed", collapsed);
     resourceToggle.setAttribute("aria-expanded", String(!collapsed));
     resourceToggle.setAttribute("aria-label", collapsed ? "Show Resources" : "Hide Resources");
-    resourceToggle.empty();
-    window.hubSetIcon?.(resourceToggle, collapsed ? "chevron-right" : "chevron-down");
+    const label = resourceToggle.getAttribute("aria-label");
+    window.hubSetTooltip?.(resourceToggle, label);
+    window.hubSetIcon?.(resourceToggle.firstElementChild, collapsed ? "chevron-right" : "chevron-down");
 }
 resourceToggle.addEventListener("click", () => {
     const collapsed = !resourceGrid.hidden;
@@ -1429,21 +886,14 @@ const projectViews = [
     }
 ];
 
-const projectViewButtons = new Map();
-const projectCountPeers = [];
-
+const projectStatuses = window.hubCreateDashboardSegments(projectTabs, {
+    label: "Project status", options: projectViews.map(({status, label}) => [status, label]),
+    selected: "active", choose: renderProjects
+});
 
 function renderProjectTabCounts() {
-    const labels = window.hubProjectStatusLabels?.(projects);
-    projectViews.forEach((view, index) => {
-        const button = projectViewButtons.get(view.status);
-        if (!button) return;
-        const count = projects.filter(project => !project.deleted && project.status === view.status).length;
-        const label = button.querySelector(".hub-button-width-label") ?? button;
-        label.textContent = labels?.[index] ?? `${view.label} (${count})`;
-        window.hubSizeDashboardButton?.(button, "project-progress", projects);
-    });
-    for (const action of projectCountPeers) window.hubSizeDashboardButton?.(action, "project-progress", projects);
+    const labels = window.hubProjectStatusLabels(projects);
+    projectViews.forEach(({ status }, index) => projectStatuses.setLabel(status, labels[index]));
 }
 
 // ---------- RENDER PROJECTS ----------
@@ -1572,7 +1022,7 @@ function renderProjects(status) {
     const focusedProject = projectGrid.contains(projectGrid.ownerDocument.activeElement)
         ? projectGrid.ownerDocument.activeElement.closest(".home-project-card")?.dataset.projectId : null;
     currentProjectStatus = status;
-    for (const [key, button] of projectViewButtons) button.setAttribute("aria-pressed", String(key === status));
+    projectStatuses.select(status);
     const mode = projectSort;
     visiblePlanTiers = projectPlanTiers(status);
     projectGrid.classList.toggle("is-custom-sort", mode === "custom");
@@ -2502,42 +1952,11 @@ root.addEventListener(
 
 // ---------- TAB BUTTONS ----------
 
-for (const view of projectViews) {
-
-    const button = projectStatusSelectors.createEl("button", {
-        cls: "home-project-tab home-project-status-tab",
-        text: view.label
-    });
-
-    projectViewButtons.set(
-        view.status,
-        button
-    );
-
-    button.addEventListener("click", () => {
-
-        projectTabButtons
-            .querySelectorAll("button.home-project-status-tab")
-            .forEach(tab =>
-                tab.classList.remove("is-active")
-            );
-
-        button.classList.add("is-active");
-
-        renderProjects(view.status);
-    });
-
-    button.setAttribute("aria-pressed", String(view.status === "active"));
-    if (view.status === "active") {
-        button.classList.add("is-active");
-    }
-}
-
 renderProjectTabCounts();
-
-projectCountPeers.push(window.hubCreatePanelAction(projectTabButtons, "Project", () => {
+const addProject = window.hubCreateIconAction(projectTabs, "New project", "plus", () => {
     window.hubOpenProjectWizard?.(root, currentProjectStatus);
-}));
+});
+addProject.setAttribute("aria-haspopup", "dialog");
 
 dv.component.registerEvent(app.workspace.on("hub:workspace-history", () => {
     if (frame.current() && projectSort === "recent") renderProjects(currentProjectStatus);
@@ -2552,12 +1971,7 @@ renderProjects("active");
 
 // RECENT ACTIVITY
 
-const recent = panel(
-    grid,
-    "Progress",
-    "home-recent",
-    "rocket"
-);
+const recent = panel(grid, "home-recent");
 
 markDashboardRow(
     recent,
@@ -2670,11 +2084,8 @@ const progressHeader =
     );
 
 
-const progressHeaderControls = progressHeader.createDiv({ cls: 'home-progress-header-controls hub-progress-header-actions' });
-
-projectCountPeers.push(window.hubCreatePanelAction(progressHeaderControls, "Report", () => window.hubLogProgress?.()));
-renderProjectTabCounts();
-
+const reportAction = window.hubCreateIconAction(progressHeader, "Add report", "plus", () => window.hubLogProgress?.());
+reportAction.setAttribute("aria-haspopup", "dialog");
 
 const progressToolbar = root.ownerDocument.createElement("div");
 
@@ -4277,7 +3688,6 @@ function renderTaskContext(refreshExpanded = true) {
 
     renderTasksToDo(homeTasks);
     if (refreshExpanded) expandedTasks?.render();
-    dashboardCalendar?.render();
 }
 
 function renderActiveContext() {
@@ -4314,37 +3724,27 @@ renderTaskContext();
 frame.beforePaint(() => {
     if (!homeTaskRead) return;
     expandedTasks = window.hubMountExpandedTasks?.({
-        panel: upcoming, compactBody: upcomingBody, signal: frame.signal, stateOwner: dv.container, stateKey: "home",
+        panel: upcoming, compactBody: upcomingBody, signal: frame.signal, grouping: taskGrouping.state, groupButton: taskGrouping.button,
         readItems: homeTaskItems,
         availability: () => homeTaskCountComplete ? "current" : homeTaskLoading ? "loading" : "unavailable",
-        reader: homeTaskRead, onEdit: reconcileHomeTaskEdit
+        reader: homeTaskRead, onEdit: reconcileHomeTaskEdit, onDisclosure: () => renderTaskContext(false)
     });
 });
 frame.beforePaint(() => {
     let plansRoot;
     if (window.hubPlan?.mountPlans) {
         plansRoot = glance.createDiv({ attr: { hidden: "" } });
-        plans = window.hubPlan.mountPlans(plansRoot, focusHeader, plansLifecycle, plansButton);
+        plans = window.hubPlan.mountPlans(plansRoot, plansLifecycle, plansButton);
     }
-    if (homeTaskRead) dashboardCalendar = window.hubMountDashboardCalendar?.({
-        panel: calendar, compact: calendarScroll, signal: frame.signal, readItems: homeTaskItems,
-        availability: () => homeTaskCountComplete ? "current" : homeTaskLoading ? "loading" : "unavailable",
-        reader: homeTaskRead, onEdit: reconcileHomeTaskEdit, openTasks: () => panelExpansion?.open("Tasks")
-    });
     panelExpansion = window.hubMountExpansionHost?.({
     host: grid,
     signal: frame.signal,
     stateOwner: dv.container,
     panels: [
         { element: calendar, header: calendarHeader, title: "Calendar", icon: "calendar-days",
-            actions: [calendarTodayButton], scrollOwners: [calendarScroll],
-            onLayout: expanded => {
-                dashboardCalendar?.setExpanded(expanded);
-                if (expanded && dashboardCalendar) calendarTodayButton.disabled = false;
-                else updateCalendarTodayButton();
-            } },
-        { element: glance, header: focusHeader, title: "Plan", icon: "goal", actions: [planActions],
-            center: focusHeader.querySelector(".hub-plan-browser-modes"),
+            center: dashboardCalendar.center, scrollOwners: [dashboardCalendar.scroll] },
+        { element: glance, header: focusHeader, title: "Plan", icon: "goal", actions: [addPlanButton],
+            center: plansButton,
             transitionBodies: plansRoot && { compact: focusBody, expanded: plansRoot },
             onExpandedChange: active => {
                 if (!plans) return;
@@ -4352,20 +3752,16 @@ frame.beforePaint(() => {
                 plans.setVisible(active);
             } },
         { element: upcoming, header: upcomingHeader, title: "Tasks", icon: "list-todo",
-            actions: [addTaskButton], scrollOwners: [upcomingBody],
+            actions: [taskGrouping.button, addTaskButton], scrollOwners: [upcomingBody],
             transitionBodies: expandedTasks && { compact: upcomingBody, expanded: expandedTasks.host },
             onExpandedChange: active => expandedTasks?.setExpanded(active) },
         { element: projectPanel, header: projectTabs, title: "Workspaces", icon: "folder-kanban",
             navigationLabel: "Projects",
-            actions: [projectTabButtons], scrollOwners: [workspacesBody, projectGrid],
+            center: projectStatuses.group, actions: [sortButton, addProject], scrollOwners: [workspacesBody, projectGrid],
             onLayout: () => { cancelProjectCardDrag?.(); stopProjectEdgeScroll(); updateProjectOverflowIndicators(); } },
-        { element: recent, header: progressHeader, title: "Progress", icon: "rocket", actions: [progressHeaderControls],
+        { element: recent, header: progressHeader, title: "Progress", icon: "rocket", actions: [reportAction],
             onExpandedChange: active => progressHistory.setExpanded(active), onLayout: scheduleRecentActivityHeight }
-    ].map(panel => ({
-        ...panel,
-        compactHeading: [...panel.header.children].filter(child =>
-            child.matches(".home-heading-icon, .hub-panel-heading-label, .home-project-heading"))
-    }))
+    ]
     });
     syncRecentActivityHeight();
 });

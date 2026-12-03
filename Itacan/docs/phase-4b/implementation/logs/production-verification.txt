@@ -1,0 +1,26 @@
+Baseline output directory: C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4b\implementation\production
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    size: '18px',
++   weight: '700'
+-   weight: '600'
+  }
+
+    at reviewTypography (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/typography-review.mjs:129:16)
+    at async run (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:103:7)
+    at async file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:175:39 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { weight: '700', size: '18px' },
+  expected: { weight: '600', size: '18px' },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

@@ -1,0 +1,54 @@
+@import '@fontsource/instrument-sans/latin-400.css';
+@import '@fontsource/instrument-sans/latin-600.css';
+@import '@fontsource/baskervville/latin-400.css';
+
+:root {
+  --platform-sans: system-ui, "Segoe UI", sans-serif;
+  --instrument: 'Instrument Sans', system-ui, sans-serif;
+  --baskervville: 'Baskervville', Georgia, serif;
+  --mono: ui-monospace, Consolas, monospace;
+  --icon-command-size: 16px;
+  --icon-compact-command-size: 14px;
+  --icon-object-size: 17px;
+  --icon-disclosure-size: 14px;
+  --icon-stroke-width: 2;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --control-radius: 6px;
+  --panel-radius: 8px;
+  --card-radius: 8px;
+  --menu-radius: 8px;
+  --border-width: 1px;
+  --surface-frame-width: var(--border-width);
+  --control-frame-width: var(--border-width);
+  --separator-width: var(--border-width);
+  --floating-frame-width: var(--border-width);
+  --divider-stroke-width: var(--border-width);
+  /* One rem tracks the saved 15 / 17 / 19 px text preference. */
+  font-size: 15px;
+  --regular: 400;
+  --semibold: 600;
+  --bold: 700;
+  --size-12: calc(12rem / 15);
+  --size-13: calc(13rem / 15);
+  --size-14: calc(14rem / 15);
+  --size-16: calc(16rem / 15);
+  --size-22: calc(22rem / 15);
+  --size-26: calc(26rem / 15);
+}
+
+:root[data-text-size="Large"] { font-size: 17px; }
+:root[data-text-size="Extra large"] { font-size: 19px; }
+
+:root[data-motion="Reduced"] *,
+:root[data-motion="Reduced"] *::before,
+:root[data-motion="Reduced"] *::after {
+  animation-duration: .01ms !important;
+  transition-duration: .01ms !important;
+  scroll-behavior: auto !important;
+}

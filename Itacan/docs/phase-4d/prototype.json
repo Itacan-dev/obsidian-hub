@@ -1,0 +1,6602 @@
+{
+  "archive": "obsidian-1.15.1.asar",
+  "samples": [
+    {
+      "view": "Home",
+      "dialogs": [],
+      "vars": {
+        "radius-s": "4px",
+        "radius-m": "8px",
+        "radius-l": "12px",
+        "radius-xl": "24px",
+        "button-radius": "5px",
+        "input-radius": "5px",
+        "checkbox-radius": "4px",
+        "modal-radius": "12px",
+        "input-border-width": "1px",
+        "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+        "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "scheme": "dark",
+      "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+      "rootFont": "16px",
+      "dataset": {},
+      "rows": {
+        ".home-cover img": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 78.28,
+            "width": 1364,
+            "height": 275
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "clip",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-cover hub-header-image",
+              "hidden",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 275
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-search": {
+          "pseudo": {},
+          "box": {
+            "x": 41,
+            "y": 494.69,
+            "width": 1346,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px 6px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-project-content": {
+          "pseudo": {},
+          "box": {
+            "x": 51,
+            "y": 927.69,
+            "width": 167.86,
+            "height": 42.8
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "11px 24px 11px 16px",
+          "clip": [
+            [
+              "home-project-surface",
+              "hidden",
+              {
+                "x": 50,
+                "y": 926.69,
+                "width": 281.77,
+                "height": 138
+              }
+            ],
+            [
+              "home-project-grid is-custom-sort",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 923.69,
+                "width": 875.33,
+                "height": 144
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-project-tabs button:first-child": {
+          "pseudo": {},
+          "box": {
+            "x": 376.5,
+            "y": 887.19,
+            "width": 72.11,
+            "height": 23
+          },
+          "border": [
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(138, 92, 245)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "1px 8px",
+          "clip": [
+            [
+              "hub-header-region hub-header-center",
+              "auto hidden",
+              {
+                "x": 374.5,
+                "y": 883.69,
+                "width": 220.33,
+                "height": 30
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": "true",
+          "disabled": false
+        },
+        ".home-project-tabs button:last-child": {
+          "pseudo": {},
+          "box": {
+            "x": 520.72,
+            "y": 887.19,
+            "width": 72.11,
+            "height": 23
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "1px 8px",
+          "clip": [
+            [
+              "hub-header-region hub-header-center",
+              "auto hidden",
+              {
+                "x": 374.5,
+                "y": 883.69,
+                "width": 220.33,
+                "height": 30
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": "false",
+          "disabled": false
+        },
+        ".home-progress-tabs button:last-child": {
+          "pseudo": {},
+          "box": {
+            "x": 1255.02,
+            "y": 988.91,
+            "width": 54.91,
+            "height": 23
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "1px 8px",
+          "clip": [
+            [
+              "hub-header-region hub-header-center",
+              "auto hidden",
+              {
+                "x": 964.33,
+                "y": 985.41,
+                "width": 416.66,
+                "height": 30
+              }
+            ],
+            [
+              "home-panel home-recent hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 949.33,
+                "y": 875.69,
+                "width": 446.66,
+                "height": 404
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": "false",
+          "disabled": false
+        },
+        ".workspace-leaf.mod-active": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 40,
+            "width": 1440,
+            "height": 825
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "workspace-tab-container",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ],
+            [
+              "workspace-tabs mod-active mod-top mod-top-left-space mod-top-right-space",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".markdown-preview-view": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 78.19,
+            "width": 1440,
+            "height": 786.81
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "auto",
+          "boxSizing": "border-box",
+          "padding": "0px 32px 32px",
+          "clip": [
+            [
+              "view-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ],
+            [
+              "workspace-leaf-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-dashboard": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 78.28,
+            "width": 1364,
+            "height": 1201.41
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-cover": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 78.28,
+            "width": 1364,
+            "height": 275
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "10px",
+            "10px",
+            "10px",
+            "10px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-header": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 415.28,
+            "width": 1364,
+            "height": 54.41
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-greeting": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 415.28,
+            "width": 313.42,
+            "height": 31.69
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-context": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 450.97,
+            "width": 313.42,
+            "height": 18.72
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-nav": {
+          "pseudo": {},
+          "box": {
+            "x": 1041.44,
+            "y": 367.28,
+            "width": 354.56,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-nav-button": {
+          "pseudo": {},
+          "box": {
+            "x": 1041.44,
+            "y": 367.28,
+            "width": 84.14,
+            "height": 30
+          },
+          "border": [
+            "1px solid rgb(138, 92, 245)",
+            "1px solid rgb(138, 92, 245)",
+            "1px solid rgb(138, 92, 245)",
+            "1px solid rgb(138, 92, 245)"
+          ],
+          "radius": [
+            "6px",
+            "6px",
+            "6px",
+            "6px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(138, 92, 245)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 10px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-main-grid": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 543.69,
+            "width": 1364,
+            "height": 736
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-calendar": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 543.69,
+            "width": 446.66,
+            "height": 320
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-glance": {
+          "pseudo": {},
+          "box": {
+            "x": 490.66,
+            "y": 543.69,
+            "width": 446.67,
+            "height": 320
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-upcoming": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 543.69,
+            "width": 446.66,
+            "height": 320
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-projects": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 875.69,
+            "width": 905.33,
+            "height": 404
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-recent": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 875.69,
+            "width": 446.66,
+            "height": 404
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-header-band": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 544.69,
+            "width": 416.66,
+            "height": 47
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "7px 0px 10px",
+          "clip": [
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-panel-identity": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 556.69,
+            "width": 93.36,
+            "height": 20
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-header-region hub-header-left",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 551.69,
+                "width": 116.22,
+                "height": 30
+              }
+            ],
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 434.66,
+            "y": 553.69,
+            "width": 38,
+            "height": 26
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger svg": {
+          "pseudo": {},
+          "box": {
+            "x": 445.66,
+            "y": 558.69,
+            "width": 16,
+            "height": 16
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-calendar-row": {
+          "pseudo": {},
+          "box": {
+            "x": 51,
+            "y": 270.03,
+            "width": 398.66,
+            "height": 30.14
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 0px",
+          "clip": [
+            [
+              "home-calendar-scroll hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 47,
+                "y": 619.69,
+                "width": 416.66,
+                "height": 199
+              }
+            ],
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-calendar-day-heading": {
+          "pseudo": {},
+          "box": {
+            "x": 51,
+            "y": 237.69,
+            "width": 398.66,
+            "height": 32.34
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 0px 4px",
+          "clip": [
+            [
+              "home-calendar-scroll hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 47,
+                "y": 619.69,
+                "width": 416.66,
+                "height": 199
+              }
+            ],
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-tasks-body": {
+          "pseudo": {},
+          "box": {
+            "x": 964.33,
+            "y": 591.69,
+            "width": 416.66,
+            "height": 257
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden auto",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-panel home-upcoming hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 949.33,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-task-row": {
+          "pseudo": {},
+          "box": {
+            "x": 522.66,
+            "y": 665.69,
+            "width": 385.67,
+            "height": 34.92
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "5px",
+            "5px",
+            "5px",
+            "5px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-plan-collection hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 505.66,
+                "y": 657.69,
+                "width": 416.67,
+                "height": 154
+              }
+            ],
+            [
+              "hub-plan-home-content hub-plan-presentation",
+              "hidden",
+              {
+                "x": 505.66,
+                "y": 591.69,
+                "width": 416.67,
+                "height": 220
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-task-checkbox": {
+          "pseudo": {},
+          "box": {
+            "x": 522.66,
+            "y": 673.69,
+            "width": 16,
+            "height": 16
+          },
+          "border": [
+            "1px solid rgb(102, 102, 102)",
+            "1px solid rgb(102, 102, 102)",
+            "1px solid rgb(102, 102, 102)",
+            "1px solid rgb(102, 102, 102)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-plan-collection hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 505.66,
+                "y": 657.69,
+                "width": 416.67,
+                "height": 154
+              }
+            ],
+            [
+              "hub-plan-home-content hub-plan-presentation",
+              "hidden",
+              {
+                "x": 505.66,
+                "y": 591.69,
+                "width": 416.67,
+                "height": 220
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-plan-home": {
+          "pseudo": {},
+          "box": {
+            "x": 505.66,
+            "y": 591.69,
+            "width": 416.67,
+            "height": 257
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-panel home-glance hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 490.66,
+                "y": 543.69,
+                "width": 446.67,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-plan-title": {
+          "pseudo": {},
+          "box": {
+            "x": 550.66,
+            "y": 665.69,
+            "width": 357.67,
+            "height": 18.14
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-plan-collection hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 505.66,
+                "y": 657.69,
+                "width": 416.67,
+                "height": 154
+              }
+            ],
+            [
+              "hub-plan-home-content hub-plan-presentation",
+              "hidden",
+              {
+                "x": 505.66,
+                "y": 591.69,
+                "width": 416.67,
+                "height": 220
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-progress-tabs button": {
+          "pseudo": {},
+          "box": {
+            "x": 1035.39,
+            "y": 988.91,
+            "width": 54.91,
+            "height": 23
+          },
+          "border": [
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(138, 92, 245)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "1px 8px",
+          "clip": [
+            [
+              "hub-header-region hub-header-center",
+              "auto hidden",
+              {
+                "x": 964.33,
+                "y": 985.41,
+                "width": 416.66,
+                "height": 30
+              }
+            ],
+            [
+              "home-panel home-recent hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 949.33,
+                "y": 875.69,
+                "width": 446.66,
+                "height": 404
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": "true",
+          "disabled": false
+        },
+        ".home-project-tabs button": {
+          "pseudo": {},
+          "box": {
+            "x": 376.5,
+            "y": 887.19,
+            "width": 72.11,
+            "height": 23
+          },
+          "border": [
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)",
+            "0px none rgb(255, 255, 255)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(138, 92, 245)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "1px 8px",
+          "clip": [
+            [
+              "hub-header-region hub-header-center",
+              "auto hidden",
+              {
+                "x": 374.5,
+                "y": 883.69,
+                "width": 220.33,
+                "height": 30
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": "true",
+          "disabled": false
+        },
+        ".home-workspaces-body": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 923.69,
+            "width": 875.33,
+            "height": 341
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-project-card": {
+          "pseudo": {},
+          "box": {
+            "x": 50,
+            "y": 926.69,
+            "width": 281.77,
+            "height": 138
+          },
+          "border": [
+            "1px solid rgba(0, 0, 0, 0)",
+            "1px solid rgba(0, 0, 0, 0)",
+            "1px solid rgba(0, 0, 0, 0)",
+            "1px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-project-grid is-custom-sort",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 923.69,
+                "width": 875.33,
+                "height": 144
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-resource-grid": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 1140.69,
+            "width": 875.33,
+            "height": 124
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "auto hidden",
+          "boxSizing": "border-box",
+          "padding": "3px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-resource-card": {
+          "pseudo": {},
+          "box": {
+            "x": 50,
+            "y": 1143.69,
+            "width": 205.33,
+            "height": 118
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-resource-grid",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 1140.69,
+                "width": 875.33,
+                "height": 124
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-search input": {
+          "pseudo": {},
+          "box": {
+            "x": 75,
+            "y": 494.69,
+            "width": 1306,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "clip",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".status-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 865,
+            "width": 1440,
+            "height": 35
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 8px 3px 10px",
+          "clip": [
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 487.69,
+            "width": 1364,
+            "height": 44
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 8px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-plan-home-footer": {
+          "pseudo": {},
+          "box": {
+            "x": 505.66,
+            "y": 811.69,
+            "width": 416.67,
+            "height": 37
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "4px 0px 0px",
+          "clip": [
+            [
+              "home-focus-body hub-plan-home",
+              "hidden",
+              {
+                "x": 505.66,
+                "y": 591.69,
+                "width": 416.67,
+                "height": 257
+              }
+            ],
+            [
+              "home-panel home-glance hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 490.66,
+                "y": 543.69,
+                "width": 446.67,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-plan-home-footer button": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 667.03,
+            "y": 816.69,
+            "width": 93.92,
+            "height": 32
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 8px",
+          "clip": [
+            [
+              "home-focus-body hub-plan-home",
+              "hidden",
+              {
+                "x": 505.66,
+                "y": 591.69,
+                "width": 416.67,
+                "height": 257
+              }
+            ],
+            [
+              "home-panel home-glance hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 490.66,
+                "y": 543.69,
+                "width": 446.67,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-calendar-footer": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 818.69,
+            "width": 416.66,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 0px 0px",
+          "clip": [
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-calendar-event": {
+          "pseudo": {},
+          "box": {
+            "x": 51,
+            "y": 270.03,
+            "width": 398.66,
+            "height": 30.14
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 0px",
+          "clip": [
+            [
+              "home-calendar-scroll hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 47,
+                "y": 619.69,
+                "width": 416.66,
+                "height": 199
+              }
+            ],
+            [
+              "home-panel home-calendar hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-upcoming .home-task-row": {
+          "pseudo": {},
+          "box": {
+            "x": 973.33,
+            "y": 610.41,
+            "width": 407.66,
+            "height": 51.98
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "5px",
+            "5px",
+            "5px",
+            "5px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "8px 5px 8px 12px",
+          "clip": [
+            [
+              "home-tasks-body hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 964.33,
+                "y": 591.69,
+                "width": 416.66,
+                "height": 257
+              }
+            ],
+            [
+              "home-panel home-upcoming hub-dashboard-enter-row hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 949.33,
+                "y": 543.69,
+                "width": 446.66,
+                "height": 320
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-resource-heading": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 1098.69,
+            "width": 875.33,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-project-surface": {
+          "pseudo": {},
+          "box": {
+            "x": 50,
+            "y": 926.69,
+            "width": 281.77,
+            "height": 138
+          },
+          "border": [
+            "1px solid color(srgb 0.431418 0.309344 0.716256)",
+            "1px solid color(srgb 0.431418 0.309344 0.716256)",
+            "1px solid color(srgb 0.431418 0.309344 0.716256)",
+            "1px solid color(srgb 0.431418 0.309344 0.716256)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "rgba(0, 0, 0, 0.15) 0px 3px 9px 0px",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-project-grid is-custom-sort",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 923.69,
+                "width": 875.33,
+                "height": 144
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-resource-thumbnail": {
+          "pseudo": {},
+          "box": {
+            "x": 64.03,
+            "y": 1157.69,
+            "width": 90,
+            "height": 90
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "6px",
+            "6px",
+            "6px",
+            "6px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "home-resource-face",
+              "hidden",
+              {
+                "x": 50,
+                "y": 1143.69,
+                "width": 205.33,
+                "height": 118
+              }
+            ],
+            [
+              "home-resource-grid",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 1140.69,
+                "width": 875.33,
+                "height": 124
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".home-resource-face": {
+          "pseudo": {},
+          "box": {
+            "x": 50,
+            "y": 1143.69,
+            "width": 205.33,
+            "height": 118
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "rgba(0, 0, 0, 0.15) 0px 3px 9px 0px",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "10px",
+          "clip": [
+            [
+              "home-resource-grid",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 1140.69,
+                "width": 875.33,
+                "height": 124
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 1201.41
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        }
+      },
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Project",
+      "dialogs": [],
+      "vars": {
+        "radius-s": "4px",
+        "radius-m": "8px",
+        "radius-l": "12px",
+        "radius-xl": "24px",
+        "button-radius": "5px",
+        "input-radius": "5px",
+        "checkbox-radius": "4px",
+        "modal-radius": "12px",
+        "input-border-width": "1px",
+        "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+        "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "scheme": "dark",
+      "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+      "rootFont": "16px",
+      "dataset": {},
+      "rows": {
+        ".hub-context-search": {
+          "pseudo": {},
+          "box": {
+            "x": 273.64,
+            "y": 234.88,
+            "width": 1113.36,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px 6px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-tree": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 378.88,
+            "width": 301,
+            "height": 467
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden auto",
+          "boxSizing": "border-box",
+          "padding": "4px 0px 10px",
+          "clip": [
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 338.88,
+                "width": 875.33,
+                "height": 507
+              }
+            ],
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".notice": {
+          "pseudo": {},
+          "box": {
+            "x": 1480,
+            "y": 32,
+            "width": 300,
+            "height": 49.78
+          },
+          "border": [
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(250, 250, 250) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "oklch(0 0 none / 0.9)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "8px 12px",
+          "clip": [
+            [
+              "notice-container",
+              "hidden",
+              {
+                "x": 1120,
+                "y": 22,
+                "width": 320,
+                "height": 83.78
+              }
+            ],
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".workspace-leaf.mod-active": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 40,
+            "width": 1440,
+            "height": 825
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "workspace-tab-container",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ],
+            [
+              "workspace-tabs mod-active mod-top mod-top-left-space mod-top-right-space",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".markdown-preview-view": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 78.19,
+            "width": 1440,
+            "height": 786.81
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "auto",
+          "boxSizing": "border-box",
+          "padding": "0px 32px 32px",
+          "clip": [
+            [
+              "view-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ],
+            [
+              "workspace-leaf-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ]
+          ],
+          "focused": true,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-header-band": {
+          "pseudo": {
+            "::after": {
+              "content": "\"\"",
+              "radius": "0px",
+              "border": "",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 47,
+            "y": 284.88,
+            "width": 875.33,
+            "height": 54
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "7px 0px 10px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-panel-identity": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 296.88,
+            "width": 60.11,
+            "height": 20
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-header-region hub-header-left",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 291.88,
+                "width": 727.33,
+                "height": 30
+              }
+            ],
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 893.33,
+            "y": 293.88,
+            "width": 38,
+            "height": 26
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger svg": {
+          "pseudo": {},
+          "box": {
+            "x": 904.33,
+            "y": 298.88,
+            "width": 16,
+            "height": 16
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-search input": {
+          "pseudo": {},
+          "box": {
+            "x": 307.64,
+            "y": 234.88,
+            "width": 1073.36,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "clip",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-main-grid": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 283.88,
+            "width": 1364,
+            "height": 577
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-folder-stack": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 283.88,
+            "width": 905.33,
+            "height": 577
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 283.88,
+            "width": 905.33,
+            "height": 577
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-heading": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 291.88,
+            "width": 875.33,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-body": {
+          "pseudo": {
+            "::after": {
+              "content": "\"\"",
+              "radius": "0px",
+              "border": "",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 47,
+            "y": 338.88,
+            "width": 875.33,
+            "height": 507
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-detail-row": {
+          "pseudo": {},
+          "box": {
+            "x": 353,
+            "y": 412.88,
+            "width": 569.33,
+            "height": 36
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "1px solid color(srgb 0.2 0.2 0.2 / 0.55)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px 8px",
+          "clip": [
+            [
+              "hub-explorer-contents hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 353,
+                "y": 412.88,
+                "width": 569.33,
+                "height": 72
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 338.88,
+                "width": 875.33,
+                "height": 507
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-tasks": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 283.88,
+            "width": 446.66,
+            "height": 245
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-progress": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 540.88,
+            "width": 446.66,
+            "height": 320
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".status-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 865,
+            "width": 1440,
+            "height": 35
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 8px 3px 10px",
+          "clip": [
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 227.88,
+            "width": 1364,
+            "height": 44
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 8px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-header": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 173.34,
+            "width": 1364,
+            "height": 36.53
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-detail-name": {
+          "pseudo": {},
+          "box": {
+            "x": 361,
+            "y": 414.3,
+            "width": 309.33,
+            "height": 32.16
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px",
+          "clip": [
+            [
+              "hub-explorer-contents hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 353,
+                "y": 412.88,
+                "width": 569.33,
+                "height": 72
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 338.88,
+                "width": 875.33,
+                "height": 507
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-tree-row": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 382.88,
+            "width": 301,
+            "height": 32
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "5px",
+            "5px",
+            "5px",
+            "5px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "color(srgb 0.54032 0.3608 0.9592 / 0.17)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 6px 3px 7px",
+          "clip": [
+            [
+              "hub-explorer-tree hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 47,
+                "y": 378.88,
+                "width": 301,
+                "height": 467
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 338.88,
+                "width": 875.33,
+                "height": 507
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer button": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 788.33,
+            "y": 293.88,
+            "width": 28,
+            "height": 26
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 283.88,
+                "width": 905.33,
+                "height": 577
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 125.34,
+                "width": 1364,
+                "height": 735.53
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": true
+        }
+      },
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "File menu",
+      "vars": {
+        "radius-s": "4px",
+        "radius-m": "8px",
+        "radius-l": "12px",
+        "radius-xl": "24px",
+        "button-radius": "5px",
+        "input-radius": "5px",
+        "checkbox-radius": "4px",
+        "modal-radius": "12px",
+        "input-border-width": "1px",
+        "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+        "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "scheme": "dark",
+      "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+      "rootFont": "16px",
+      "dataset": {},
+      "rows": {
+        ".menu": {
+          "pseudo": {},
+          "box": {
+            "x": 422,
+            "y": 417,
+            "width": 198.53,
+            "height": 325.69
+          },
+          "border": [
+            "1px solid rgb(63, 63, 63)",
+            "1px solid rgb(63, 63, 63)",
+            "1px solid rgb(63, 63, 63)",
+            "1px solid rgb(63, 63, 63)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "rgba(0, 0, 0, 0.12) 0px 1px 2px 0px, rgba(0, 0, 0, 0.18) 0px 3.4px 6.7px 0px, rgba(0, 0, 0, 0.3) 0px 15px 30px 0px",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".menu-item": {
+          "pseudo": {},
+          "box": {
+            "x": 429,
+            "y": 424,
+            "width": 184.53,
+            "height": 24.89
+          },
+          "border": [
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(102, 102, 102) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "4px 8px",
+          "clip": [
+            [
+              "menu-scroll",
+              "hidden",
+              {
+                "x": 423,
+                "y": 418,
+                "width": 196.53,
+                "height": 323.69
+              }
+            ],
+            [
+              "menu hub-color-scope",
+              "hidden",
+              {
+                "x": 422,
+                "y": 417,
+                "width": 198.53,
+                "height": 325.69
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".menu-item-icon": {
+          "pseudo": {},
+          "box": {
+            "x": 437,
+            "y": 428.44,
+            "width": 16,
+            "height": 16
+          },
+          "border": [
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(102, 102, 102) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "menu-scroll",
+              "hidden",
+              {
+                "x": 423,
+                "y": 418,
+                "width": 196.53,
+                "height": 323.69
+              }
+            ],
+            [
+              "menu hub-color-scope",
+              "hidden",
+              {
+                "x": 422,
+                "y": 417,
+                "width": 198.53,
+                "height": 325.69
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".menu-item-title": {
+          "pseudo": {},
+          "box": {
+            "x": 461,
+            "y": 428,
+            "width": 144.53,
+            "height": 16.89
+          },
+          "border": [
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)",
+            "0px none rgb(102, 102, 102)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(102, 102, 102) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "menu-scroll",
+              "hidden",
+              {
+                "x": 423,
+                "y": 418,
+                "width": 196.53,
+                "height": 323.69
+              }
+            ],
+            [
+              "menu hub-color-scope",
+              "hidden",
+              {
+                "x": 422,
+                "y": 417,
+                "width": 198.53,
+                "height": 325.69
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        }
+      }
+    },
+    {
+      "view": "Desk",
+      "dialogs": [],
+      "vars": {
+        "radius-s": "4px",
+        "radius-m": "8px",
+        "radius-l": "12px",
+        "radius-xl": "24px",
+        "button-radius": "5px",
+        "input-radius": "5px",
+        "checkbox-radius": "4px",
+        "modal-radius": "12px",
+        "input-border-width": "1px",
+        "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+        "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "scheme": "dark",
+      "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header hub-project-note-mode",
+      "rootFont": "16px",
+      "dataset": {},
+      "rows": {
+        ".hub-explorer-tree": {
+          "pseudo": {},
+          "box": {
+            "x": 13,
+            "y": 220.16,
+            "width": 538,
+            "height": 377.48
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden auto",
+          "boxSizing": "border-box",
+          "padding": "4px 6px 10px",
+          "clip": [
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 13,
+                "y": 220.16,
+                "width": 538,
+                "height": 377.48
+              }
+            ],
+            [
+              "project-panel hub-workspace-explorer is-note-explorer",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".notice": {
+          "pseudo": {},
+          "box": {
+            "x": 1130,
+            "y": 32,
+            "width": 300,
+            "height": 49.78
+          },
+          "border": [
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(250, 250, 250) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "oklch(0 0 none / 0.9)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "8px 12px",
+          "clip": [
+            [
+              "notice-container",
+              "hidden",
+              {
+                "x": 1120,
+                "y": 22,
+                "width": 320,
+                "height": 83.78
+              }
+            ],
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header hub-project-note-mode",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".workspace-leaf.mod-active": {
+          "pseudo": {},
+          "box": {
+            "x": 564,
+            "y": 40,
+            "width": 876,
+            "height": 825
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "workspace-tab-container",
+              "hidden",
+              {
+                "x": 564,
+                "y": 40,
+                "width": 876,
+                "height": 825
+              }
+            ],
+            [
+              "workspace-tabs mod-active mod-top mod-top-right-space hub-atlas-note-tabs",
+              "hidden",
+              {
+                "x": 564,
+                "y": 0,
+                "width": 876,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".markdown-preview-view": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 564,
+            "height": 865
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 12px",
+          "clip": [
+            [
+              "view-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 564,
+                "height": 865
+              }
+            ],
+            [
+              "workspace-leaf-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 564,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-main-grid": {
+          "pseudo": {},
+          "box": {
+            "x": 12,
+            "y": 163.16,
+            "width": 540,
+            "height": 689.84
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 12,
+                "y": 59.16,
+                "width": 540,
+                "height": 793.84
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 564,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-folder-stack": {
+          "pseudo": {},
+          "box": {
+            "x": 12,
+            "y": 163.16,
+            "width": 540,
+            "height": 474.48
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-left-column hub-dashboard-enter-row",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ],
+            [
+              "project-main-grid",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 689.84
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer": {
+          "pseudo": {},
+          "box": {
+            "x": 12,
+            "y": 163.16,
+            "width": 540,
+            "height": 474.48
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-folder-stack hub-work-files",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ],
+            [
+              "project-left-column hub-dashboard-enter-row",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-body": {
+          "pseudo": {},
+          "box": {
+            "x": 13,
+            "y": 220.16,
+            "width": 538,
+            "height": 377.48
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer is-note-explorer",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ],
+            [
+              "project-folder-stack hub-work-files",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-tasks": {
+          "pseudo": {},
+          "box": {
+            "x": 12,
+            "y": 649.64,
+            "width": 540,
+            "height": 203.36
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "14px",
+          "clip": [
+            [
+              "project-right-column hub-dashboard-enter-row",
+              "hidden",
+              {
+                "x": 12,
+                "y": 649.64,
+                "width": 540,
+                "height": 203.36
+              }
+            ],
+            [
+              "project-main-grid",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 689.84
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".status-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 865,
+            "width": 1440,
+            "height": 35
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 8px 3px 10px",
+          "clip": [
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header hub-project-note-mode",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-tree-row": {
+          "pseudo": {},
+          "box": {
+            "x": 19,
+            "y": 224.16,
+            "width": 526,
+            "height": 32
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "5px",
+            "5px",
+            "5px",
+            "5px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 6px 3px 7px",
+          "clip": [
+            [
+              "hub-explorer-tree hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 13,
+                "y": 220.16,
+                "width": 538,
+                "height": 377.48
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 13,
+                "y": 220.16,
+                "width": 538,
+                "height": 377.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer button": {
+          "pseudo": {},
+          "box": {
+            "x": 26,
+            "y": 227.16,
+            "width": 24,
+            "height": 26
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-explorer-tree hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 13,
+                "y": 220.16,
+                "width": 538,
+                "height": 377.48
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 13,
+                "y": 220.16,
+                "width": 538,
+                "height": 377.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-project-rail-pane": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 564,
+            "height": 865
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "workspace",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 865
+              }
+            ],
+            [
+              "horizontal-main-container",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-project-rail .project-tasks-body": {
+          "pseudo": {},
+          "box": {
+            "x": 27,
+            "y": 699.64,
+            "width": 510,
+            "height": 138.36
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden auto",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel project-tasks",
+              "hidden",
+              {
+                "x": 12,
+                "y": 649.64,
+                "width": 540,
+                "height": 203.36
+              }
+            ],
+            [
+              "project-right-column hub-dashboard-enter-row",
+              "hidden",
+              {
+                "x": 12,
+                "y": 649.64,
+                "width": 540,
+                "height": 203.36
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-project-rail .hub-explorer-body": {
+          "pseudo": {},
+          "box": {
+            "x": 13,
+            "y": 220.16,
+            "width": 538,
+            "height": 377.48
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer is-note-explorer",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ],
+            [
+              "project-folder-stack hub-work-files",
+              "hidden",
+              {
+                "x": 12,
+                "y": 163.16,
+                "width": 540,
+                "height": 474.48
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        }
+      },
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Resource",
+      "dialogs": [],
+      "vars": {
+        "radius-s": "4px",
+        "radius-m": "8px",
+        "radius-l": "12px",
+        "radius-xl": "24px",
+        "button-radius": "5px",
+        "input-radius": "5px",
+        "checkbox-radius": "4px",
+        "modal-radius": "12px",
+        "input-border-width": "1px",
+        "shadow-s": "0px 1px 2px rgba(0, 0, 0, .121), 0px 3.4px 6.7px rgba(0, 0, 0, .179), 0px 15px 30px rgba(0, 0, 0, .3)",
+        "shadow-l": "0px 1.8px 7.3px rgba(0, 0, 0, .071), 0px 6.3px 24.7px rgba(0, 0, 0, .112), 0px 30px 90px rgba(0, 0, 0, .2)"
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "dpr": 1,
+      "scheme": "dark",
+      "bodyClass": "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+      "rootFont": "16px",
+      "dataset": {},
+      "rows": {
+        ".hub-context-search": {
+          "pseudo": {},
+          "box": {
+            "x": 195.91,
+            "y": 204.23,
+            "width": 1191.09,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px 6px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-tree": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 348.23,
+            "width": 301,
+            "height": 487.77
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden auto",
+          "boxSizing": "border-box",
+          "padding": "4px 0px 10px",
+          "clip": [
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 308.23,
+                "width": 875.33,
+                "height": 527.77
+              }
+            ],
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".notice": {
+          "pseudo": {},
+          "box": {
+            "x": 1130,
+            "y": 32,
+            "width": 300,
+            "height": 49.78
+          },
+          "border": [
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)",
+            "0px none rgb(250, 250, 250)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(250, 250, 250) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "oklch(0 0 none / 0.9)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "8px 12px",
+          "clip": [
+            [
+              "notice-container",
+              "hidden",
+              {
+                "x": 1120,
+                "y": 22,
+                "width": 320,
+                "height": 211.34
+              }
+            ],
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".workspace-leaf.mod-active": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 40,
+            "width": 1440,
+            "height": 825
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(28, 28, 28)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "workspace-tab-container",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ],
+            [
+              "workspace-tabs mod-active mod-top mod-top-left-space mod-top-right-space",
+              "hidden",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 865
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".markdown-preview-view": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 78.19,
+            "width": 1440,
+            "height": 786.81
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "auto",
+          "boxSizing": "border-box",
+          "padding": "0px 32px 32px",
+          "clip": [
+            [
+              "view-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ],
+            [
+              "workspace-leaf-content",
+              "hidden",
+              {
+                "x": 0,
+                "y": 40,
+                "width": 1440,
+                "height": 825
+              }
+            ]
+          ],
+          "focused": true,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-header-band": {
+          "pseudo": {
+            "::after": {
+              "content": "\"\"",
+              "radius": "0px",
+              "border": "",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 47,
+            "y": 254.23,
+            "width": 875.33,
+            "height": 54
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "7px 0px 10px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-panel-identity": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 266.23,
+            "width": 60.11,
+            "height": 20
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "hub-header-region hub-header-left",
+              "auto hidden",
+              {
+                "x": 47,
+                "y": 261.23,
+                "width": 727.33,
+                "height": 30
+              }
+            ],
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 893.33,
+            "y": 263.23,
+            "width": 38,
+            "height": 26
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-expansion-trigger svg": {
+          "pseudo": {},
+          "box": {
+            "x": 904.33,
+            "y": 268.23,
+            "width": 16,
+            "height": 16
+          },
+          "border": [
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-search input": {
+          "pseudo": {},
+          "box": {
+            "x": 229.91,
+            "y": 204.23,
+            "width": 1151.09,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "clip",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-main-grid": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 253.23,
+            "width": 1364,
+            "height": 597.77
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-folder-stack": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 253.23,
+            "width": 905.33,
+            "height": 597.77
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 253.23,
+            "width": 905.33,
+            "height": 597.77
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-heading": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 261.23,
+            "width": 875.33,
+            "height": 30
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-body": {
+          "pseudo": {
+            "::after": {
+              "content": "\"\"",
+              "radius": "0px",
+              "border": "",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 47,
+            "y": 308.23,
+            "width": 875.33,
+            "height": 527.77
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-tasks": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 253.23,
+            "width": 446.66,
+            "height": 258.89
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-progress": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 524.13,
+            "width": 446.66,
+            "height": 326.88
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".status-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 0,
+            "y": 865,
+            "width": 1440,
+            "height": 35
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)",
+            "0px none rgb(179, 179, 179)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 8px 3px 10px",
+          "clip": [
+            [
+              "theme-dark mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars show-inline-title is-floating-nav auto-full-screen show-view-header",
+              "clip",
+              {
+                "x": 0,
+                "y": 0,
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-context-bar": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 197.23,
+            "width": 1364,
+            "height": 44
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "6px 8px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".project-header": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 126.28,
+            "width": 1364,
+            "height": 52.95
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "0px",
+            "0px",
+            "0px",
+            "0px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-explorer-tree-row": {
+          "pseudo": {},
+          "box": {
+            "x": 47,
+            "y": 352.23,
+            "width": 301,
+            "height": 32
+          },
+          "border": [
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)",
+            "0px none rgb(218, 218, 218)"
+          ],
+          "radius": [
+            "5px",
+            "5px",
+            "5px",
+            "5px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "color(srgb 0.54032 0.3608 0.9592 / 0.17)",
+          "appearance": "none",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "3px 6px 3px 7px",
+          "clip": [
+            [
+              "hub-explorer-tree hub-scrollbar",
+              "hidden auto",
+              {
+                "x": 47,
+                "y": 348.23,
+                "width": 301,
+                "height": 487.77
+              }
+            ],
+            [
+              "hub-explorer-body",
+              "hidden",
+              {
+                "x": 47,
+                "y": 308.23,
+                "width": 875.33,
+                "height": 527.77
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".hub-workspace-explorer button": {
+          "pseudo": {
+            "::before": {
+              "content": "\"\"",
+              "radius": "4px",
+              "border": "0px none rgb(179, 179, 179)",
+              "shadow": "none",
+              "position": "absolute"
+            }
+          },
+          "box": {
+            "x": 788.33,
+            "y": 263.23,
+            "width": 28,
+            "height": 26
+          },
+          "border": [
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)",
+            "0px solid rgba(0, 0, 0, 0)"
+          ],
+          "radius": [
+            "4px",
+            "4px",
+            "4px",
+            "4px"
+          ],
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgba(0, 0, 0, 0)",
+          "appearance": "auto",
+          "overflow": "visible",
+          "boxSizing": "border-box",
+          "padding": "0px",
+          "clip": [
+            [
+              "project-panel hub-workspace-explorer hub-dashboard-panel",
+              "hidden",
+              {
+                "x": 32,
+                "y": 253.23,
+                "width": 905.33,
+                "height": 597.77
+              }
+            ],
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": true
+        },
+        ".resource-dashboard .hub-workspace-explorer": {
+          "pseudo": {},
+          "box": {
+            "x": 32,
+            "y": 253.23,
+            "width": 905.33,
+            "height": 597.77
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".resource-dashboard .project-tasks": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 253.23,
+            "width": 446.66,
+            "height": 258.89
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        },
+        ".resource-dashboard .project-progress": {
+          "pseudo": {},
+          "box": {
+            "x": 949.33,
+            "y": 524.13,
+            "width": 446.66,
+            "height": 326.88
+          },
+          "border": [
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)",
+            "1px solid rgb(51, 51, 51)"
+          ],
+          "radius": [
+            "8px",
+            "8px",
+            "8px",
+            "8px"
+          ],
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "shadow": "none",
+          "fill": "rgb(40, 40, 40)",
+          "appearance": "none",
+          "overflow": "hidden",
+          "boxSizing": "border-box",
+          "padding": "0px 14px 14px",
+          "clip": [
+            [
+              "block-language-dataviewjs node-insert-event",
+              "auto",
+              {
+                "x": 32,
+                "y": 78.28,
+                "width": 1364,
+                "height": 772.72
+              }
+            ],
+            [
+              "markdown-preview-view markdown-rendered node-insert-event is-readable-line-width allow-fold-headings allow-fold-lists show-indentation-guide show-properties dashboard",
+              "auto",
+              {
+                "x": 0,
+                "y": 78.19,
+                "width": 1440,
+                "height": 786.81
+              }
+            ]
+          ],
+          "focused": false,
+          "pressed": null,
+          "disabled": false
+        }
+      },
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    }
+  ]
+}

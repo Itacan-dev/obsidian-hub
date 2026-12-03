@@ -1,6 +1,5 @@
 import { el, button, report } from '../ui/elements.js';
-import { confirmAction } from '../ui/forms.js';
-import { askName } from '../ui/dialog.js';
+import { askName, confirmAction } from '../ui/dialog.js';
 import { renderPreview, scrollToHeading } from './preview.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
@@ -10,6 +9,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   const name = heading.textContent;
   heading.setAttribute('aria-label',name);
   heading.textContent = buffer.path.replace(/\.md$/i,'').split('/').join(' / ');
+  heading.tabIndex=0;
   heading.title = heading.textContent;
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
@@ -49,7 +49,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     await openNote(path, true);
   });
   const reload=button('Reload from disk',async()=>{
-    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload'))return;
+    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload',{destructive:true}))return;
     const draft=buffer.text;
     const record=await window.itacan.readNote(buffer.session,buffer.path);
     if (draft!==buffer.text) throw Error('The draft changed. Review it before reloading.');
@@ -72,6 +72,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       displayed = buffer.text;
     }
     save.disabled = !buffer.dirty;
+    status.dataset.state = buffer.failed ? 'error' : buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
     status.textContent = buffer.failed ? 'Disk conflict or save failure' : buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved';
     copy.hidden = !buffer.failed;
     reload.hidden = !buffer.failed;
@@ -100,6 +101,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     read.setAttribute('aria-pressed', String(!editing));
     edit.setAttribute('aria-pressed', String(editing===true));
     live.setAttribute('aria-pressed',String(editing==='live'));
+    source.classList.toggle('is-live',editing==='live');
     source.hidden = !editing;
     preview.hidden = editing;
     if (editing) {

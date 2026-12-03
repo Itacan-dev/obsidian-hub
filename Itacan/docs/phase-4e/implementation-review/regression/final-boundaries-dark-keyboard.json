@@ -1,0 +1,84 @@
+[
+  {
+    "label": "Task field",
+    "focused": true,
+    "outline": "1px",
+    "offset": "-1px",
+    "color": "rgb(187, 160, 255)",
+    "box": [
+      462,
+      36
+    ],
+    "viewport": 1440,
+    "scroll": 0
+  },
+  {
+    "label": "Task primary",
+    "focused": true,
+    "outline": "2px",
+    "offset": "-2px",
+    "color": "rgb(255, 255, 255)",
+    "box": [
+      61.265625,
+      36
+    ],
+    "viewport": 1440,
+    "scroll": 0
+  },
+  {
+    "label": "Destructive command",
+    "focused": true,
+    "outline": "2px",
+    "offset": "-2px",
+    "color": "rgb(50, 16, 22)",
+    "box": [
+      72.0625,
+      36
+    ],
+    "viewport": 1440,
+    "scroll": 0
+  },
+  {
+    "label": "First mode, 180px scrollport",
+    "focused": true,
+    "outline": "2px",
+    "offset": "-2px",
+    "color": "rgb(187, 160, 255)",
+    "box": [
+      96.609375,
+      37.046875
+    ],
+    "viewport": 752,
+    "scroll": 0
+  },
+  {
+    "label": "Last mode, 180px scrollport",
+    "focused": true,
+    "outline": "2px",
+    "offset": "-2px",
+    "color": "rgb(187, 160, 255)",
+    "box": [
+      109.078125,
+      37.046875
+    ],
+    "viewport": 752,
+    "scroll": 124
+  },
+  {
+    "label": "Scrolled end mode",
+    "scroll": 124,
+    "width": 180,
+    "scrollWidth": 304,
+    "fullyVisible": true
+  },
+  {
+    "label": "Selected keyboard file",
+    "outline": "rgb(187, 160, 255) solid 2px"
+  },
+  {
+    "label": "Mounted transient drawing states",
+    "pane": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+    "folder": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+    "insertion": "2px"
+  }
+]

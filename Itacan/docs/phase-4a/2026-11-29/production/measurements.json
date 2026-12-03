@@ -1,0 +1,3848 @@
+{
+  "screens": [
+    {
+      "file": "light/home-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/inbox-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "dialog": "Inbox",
+      "dialogSize": [
+        980,
+        700
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/report-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "dialog": "Progress Report",
+      "dialogSize": [
+        720,
+        263.59375
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/home.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/home-blue.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/home-narrow.png",
+      "width": 752,
+      "height": 800,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/project-create.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "New project",
+      "dialogSize": [
+        415,
+        229.5
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/task-create.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Add task",
+      "dialogSize": [
+        560,
+        480
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/task-edit.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Edit task",
+      "dialogSize": [
+        560,
+        514
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/plan.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Plan",
+      "dialogSize": [
+        680,
+        554
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/plan-picker.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Add to plan",
+      "dialogSize": [
+        680,
+        680
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/quick-add.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Quick Add",
+      "dialogSize": [
+        560,
+        427
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/inbox.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Inbox",
+      "dialogSize": [
+        980,
+        700
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/settings.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Settings",
+      "dialogSize": [
+        660,
+        620
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/report.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Progress Report",
+      "dialogSize": [
+        720,
+        507.59375
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/statistics.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Statistics",
+      "dialogSize": [
+        980,
+        765
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/resource.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/project.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/desk.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/oath-setup.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "Take a Regular Oath",
+      "dialogSize": [
+        415,
+        765
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "light/oath-workspace.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "locale": "en-US"
+    },
+    {
+      "file": "light/oath-active.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "light",
+      "dialog": "The Oath",
+      "dialogSize": [
+        415,
+        383
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/home-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/inbox-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "dialog": "Inbox",
+      "dialogSize": [
+        980,
+        700
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/report-empty.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "dialog": "Progress Report",
+      "dialogSize": [
+        720,
+        263.59375
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/home.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/home-blue.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/project-create.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "New project",
+      "dialogSize": [
+        415,
+        229.5
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/task-create.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Add task",
+      "dialogSize": [
+        560,
+        480
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/task-edit.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Edit task",
+      "dialogSize": [
+        560,
+        514
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/plan.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Plan",
+      "dialogSize": [
+        680,
+        554
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/plan-picker.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Add to plan",
+      "dialogSize": [
+        680,
+        680
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/quick-add.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Quick Add",
+      "dialogSize": [
+        560,
+        427
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/inbox.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Inbox",
+      "dialogSize": [
+        980,
+        700
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/settings.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Settings",
+      "dialogSize": [
+        660,
+        620
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/report.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Progress Report",
+      "dialogSize": [
+        720,
+        507.59375
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/statistics.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Statistics",
+      "dialogSize": [
+        980,
+        765
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/resource.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/project.png",
+      "width": 1920,
+      "height": 1280,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/desk.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/oath-setup.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "Take a Regular Oath",
+      "dialogSize": [
+        415,
+        765
+      ],
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/oath-workspace.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "locale": "en-US"
+    },
+    {
+      "file": "dark/oath-active.png",
+      "width": 1440,
+      "height": 900,
+      "theme": "dark",
+      "dialog": "The Oath",
+      "dialogSize": [
+        415,
+        383
+      ],
+      "locale": "en-US"
+    }
+  ],
+  "measurements": [
+    {
+      "theme": "light",
+      "view": "Home empty",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.672px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 102.5,
+            "y": 495.890625,
+            "width": 558.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 117.5,
+            "y": 510.890625,
+            "width": 528.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 673.15625,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 688.15625,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 688.15625,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 102.5,
+            "y": 827.890625,
+            "width": 1129.328125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 127.5,
+            "y": 852.890625,
+            "width": 1064.328125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 127.5,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 827.890625,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 842.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1246,
+          "moved": true,
+          "outerDelta": 10
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 900,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 255,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 255,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.672px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 102.5,
+            "y": 495.890625,
+            "width": 558.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 117.5,
+            "y": 510.890625,
+            "width": 528.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 673.15625,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 688.15625,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 688.15625,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 102.5,
+            "y": 827.890625,
+            "width": 1129.328125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 127.5,
+            "y": 852.890625,
+            "width": 1064.328125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 127.5,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 827.890625,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 842.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1246,
+          "moved": true,
+          "outerDelta": 10
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "view": "Task availability",
+      "theme": "light",
+      "greeting": "You have 16 tasks to do.",
+      "visibleRows": 15,
+      "summaries": [
+        "Future (1)"
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home historical viewport",
+      "viewport": [
+        2560,
+        1440
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.672px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 2560,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 422.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 422.5,
+            "y": 495.890625,
+            "width": 558.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 437.5,
+            "y": 510.890625,
+            "width": 528.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 437.5,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 993.15625,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1008.15625,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1008.15625,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1563.828125,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1578.828125,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1578.828125,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 422.5,
+            "y": 827.890625,
+            "width": 1129.328125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 447.5,
+            "y": 852.890625,
+            "width": 1064.328125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 447.5,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1563.828125,
+            "y": 827.890625,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1578.828125,
+            "y": 842.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1578.828125,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1396,
+          "content": 1396,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home breakpoint 1001",
+      "viewport": [
+        1069,
+        800
+      ],
+      "canvas": 1000.5625,
+      "columns": "325.516px 325.516px 325.531px",
+      "gap": "12px",
+      "bodyWidth": 1069,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 26.71875,
+            "y": 16,
+            "width": 1000.5625,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 26.71875,
+            "y": 495.890625,
+            "width": 325.515625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 41.71875,
+            "y": 510.890625,
+            "width": 295.515625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 41.71875,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 364.234375,
+            "y": 495.890625,
+            "width": 325.515625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 379.234375,
+            "y": 510.890625,
+            "width": 295.515625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 379.234375,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 701.75,
+            "y": 495.890625,
+            "width": 325.53125,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 716.75,
+            "y": 510.890625,
+            "width": 295.53125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 716.75,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 26.71875,
+            "y": 827.890625,
+            "width": 663.03125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 51.71875,
+            "y": 852.890625,
+            "width": 598.03125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 51.71875,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 701.75,
+            "y": 827.890625,
+            "width": 325.53125,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 716.75,
+            "y": 842.890625,
+            "width": 295.53125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 716.75,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 756,
+          "content": 1246,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 1227,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 103,
+          "content": 103,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home breakpoint 1000",
+      "viewport": [
+        1068,
+        800
+      ],
+      "canvas": 999.625,
+      "columns": "493.812px 493.812px",
+      "gap": "12px",
+      "bodyWidth": 1068,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 26.6875,
+            "y": 16,
+            "width": 999.625,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 26.6875,
+            "y": 495.890625,
+            "width": 493.8125,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 41.6875,
+            "y": 510.890625,
+            "width": 463.8125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 41.6875,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 532.5,
+            "y": 495.890625,
+            "width": 493.8125,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 547.5,
+            "y": 510.890625,
+            "width": 463.8125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 547.5,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 26.6875,
+            "y": 827.890625,
+            "width": 493.8125,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 41.6875,
+            "y": 842.890625,
+            "width": 463.8125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 41.6875,
+            "y": 843.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 26.6875,
+            "y": 1159.890625,
+            "width": 999.625,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 51.6875,
+            "y": 1184.890625,
+            "width": 934.625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 51.6875,
+            "y": 1185.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 26.6875,
+            "y": 1575.890625,
+            "width": 493.8125,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 41.6875,
+            "y": 1590.890625,
+            "width": 463.8125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 41.6875,
+            "y": 1591.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 756,
+          "content": 1994,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home breakpoint 701",
+      "viewport": [
+        754,
+        800
+      ],
+      "canvas": 701.3125,
+      "columns": "344.656px 344.656px",
+      "gap": "12px",
+      "bodyWidth": 754,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 18.84375,
+            "y": 16,
+            "width": 701.3125,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 18.84375,
+            "y": 495.5,
+            "width": 344.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.84375,
+            "y": 510.5,
+            "width": 314.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.84375,
+            "y": 510.65625,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 375.5,
+            "y": 495.5,
+            "width": 344.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 390.5,
+            "y": 510.5,
+            "width": 314.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 390.5,
+            "y": 510.65625,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 18.84375,
+            "y": 827.5,
+            "width": 344.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.84375,
+            "y": 842.5,
+            "width": 314.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.84375,
+            "y": 842.65625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 18.84375,
+            "y": 1159.5,
+            "width": 701.3125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 43.84375,
+            "y": 1184.5,
+            "width": 636.3125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 43.84375,
+            "y": 1184.65625,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 18.84375,
+            "y": 1575.5,
+            "width": 344.65625,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.84375,
+            "y": 1590.5,
+            "width": 314.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.84375,
+            "y": 1590.65625,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 756,
+          "content": 1994,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 1227,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 103,
+          "content": 103,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home breakpoint 700",
+      "viewport": [
+        753,
+        800
+      ],
+      "canvas": 700.375,
+      "columns": "344.188px 344.188px",
+      "gap": "12px",
+      "bodyWidth": 753,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 18.8125,
+            "y": 16,
+            "width": 700.375,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 18.8125,
+            "y": 495.5,
+            "width": 344.1875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.8125,
+            "y": 510.5,
+            "width": 314.1875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.8125,
+            "y": 510.65625,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 375,
+            "y": 495.5,
+            "width": 344.1875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 390,
+            "y": 510.5,
+            "width": 314.1875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 390,
+            "y": 510.65625,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 18.8125,
+            "y": 827.5,
+            "width": 344.1875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.8125,
+            "y": 842.5,
+            "width": 314.1875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.8125,
+            "y": 842.65625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 18.8125,
+            "y": 1159.5,
+            "width": 700.375,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 43.8125,
+            "y": 1184.5,
+            "width": 635.375,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 43.8125,
+            "y": 1184.65625,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 18.8125,
+            "y": 1575.5,
+            "width": 344.1875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.8125,
+            "y": 1590.5,
+            "width": 314.1875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.8125,
+            "y": 1590.65625,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 756,
+          "content": 1994,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 1227,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 103,
+          "content": 103,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Home breakpoint 699",
+      "viewport": [
+        752,
+        800
+      ],
+      "canvas": 699.40625,
+      "columns": "699.406px",
+      "gap": "12px",
+      "bodyWidth": 752,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 18.796875,
+            "y": 16,
+            "width": 699.40625,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 18.796875,
+            "y": 495.5,
+            "width": 699.40625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.796875,
+            "y": 510.5,
+            "width": 669.40625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.796875,
+            "y": 510.65625,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 18.796875,
+            "y": 827.5,
+            "width": 699.40625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.796875,
+            "y": 842.5,
+            "width": 669.40625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.796875,
+            "y": 842.65625,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 18.796875,
+            "y": 1159.5,
+            "width": 699.40625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.796875,
+            "y": 1174.5,
+            "width": 669.40625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.796875,
+            "y": 1174.65625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 18.796875,
+            "y": 1491.5,
+            "width": 699.40625,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 43.796875,
+            "y": 1516.5,
+            "width": 634.40625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 43.796875,
+            "y": 1516.65625,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 18.796875,
+            "y": 1907.5,
+            "width": 699.40625,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 33.796875,
+            "y": 1922.5,
+            "width": 669.40625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 33.796875,
+            "y": 1922.65625,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 756,
+          "content": 2326,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Resource",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.656px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 102.5,
+            "y": 471,
+            "width": 1129.328125,
+            "height": 736
+          },
+          "padding": "0px",
+          "header": {
+            "x": 103.5,
+            "y": 472,
+            "width": 1127.328125,
+            "height": 51.1875
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 480,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 471,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "24px",
+          "header": {
+            "x": 1268.828125,
+            "y": 496,
+            "width": 508.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1268.828125,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 803,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "16px",
+          "header": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 524.671875,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1236,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 612,
+          "content": 612,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 611,
+          "content": 611,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 235,
+          "content": 235,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 157,
+          "content": 157,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Project",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.656px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 102.5,
+            "y": 471,
+            "width": 1129.328125,
+            "height": 736
+          },
+          "padding": "0px",
+          "header": {
+            "x": 103.5,
+            "y": 472,
+            "width": 1127.328125,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 471,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "24px",
+          "header": {
+            "x": 1268.828125,
+            "y": 496,
+            "width": 508.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1268.828125,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 803,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "16px",
+          "header": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 524.671875,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1236,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 612,
+          "content": 612,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 611,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 235,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 157,
+          "content": 157,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Project responsive",
+      "viewport": [
+        2560,
+        1440
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.656px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 2560,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 422.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 422.5,
+            "y": 471,
+            "width": 1129.328125,
+            "height": 736
+          },
+          "padding": "0px",
+          "header": {
+            "x": 423.5,
+            "y": 472,
+            "width": 1127.328125,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 437.5,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1563.828125,
+            "y": 471,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "24px",
+          "header": {
+            "x": 1588.828125,
+            "y": 496,
+            "width": 508.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1588.828125,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1563.828125,
+            "y": 803,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "16px",
+          "header": {
+            "x": 1580.828125,
+            "y": 820,
+            "width": 524.671875,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 1580.828125,
+            "y": 820,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1396,
+          "content": 1396,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 612,
+          "content": 612,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 611,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 235,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 157,
+          "content": 157,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Project responsive",
+      "viewport": [
+        1040,
+        740
+      ],
+      "canvas": 973,
+      "columns": "480.5px 480.5px",
+      "gap": "12px",
+      "bodyWidth": 1040,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 26,
+            "y": 16,
+            "width": 973,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 26,
+            "y": 471,
+            "width": 480.5,
+            "height": 577
+          },
+          "padding": "0px",
+          "header": {
+            "x": 27,
+            "y": 472,
+            "width": 478.5,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 41,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 518.5,
+            "y": 471,
+            "width": 480.5,
+            "height": 245
+          },
+          "padding": "24px",
+          "header": {
+            "x": 543.5,
+            "y": 496,
+            "width": 430.5,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 543.5,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 518.5,
+            "y": 728,
+            "width": 480.5,
+            "height": 320
+          },
+          "padding": "16px",
+          "header": {
+            "x": 535.5,
+            "y": 745,
+            "width": 446.5,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 535.5,
+            "y": 745,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 696,
+          "content": 1062,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 453,
+          "content": 453,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 452,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 160,
+          "content": 880,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 73,
+          "content": 73,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Project responsive",
+      "viewport": [
+        960,
+        740
+      ],
+      "canvas": 897,
+      "columns": "442.5px 442.5px",
+      "gap": "12px",
+      "bodyWidth": 960,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 24,
+            "y": 16,
+            "width": 897,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 24,
+            "y": 471,
+            "width": 442.5,
+            "height": 577
+          },
+          "padding": "0px",
+          "header": {
+            "x": 25,
+            "y": 472,
+            "width": 440.5,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 39,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 478.5,
+            "y": 471,
+            "width": 442.5,
+            "height": 245
+          },
+          "padding": "24px",
+          "header": {
+            "x": 503.5,
+            "y": 496,
+            "width": 392.5,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 503.5,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 478.5,
+            "y": 728,
+            "width": 442.5,
+            "height": 320
+          },
+          "padding": "16px",
+          "header": {
+            "x": 495.5,
+            "y": 745,
+            "width": 408.5,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 495.5,
+            "y": 745,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 696,
+          "content": 1062,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 453,
+          "content": 453,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 452,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 160,
+          "content": 906,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 73,
+          "content": 73,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Project responsive",
+      "viewport": [
+        740,
+        530
+      ],
+      "canvas": 688,
+      "columns": "688px",
+      "gap": "12px",
+      "bodyWidth": 740,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 18.5,
+            "y": 16,
+            "width": 688,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 18.5,
+            "y": 471,
+            "width": 688,
+            "height": 460
+          },
+          "padding": "0px",
+          "header": {
+            "x": 19.5,
+            "y": 472,
+            "width": 686,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 33.5,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 18.5,
+            "y": 943,
+            "width": 688,
+            "height": 245
+          },
+          "padding": "24px",
+          "header": {
+            "x": 43.5,
+            "y": 968,
+            "width": 638,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 43.5,
+            "y": 968.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 18.5,
+            "y": 1200,
+            "width": 688,
+            "height": 320
+          },
+          "padding": "16px",
+          "header": {
+            "x": 35.5,
+            "y": 1217,
+            "width": 654,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 35.5,
+            "y": 1217,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 486,
+          "content": 1534,
+          "moved": true,
+          "outerDelta": 25
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 336,
+          "content": 336,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 335,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 160,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 73,
+          "content": 73,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "view": "Desk",
+      "viewport": [
+        1440,
+        900
+      ],
+      "columns": null,
+      "gap": null,
+      "bodyWidth": 1440,
+      "panels": [
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 564,
+            "height": 855.5
+          },
+          "padding": "12px",
+          "header": {
+            "x": 12,
+            "y": 12,
+            "width": 540,
+            "height": 44
+          },
+          "heading": {
+            "x": 25,
+            "y": 646,
+            "width": 54.71875,
+            "height": 24.1875
+          }
+        },
+        {
+          "name": "file-tree panel",
+          "rect": {
+            "x": 12,
+            "y": 111,
+            "width": 540,
+            "height": 504.34375
+          },
+          "padding": "8px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 12,
+            "y": 627.34375,
+            "width": 540,
+            "height": 216.15625
+          },
+          "padding": "12px",
+          "header": {
+            "x": 25,
+            "y": 640.34375,
+            "width": 514,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 25,
+            "y": 646,
+            "width": 54.71875,
+            "height": 24.1875
+          }
+        },
+        {
+          "name": "tabs",
+          "rect": {
+            "x": 569,
+            "y": 0,
+            "width": 856,
+            "height": 40
+          },
+          "padding": "2px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "document-tools",
+          "rect": {
+            "x": 570,
+            "y": 41,
+            "width": 854,
+            "height": 38
+          },
+          "padding": "2px 8px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "",
+          "rect": {
+            "x": 639.5,
+            "y": 181.09375,
+            "width": 700,
+            "height": 38.5
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 856,
+          "content": 856,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 411,
+          "content": 875,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 155,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "prose",
+          "overflow": "auto",
+          "height": 776,
+          "content": 776,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "view": "Active Oath",
+      "theme": "light",
+      "color": "rgb(255, 255, 255)",
+      "fill": "rgb(112, 71, 178)"
+    },
+    {
+      "theme": "dark",
+      "view": "Home empty",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.672px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 102.5,
+            "y": 495.890625,
+            "width": 558.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 117.5,
+            "y": 510.890625,
+            "width": 528.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 673.15625,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 688.15625,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 688.15625,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 102.5,
+            "y": 827.890625,
+            "width": 1129.328125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 127.5,
+            "y": 852.890625,
+            "width": 1064.328125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 127.5,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 827.890625,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 842.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1246,
+          "moved": true,
+          "outerDelta": 10
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 900,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 255,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 255,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "view": "Home",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.672px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover home-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Calendar",
+          "rect": {
+            "x": 102.5,
+            "y": 495.890625,
+            "width": 558.65625,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 117.5,
+            "y": 510.890625,
+            "width": 528.65625,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 511.046875,
+            "width": 127.53125,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Plan",
+          "rect": {
+            "x": 673.15625,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 688.15625,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 688.15625,
+            "y": 511.046875,
+            "width": 63.875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 495.890625,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 510.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 511.046875,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Projects",
+          "rect": {
+            "x": 102.5,
+            "y": 827.890625,
+            "width": 1129.328125,
+            "height": 404
+          },
+          "padding": "24px",
+          "header": {
+            "x": 127.5,
+            "y": 852.890625,
+            "width": 1064.328125,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 127.5,
+            "y": 853.046875,
+            "width": 112.71875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 827.890625,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "14px",
+          "header": {
+            "x": 1258.828125,
+            "y": 842.890625,
+            "width": 528.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1258.828125,
+            "y": 843.046875,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1246,
+          "moved": true,
+          "outerDelta": 10
+        },
+        {
+          "name": "calendar-agenda scroll-body",
+          "overflow": "auto",
+          "height": 247,
+          "content": 1479,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body",
+          "overflow": "auto",
+          "height": 197,
+          "content": 197,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 255,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "home-section panel",
+          "overflow": "auto",
+          "height": 402,
+          "content": 403,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "project-grid",
+          "overflow": "auto",
+          "height": 144,
+          "content": 144,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "resource-grid",
+          "overflow": "auto",
+          "height": 112,
+          "content": 112,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 161,
+          "content": 161,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "view": "Task availability",
+      "theme": "dark",
+      "greeting": "You have 16 tasks to do.",
+      "visibleRows": 15,
+      "summaries": [
+        "Future (1)"
+      ]
+    },
+    {
+      "theme": "dark",
+      "view": "Resource",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.656px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 102.5,
+            "y": 471,
+            "width": 1129.328125,
+            "height": 736
+          },
+          "padding": "0px",
+          "header": {
+            "x": 103.5,
+            "y": 472,
+            "width": 1127.328125,
+            "height": 51.1875
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 480,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 471,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "24px",
+          "header": {
+            "x": 1268.828125,
+            "y": 496,
+            "width": 508.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1268.828125,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 803,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "16px",
+          "header": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 524.671875,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1236,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 612,
+          "content": 612,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 611,
+          "content": 611,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 235,
+          "content": 235,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 157,
+          "content": 157,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "view": "Project",
+      "viewport": [
+        1920,
+        1280
+      ],
+      "canvas": 1700,
+      "columns": "558.656px 558.656px 558.672px",
+      "gap": "12px",
+      "bodyWidth": 1920,
+      "panels": [
+        {
+          "name": "dashboard-cover workspace-cover",
+          "rect": {
+            "x": 102.5,
+            "y": 16,
+            "width": 1700,
+            "height": 275
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Files",
+          "rect": {
+            "x": 102.5,
+            "y": 471,
+            "width": 1129.328125,
+            "height": 736
+          },
+          "padding": "0px",
+          "header": {
+            "x": 103.5,
+            "y": 472,
+            "width": 1127.328125,
+            "height": 51.5
+          },
+          "heading": {
+            "x": 117.5,
+            "y": 480.15625,
+            "width": 65.1875,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 1243.828125,
+            "y": 471,
+            "width": 558.671875,
+            "height": 320
+          },
+          "padding": "24px",
+          "header": {
+            "x": 1268.828125,
+            "y": 496,
+            "width": 508.671875,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 1268.828125,
+            "y": 496.15625,
+            "width": 79.59375,
+            "height": 35.1875
+          }
+        },
+        {
+          "name": "Progress",
+          "rect": {
+            "x": 1243.828125,
+            "y": 803,
+            "width": 558.671875,
+            "height": 404
+          },
+          "padding": "16px",
+          "header": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 524.671875,
+            "height": 35.1875
+          },
+          "heading": {
+            "x": 1260.828125,
+            "y": 820,
+            "width": 119.5625,
+            "height": 35.1875
+          }
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 1236,
+          "content": 1236,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 612,
+          "content": 612,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "file-list",
+          "overflow": "auto",
+          "height": 611,
+          "content": 988,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 235,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "scroll-body progress-history",
+          "overflow": "auto",
+          "height": 157,
+          "content": 157,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "view": "Desk",
+      "viewport": [
+        1440,
+        900
+      ],
+      "columns": null,
+      "gap": null,
+      "bodyWidth": 1440,
+      "panels": [
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 564,
+            "height": 855.5
+          },
+          "padding": "12px",
+          "header": {
+            "x": 12,
+            "y": 12,
+            "width": 540,
+            "height": 44
+          },
+          "heading": {
+            "x": 25,
+            "y": 646,
+            "width": 54.71875,
+            "height": 24.1875
+          }
+        },
+        {
+          "name": "file-tree panel",
+          "rect": {
+            "x": 12,
+            "y": 111,
+            "width": 540,
+            "height": 504.34375
+          },
+          "padding": "8px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "Tasks",
+          "rect": {
+            "x": 12,
+            "y": 627.34375,
+            "width": 540,
+            "height": 216.15625
+          },
+          "padding": "12px",
+          "header": {
+            "x": 25,
+            "y": 640.34375,
+            "width": 514,
+            "height": 35.5
+          },
+          "heading": {
+            "x": 25,
+            "y": 646,
+            "width": 54.71875,
+            "height": 24.1875
+          }
+        },
+        {
+          "name": "tabs",
+          "rect": {
+            "x": 569,
+            "y": 0,
+            "width": 856,
+            "height": 40
+          },
+          "padding": "2px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "document-tools",
+          "rect": {
+            "x": 570,
+            "y": 41,
+            "width": 854,
+            "height": 38
+          },
+          "padding": "2px 8px",
+          "header": null,
+          "heading": null
+        },
+        {
+          "name": "",
+          "rect": {
+            "x": 639.5,
+            "y": 181.09375,
+            "width": 700,
+            "height": 38.5
+          },
+          "padding": "0px",
+          "header": null,
+          "heading": null
+        }
+      ],
+      "scroll": [
+        {
+          "name": "view",
+          "overflow": "auto",
+          "height": 856,
+          "content": 856,
+          "moved": false,
+          "outerDelta": 0
+        },
+        {
+          "name": "tree-rows",
+          "overflow": "auto",
+          "height": 411,
+          "content": 875,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "task-list scroll-body",
+          "overflow": "auto",
+          "height": 155,
+          "content": 826,
+          "moved": true,
+          "outerDelta": 0
+        },
+        {
+          "name": "prose",
+          "overflow": "auto",
+          "height": 776,
+          "content": 776,
+          "moved": false,
+          "outerDelta": 0
+        }
+      ]
+    },
+    {
+      "view": "Active Oath",
+      "theme": "dark",
+      "color": "rgb(35, 19, 52)",
+      "fill": "rgb(178, 147, 238)"
+    }
+  ],
+  "errors": []
+}

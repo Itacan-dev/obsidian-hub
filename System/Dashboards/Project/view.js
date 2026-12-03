@@ -2812,27 +2812,6 @@ const tasksTitle =
     });
 
 
-const tasksTitleIcon =
-    tasksTitle.createSpan({
-        cls:
-            "project-tasks-title-icon"
-    });
-
-
-window.hubSetIcon?.(
-    tasksTitleIcon,
-    "list-todo"
-);
-
-
-const tasksTitleText =
-    tasksTitle.createEl("h2", {
-        cls: "hub-panel-heading-label",
-        text:
-            "Tasks"
-    });
-
-
 const tasksBody =
     tasksPanel.createDiv({
         cls:
@@ -2862,8 +2841,9 @@ function applyPanelTaskEdit(edit) {
 tasksBody.hubTaskUi = window.hubCreateTaskUi?.(dv.component, tasksBody, edit => {
     applyPanelTaskEdit(edit);
 }, taskPanelRead?.actions);
-const projectTaskAdd = tasksBody.hubTaskUi?.addButton(tasksTitle, { root: projectRoot });
-window.hubSizeDashboardButton?.(projectTaskAdd, "top-actions");
+const projectTaskAdd = tasksBody.hubTaskUi?.addButton(tasksTitle, { root: projectRoot }, true);
+const taskGrouping = window.hubMountTaskGrouping(tasksTitle, { owner: dv.container, key: contextId, workspace: true,
+    render: renderTaskRows, signal: frame.signal });
 
 function taskLocation(
     path
@@ -2909,6 +2889,7 @@ async function readProjectTasks() {
 function renderTaskRows(refreshExpanded = true) {
     const focused = tasksBody.ownerDocument.activeElement;
     const previousRow = tasksBody.contains(focused) && focused.closest("[data-task-key]");
+    const disclosure = tasksBody.contains(focused) ? focused.dataset.taskDisclosure : null;
     const controls = "button, input, select, [tabindex='0']";
     const controlIndex = previousRow ? [...previousRow.querySelectorAll(controls)].indexOf(focused) : -1;
     const scrollTop = tasksBody.scrollTop;
@@ -2917,8 +2898,8 @@ function renderTaskRows(refreshExpanded = true) {
     if (controlIndex >= 0) {
         const row = [...tasksBody.querySelectorAll("[data-task-key]")]
             .find(el => el.dataset.taskKey === previousRow.dataset.taskKey);
-        (row?.querySelectorAll(controls)[controlIndex] ?? tasksTitle.querySelector("button"))?.focus({ preventScroll: true });
-    }
+        (row?.querySelectorAll(controls)[controlIndex] ?? taskGrouping.button)?.focus({ preventScroll: true });
+    } else if (disclosure) tasksBody.querySelector(`[data-task-disclosure="${disclosure}"]`)?.focus({ preventScroll: true });
 }
 
 function renderTaskRowsContent(refreshExpanded) {
@@ -2929,31 +2910,7 @@ function renderTaskRowsContent(refreshExpanded) {
         tasksBody.createDiv({ cls: "project-empty", text: "Loading tasks...", attr: { role: "status" } }); return;
     }
 
-    const { prioritized, ordinary: ordinaryTasks } = tasksBody.hubTaskUi?.partitionPlan?.(currentProjectTasks) ??
-        { prioritized: [], ordinary: currentProjectTasks };
-    const groups = tasksBody.hubTaskUi?.groups(ordinaryTasks) ?? window.hubTaskGroups?.(ordinaryTasks);
-    const openTasks = groups?.active ?? ordinaryTasks.filter(task => !task.completed);
-    const futureTasks = groups?.future ?? [];
-
-
-    const completedTasks =
-        ordinaryTasks.filter(
-            task =>
-                task.completed
-        );
-
-
-    
-
-
-    const openTaskCount =
-        openTasks.length;
-
-    if (
-        openTasks.length === 0 &&
-        completedTasks.length === 0 && futureTasks.length === 0 && !prioritized.length
-    ) {
-
+    if (!currentProjectTasks.length) {
         el(
             tasksBody,
             "div",
@@ -2965,16 +2922,11 @@ function renderTaskRowsContent(refreshExpanded) {
     }
 
 
-    function renderTask(
-        task,
-        completed,
-        target = tasksBody
-    ) {
-
+    function renderTask(target, task, inPlanSection) {
         if (tasksBody.hubTaskUi?.reuseRow(target, task)) return;
-        const { row, checkbox, textEl } = window.hubCreateTaskRow(target, task, completed);
+        const { row, checkbox, textEl } = window.hubCreateTaskRow(target, task, task.completed);
         tasksBody.hubTaskUi?.bind(row, textEl, task, () => task.path, {
-            inPlanSection: target !== tasksBody,
+            inPlanSection,
             locationWorkspace: isResourceContext ? { type: "resource", id: current.resourceType } : { type: "project", id: current.projectId }
         });
 
@@ -3006,54 +2958,7 @@ function renderTaskRowsContent(refreshExpanded) {
     }
 
 
-    tasksBody.hubTaskUi?.renderPlan?.(tasksBody, prioritized, (section, task) => renderTask(task, false, section));
-
-    // Open tasks first.
-
-    for (
-        const task
-        of openTasks
-    ) {
-
-        renderTask(
-            task,
-            false
-        );
-    }
-
-
-    if (tasksBody.hubTaskUi?.group) {
-        tasksBody.hubTaskUi.group("future", futureTasks, task => renderTask(task, false));
-        tasksBody.hubTaskUi.group("completed", completedTasks, task => renderTask(task, true));
-        return;
-    }
-
-    // Divider between open/completed.
-
-    if (
-        openTasks.length > 0 &&
-        completedTasks.length > 0
-    ) {
-
-        tasksBody.createDiv({
-            cls:
-                "project-task-divider"
-        });
-    }
-
-
-    // Completed tasks underneath.
-
-    for (
-        const task
-        of completedTasks
-    ) {
-
-        renderTask(
-            task,
-            true
-        );
-    }
+    tasksBody.hubTaskUi?.renderPanelTasks(tasksBody, currentProjectTasks, taskGrouping.state, renderTask);
 }
 
 
@@ -3304,43 +3209,8 @@ const progressHeader =
     });
 
 
-const progressTitle =
-    progressHeader.createDiv({
-        cls:
-            "project-panel-title project-progress-title"
-    });
-
-
-const progressTitleIcon =
-    progressTitle.createSpan({
-        cls:
-            "project-progress-title-icon"
-    });
-
-
-window.hubSetIcon?.(
-    progressTitleIcon,
-    "rocket"
-);
-
-
-progressTitle.createEl("h2", {
-    cls: "hub-panel-heading-label",
-    text:
-        "Progress"
-});
-
-
-const progressHeaderControls = progressHeader.createDiv({ cls: "hub-progress-header-actions" });
-const reportAction = window.hubCreatePanelAction(progressHeaderControls, "Report", () => window.hubLogProgress?.());
-const sizeReportAction = () => window.hubSizeDashboardButton?.(reportAction, "project-progress", window.hubGetHomeProjects?.() ?? []);
-sizeReportAction();
-if (app.metadataCache?.on && window.hubGetHomeProjects) {
-    dv.component.registerEvent(app.metadataCache.on("changed", sizeReportAction));
-    dv.component.registerEvent(app.metadataCache.on("resolved", sizeReportAction));
-    dv.component.registerEvent(app.vault.on("delete", sizeReportAction));
-}
-
+const reportAction = window.hubCreateIconAction(progressHeader, "Add report", "plus", () => window.hubLogProgress?.());
+reportAction.setAttribute("aria-haspopup", "dialog");
 
 const progressToolbar = root.ownerDocument.createElement("div");
 
@@ -4872,9 +4742,9 @@ function syncPanelExpansion() {
         return;
     }
     if (panelExpansion || grid.hidden || !window.hubMountExpansionHost) return;
-    const filesHeader = folderStack.querySelector(".hub-explorer-heading");
+    const filesHeader = workspaceExplorer.heading;
     filePreview = window.hubMountFilePreview?.({
-        panel: folderStack, signal: frame.signal, workspaceId: contextId,
+        panel: folderStack, header: filesHeader, signal: frame.signal, workspaceId: contextId,
         getSelection: workspaceExplorer.selectedFilePath, updateWidth: workspaceExplorer.updateWidth
     });
     if (filePreview) workspaceExplorer.previewFile = filePreview.show;
@@ -4882,9 +4752,10 @@ function syncPanelExpansion() {
         const workspace = { root: projectRoot, projectId: current.projectId, name: current.file.name,
             contextKind: isResourceContext ? "resource" : "project", resourceType: current.resourceType };
         expandedTasks = window.hubMountExpandedTasks?.({
-            panel: tasksPanel, compactBody: tasksBody, signal: frame.signal, stateOwner: dv.container, stateKey: contextId,
+            panel: tasksPanel, compactBody: tasksBody, signal: frame.signal, grouping: taskGrouping.state, groupButton: taskGrouping.button,
             workspace, readItems: () => currentProjectTasks.map(task => ({ task, owner: workspace })),
-            availability: () => taskPanelAvailability, reader: taskPanelRead, onEdit: applyPanelTaskEdit
+            availability: () => taskPanelAvailability, reader: taskPanelRead, onEdit: applyPanelTaskEdit,
+            onDisclosure: () => renderTaskRows(false)
         });
     }
     panelExpansion = window.hubMountExpansionHost({
@@ -4894,15 +4765,15 @@ function syncPanelExpansion() {
         stateKey: contextId,
         panels: [
             { element: folderStack, surface: filesHeader.parentElement, header: filesHeader, title: "Files", icon: "folder-tree",
-                compactHeading: [...filesHeader.querySelectorAll(":scope > .hub-explorer-icon, :scope > .hub-panel-heading-label")],
+                actions: [filePreview?.button, ...workspaceExplorer.headerActions],
                 onLayout: active => { filePreview?.setExpanded(active); workspaceExplorer.updateWidth(); },
                 scrollOwners: [...folderStack.querySelectorAll(".hub-explorer-tree, .hub-explorer-contents")] },
             { element: tasksPanel, header: tasksTitle, title: "Tasks", icon: "list-todo",
-                compactHeading: [tasksTitleIcon, tasksTitleText], actions: [projectTaskAdd], scrollOwners: [tasksBody],
+                actions: [taskGrouping.button, projectTaskAdd], scrollOwners: [tasksBody],
                 transitionBodies: expandedTasks && { compact: tasksBody, expanded: expandedTasks.host },
                 onExpandedChange: active => expandedTasks?.setExpanded(active) },
             { element: progressPanel, header: progressHeader, title: "Progress", icon: "rocket",
-                compactHeading: [progressTitle], actions: [progressHeaderControls],
+                actions: [reportAction],
                 onExpandedChange: active => progressHistory.setExpanded(active),
                 onLayout: scheduleProjectActivityHeight }
         ]

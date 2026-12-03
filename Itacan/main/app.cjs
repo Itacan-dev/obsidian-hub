@@ -1,4 +1,4 @@
-const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, protocol, session, shell } = require('electron');
+const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, nativeTheme, protocol, session, shell } = require('electron');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { openLibrary, atomicReplace, imageTypes } = require('./library.cjs');
@@ -148,7 +148,7 @@ async function start() {
   });
   function currentWork(id) {
     const selected = current(id);
-    if (work?.library !== selected) work = new LibraryWork(selected);
+    if (work?.library !== selected) work = new LibraryWork(selected, () => nativeTheme.shouldUseDarkColors);
     return work;
   }
   installDeviceShortcuts({handle:(channel,action)=>handle(channel,(...args)=>{
@@ -218,7 +218,7 @@ async function start() {
 
   const savedWindow = await readWindowBounds(app);
   win = new BrowserWindow({ width: 1160, height: 800, ...savedWindow.bounds, minWidth: 680, minHeight: 480, show: false,
-    title: 'Itacan', backgroundColor: '#f6f5ef', webPreferences: {
+    title: 'Itacan', webPreferences: {
       preload: path.join(__dirname, 'preload.cjs'), sandbox: true, contextIsolation: true, nodeIntegration: false, webviewTag: false
     } });
   rememberWindowBounds(app,win);

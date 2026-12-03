@@ -1,0 +1,53 @@
+    const dest=process.env.SPACING_REPORT, observe=await fs.readFile(path.join(dest,'observe.js'),'utf8'), samples=[];
+    const home='.check-target|.calendar-panel header button|#routes .button[aria-pressed=true]|.dashboard-cover|#navigation|#capture-bar|.dashboard-context input|.calendar-panel|.plan-panel|.work-panel:not(.plan-panel)|.progress-panel|.home-section.panel|.resource-grid|.calendar-panel header|.project-grid .empty|.task-check-target|.task-row input|.task-row|.progress-row|.progress-years button|.progress-years button:disabled|.segmented-controls button:first-child|.segmented-controls button:nth-child(2)|.segmented-controls button:last-child|.segmented-controls [aria-pressed=true]|#routes button|.project-grid .collection-card|.project-grid img|.project-grid .card-caption|.resource-grid .collection-card|.resource-grid img|.heat-day';
+    const modal='input.text-input|.type-body|dialog[open]|dialog[open] header|.dialog-actions|.dialog-actions .primary|.dialog-actions [data-destructive]|.divided-body|.task-preview|dialog[open] input|dialog[open] textarea|dialog[open] select|.icon-button|.icon-button svg|.report-card|.stat-card|.settings-fields';
+    const workspace='.workspace-cover|.files|.files header|.folder-browser|.divider|.file-row|.file-row[aria-selected=true]|.scoped-search input|.search-scope|.workspace-summary .work-panel|.workspace-summary .progress-panel|.explorer-tools button:disabled';
+    async function record(view,selectors,image){
+      await settle();
+      samples.push({view,...await page.evaluate('('+observe+')('+JSON.stringify(selectors)+(selectors===modal ? ',document.querySelectorAll("dialog[open]")[document.querySelectorAll("dialog[open]").length-1]' : '')+')')});
+      await fs.writeFile(path.join(dest,'standalone-'+theme+'.json'),JSON.stringify(samples,null,2));
+      if(image)await page.screenshot({path:path.join(dest,theme+'-'+image+'.png'),caret:'hide'});
+    }
+    await size(1440,900);
+    await openLibrary('Choose a folder',empty);await record('Empty Home',home);
+    await openLibrary('Empty library',populated);await record('Home',home,'home');
+    const card=page.locator('.project-grid .collection-card').first();
+    await card.hover();await record('Project card hover',home);
+    if(theme==='light')await card.screenshot({path:path.join(dest,'project-card-hover.png')});
+    await btn(task).first().click();await record('Task editor',modal,'task');
+    await db('Delete task').click();await record('Destructive confirmation',modal);await close();await close();
+    await btn('Settings').click();await record('Settings',modal);await close();
+    await btn('Edit plan').click();await record('Plan',modal);await db('Done').click();
+    await btn('Log progress').click();await record('Report',modal);await close();
+    const search=page.locator('.dashboard-context input');
+    await search.focus();await search.press('Tab');await page.keyboard.press('Shift+Tab');
+    await record('Keyboard search focus',home);
+    {
+      await size(752,800);
+      await page.locator('html').evaluate(e=>Object.assign(e.dataset,{density:'Compact',textSize:'Extra large'}));
+      const segment=page.locator('.home-section .segmented-controls button').last();
+      await segment.focus();await segment.press('Shift+Tab');await page.keyboard.press('Tab');
+      await record('Narrow compact enlarged keyboard segment',home);
+      if(theme==='light')await segment.screenshot({path:path.join(dest,'segment-focus.png')});
+      await page.locator('html').evaluate(e=>Object.assign(e.dataset,{density:'Comfortable',textSize:'Standard'}));
+      await size(1440,900);
+    }
+    await btn('Literature').click();await record('Resource',workspace);
+    await btn('Home').click();await btn('Canopy survey').click();await record('Project',workspace,'project');
+    const file=page.getByRole('option').filter({hasText:'Observations.md'});
+    await file.click();await record('Selected file',workspace);
+    await file.click({button:'right'});await record('File menu','.action-menu|.menu-row|.action-menu button|.action-menu :focus-visible');
+    await page.keyboard.press('Escape');await file.dblclick();await page.locator('.reading-title').waitFor();
+    await record('Desk','.desk-rail|.rail-panels .work-panel|.desk-grid > .divider|.tabs|.document-tools|.document-pane|.prose|.document-tab button');
+    await btn('Home').click();
+    await search.fill('Canopy');
+    await page.locator('.search-results [role=option]').first().waitFor();
+    await record('Open search results','.search-results|.search-results [role=option]');
+    await search.press('Escape');
+    // Simulate a rejected native picker. The renderer's normal error handler draws the notice.
+    await app.evaluate(({dialog})=>{dialog.showOpenDialog=async()=>{throw new Error('Disposable fixture notification');};});
+    await page.locator('#library-button').click();
+    await page.locator('#message').waitFor();
+    await record('Picker failure notice','#message');
+    await page.locator('#message').click();
+    if(errors.length)throw Error(JSON.stringify(errors));

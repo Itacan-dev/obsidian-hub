@@ -1,0 +1,26 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
+    '#e2e7de',
+    '#739083',
++   '#5e8071',
+-   '#5e8072',
+    '#4a6f60',
+    '#315c4b'
+  ]
+
+    at file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/design-lab.desktop.mjs:73:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ '#e2e7de', '#739083', '#5e8071', '#4a6f60', '#315c4b' ],
+  expected: [ '#e2e7de', '#739083', '#5e8072', '#4a6f60', '#315c4b' ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1

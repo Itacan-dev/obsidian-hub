@@ -1,4 +1,4 @@
-import { el, button, report } from '../ui/elements.js';
+import {el, button, report, icon} from '../ui/elements.js';
 import { splitLayout, splitPane, mountSplits } from './splits.js';
 import { resizeDivider } from './divider.js';
 import { onContext } from '../ui/menu.js';
@@ -209,7 +209,7 @@ export async function deskView(ctx, anchor) {
             activate(pane,path);await remember();await ctx.showDesk();
           });
           tab.title=tab.dataset.path=path;bindTab(tab,pane,path);
-          const close=button('',()=>closeTabs(pane,[path]),{variant:'tab-close',symbol:'close'});
+          const close=button('',()=>closeTabs(pane,[path]),{variant:'tab-close',symbol:'closeDocument'});
           close.title='Close '+name;close.setAttribute('aria-label',close.title);
           wrap.append(tab,close);
         }
@@ -274,12 +274,14 @@ export async function deskView(ctx, anchor) {
   }
   const railToggle = button('', async () => {
     layout.railClosed = !layout.railClosed; styleRail(); await remember();
-  },{symbol:'back',variant:'icon-button rail-toggle'});
+  },{variant:'icon-button rail-toggle'});
   function styleRail() {
     grid.classList.toggle('closed-rail',!!layout.railClosed);
     if (layout.railWidth) grid.style.setProperty('--rail-width',layout.railWidth+'px');
     else grid.style.removeProperty('--rail-width');
     railToggle.setAttribute('aria-expanded',String(!layout.railClosed));
+    const intent = layout.railClosed ? 'showRail' : 'hideRail';
+    if (railToggle.firstElementChild?.dataset.intent !== intent) railToggle.replaceChildren(icon(intent));
     railToggle.title = layout.railClosed ? 'Show workspace rail' : 'Hide workspace rail';
     railToggle.setAttribute('aria-label',railToggle.title);
   }

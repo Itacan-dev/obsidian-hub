@@ -1,0 +1,982 @@
+source,line,scope,selector,property,authored
+.obsidian/plugins/hub-project-menu/styles.css,13,,:where(.hub-color-scope),--hub-progress-today-border,"rgb(61, 61, 61)"
+.obsidian/plugins/hub-project-menu/styles.css,20,,:where(.hub-color-scope),--hub-oath-active-border,#8971dd
+.obsidian/plugins/hub-project-menu/styles.css,22,,:where(.hub-color-scope),--hub-oath-selection-border,#9c80f2
+.obsidian/plugins/hub-project-menu/styles.css,27,,:where(.hub-color-scope),--hub-oath-pledge-border,#8470bc
+.obsidian/plugins/hub-project-menu/styles.css,29,,:where(.hub-color-scope),--hub-oath-pledge-divider,#9c80f2
+.obsidian/plugins/hub-project-menu/styles.css,31,,:where(.hub-color-scope),--hub-oath-pinned-border,#6e5ebc
+.obsidian/plugins/hub-project-menu/styles.css,40,,:where(.hub-color-scope),--hub-color-fallback-tree-border,#454545
+.obsidian/plugins/hub-project-menu/styles.css,46,,:where(.hub-color-scope),--hub-color-fallback-shadow-small,#0003
+.obsidian/plugins/hub-project-menu/styles.css,47,,:where(.hub-color-scope),--hub-color-fallback-shadow-large,#0005
+.obsidian/plugins/hub-project-menu/styles.css,93,,body.theme-dark :where(.hub-color-scope),--hub-color-border,var(--hub-palette-neutral-30)
+.obsidian/plugins/hub-project-menu/styles.css,94,,body.theme-dark :where(.hub-color-scope),--hub-color-border-hover,var(--hub-palette-neutral-35)
+.obsidian/plugins/hub-project-menu/styles.css,95,,body.theme-dark :where(.hub-color-scope),--hub-color-border-focus,var(--hub-palette-neutral-40)
+.obsidian/plugins/hub-project-menu/styles.css,105,,body.theme-dark :where(.hub-color-scope),--hub-color-focus-ring,var(--hub-palette-neutral-60)
+.obsidian/plugins/hub-project-menu/styles.css,132,,body.theme-dark :where(.hub-color-scope),--hub-effect-input-shadow,"inset 0 .5px .5px .5px rgba(var(--hub-palette-white-rgb), .09), 0 2px 4px 0 rgba(var(--hub-palette-black-rgb), .15), 0 1px 1.5px 0 rgba(var(--hub-palette-black-rgb), .1), 0 1px 2px 0 rgba(var(--hub-palette-black-rgb), .2), 0 0 0 0 transparent"
+.obsidian/plugins/hub-project-menu/styles.css,133,,body.theme-dark :where(.hub-color-scope),--hub-effect-input-shadow-hover,"inset 0 .5px 1px .5px rgba(var(--hub-palette-white-rgb), .16), 0 2px 3px 0 rgba(var(--hub-palette-black-rgb), .3), 0 1px 1.5px 0 rgba(var(--hub-palette-black-rgb), .2), 0 1px 2px 0 rgba(var(--hub-palette-black-rgb), .4), 0 0 0 0 transparent"
+.obsidian/plugins/hub-project-menu/styles.css,134,,body.theme-dark :where(.hub-color-scope),--hub-effect-shadow-s,"0px 1px 2px rgba(var(--hub-palette-black-rgb), .121), 0px 3.4px 6.7px rgba(var(--hub-palette-black-rgb), .179), 0px 15px 30px rgba(var(--hub-palette-black-rgb), .3)"
+.obsidian/plugins/hub-project-menu/styles.css,135,,body.theme-dark :where(.hub-color-scope),--hub-effect-shadow-l,"0px 1.8px 7.3px rgba(var(--hub-palette-black-rgb), .071), 0px 6.3px 24.7px rgba(var(--hub-palette-black-rgb), .112), 0px 30px 90px rgba(var(--hub-palette-black-rgb), .2)"
+.obsidian/plugins/hub-project-menu/styles.css,136,,body.theme-dark :where(.hub-color-scope),--hub-effect-modal-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,137,,body.theme-dark :where(.hub-color-scope),--hub-effect-slider-thumb-shadow,"0 0px 2px 0px rgba(var(--hub-palette-black-rgb), .1), 0 2px 6px 0px rgba(var(--hub-palette-black-rgb), .1)"
+.obsidian/plugins/hub-project-menu/styles.css,138,,body.theme-dark :where(.hub-color-scope),--hub-effect-slider-thumb-shadow-hover,var(--hub-effect-slider-thumb-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,139,,body.theme-dark :where(.hub-color-scope),--hub-effect-slider-thumb-shadow-active,var(--hub-effect-slider-thumb-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,140,,body.theme-dark :where(.hub-color-scope),--hub-effect-slider-thumb-shadow-focus,"var(--hub-effect-slider-thumb-shadow-active), 0 0px 0px 2px var(--hub-color-border-focus)"
+.obsidian/plugins/hub-project-menu/styles.css,149,,body.theme-dark :where(.hub-color-scope),--background-modifier-border,var(--hub-color-border)
+.obsidian/plugins/hub-project-menu/styles.css,150,,body.theme-dark :where(.hub-color-scope),--background-modifier-border-hover,var(--hub-color-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,151,,body.theme-dark :where(.hub-color-scope),--background-modifier-border-focus,var(--hub-color-border-focus)
+.obsidian/plugins/hub-project-menu/styles.css,171,,body.theme-dark :where(.hub-color-scope),--modal-border-color,var(--hub-color-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,175,,body.theme-dark :where(.hub-color-scope),--checkbox-border-color,var(--hub-color-text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,176,,body.theme-dark :where(.hub-color-scope),--checkbox-border-color-hover,var(--hub-color-text-secondary)
+.obsidian/plugins/hub-project-menu/styles.css,178,,body.theme-dark :where(.hub-color-scope),--input-date-separator,var(--hub-color-text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,184,,body.theme-dark :where(.hub-color-scope),--divider-color,var(--hub-color-border)
+.obsidian/plugins/hub-project-menu/styles.css,185,,body.theme-dark :where(.hub-color-scope),--divider-color-hover,var(--hub-color-accent)
+.obsidian/plugins/hub-project-menu/styles.css,192,,body.theme-dark :where(.hub-color-scope),--menu-border-color,var(--hub-color-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,194,,body.theme-dark :where(.hub-color-scope),--prompt-border-color,var(--hub-color-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,200,,body.theme-dark :where(.hub-color-scope),--slider-thumb-border-color,var(--hub-color-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,214,,body.theme-dark :where(.hub-color-scope),--code-border-color,var(--hub-color-border)
+.obsidian/plugins/hub-project-menu/styles.css,216,,body.theme-dark :where(.hub-color-scope),--blockquote-border-color,var(--hub-color-accent)
+.obsidian/plugins/hub-project-menu/styles.css,219,,body.theme-dark :where(.hub-color-scope),--table-border-color,var(--hub-color-border)
+.obsidian/plugins/hub-project-menu/styles.css,220,,body.theme-dark :where(.hub-color-scope),--table-header-border-color,var(--hub-color-border)
+.obsidian/plugins/hub-project-menu/styles.css,223,,body.theme-dark :where(.hub-color-scope),--table-selection-border-color,var(--hub-color-accent)
+.obsidian/plugins/hub-project-menu/styles.css,232,,body.theme-dark :where(.hub-color-scope),--input-shadow,var(--hub-effect-input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,233,,body.theme-dark :where(.hub-color-scope),--input-shadow-hover,var(--hub-effect-input-shadow-hover)
+.obsidian/plugins/hub-project-menu/styles.css,234,,body.theme-dark :where(.hub-color-scope),--shadow-s,var(--hub-effect-shadow-s)
+.obsidian/plugins/hub-project-menu/styles.css,235,,body.theme-dark :where(.hub-color-scope),--shadow-l,var(--hub-effect-shadow-l)
+.obsidian/plugins/hub-project-menu/styles.css,236,,body.theme-dark :where(.hub-color-scope),--modal-shadow,var(--hub-effect-modal-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,237,,body.theme-dark :where(.hub-color-scope),--slider-thumb-shadow,var(--hub-effect-slider-thumb-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,238,,body.theme-dark :where(.hub-color-scope),--slider-thumb-shadow-hover,var(--hub-effect-slider-thumb-shadow-hover)
+.obsidian/plugins/hub-project-menu/styles.css,239,,body.theme-dark :where(.hub-color-scope),--slider-thumb-shadow-active,var(--hub-effect-slider-thumb-shadow-active)
+.obsidian/plugins/hub-project-menu/styles.css,240,,body.theme-dark :where(.hub-color-scope),--slider-thumb-shadow-focus,var(--hub-effect-slider-thumb-shadow-focus)
+.obsidian/plugins/hub-project-menu/styles.css,241,,body.theme-dark :where(.hub-color-scope),--tooltip-shadow,var(--hub-effect-shadow-s)
+.obsidian/plugins/hub-project-menu/styles.css,242,,body.theme-dark :where(.hub-color-scope),--menu-shadow,var(--hub-effect-shadow-s)
+.obsidian/plugins/hub-project-menu/styles.css,283,,body.theme-dark :where(.hub-color-scope),--background-modifier-box-shadow,"rgba(var(--hub-palette-black-rgb), .3)"
+.obsidian/plugins/hub-project-menu/styles.css,306,,.theme-light :where(.hub-color-scope),--hub-oath-active-border,#9e86db
+.obsidian/plugins/hub-project-menu/styles.css,332,,"body.theme-dark .hub-color-scope :is(.home-nav-button, .project-nav-button, .hub-capture-actions > button:not(.mod-cta,.mod-warning), .hub-task-dialog-actions > button:not(.mod-cta,.mod-warning), .hub-project-wizard-actions > button:not(.mod-cta,.mod-warning), .hub-project-advancement-actions > button:not(.mod-cta,.mod-warning)):focus-visible:where(:not(.hub-oath-dialog *, .hub-color-host-island, .hub-color-host-island *))",outline,2px solid var(--hub-color-focus-ring)
+.obsidian/plugins/hub-project-menu/styles.css,333,,"body.theme-dark .hub-color-scope :is(.home-nav-button, .project-nav-button, .hub-capture-actions > button:not(.mod-cta,.mod-warning), .hub-task-dialog-actions > button:not(.mod-cta,.mod-warning), .hub-project-wizard-actions > button:not(.mod-cta,.mod-warning), .hub-project-advancement-actions > button:not(.mod-cta,.mod-warning)):focus-visible:where(:not(.hub-oath-dialog *, .hub-color-host-island, .hub-color-host-island *))",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,334,,"body.theme-dark .hub-color-scope :is(.home-nav-button, .project-nav-button, .hub-capture-actions > button:not(.mod-cta,.mod-warning), .hub-task-dialog-actions > button:not(.mod-cta,.mod-warning), .hub-project-wizard-actions > button:not(.mod-cta,.mod-warning), .hub-project-advancement-actions > button:not(.mod-cta,.mod-warning)):focus-visible:where(:not(.hub-oath-dialog *, .hub-color-host-island, .hub-color-host-island *))",box-shadow,var(--input-shadow-hover)
+.obsidian/plugins/hub-project-menu/styles.css,337,,body.theme-dark .hub-color-scope .hub-presets-menu .menu-item:not(.is-disabled):focus-visible:where(:not(.hub-color-host-island *)),outline,2px solid var(--hub-color-focus-ring)
+.obsidian/plugins/hub-project-menu/styles.css,338,,body.theme-dark .hub-color-scope .hub-presets-menu .menu-item:not(.is-disabled):focus-visible:where(:not(.hub-color-host-island *)),outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,341,,body.theme-dark .hub-color-scope .hub-task-select-control > select:focus-visible:where(:not(.hub-color-host-island *)),outline,none
+.obsidian/plugins/hub-project-menu/styles.css,342,,body.theme-dark .hub-color-scope .hub-task-select-control > select:focus-visible:where(:not(.hub-color-host-island *)),box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,345,,"body.theme-dark .hub-color-scope :is(.hub-athena, .hub-athena-settings) input[type=checkbox]:focus-visible:where(:not(.hub-color-host-island *))",box-shadow,0 0 0 2px var(--hub-color-focus-ring)
+.obsidian/plugins/hub-project-menu/styles.css,361,,.hub-athena-turn,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,368,,.hub-athena-source,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,368,,.hub-athena-source,border-radius,var(--radius-s)
+.obsidian/plugins/hub-project-menu/styles.css,371,,.hub-athena-search-results,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,372,,.hub-athena-composer,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,377,,.hub-athena-source-modal .modal-content > h2:first-child,border-block-end,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,448,,.tooltip.hub-task-description-tooltip,border,0
+.obsidian/plugins/hub-project-menu/styles.css,478,,".hub-button-scope .hub-option-group > :is(button.is-active, button.is-selected, [aria-pressed=true], :has(> input[type=radio]:checked))",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,478,,".hub-button-scope .hub-option-group > :is(button.is-active, button.is-selected, [aria-pressed=true], :has(> input[type=radio]:checked))",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,481,,".hub-button-scope .hub-option-group > :is(button.is-active, button.is-selected, [aria-pressed=true], :has(> input[type=radio]:checked)):hover",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,499,,.hub-button-scope .hub-panel-selectors > button.is-active,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,544,,":where(.home-dashboard, .project-dashboard) .hub-history-icon svg",stroke-width,2
+.obsidian/plugins/hub-project-menu/styles.css,573,,.app-container .hub-oath-statusbar,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,574,,.app-container .hub-oath-statusbar,border,0
+.obsidian/plugins/hub-project-menu/styles.css,574,,.app-container .hub-oath-statusbar,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,581,,.hub-oath-control .hub-oath-button,border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,582,,.hub-oath-control .hub-oath-button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,586,,.hub-oath-control .hub-oath-button.is-active,border-color,"var(--hub-oath-active-border, #8971dd)"
+.obsidian/plugins/hub-project-menu/styles.css,588,,.theme-light .hub-oath-control .hub-oath-button.is-active,border-color,"var(--hub-oath-active-border, #9e86db)"
+.obsidian/plugins/hub-project-menu/styles.css,589,,.hub-oath-control .hub-oath-button.is-scheduled,border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,599,,.hub-oath-control .hub-daily-brief-button:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,599,,.hub-oath-control .hub-daily-brief-button:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,606,,.hub-oath-section,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,613,,.hub-oath-setup > .hub-oath-section,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,614,,.hub-oath-setup > .hub-oath-section:first-of-type,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,620,,.hub-button-scope .hub-oath-choice,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,620,,.hub-button-scope .hub-oath-choice,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,624,,.hub-oath-choice:has(:focus-visible),outline,"2px solid var(--hub-oath-focus, #9c80f2)"
+.obsidian/plugins/hub-project-menu/styles.css,624,,.hub-oath-choice:has(:focus-visible),outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,627,,.hub-oath-choice input[type=radio],clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,628,,.hub-oath-choice input[type=radio],border,0
+.obsidian/plugins/hub-project-menu/styles.css,628,,.hub-oath-choice input[type=radio],box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,649,,.hub-oath-dialog button[aria-pressed=true],border-color,"var(--hub-oath-selection-border, #9c80f2)"
+.obsidian/plugins/hub-project-menu/styles.css,650,,.hub-oath-dialog button[aria-pressed=true],box-shadow,"inset 0 0 0 1px var(--hub-oath-selection-border, #9c80f2)"
+.obsidian/plugins/hub-project-menu/styles.css,656,,.hub-oath-editor-label,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,657,,.hub-oath-schedule-editor,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,659,,.hub-oath-schedule-editor .hub-oath-start-input,border,0
+.obsidian/plugins/hub-project-menu/styles.css,659,,.hub-oath-schedule-editor .hub-oath-start-input,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,659,,.hub-oath-schedule-editor .hub-oath-start-input,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,659,,.hub-oath-schedule-editor .hub-oath-start-input,outline,none
+.obsidian/plugins/hub-project-menu/styles.css,671,,.hub-oath-choice .hub-oath-custom input,border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,672,,.hub-oath-choice .hub-oath-custom input,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,672,,.hub-oath-choice .hub-oath-custom input,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,673,,.hub-oath-choice .hub-oath-custom input,appearance,textfield
+.obsidian/plugins/hub-project-menu/styles.css,675,,".hub-oath-custom input::-webkit-inner-spin-button, .hub-oath-custom input::-webkit-outer-spin-button",appearance,none
+.obsidian/plugins/hub-project-menu/styles.css,678,,.hub-button-scope button.hub-oath-duration-unit,border,0
+.obsidian/plugins/hub-project-menu/styles.css,678,,.hub-button-scope button.hub-oath-duration-unit,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,694,,.hub-oath-selected,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,694,,.hub-oath-selected,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,706,,.hub-button-scope .hub-oath-remove-task,border,0
+.obsidian/plugins/hub-project-menu/styles.css,706,,.hub-button-scope .hub-oath-remove-task,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,707,,.hub-button-scope .hub-oath-remove-task,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,709,,.hub-button-scope .hub-oath-remove-task:hover,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,710,,.hub-oath-remove-task:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,710,,.hub-oath-remove-task:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,716,,.hub-button-scope .hub-oath-actions .mod-cta,border-color,"var(--hub-oath-action-background, #7150cc)"
+.obsidian/plugins/hub-project-menu/styles.css,721,,.hub-oath-review .hub-oath-section,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,722,,.hub-oath-review .hub-oath-section:first-of-type,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,724,,.hub-oath-row-group,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,724,,.hub-oath-row-group,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,727,,.hub-oath-review-row + .hub-oath-review-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,729,,.hub-oath-row-icon svg,stroke-width,1.7
+.obsidian/plugins/hub-project-menu/styles.css,735,,.hub-oath-pledge,border,"1px solid var(--hub-oath-pledge-border, #8470bc)"
+.obsidian/plugins/hub-project-menu/styles.css,735,,.hub-oath-pledge,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,736,,.hub-oath-pledge > .hub-oath-row-icon,border-right,"1px solid color-mix(in srgb, var(--hub-oath-pledge-divider, #9c80f2) 35%, transparent)"
+.obsidian/plugins/hub-project-menu/styles.css,745,,.hub-oath-pinned,border,"1px solid var(--hub-oath-pinned-border, #6e5ebc)"
+.obsidian/plugins/hub-project-menu/styles.css,745,,.hub-oath-pinned,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,752,,.hub-oath-pinned .hub-planned-task-row + .hub-planned-task-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,781,,.hub-planned-task-row + .hub-planned-task-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,790,,.hub-task-necessity-bar,border-radius,2px
+.obsidian/plugins/hub-project-menu/styles.css,855,,.hub-button-scope button.hub-task-steps-toggle,border,0
+.obsidian/plugins/hub-project-menu/styles.css,855,,.hub-button-scope button.hub-task-steps-toggle,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,860,,".hub-button-scope button.hub-task-steps-toggle:enabled:is(:hover, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,860,,".hub-button-scope button.hub-task-steps-toggle:enabled:is(:hover, :active)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,863,,.hub-button-scope button.hub-task-steps-toggle:focus-visible,outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,863,,.hub-button-scope button.hub-task-steps-toggle:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,865,,.hub-task-steps-chevron svg,stroke-width,1.5
+.obsidian/plugins/hub-project-menu/styles.css,867,,.hub-task-steps-toggle:not(.is-empty-steps) .hub-task-steps-chevron svg,stroke-width,"var(--icon-stroke, 2)"
+.obsidian/plugins/hub-project-menu/styles.css,904,,".hub-task-step-item > input[type=checkbox], .hub-task-step > input[type=checkbox]",--checkbox-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,920,,.hub-button-scope button.hub-task-group-toggle,border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,921,,.hub-button-scope button.hub-task-group-toggle,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,932,,".hub-button-scope button.hub-task-group-toggle:enabled:is(:hover, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,933,,".hub-button-scope button.hub-task-group-toggle:enabled:is(:hover, :active)",border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,939,,.hub-task-group-chevron svg,stroke-width,1.5
+.obsidian/plugins/hub-project-menu/styles.css,946,,.hub-planned-task-row .hub-task-markdown:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,946,,.hub-planned-task-row .hub-task-markdown:focus-visible,outline-offset,3px
+.obsidian/plugins/hub-project-menu/styles.css,946,,.hub-planned-task-row .hub-task-markdown:focus-visible,border-radius,3px
+.obsidian/plugins/hub-project-menu/styles.css,955,,.hub-button-scope button.hub-task-description-indicator,border,0
+.obsidian/plugins/hub-project-menu/styles.css,956,,.hub-button-scope button.hub-task-description-indicator,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,960,,".hub-button-scope button.hub-task-description-indicator:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1016,,.hub-task-live-fields,--hub-task-card-border,1px
+.obsidian/plugins/hub-project-menu/styles.css,1023,,.hub-task-card-container,border,var(--hub-task-card-border) solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1023,,.hub-task-card-container,border-radius,"var(--radius-m, 8px)"
+.obsidian/plugins/hub-project-menu/styles.css,1033,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1033,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1053,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action):disabled",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1061,,.hub-task-config-group,border-radius,"var(--button-radius, var(--radius-s, 4px))"
+.obsidian/plugins/hub-project-menu/styles.css,1065,,.hub-button-scope .hub-task-live-fields .hub-task-config-group.is-expanded > button.hub-task-config-action:enabled,border-radius,"var(--button-radius, var(--radius-s, 4px))"
+.obsidian/plugins/hub-project-menu/styles.css,1081,,.hub-task-config-section .hub-task-popover-actions,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1087,,.hub-task-config-section.hub-task-date-endpoint .hub-task-date-surface,border-radius,"var(--input-radius, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1092,,".hub-task-config-section.hub-task-date-endpoint .hub-task-date-surface > input:is(:focus,:focus-visible)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1092,,".hub-task-config-section.hub-task-date-endpoint .hub-task-date-surface > input:is(:focus,:focus-visible)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1092,,".hub-task-config-section.hub-task-date-endpoint .hub-task-date-surface > input:is(:focus,:focus-visible)",border-color,var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1111,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .project-task-text::before",border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,1114,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .project-task-text[role=button]:focus-visible",outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1114,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .project-task-text[role=button]:focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1116,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action):enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1118,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",--input-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1118,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",--input-shadow-focus,none
+.obsidian/plugins/hub-project-menu/styles.css,1118,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",--input-border-width,0
+.obsidian/plugins/hub-project-menu/styles.css,1118,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",--input-border-width-focus,0
+.obsidian/plugins/hub-project-menu/styles.css,1120,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1120,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1120,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1123,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input:is(:focus,:focus-visible)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1123,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input:is(:focus,:focus-visible)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1123,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-card-edit-input:is(:focus,:focus-visible)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1126,,.hub-task-live-fields .project-task-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus),outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1126,,.hub-task-live-fields .project-task-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus),outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1126,,.hub-task-live-fields .project-task-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus),border-radius,3px
+.obsidian/plugins/hub-project-menu/styles.css,1130,,.hub-button-scope .hub-task-live-fields .hub-task-step-item > button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1130,,.hub-button-scope .hub-task-live-fields .hub-task-step-item > button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1138,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-step-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus)",outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1138,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-step-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus)",outline-offset,1px
+.obsidian/plugins/hub-project-menu/styles.css,1138,,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .hub-task-step-text:has(.hub-task-card-edit-input.hub-keyboard-focus:focus)",border-radius,3px
+.obsidian/plugins/hub-project-menu/styles.css,1155,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1155,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1156,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus-visible",outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1156,,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1166,,.hub-task-live-fields .hub-task-step-items .hub-task-inline-action > span:first-child svg,stroke-width,2
+.obsidian/plugins/hub-project-menu/styles.css,1168,,".hub-button-scope .hub-task-live-fields .hub-task-step-item > button:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1174,,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > :is(.hub-task-step-drag-handle, .hub-task-step-remove)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1174,,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > :is(.hub-task-step-drag-handle, .hub-task-step-remove)",border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,1174,,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > :is(.hub-task-step-drag-handle, .hub-task-step-remove)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1181,,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > button:focus-visible",outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1181,,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > button:focus-visible",outline-offset,1px
+.obsidian/plugins/hub-project-menu/styles.css,1187,,.hub-task-step-reorder-list > .is-pointer-dragging,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,1187,,.hub-task-step-reorder-list > .is-pointer-dragging,box-shadow,"0 3px 12px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.3)"
+.obsidian/plugins/hub-project-menu/styles.css,1220,,.hub-task-reorder-status,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,1243,,.hub-task-section,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1247,,".hub-task-form :is(button,input,select,textarea):focus-visible",outline,2px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1247,,".hub-task-form :is(button,input,select,textarea):focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1260,,.hub-task-form button.hub-task-clear-necessity,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1260,,.hub-task-form button.hub-task-clear-necessity,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1262,,.hub-task-form button.hub-task-clear-necessity:enabled:hover,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1266,,.hub-task-necessity-choice .hub-task-necessity-bar,border-radius,999px
+.obsidian/plugins/hub-project-menu/styles.css,1268,,.hub-task-necessity-choice .hub-task-necessity-bar,box-shadow,0 0 0 1px var(--background-primary)
+.obsidian/plugins/hub-project-menu/styles.css,1294,,.hub-task-source,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1294,,.hub-task-source,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,1295,,.hub-task-dialog-actions,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1297,,.hub-button-scope .hub-task-dialog-actions .mod-cta,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1311,,.hub-task-title-row,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1312,,.hub-task-title-row,border-radius,"var(--input-radius, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1312,,.hub-task-title-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1316,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,--input-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1316,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,--input-shadow-focus,none
+.obsidian/plugins/hub-project-menu/styles.css,1316,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,--input-border-width,0
+.obsidian/plugins/hub-project-menu/styles.css,1316,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,--input-border-width-focus,0
+.obsidian/plugins/hub-project-menu/styles.css,1317,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1322,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1322,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input,outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1324,,".modal.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input:is(:focus,:focus-visible)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1324,,".modal.hub-task-compact-dialog .hub-task-form .hub-task-title-row > textarea.hub-task-title-input:is(:focus,:focus-visible)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1326,,.hub-task-title-row:has(.hub-task-title-input.hub-keyboard-focus:focus-visible),border-color,var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1327,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > input[type=checkbox]:focus-visible,outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1327,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > input[type=checkbox]:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1327,,.hub-task-compact-dialog .hub-task-form .hub-task-title-row > input[type=checkbox]:focus-visible,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1329,,.hub-task-title-row > input[type=checkbox],--checkbox-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,1341,,.hub-task-compact-fields .hub-task-step > input[type=checkbox],--checkbox-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,1344,,.hub-task-compact-fields .hub-task-step > input[type=text],border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,1344,,.hub-task-compact-fields .hub-task-step > input[type=text],box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1347,,".hub-task-compact-fields .hub-task-step > input[type=text]:is(:hover,:focus)",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1347,,".hub-task-compact-fields .hub-task-step > input[type=text]:is(:hover,:focus)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1354,,.hub-button-scope .hub-task-content .hub-task-step > button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1354,,.hub-button-scope .hub-task-content .hub-task-step > button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1357,,".hub-button-scope .hub-task-content .hub-task-step > button:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1365,,.hub-button-scope .hub-task-content button.hub-task-inline-action,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1365,,.hub-button-scope .hub-task-content button.hub-task-inline-action,border-radius,"var(--button-radius, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1366,,.hub-button-scope .hub-task-content button.hub-task-inline-action,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1373,,".hub-button-scope .hub-task-content button.hub-task-inline-action:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1382,,.hub-button-scope .hub-task-content button.hub-task-description-preview,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1383,,.hub-button-scope .hub-task-content button.hub-task-description-preview,border-radius,"var(--button-radius, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1383,,.hub-button-scope .hub-task-content button.hub-task-description-preview,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1389,,".hub-button-scope .hub-task-content button.hub-task-description-preview:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1396,,.hub-button-scope button.hub-task-property,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1396,,.hub-button-scope button.hub-task-property,border-radius,"var(--button-radius, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1397,,.hub-button-scope button.hub-task-property,box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1399,,".hub-button-scope button.hub-task-property:enabled:is(:hover,:active)",border-color,var(--background-modifier-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,1406,,".hub-task-property .hub-task-necessity-bar, :is(.hub-task-popover,.hub-task-config-section) .hub-task-necessity-bar",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1406,,".hub-task-property .hub-task-necessity-bar, :is(.hub-task-popover,.hub-task-config-section) .hub-task-necessity-bar",outline,0
+.obsidian/plugins/hub-project-menu/styles.css,1406,,".hub-task-property .hub-task-necessity-bar, :is(.hub-task-popover,.hub-task-config-section) .hub-task-necessity-bar",border-radius,999px
+.obsidian/plugins/hub-project-menu/styles.css,1406,,".hub-task-property .hub-task-necessity-bar, :is(.hub-task-popover,.hub-task-config-section) .hub-task-necessity-bar",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1414,,.hub-task-popover,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1414,,.hub-task-popover,border-radius,"var(--radius-m, 8px)"
+.obsidian/plugins/hub-project-menu/styles.css,1415,,.hub-task-popover,box-shadow,"var(--shadow-l, 0 8px 28px var(--hub-color-fallback-shadow-large, #0005))"
+.obsidian/plugins/hub-project-menu/styles.css,1423,,.hub-task-popover.hub-button-scope .hub-task-popover-heading > button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1423,,.hub-task-popover.hub-button-scope .hub-task-popover-heading > button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1425,,".hub-task-popover.hub-button-scope .hub-task-popover-heading > button:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1428,,.hub-task-popover-date + .hub-task-popover-date,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1432,,.hub-task-date-endpoint .hub-task-date-surface > input,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1432,,.hub-task-date-endpoint .hub-task-date-surface > input,border-radius,"var(--input-radius,6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1454,,":is(.hub-task-popover,.hub-task-config-section).hub-button-scope button.hub-task-date-clear",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1454,,":is(.hub-task-popover,.hub-task-config-section).hub-button-scope button.hub-task-date-clear",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1457,,":is(.hub-task-popover,.hub-task-config-section).hub-button-scope button.hub-task-date-clear:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1458,,.hub-task-popover-actions,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1464,,.hub-button-scope button.hub-task-property-option,border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1464,,.hub-button-scope button.hub-task-property-option,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1465,,.hub-button-scope button.hub-task-property-option[aria-checked=true],border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1470,,".hub-task-popover.hub-capture-form-scope :is(button,input,select,textarea):focus-visible, .hub-task-compact-dialog .hub-task-form :is(button,input,select,textarea):focus-visible",outline,2px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1470,,".hub-task-popover.hub-capture-form-scope :is(button,input,select,textarea):focus-visible, .hub-task-compact-dialog .hub-task-form :is(button,input,select,textarea):focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1507,@media (forced-colors: none),body .hub-scrollbar::-webkit-scrollbar-thumb,border,solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,1507,@media (forced-colors: none),body .hub-scrollbar::-webkit-scrollbar-thumb,border-width,"var(--scrollbar-border-width, 3px 3px 3px 2px)"
+.obsidian/plugins/hub-project-menu/styles.css,1508,@media (forced-colors: none),body .hub-scrollbar::-webkit-scrollbar-thumb,border-radius,"var(--scrollbar-radius, 8px)"
+.obsidian/plugins/hub-project-menu/styles.css,1535,,.hub-button-scope.hub-capture-content button.mod-warning,border-color,"var(--hub-color-destructive, var(--color-red))"
+.obsidian/plugins/hub-project-menu/styles.css,1551,,.hub-button-scope button.hub-capture-clear,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1551,,.hub-button-scope button.hub-capture-clear,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1552,,.hub-capture-actions,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1559,,".hub-button-scope :is(.hub-capture-actions, .hub-task-dialog-actions, .hub-oath-actions, .hub-project-advancement-actions, .hub-project-wizard-actions) > button.mod-cta",border-width,0
+.obsidian/plugins/hub-project-menu/styles.css,1576,,":is(.hub-modal-separator, .hub-athena-source-modal)",--hub-modal-separator-space,16px
+.obsidian/plugins/hub-project-menu/styles.css,1583,,.hub-modal-separator,border-block-start,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1590,,.modal .hub-modal-header-region,border-block-end,0
+.obsidian/plugins/hub-project-menu/styles.css,1595,,.modal .hub-modal-footer-region,border-block-start,0
+.obsidian/plugins/hub-project-menu/styles.css,1606,,.hub-oath-setup > .hub-modal-body > .hub-oath-section,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,1607,,":is(.hub-oath-setup, .hub-oath-review) > .hub-modal-body > .hub-oath-section:first-of-type",border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,1613,,.hub-capture-notebook-plus-mark,border-radius,2px
+.obsidian/plugins/hub-project-menu/styles.css,1617,,.hub-capture-form-group,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1620,,.hub-quick-add-dialog .hub-capture-expanded,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1634,,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger, .hub-task-select-control)",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1634,,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger, .hub-task-select-control)",border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,1634,,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger, .hub-task-select-control)",box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1638,,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger):enabled:hover, .hub-button-scope .hub-task-select-control:has(> select:enabled):hover",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1639,,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger):enabled:hover, .hub-button-scope .hub-task-select-control:has(> select:enabled):hover",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1645,,.hub-button-scope .hub-task-select-control > select,appearance,none
+.obsidian/plugins/hub-project-menu/styles.css,1649,,.hub-button-scope .hub-task-select-control > select,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1649,,.hub-button-scope .hub-task-select-control > select,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1651,,".hub-button-scope .hub-task-select-control > select:is(:focus, :focus-visible)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1651,,".hub-button-scope .hub-task-select-control > select:is(:focus, :focus-visible)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1653,,.hub-task-select-control:has(> select:focus-visible),outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint)))"
+.obsidian/plugins/hub-project-menu/styles.css,1653,,.hub-task-select-control:has(> select:focus-visible),outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1658,,.hub-capture-workspace-thumbnail,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,1664,,.hub-capture-form-scope,--background-modifier-border-focus,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1664,,.hub-capture-form-scope,--input-border-width-focus,"var(--input-border-width, 1px)"
+.obsidian/plugins/hub-project-menu/styles.css,1664,,.hub-capture-form-scope,--input-shadow-focus,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1665,,".hub-button-scope.hub-capture-form-scope :where(input:not([type=checkbox], [type=radio]),textarea,select,button:not(.is-active,.is-selected,.mod-cta,.mod-warning,[aria-pressed=true])):focus",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1665,,".hub-button-scope.hub-capture-form-scope :where(input:not([type=checkbox], [type=radio]),textarea,select,button:not(.is-active,.is-selected,.mod-cta,.mod-warning,[aria-pressed=true])):focus",box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1665,,".hub-button-scope.hub-capture-form-scope :where(input:not([type=checkbox], [type=radio]),textarea,select,button:not(.is-active,.is-selected,.mod-cta,.mod-warning,[aria-pressed=true])):focus",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1666,,".hub-button-scope.hub-capture-form-scope :is(button,input,textarea,select):focus-visible",outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint)))"
+.obsidian/plugins/hub-project-menu/styles.css,1666,,".hub-button-scope.hub-capture-form-scope :is(button,input,textarea,select):focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1672,,.hub-capture-attachment,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1672,,.hub-capture-attachment,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1675,,.hub-capture-thumbnail,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,1676,,.hub-button-scope button.hub-capture-small-action,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1676,,.hub-button-scope button.hub-capture-small-action,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1676,,.hub-button-scope button.hub-capture-small-action,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1677,,".hub-button-scope button.hub-capture-small-action:enabled:is(:hover,:active)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,1677,,".hub-button-scope button.hub-capture-small-action:enabled:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1678,,.hub-button-scope button.hub-capture-small-action:focus,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1678,,.hub-button-scope button.hub-capture-small-action:focus,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1679,,.hub-button-scope button.hub-capture-small-action:focus-visible,outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint)))"
+.obsidian/plugins/hub-project-menu/styles.css,1679,,.hub-button-scope button.hub-capture-small-action:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1683,,.hub-button-scope button.hub-capture-attach,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1683,,.hub-button-scope button.hub-capture-attach,border-radius,"var(--input-radius, var(--radius-s, 6px))"
+.obsidian/plugins/hub-project-menu/styles.css,1684,,.hub-button-scope button.hub-capture-attach,box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1687,,".hub-button-scope button.hub-capture-attach:enabled:is(:hover, :active)",border-color,"var(--background-modifier-border-hover, var(--background-modifier-border))"
+.obsidian/plugins/hub-project-menu/styles.css,1688,,".hub-button-scope button.hub-capture-attach:enabled:is(:hover, :active)",box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1702,,.hub-inbox-list,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1702,,.hub-inbox-list,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1709,,.hub-button-scope .hub-inbox-row,border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1709,,.hub-button-scope .hub-inbox-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1710,,".hub-button-scope button.hub-inbox-row:not(.is-selected):is(:hover,:active)",border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1710,,".hub-button-scope button.hub-inbox-row:not(.is-selected):is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1711,,".hub-button-scope .hub-inbox-row.is-selected, .hub-button-scope .hub-inbox-row.is-selected:is(:hover,:active)",border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1711,,".hub-button-scope .hub-inbox-row.is-selected, .hub-button-scope .hub-inbox-row.is-selected:is(:hover,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1719,,.hub-inbox-completion-progress,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1719,,.hub-inbox-completion-progress,border-radius,2px
+.obsidian/plugins/hub-project-menu/styles.css,1721,,.hub-inbox-completion-segment,border-radius,1px
+.obsidian/plugins/hub-project-menu/styles.css,1724,,.hub-inbox-detail,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1724,,.hub-inbox-detail,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1737,,.hub-capture-source,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1746,,.hub-attention::after,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1746,,.hub-attention::after,box-shadow,"0 0 0 5px color-mix(in srgb, var(--hub-attention-color) 24%, transparent)"
+.obsidian/plugins/hub-project-menu/styles.css,1749,,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1749,,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit,box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1749,,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit,outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1751,,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit:focus-visible,outline,2px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1751,,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1753,,.hub-guidance-status,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,1770,,.hub-oath-control .hub-inbox-badge,border-radius,10px
+.obsidian/plugins/hub-project-menu/styles.css,1773,,".hub-oath-control :is(.hub-quick-add-button,.hub-inbox-button):focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1773,,".hub-oath-control :is(.hub-quick-add-button,.hub-inbox-button):focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,1780,,":is(.hub-capture-workspace-picker,.hub-oath-workspace-picker) .is-selected > :is(.home-project-surface,.home-resource-face)",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1784,,.hub-capture-location-picker .hub-explorer-search,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1784,,.hub-capture-location-picker .hub-explorer-search,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1785,,.hub-capture-location-picker .hub-explorer-search input[type=search].hub-explorer-search-input,border,0
+.obsidian/plugins/hub-project-menu/styles.css,1785,,.hub-capture-location-picker .hub-explorer-search input[type=search].hub-explorer-search-input,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1785,,.hub-capture-location-picker .hub-explorer-search input[type=search].hub-explorer-search-input,outline,none
+.obsidian/plugins/hub-project-menu/styles.css,1787,,.hub-capture-location-tree,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1787,,.hub-capture-location-tree,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,1788,,.hub-capture-location-group,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1789,,.hub-capture-location-group::before,border-left,"1px solid var(--background-modifier-border-hover, var(--hub-color-fallback-tree-border, #454545))"
+.obsidian/plugins/hub-project-menu/styles.css,1789,,.hub-capture-location-group::before,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1790,,.hub-button-scope button.hub-capture-location-row,border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1790,,.hub-button-scope button.hub-capture-location-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1795,,.hub-button-scope button.hub-capture-location-row.is-selected,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1796,,.hub-button-scope button.hub-capture-location-row:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1796,,.hub-button-scope button.hub-capture-location-row:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,1810,,".hub-button-scope button.hub-note-position-select:enabled:is(:hover,:active)",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1810,,".hub-button-scope button.hub-note-position-select:enabled:is(:hover,:active)",box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,1859,,.hub-image-placement-controls,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1860,,.hub-image-placement-controls,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,1869,,".hub-button-scope button:where(:not(.hub-button-plain)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true]))",border-width,1px
+.obsidian/plugins/hub-project-menu/styles.css,1870,,".hub-button-scope button:where(:not(.hub-button-plain)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true]))",border-style,solid
+.obsidian/plugins/hub-project-menu/styles.css,1871,,".hub-button-scope button:where(:not(.hub-button-plain)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true]))",border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,1872,,".hub-button-scope button:where(:not(.hub-button-plain)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true]))",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1878,,.hub-button-scope button.mod-cta,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,1879,,.hub-button-scope button.mod-cta:focus-visible,outline,2px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,1879,,.hub-button-scope button.mod-cta:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,1884,,".hub-button-scope button:where(:not(.hub-button-plain, .mod-cta, .mod-warning)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true]))",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1891,,".hub-button-scope button:where(:not(.hub-button-plain, .mod-cta, .mod-warning, .is-active, .is-selected)):enabled:hover, .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])):enabled:hover",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,1896,,".hub-button-scope button:where(:not(.hub-button-plain)):enabled:hover, .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])):enabled:hover",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1908,,.hub-button-scope button.hub-icon-action,border,"var(--hub-icon-action-border-width, 0px) solid transparent"
+.obsidian/plugins/hub-project-menu/styles.css,1909,,.hub-button-scope button.hub-icon-action,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,1911,,.hub-button-scope button.hub-icon-action,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1922,,button.hub-icon-action::before,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,1930,,".hub-button-scope button.hub-icon-action:enabled:is(:hover, :focus-visible, :active)",border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,1931,,".hub-button-scope button.hub-icon-action:enabled:is(:hover, :focus-visible, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,1942,,.hub-button-scope button.hub-icon-action:focus-visible,outline,"2px solid var(--hub-color-focus-ring, var(--interactive-accent))"
+.obsidian/plugins/hub-project-menu/styles.css,1943,,.hub-button-scope button.hub-icon-action:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,2450,,.hub-resource-folder-picker-row,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2451,,.hub-resource-folder-picker-row,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,2485,,.hub-data-audit-section,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2486,,.hub-data-audit-section,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,2491,,.hub-data-audit-section.is-warning,border-color,"var(--hub-color-warning, var(--color-orange))"
+.obsidian/plugins/hub-project-menu/styles.css,2549,,.hub-presets-chevron svg,stroke-width,2
+.obsidian/plugins/hub-project-menu/styles.css,2560,,":is(.home-progress-calendar, .project-progress-calendar)",border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2590,,":is(.home-progress-calendar, .project-progress-calendar) .heatmap-calendar-boxes li",border-radius,2px
+.obsidian/plugins/hub-project-menu/styles.css,2630,,.hub-button-scope .hub-heatmap-arrow,border,0
+.obsidian/plugins/hub-project-menu/styles.css,2630,,.hub-button-scope .hub-heatmap-arrow,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,2630,,.hub-button-scope .hub-heatmap-arrow,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,2641,,.hub-heatmap-arrow svg,stroke-width,2
+.obsidian/plugins/hub-project-menu/styles.css,2652,,.hub-presets-menu,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2653,,.hub-presets-menu,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,2654,,.hub-presets-menu,box-shadow,"0 6px 20px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.3)"
+.obsidian/plugins/hub-project-menu/styles.css,2661,,.hub-presets-menu .menu-item,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,2666,,".hub-presets-menu .menu-item:not(.is-disabled):is(:hover, :focus-visible, :focus-within)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,2689,,.hub-presets-menu button.hub-preset-more,border,0
+.obsidian/plugins/hub-project-menu/styles.css,2690,,.hub-presets-menu button.hub-preset-more,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,2691,,.hub-presets-menu button.hub-preset-more,border-radius,3px
+.obsidian/plugins/hub-project-menu/styles.css,2702,,.hub-preset-placeholder,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,2704,,.hub-preset-placeholder,outline,1px dashed var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2705,,.hub-preset-placeholder,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,2713,,".hub-presets-menu .hub-preset-list .menu-item.is-dragging, .hub-roadmap-phase-list .hub-roadmap-phase.is-pointer-dragging",box-shadow,"0 3px 12px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.3)"
+.obsidian/plugins/hub-project-menu/styles.css,2718,,.hub-presets-menu .menu-separator,border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2722,,.hub-preset-create-icon svg,stroke-width,2
+.obsidian/plugins/hub-project-menu/styles.css,2739,,.hub-home-cover-frame::after,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,2740,,.hub-home-cover-frame::after,box-shadow,inset 0 0 0 1px transparent
+.obsidian/plugins/hub-project-menu/styles.css,2744,,".hub-home-cover-frame:hover::after, .hub-home-cover-frame:focus-visible::after",box-shadow,inset 0 0 0 1px var(--background-modifier-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,2747,,.hub-home-cover-unavailable,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2747,,.hub-home-cover-unavailable,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,2761,,":where(.home-dashboard, .project-dashboard) .hub-task-editor",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2762,,":where(.home-dashboard, .project-dashboard) .hub-task-editor",border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,2795,,.home-project-card,border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,2796,,.home-project-card,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,2805,,.home-project-surface,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2806,,.home-project-surface,border-radius,inherit
+.obsidian/plugins/hub-project-menu/styles.css,2809,,.home-project-surface,box-shadow,"0 3px 9px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.15)"
+.obsidian/plugins/hub-project-menu/styles.css,2830,,.home-project-card:hover > .home-project-surface,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,2832,,.home-project-card:hover > .home-project-surface,box-shadow,"0 6px 18px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.22)"
+.obsidian/plugins/hub-project-menu/styles.css,2859,,".home-resource-card::before, .home-resource-card::after",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2860,,".home-resource-card::before, .home-resource-card::after",border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,2876,,.home-resource-card::before,box-shadow,"0 3px 9px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.12)"
+.obsidian/plugins/hub-project-menu/styles.css,2892,,.home-resource-card::after,box-shadow,"0 3px 9px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.14)"
+.obsidian/plugins/hub-project-menu/styles.css,2912,,.home-resource-face,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2913,,.home-resource-face,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,2916,,.home-resource-face,box-shadow,"0 3px 9px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.15)"
+.obsidian/plugins/hub-project-menu/styles.css,2933,,.home-resource-card:hover .home-resource-face,border-color,"color-mix( in srgb, var(--interactive-accent) 62%, var(--background-modifier-border) )"
+.obsidian/plugins/hub-project-menu/styles.css,2947,,.home-resource-card:hover .home-resource-face,box-shadow,"0 6px 15px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.2)"
+.obsidian/plugins/hub-project-menu/styles.css,2970,,.home-resource-thumbnail,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,2971,,.home-resource-thumbnail,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,3058,,.home-project-image,clip-path,"polygon( 30% 0%, 100% 0%, 100% 100%, 0% 100% )"
+.obsidian/plugins/hub-project-menu/styles.css,3076,,.project-task-row,border-radius,5px
+.obsidian/plugins/hub-project-menu/styles.css,3149,,":is(.home-project-card, .home-resource-card):focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3149,,":is(.home-project-card, .home-resource-card):focus-visible",outline-offset,4px
+.obsidian/plugins/hub-project-menu/styles.css,3154,,".home-project-card.is-oath-locked:hover > .home-project-surface, .home-resource-card.is-oath-locked:hover > .home-resource-face",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3155,,".home-project-card.is-oath-locked:hover > .home-project-surface, .home-resource-card.is-oath-locked:hover > .home-resource-face",box-shadow,"0 3px 9px rgba(var(--hub-palette-black-rgb, 0, 0, 0), .15)"
+.obsidian/plugins/hub-project-menu/styles.css,3158,,".is-oath-workspace > :is(.home-project-surface, .home-resource-face)",border-color,"var(--hub-oath-selection-border, #9c80f2)"
+.obsidian/plugins/hub-project-menu/styles.css,3161,,.hub-workspace-oath-state,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,3175,,.hub-card-plan-marker,border-radius,5px
+.obsidian/plugins/hub-project-menu/styles.css,3185,,":is(.hub-card-plan-marker, .hub-explorer-plan-marker)[data-plan-level=""indirect""]::before",border-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,3190,,":is(.home-project-card, .home-resource-card).is-directly-planned > :is(.home-project-surface, .home-resource-face), :is(.home-project-card, .home-resource-card).is-directly-planned:hover > :is(.home-project-surface, .home-resource-face)",border-color,"color-mix(in srgb, var(--interactive-accent) 68%, var(--background-modifier-border))"
+.obsidian/plugins/hub-project-menu/styles.css,3195,,.hub-oath-task-row,border,1px solid transparent
+.obsidian/plugins/hub-project-menu/styles.css,3195,,.hub-oath-task-row,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,3199,,".hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus)",--checkbox-border-color-hover,var(--checkbox-border-color)
+.obsidian/plugins/hub-project-menu/styles.css,3201,,".hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus)",border-color,"var(--checkbox-border-color, var(--background-modifier-border))"
+.obsidian/plugins/hub-project-menu/styles.css,3202,,".hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3202,,".hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,3205,,.hub-oath-task-row:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3205,,.hub-oath-task-row:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,3209,,.hub-oath-task-options .hub-oath-task-option,border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3209,,.hub-oath-task-options .hub-oath-task-option,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,3214,,.hub-oath-task-row.is-selected,--checkbox-border-color,var(--text-on-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3314,,.hub-project-wizard-shortcut-row,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3318,,.hub-project-wizard-shortcut-row,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,3458,,.hub-project-advancement-divider,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3488,,.hub-project-advancement-row,border,0
+.obsidian/plugins/hub-project-menu/styles.css,3632,,.hub-project-advancement-score.is-selected,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3653,,".hub-project-advancement-modal :is(.hub-report-card, .hub-project-advancement-row)",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3654,,".hub-project-advancement-modal :is(.hub-report-card, .hub-project-advancement-row)",border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,3665,,".hub-report-card > .hub-report-evidence, .hub-report-focus",border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3673,,.hub-project-advancement-row > .hub-report-evidence + .hub-project-advancement-choices,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3682,,.hub-report-heading,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3717,,.hub-report-no-activity,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3718,,.hub-report-evidence > .hub-report-no-activity:first-child,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,3719,,.hub-report-evidence > .hub-report-activity:first-child,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,3720,,.hub-report-activity,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3724,,.hub-report-activity > summary,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,3727,,.hub-project-advancement-modal .hub-report-activity > summary,border,0
+.obsidian/plugins/hub-project-menu/styles.css,3727,,.hub-project-advancement-modal .hub-report-activity > summary,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3736,,".hub-report-activity > summary:focus-visible, .hub-report-task-list:focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3736,,".hub-report-activity > summary:focus-visible, .hub-report-task-list:focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,3741,,.hub-report-activity-list .hub-report-evidence-row + .hub-report-evidence-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3753,,.hub-brief-section-heading,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3759,,.hub-brief-details,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3761,,.hub-button-scope .hub-brief-file,border,0
+.obsidian/plugins/hub-project-menu/styles.css,3761,,.hub-button-scope .hub-brief-file,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3761,,.hub-button-scope .hub-brief-file,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,3761,,.hub-button-scope .hub-brief-file,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3765,,".hub-brief-next, .hub-brief-earlier",border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3767,,.hub-button-scope .hub-brief-primary,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3773,,.hub-button-scope .hub-brief-day,border,0
+.obsidian/plugins/hub-project-menu/styles.css,3773,,.hub-button-scope .hub-brief-day,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,3773,,.hub-button-scope .hub-brief-day,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3774,,.hub-brief-day + .hub-brief-day,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3779,,".hub-oath-control .hub-music-button:focus-visible, .hub-oath-control .hub-settings-button:focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3779,,".hub-oath-control .hub-music-button:focus-visible, .hub-oath-control .hub-settings-button:focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,3786,,.hub-settings-sidebar,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3789,,.hub-button-scope .hub-settings-category,border,0
+.obsidian/plugins/hub-project-menu/styles.css,3789,,.hub-button-scope .hub-settings-category,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3792,,.hub-settings-category:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3792,,.hub-settings-category:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,3798,,.hub-settings-section,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3809,,.hub-settings-segments > .is-selected,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3811,,.hub-settings-swatches > button,border-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,3811,,.hub-settings-swatches > button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3812,,.hub-settings-swatch.is-selected,outline,2px solid var(--text-normal)
+.obsidian/plugins/hub-project-menu/styles.css,3812,,.hub-settings-swatch.is-selected,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,3814,,.hub-settings-empty-section,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3886,,.hub-button-scope .hub-lifecycle-history-row,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,3887,,.hub-button-scope .hub-lifecycle-history-row,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3889,,.hub-button-scope .hub-lifecycle-history-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,3933,,.hub-statistics-fill,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,3944,,.hub-statistics-gridline,stroke,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,3944,,.hub-statistics-gridline,stroke-width,1
+.obsidian/plugins/hub-project-menu/styles.css,3946,,.hub-statistics-bar.is-selected,stroke,var(--text-normal)
+.obsidian/plugins/hub-project-menu/styles.css,3946,,.hub-statistics-bar.is-selected,stroke-width,1
+.obsidian/plugins/hub-project-menu/styles.css,3948,,.hub-statistics-metrics > div,border-radius,"var(--radius-m, 8px)"
+.obsidian/plugins/hub-project-menu/styles.css,3953,,.hub-statistics-project-list table,border-collapse,collapse
+.obsidian/plugins/hub-project-menu/styles.css,3961,,.hub-statistics-comparison circle,stroke-width,14
+.obsidian/plugins/hub-project-menu/styles.css,3962,,.hub-statistics-donut-base,stroke,var(--hub-statistics-resource-color)
+.obsidian/plugins/hub-project-menu/styles.css,3963,,.hub-statistics-donut-projects,stroke,var(--hub-statistics-project-color)
+.obsidian/plugins/hub-project-menu/styles.css,3966,,.hub-statistics-dot,border-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,3967,,".hub-statistics-modal :is(button, select, summary, [tabindex]):focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,3967,,".hub-statistics-modal :is(button, select, summary, [tabindex]):focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,3990,,.hub-statistics-sr-only,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,3990,,.hub-statistics-sr-only,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4047,,.hub-expansion-host,--hub-dashboard-panel-border,1px
+.obsidian/plugins/hub-project-menu/styles.css,4091,,.hub-expansion-host .hub-dashboard-panel,border-width,var(--hub-dashboard-panel-border)
+.obsidian/plugins/hub-project-menu/styles.css,4099,,.hub-expansion-header-band,margin-inline,calc(var(--hub-panel-header-inset) - var(--hub-panel-inset) - var(--hub-dashboard-panel-border))
+.obsidian/plugins/hub-project-menu/styles.css,4255,,.hub-task-location-branch > summary::before,border,solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,4256,,.hub-task-location-branch > summary::before,border-width,0 1px 1px 0
+.obsidian/plugins/hub-project-menu/styles.css,4262,,".hub-task-location-thumbnail :is(img, svg)",border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,4274,,.hub-task-in-plan,border-inline-start,"1px solid color-mix(in srgb, var(--interactive-accent) 68%, var(--background-modifier-border))"
+.obsidian/plugins/hub-project-menu/styles.css,4325,,".hub-context-bar, .hub-context-bar.project-shortcuts",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4325,,".hub-context-bar, .hub-context-bar.project-shortcuts",border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4329,,.hub-context-bar .hub-task-mode:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4329,,.hub-context-bar .hub-task-mode:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,4336,,".hub-context-bar .hub-context-search input[type=""search""].hub-context-search-input",border,0
+.obsidian/plugins/hub-project-menu/styles.css,4336,,".hub-context-bar .hub-context-search input[type=""search""].hub-context-search-input",border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,4336,,".hub-context-bar .hub-context-search input[type=""search""].hub-context-search-input",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4336,,".hub-context-bar .hub-context-search input[type=""search""].hub-context-search-input",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,4339,,.hub-context-bar .hub-task-primary-modes,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4342,,.hub-context-bar .hub-task-mode.is-active,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4346,,.hub-context-results,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4346,,.hub-context-results,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4351,,.hub-context-result,border-radius,5px
+.obsidian/plugins/hub-project-menu/styles.css,4358,,.hub-context-status,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,4367,,.hub-task-filter-row,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4367,,.hub-task-filter-row,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4371,,.hub-task-column,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4371,,.hub-task-column,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4377,,.hub-button-scope .hub-full-task-card,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4377,,.hub-button-scope .hub-full-task-card,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,4385,,.hub-full-location,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4385,,.hub-full-location,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4390,,.hub-button-scope button.hub-task-column-add,border,1px dashed var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4390,,.hub-button-scope button.hub-task-column-add,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4394,,".hub-task-table-panel, .hub-task-calendar-panel, .hub-task-timeline-panel",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4394,,".hub-task-table-panel, .hub-task-calendar-panel, .hub-task-timeline-panel",border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4395,,.hub-full-task-table,border-collapse,collapse
+.obsidian/plugins/hub-project-menu/styles.css,4396,,".hub-full-task-table th, .hub-full-task-table td",border,0
+.obsidian/plugins/hub-project-menu/styles.css,4396,,".hub-full-task-table th, .hub-full-task-table td",border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4398,,.hub-full-task-table tr:last-child td,border-bottom,0
+.obsidian/plugins/hub-project-menu/styles.css,4406,,.hub-task-sort,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4406,,.hub-task-sort,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4413,,.hub-full-steps,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4413,,.hub-full-steps,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4415,,.hub-full-steps progress,appearance,none
+.obsidian/plugins/hub-project-menu/styles.css,4415,,.hub-full-steps progress,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4415,,.hub-full-steps progress,border-radius,"var(--size-4-1, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4420,,.hub-task-location-group,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4420,,.hub-task-location-group,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4421,,.hub-task-location-children > .hub-task-location-group,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4421,,.hub-task-location-children > .hub-task-location-group,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,4421,,.hub-task-location-children > .hub-task-location-group,border-left,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4422,,.hub-task-location-heading,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4422,,.hub-task-location-heading,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4426,,.hub-button-scope .hub-location-task,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4431,,.hub-task-date-toolbar,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4437,,.hub-task-weekday,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4438,,.hub-task-calendar-day,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4438,,.hub-task-calendar-day,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4439,,.hub-task-calendar-day:nth-child(7n),border-right,0
+.obsidian/plugins/hub-project-menu/styles.css,4441,,.hub-task-calendar-day.is-today,box-shadow,"inset 0 0 0 1px color-mix(in srgb, var(--interactive-accent) 50%, transparent)"
+.obsidian/plugins/hub-project-menu/styles.css,4445,,.hub-task-calendar-day-heading .hub-task-icon-button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4445,,.hub-task-calendar-day-heading .hub-task-icon-button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4453,,.hub-task-timeline-row,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4454,,.hub-task-timeline-row:last-of-type,border-bottom,0
+.obsidian/plugins/hub-project-menu/styles.css,4455,,.hub-task-timeline-name,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4462,,.hub-task-timeline-month,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4462,,.hub-task-timeline-month,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4465,,.hub-task-timeline-bar,border,"1px solid color-mix(in srgb, var(--interactive-accent) 80%, var(--hub-color-fixed-white, white))"
+.obsidian/plugins/hub-project-menu/styles.css,4465,,.hub-task-timeline-bar,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,4465,,.hub-task-timeline-bar,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4466,,.hub-task-timeline-bar.is-must,border-color,"var(--hub-color-importance-must, var(--color-red))"
+.obsidian/plugins/hub-project-menu/styles.css,4467,,.hub-task-timeline-bar.is-should,border-color,"var(--hub-color-importance-should, var(--color-yellow))"
+.obsidian/plugins/hub-project-menu/styles.css,4468,,.hub-task-timeline-bar.is-due,border-radius,2px
+.obsidian/plugins/hub-project-menu/styles.css,4469,,.hub-task-timeline-bar.is-start,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4469,,.hub-task-timeline-bar.is-start,border-left,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4469,,.hub-task-timeline-bar.is-start,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,4472,,.hub-task-timeline-today::before,border-radius,50%
+.obsidian/plugins/hub-project-menu/styles.css,4502,,.hub-planning-toolbar,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4518,,.hub-task-phase,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4518,,.hub-task-phase,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,4520,,.project-panel.hub-roadmap-panel,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4520,,.project-panel.hub-roadmap-panel,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4523,,.hub-roadmap-row,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4524,,.hub-roadmap-label,border-right,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4532,,.hub-roadmap-month,border-left,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4532,,.hub-roadmap-month,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4537,,.hub-button-scope button.hub-roadmap-milestone,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4537,,.hub-button-scope button.hub-roadmap-milestone,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4538,,.hub-roadmap-diamond polygon,stroke,none
+.obsidian/plugins/hub-project-menu/styles.css,4540,,.hub-button-scope button.hub-roadmap-milestone-caption,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4540,,.hub-button-scope button.hub-roadmap-milestone-caption,border,"1px solid color-mix(in srgb, var(--interactive-accent) 28%, transparent)"
+.obsidian/plugins/hub-project-menu/styles.css,4540,,.hub-button-scope button.hub-roadmap-milestone-caption,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,4542,,.hub-roadmap-leaders,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4543,,.hub-roadmap-leaders path,stroke,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4543,,.hub-roadmap-leaders path,stroke-width,1
+.obsidian/plugins/hub-project-menu/styles.css,4546,,.hub-button-scope button.hub-roadmap-phase-name,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4546,,.hub-button-scope button.hub-roadmap-phase-name,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4549,,.hub-button-scope button.hub-roadmap-drag-handle,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4549,,.hub-button-scope button.hub-roadmap-drag-handle,border-radius,3px
+.obsidian/plugins/hub-project-menu/styles.css,4549,,.hub-button-scope button.hub-roadmap-drag-handle,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4559,,".hub-roadmap-drag-handle:focus-visible, .hub-roadmap-phase-name:focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4559,,".hub-roadmap-drag-handle:focus-visible, .hub-roadmap-phase-name:focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,4560,,.hub-roadmap-status,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,4562,,.hub-button-scope button.hub-roadmap-phase-bar,border,"1px solid color-mix(in srgb, var(--hub-phase-color) 65%, var(--text-normal))"
+.obsidian/plugins/hub-project-menu/styles.css,4562,,.hub-button-scope button.hub-roadmap-phase-bar,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,4562,,.hub-button-scope button.hub-roadmap-phase-bar,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4570,,.hub-phase-task-item,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4612,,.hub-roadmap-milestone-caption:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4612,,.hub-roadmap-milestone-caption:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4617,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea)",--background-modifier-border-focus,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4618,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea)",--input-border-width-focus,"var(--input-border-width, 1px)"
+.obsidian/plugins/hub-project-menu/styles.css,4619,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea)",--input-shadow-focus,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,4622,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea):is(:focus, :focus-visible)",border-color,var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4622,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea):is(:focus, :focus-visible)",box-shadow,var(--input-shadow)
+.obsidian/plugins/hub-project-menu/styles.css,4622,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea):is(:focus, :focus-visible)",outline,none
+.obsidian/plugins/hub-project-menu/styles.css,4626,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea).hub-keyboard-focus:focus:focus-visible",outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint)))"
+.obsidian/plugins/hub-project-menu/styles.css,4626,,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea).hub-keyboard-focus:focus:focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4630,,":is(.home-dashboard, .project-dashboard) .hub-actionable-row:focus-visible",outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,4630,,":is(.home-dashboard, .project-dashboard) .hub-actionable-row:focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,4713,,.hub-music-artwork,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4715,,.hub-music-now,border-left,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4717,,.hub-music-now-artwork,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4722,,".hub-music-player > :is(iframe, webview, div)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,4722,,".hub-music-player > :is(iframe, webview, div)",border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4745,,.hub-music-library-row,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4745,,.hub-music-library-row,border-radius,"var(--radius-s, 6px)"
+.obsidian/plugins/hub-project-menu/styles.css,4769,@container hub-music (max-width: 560px),.hub-music-now,border-left,0
+.obsidian/plugins/hub-project-menu/styles.css,4769,@container hub-music (max-width: 560px),.hub-music-now,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4784,,.hub-atlas-overview,border-radius,10px
+.obsidian/plugins/hub-project-menu/styles.css,4803,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input, textarea, select)",border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4803,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input, textarea, select)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4803,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input, textarea, select)",border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,4805,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button",border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4805,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button",border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,4805,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4807,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(button, input, select, textarea):focus-visible",outline,2px solid var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4807,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(button, input, select, textarea):focus-visible",outline-offset,3px
+.obsidian/plugins/hub-project-menu/styles.css,4813,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select), :is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select):is(:hover, :focus, :focus-visible, :active, :disabled)",border-color,var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4813,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select), :is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select):is(:hover, :focus, :focus-visible, :active, :disabled)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4815,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select):is(:focus, :focus-visible)",border-color,var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4815,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select):is(:focus, :focus-visible)",outline,2px solid var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4815,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(input[type], input, textarea, select):is(:focus, :focus-visible)",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4819,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) input[type=checkbox]",appearance,auto
+.obsidian/plugins/hub-project-menu/styles.css,4820,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:is(:hover, :focus, :focus-visible, :active)",border-color,var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4820,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:is(:hover, :focus, :focus-visible, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4821,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:focus-visible",outline,2px solid var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4821,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4823,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button.hub-atlas-primary",border-color,var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4825,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button.hub-atlas-primary:disabled",border-color,var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4827,,.hub-atlas-home section,border-top,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4831,,.hub-atlas-card,border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4831,,.hub-atlas-card,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,4832,,.hub-atlas-card .hub-atlas-destination-link,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4837,,.hub-atlas-settings-shell > nav,border-right,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4838,,.hub-atlas-settings-shell > nav button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4842,,.hub-atlas-site-row,border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4842,,.hub-atlas-site-row,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,4845,,".hub-atlas-badge, .hub-atlas-category-chip",border-radius,5px
+.obsidian/plugins/hub-project-menu/styles.css,4847,,".hub-atlas-draft, .hub-atlas-onboarding:not(:empty)",border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4847,,".hub-atlas-draft, .hub-atlas-onboarding:not(:empty)",border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4853,,.hub-atlas-exact-hosts,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,4861,,.hub-atlas-vault-status,border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4861,,.hub-atlas-vault-status,border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,4863,,.hub-atlas-vault-actions,border-top,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4867,,".hub-atlas-draft-conflict:not(:empty), .hub-atlas-recovery-draft",border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4867,,".hub-atlas-draft-conflict:not(:empty), .hub-atlas-recovery-draft",border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,4871,@container atlas-settings (max-width: 700px),.hub-atlas-settings-shell > nav,border-right,0
+.obsidian/plugins/hub-project-menu/styles.css,4871,@container atlas-settings (max-width: 700px),.hub-atlas-settings-shell > nav,border-bottom,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4878,@media (max-width: 720px),.hub-atlas-settings-shell > nav,border-right,0
+.obsidian/plugins/hub-project-menu/styles.css,4878,@media (max-width: 720px),.hub-atlas-settings-shell > nav,border-bottom,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4883,,.hub-settings-panel.hub-atlas-overview .hub-atlas-settings-shell > nav,border-right,0
+.obsidian/plugins/hub-project-menu/styles.css,4883,,.hub-settings-panel.hub-atlas-overview .hub-atlas-settings-shell > nav,border-bottom,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4885,,".hub-atlas-settings-shell > nav button[data-pending-count]:not([data-pending-count=""""])::after",border-radius,12px
+.obsidian/plugins/hub-project-menu/styles.css,4890,,.hub-atlas-pending-link,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4890,,.hub-atlas-pending-link,border-radius,5px
+.obsidian/plugins/hub-project-menu/styles.css,4891,,".hub-atlas-replace-draft, .hub-atlas-proposal-occupancy:not(:empty), .hub-atlas-operation-feedback:not(:empty), .hub-atlas-draft-feedback:not(:empty)",border,"1px solid var(--atlas-line, var(--background-modifier-border))"
+.obsidian/plugins/hub-project-menu/styles.css,4891,,".hub-atlas-replace-draft, .hub-atlas-proposal-occupancy:not(:empty), .hub-atlas-operation-feedback:not(:empty), .hub-atlas-draft-feedback:not(:empty)",border-radius,7px
+.obsidian/plugins/hub-project-menu/styles.css,4892,,.hub-atlas-request,border-bottom,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4894,,.hub-atlas-overview [aria-invalid=true],outline,2px solid #a85138
+.obsidian/plugins/hub-project-menu/styles.css,4894,,.hub-atlas-overview [aria-invalid=true],outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4896,,.hub-atlas-edit-session,border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4896,,.hub-atlas-edit-session,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,4912,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) summary:focus-visible",outline,2px solid var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4912,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) summary:focus-visible",outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4914,,.hub-atlas-panel,border,1px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4914,,.hub-atlas-panel,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,4920,,.hub-atlas-settings-section:focus-visible,outline,2px solid var(--atlas-olive)
+.obsidian/plugins/hub-project-menu/styles.css,4920,,.hub-atlas-settings-section:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,4922,,.hub-atlas-badge,border,1px solid currentColor
+.obsidian/plugins/hub-project-menu/styles.css,4923,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is([data-tone=error], [data-state=BLACKLISTED], [data-state=MANAGED_BLACKLISTED])",border-color,var(--atlas-error)
+.obsidian/plugins/hub-project-menu/styles.css,4924,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is([data-tone=warning], [data-tone=unresolved], [data-state=WAITING], [data-state=COOLDOWN], [data-state=EXPIRED], [data-state=STALE], [data-state=UNRESOLVED])",border-color,var(--atlas-warning)
+.obsidian/plugins/hub-project-menu/styles.css,4925,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is([data-tone=success], [data-state=READY], [data-state=CONFIRMATION_REQUIRED], [data-state=WHITELISTED], [data-state=ACTIVE_GRANT])",border-color,var(--atlas-success)
+.obsidian/plugins/hub-project-menu/styles.css,4926,,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) [data-tone=unresolved]",border-style,dashed
+.obsidian/plugins/hub-project-menu/styles.css,4927,,.hub-atlas-pending-row,border-left,3px solid var(--atlas-line)
+.obsidian/plugins/hub-project-menu/styles.css,4929,,.hub-atlas-overview [aria-invalid=true],outline-color,var(--atlas-error)
+.obsidian/plugins/hub-project-menu/styles.css,4930,,.hub-atlas-announcement,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,4930,,.hub-atlas-announcement,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4953,,.hub-task-location-task-name:focus-visible,outline,"1px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus))"
+.obsidian/plugins/hub-project-menu/styles.css,4953,,.hub-task-location-task-name:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,4953,,.hub-task-location-task-name:focus-visible,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4956,,.tooltip.hub-detail-tooltip.hub-task-location-title-tooltip,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4956,,.tooltip.hub-detail-tooltip.hub-task-location-title-tooltip,border-radius,"var(--tooltip-radius, var(--radius-m, 8px))"
+.obsidian/plugins/hub-project-menu/styles.css,4956,,.tooltip.hub-detail-tooltip.hub-task-location-title-tooltip,box-shadow,"var(--tooltip-shadow, var(--shadow-s, 0 2px 8px var(--hub-color-fallback-shadow-small, #0003)))"
+.obsidian/plugins/hub-project-menu/styles.css,4958,,.hub-task-location-dialog .hub-task-dialog-actions,border-top,0
+.obsidian/plugins/hub-project-menu/styles.css,4960,,.hub-task-location-body > .hub-task-location-section,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4964,,.hub-button-scope button.hub-task-location-workspace-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4966,,.hub-task-popover.hub-task-location-workspaces,box-shadow,"var(--shadow-s, 0 2px 8px var(--hub-color-fallback-shadow-small, #0003))"
+.obsidian/plugins/hub-project-menu/styles.css,4968,,.hub-task-location-workspaces h3,border-bottom,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4969,,.hub-task-location-workspace-group + .hub-task-location-workspace-group,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4971,,.hub-task-location-breadcrumbs,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4971,,.hub-task-location-breadcrumbs,border-radius,var(--radius-m)
+.obsidian/plugins/hub-project-menu/styles.css,4972,,".hub-task-location-dialog .hub-task-location-breadcrumbs button, .hub-task-location-note",border,0
+.obsidian/plugins/hub-project-menu/styles.css,4972,,".hub-task-location-dialog .hub-task-location-breadcrumbs button, .hub-task-location-note",border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4974,,".hub-task-location-dialog .hub-task-location-breadcrumbs button:is(:hover, :active, :focus), .hub-task-location-dialog .hub-task-location-breadcrumbs button",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4978,,.hub-task-location-entries,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,4978,,.hub-task-location-entries,border-radius,var(--radius-m)
+.obsidian/plugins/hub-project-menu/styles.css,4980,,.hub-button-scope button.hub-task-location-entry,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4980,,.hub-button-scope button.hub-task-location-entry,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4980,,.hub-button-scope button.hub-task-location-entry,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4982,,".hub-button-scope button.hub-task-location-entry:is(:hover, :focus, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4984,,".hub-button-scope button.hub-task-location-entry.is-selected, .hub-button-scope button.hub-task-location-entry.is-selected:is(:hover,:focus-visible,:active)",border-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,4984,,".hub-button-scope button.hub-task-location-entry.is-selected, .hub-button-scope button.hub-task-location-entry.is-selected:is(:hover,:focus-visible,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4985,,".hub-button-scope button.hub-task-location-entry:focus-visible, .hub-task-location-workspace-row:focus-visible",outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus))"
+.obsidian/plugins/hub-project-menu/styles.css,4985,,".hub-button-scope button.hub-task-location-entry:focus-visible, .hub-task-location-workspace-row:focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,4986,,.hub-task-location-dialog .hub-task-location-breadcrumbs button:focus-visible,outline,"1px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus))"
+.obsidian/plugins/hub-project-menu/styles.css,4986,,.hub-task-location-dialog .hub-task-location-breadcrumbs button:focus-visible,outline-offset,0
+.obsidian/plugins/hub-project-menu/styles.css,4994,,.hub-button-scope button.hub-task-location-trigger,border,0
+.obsidian/plugins/hub-project-menu/styles.css,4995,,.hub-button-scope button.hub-task-location-trigger,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,4995,,.hub-button-scope button.hub-task-location-trigger,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,4998,,".hub-button-scope button.hub-task-location-trigger:is(:hover, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5001,,.hub-button-scope.hub-capture-form-scope button.hub-task-location-trigger:focus,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5002,,.hub-button-scope button.hub-task-location-trigger:focus-visible,outline,"2px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus))"
+.obsidian/plugins/hub-project-menu/styles.css,5002,,.hub-button-scope button.hub-task-location-trigger:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,5020,,.hub-route-accessible-separator,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,5020,,.hub-route-accessible-separator,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5052,,".hub-color-scope :is(.home-progress-calendar, .project-progress-calendar) .heatmap-calendar-boxes .today",border-color,"var(--hub-progress-today-border, rgb(61, 61, 61))"
+.obsidian/plugins/hub-project-menu/styles.css,5059,,.hub-button-scope .hub-settings-color-toggle,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5059,,.hub-button-scope .hub-settings-color-toggle,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5059,,.hub-button-scope .hub-settings-color-toggle,border-radius,var(--toggle-radius)
+.obsidian/plugins/hub-project-menu/styles.css,5062,,".hub-settings-color-toggle:focus-visible, .hub-settings-swatch:focus-visible",outline,"2px solid var(--hub-color-focus-ring, var(--text-normal))"
+.obsidian/plugins/hub-project-menu/styles.css,5062,,".hub-settings-color-toggle:focus-visible, .hub-settings-swatch:focus-visible",outline-offset,3px
+.obsidian/plugins/hub-project-menu/styles.css,5101,,.hub-progress-card,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5101,,.hub-progress-card,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,5103,,.hub-progress-card .hub-report-heading,border-bottom,0
+.obsidian/plugins/hub-project-menu/styles.css,5113,,.hub-oath-control .hub-oath-button:focus-visible,outline,2px solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5113,,.hub-oath-control .hub-oath-button:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,5138,,.hub-plan-note-excerpt,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5138,,.hub-plan-note-excerpt,border-radius,"var(--radius-s,4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5140,,.hub-plan-placeholder,border,1px dashed var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5142,,.hub-plan-announcement,clip-path,inset(50%)
+.obsidian/plugins/hub-project-menu/styles.css,5146,,.hub-plan-collection,border-left,var(--hub-content-rail-width) solid var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5149,,.hub-plan-row + .hub-plan-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5151,,".hub-plan-title,button.hub-plan-title",border,0
+.obsidian/plugins/hub-project-menu/styles.css,5151,,".hub-plan-title,button.hub-plan-title",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5152,,.hub-plan-title:focus-visible,outline,"2px solid var(--hub-color-focus-ring,var(--interactive-accent))"
+.obsidian/plugins/hub-project-menu/styles.css,5152,,.hub-plan-title:focus-visible,outline-offset,2px
+.obsidian/plugins/hub-project-menu/styles.css,5156,,.hub-plan-presentation .home-task-row,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5160,,.hub-plan-row button.hub-plan-hover,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5160,,.hub-plan-row button.hub-plan-hover,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5170,,.hub-plan-picker-row,border-radius,"var(--radius-s,4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5182,,".hub-plan-presentation[data-plan-context=""home""] > .hub-plan-collection:not(:has(.hub-plan-row))",border-left-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,5214,,button.hub-plan-legacy,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5214,,button.hub-plan-legacy,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5218,,.hub-button-scope .hub-plan-row > button.hub-plan-hover,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5218,,.hub-button-scope .hub-plan-row > button.hub-plan-hover,border-radius,4px
+.obsidian/plugins/hub-project-menu/styles.css,5218,,.hub-button-scope .hub-plan-row > button.hub-plan-hover,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5220,,".hub-button-scope .hub-plan-row > button.hub-plan-hover:enabled:is(:hover,:active,:focus-visible)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5221,,.hub-button-scope .hub-plan-row > button.hub-plan-hover:focus-visible,outline,1px solid var(--text-muted)
+.obsidian/plugins/hub-project-menu/styles.css,5221,,.hub-button-scope .hub-plan-row > button.hub-plan-hover:focus-visible,outline-offset,1px
+.obsidian/plugins/hub-project-menu/styles.css,5226,,.hub-plan-picker-tabs button,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,5226,,.hub-plan-picker-tabs button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5227,,.hub-plan-picker-tabs button:first-child,border-radius,6px 0 0 6px
+.obsidian/plugins/hub-project-menu/styles.css,5228,,.hub-plan-picker-tabs button:last-child,border-radius,0 6px 6px 0
+.obsidian/plugins/hub-project-menu/styles.css,5229,,.hub-plan-picker-tabs button + button,border-left,0
+.obsidian/plugins/hub-project-menu/styles.css,5231,,.hub-plan-picker .hub-task-location-breadcrumbs button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5231,,.hub-plan-picker .hub-task-location-breadcrumbs button,border-radius,"var(--radius-s,4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5231,,.hub-plan-picker .hub-task-location-breadcrumbs button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5234,,.hub-plan-picker .hub-task-location-breadcrumbs button:focus-visible,outline,"1px solid var(--hub-color-focus-ring,var(--background-modifier-border-focus))"
+.obsidian/plugins/hub-project-menu/styles.css,5234,,.hub-plan-picker .hub-task-location-breadcrumbs button:focus-visible,outline-offset,0
+.obsidian/plugins/hub-project-menu/styles.css,5239,,.hub-task-decorative-checkbox,border,"var(--checkbox-border-width,1px) solid var(--checkbox-border-color,var(--text-muted))"
+.obsidian/plugins/hub-project-menu/styles.css,5239,,.hub-task-decorative-checkbox,border-radius,"var(--checkbox-radius,4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5243,,.hub-plan-picker-row:focus-visible,outline,"2px solid var(--hub-color-focus-ring,var(--text-muted))"
+.obsidian/plugins/hub-project-menu/styles.css,5243,,.hub-plan-picker-row:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,5249,,".hub-plan-picker[data-category=""file""] .hub-plan-picker-body",border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5249,,".hub-plan-picker[data-category=""file""] .hub-plan-picker-body",border-radius,var(--radius-m)
+.obsidian/plugins/hub-project-menu/styles.css,5254,,.hub-plan-review-list,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5254,,.hub-plan-review-list,border-radius,var(--radius-s)
+.obsidian/plugins/hub-project-menu/styles.css,5258,@media (forced-colors:active),".hub-plan-picker-row:is(.is-new,.is-in-plan)",outline,1px solid Highlight
+.obsidian/plugins/hub-project-menu/styles.css,5258,@media (forced-colors:active),".hub-plan-picker-row:is(.is-new,.is-in-plan)",outline-offset,-1px
+.obsidian/plugins/hub-project-menu/styles.css,5271,,.hub-plan-home-footer,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5272,,.hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)),border,0
+.obsidian/plugins/hub-project-menu/styles.css,5272,,.hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)),border-radius,var(--radius-s)
+.obsidian/plugins/hub-project-menu/styles.css,5272,,.hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)),box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5274,,".hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)):enabled:is(:hover,:focus,:active)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,5274,,".hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)):enabled:is(:hover,:focus,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5283,,.hub-plan-history-entry + .hub-plan-history-entry,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5284,,.hub-button-scope button.hub-plan-history-row,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5284,,.hub-button-scope button.hub-plan-history-row,border-radius,0
+.obsidian/plugins/hub-project-menu/styles.css,5284,,.hub-button-scope button.hub-plan-history-row,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5285,,".hub-button-scope button.hub-plan-history-row:enabled:is(:hover,:focus-visible,:active)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,5285,,".hub-button-scope button.hub-plan-history-row:enabled:is(:hover,:focus-visible,:active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5305,,.hub-plan-editor-scroll > .hub-plan-collection.is-empty-plan,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5325,,.hub-oath-plan-prompt,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5326,,.hub-oath-plan-prompt,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,5329,,.hub-oath-plan-prompt,box-shadow,var(--shadow-s)
+.obsidian/plugins/hub-project-menu/styles.css,5333,,.hub-oath-plan-prompt-row + .hub-oath-plan-prompt-row,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5378,,.hub-plans-pane,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5379,,.hub-plans-pane,border-radius,8px
+.obsidian/plugins/hub-project-menu/styles.css,5381,,.hub-plans-pane.is-today,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5401,,.hub-plans-day-record + .hub-plans-day-record,border-top,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5452,,.hub-planner-card,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5452,,.hub-planner-card,border-radius,"var(--radius-m, 8px)"
+.obsidian/plugins/hub-project-menu/styles.css,5454,,.hub-planner-card.is-selected,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5457,,.hub-planner-card-title button,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5458,,.hub-planner-card-title button,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5467,,.hub-planner-card .hub-plan-collection:not(:has(.hub-plan-row)),border-left-color,transparent
+.obsidian/plugins/hub-project-menu/styles.css,5468,,.hub-button-scope .hub-planner-add,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5468,,.hub-button-scope .hub-planner-add,box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5469,,".hub-button-scope .hub-planner-add:enabled:is(:hover,:focus-visible)",border-color,var(--background-modifier-border-hover)
+.obsidian/plugins/hub-project-menu/styles.css,5519,,".hub-button-scope :is(.home-nav-button, .project-nav-button)[aria-current=""page""]",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5536,,.home-projects .home-resource-card:hover:not(.is-oath-locked) > .home-resource-face,border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5556,,.hub-plans .hub-plans-day-record,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5557,,.hub-plans .hub-plans-day-record,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,5562,,".hub-plans .hub-plans-day-record.is-active-plan, .hub-button-scope .hub-plans button.hub-plans-record.is-active-plan",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5569,,.hub-plans-summary-card,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5570,,.hub-plans-summary-card,border-radius,6px
+.obsidian/plugins/hub-project-menu/styles.css,5574,,.hub-plans-summary-card:has(.is-active-plan),border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5576,,.hub-button-scope .hub-plans-summary-card > button.hub-plans-record,border,0
+.obsidian/plugins/hub-project-menu/styles.css,5593,,.hub-plans-day-record .hub-plan-collection:not(:has(.hub-plan-row)),border,0
+.obsidian/plugins/hub-project-menu/styles.css,5654,,.hub-button-scope .hub-calendar-month-grid > button.hub-calendar-month-day,border,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5655,,.hub-button-scope .hub-calendar-month-grid > button.hub-calendar-month-day,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5660,,".hub-button-scope .hub-calendar-month-grid > button[aria-pressed=""true""]",border-color,var(--interactive-accent)
+.obsidian/plugins/hub-project-menu/styles.css,5667,@container hub-calendar (min-width: 740px),.hub-calendar-content.is-week .hub-calendar-event-day,border-inline-end,1px solid var(--background-modifier-border)
+.obsidian/plugins/hub-project-menu/styles.css,5706,,".hub-button-scope button.hub-panel-add:focus-visible, .hub-button-scope .hub-panel-selectors > button:focus-visible",outline,"2px solid var(--hub-color-focus-ring, var(--interactive-accent))"
+.obsidian/plugins/hub-project-menu/styles.css,5707,,".hub-button-scope button.hub-panel-add:focus-visible, .hub-button-scope .hub-panel-selectors > button:focus-visible",outline-offset,-2px
+.obsidian/plugins/hub-project-menu/styles.css,5739,,.hub-dashboard-segments,border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5748,,".hub-button-scope .hub-dashboard-segments > button, .hub-button-scope .hub-dashboard-segments > button:enabled:is(:hover, :focus-visible, :active)",border,0
+.obsidian/plugins/hub-project-menu/styles.css,5749,,".hub-button-scope .hub-dashboard-segments > button, .hub-button-scope .hub-dashboard-segments > button:enabled:is(:hover, :focus-visible, :active)",border-radius,"var(--radius-s, 4px)"
+.obsidian/plugins/hub-project-menu/styles.css,5750,,".hub-button-scope .hub-dashboard-segments > button, .hub-button-scope .hub-dashboard-segments > button:enabled:is(:hover, :focus-visible, :active)",box-shadow,none
+.obsidian/plugins/hub-project-menu/styles.css,5768,,.hub-button-scope .hub-dashboard-segments > button:focus-visible,outline,"2px solid var(--hub-color-focus-ring, var(--interactive-accent))"
+.obsidian/plugins/hub-project-menu/styles.css,5769,,.hub-button-scope .hub-dashboard-segments > button:focus-visible,outline-offset,-2px
+.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,1,,:root,--hub-dock-border,#55515e
+.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,4,,button,border,1px solid var(--hub-dock-border)
+.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,4,,button,border-radius,6px
+.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,5,,button:focus-visible,outline,2px solid var(--hub-dock-focus)
+.obsidian/plugins/hub-project-menu/lib/ui/oath-reminder/style.css,1,,"button,textarea",border,1px solid #555965
+.obsidian/plugins/hub-project-menu/lib/ui/oath-reminder/style.css,1,,"button,textarea",border-radius,6px
+System/Dashboards/Home/view.css,94,,.home-panel,border,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,95,,.home-panel,border-radius,8px
+System/Dashboards/Home/view.css,124,,.home-recent-row,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,125,,.home-recent-row,border-radius,5px
+System/Dashboards/Home/view.css,129,,.home-recent-row:last-child,border-bottom,none
+System/Dashboards/Home/view.css,360,,.home-project-overflow-indicator svg,stroke-width,2
+System/Dashboards/Home/view.css,404,,.home-resource-section,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,426,,".home-projects :is(.home-project-card, .home-resource-card):focus-visible",outline-offset,1px
+System/Dashboards/Home/view.css,512,,".home-project-card.is-dragging, .home-project-card.is-dragging:hover",border-color,var(--interactive-accent)
+System/Dashboards/Home/view.css,514,,".home-project-card.is-dragging, .home-project-card.is-dragging:hover",box-shadow,"0 12px 30px rgba(var(--hub-palette-black-rgb, 0, 0, 0), 0.32)"
+System/Dashboards/Home/view.css,528,,".home-project-card.is-drop-placeholder, .home-project-card.is-drop-placeholder:hover",border-color,var(--background-modifier-border-hover)
+System/Dashboards/Home/view.css,530,,".home-project-card.is-drop-placeholder, .home-project-card.is-drop-placeholder:hover",box-shadow,inset 0 0 0 1px var(--background-modifier-border)
+System/Dashboards/Home/view.css,538,,".home-project-card:is(.is-dragging, .is-drop-placeholder) > .home-project-surface",border-color,inherit
+System/Dashboards/Home/view.css,539,,".home-project-card:is(.is-dragging, .is-drop-placeholder) > .home-project-surface",box-shadow,none
+System/Dashboards/Home/view.css,615,,".home-project-card[data-project-status=""shelved""] .home-project-image",filter,grayscale(1)
+System/Dashboards/Home/view.css,649,,.home-shortcuts,border,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,653,,.home-shortcuts,border-radius,8px
+System/Dashboards/Home/view.css,794,,.home-calendar-row + .home-calendar-row::before,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,877,,.home-cover,border-radius,10px
+System/Dashboards/Home/view.css,902,,.home-task-row,border-radius,5px
+System/Dashboards/Home/view.css,969,,.home-task-divider,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,1297,,".home-progress-calendar .hub-progress-day:not(.is-future):hover, .home-progress-calendar .hub-progress-day:not(.is-future):focus-visible",box-shadow,inset 0 0 0 2px var(--interactive-accent)
+System/Dashboards/Home/view.css,1347,,.home-progress-report-row,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Home/view.css,1350,,.home-progress-report-row,border-radius,5px
+System/Dashboards/Project/view.css,43,,.project-cover,border-radius,10px
+System/Dashboards/Project/view.css,184,,.project-shortcuts,border,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,188,,.project-shortcuts,border-radius,8px
+System/Dashboards/Project/view.css,338,,.project-panel,border,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,342,,.project-panel,border-radius,8px
+System/Dashboards/Project/view.css,394,,.project-folder-header,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,470,,.project-folder-crumb.is-editing,outline,none
+System/Dashboards/Project/view.css,476,,.project-folder-crumb.is-editing,box-shadow,inset 0 -1px 0 var(--interactive-accent)
+System/Dashboards/Project/view.css,528,,.project-folder-toggle,border-radius,3px
+System/Dashboards/Project/view.css,546,,.project-folder-toggle:focus-visible,outline,1px solid var(--interactive-accent)
+System/Dashboards/Project/view.css,550,,.project-folder-toggle:focus-visible,outline-offset,2px
+System/Dashboards/Project/view.css,621,,.project-folder-resize-handle::after,border-radius,1px
+System/Dashboards/Project/view.css,673,,".project-folder-panel.is-drop-before::before, .project-folder-panel.is-drop-after::after",border-radius,2px
+System/Dashboards/Project/view.css,701,,".project-folder-header.is-item-drop-target, .project-folder-body.is-item-drop-target, .project-subfolder-row.is-item-drop-target, .project-folder-crumb.is-item-drop-target",box-shadow,inset 0 0 0 1px var(--interactive-accent)
+System/Dashboards/Project/view.css,707,,.project-folder-crumb.is-item-drop-target,border-radius,3px
+System/Dashboards/Project/view.css,790,,.project-browser-columns,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,809,,.project-browser-column,border,0
+System/Dashboards/Project/view.css,810,,.project-browser-column,border-radius,0
+System/Dashboards/Project/view.css,815,,.project-browser-column,box-shadow,none !important
+System/Dashboards/Project/view.css,829,,.project-browser-column + .project-browser-column,border-left,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,871,,.project-browser-time,border-left,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,888,,.project-browser-time,border-left,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,911,,.project-browser-row,border-radius,4px
+System/Dashboards/Project/view.css,1048,,".project-create-input.is-error, .project-folder-placeholder-input.is-error",border-color,"var(--hub-color-error, var(--color-red))"
+System/Dashboards/Project/view.css,1084,,.project-folder-placeholder,border-style,dashed
+System/Dashboards/Project/view.css,1107,,.project-folder-placeholder-input,border,0 !important
+System/Dashboards/Project/view.css,1108,,.project-folder-placeholder-input,border-radius,0
+System/Dashboards/Project/view.css,1113,,.project-folder-placeholder-input,box-shadow,none !important
+System/Dashboards/Project/view.css,1116,,.project-folder-placeholder-input,outline,none !important
+System/Dashboards/Project/view.css,1132,,.project-folder-placeholder-input:focus,box-shadow,none !important
+System/Dashboards/Project/view.css,1135,,.project-folder-placeholder-input:focus,outline,none !important
+System/Dashboards/Project/view.css,1155,,.project-folder-placeholder-input.is-error,box-shadow,"inset 0 -1px 0 var(--hub-color-error, var(--color-red)) !important"
+System/Dashboards/Project/view.css,1184,,.project-folder-panel.is-shared-resource,border-style,dashed
+System/Dashboards/Project/view.css,1185,,.project-folder-panel.is-shared-resource,border-color,"color-mix( in srgb, var(--interactive-accent) 35%, var(--background-modifier-border) )"
+System/Dashboards/Project/view.css,1267,,.project-task-divider,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1407,,".project-progress-calendar .hub-progress-day:not(.is-future):hover, .project-progress-calendar .hub-progress-day:not(.is-future):focus-visible",box-shadow,inset 0 0 0 2px var(--interactive-accent)
+System/Dashboards/Project/view.css,1451,,.project-activity-row,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1455,,.project-activity-row,border-radius,5px
+System/Dashboards/Project/view.css,1460,,.project-activity-row:last-child,border-bottom,none
+System/Dashboards/Project/view.css,1685,,.project-progress-report-row,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1688,,.project-progress-report-row,border-radius,5px
+System/Dashboards/Project/view.css,1757,,.hub-explorer-heading,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1758,,.hub-explorer-heading.hub-expansion-header,border-bottom,0
+System/Dashboards/Project/view.css,1764,,.hub-workspace-explorer > .hub-expansion-header-band::after,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1782,,.hub-explorer-search,border,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1783,,.hub-explorer-search,border-radius,6px
+System/Dashboards/Project/view.css,1791,,".hub-workspace-explorer .hub-explorer-search input[type=""search""].hub-explorer-search-input",border,0
+System/Dashboards/Project/view.css,1791,,".hub-workspace-explorer .hub-explorer-search input[type=""search""].hub-explorer-search-input",box-shadow,none
+System/Dashboards/Project/view.css,1791,,".hub-workspace-explorer .hub-explorer-search input[type=""search""].hub-explorer-search-input",outline,none
+System/Dashboards/Project/view.css,1812,,".hub-explorer-item, .hub-explorer-group",box-shadow,none
+System/Dashboards/Project/view.css,1820,,.hub-explorer-group::before,border-left,"1px solid var(--background-modifier-border-hover, var(--hub-color-fallback-tree-border, #454545))"
+System/Dashboards/Project/view.css,1822,,.hub-explorer-group::before,box-shadow,none
+System/Dashboards/Project/view.css,1834,,.hub-workspace-explorer .hub-explorer-tree-row,border,0
+System/Dashboards/Project/view.css,1835,,.hub-workspace-explorer .hub-explorer-tree-row,border-radius,5px
+System/Dashboards/Project/view.css,1844,,.hub-explorer-item:focus-visible,outline,none
+System/Dashboards/Project/view.css,1847,,".hub-explorer-item:focus-visible > .hub-explorer-tree-row, .hub-workspace-explorer :is(button, .hub-explorer-detail-row):focus-visible:where(:not(.hub-icon-action))",outline,1px solid var(--interactive-accent)
+System/Dashboards/Project/view.css,1847,,".hub-explorer-item:focus-visible > .hub-explorer-tree-row, .hub-workspace-explorer :is(button, .hub-explorer-detail-row):focus-visible:where(:not(.hub-icon-action))",outline-offset,-1px
+System/Dashboards/Project/view.css,1850,,.hub-workspace-explorer button.hub-button-plain:where(:not(.hub-icon-action)),box-shadow,none
+System/Dashboards/Project/view.css,1850,,.hub-workspace-explorer button.hub-button-plain:where(:not(.hub-icon-action)),border,0
+System/Dashboards/Project/view.css,1855,,".hub-workspace-explorer button.hub-explorer-disclosure, .hub-explorer-disclosure-space",border-radius,4px
+System/Dashboards/Project/view.css,1861,,".hub-workspace-explorer button.hub-explorer-disclosure:is(:hover, :active)",box-shadow,none
+System/Dashboards/Project/view.css,1882,,.hub-explorer-details,border-left,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1883,,.hub-explorer-location,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1890,,".hub-explorer-columns, .hub-workspace-explorer .hub-explorer-detail-row",border-bottom,"1px solid color-mix(in srgb, var(--background-modifier-border) 55%, transparent)"
+System/Dashboards/Project/view.css,1895,,.hub-workspace-explorer .hub-explorer-detail-row,border-radius,4px
+System/Dashboards/Project/view.css,1898,,.hub-explorer-footer,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1902,,.hub-explorer-editor,border-top,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1907,,.hub-explorer-tree-row.is-drop-before,box-shadow,inset 0 2px var(--interactive-accent)
+System/Dashboards/Project/view.css,1908,,.hub-explorer-tree-row.is-drop-after,box-shadow,inset 0 -2px var(--interactive-accent)
+System/Dashboards/Project/view.css,1909,,.hub-workspace-explorer .is-item-drop-target,outline,1px solid var(--interactive-accent)
+System/Dashboards/Project/view.css,1909,,.hub-workspace-explorer .is-item-drop-target,outline-offset,-1px
+System/Dashboards/Project/view.css,1939,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-body::after,border-bottom,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1941,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-location,border,0
+System/Dashboards/Project/view.css,1946,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-details,border-left,0
+System/Dashboards/Project/view.css,1947,,.hub-explorer-splitter,outline,none
+System/Dashboards/Project/view.css,1962,,".hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input, .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:is(:hover, :focus, :focus-visible)",appearance,none
+System/Dashboards/Project/view.css,1966,,".hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input, .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:is(:hover, :focus, :focus-visible)",border,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,1966,,".hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input, .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:is(:hover, :focus, :focus-visible)",border-radius,2px
+System/Dashboards/Project/view.css,1967,,".hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input, .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:is(:hover, :focus, :focus-visible)",box-shadow,none
+System/Dashboards/Project/view.css,1967,,".hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input, .hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:is(:hover, :focus, :focus-visible)",outline,none
+System/Dashboards/Project/view.css,1969,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:focus-visible,border-color,var(--interactive-accent)
+System/Dashboards/Project/view.css,1969,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:focus-visible,outline,1px solid var(--interactive-accent)
+System/Dashboards/Project/view.css,1969,,.hub-workspace-explorer:not(.is-note-explorer) .hub-explorer-draft input.project-create-input:focus-visible,outline-offset,0
+System/Dashboards/Project/view.css,2069,,.hub-explorer-body > .hub-file-preview,border-inline-start,1px solid var(--background-modifier-border)
+System/Dashboards/Project/view.css,2079,@container hub-explorer (max-width: 740px),.hub-explorer-body > .hub-file-preview,border-inline-start,0
+System/Dashboards/Project/view.css,2080,@container hub-explorer (max-width: 740px),.hub-explorer-body > .hub-file-preview,border-block-start,1px solid var(--background-modifier-border)
+System/Dashboards/Daily/view.css,21,,.daily-project-row,border-radius,5px

@@ -1,0 +1,782 @@
+[
+  {
+    "view": "Task editing",
+    "mounted": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "rootFont": "16px",
+    "rows": {
+      ".modal": {
+        "box": {
+          "x": 440,
+          "y": 228.38,
+          "width": 560,
+          "height": 443.25
+        },
+        "padding": "16px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "0px"
+        ],
+        "max": [
+          "1408px",
+          "765px"
+        ],
+        "overflow": [
+          "hidden",
+          "hidden"
+        ],
+        "scroll": [
+          558,
+          558,
+          441,
+          441
+        ],
+        "font": "15px",
+        "border": "1px"
+      },
+      ".modal-content": {
+        "box": {
+          "x": 457,
+          "y": 256.63,
+          "width": 526,
+          "height": 398
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          526,
+          398,
+          398
+        ],
+        "font": "13.44px",
+        "border": "0px"
+      },
+      ".hub-window-title": {
+        "box": {
+          "x": 505,
+          "y": 261.47,
+          "width": 478,
+          "height": 26.31
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          478,
+          478,
+          26,
+          28
+        ],
+        "font": "21.93px",
+        "border": "0px"
+      },
+      ".hub-capture-header": {
+        "box": {
+          "x": 457,
+          "y": 256.63,
+          "width": 526,
+          "height": 36
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          526,
+          36,
+          36
+        ],
+        "font": "13.44px",
+        "border": "0px"
+      },
+      ".hub-task-dialog-actions": {
+        "box": {
+          "x": 681.77,
+          "y": 618.63,
+          "width": 301.23,
+          "height": 36
+        },
+        "padding": "0px",
+        "margin": "0px 0px 0px 224.766px",
+        "gap": "8px",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "100%",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          301,
+          301,
+          36,
+          36
+        ],
+        "font": "13.44px",
+        "border": "0px"
+      },
+      ".hub-task-dialog-actions button": {
+        "box": {
+          "x": 681.77,
+          "y": 618.63,
+          "width": 95.08,
+          "height": 36
+        },
+        "padding": "4px 16px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          93,
+          93,
+          34,
+          34
+        ],
+        "font": "12.48px",
+        "border": "1px"
+      },
+      ".hub-modal-separator": {
+        "box": {
+          "x": 457,
+          "y": 308.63,
+          "width": 526,
+          "height": 1
+        },
+        "padding": "0px",
+        "margin": "16px 0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          526,
+          0,
+          0
+        ],
+        "font": "13.44px",
+        "border": "1px"
+      },
+      ".modal input": {
+        "box": {
+          "x": 482,
+          "y": 366.63,
+          "width": 16,
+          "height": 16
+        },
+        "padding": "0px",
+        "margin": "8px 0px 0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "font": "12.48px",
+        "border": "1px"
+      },
+      ".modal textarea": {
+        "box": {
+          "x": 510,
+          "y": 358.63,
+          "width": 455,
+          "height": 18
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "hidden",
+          "hidden"
+        ],
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "font": "13.44px",
+        "border": "0px"
+      },
+      ".modal button.mod-cta": {
+        "box": {
+          "x": 887.92,
+          "y": 618.63,
+          "width": 95.08,
+          "height": 36
+        },
+        "padding": "4px 16px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "36px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          95,
+          95,
+          36,
+          36
+        ],
+        "font": "12.48px",
+        "border": "0px"
+      }
+    }
+  },
+  {
+    "view": "Settings",
+    "mounted": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "rootFont": "16px",
+    "rows": {
+      ".modal": {
+        "box": {
+          "x": 230,
+          "y": 67.5,
+          "width": 980,
+          "height": 765
+        },
+        "padding": "16px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "100px"
+        ],
+        "max": [
+          "1408px",
+          "765px"
+        ],
+        "overflow": [
+          "hidden",
+          "hidden"
+        ],
+        "scroll": [
+          978,
+          978,
+          763,
+          763
+        ],
+        "font": "15px",
+        "border": "1px"
+      },
+      ".modal-content": {
+        "box": {
+          "x": 247,
+          "y": 95.75,
+          "width": 946,
+          "height": 719.75
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "hidden",
+          "hidden"
+        ],
+        "scroll": [
+          946,
+          946,
+          720,
+          720
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-window-title": {
+        "box": {
+          "x": 305,
+          "y": 95.75,
+          "width": 864,
+          "height": 26.31
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          864,
+          864,
+          26,
+          28
+        ],
+        "font": "21.93px",
+        "border": "0px"
+      },
+      ".hub-settings-header": {
+        "box": {
+          "x": 247,
+          "y": 95.75,
+          "width": 946,
+          "height": 52.47
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          946,
+          946,
+          52,
+          52
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-settings-body": {
+        "box": {
+          "x": 247,
+          "y": 181.22,
+          "width": 946,
+          "height": 634.28
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          946,
+          946,
+          634,
+          634
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-settings-panel": {
+        "box": {
+          "x": 437,
+          "y": 181.22,
+          "width": 756,
+          "height": 634.28
+        },
+        "padding": "4px 8px 20px 24px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "0px",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "auto",
+          "auto"
+        ],
+        "scroll": [
+          744,
+          744,
+          634,
+          1016
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-modal-separator": {
+        "box": {
+          "x": 247,
+          "y": 164.22,
+          "width": 946,
+          "height": 1
+        },
+        "padding": "0px",
+        "margin": "16px 0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          946,
+          946,
+          0,
+          0
+        ],
+        "font": "15px",
+        "border": "1px"
+      },
+      ".modal select": {
+        "box": {
+          "x": 999,
+          "y": 342.81,
+          "width": 174,
+          "height": 30
+        },
+        "padding": "0px 29.952px 0px 9.984px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "174px",
+          "0px"
+        ],
+        "max": [
+          "100%",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          174,
+          174,
+          30,
+          30
+        ],
+        "font": "12.48px",
+        "border": "0px"
+      }
+    }
+  },
+  {
+    "view": "Project wizard",
+    "mounted": true,
+    "viewport": [
+      1440,
+      900
+    ],
+    "dpr": 1,
+    "rootFont": "16px",
+    "rows": {
+      ".modal": {
+        "box": {
+          "x": 440,
+          "y": 319.88,
+          "width": 560,
+          "height": 260.25
+        },
+        "padding": "16px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "100px"
+        ],
+        "max": [
+          "1152px",
+          "765px"
+        ],
+        "overflow": [
+          "hidden",
+          "hidden"
+        ],
+        "scroll": [
+          558,
+          558,
+          258,
+          258
+        ],
+        "font": "15px",
+        "border": "1px"
+      },
+      ".modal-content": {
+        "box": {
+          "x": 457,
+          "y": 348.13,
+          "width": 526,
+          "height": 215
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "420px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          531,
+          215,
+          215
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-window-title": {
+        "box": {
+          "x": 515,
+          "y": 350.97,
+          "width": 468,
+          "height": 26.31
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "0px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          468,
+          468,
+          26,
+          28
+        ],
+        "font": "21.93px",
+        "border": "0px"
+      },
+      ".hub-project-wizard": {
+        "box": {
+          "x": 457,
+          "y": 348.13,
+          "width": 526,
+          "height": 215
+        },
+        "padding": "0px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "420px",
+          "0px"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          531,
+          215,
+          215
+        ],
+        "font": "15px",
+        "border": "0px"
+      },
+      ".hub-project-wizard button": {
+        "box": {
+          "x": 457,
+          "y": 413.13,
+          "width": 484,
+          "height": 30
+        },
+        "padding": "4px 12px",
+        "margin": "0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          482,
+          482,
+          28,
+          28
+        ],
+        "font": "12.48px",
+        "border": "1px"
+      },
+      ".hub-modal-separator": {
+        "box": {
+          "x": 457,
+          "y": 396.13,
+          "width": 526,
+          "height": 1
+        },
+        "padding": "0px",
+        "margin": "16px 0px",
+        "gap": "normal",
+        "min": [
+          "auto",
+          "auto"
+        ],
+        "max": [
+          "none",
+          "none"
+        ],
+        "overflow": [
+          "visible",
+          "visible"
+        ],
+        "scroll": [
+          526,
+          526,
+          0,
+          0
+        ],
+        "font": "13.44px",
+        "border": "1px"
+      }
+    }
+  }
+]

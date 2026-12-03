@@ -1,0 +1,67 @@
+
+> itacan@0.4.0-internal.1 test
+> node --test test/*.test.mjs
+
+✔ task-based Oath binds real tasks; retry, step completion and reopening preserve outcomes (39.2701ms)
+✔ timed Oath fulfils only by time; ending manual Oath supports deliberate Break and rest (23.2563ms)
+✔ scheduled and interrupted sessions recover once without imposing restrictions (20.3741ms)
+✔ Project roadmaps follow a rename independently of the daily Plan (30.8861ms)
+✔ desired completion creates one successor and preserves scheduling date offsets (22.7869ms)
+✔ production and laboratory import the same UI and the lab has no application services (215.1098ms)
+✔ one ordered style entry, CSS accent mappings and shared foundation owners (1.3951ms)
+✔ fresh library, real workspace folders, exclusive creation and reopen (45.0056ms)
+✔ document paths preserve the identity provided by the filesystem (25.0739ms)
+✔ stale saves preserve external edits and overlapping revisions commit once (57.6349ms)
+✔ unrelated folders, invalid names and paths are protected (28.9923ms)
+✔ the entire workday reopens together after a managed note move and a library relocation (262.0577ms)
+✔ interrupted physical move completes its metadata once on reopening (71.0283ms)
+✖ recover a managed rename after the writer process stops between the filesystem and metadata writes (10059.3911ms)
+✔ an interrupted move preserves the previous work file and journal when the proposed state is malformed (25.7532ms)
+✔ interrupted filing acknowledges written bytes and preserves divergent external edits (26.9416ms)
+✔ first structured change backs up v1 metadata and upgrades the marker (31.7545ms)
+✔ external rename repair keeps identity and a saved note survives a failed activity write (29.2212ms)
+✔ device drafts and scoped search do not write to the portable record (24.4431ms)
+✔ an active Oath searches its Project and attached folder across physical workspace roots (22.8305ms)
+✔ valid older Plans and layouts open, damaged nested records remain byte-for-byte intact (113.0487ms)
+✔ detached tasks retain their original workspace and document through another move (71.8917ms)
+✔ a captured Project task retains its owner through changes inside its attached Resource (142.412ms)
+✔ recurring capture task has one successor and finished Plan labels survive later edits (53.5876ms)
+✔ folder moves repair nested task, Plan and named layout references (82.4369ms)
+✔ filing collisions retain Inbox originals, successful filing persists (151.8514ms)
+✔ a failed first write removes only the partially created note (9.0363ms)
+✔ a plan open at midnight can save its notes before the next day opens (23.1941ms)
+✔ daily ratings, reflections and report evidence survive later task and file changes (73.1708ms)
+✔ previous days can be reported independently and a failed multi-workspace save is atomic (15.9747ms)
+✔ dropped files preserve colliding originals and roll back an incomplete import (14.7863ms)
+✔ Literature on new, legacy and ambiguous libraries (47.0591ms)
+✔ attachment survives managed move, detaching preserves files, Settings reject conflicting bindings (119.0026ms)
+✔ existing appearance migrates once in the library transaction and retains every saved accent (248.1302ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 33
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10432.2184
+
+✖ failing tests:
+
+test at test\storage-recovery.test.mjs:38:1
+✖ recover a managed rename after the writer process stops between the filesystem and metadata writes (10059.3911ms)
+  Error [AbortError]: The operation was aborted
+      at AbortSignal.abortListener (node:events:1036:14)
+      at [nodejs.internal.kHybridDispatch] (node:internal/event_target:869:20)
+      at AbortSignal.dispatchEvent (node:internal/event_target:810:26)
+      at runAbort (node:internal/abort_controller:561:10)
+      at abortSignal (node:internal/abort_controller:525:3)
+      at Timeout._onTimeout (node:internal/abort_controller:208:7)
+      at listOnTimeout (node:internal/timers:685:17)
+      at process.processTimers (node:internal/timers:618:7) {
+    code: 'ABORT_ERR',
+    [cause]: TimeoutError: The operation was aborted due to timeout
+        at new DOMException (node:internal/per_context/domexception:76:18)
+        at Timeout._onTimeout (node:internal/abort_controller:210:9)
+        at listOnTimeout (node:internal/timers:685:17)
+        at process.processTimers (node:internal/timers:618:7)
+  }

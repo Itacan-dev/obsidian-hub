@@ -46,7 +46,7 @@ export function musicButton(ctx) {
   for(const name of ['timeupdate','loadedmetadata','play','pause'])player.addEventListener(name,()=>renderTransport?.());
   async function open() {
     const body=el('div','settings-fields');
-    const caption=el('strong');
+    const caption=el('strong','type-meta');
     const feedback=el('p','muted');feedback.setAttribute('role','status');
     const seek=el('input'), volume=el('input');
     function slider(input,label,min,max,step) {
@@ -74,9 +74,9 @@ export function musicButton(ctx) {
       function shift(index,to){const ordered=[...tracks];ordered.splice(to,0,ordered.splice(index,1)[0]);return store(ordered);}
       tracks.forEach((track,i)=>{
         const row=el('div','section-heading');
-        const name=button(track.split('/').at(-1),()=>play(track));name.title=track;
+        const name=button(track.split('/').at(-1),()=>play(track),{variant:'type-body'});name.title=track;
         name.disabled=!allowed(track);name.setAttribute('aria-pressed',String(track===playingPath));
-        const up=button('↑',()=>shift(i,i-1)),down=button('↓',()=>shift(i,i+1));
+        const up=button('↑',()=>shift(i,i-1),{variant:'icon-command'}),down=button('↓',()=>shift(i,i+1),{variant:'icon-command'});
         up.setAttribute('aria-label','Move up '+track);down.setAttribute('aria-label','Move down '+track);
         up.disabled=i===0;down.disabled=i+1===tracks.length;
         const actions=el('div','actions');actions.append(up,down,button('Remove',()=>store(tracks.filter(p=>p!==track))));

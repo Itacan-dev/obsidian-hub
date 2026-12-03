@@ -1,0 +1,8 @@
+{"view":"Home","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"}]}
+{"view":"Task editor","checked":[{"role":"task","active":false,"focusVisible":false,"outline":"none","accessible":"Calibrate the light meter"}]}
+{"view":"Settings","checked":[{"role":"task","active":false,"focusVisible":false,"outline":"none","accessible":"Calibrate the light meter"},{"role":"field","active":true,"focusVisible":true,"outline":"solid","accessible":"Theme"}]}
+{"view":"Project","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"}]}
+{"view":"File menu","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"},{"role":"menu","active":true,"focusVisible":true,"outline":"solid","accessible":"Add selected files to plan"}]}
+{"view":"Read","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"}]}
+{"view":"Edit","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"}]}
+{"view":"Live Preview","checked":[{"role":"task","active":true,"focusVisible":true,"outline":"solid","accessible":"Calibrate the light meter"}]}

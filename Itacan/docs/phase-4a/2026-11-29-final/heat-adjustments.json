@@ -1,0 +1,154 @@
+[
+  {
+    "theme": "Classic Light",
+    "before": [
+      "#e8e8e8",
+      "#dde9e2",
+      "#accfb9",
+      "#62a77c",
+      "#00732a"
+    ],
+    "baseEdit": [
+      "#e8e8e8",
+      "#e0e5ed",
+      "#b3c3dc",
+      "#7191c2",
+      "#184da0"
+    ],
+    "opacityEdit": [
+      "#e8e8e8",
+      "#dde9e2",
+      "#2f8c51",
+      "#62a77c",
+      "#00732a"
+    ],
+    "zeroEdit": [
+      "#fafafa",
+      "#dde9e2",
+      "#accfb9",
+      "#62a77c",
+      "#00732a"
+    ],
+    "restored": [
+      "#e8e8e8",
+      "#dde9e2",
+      "#accfb9",
+      "#62a77c",
+      "#00732a"
+    ]
+  },
+  {
+    "theme": "Classic Dark",
+    "before": [
+      "#343434",
+      "#25382c",
+      "#205834",
+      "#18893f",
+      "#0dc94f"
+    ],
+    "baseEdit": [
+      "#343434",
+      "#262c34",
+      "#23334c",
+      "#1e3e70",
+      "#184da0"
+    ],
+    "opacityEdit": [
+      "#343434",
+      "#25382c",
+      "#12aa48",
+      "#18893f",
+      "#0dc94f"
+    ],
+    "zeroEdit": [
+      "#fafafa",
+      "#25382c",
+      "#205834",
+      "#18893f",
+      "#0dc94f"
+    ],
+    "restored": [
+      "#343434",
+      "#25382c",
+      "#205834",
+      "#18893f",
+      "#0dc94f"
+    ]
+  },
+  {
+    "theme": "Forest Light",
+    "before": [
+      "#e2e7de",
+      "#eaeee9",
+      "#c1cdc6",
+      "#839d91",
+      "#315c4b"
+    ],
+    "baseEdit": [
+      "#e2e7de",
+      "#e8ecf1",
+      "#bac9df",
+      "#7494c4",
+      "#184da0"
+    ],
+    "opacityEdit": [
+      "#e2e7de",
+      "#eaeee9",
+      "#587b6c",
+      "#839d91",
+      "#315c4b"
+    ],
+    "zeroEdit": [
+      "#fafafa",
+      "#eaeee9",
+      "#c1cdc6",
+      "#839d91",
+      "#315c4b"
+    ],
+    "restored": [
+      "#e2e7de",
+      "#eaeee9",
+      "#c1cdc6",
+      "#839d91",
+      "#315c4b"
+    ]
+  },
+  {
+    "theme": "Forest Dark",
+    "before": [
+      "#313d36",
+      "#33403a",
+      "#53645a",
+      "#829a8a",
+      "#c2e2ca"
+    ],
+    "baseEdit": [
+      "#313d36",
+      "#223136",
+      "#20374d",
+      "#1c4171",
+      "#184da0"
+    ],
+    "opacityEdit": [
+      "#313d36",
+      "#33403a",
+      "#a4c0ac",
+      "#829a8a",
+      "#c2e2ca"
+    ],
+    "zeroEdit": [
+      "#fafafa",
+      "#33403a",
+      "#53645a",
+      "#829a8a",
+      "#c2e2ca"
+    ],
+    "restored": [
+      "#313d36",
+      "#33403a",
+      "#53645a",
+      "#829a8a",
+      "#c2e2ca"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "trial": "fast1",
+  "label": "current",
+  "relativeTo": "trusted Save click, ms",
+  "events": [
+    {
+      "ms": 0,
+      "type": "click",
+      "target": "BUTTON button primary Save",
+      "menu": null
+    },
+    {
+      "ms": 1,
+      "type": "click",
+      "target": "BUTTON button  Presets",
+      "menu": null
+    },
+    {
+      "ms": 2,
+      "type": "toggle",
+      "target": "DIV action-menu",
+      "menu": "Save as new preset"
+    }
+  ],
+  "operation": [
+    {
+      "group": "layout",
+      "action": "preset",
+      "start": 1,
+      "revision": 4,
+      "end": 5
+    }
+  ],
+  "observationAtFailureMs": 8008,
+  "openMenuAtFailure": [
+    {
+      "text": "Save as new preset",
+      "box": {
+        "x": 385.71875,
+        "y": 102,
+        "width": 160.953125,
+        "height": 54.296875,
+        "top": 102,
+        "right": 546.671875,
+        "bottom": 156.296875,
+        "left": 385.71875
+      }
+    }
+  ],
+  "diskAtFailure": {
+    "revision": 4,
+    "presets": [
+      {
+        "name": "Field desk",
+        "files": [
+          "Projects/Experiment/Observation.md"
+        ]
+      }
+    ]
+  },
+  "menuAfterReopen": [
+    {
+      "text": "Save as new preset\nField desk\n\u2026",
+      "box": {
+        "x": 385.71875,
+        "y": 102,
+        "width": 160.953125,
+        "height": 94.59375,
+        "top": 102,
+        "right": 546.671875,
+        "bottom": 196.59375,
+        "left": 385.71875
+      }
+    }
+  ],
+  "recovery": "renamed, restored and reopened",
+  "screenshot": "current-quick-preset-fast1.png"
+}

@@ -1,0 +1,1 @@
+Verified relocated shared folders, mixed preferences, local audio, screen geometry, portable covers, sample-copy onboarding and keyboard focus. Layouts: [{"client":744,"columns":1,"pageWidth":744,"navWidth":691.8125},{"client":1304,"columns":3,"pageWidth":1304,"navWidth":1225}]

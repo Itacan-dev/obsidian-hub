@@ -1,0 +1,10 @@
+{"view":"Home","role":"panel","injected":true,"width":416,"scrollWidth":416,"parentWidth":416,"scrollHeight":144,"height":141,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Home","role":"standard","injected":true,"width":632,"scrollWidth":632,"parentWidth":1440,"scrollHeight":34,"height":34,"wrap":"nowrap","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Home","role":"compact","injected":true,"width":624,"scrollWidth":624,"parentWidth":416,"scrollHeight":24,"height":24,"wrap":"nowrap","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Task editor","role":"modal","injected":true,"width":502,"scrollWidth":502,"parentWidth":502,"scrollHeight":88,"height":86,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Task editor","role":"input","injected":true,"width":464,"scrollWidth":878,"parentWidth":494,"scrollHeight":33,"height":33,"wrap":"normal","overflow":"clip","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Settings","role":"label","injected":true,"width":614,"scrollWidth":614,"parentWidth":626,"scrollHeight":64,"height":64,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Project","role":"workspace","injected":true,"width":1124,"scrollWidth":1124,"parentWidth":1124,"scrollHeight":66,"height":64,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Project","role":"file","injected":true,"width":297,"scrollWidth":297,"parentWidth":581,"scrollHeight":114,"height":114,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"File menu","role":"menu","injected":true,"width":632,"scrollWidth":632,"parentWidth":650,"scrollHeight":34,"height":34,"wrap":"nowrap","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}
+{"view":"Read","role":"prose","injected":true,"width":700,"scrollWidth":700,"parentWidth":839,"scrollHeight":67,"height":67,"wrap":"normal","overflow":"visible","ellipsis":"clip","title":"","outerOverflow":0}

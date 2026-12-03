@@ -34,3 +34,35 @@ test("a compact task panel cannot pull pinned Oath tasks from outside its scope"
     const result = section.partition(ordinary, undefined, owner => owner.id === "active");
     assert.deepEqual(result, { ordinary, pinned: [], missing: [] });
 });
+
+test("dashboard grouping preserves suggested order and keeps deferred and completed tasks outside due groups", () => {
+    const { groupPanelTasks, taskGroups } = require("../domain/task-planning");
+    const now = new Date(2026, 10, 27, 12);
+    const native = (id, name, dates = {}) => ({
+        task: { ...dates, id, nativeReference: { authorityId: "authority", taskId: id, owner: { type: "project", id: name } } },
+        owner: { name }
+    });
+    const items = [
+        native("later-2", "Zeta", { dueDate: "2026-12-03" }),
+        native("undated", "Alpha", { fromDate: "2026-11-25" }),
+        native("overdue", "Zeta", { dueDate: "2026-11-27", dueTime: "10:00" }),
+        native("later-1", "Alpha", { dueDate: "2026-11-29" }),
+        native("today", "Alpha", { dueDate: "2026-11-27" }),
+        native("tomorrow", "Zeta", { dueDate: "2026-11-28" }),
+        native("deferred", "Alpha", { fromDate: "2026-11-28", dueDate: "2026-12-03" }),
+        native("finished", "Zeta", { completed: true, dueDate: "2026-11-26" })
+    ];
+    const groups = taskGroups(items, now);
+    const ids = items => items.map(({ task }) => task.id);
+    const project = groups => groups.map(({ label, items }) => [label, ids(items)]);
+    assert.deepEqual(project(groupPanelTasks(groups.active, "due", now)), [
+        ["Overdue", ["overdue"]], ["Today", ["today"]], ["Tomorrow", ["tomorrow"]],
+        ["Later", ["later-1", "later-2"]], ["No due date", ["undated"]]
+    ]);
+    assert.deepEqual(project(groupPanelTasks(groups.active, "workspace", now)), [
+        ["Alpha", ["today", "later-1", "undated"]], ["Zeta", ["overdue", "tomorrow", "later-2"]]
+    ]);
+    assert.deepEqual(groupPanelTasks(groups.active, "none", now), [{ items: groups.active }]);
+    assert.deepEqual(ids(groups.future), ["deferred"]);
+    assert.deepEqual(ids(groups.completed), ["finished"]);
+});

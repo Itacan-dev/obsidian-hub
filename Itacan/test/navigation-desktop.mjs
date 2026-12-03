@@ -65,7 +65,7 @@ try {
   await fs.copyFile('examples/Field Library/Projects/Forest survey/canopy.jpg',path.join(initial,papers,'Canopy.jpg'));
   await launch('first-profile',initial);
   await button('Settings').click();
-  await dialog().getByLabel('Theme',{exact:true}).selectOption('dark');
+  await dialog().getByLabel('Theme',{exact:true}).selectOption('Classic Dark');
   await dialog().getByText('Home covers',{exact:true}).click();
   const hour=new Date().getHours();
   const period=hour<5?'Night':hour<12?'Morning':hour<18?'Afternoon':hour<22?'Evening':'Night';
@@ -128,11 +128,11 @@ try {
   assert.deepEqual(stored.sharedFolders[project],[papers]);
   assert.equal(stored.workspaceLayouts[project].panes[0].file,archived);
   assert.equal(stored.presets[0].layout.workspace,project);
-  assert.equal(stored.settings.theme,'dark');
+  assert.equal(stored.settings.theme,'Classic Dark');
   assert.deepEqual(stored.playlist,[papers+'/Frogs.wav']);
   assert.equal(stored.settings.shortcuts.settings,'Mod+,');
   await launch('fresh-profile',moved);
-  assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'Classic Dark');
   const css=await page.locator('.home-cover').evaluate(el=>{
     const style=getComputedStyle(el);
     return {image:style.backgroundImage,position:style.backgroundPosition};

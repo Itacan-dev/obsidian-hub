@@ -16,13 +16,31 @@ function createIconAction(host, label, icon, action) {
     return button;
 }
 
-function createPanelAction(host, label, action) {
-    const button = host.createEl("button", { cls: "hub-panel-action hub-panel-add",
-        attr: { type: "button", "aria-label": "Add " + label.toLowerCase(), "aria-haspopup": "dialog" } });
-    setHubIcon(button.createSpan({ attr: { "aria-hidden": "true" } }), "plus");
-    button.createSpan({ text: label });
-    button.addEventListener("click", action);
-    return button;
+function createDashboardSegments(host, { label, options, selected, choose }) {
+    const group = host.createDiv({ cls: "hub-dashboard-segments", attr: { role: "group", "aria-label": label } });
+    const buttons = new Map();
+    for (const [id, title] of options) {
+        const button = group.createEl("button", { text: title, attr: { type: "button" } });
+        button.addEventListener("click", () => { if (button.getAttribute("aria-pressed") !== "true") choose(id); });
+        buttons.set(id, button);
+    }
+    const select = value => {
+        for (const [id, button] of buttons) button.setAttribute("aria-pressed", String(id === value));
+    };
+    group.addEventListener("keydown", event => {
+        const keys = ["ArrowLeft", "ArrowRight", "Home", "End"];
+        if (!keys.includes(event.key)) return;
+        const controls = [...buttons.values()];
+        const index = controls.indexOf(event.target);
+        if (index < 0) return;
+        event.preventDefault();
+        const next = event.key === "Home" ? 0 : event.key === "End" ? controls.length - 1 :
+            (index + (event.key === "ArrowRight" ? 1 : -1) + controls.length) % controls.length;
+        controls[next].focus({ preventScroll: true });
+        controls[next].click();
+    });
+    select(selected);
+    return { group, select, setLabel: (id, title) => { buttons.get(id).textContent = title; } };
 }
 
 const projectStatuses = [["active", "Active"], ["future", "Future"], ["shelved", "Shelved"]];
@@ -30,31 +48,6 @@ const projectStatuses = [["active", "Active"], ["future", "Future"], ["shelved",
 function projectStatusLabels(projects) {
     return projectStatuses.map(([status, label]) =>
         label + " (" + projects.filter(project => !project.deleted && project.status === status).length + ")");
-}
-
-// These members may live in different panels or in different dashboards.
-function sizeDashboardButton(button, group, projects = []) {
-    if (!button) return;
-    const labels = group === "top-actions"
-        ? [["Today"], ["Planner"], ["Task", "plus"]]
-        : [...projectStatusLabels(projects).map(label => [label]), ["Project", "plus"], ["Report", "plus"]];
-    let content = button.querySelector(":scope > .hub-button-width-label");
-    if (!content) {
-        content = button.ownerDocument.createElement("span");
-        content.className = "hub-button-width-label";
-        content.append(...button.childNodes);
-        button.append(content);
-        button.classList.add("hub-button-width-member");
-    }
-    const key = JSON.stringify(labels);
-    if (button.dataset.hubWidthLabels === key) return;
-    button.dataset.hubWidthLabels = key;
-    for (const old of button.querySelectorAll(":scope > .hub-button-width-probe")) old.remove();
-    for (const [label, icon] of labels) {
-        const probe = button.createSpan({ cls: "hub-button-width-probe", attr: { "aria-hidden": "true", inert: "" } });
-        if (icon) setHubIcon(probe.createSpan(), icon);
-        probe.createSpan({ text: label });
-    }
 }
 
 function bindChoiceMenu(trigger, { options, selected, choose, label }) {
@@ -77,7 +70,7 @@ function bindChoiceMenu(trigger, { options, selected, choose, label }) {
             menu = null;
             trigger.setAttribute("aria-expanded", "false");
             const focused = trigger.ownerDocument.activeElement;
-            if (trigger.isConnected && (focused === trigger.ownerDocument.body || active.dom?.contains(focused))) {
+            if (trigger.isConnected && trigger.getClientRects().length && !trigger.closest("[inert]") && (focused === trigger.ownerDocument.body || active.dom?.contains(focused))) {
                 trigger.focus({ preventScroll: true });
             }
         });
@@ -93,4 +86,4 @@ function bindChoiceMenu(trigger, { options, selected, choose, label }) {
     };
 }
 
-module.exports = { createIconAction, createPanelAction, bindChoiceMenu, projectStatusLabels, sizeDashboardButton };
+module.exports = { createIconAction, createDashboardSegments, bindChoiceMenu, projectStatusLabels };

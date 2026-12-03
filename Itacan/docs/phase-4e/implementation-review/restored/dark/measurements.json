@@ -1,0 +1,1418 @@
+{
+  "state": {
+    "add": {
+      "intent": "add",
+      "role": "command",
+      "path": "M12 5v14 M5 12h14",
+      "glyph": [
+        1289.09,
+        492.03,
+        16,
+        16
+      ],
+      "target": [
+        1276.09,
+        482.03,
+        101.89,
+        36
+      ],
+      "box": [
+        5,
+        5,
+        14,
+        14
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -29.95,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        51.89,
+        17
+      ],
+      "label": "Add task",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Add task\""
+    },
+    "new-project": {
+      "intent": "add",
+      "role": "command",
+      "path": "M12 5v14 M5 12h14",
+      "glyph": [
+        811.63,
+        824.03,
+        16,
+        16
+      ],
+      "target": [
+        798.63,
+        814.03,
+        121.7,
+        36
+      ],
+      "box": [
+        5,
+        5,
+        14,
+        14
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -39.85,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        71.7,
+        17
+      ],
+      "label": "New project",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"New project\""
+    },
+    "period-previous": {
+      "intent": "previousPeriod",
+      "role": "compact-command",
+      "path": "m15 5-7 7 7 7",
+      "glyph": [
+        1127.05,
+        863.13,
+        14,
+        14
+      ],
+      "target": [
+        1122.05,
+        858.03,
+        24,
+        24.19
+      ],
+      "box": [
+        8,
+        5,
+        7,
+        14
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0.01
+      ],
+      "gap": null,
+      "label": "Previous year",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "2px 8px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Previous year\""
+    },
+    "period-next": {
+      "intent": "nextPeriod",
+      "role": "compact-command",
+      "path": "m9 5 7 7-7 7",
+      "glyph": [
+        1199.27,
+        863.13,
+        14,
+        14
+      ],
+      "target": [
+        1194.27,
+        858.03,
+        24,
+        24.19
+      ],
+      "box": [
+        9,
+        5,
+        7,
+        14
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0.01
+      ],
+      "gap": null,
+      "label": "Next year",
+      "title": "",
+      "disabled": true,
+      "expanded": null,
+      "pressed": null,
+      "padding": "2px 8px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Next year\" [disabled]"
+    },
+    "calendar": {
+      "intent": "setDate",
+      "role": "command",
+      "path": "M3 5h18v16H3z M7 3v5m10-5v5M3 11h18",
+      "glyph": [
+        480,
+        395.14,
+        16,
+        16
+      ],
+      "target": [
+        457,
+        385.14,
+        526,
+        36
+      ],
+      "box": [
+        3,
+        3,
+        18,
+        18
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -232,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        57.8,
+        17
+      ],
+      "label": "Start date",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Start date\""
+    },
+    "closed": {
+      "intent": "discloseClosed",
+      "role": "disclosure",
+      "path": "m9 5 7 7-7 7",
+      "glyph": [
+        946,
+        396.14,
+        14,
+        14
+      ],
+      "target": [
+        457,
+        385.14,
+        526,
+        36
+      ],
+      "box": [
+        9,
+        5,
+        7,
+        14
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        233,
+        0
+      ],
+      "gap": null,
+      "text": [
+        57.8,
+        17
+      ],
+      "label": "Start date",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Start date\""
+    },
+    "flag": {
+      "intent": "importance",
+      "role": "command",
+      "path": "M5 21V4q4-3 8 0t7 0v9q-4 3-7 0t-8 0",
+      "glyph": [
+        480,
+        539.14,
+        16,
+        16
+      ],
+      "target": [
+        457,
+        529.14,
+        526,
+        36
+      ],
+      "box": [
+        5,
+        2.5,
+        15,
+        18.5
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -232,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        90.05,
+        17
+      ],
+      "label": "Set importance",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Set importance\""
+    },
+    "repeat": {
+      "intent": "recurrence",
+      "role": "command",
+      "path": "m17 2 4 4-4 4M21 6H7a4 4 0 0 0-4 4m4 12-4-4 4-4m-4 4h14a4 4 0 0 0 4-4",
+      "glyph": [
+        480,
+        611.14,
+        16,
+        16
+      ],
+      "target": [
+        457,
+        601.14,
+        526,
+        36
+      ],
+      "box": [
+        3,
+        2,
+        18,
+        20
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -232,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        68.38,
+        17
+      ],
+      "label": "Repeat task",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Repeat task\""
+    },
+    "description": {
+      "intent": "description",
+      "role": "command",
+      "path": "M4 6h16M4 12h16M4 18h10",
+      "glyph": [
+        480,
+        575.14,
+        16,
+        16
+      ],
+      "target": [
+        457,
+        565.14,
+        526,
+        36
+      ],
+      "box": [
+        4,
+        6,
+        16,
+        12
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -232,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        67.44,
+        17
+      ],
+      "label": "Description",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Description\""
+    },
+    "dismiss": {
+      "intent": "dismissWindow",
+      "role": "command",
+      "path": "m6 6 12 12 M18 6 6 18",
+      "glyph": [
+        971,
+        189.84,
+        16,
+        16
+      ],
+      "target": [
+        965,
+        183.84,
+        28,
+        28
+      ],
+      "box": [
+        6,
+        6,
+        12,
+        12
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Close dialog",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "4px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Close dialog\""
+    },
+    "open": {
+      "intent": "discloseOpen",
+      "role": "disclosure",
+      "path": "m5 9 7 7 7-7",
+      "glyph": [
+        946,
+        332.91,
+        14,
+        14
+      ],
+      "target": [
+        457,
+        321.91,
+        526,
+        36
+      ],
+      "box": [
+        5,
+        9,
+        14,
+        7
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        233,
+        0
+      ],
+      "gap": null,
+      "text": [
+        57.8,
+        17
+      ],
+      "label": "Start date",
+      "title": "",
+      "disabled": false,
+      "expanded": "true",
+      "pressed": null,
+      "padding": "3px 22px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Start date\" [expanded]"
+    },
+    "task-folder": {
+      "intent": "folder",
+      "role": "object",
+      "path": "M3 7V5h7l2 2h9v12H3Z",
+      "glyph": [
+        507,
+        250.95,
+        17,
+        17
+      ],
+      "target": [
+        498,
+        247.45,
+        166.88,
+        24
+      ],
+      "box": [
+        3,
+        5,
+        18,
+        14
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -65.94,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        123.88,
+        16
+      ],
+      "label": "Projects/Canopy survey",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "2px 8px",
+      "font": "12px / 16.8px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Projects/Canopy survey\""
+    },
+    "picker-folder": {
+      "intent": "folder",
+      "role": "object",
+      "path": "M3 7V5h7l2 2h9v12H3Z",
+      "glyph": [
+        415,
+        463.33,
+        17,
+        17
+      ],
+      "target": [
+        402,
+        454.33,
+        621,
+        35
+      ],
+      "box": [
+        3,
+        5,
+        18,
+        14
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -289,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        51.52,
+        19
+      ],
+      "label": "Samples",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "7px 12px",
+      "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Samples\""
+    },
+    "changed-location": {
+      "intent": "folder",
+      "role": "object",
+      "path": "M3 7V5h7l2 2h9v12H3Z",
+      "glyph": [
+        507,
+        250.95,
+        17,
+        17
+      ],
+      "target": [
+        498,
+        247.45,
+        215.7,
+        24
+      ],
+      "box": [
+        3,
+        5,
+        18,
+        14
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -90.35,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        172.7,
+        16
+      ],
+      "label": "Projects/Canopy survey/Samples",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "2px 8px",
+      "font": "12px / 16.8px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Projects/Canopy survey/Samples\""
+    },
+    "quick-task": {
+      "intent": "add",
+      "role": "command",
+      "path": "M12 5v14 M5 12h14",
+      "glyph": [
+        537.33,
+        460.75,
+        16,
+        16
+      ],
+      "target": [
+        462,
+        448.84,
+        166.66,
+        66
+      ],
+      "box": [
+        5,
+        5,
+        14,
+        14
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        -13.09
+      ],
+      "gap": null,
+      "text": [
+        76.53,
+        17
+      ],
+      "label": "Create task…",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Create task…\""
+    },
+    "quick-create": {
+      "intent": "createNote",
+      "role": "command",
+      "path": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "glyph": [
+        711.98,
+        460.75,
+        16,
+        16
+      ],
+      "target": [
+        636.66,
+        448.84,
+        166.67,
+        66
+      ],
+      "box": [
+        6,
+        3,
+        12,
+        18
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -0.01,
+        -13.09
+      ],
+      "gap": null,
+      "text": [
+        79.02,
+        17
+      ],
+      "label": "Create note…",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Create note…\""
+    },
+    "append": {
+      "intent": "appendToNote",
+      "role": "command",
+      "path": "M13 21H4V3h9l4 4v2 M12 3v5h5 M10 19l1-4 8-8 3 3-8 8z",
+      "glyph": [
+        886.66,
+        460.75,
+        16,
+        16
+      ],
+      "target": [
+        811.33,
+        448.84,
+        166.67,
+        66
+      ],
+      "box": [
+        4,
+        3,
+        18,
+        18
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -0.01,
+        -13.09
+      ],
+      "gap": null,
+      "text": [
+        81.39,
+        17
+      ],
+      "label": "Add to note…",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Add to note…\""
+    },
+    "sort": {
+      "intent": "sortFiles",
+      "role": "command",
+      "path": "M7 20V4m-4 4 4-4 4 4 M17 4v16m-4-4 4 4 4-4",
+      "glyph": [
+        135.5,
+        537.03,
+        16,
+        16
+      ],
+      "target": [
+        123,
+        527.03,
+        41,
+        36
+      ],
+      "box": [
+        3,
+        4,
+        18,
+        16
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(195, 167, 255)",
+      "color": "rgb(195, 167, 255)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Sort by",
+      "title": "Sort by",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Sort by\""
+    },
+    "new-note": {
+      "intent": "createNote",
+      "role": "command",
+      "path": "M6 3h8l4 4v14H6ZM12 10v6m-3-3h6",
+      "glyph": [
+        45.5,
+        537.03,
+        16,
+        16
+      ],
+      "target": [
+        33,
+        527.03,
+        41,
+        36
+      ],
+      "box": [
+        6,
+        3,
+        12,
+        18
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "New note",
+      "title": "Create notes inside a workspace folder",
+      "disabled": true,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"New note\" [disabled]"
+    },
+    "new-folder": {
+      "intent": "createFolder",
+      "role": "command",
+      "path": "M3 7V5h7l2 2h9v12H3ZM12 10v6m-3-3h6",
+      "glyph": [
+        90.5,
+        537.03,
+        16,
+        16
+      ],
+      "target": [
+        78,
+        527.03,
+        41,
+        36
+      ],
+      "box": [
+        3,
+        5,
+        18,
+        14
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "New folder",
+      "title": "New folder",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"New folder\""
+    },
+    "rail-hide": {
+      "intent": "hideRail",
+      "role": "command",
+      "path": "M3 4h18v16H3z M9 4v16 M17 9l-3 3 3 3",
+      "glyph": [
+        537,
+        11,
+        16,
+        16
+      ],
+      "target": [
+        532,
+        6,
+        26,
+        26
+      ],
+      "box": [
+        3,
+        4,
+        18,
+        16
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Hide workspace rail",
+      "title": "Hide workspace rail",
+      "disabled": false,
+      "expanded": "true",
+      "pressed": null,
+      "padding": "0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Hide workspace rail\" [expanded]"
+    },
+    "rail-show": {
+      "intent": "showRail",
+      "role": "command",
+      "path": "M3 4h18v16H3z M9 4v16 M13 9l3 3-3 3",
+      "glyph": [
+        8,
+        11,
+        16,
+        16
+      ],
+      "target": [
+        3,
+        6,
+        26,
+        26
+      ],
+      "box": [
+        3,
+        4,
+        18,
+        16
+      ],
+      "effective": 1.3333333333333333,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Show workspace rail",
+      "title": "Show workspace rail",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "2px",
+      "focus": true,
+      "tab": 0,
+      "ax": "- button \"Show workspace rail\""
+    },
+    "tree-down": {
+      "intent": "discloseOpen",
+      "role": "disclosure",
+      "path": "m5 9 7 7 7-7",
+      "glyph": [
+        32,
+        242.3,
+        14,
+        14
+      ],
+      "target": [
+        21,
+        231.3,
+        36,
+        36
+      ],
+      "box": [
+        5,
+        9,
+        14,
+        7
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Collapse Samples",
+      "title": "",
+      "disabled": false,
+      "expanded": "true",
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Collapse Samples\" [expanded]"
+    },
+    "tree-right": {
+      "intent": "discloseClosed",
+      "role": "disclosure",
+      "path": "m9 5 7 7-7 7",
+      "glyph": [
+        32,
+        170.3,
+        14,
+        14
+      ],
+      "target": [
+        21,
+        159.3,
+        36,
+        36
+      ],
+      "box": [
+        9,
+        5,
+        7,
+        14
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Expand Archive",
+      "title": "",
+      "disabled": false,
+      "expanded": "false",
+      "pressed": null,
+      "padding": "6px 12px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Expand Archive\""
+    },
+    "folder": {
+      "intent": "folder",
+      "role": "object",
+      "path": "M3 7V5h7l2 2h9v12H3Z",
+      "glyph": [
+        69,
+        240.8,
+        17,
+        17
+      ],
+      "target": [
+        57,
+        231.8,
+        100.52,
+        35
+      ],
+      "box": [
+        3,
+        5,
+        18,
+        14
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -29.76,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        51.52,
+        19
+      ],
+      "label": "Samples",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "7px 12px",
+      "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Samples\""
+    },
+    "note": {
+      "intent": "note",
+      "role": "object",
+      "path": "M6 3h8l4 4v14H6Z M14 3v5h4 M9 12h6 M9 16h6",
+      "glyph": [
+        42,
+        346.3,
+        17,
+        17
+      ],
+      "target": [
+        30,
+        337.3,
+        137.8,
+        35
+      ],
+      "box": [
+        6,
+        3,
+        12,
+        18
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -48.4,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        88.8,
+        19
+      ],
+      "label": "Notebook.md",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "7px 12px",
+      "font": "600 14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Notebook.md\""
+    },
+    "file": {
+      "intent": "file",
+      "role": "object",
+      "path": "M6 3h8l4 4v14H6Z M14 3v5h4",
+      "glyph": [
+        42,
+        276.3,
+        17,
+        17
+      ],
+      "target": [
+        30,
+        267.3,
+        101.09,
+        35
+      ],
+      "box": [
+        6,
+        3,
+        12,
+        18
+      ],
+      "effective": 1.4166666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        -30.05,
+        0
+      ],
+      "gap": 8,
+      "text": [
+        52.09,
+        19
+      ],
+      "label": "Field.jpg",
+      "title": "",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "7px 12px",
+      "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Field.jpg\""
+    },
+    "tab-close": {
+      "intent": "closeDocument",
+      "role": "compact-command",
+      "path": "m6 6 12 12 M18 6 6 18",
+      "glyph": [
+        676.45,
+        9.5,
+        14,
+        14
+      ],
+      "target": [
+        671.45,
+        4.5,
+        24,
+        24
+      ],
+      "box": [
+        6,
+        6,
+        12,
+        12
+      ],
+      "effective": 1.1666666666666667,
+      "units": "2px",
+      "cap": "round",
+      "join": "round",
+      "grid": "0 0 24 24",
+      "hidden": "true",
+      "fill": "none",
+      "stroke": "rgb(224, 224, 224)",
+      "color": "rgb(224, 224, 224)",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": null,
+      "label": "Close Notebook.md",
+      "title": "Close Notebook.md",
+      "disabled": false,
+      "expanded": null,
+      "pressed": null,
+      "padding": "2px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "3px",
+      "focus": false,
+      "tab": 0,
+      "ax": "- button \"Close Notebook.md\""
+    }
+  },
+  "trials": [],
+  "matrix": []
+}

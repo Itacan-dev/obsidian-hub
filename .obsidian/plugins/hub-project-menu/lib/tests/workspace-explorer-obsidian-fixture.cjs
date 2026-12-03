@@ -122,12 +122,17 @@ module.exports = async function () {
                 source.indexOf("frame.defer(() => renderCurrentTasks());"));
             const createTasks = new Function("right", "root", "dv", "app", "current", "projectRoot", "isResourceContext", "el", `
                 const taskWorkspace = null;
+                const contextId = current.projectId;
+                const lifecycle = new AbortController();
+                const frame = { signal: lifecycle.signal };
+                dv.component.register(() => lifecycle.abort());
+                dv.container = right;
                 let expandedTasks = null;
                 ${taskSource}
-                return { tasksPanel, tasksBody, renderCurrentTasks,
+                return { tasksPanel, tasksBody, taskGrouping, renderCurrentTasks,
                     connectExpanded(signal, workspace) {
                         return expandedTasks = window.hubMountExpandedTasks({
-                            panel: tasksPanel, compactBody: tasksBody, signal, stateOwner: tasksPanel, stateKey: "fixture",
+                            panel: tasksPanel, compactBody: tasksBody, signal, grouping: taskGrouping.state, groupButton: taskGrouping.button,
                             workspace, readItems: () => currentProjectTasks.map(task => ({ task, owner: workspace })),
                             availability: () => taskPanelAvailability, reader: taskPanelRead, onEdit: applyPanelTaskEdit
                         });
@@ -143,13 +148,18 @@ module.exports = async function () {
             const taskRenderer = homeSource.slice(start, homeSource.indexOf("// ---------- CALENDAR ----------", start));
             return new Function("upcomingBody", "component", "readItems", "homeTaskRead", `
                 const homeTaskDocument = upcomingBody.ownerDocument;
+                const lifecycle = new AbortController();
+                component.register(() => lifecycle.abort());
+                const taskGrouping = window.hubMountTaskGrouping(upcomingBody.parentElement, {
+                    owner: upcomingBody, key: "home", render: renderTaskContext, signal: lifecycle.signal
+                });
                 const homeTaskCountComplete = true, homeTaskLoading = false;
                 const el = (parent, tag, cls, text) => parent.createEl(tag, { cls, text });
                 upcomingBody.hubTaskUi = window.hubCreateTaskUi(component, upcomingBody, renderTaskContext, homeTaskRead.actions);
                 function renderTaskContext() { renderTasksToDo(readItems()); }
                 ${taskRenderer}
                 renderTaskContext();
-                return renderTaskContext;
+                return { render: renderTaskContext, grouping: taskGrouping };
             `)(parent, component, readItems, reader);
         },
         mountProjectDrag() {

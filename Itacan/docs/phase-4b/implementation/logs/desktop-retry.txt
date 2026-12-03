@@ -1,0 +1,114 @@
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 339,
+  openWorkspace: 64,
+  switchTab: 46,
+  openQuickAdd: 16,
+  openPlan: 58,
+  completeTask: 44,
+  restoreTwoPanes: 45,
+  openProgress: 20,
+  openStatistics: 60,
+  openDocument: 83
+}
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+[2m  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible[22m
+
+    at C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+domingo, 29 de noviembre de 2026
+Week 48
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+▸
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+‹
+2026
+›
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+[2m  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible[22m
+
+    at C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1

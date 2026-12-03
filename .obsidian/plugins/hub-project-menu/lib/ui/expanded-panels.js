@@ -6,6 +6,72 @@ const { createImmediateHubTooltip } = require("./tooltips");
 let hostId = 0;
 const selectedPanels = new WeakMap();
 
+function createPanelIdentity(doc, title, icon) {
+    const identity = doc.createElement("div");
+    identity.className = "hub-panel-identity";
+    const glyph = identity.appendChild(doc.createElement("span"));
+    glyph.className = "hub-expansion-icon";
+    glyph.setAttribute("aria-hidden", "true");
+    setHubIcon(glyph, icon);
+    const label = identity.appendChild(doc.createElement("h2"));
+    label.className = "hub-panel-heading-label";
+    label.textContent = title;
+    return identity;
+}
+
+function revealInLane(lane, control) {
+    const view = lane.getBoundingClientRect();
+    const box = control.getBoundingClientRect();
+    const offset = box.left < view.left ? box.left - view.left : Math.max(0, box.right - view.right);
+    if (offset) lane.scrollBy({ left: offset / (lane.currentCSSZoom || 1), behavior: "instant" });
+}
+function mountHeaderLayout(header, { left, center, right }, signal) {
+    const doc = header.ownerDocument;
+    const original = [...header.childNodes];
+    const controls = new Set([...left, center, ...right]);
+    const lane = (name, content) => {
+        const slot = doc.createElement("div");
+        slot.className = "hub-header-region hub-header-" + name;
+        const track = slot.appendChild(doc.createElement("div"));
+        track.className = "hub-header-track";
+        track.append(...content.filter(Boolean));
+        return slot;
+    };
+    const leading = lane("left", left);
+    const middle = lane("center", center ? [center] : []);
+    const trailing = lane("right", right);
+    header.replaceChildren(leading, middle, trailing);
+    header.classList.add("hub-panel-header-layout");
+    header.classList.toggle("hub-header-has-center", Boolean(center));
+    function measure() {
+        const width = header.clientWidth;
+        if (!center || !width) return;
+        const gap = parseFloat(doc.defaultView.getComputedStyle(header).columnGap) || 0;
+        const size = slot => slot.firstElementChild.offsetWidth;
+        const required = size(middle) + 2 * (Math.max(size(leading), size(trailing)) + gap);
+        header.classList.toggle("hub-header-stacked", width < required);
+    }
+    const observer = center && new doc.defaultView.ResizeObserver(measure);
+    if (observer) {
+        for (const node of [header, ...[leading, middle, trailing].map(slot => slot.firstElementChild)]) observer.observe(node);
+        measure();
+    }
+    const reveal = event => {
+        const region = event.target.closest(".hub-header-region");
+        if (region?.parentElement === header) revealInLane(region, event.target);
+    };
+    header.addEventListener("focusin", reveal);
+    function dispose() {
+        header.removeEventListener("focusin", reveal);
+        signal.removeEventListener("abort", dispose);
+        observer?.disconnect();
+        header.replaceChildren(...original.filter(node => !controls.has(node) || header.contains(node)));
+        header.classList.remove("hub-panel-header-layout", "hub-header-has-center", "hub-header-stacked");
+    }
+    signal.addEventListener("abort", dispose, { once: true });
+    return { leading: leading.firstElementChild, trailing: trailing.firstElementChild, measure, dispose };
+}
+
 function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey = null }) {
     const doc = host.ownerDocument;
     const win = doc.defaultView;
@@ -19,17 +85,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     nav.className = "hub-expansion-tabs";
     nav.setAttribute("role", "tablist");
     nav.setAttribute("aria-label", "Dashboard panels");
-    nav.style.setProperty("--hub-expansion-peer-count", panels.length - 1);
-
-    function createLane(name, track = doc.createElement("div")) {
-        const lane = doc.createElement("div");
-        lane.className = "hub-expansion-lane hub-expansion-" + name;
-        track.classList.add("hub-expansion-track");
-        lane.append(track);
-        return lane;
-    }
-
-    const navigation = createLane("navigation", nav);
 
     function button(className, label, icon) {
         const control = doc.createElement("button");
@@ -38,7 +93,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         control.setAttribute("aria-label", label);
         const artwork = control.appendChild(doc.createElement("span"));
         artwork.className = "hub-expansion-icon";
-        if (className.includes("hub-expansion-toggle")) artwork.classList.add("hub-expansion-visual-slot");
         artwork.setAttribute("aria-hidden", "true");
         setHubIcon(artwork, icon);
         return control;
@@ -48,9 +102,13 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     const collapseControl = button("hub-expansion-collapse" + toggleClasses, "Collapse panel", "minimize");
     const scrollPositions = new Map();
     let active = null, slot = null, phase = "compact", animation = null, cleanupMotion = null;
+    const originalTabIndex = host.getAttribute("tabindex");
+    host.setAttribute("tabindex", "-1");
+    host.classList.add("hub-expansion-host");
     const entries = panels.map((panel, index) => {
         const { element, header, surface = header.parentElement, title, icon, navigationLabel = title } = panel;
-        const trigger = button("hub-expansion-trigger" + toggleClasses, "Expand " + title, "expand");
+        const identity = createPanelIdentity(doc, navigationLabel, icon);
+        const trigger = button("hub-expansion-trigger" + toggleClasses, "Expand " + navigationLabel, "expand");
         const tab = button("hub-expansion-tab hub-button-plain hub-icon-action", navigationLabel, icon);
         const label = tab.appendChild(doc.createElement("span"));
         label.textContent = navigationLabel;
@@ -62,47 +120,27 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         if (generatedId) element.id = id + "-panel-" + index;
         for (const control of [tab, trigger]) control.setAttribute("aria-controls", element.id);
         trigger.setAttribute("aria-expanded", "false");
-        tooltips.bind(trigger, { title: "Expand " + title, description: "" });
+        tooltips.bind(trigger, { title: "Expand " + navigationLabel, description: "" });
         tooltips.bind(tab, { title: navigationLabel, description: "" });
-        const actions = createLane("actions");
-        actions.firstElementChild.append(...(panel.actions ?? []).filter(Boolean));
-        const center = panel.center && createLane("center");
-        if (center) {
-            panel.center.before(center);
-            center.firstElementChild.append(panel.center);
-            header.classList.add("hub-expansion-has-center");
-        }
         header.classList.add("hub-expansion-header");
         surface.classList.add("hub-dashboard-panel");
         const headerBand = doc.createElement("div");
         headerBand.className = "hub-expansion-header-band";
         header.before(headerBand);
         headerBand.append(header);
-        header.append(actions, trigger);
+        const layout = mountHeaderLayout(header, {
+            left: [identity], center: panel.center,
+            right: [...(panel.actions ?? []), trigger]
+        }, events.signal);
         nav.append(tab);
-        const entry = { ...panel, surface, headerBand, trigger, tab, actions, center, generatedId, scrollOwners: [element, ...(panel.scrollOwners ?? [])],
-            role: element.getAttribute("role"),
-            labelledBy: element.getAttribute("aria-labelledby") };
-        for (const heading of entry.compactHeading ?? []) {
-            heading.classList.add("hub-expansion-compact-heading");
-            const iconSlot = heading.querySelector("svg")?.parentElement;
-            if (iconSlot) iconSlot.classList.add("hub-panel-heading-slot");
-        }
+        const entry = { ...panel, surface, headerBand, trigger, tab, identity, layout, generatedId,
+            scrollOwners: [element, ...(panel.scrollOwners ?? [])],
+            role: element.getAttribute("role"), labelledBy: element.getAttribute("aria-labelledby") };
         listen(trigger, "click", () => select(entry));
         listen(tab, "click", () => select(entry));
         return entry;
     });
     tooltips.bind(collapseControl, { title: "Collapse panel", description: "" });
-    const originalTabIndex = host.getAttribute("tabindex");
-    host.setAttribute("tabindex", "-1");
-    host.classList.add("hub-expansion-host");
-
-    function revealInLane(lane, control) {
-        const view = lane.getBoundingClientRect();
-        const box = control.getBoundingClientRect();
-        const offset = box.left < view.left ? box.left - view.left : Math.max(0, box.right - view.right);
-        if (offset) lane.scrollBy({ left: offset / (lane.currentCSSZoom || 1), behavior: "instant" });
-    }
 
     function revealFocus(control) {
         if (doc.activeElement !== control) return;
@@ -180,8 +218,8 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         entry.element.classList.add("hub-panel-expanded");
         entry.header.classList.add("hub-expanded-header");
         entry.trigger.setAttribute("aria-expanded", "true");
-        entry.header.prepend(navigation);
-        entry.header.append(collapseControl);
+        showHeader(entry, true);
+        collapseControl.setAttribute("aria-controls", entry.element.id);
         entry.element.setAttribute("role", "tabpanel");
         entry.element.setAttribute("aria-labelledby", entry.tab.id);
     }
@@ -191,6 +229,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         slot = null;
         entry.element.classList.remove("hub-panel-expanded");
         entry.header.classList.remove("hub-expanded-header");
+        showHeader(entry, false);
         entry.trigger.setAttribute("aria-expanded", "false");
         for (const [name, value] of [["role", entry.role], ["aria-labelledby", entry.labelledBy]]) {
             if (value === null) entry.element.removeAttribute(name);
@@ -211,9 +250,17 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         return { top: box.top, left: box.left, width: box.width - right * scale, height: box.height - bottom * scale };
     }
 
+    function showHeader(entry, expanded) {
+        entry.layout.leading.replaceChildren(expanded ? nav : entry.identity);
+        const remove = expanded ? entry.trigger : collapseControl;
+        const add = expanded ? collapseControl : entry.trigger;
+        if (remove.parentNode === entry.layout.trailing) remove.replaceWith(add);
+        else entry.layout.trailing.append(add);
+        entry.layout.measure();
+    }
+
     function headerParts(entry, expanded) {
-        return expanded ? [navigation, collapseControl, entry.center].filter(Boolean)
-            : [...(entry.compactHeading ?? []), entry.trigger];
+        return expanded ? [nav, collapseControl] : [entry.identity, entry.trigger];
     }
 
     function snapshot(entry, nodes) {
@@ -250,7 +297,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         const styles = { width: element.style.width, height: element.style.height };
         element.style.width = width / scale + "px";
         element.style.height = height / scale + "px";
-        const gutters = [...element.querySelectorAll(".hub-scrollbar, .hub-expansion-lane, .home-project-grid, .home-resource-grid")]
+        const gutters = [...element.querySelectorAll(".hub-scrollbar, .hub-header-region, .home-project-grid, .home-resource-grid")]
             .filter(node => node.getClientRects().length).map(node => {
                 const computed = win.getComputedStyle(node);
                 const vertical = node.offsetWidth - node.clientWidth - parseFloat(computed.borderLeftWidth) - parseFloat(computed.borderRightWidth);
@@ -286,8 +333,9 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             fade(expanded, 1, 0);
             gate(expanded);
             midpoint = win.setTimeout(() => {
-                element.classList.add("hub-expansion-show-compact");
+
                 entry.header.style.inlineSize = Math.max(0, to.width / scale - headerEdgeSpace) + "px";
+                showHeader(entry, false);
                 if (bodies) entry.onExpandedChange?.(false);
                 const compact = [...headerParts(entry, false), bodies?.compact];
                 gate(compact);
@@ -314,7 +362,8 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             }
             Object.assign(element.style, styles);
             entry.header.style.removeProperty("inline-size");
-            element.classList.remove("hub-panel-moving", "hub-expansion-show-compact");
+            element.classList.remove("hub-panel-moving");
+            entry.layout.measure();
             host.classList.remove("hub-expansion-moving");
         };
         effect.onfinish = () => {
@@ -347,7 +396,9 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             }
             expandElement(entry);
         }
+        if (wasClosing && previous === entry) showHeader(entry, true);
         updateTabs();
+        entry.layout.measure();
         sizeHost();
         if (entry !== previous || wasClosing) entry.onExpandedChange?.(true);
         hideNeighbors(true, !quietly && !motion.matches && (!previous || wasClosing));
@@ -358,12 +409,12 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
             sizeHost();
             if (!quietly) {
                 entry.tab.focus({ preventScroll: true });
-                revealInLane(navigation, entry.tab);
+                revealInLane(entry.layout.leading.parentElement, entry.tab);
                 revealFocus(entry.tab);
             }
             entry.onLayout?.(true);
         };
-        revealInLane(navigation, entry.tab);
+        revealInLane(entry.layout.leading.parentElement, entry.tab);
         for (const scroller of entry.scrollOwners) {
             const position = scrollPositions.get(scroller);
             if (position) scroller.scrollTo({ ...position, behavior: "instant" });
@@ -382,7 +433,7 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         active = null;
         phase = "compact";
         tooltips.dismiss();
-        navigation.remove();
+        nav.remove();
         collapseControl.remove();
         host.classList.remove("hub-has-expanded-panel", "hub-expansion-closing");
         host.style.removeProperty("--hub-expanded-height");
@@ -420,10 +471,6 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
         entries[next].tab.focus({ preventScroll: true });
     });
     listen(collapseControl, "click", collapse);
-    listen(host, "focusin", event => {
-        const lane = event.target.closest(".hub-expansion-header > .hub-expansion-lane");
-        if (lane) revealInLane(lane, event.target);
-    });
     listen(host, "keydown", event => {
         if (event.key !== "Escape" || !active || event.defaultPrevented || event.isComposing) return;
         if (event.target.closest("input, textarea, select, [contenteditable=true], [role=dialog], [role=menu]")) return;
@@ -450,27 +497,20 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     function dispose() {
         if (events.signal.aborted) return;
         signal.removeEventListener("abort", dispose);
-        events.abort();
         resize.disconnect();
         stopMotion();
         finishCollapse(false);
+        events.abort();
         tooltips.dispose();
         host.classList.remove("hub-expansion-host");
         if (originalTabIndex === null) host.removeAttribute("tabindex");
         else host.setAttribute("tabindex", originalTabIndex);
         for (const entry of entries) {
-            const { element, header, headerBand, surface, trigger, actions, center, generatedId, compactHeading } = entry;
+            const { element, header, headerBand, surface, generatedId } = entry;
             surface.classList.remove("hub-dashboard-panel");
-            header.classList.remove("hub-expansion-header", "hub-expansion-has-center");
-            trigger.remove();
-            actions.replaceWith(...actions.firstElementChild.childNodes);
-            if (center) center.replaceWith(...center.firstElementChild.childNodes);
+            header.classList.remove("hub-expansion-header");
             headerBand.replaceWith(header);
             if (generatedId) element.removeAttribute("id");
-            for (const heading of compactHeading ?? []) {
-                heading.classList.remove("hub-expansion-compact-heading");
-                heading.querySelector("svg")?.parentElement.classList.remove("hub-panel-heading-slot");
-            }
         }
     }
     signal.addEventListener("abort", dispose, { once: true });
@@ -496,4 +536,4 @@ function mountExpansionHost({ host, panels, signal, stateOwner = host, stateKey 
     };
 }
 
-module.exports = { mountExpansionHost };
+module.exports = { mountExpansionHost, mountHeaderLayout };

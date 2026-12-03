@@ -3,7 +3,9 @@ const { ownMenuColors, ownNoticeColors } = require("./color-system");
 
 const { bindCompletionSound, playTaskCompletionSound } = require("./completion-audio");
 const { createHubMarkdown } = require("./markdown");
-const { taskGroups, taskIsFuture, taskStartDate } = require("../domain/task-planning");
+const { createIconAction, bindChoiceMenu } = require("./controls");
+const { localDateTime } = require("../domain/dates");
+const { groupPanelTasks, taskGroups, taskIsFuture, taskStartDate } = require("../domain/task-planning");
 const { createTaskSteps } = require("./task-steps");
 const { createOathTaskSection } = require("./oath-tasks");
 const { createTaskFocus } = require("../domain/task-views");
@@ -33,6 +35,26 @@ function renderReadOnlyTask(parent, task, markdown, { unavailable = false } = {}
     return row;
 }
 
+const panelTaskStates = new WeakMap();
+function mountTaskGrouping(header, { owner, key, workspace, render, signal }) {
+    let scopes = panelTaskStates.get(owner);
+    if (!scopes) panelTaskStates.set(owner, scopes = new Map());
+    if (!scopes.has(key)) scopes.set(key, { mode: "none", open: new Set() });
+    const state = scopes.get(key);
+    const button = createIconAction(header, "Group by", "layers");
+    const options = [["none", "No grouping"], ["due", "Due date"]];
+    if (!workspace) options.push(["workspace", "Workspace"]);
+    const sync = () => button.classList.toggle("is-enabled", state.mode !== "none");
+    const dispose = bindChoiceMenu(button, { options, selected: () => state.mode, choose: value => {
+        state.mode = value;
+        sync();
+        render();
+    } });
+    signal.addEventListener("abort", dispose, { once: true });
+    sync();
+    return { state, button };
+}
+
 function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTask, oath, phaseLabel,
     plan, inlineOath = false, planRelevance }) {
     const { Menu, Notice, setIcon, Component } = require("obsidian");
@@ -52,7 +74,7 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         return inSection ? "" : "In Plan";
     };
     const rows = require("./task-row-cache").createTaskRowCache(component, task =>
-        JSON.stringify([task, phaseLabel?.(task), label(task), Math.floor(renderNow.getTime() / 60000)]));
+        JSON.stringify([task, phaseLabel?.(task), label(task, false), Math.floor(renderNow.getTime() / 60000)]));
     const oathSection = createOathTaskSection(planRelevance ? null : oath, body, component);
     const refresh = () => { if (!disposed && body.isConnected) lastRender?.(); };
     if (planRelevance) {
@@ -178,13 +200,14 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
     });
     function group(kind, items, render, options = {}) {
         if (!items.length) return;
-        const button = body.createEl("button", { cls: "hub-task-group-toggle", attr: { type: "button" } });
-        const open = expanded.has(kind);
+        const host = options.host ?? body, sections = options.open ?? expanded;
+        const button = host.createEl("button", { cls: "hub-task-group-toggle", attr: { type: "button", "data-task-disclosure": kind } });
+        const open = sections.has(kind);
         const chevron = button.createSpan({ cls: "hub-task-group-chevron", attr: { "aria-hidden": "true" } });
         setIcon(chevron, open ? "chevron-down" : "chevron-right");
         button.createSpan({ text: `${items.length} ${kind} ${items.length === 1 ? "task" : "tasks"}` });
         button.setAttribute("aria-expanded", String(open));
-        button.addEventListener("click", () => { if (open) expanded.delete(kind); else expanded.add(kind); lastRender?.(); });
+        button.addEventListener("click", () => { if (open) sections.delete(kind); else sections.add(kind); lastRender?.(); options.onToggle?.(); });
         if (kind === "completed" && options.clear) {
             button.setAttribute("aria-haspopup", "menu");
             button.setAttribute("aria-keyshortcuts", "Shift+F10");
@@ -216,8 +239,42 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         }
         if (open) items.forEach(render);
     }
-    function addButton(header, options = {}) {
+    function renderPanelTasks(host, items, state, renderTask, onDisclosure) {
+        const unique = new Map();
+        for (const item of items) {
+            const task = item.task ?? item;
+            const ref = task.nativeReference;
+            const key = JSON.stringify([ref?.authorityId, ref?.owner?.type, ref?.owner?.id, ref?.taskId ?? task.id]);
+            if (!unique.has(key)) unique.set(key, item);
+        }
+        const source = [...unique.values()];
+        const { prioritized, ordinary } = relevance?.partition(source) ?? { prioritized: [], ordinary: source };
+        const ordered = groups(ordinary);
+        renderPlanTaskSection(host, prioritized, (section, item) => renderTask(section, item, true));
+        if (state.mode === "due") {
+            for (const item of ordered.active) {
+                const task = item.task ?? item;
+                const due = localDateTime(task.dueDate, task.dueTime);
+                if (due > renderNow) scheduleRefresh(due.getTime() + 1);
+            }
+        }
+        for (const section of groupPanelTasks(ordered.active, state.mode, renderNow)) {
+            const target = section.label ? host.createEl("section", { cls: "hub-task-panel-group" }) : host;
+            if (section.label) target.createEl("h3", { text: section.label });
+            section.items.forEach(item => renderTask(target, item));
+        }
+        const options = { host, open: state.open, onToggle: onDisclosure };
+        group("future", ordered.future, item => renderTask(host, item), options);
+        group("completed", ordered.completed, item => renderTask(host, item), options);
+    }
+
+    function addButton(header, options = {}, iconOnly = false) {
         if (!createTask) return;
+        if (iconOnly) {
+            const button = createIconAction(header, "Add task", "plus", () => createTask(options));
+            button.setAttribute("aria-haspopup", "dialog");
+            return button;
+        }
         const button = header.createEl("button", { cls: "hub-panel-action hub-panel-add hub-task-add",
             attr: { type: "button", "aria-label": "Add task", title: "Add task" } });
         setIcon(button.createSpan({ cls: "hub-task-add-icon", attr: { "aria-hidden": "true" } }), "plus");
@@ -225,11 +282,11 @@ function createTaskUi({ app, component, body, mutate, onEdit, editTask, createTa
         button.addEventListener("click", () => createTask(options));
         return button;
     }
-    return { bind, reuseRow: rows.reuse, beginRender, defer, groups, group, addButton,
+    return { bind, reuseRow: rows.reuse, beginRender, defer, groups, group, addButton, renderPanelTasks,
         focusOrder: tasks => relevance?.order(tasks) ?? focus.order(tasks),
         partitionPlan: tasks => relevance?.partition(tasks) ?? { prioritized: [], ordinary: tasks },
         renderPlan: renderPlanTaskSection,
         partitionOath: oathSection.partition, renderOath: oathSection.render };
 }
 
-module.exports = { createTaskUi, createTaskRow, renderReadOnlyTask, taskSourceLabel };
+module.exports = { createTaskUi, mountTaskGrouping, createTaskRow, renderReadOnlyTask, taskSourceLabel };
