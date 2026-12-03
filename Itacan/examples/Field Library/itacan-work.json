@@ -279,7 +279,7 @@
     "workspace": "Resources/Research",
     "railClosed": false
   },
-  "lastFolder": "Resources/Explorations",
+  "lastFolder": "Projects/Forest survey",
   "explorers": {
     "Projects/Forest survey": {
       "folder": "Projects/Forest survey",
@@ -298,7 +298,7 @@
     },
     "Resources/Explorations": {
       "expanded": [],
-      "folder": "Resources/Explorations"
+      "folder": "Resources/Explorations/New folder"
     },
     "Resources/Inspiration": {
       "expanded": [],
@@ -314,6 +314,14 @@
     }
   },
   "activity": [
+    {
+      "day": "2026-12-03",
+      "at": "2026-12-03T07:55:59.520Z",
+      "action": "created",
+      "owner": "Resources/Explorations",
+      "path": "Resources/Explorations/New folder/New note.md",
+      "title": "New note.md"
+    },
     {
       "day": "2026-11-28",
       "at": "2026-11-28T15:14:01.541Z",
@@ -427,7 +435,7 @@
     "musicEnabled": false,
     "websites": []
   },
-  "revision": 186,
+  "revision": 189,
   "workspaceLayouts": {
     "Resources/Research": {
       "active": 1,
@@ -579,7 +587,7 @@
       "workspace": "Projects/Forest survey"
     }
   },
-  "lastWorkspace": "Resources/Explorations",
+  "lastWorkspace": "Projects/Forest survey",
   "oath": null,
   "oathHistory": [
     {
