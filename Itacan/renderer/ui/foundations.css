@@ -49,6 +49,7 @@
 @scope (:root[data-motion="Reduced"]) to (.cm-editor) {
   :scope, *, ::before, ::after {
     animation: none !important;
+    transition-property: none !important;
     transition-duration: 0ms !important;
     transition-delay: 0ms !important;
     scroll-behavior: auto !important;
@@ -59,6 +60,7 @@
   @scope (:root[data-motion="System"]) to (.cm-editor) {
     :scope, *, ::before, ::after {
       animation: none !important;
+      transition-property: none !important;
       transition-duration: 0ms !important;
       transition-delay: 0ms !important;
       scroll-behavior: auto !important;

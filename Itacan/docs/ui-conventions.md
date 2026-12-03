@@ -197,15 +197,15 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-Product approved decisions A?F for implementation. The review remains subject to final Product approval.
+Product approved decisions A through F for implementation. The review remains subject to final Product approval.
 
 | Convention and decision | Contract |
 | --- | --- |
-| MOTION-01 ? A | System follows the live OS media signal. Reduced always suppresses optional CSS animation, transition duration and delay, and smooth CSS scrolling. Settings stores the choice. Foundations own the effective policy. |
-| MOTION-02 ? B | Ordinary control paint, focus, selection, overlays, navigation and responsive layout use immediate state, zero delay and zero duration. |
-| MOTION-03 ? C | Pointer tracking and local keyboard reveal remain direct. Preserve capture, cancellation, commit, scroll ownership and functional measurement frames. |
-| MOTION-04 ? D | Approved for future structural implementation. Use a panel-local 220 ms translated/clipped transform, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Files has a local 110 ms ease-out preview entrance after layout. |
-| MOTION-05 ? E | Commit each accepted operation once with zero decorative delay. The operation owner controls pending, retry and persistence. A canceled gesture has no unintended commit. |
-| Scope ? F | Use foundations and the existing developer lab. No recurring standalone timed effect calls for a shared JS service or token family. |
+| MOTION-01 / A | System follows the live OS media signal. Reduced always suppresses optional CSS animation, transition duration and delay, and smooth CSS scrolling. Settings stores the choice. Foundations own the effective policy. |
+| MOTION-02 / B | Ordinary control paint, focus, selection, overlays, navigation and responsive layout use immediate state, zero delay and zero duration. |
+| MOTION-03 / C | Pointer tracking and local keyboard reveal remain direct. Preserve capture, cancellation, commit, scroll ownership and functional measurement frames. |
+| MOTION-04 / D | Approved for future structural implementation. Use a panel-local 220 ms translated/clipped transform, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Files has a local 110 ms ease-out preview entrance after layout. |
+| MOTION-05 / E | Commit each accepted operation once with zero decorative delay. The operation owner controls pending, retry and persistence. A canceled gesture has no unintended commit. |
+| Scope / F | Use foundations and the existing developer lab. No recurring standalone timed effect calls for a shared JS service or token family. |
 
 [Implementation evidence and structural acceptance](phase-4j/implementation-review/README.md)

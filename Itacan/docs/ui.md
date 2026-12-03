@@ -206,6 +206,6 @@ Edit the two equivalent scoped blocks in renderer/ui/foundations.css together. E
 
 An optional JavaScript effect must check effective reduction at entry, take the immediate path when reduced, observe changes while active, finalize at the owning component and remove its listeners on disposal. CSS cannot cancel a Web Animation or override an explicit smooth browser API request. Use instant local reveal under reduction. Keep meaningful final paint in the base state. Retire a completed one-shot cue so returning to ordinary does not replay it.
 
-In Components ? Motion policy, change Motion, constrain the existing selection group, move focus with Tab, and enter and return from the destination menu. Run the labeled disposable probe and compare the stored, OS and effective states. Its timings belong only to the lab.
+In Components / Motion policy, change Motion, constrain the existing selection group, move focus with Tab, and enter and return from the destination menu. Run the labeled disposable probe and compare the stored, OS and effective states. Its timings belong only to the lab.
 
 Future expanded panels own their total and easing locally. Derive each content half from total/2. Keep Files preview entrance local and preserve its visibility choice. Geometry, logical focus and the latest accepted state must settle on interruption. Complete writes and domain work through their operation owners so a canceled visual effect cannot discard or repeat a commit. [Future panel requirements](phase-4j/implementation-review/README.md)
