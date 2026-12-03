@@ -1,0 +1,16 @@
+TAP version 13
+# Subtest: new preset stays modal through persistence and renderer installation, including retry
+ok 1 - new preset stays modal through persistence and renderer installation, including retry
+  ---
+  duration_ms: 1418.7779
+  type: 'test'
+  ...
+1..1
+# tests 1
+# suites 0
+# pass 1
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1644.0532

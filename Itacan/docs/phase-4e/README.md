@@ -1,6 +1,8 @@
 # Phase 4E · Iconography investigation
 
-**2 December 2026 · Product review requested.** Keep the standalone SVG factory and its local drawings. The strongest case for shared ownership is the relationship between the drawing, its assigned size and its containing control. Hub supplies a useful reference for line weight, disclosure and object identity. It also draws icons for many actions that standalone already communicates with text. Changing those actions’ presentation requires a separate product decision.
+**Historical investigation, 2 December 2026.** Product approved the implemented treatment on 3 December and closed ICON-01 through ICON-06 and all nine decisions. Consult the [final dispositions and evidence](implementation-review/README.md#final-product-disposition) for the approved result.
+
+**Original recommendation.** Keep the standalone SVG factory and its local drawings. The strongest case for shared ownership is the relationship between the drawing, its assigned size and its containing control. Hub supplies a useful reference for line weight, disclosure and object identity. It also draws icons for many actions that standalone already communicates with text. Changing those actions’ presentation requires a separate product decision.
 
 **Phase 4D is closed.** Product reviewed the twelve production captures, the measured geometry and the reversible edits, and approved BORDER-01 through BORDER-07. The values, owners and scoped exceptions are recorded in the [registry](../ui-conventions.md#approved-boundary-geometry) and [implementation review](../phase-4d/implementation-review/README.md).
 

@@ -1,0 +1,111 @@
+const dest = process.env.SPACING_REPORT;
+    const observe = await fs.readFile(path.join(dest,'observe.js'),'utf8');
+    const samples = [], checks = [];
+    const cdp = await page.context().newCDPSession(page);
+    async function record(view,{shot,only,ax=false,method='production'}={}) {
+      await settle();
+      const data = await page.evaluate('('+observe+')()');
+      if(only) data.controls = data.controls.filter(only);
+      if(!data.controls.length) throw Error('Empty button sample: '+view);
+      if(ax) {
+        const tree=await cdp.send('Accessibility.getFullAXTree');
+        data.ax=tree.nodes.filter(n=>!n.ignored && ['button','tab','menuitem','option','disclosuretriangle'].includes(n.role?.value?.toLowerCase()))
+          .map(n=>({role:n.role.value,name:n.name?.value||'',properties:Object.fromEntries((n.properties||[]).filter(p=>['pressed','disabled','expanded','selected','focused'].includes(p.name)).map(p=>[p.name,p.value.value]))}));
+      }
+      samples.push({view,method,...data});
+      if(shot) await page.screenshot({path:path.join(dest,theme+'-'+shot+'.png'),caret:'hide'});
+      await fs.writeFile(path.join(dest,'standalone-'+theme+'.json'),JSON.stringify({samples,checks}));
+    }
+    function check(name,value) {
+      checks.push({name,passed:!!value});
+      if(!value) throw Error('Failed: '+name);
+    }
+    async function preferencesFor(density,textSize,accent) {
+      await page.locator('html').evaluate((e,settings)=>Object.assign(e.dataset,settings),{density,textSize,accent});
+    }
+    async function keyboardFocus(target) {
+      await target.focus();
+      await page.keyboard.press('Shift+Tab');
+      await page.keyboard.press('Tab');
+      check('Keyboard focus on '+await target.getAttribute('class'),await target.evaluate(e=>e===document.activeElement && e.matches(':focus-visible')));
+    }
+    const add=btn('Add task');
+    const isAdd = row=>row.label==='Add task';
+    await size(1440,900);
+    await openLibrary('Choose a folder',populated);
+    await page.mouse.move(0,0);
+    await record('Home',{shot:'home',ax:true});
+    for(const density of ['Comfortable','Compact']){
+      for(const textSize of ['Standard','Large','Extra large']){
+        for(const accent of ['Theme default','Blue']){
+          await preferencesFor(density,textSize,accent);
+          await record('Preferences '+density+' / '+textSize+' / '+accent,{only:r=>isAdd(r)||/period|year/.test(r.aria.toLowerCase())});
+        }
+      }
+    }
+    await preferencesFor('Comfortable','Standard','Theme default');
+    for(const accent of ['Theme default','Blue']){
+      await preferencesFor('Comfortable','Standard',accent);
+      await add.hover();await record('Ordinary hover / '+accent,{only:isAdd});
+      await page.mouse.move(0,0);
+    }
+    await preferencesFor('Comfortable','Standard','Theme default');
+    await keyboardFocus(add); await record('Keyboard focus',{only:isAdd,ax:true});
+    await add.hover(); await record('Hover and keyboard focus',{only:isAdd});
+    await page.mouse.down(); await record('Pointer held',{only:isAdd}); await page.mouse.move(0,0); await page.mouse.up();
+    // A held Space key preserves keyboard focus while the native button is active.
+    await keyboardFocus(add); await page.keyboard.down('Space');
+    await record('Space held with keyboard focus',{only:isAdd});
+    await page.keyboard.up('Space'); await dlg().waitFor();
+    check('Space release opens task creation',await dlg().isVisible()); await close();
+    await keyboardFocus(add); await page.keyboard.press('Enter'); await dlg().waitFor();
+    check('Enter opens task creation',await dlg().isVisible()); await close();
+    const selected=page.locator('.segmented-controls button[aria-pressed=true]').first();
+    if(await selected.count()){await selected.hover();await record('Selected and hovered',{only:r=>r.hover&&r.pressed==='true'});}
+    await btn(task).first().click();await page.mouse.move(0,0);await record('Task editor',{shot:'task',ax:true});
+    await db('Start date').click();await record('Task property actions',{ax:true});
+    await page.keyboard.press('Escape');
+    const save=dlg().locator('footer .primary').last();
+    await keyboardFocus(save);await record('Primary with keyboard focus',{only:r=>r.focus});
+    await save.hover();await record('Primary hover',{only:r=>r.hover && r.label==='Save'});
+    await db('Delete task').click();
+    check('Destructive confirmation initially focuses Cancel',await db('Cancel').evaluate(e=>e===document.activeElement));
+    await record('Destructive confirmation',{shot:'confirm',ax:true});
+    const danger=dlg().locator('[data-destructive]');await keyboardFocus(danger);
+    await record('Destructive with keyboard focus',{only:r=>r.focus,ax:true});
+    await danger.hover();await record('Destructive hover',{only:r=>r.destructive});
+    await db('Cancel').click();await close();
+    for(const name of ['New project','Quick Add','Inbox','Settings','Log progress','Statistics']){
+      await btn(name).click();await page.mouse.move(0,0);await record(name,{shot:name==='Quick Add'?'quick-add':undefined,ax:true});
+      if(name==='Quick Add'){
+        await dlg().locator('textarea').fill('Synthetic capture for button evidence');
+        await record('Quick Add with text',{ax:true});
+      }
+      await close();
+    }
+    await btn('App shortcuts').click();await page.getByRole('menuitem',{name:'Manage shortcuts'}).waitFor();
+    await record('App shortcuts menu',{ax:true});await page.keyboard.press('Escape');
+    await btn('Presets').click();await page.getByRole('menuitem').first().waitFor();
+    await record('Preset menu',{ax:true});await page.keyboard.press('Escape');
+    await btn('Edit plan').click();await record('Plan',{ax:true});
+    await db('Add to plan').click();await record('Plan picker');await close();await db('Done').click();
+    await preferencesFor('Compact','Extra large','Blue');await size(752,800);
+    await btn(task).first().click();
+    const action=dlg().locator('footer .primary').last();await keyboardFocus(action);
+    const reachable=await action.evaluate(e=>{const r=e.getBoundingClientRect();return r.top>=0&&r.left>=0&&r.right<=innerWidth&&r.bottom<=innerHeight&&e.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2));});
+    check('Narrow Extra large task footer reachable',reachable);
+    await record('Narrow task footer',{ax:true});await close();await record('Narrow Home');
+    await size(1440,900);await preferencesFor('Comfortable','Standard','Theme default');
+    await btn('Literature').click();await page.locator('.files').waitFor();await record('Resource');
+    await btn('Home').click();await btn('Canopy survey').click();await page.locator('.files .file-row').first().waitFor();
+    await page.locator('.dashboard-heading').filter({hasText:'Canopy survey'}).waitFor();
+    await page.mouse.move(0,0);await record('Project',{shot:'project',ax:true});
+    const file=page.getByRole('option').filter({hasText:'Observations.md'});
+    await file.click({button:'right'});await record('File menu');await page.keyboard.press('Escape');
+    await file.dblclick();await page.locator('.reading-title').waitFor();await record('Desk',{ax:true});
+    await btn('Edit').last().click();await record('Document editing',{ax:true});
+    await btn('Workspace').click();await record('Workspace route');await btn('The Oath').click();await record('Oath setup',{ax:true});await close();
+    await btn('Home').click();const search=page.locator('.dashboard-context input');
+    await search.fill('Canopy');await page.locator('.search-results [role=option]').first().waitFor();await record('Search suggestions');
+    check('No uncaught renderer errors',errors.length===0);
+    await fs.writeFile(path.join(dest,'standalone-'+theme+'.json'),JSON.stringify({samples,checks}));

@@ -1,0 +1,107 @@
+theme,view,accent,control,disabled,foreground,effective_surface,focus,ratio,minimum,focus_ratio,focus_minimum,qualification
+light,Preferences Comfortable / Standard / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Standard / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Standard / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Comfortable / Standard / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Standard / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Standard / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Comfortable / Large / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Large / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Large / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Comfortable / Large / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Large / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Large / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Comfortable / Extra large / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Extra large / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Extra large / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Comfortable / Extra large / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Comfortable / Extra large / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Comfortable / Extra large / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Standard / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Standard / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Standard / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Standard / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Standard / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Standard / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Large / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Large / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Large / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Large / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Large / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Large / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Extra large / Theme default,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Extra large / Theme default,Theme default,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Extra large / Theme default,Theme default,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Preferences Compact / Extra large / Blue,Blue,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Preferences Compact / Extra large / Blue,Blue,Previous year,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,3,,,
+light,Preferences Compact / Extra large / Blue,Blue,Next year,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Keyboard focus,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",True,15.91,4.5,6.736,3,
+light,Hover and keyboard focus,Theme default,Add task,False,"rgb(101, 64, 189)","rgb(239, 235, 250)",True,5.935,4.5,5.752,3,
+light,Pointer held,Theme default,Add task,False,"rgb(101, 64, 189)","rgb(239, 235, 250)",True,5.935,4.5,5.752,3,
+light,Space held with keyboard focus,Theme default,Add task,False,"rgb(34, 34, 34)","rgb(239, 235, 250)",True,13.587,4.5,5.752,3,
+light,Selected and hovered,Theme default,Active (2),False,"rgb(101, 64, 189)","rgb(239, 235, 250)",False,5.935,4.5,,,
+light,Primary with keyboard focus,Theme default,Save,False,"rgb(255, 255, 255)","rgb(130, 84, 232)",True,4.792,4.5,4.792,3,
+light,Destructive with keyboard focus,Theme default,Delete,False,"rgb(255, 255, 255)","rgb(155, 49, 64)",True,7.224,4.5,7.224,3,
+light,Primary hover,Theme default,Save,False,"rgb(255, 255, 255)","rgb(117, 70, 215)",True,5.811,4.5,5.811,3,
+light,Destructive hover,Theme default,Delete,False,"rgb(255, 255, 255)","rgb(126, 37, 52)",True,9.54,4.5,9.54,3,
+light,Ordinary hover / Theme default,Theme default,Add task,False,"rgb(101, 64, 189)","rgb(239, 235, 250)",False,5.935,4.5,,,
+light,Ordinary hover / Blue,Blue,Add task,False,"rgb(35, 88, 140)","rgb(239, 235, 250)",False,6.301,4.5,,,
+light,Task editor,Theme default,Delete task,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Quick Add,Theme default,Create note…,True,"rgb(34, 34, 34)",,False,,,,,Inactive control; described separately
+light,Quick Add with text,Theme default,Create note…,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+light,Quick Add with text,Theme default,Send to Inbox,False,"rgb(255, 255, 255)","rgb(130, 84, 232)",False,4.792,4.5,,,
+light,Narrow task footer,Blue,Save,False,"rgb(255, 255, 255)","rgb(52, 103, 152)",True,5.933,4.5,5.933,3,
+light,Task property actions,Theme default,Apply,False,"rgb(34, 34, 34)","rgb(255, 255, 255)",False,15.91,4.5,,,
+dark,Preferences Comfortable / Standard / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Standard / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Standard / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Comfortable / Standard / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Standard / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Standard / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Comfortable / Large / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Large / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Large / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Comfortable / Large / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Large / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Large / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Comfortable / Extra large / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Extra large / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Extra large / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Comfortable / Extra large / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Comfortable / Extra large / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Comfortable / Extra large / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Standard / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Standard / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Standard / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Standard / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Standard / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Standard / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Large / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Large / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Large / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Large / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Large / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Large / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Extra large / Theme default,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Extra large / Theme default,Theme default,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Extra large / Theme default,Theme default,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Preferences Compact / Extra large / Blue,Blue,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Preferences Compact / Extra large / Blue,Blue,Previous year,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,3,,,
+dark,Preferences Compact / Extra large / Blue,Blue,Next year,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Keyboard focus,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",True,9.998,4.5,6.024,3,
+dark,Hover and keyboard focus,Theme default,Add task,False,"rgb(195, 167, 255)","rgb(48, 44, 56)",True,6.67,4.5,6.212,3,
+dark,Pointer held,Theme default,Add task,False,"rgb(195, 167, 255)","rgb(48, 44, 56)",True,6.67,4.5,6.212,3,
+dark,Space held with keyboard focus,Theme default,Add task,False,"rgb(224, 224, 224)","rgb(48, 44, 56)",True,10.309,4.5,6.212,3,
+dark,Selected and hovered,Theme default,Active (2),False,"rgb(195, 167, 255)","rgb(48, 44, 56)",False,6.67,4.5,,,
+dark,Primary with keyboard focus,Theme default,Save,False,"rgb(255, 255, 255)","rgb(130, 84, 232)",True,4.792,4.5,4.792,3,
+dark,Destructive with keyboard focus,Theme default,Delete,False,"rgb(50, 16, 22)","rgb(255, 173, 181)",True,9.741,4.5,9.741,3,
+dark,Primary hover,Theme default,Save,False,"rgb(255, 255, 255)","rgb(134, 87, 235)",True,4.589,4.5,4.589,3,
+dark,Destructive hover,Theme default,Delete,False,"rgb(50, 16, 22)","rgb(255, 195, 200)",True,11.375,4.5,11.375,3,
+dark,Ordinary hover / Theme default,Theme default,Add task,False,"rgb(195, 167, 255)","rgb(48, 44, 56)",False,6.67,4.5,,,
+dark,Ordinary hover / Blue,Blue,Add task,False,"rgb(155, 199, 250)","rgb(48, 44, 56)",False,7.74,4.5,,,
+dark,Task editor,Theme default,Delete task,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Quick Add,Theme default,Create note…,True,"rgb(224, 224, 224)",,False,,,,,Inactive control; described separately
+dark,Quick Add with text,Theme default,Create note…,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,
+dark,Quick Add with text,Theme default,Send to Inbox,False,"rgb(255, 255, 255)","rgb(130, 84, 232)",False,4.792,4.5,,,
+dark,Narrow task footer,Blue,Save,False,"rgb(16, 33, 53)","rgb(135, 183, 231)",True,7.713,4.5,7.713,3,
+dark,Task property actions,Theme default,Apply,False,"rgb(224, 224, 224)","rgb(48, 48, 48)",False,9.998,4.5,,,

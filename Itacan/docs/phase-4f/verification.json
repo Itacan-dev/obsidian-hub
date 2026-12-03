@@ -1,0 +1,241 @@
+{
+  "light": {
+    "samples": 48,
+    "preference_combinations": 12,
+    "interaction_assertions": [
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Space release opens task creation",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Enter opens task creation",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Destructive confirmation initially focuses Cancel",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Narrow Extra large task footer reachable",
+        "passed": true
+      },
+      {
+        "name": "No uncaught renderer errors",
+        "passed": true
+      }
+    ],
+    "sizes": {
+      "Standard": [
+        [
+          101.89,
+          36
+        ],
+        [
+          24,
+          24.19
+        ]
+      ],
+      "Large": [
+        [
+          108.8,
+          36
+        ],
+        [
+          24,
+          26.59
+        ]
+      ],
+      "Extra large": [
+        [
+          115.69,
+          37.05
+        ],
+        [
+          24,
+          29.03
+        ]
+      ]
+    }
+  },
+  "dark": {
+    "samples": 48,
+    "preference_combinations": 12,
+    "interaction_assertions": [
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Space release opens task creation",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button ",
+        "passed": true
+      },
+      {
+        "name": "Enter opens task creation",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Destructive confirmation initially focuses Cancel",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Keyboard focus on button primary",
+        "passed": true
+      },
+      {
+        "name": "Narrow Extra large task footer reachable",
+        "passed": true
+      },
+      {
+        "name": "No uncaught renderer errors",
+        "passed": true
+      }
+    ],
+    "sizes": {
+      "Standard": [
+        [
+          101.89,
+          36
+        ],
+        [
+          24,
+          24.19
+        ]
+      ],
+      "Large": [
+        [
+          108.8,
+          36
+        ],
+        [
+          24,
+          26.59
+        ]
+      ],
+      "Extra large": [
+        [
+          115.69,
+          37.05
+        ],
+        [
+          24,
+          29.03
+        ]
+      ]
+    }
+  },
+  "standalone_contrast": {
+    "readable_or_meaningful": 80,
+    "focus": 18,
+    "exceptions": [],
+    "unresolved": 0
+  },
+  "hub": {
+    "production_views": [
+      "Home",
+      "Hub Add task hover",
+      "Hub Add task pointer held",
+      "Calendar week away",
+      "Quick Add",
+      "Oath setup",
+      "Log progress",
+      "Planner",
+      "Project",
+      "File menu",
+      "Desk",
+      "Resource"
+    ],
+    "isolated_windows": [
+      "Task editing",
+      "Settings",
+      "Confirmation",
+      "Planner",
+      "Project wizard",
+      "Quick Add",
+      "Oath setup",
+      "Log progress"
+    ],
+    "unavailable_dashboard_routes": [],
+    "reference_contrast": [
+      {
+        "view": "Task editing",
+        "name": "Delete task",
+        "method": "isolated host window",
+        "foreground": "rgb(251, 70, 76)",
+        "surface": "rgb(28, 28, 28)",
+        "text_ratio": 4.936
+      },
+      {
+        "view": "Task editing",
+        "name": "Cancel",
+        "method": "isolated host window",
+        "foreground": "rgb(218, 218, 218)",
+        "surface": "rgb(28, 28, 28)",
+        "text_ratio": 12.191
+      },
+      {
+        "view": "Task editing",
+        "name": "Save",
+        "method": "isolated host window",
+        "foreground": "rgb(255, 255, 255)",
+        "surface": "rgb(124, 73, 243)",
+        "text_ratio": 5.117
+      },
+      {
+        "view": "Confirmation",
+        "name": "Cancel",
+        "method": "isolated host window",
+        "foreground": "rgb(218, 218, 218)",
+        "surface": "rgb(28, 28, 28)",
+        "text_ratio": 12.191
+      },
+      {
+        "view": "Confirmation",
+        "name": "Remove",
+        "method": "isolated host window",
+        "foreground": "rgb(255, 255, 255)",
+        "surface": "rgb(251, 70, 76)",
+        "text_ratio": 3.453
+      }
+    ]
+  }
+}

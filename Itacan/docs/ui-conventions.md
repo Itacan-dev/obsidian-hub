@@ -18,7 +18,7 @@ For a new entry, use the columns below. For an approval, add the dated product d
 
 ## Approved iconography
 
-Product approved ICON-01–06 and the Phase 4E symbol decisions. The values below are implemented. The rendered treatment awaits final visual review. [Implementation evidence and scoped exceptions](phase-4e/implementation-review/README.md) · [Manual edits](ui.md#adjust-iconography) · [Investigation baseline](phase-4e/README.md)
+On 3 December 2026 product gave final visual approval to the implemented iconography and closed ICON-01 through ICON-06 and all nine symbol decisions. The implemented values, interaction corrections and scoped exceptions are authoritative. [Implementation evidence and scoped exceptions](phase-4e/implementation-review/README.md) · [Manual edits](ui.md#adjust-iconography) · [Investigation baseline](phase-4e/README.md)
 
 | ID | Owner and rule | Verification |
 | --- | --- | --- |
