@@ -2,6 +2,7 @@ import { field } from './field.js';
 import { el, button, report } from './elements.js';
 import { showDialog } from './dialog.js';
 import {workspaceName} from '../workspace/context.js';
+import './forms.css';
 
 // Walk one folder at a time, shared by filing, task references, Plan and moves.
 export async function pickPath(ctx, title, kind, start = '', { fields, onSelect, confirm = 'Choose', commit } = {}) {

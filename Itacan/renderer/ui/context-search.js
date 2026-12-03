@@ -1,6 +1,7 @@
 import { el, button, report } from './elements.js';
 import { taskEditor } from '../tasks/tasks.js';
 import { workspaceName } from '../workspace/context.js';
+import './context-search.css';
 
 export function contextSearch(ctx, scope, currentFolder) {
   const region = el('div','context-search');
@@ -31,6 +32,22 @@ export function contextSearch(ctx, scope, currentFolder) {
     region.prepend(chooser);
   }
   let generation = 0, timer, index, token;
+  let viewport, resizeObserver;
+  function placeResults() {
+    if (!viewport) return;
+    const frame = viewport.getBoundingClientRect();
+    const field = region.getBoundingClientRect();
+    const below = frame.bottom - field.bottom - 4;
+    const above = field.top - frame.top - 4;
+    const upward = below < Math.min(180, results.scrollHeight + 2) && above > below;
+    const height = results.clientHeight;
+    const flipped = results.classList.contains('above-field') !== upward;
+    results.classList.toggle('above-field', upward);
+    results.style.setProperty('--search-space', Math.max(0, Math.floor(upward ? above : below)) + 'px');
+    if (flipped || results.clientHeight !== height) {
+      results.querySelector('[aria-selected=true]')?.scrollIntoView({block:'nearest',container:'nearest'});
+    }
+  }
   function cancel() {
     if (token) window.itacan.cancelSearch(ctx.library.session,token).catch(()=>{});
     token=null;
@@ -40,6 +57,9 @@ export function contextSearch(ctx, scope, currentFolder) {
     results.hidden = true;results.inert=false;
     input.setAttribute('aria-expanded','false');
     input.removeAttribute('aria-activedescendant');
+    viewport?.removeEventListener('scroll', placeResults);
+    resizeObserver?.disconnect();
+    viewport = resizeObserver = null;
   }
   function schedule() {
     cancel(); clearTimeout(timer);generation++;index=-1;
@@ -60,8 +80,8 @@ export function contextSearch(ctx, scope, currentFolder) {
     const roots=folderOnly ? [currentFolder()] : scope ? [scope,...ctx.workspaces.attachments(scope)] : allowed;
     const inside=(path,folders)=>!folders || folders.some(folder=>path===folder || path?.startsWith(folder+'/'));
     const visible=path=>inside(path,roots) && inside(path,allowed);
-    const request=phase=>window.itacan.search(session,{scope,query,token:key,phase,folders:roots,stream:phase==='content'});
-    const names=await request('names');
+    const request = {scope, query, token:key, folders:roots};
+    const names = await window.itacan.search(session, {...request, phase:'names'});
     if(stale())return;
     results.replaceChildren();
     const groups=new Map();
@@ -71,8 +91,9 @@ export function contextSearch(ctx, scope, currentFolder) {
         list=el('div','match-list');
         results.append(el('strong','',group),list);groups.set(group,list);
       }
-      const option=button(label,async()=>{close();await open();});
-      option.append(el('small','muted',detail));option.setAttribute('role','option');
+      const option=button('',async()=>{close();await open();}, {variant:'quiet'});
+      option.append(el('span','match-title',label),el('small','muted',detail));
+      option.setAttribute('role','option');
       option.tabIndex=-1;option.id='match-'+crypto.randomUUID();
       option.onpointerdown=e=>e.preventDefault();list.append(option);
     }
@@ -93,6 +114,14 @@ export function contextSearch(ctx, scope, currentFolder) {
     }
     function reveal() {
       results.hidden=false;results.inert=false;input.setAttribute('aria-expanded','true');
+      if (!viewport) {
+        viewport = region.closest('main');
+        viewport.addEventListener('scroll', placeResults, {passive:true});
+        resizeObserver = new ResizeObserver(placeResults);
+        resizeObserver.observe(viewport);
+        resizeObserver.observe(region);
+      }
+      placeResults();
     }
     const overlay=new Set();
     function noteHit(item) {
@@ -106,12 +135,11 @@ export function contextSearch(ctx, scope, currentFolder) {
       if(line>=0)noteHit({path:buffer.path,name:buffer.path.split('/').at(-1),line:line+1,snippet:lines[line].slice(0,180)});
     }
     if(groups.size)reveal();
-    const unsubscribe=window.itacan.onSearchMatches(session,key,items=>{
+    await window.itacan.streamNoteMatches(session,request,items=>{
       if(stale())return;
       for(const item of items)if(!overlay.has(item.path) && visible(item.path))noteHit(item);
       if(groups.size)reveal();
     });
-    try { await request('content'); } finally { unsubscribe(); }
     if(stale())return;
     if(!groups.size)results.append(el('p','empty','No matches in this scope.'));
     reveal();

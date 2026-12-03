@@ -1,4 +1,5 @@
-import { button, el, isoWeek } from '../ui/elements.js';
+import { isoWeek } from '../ui/dashboard.js';
+import { button, el } from '../ui/elements.js';
 import { taskEditor } from '../tasks/tasks.js';
 
 // Home's agenda uses dates already owned by library tasks.
@@ -42,7 +43,8 @@ export function calendarPanel(ctx) {
       group.append(label);
       const entries = schedule.get(key) || [];
       for (const {task, time, label} of entries.sort((a,b)=>(a.time || '').localeCompare(b.time || ''))) {
-        const row = button([label,time,task.title].filter(Boolean).join(' · '),()=>taskEditor(ctx,task),{variant:'quiet type-body'});
+        const row = button('',()=>taskEditor(ctx,task),{variant:'quiet'});
+        row.append(el('span','agenda-task-title',task.title), el('small','muted',[label,time].filter(Boolean).join(' · ')));
         row.dataset.key=task.id+label;
         group.append(row);
       }
@@ -91,7 +93,7 @@ export function calendarPanel(ctx) {
     updateToday();
     if (focusKey) body.querySelector('[data-key="'+CSS.escape(focusKey)+'"]')?.focus({preventScroll:true});
   }
-  header.append(el('h2','type-panel','Calendar'),todayButton);
+  header.append(el('h2','','Calendar'),todayButton);
   root.append(header,body);
   refresh();
   return {root,refresh,goToToday};
