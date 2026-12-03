@@ -1,0 +1,72 @@
+{
+  "narrow": [
+    {
+      "name": "Active (2)",
+      "pressed": "true",
+      "focus": false,
+      "box": [
+        96.609375,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": true,
+      "padding": "6px 12px",
+      "textFits": true
+    },
+    {
+      "name": "Future (0)",
+      "pressed": "false",
+      "focus": true,
+      "box": [
+        98.71875,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": true,
+      "padding": "6px 12px",
+      "textFits": true
+    },
+    {
+      "name": "Shelved (0)",
+      "pressed": "false",
+      "focus": true,
+      "box": [
+        109.078125,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": false,
+      "padding": "6px 12px",
+      "textFits": true
+    }
+  ],
+  "explicitNearest": {
+    "name": "Shelved (0)",
+    "pressed": "false",
+    "focus": true,
+    "box": [
+      109.078125,
+      37.046875
+    ],
+    "scroll": [
+      16,
+      288,
+      304
+    ],
+    "inside": true,
+    "padding": "6px 12px",
+    "textFits": true
+  }
+}

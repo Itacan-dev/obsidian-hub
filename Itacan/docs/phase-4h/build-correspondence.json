@@ -1,0 +1,27 @@
+{
+  "approvedRevision": "bf7e6f9950c55b002c4ff9d86a36daad4a92d1dc",
+  "branch": "investigation/phase-4h-selection",
+  "treesAtBaseline": {
+    "Itacan": "183a9005bcd399169f0d65a5b28b868a00a5e3d1",
+    "Itacan/renderer": "a6383a3e615cb2708dece2e2ff2172cffebd6e85",
+    "Itacan/main": "20508daa58f7c77d0735fcd53e0f26e746a5553f",
+    ".obsidian/plugins/hub-project-menu": "506ca252262b053fc83236d5b3f7a43cbee2e2f5",
+    "System/Dashboards": "f294bab83c5b647e2d0488e66f34d69b443da481"
+  },
+  "compared": 326,
+  "byteIdentical": 324,
+  "lineEndingOnly": [
+    {
+      "file": "examples/Field Library/Resources/Research/Papers/Hello.md",
+      "investigationSHA256": "5fd65072c7fbad617b28635fc971b13be9178e4ebd3e7402afdcd6680d4c7fba",
+      "ordinarySHA256": "e26ce95ca478e7a2040e787cbea3628a303a817a37deda5cb5d337a90a96f49d",
+      "CRLFNormalizedEqual": true
+    },
+    {
+      "file": "examples/Field Library/itacan-library.json",
+      "investigationSHA256": "bb33f84707851b74f4254376452c15cdc41d3bed64d0b7a6fd5c4a4b4fba3f7e",
+      "ordinarySHA256": "03b944c7a9fdef51141e229ba0d955d9b4400ebd4af8df4ceb4baa739c9397b6",
+      "CRLFNormalizedEqual": true
+    }
+  ]
+}

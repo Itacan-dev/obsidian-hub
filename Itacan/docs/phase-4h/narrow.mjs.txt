@@ -1,0 +1,8 @@
+    const root=page.locator('html'),saved=await root.evaluate(e=>({...e.dataset}));
+    await size(380,650);await root.evaluate(e=>Object.assign(e.dataset,{textSize:'Extra large',density:'Compact'}));await settle();
+    const read=n=>n.evaluate(e=>{const g=e.parentElement,a=e.getBoundingClientRect(),b=g.getBoundingClientRect(),s=getComputedStyle(e);return {name:e.textContent,pressed:e.getAttribute('aria-pressed'),focus:e.matches(':focus-visible'),box:[a.width,a.height],scroll:[g.scrollLeft,g.clientWidth,g.scrollWidth],inside:a.left>=b.left-1&&a.right<=b.right+1,padding:s.padding,textFits:e.scrollWidth<=e.clientWidth};});
+    const details={narrow:[]};await active.focus();for(const n of [active,future,page.locator('[data-status=Shelved]')]){
+      if(n!==active)await page.keyboard.press('Tab');await new Promise(r=>setTimeout(r,500)); details.narrow.push(await read(n));
+    }
+    const last=page.locator('[data-status=Shelved]');await last.evaluate(e=>e.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest',behavior:'instant'}));
+    details.explicitNearest=await read(last);await fs.writeFile(path.join(dest,'narrow.json'),JSON.stringify(details,null,2));

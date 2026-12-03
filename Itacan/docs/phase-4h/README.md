@@ -1,0 +1,29 @@
+# Phase 4H selection controls investigation
+
+**Product decision requested.** Apply the approved SEL-01 filled mode treatment to joined, mutually exclusive choices. Use a labeled group of native buttons for the repeated construction. Let the caller own the selected value and the work that follows a change. Keep object selection, current location, domain state and disclosure distinguishable when several occur on the same screen.
+
+The production Home comparison gives the reason. Hub paints the current status with an accent fill. Itacan gives a hovered inactive status the same text and background as the resting active status. Only the frame distinguishes them. The Itacan trial kept the existing target sizes, preserved the active fill after the pointer left, and made both selected and keyboard-focused states visible. It also exposed two details that need an explicit decision: which segment paints the seam and what happens when keyboard focus reaches the clipped end of the group.
+
+## What product is deciding
+
+| Decision | Recommendation | Consequence |
+|---|---|---|
+| A · Shared construction | Approve a small UI-CHOICE factory for Home status, Statistics range, Plan item type and Inbox filtering. Use a named group and native pressed buttons. | The feature retains options, counts, async operations, focus return and persistence. Home and Statistics gain a group name. The Inbox filter name can include its visible count. |
+| B · Mode paint | Approve active accent fill/on-accent, accent-hover/on-accent during hover and hold, and on-accent keyboard focus on the active surface. Keep existing inactive command paint. | Selection remains visible when pointer or keyboard focus leaves. The selection family owns its role mappings separately from principal commands. |
+| C · Connected geometry | Approve constituent-owned 1 px edges, 6 px exposed corners and square internal faces. At a selected join, paint the one seam with the selected indicator. | In Classic Dark default the fill alone is only 2.75:1 against the inactive button. The accent seam reaches at least 4.86:1 against the adjacent button over the tested schemes and accents. |
+| D · Objects | Retain the 2 px inset stripe on compact file and result rows. Use a quiet outlined surface for a framed pending pick. Give bulk Inbox selection a row-level indicator. Preserve explicit membership, current and open markers. | Several selected rows remain readable alongside a separately focused item. The outlined Plan trial is available for comparison. Its secondary text and focus need checking at implementation. |
+| E · Views | Treat Read / Live Preview / Edit as display modes with separate compact targets. Keep Settings and document tabs under their own navigation/desk owners. Keep the historical underline treatment scoped to secondary in-panel views. Ask product whether Progress History should retain a joined filter given the earlier dropdown proposal. | Product can approve mode paint without rebuilding any toolbar, panel or tab strip. Earlier compact History proposals also exist. |
+| F · Keyboard | Keep ordinary Tab stops and explicit Space/Enter activation on standalone mode groups. Approve revealing the focused button by the minimum horizontal scroll inside its own group. | A 16 px local scroll reveals the final option at 380 px and Extra large text without changing selection. Hub's arrow-to-select behavior would be a separate interaction change. |
+| G · Verification and migration | Approve the bounded order, specimen and reversible adjustment checks in the specification. | Implementation would need a separate authorization and product visual review. |
+
+## Evidence and how to read it
+
+- The two inventories use the same family keys. Each row gives the consumer, source and style owners, selection count, empty state, persistence, keyboard/accessibility contract and the disposition of its counterpart. Rows marked **source only** carry no dimensional claim. [Prototype inventory](prototype-inventory.csv) · [Standalone inventory](standalone-inventory.csv)
+- The paired measurements join those families to observed controls. Filter by family, system, scheme and view. The evidence path and control ID locate the original observation. The table includes visual composition, type, target/parent bounds, spacing, edges, icon bounds, keyboard focus and Chromium AX properties. The complete captures also retain controls outside the paired subset. [Paired measurements](paired-measurements.csv) · [Raw captures](raw/)
+- The Classic proposal specifies state combinations, manual adjustment points, proposed SEL identifiers, exceptions, implementation order and acceptance checks. [Candidate specification](selection-spec.md)
+- The verification record gives source/build identity, launcher correspondence, matched examples, contrast arithmetic, keyboard results, native assistive-technology evidence and limitations. [Verification record](verification.md) · [Contrast and geometry matrix](contrast-and-geometry.csv)
+- These native-scale excerpts show production states and clearly labeled exploratory states. The final row uses the **Forest accent inside Classic**, one of the offered accents. [Classic Light](figures/light.png) · [Classic Dark](figures/dark.png)
+
+## Repository boundary
+
+The investigation started at `bf7e6f9950c55b002c4ff9d86a36daad4a92d1dc` on local branch `investigation/phase-4h-selection`. The renderer tree is `a6383a3e615cb2708dece2e2ff2172cffebd6e85`. All deliverables belong to this directory. The working rules, foundation owners, adjustment guide and earlier verification remain authoritative. SEL-01 already has product approval. The additional SEL entries and A–G above are proposals. [Development rules](../../AGENTS.md) · [Architecture](../architecture.md) · [Design system](../design-system.md) · [Convention registry](../ui-conventions.md) · [Adjustment guide](../ui.md) · [Verification](../verification.md)

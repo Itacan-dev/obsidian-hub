@@ -1,0 +1,58 @@
+[
+  {
+    "theme": "light",
+    "control": "Agenda",
+    "point": [
+      176,
+      566
+    ],
+    "ink": "rgb(255, 255, 255)",
+    "surface": [
+      152,
+      115,
+      247
+    ]
+  },
+  {
+    "theme": "light",
+    "control": "Week",
+    "point": [
+      231,
+      566
+    ],
+    "ink": "rgb(92, 92, 92)",
+    "surface": [
+      229,
+      229,
+      229
+    ]
+  },
+  {
+    "theme": "dark",
+    "control": "Agenda",
+    "point": [
+      176,
+      566
+    ],
+    "ink": "rgb(255, 255, 255)",
+    "surface": [
+      138,
+      92,
+      245
+    ]
+  },
+  {
+    "theme": "dark",
+    "control": "Week",
+    "point": [
+      231,
+      566
+    ],
+    "ink": "rgb(179, 179, 179)",
+    "surface": [
+      54,
+      54,
+      54
+    ]
+  }
+]

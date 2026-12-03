@@ -1,0 +1,21 @@
+    await stableHome();
+    const status = "Array.from(document.querySelectorAll('.hub-dashboard-segments button')).find(e=>e.checkVisibility() && /^Future \\(/.test(e.textContent.trim()))";
+    await evaluate(status+".focus();void 0");
+    await key('Enter','Enter',13);
+    await waitFor(status+".getAttribute('aria-pressed')==='true'");
+    await save('Future via Enter');
+    await key('End','End',35);
+    await waitFor("document.activeElement.textContent.startsWith('Shelved') && document.activeElement.getAttribute('aria-pressed')==='true'");
+    await save('Shelved via End');
+    // OPEN_PROJECT
+    const details="Array.from(document.querySelectorAll('.hub-explorer-detail-row')).filter(e=>e.checkVisibility())";
+    await waitFor(details+".length>=2");
+    await delay(800);
+    for(const [index,ctrl] of [[0,false],[1,true]]){
+        await evaluate("(()=>{const row="+details+"["+index+"];row.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true,button:0}));row.dispatchEvent(new MouseEvent('click',{bubbles:true,ctrlKey:"+ctrl+"}));})()");
+    }
+    await waitFor(details+".filter(e=>e.getAttribute('aria-selected')==='true').length===2");
+    await save('Project two selected');
+    fs.writeFileSync(path.join(out,'selected.png'),Buffer.from((await call('Page.captureScreenshot',{format:'png',fromSurface:true})).data,'base64'));
+    fs.writeFileSync(path.join(out,'prototype.json'),JSON.stringify(result));
+}

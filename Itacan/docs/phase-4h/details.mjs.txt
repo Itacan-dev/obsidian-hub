@@ -1,0 +1,42 @@
+    const details={runtime,groups:[],narrow:[],objects:[],contrast:[]};
+    const flush=()=>fs.writeFile(path.join(dest,'details.json'),JSON.stringify(details,null,2));
+    const structure=()=>page.evaluate(()=>Array.from(document.querySelectorAll('.segmented-controls,.switcher,.settings-panel nav')).filter(e=>e.checkVisibility()).map(g=>({
+      role:g.getAttribute('role'),label:g.getAttribute('aria-label'),classes:g.className,
+      options:[...g.querySelectorAll('button')].map(e=>{const r=document.createRange();r.selectNodeContents(e);
+        return {text:e.textContent,name:e.getAttribute('aria-label'),width:e.getBoundingClientRect().width,content:r.getBoundingClientRect().width,gap:getComputedStyle(e).gap,tab:e.tabIndex};})
+    })));
+    details.groups.push({view:'Home',items:await structure()});
+    const root=page.locator('html'),saved=await root.evaluate(e=>({...e.dataset}));
+    await size(380,650);await root.evaluate(e=>Object.assign(e.dataset,{textSize:'Extra large',density:'Compact'}));await settle();
+    const read=n=>n.evaluate(e=>{const g=e.parentElement,a=e.getBoundingClientRect(),b=g.getBoundingClientRect(),s=getComputedStyle(e);return {name:e.textContent,pressed:e.getAttribute('aria-pressed'),focus:e.matches(':focus-visible'),box:[a.width,a.height],scroll:[g.scrollLeft,g.clientWidth,g.scrollWidth],inside:a.left>=b.left-1&&a.right<=b.right+1,padding:s.padding,textFits:e.scrollWidth<=e.clientWidth};});
+    await active.focus();for(const n of [active,future,page.locator('[data-status=Shelved]')]){
+      if(n!==active)await page.keyboard.press('Tab');details.narrow.push(await read(n));
+    }
+    await root.evaluate((e,p)=>Object.assign(e.dataset,p),saved);await size(1440,900);
+    for(const name of ['Statistics','Settings','Inbox']){
+      const opener=name==='Inbox'?page.getByRole('button',{name:/^Inbox( \(|$)/}).first():btn(name).first();
+      await opener.click();details.groups.push({view:name,items:await structure()});await dlg().waitFor();await page.keyboard.press('Escape');await settle();
+      details[name+' Escape closed']=!await page.locator('dialog[open]').count();if(!details[name+' Escape closed'])await close();
+      details[name+' focus return']=await opener.evaluate(e=>document.activeElement===e);
+    }
+    await btn('Edit plan').first().click();await db('Add to plan').click();details.groups.push({view:'Plan picker',items:await structure()});
+    const entry=dlg().locator('.picker-list button[aria-pressed=false]:enabled').first();await entry.click();
+    const chosen=dlg().locator('.picker-list button[aria-pressed=true]:enabled').first();
+    const paint=e=>{const s=getComputedStyle(e),r=e.getBoundingClientRect();return {text:e.textContent,ink:s.color,background:s.backgroundColor,edge:s.borderColor,
+      shadow:s.boxShadow,outline:s.outline,box:[r.width,r.height],pressed:e.getAttribute('aria-pressed'),disabled:e.disabled};};
+    const submit=dlg().locator('footer button.primary').last(),mode=dlg().locator('.segmented-controls [aria-pressed=true]');
+    const sample=async stage=>details.objects.push({stage,object:await chosen.evaluate(paint),principal:await submit.evaluate(paint),mode:await mode.evaluate(paint)});
+    await page.mouse.move(0,0);await sample('before');
+    const style=await page.addStyleTag({content:'.picker-list button[aria-pressed=true]:enabled{border-color:var(--accent-indicator);background:var(--tint);color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-indicator)}'});
+    try{
+      await sample('outlined trial');
+      for(const accent of ['Theme default','Blue','Plum','Amber','Forest']){
+        await root.evaluate((e,value)=>e.dataset.accent=value,accent);await settle();
+        details.contrast.push({accent,object:await chosen.evaluate(paint),mode:await mode.evaluate(paint)});
+      }
+      await chosen.screenshot({path:path.join(dest,'picker-outline-trial.png')});
+    }finally{await style.evaluate(e=>e.remove());await root.evaluate((e,p)=>Object.assign(e.dataset,p),saved);await page.mouse.move(0,0);await settle();}
+    await sample('restored');
+    if(JSON.stringify(details.objects[0].object)!==JSON.stringify(details.objects[2].object)||
+       ['mode','principal'].some(k=>details.objects.some(o=>JSON.stringify(o[k])!==JSON.stringify(details.objects[0][k]))))throw Error('Isolation/restoration');
+    await flush();await close();await close();

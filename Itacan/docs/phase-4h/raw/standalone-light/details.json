@@ -1,0 +1,895 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-XDrCSm\\light\\profile",
+    "electron": "45.4.1",
+    "zoom": 1
+  },
+  "groups": [
+    {
+      "view": "Home",
+      "items": [
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Active (2)",
+              "name": null,
+              "width": 81.765625,
+              "content": 55.765625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Future (0)",
+              "name": null,
+              "width": 83.4375,
+              "content": 57.4375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shelved (0)",
+              "name": null,
+              "width": 91.609375,
+              "content": 65.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Reports",
+              "name": null,
+              "width": 71.75,
+              "content": 45.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Activity",
+              "name": null,
+              "width": 70.234375,
+              "content": 44.234375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 56.75,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Oaths",
+              "name": null,
+              "width": 60.484375,
+              "content": 34.484375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "view": "Statistics",
+      "items": [
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Active (2)",
+              "name": null,
+              "width": 81.765625,
+              "content": 55.765625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Future (0)",
+              "name": null,
+              "width": 83.4375,
+              "content": 57.4375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shelved (0)",
+              "name": null,
+              "width": 91.609375,
+              "content": 65.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Reports",
+              "name": null,
+              "width": 71.75,
+              "content": 45.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Activity",
+              "name": null,
+              "width": 70.234375,
+              "content": 44.234375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 56.75,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Oaths",
+              "name": null,
+              "width": 60.484375,
+              "content": 34.484375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "7 days",
+              "name": null,
+              "width": 63.375,
+              "content": 37.375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "30 days",
+              "name": null,
+              "width": 70.84375,
+              "content": 44.84375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "3 months",
+              "name": null,
+              "width": 81.53125,
+              "content": 55.53125,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "1 year",
+              "name": null,
+              "width": 59.828125,
+              "content": 33.828125,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "All time",
+              "name": null,
+              "width": 71.609375,
+              "content": 45.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "view": "Settings",
+      "items": [
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Active (2)",
+              "name": null,
+              "width": 81.765625,
+              "content": 55.765625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Future (0)",
+              "name": null,
+              "width": 83.4375,
+              "content": 57.4375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shelved (0)",
+              "name": null,
+              "width": 91.609375,
+              "content": 65.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Reports",
+              "name": null,
+              "width": 71.75,
+              "content": 45.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Activity",
+              "name": null,
+              "width": 70.234375,
+              "content": 44.234375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 56.75,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Oaths",
+              "name": null,
+              "width": 60.484375,
+              "content": 34.484375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": "Settings sections",
+          "classes": "actions",
+          "options": [
+            {
+              "text": "Appearance",
+              "name": null,
+              "width": 96.296875,
+              "content": 70.296875,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Editing",
+              "name": null,
+              "width": 67.484375,
+              "content": 41.484375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shortcuts",
+              "name": null,
+              "width": 82.1875,
+              "content": 56.1875,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Music",
+              "name": null,
+              "width": 60.71875,
+              "content": 34.71875,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "This device",
+              "name": null,
+              "width": 91.078125,
+              "content": 65.078125,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "view": "Inbox",
+      "items": [
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Active (2)",
+              "name": null,
+              "width": 81.765625,
+              "content": 55.765625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Future (0)",
+              "name": null,
+              "width": 83.4375,
+              "content": 57.4375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shelved (0)",
+              "name": null,
+              "width": 91.609375,
+              "content": 65.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Reports",
+              "name": null,
+              "width": 71.75,
+              "content": 45.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Activity",
+              "name": null,
+              "width": 70.234375,
+              "content": 44.234375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 56.75,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Oaths",
+              "name": null,
+              "width": 60.484375,
+              "content": 34.484375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": "Filter items",
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "All (2)",
+              "name": "All",
+              "width": 60.953125,
+              "content": 34.953125,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Texts (2)",
+              "name": "Texts",
+              "width": 75.0625,
+              "content": 49.0625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Files (0)",
+              "name": "Files",
+              "width": 71.265625,
+              "content": 45.265625,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "view": "Plan picker",
+      "items": [
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Active (2)",
+              "name": null,
+              "width": 81.765625,
+              "content": 55.765625,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Future (0)",
+              "name": null,
+              "width": 83.4375,
+              "content": 57.4375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Shelved (0)",
+              "name": null,
+              "width": 91.609375,
+              "content": 65.609375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": null,
+          "label": null,
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Reports",
+              "name": null,
+              "width": 71.75,
+              "content": 45.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Activity",
+              "name": null,
+              "width": 70.234375,
+              "content": 44.234375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 56.75,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Oaths",
+              "name": null,
+              "width": 60.484375,
+              "content": 34.484375,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        },
+        {
+          "role": "group",
+          "label": "Item type",
+          "classes": "segmented-controls",
+          "options": [
+            {
+              "text": "Tasks",
+              "name": null,
+              "width": 203.765625,
+              "content": 30.75,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Files",
+              "name": null,
+              "width": 198.875,
+              "content": 25.84375,
+              "gap": "8px",
+              "tab": 0
+            },
+            {
+              "text": "Workspaces",
+              "name": null,
+              "width": 243.359375,
+              "content": 70.328125,
+              "gap": "8px",
+              "tab": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "narrow": [
+    {
+      "name": "Active (2)",
+      "pressed": "true",
+      "focus": false,
+      "box": [
+        96.609375,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": true,
+      "padding": "6px 12px",
+      "textFits": true
+    },
+    {
+      "name": "Future (0)",
+      "pressed": "false",
+      "focus": true,
+      "box": [
+        98.71875,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": true,
+      "padding": "6px 12px",
+      "textFits": true
+    },
+    {
+      "name": "Shelved (0)",
+      "pressed": "false",
+      "focus": true,
+      "box": [
+        109.078125,
+        37.046875
+      ],
+      "scroll": [
+        0,
+        288,
+        304
+      ],
+      "inside": false,
+      "padding": "6px 12px",
+      "textFits": true
+    }
+  ],
+  "objects": [
+    {
+      "stage": "before",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "principal": {
+        "text": "Add selected (1)",
+        "ink": "rgb(255, 255, 255)",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "shadow": "none",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "box": [
+          127.703125,
+          36
+        ],
+        "pressed": null,
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "stage": "outlined trial",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "rgb(120, 80, 203) 0px 0px 0px 1px inset",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "principal": {
+        "text": "Add selected (1)",
+        "ink": "rgb(255, 255, 255)",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "shadow": "none",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "box": [
+          127.703125,
+          36
+        ],
+        "pressed": null,
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "stage": "restored",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "principal": {
+        "text": "Add selected (1)",
+        "ink": "rgb(255, 255, 255)",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "shadow": "none",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "box": [
+          127.703125,
+          36
+        ],
+        "pressed": null,
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    }
+  ],
+  "contrast": [
+    {
+      "accent": "Theme default",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "rgb(120, 80, 203) 0px 0px 0px 1px inset",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(101, 64, 189)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(120, 80, 203)",
+        "shadow": "none",
+        "outline": "rgb(101, 64, 189) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "accent": "Blue",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(35, 88, 140)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(52, 103, 152)",
+        "shadow": "rgb(52, 103, 152) 0px 0px 0px 1px inset",
+        "outline": "rgb(35, 88, 140) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(35, 88, 140)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(52, 103, 152)",
+        "shadow": "none",
+        "outline": "rgb(35, 88, 140) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "accent": "Plum",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(121, 67, 110)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(132, 79, 122)",
+        "shadow": "rgb(132, 79, 122) 0px 0px 0px 1px inset",
+        "outline": "rgb(121, 67, 110) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(121, 67, 110)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(132, 79, 122)",
+        "shadow": "none",
+        "outline": "rgb(121, 67, 110) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "accent": "Amber",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(119, 82, 31)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(128, 90, 34)",
+        "shadow": "rgb(128, 90, 34) 0px 0px 0px 1px inset",
+        "outline": "rgb(119, 82, 31) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(119, 82, 31)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(128, 90, 34)",
+        "shadow": "none",
+        "outline": "rgb(119, 82, 31) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    },
+    {
+      "accent": "Forest",
+      "object": {
+        "text": "Calibrate the light meterProjects/Canopy surveyNew",
+        "ink": "rgb(49, 92, 75)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(49, 92, 75)",
+        "shadow": "rgb(49, 92, 75) 0px 0px 0px 1px inset",
+        "outline": "rgb(49, 92, 75) none 3px",
+        "box": [
+          631,
+          35
+        ],
+        "pressed": "true",
+        "disabled": false
+      },
+      "mode": {
+        "text": "Tasks",
+        "ink": "rgb(49, 92, 75)",
+        "background": "rgb(239, 235, 250)",
+        "edge": "rgb(49, 92, 75)",
+        "shadow": "none",
+        "outline": "rgb(49, 92, 75) none 3px",
+        "box": [
+          203.765625,
+          36
+        ],
+        "pressed": "true",
+        "disabled": false
+      }
+    }
+  ],
+  "Statistics Escape closed": true,
+  "Statistics focus return": true,
+  "Settings Escape closed": true,
+  "Settings focus return": true,
+  "Inbox Escape closed": true,
+  "Inbox focus return": true
+}

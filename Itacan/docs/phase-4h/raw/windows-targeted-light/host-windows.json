@@ -1,0 +1,24 @@
+{
+  "source": "C:/Users/El_Baraka 2025/OneDrive/Obsidian Notes/Work",
+  "root": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\hub-explorer-runtime-AmxNMv\\vault",
+  "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\hub-explorer-runtime-AmxNMv\\profile",
+  "hostExecutable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\.obsidian\\plugins\\hub-project-menu\\lib\\atlas\\tests\\native\\node_modules\\electron\\dist\\electron.exe",
+  "hostPid": 19580,
+  "electron": "39.8.3",
+  "archive": "C:\\Users\\El_Baraka 2025\\AppData\\Roaming\\obsidian\\obsidian-1.15.1.asar",
+  "zoom": 1,
+  "plugin": "1.1.0",
+  "dataview": "0.5.68",
+  "fixtureExports": "module.exports.__selInboxModal=__hubRequire(\"lib/ui/inbox.js\").InboxModal; module.exports.__selPlanPicker=__hubRequire(\"lib/ui/plan-picker.js\").PlanPicker; module.exports.__selStatisticsModal=__hubRequire(\"lib/ui/statistics.js\").StatisticsModal; module.exports.__iconProgress=__hubRequire(\"lib/ui/progress-editor.js\").ProgressEditor; module.exports.__iconQuick=__hubRequire(\"lib/ui/quick-add.js\").QuickAddModal; module.exports.__boundaryConfirm=__hubRequire(\"lib/ui/capture-modal.js\").CaptureConfirmation; module.exports.__boundaryPlanner=__hubRequire(\"lib/ui/plan.js\").openPlanner; module.exports.__spacingSettings=__hubRequire(\"lib/ui/settings.js\").SettingsModal; module.exports.__locationRuntimeUi=__hubRequire(\"lib/ui/task-editor.js\"); module.exports.__explorerRuntimeApi = require(\"obsidian\");",
+  "hashes": {
+    "bundleBeforeFixtureExports": "efb29afe87a8dcad96fb245a44a0e5585f3e12e2dce15654790db9f89677a2bf",
+    "fixtureBundle": "ed38571b1aeb690939d3bf6090a29da7a780554c7538d1d65f9ab9aaa670902f",
+    ".obsidian/plugins/hub-project-menu/manifest.json": "b7fe16378796fd59c84d09c69cb34ab23ec5b0500b5b25d260d92c58cda6bd1b",
+    ".obsidian/plugins/hub-project-menu/styles.css": "5d186f82f7ca0814cecf4eac9e1070aa39edfe7143eff13e888b1fbd677b4f9b",
+    ".obsidian/plugins/dataview/main.js": "bcdb7a7882051a30427a3fa370533c1052019591e7551bcc12611bb9a726bbb3",
+    "System/Dashboards/Home/view.css": "9217f9d95edac9c726263a2285661434643388bfac66ee2a21880092592fa10c",
+    "System/Dashboards/Home/view.js": "394aaf3a6c510aca6b13f553387144c2b8f73731a5c391c330e01e9b321a2462",
+    "System/Dashboards/Project/view.css": "c8659ca5bc7f1bbbe170942a833fb4adc9f6f26841be4f7f514d1fb18e1627f5",
+    "System/Dashboards/Project/view.js": "940a6682c9805cf1a3fb95dca35a1e0d137015338ef8970703f4d2204756886b"
+  }
+}

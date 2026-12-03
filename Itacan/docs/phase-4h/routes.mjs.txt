@@ -1,0 +1,49 @@
+    const dir=process.env.SELECTION_DIR, dest=path.join(dir,'raw','standalone-'+theme);
+    await fs.mkdir(dest,{recursive:true});
+    const runtime=await app.evaluate(({app,BrowserWindow})=>({source:app.getAppPath(),exe:process.execPath,profile:app.getPath('userData'),electron:process.versions.electron,zoom:BrowserWindow.getAllWindows()[0].webContents.getZoomFactor()}));
+    const gate=JSON.parse(await fs.readFile(path.join(dir,'launcher.json')));
+    const {createHash}=await import('node:crypto');
+    if(await fs.realpath(runtime.source)!==await fs.realpath('build/app')||runtime.zoom!==1||page.url()!=='itacan://app/index.html')throw Error('Incorrect app');
+    for(const [name,hash] of Object.entries(gate.sessions[0].served))
+      if(createHash('sha256').update(await fs.readFile(path.join(runtime.source,'public',name))).digest('hex')!==hash)throw Error('Launcher asset mismatch');
+    const observe=await fs.readFile(path.join(dir,'observe.js'),'utf8');
+    const addNames=eval('('+await fs.readFile('docs/phase-4f/ax.cjs','utf8').then(s=>s.slice(s.indexOf('async function')).replace("'pressed','disabled','expanded','selected','busy'","'pressed','disabled','expanded','selected','busy','checked','focused','multiselectable'"))+')');
+    const cdp=await page.context().newCDPSession(page);
+    const report={runtime,samples:[],events:[],states:[],matrix:[]};
+    const save=()=>fs.writeFile(path.join(dest,'observations.json'),JSON.stringify(report));
+    async function record(view,selector){
+      await settle();const data=await page.evaluate('('+observe+')()');
+      await addNames(data,(method,params)=>cdp.send(method,params),s=>page.evaluate(s));
+      report.samples.push({view,...data});await save();
+      if(selector)await page.locator(selector).first().screenshot({path:path.join(dest,view+'.png'),caret:'hide'});
+    }
+    const event=async(action,node)=>report.events.push({action,active:await page.evaluate(()=>document.activeElement?.textContent?.trim().slice(0,55)),value:await node.getAttribute('aria-pressed')});
+    await size(1440,900);await openLibrary('Choose a folder',populated);
+    const active=page.locator('button[data-status=Active]'),future=page.locator('button[data-status=Future]'),group=active.locator('..');
+    await record('Home','button[data-status=Active] >> ..');
+    await active.focus();await active.press('ArrowRight');await event('ArrowRight on Active',active);
+    await active.press('Tab');await event('Tab moves focus only',active);
+    await future.press('Space');await event('Space chooses Future',future);await future.press('Home');await event('Home on Future',future);
+    await future.press('End');await event('End on Future',future);await active.press('Enter');await event('Enter restores Active',active);
+    await (await import(pathToFileURLForReview())).trial({page,report,active,future,group,dest,size,settle});
+    function pathToFileURLForReview(){return new URL('trial.mjs',new URL('file:///'+dir.replaceAll('\\','/')+'/')).href;}
+    await btn('Activity').first().click();await record('Progress activity');await btn('Reports').first().click();
+    for(const label of ['Statistics','Settings','Quick Add','Log progress','The Oath','Edit plan']){
+      await btn(label).first().click();await record(label);
+      if(label==='Settings'){await db('Editing').click();await record('Settings Editing');}
+      if(label==='Edit plan'){await db('Add to plan').click();await record('Plan picker');await close();}
+      await close();
+    }
+    await page.getByRole('button',{name:/^Inbox( \(|$)/}).first().click();await record('Inbox');
+    const inbox=dlg().locator('.inbox-row');if(await inbox.count()>1){await inbox.nth(1).click({modifiers:['Control']});await record('Inbox multi');await inbox.nth(1).press('Escape');await record('Inbox collapse');}
+    await close();
+    await btn(task).first().click();await db('Set importance').click();await record('Task property');await page.keyboard.press('Escape');
+    await db('Repeat task').click();await record('Task recurrence');await page.keyboard.press('Escape');await close();
+    await btn('Literature').click();await record('Resource');await btn('Home').click();await btn('Canopy survey').click();
+    const rows=page.locator('.files .file-row');await rows.first().waitFor();await rows.first().click();await rows.nth(1).click({modifiers:['Control']});
+    await record('File multiselection','.files .file-row[aria-selected=true]');
+    await rows.nth(3).click({modifiers:['Shift']});await record('File range');
+    const search=page.locator('.scoped-search input');await search.fill('Observations');await page.locator('.search-results [role=option]').first().waitFor();await search.press('ArrowDown');await record('Search active descendant');await search.press('Escape');
+    await page.getByRole('option').filter({hasText:'Observations.md'}).dblclick();await page.locator('.reading-title').waitFor();
+    await record('Document Read');await btn('Live Preview').click();await record('Document Live Preview');await btn('Edit').click();await record('Document Edit');
+    if(errors.length)throw Error(JSON.stringify(errors));await save();

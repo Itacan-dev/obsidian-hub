@@ -1,0 +1,24 @@
+    const {pathToFileURL}=await import('node:url');
+    const {modeCSS}=await import(pathToFileURL(path.join(dir,'trial.mjs')).href);
+    const root=page.locator('html'), saved=await root.evaluate(e=>({...e.dataset}));
+    const read=()=>group.evaluate(g=>[...g.children].map(e=>{
+      const s=getComputedStyle(e),b=e.getBoundingClientRect();return {text:e.textContent,pressed:e.getAttribute('aria-pressed'),bg:s.backgroundColor,ink:s.color,start:s.borderInlineStartColor,end:s.borderInlineEndColor,startWidth:s.borderInlineStartWidth,endWidth:s.borderInlineEndWidth,outline:s.outline,offset:s.outlineOffset,box:[b.width,b.height]};
+    }));
+    const clean=async()=>{await page.mouse.move(0,0);await page.evaluate(()=>document.activeElement?.blur());};
+    await clean();const initial=await read(),cuts=[];
+    const seamCSS='.segmented-controls:has(> [data-status]) > button[aria-pressed=true] + button{border-inline-start-color:var(--accent-indicator)}';
+    const style=await page.addStyleTag({content:modeCSS+'\n'+seamCSS});
+    try{
+      for(const accent of ['Theme default','Blue','Plum','Amber','Forest']){
+        await root.evaluate((e,value)=>e.dataset.accent=value,accent);
+        for(const label of ['Active','Future','Shelved']){
+          const n=page.locator('button[data-status="'+label+'"]');await n.click();await clean();
+          const buttons=await read();for(let i=1;i<buttons.length;i++)if(parseFloat(buttons[i-1].endWidth)+parseFloat(buttons[i].startWidth)!==1)throw Error('Incorrect seam');
+          cuts.push({accent,label,buttons});
+        }
+      }
+      await root.evaluate((e,p)=>Object.assign(e.dataset,p),saved);await future.click();await future.press('Tab');await page.keyboard.press('Shift+Tab');await page.mouse.move(0,0);
+      await group.screenshot({path:path.join(dest,'candidate-single-seam.png')});
+    }finally{await style.evaluate(e=>e.remove());await root.evaluate((e,p)=>Object.assign(e.dataset,p),saved);await active.click();await clean();}
+    if(JSON.stringify(initial)!==JSON.stringify(await read()))throw Error('Seam trial restoration');
+    await fs.writeFile(path.join(dest,'seams.json'),JSON.stringify({restored:true,cuts}));

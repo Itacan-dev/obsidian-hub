@@ -1,0 +1,20 @@
+[
+  {
+    "readerPid": 22876,
+    "electronPid": 30272,
+    "unchecked": true,
+    "beforeSpace": {
+      "name": "Future (0)",
+      "role": "ControlType.Button",
+      "state": "Off"
+    },
+    "checked": false,
+    "limitation": "Windows keyboard activation with Narrator"
+  },
+  {
+    "readerPid": 13652,
+    "electronPid": 5796,
+    "unchecked": true,
+    "limitation": "Test process 5796 does not own system focus (foreground ApplicationFrameHost)"
+  }
+]

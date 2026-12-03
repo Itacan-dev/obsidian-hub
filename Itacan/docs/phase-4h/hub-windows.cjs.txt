@@ -1,0 +1,16 @@
+        const p="app.plugins.plugins['hub-project-menu']";
+        for(const [view,expression,selector] of [
+          ['Statistics',`new p.constructor.__selStatisticsModal(app,p)`,'.hub-statistics-window'],
+          ['Plan picker',`new p.constructor.__selPlanPicker(p)`,'.hub-plan-picker'],
+          ['Inbox',`new p.constructor.__selInboxModal(app,p.inbox)`,'.hub-inbox-dialog']
+        ]){
+          if(view==='Inbox')await evaluate(`(async()=>{const p=${p};await p.inbox.createCapture({text:'Canopy observation'});await p.inbox.createCapture({text:'Survey note'});return true})()`);
+          await evaluate(`(()=>{const p=${p};window.__selectionWindow=${expression};__selectionWindow.open();return true})()`);await snapshot(view,selector);
+          if(view==='Inbox'){
+            await evaluate("(()=>{const rows=[...document.querySelectorAll('.hub-inbox-list [data-capture-id]')];if(rows.length<2)throw Error('Missing fixture captures');rows[1].dispatchEvent(new MouseEvent('click',{bubbles:true,ctrlKey:true}));return true})()");
+            await delay(350);await snapshot('Inbox multiple',selector);
+          }
+          await evaluate('__selectionWindow.close();void 0');await delay(200);
+          fs.writeFileSync(path.join(dir,'prototype-windows.json'),JSON.stringify(samples));
+        }
+        console.log('PASS actual isolated Obsidian Planner runtime (selection windows adapter)');

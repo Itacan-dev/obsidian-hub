@@ -1,0 +1,12 @@
+    await stableHome();
+    const seed=await evaluate(`(async()=>{const p=app.plugins.plugins['hub-project-menu'],plan=p.globalPlan;
+      if(!p.oath.activePlan() && plan.active())await plan.add([plan.references.workspaceEntry(window.__spacingSeed.workspace)]);
+      const active=plan.active();return {eligible:!!p.oath.activePlan(),entries:active?.content.entries.length,endsAt:active?.endsAt};})()`);
+    if(!seed.eligible)throw Error('Oath fixture eligibility '+JSON.stringify(seed));
+    await evaluate("(()=>{const p=app.plugins.plugins['hub-project-menu'];p.constructor.__selOath(p.oath);return true})()");
+    await delay(800);
+    result.fixturePlan=seed;
+    result.probe=await evaluate("(()=>({modals:[...document.querySelectorAll('.modal')].map(e=>({classes:e.className,title:e.querySelector('h1,h2,h3,.modal-title')?.textContent,radioCount:e.querySelectorAll('input[type=radio]').length})),visibleRadios:[...document.querySelectorAll('input[type=radio]')].filter(e=>e.checkVisibility()).length}))()");
+    await save(result.probe.visibleRadios?'Oath native choices':'Oath isolated setup attempt');
+    fs.writeFileSync(path.join(out,'prototype.json'),JSON.stringify(result));
+}

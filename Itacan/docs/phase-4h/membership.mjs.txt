@@ -1,0 +1,6 @@
+    await btn('Edit plan').first().click();await db('Add to plan').click();
+    await dlg().locator('.picker-list button[aria-pressed=false]:enabled').first().click();
+    await db('Add selected (1)').click();await db('Add to plan').click();
+    const member=dlg().locator('.picker-list button:disabled[aria-pressed=true]').first();await member.waitFor();
+    if(!(await member.innerText()).includes('In plan'))throw Error('Missing membership label');
+    await record('Already in Plan');

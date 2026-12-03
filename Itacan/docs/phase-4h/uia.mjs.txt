@@ -1,0 +1,10 @@
+    const {execFileSync}=await import('node:child_process');
+    const pid=await app.evaluate(()=>process.pid);
+    await app.evaluate(({app})=>app.setAccessibilitySupportEnabled(true));await settle();
+    const uia=action=>JSON.parse(execFileSync('powershell.exe',['-NoProfile','-ExecutionPolicy','Bypass','-File',path.join(dir,'uia.ps1'),action,String(pid)],{encoding:'utf8',windowsHide:true,timeout:15000}));
+    const output={runtime,pid,beforeDOM:await future.getAttribute('aria-pressed')};
+    try{
+      output.before=uia('read');uia('toggle');await settle();output.after=uia('read');output.afterDOM=await future.getAttribute('aria-pressed');
+      if(output.before.state!=='Off'||output.after.state!=='On'||output.afterDOM!=='true')throw Error('Toggle did not activate Future');
+    }catch(error){output.limitation=String(error.stderr||error.message).trim().split(/\r?\n/)[0];}
+    await fs.writeFile(path.join(dir,'raw','uia.json'),JSON.stringify(output,null,2));console.log(output);
