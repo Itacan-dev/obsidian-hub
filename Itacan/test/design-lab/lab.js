@@ -1,3 +1,4 @@
+import {showMotion} from './motion.js';
 import '../../renderer/ui/shared.css';
 import '../../renderer/tasks/tasks.css';
 import './lab.css';
@@ -284,6 +285,7 @@ const sortMenu=menuTrigger(button('',()=>menu(sortMenu,['Name','Modified'].map(l
 sortMenu.setAttribute('aria-label','Sort notebooks');
 sortMenu.title='Sort notebooks';
 menus.append(choose,example,sortMenu,menuStatus);
+showMotion(specimen(components,'Motion policy'), selection, menus);
 const dialogs=specimen(components,'Dialogs');
 function editNote(wide = false){
   const form=el('div','lab-form');

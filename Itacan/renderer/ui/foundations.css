@@ -45,10 +45,23 @@
 :root[data-text-size="Large"] { font-size: 17px; }
 :root[data-text-size="Extra large"] { font-size: 19px; }
 
-:root[data-motion="Reduced"] *,
-:root[data-motion="Reduced"] *::before,
-:root[data-motion="Reduced"] *::after {
-  animation-duration: .01ms !important;
-  transition-duration: .01ms !important;
-  scroll-behavior: auto !important;
+/* CodeMirror owns its caret blink inside the editor. */
+@scope (:root[data-motion="Reduced"]) to (.cm-editor) {
+  :scope, *, ::before, ::after {
+    animation: none !important;
+    transition-duration: 0ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  @scope (:root[data-motion="System"]) to (.cm-editor) {
+    :scope, *, ::before, ::after {
+      animation: none !important;
+      transition-duration: 0ms !important;
+      transition-delay: 0ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
 }

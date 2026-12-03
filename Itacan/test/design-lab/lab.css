@@ -65,3 +65,13 @@
 #selection-specimen .segmented-controls {justify-self:start;}
 #selection-specimen details {overflow:auto;}
 #selection-specimen img {display:block;max-width:none;}
+
+/* Disposable measurement control for the Components motion specimen. */
+.motion-test-control {
+  transition: color 200ms linear 70ms;
+  animation: lab-motion-test 180ms linear 90ms 3;
+}
+@keyframes lab-motion-test {
+  from { outline-offset: 0; }
+  to { outline-offset: 1px; }
+}
