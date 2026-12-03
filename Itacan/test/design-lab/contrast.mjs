@@ -39,6 +39,7 @@ export function measureContrast(root) {
     for (const mark of ['focus-ring','accent-indicator','control-line'])
       check(mark,surface,3);
   }
+  for (const surface of ['button','tint']) check('danger',surface,4.5);
   for (const fill of ['accent-fill','accent-hover','danger','danger-hover']) {
     check(fill.startsWith('danger')?'on-danger':'on-accent',fill,4.5);
     for (const surface of ['paper','panel','floating']) check(fill,surface,3);

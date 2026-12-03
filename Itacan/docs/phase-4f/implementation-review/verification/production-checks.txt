@@ -1,0 +1,156 @@
+=== button-run-1 ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+node : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4f/implem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.evaluate: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.calendar-panel [aria-pressed=true]').first()
+
+    at C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-checks.mjs:33:93
+    at sample (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-checks.mjs:33:84)
+    at async trial (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-checks.mjs:34:16)
+    at async Module.task (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-checks.mjs:103:3)
+    at async reviewButtons (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-review.mjs:65:13)
+    at async run (C:\Users\El_Baraka
+2025\source\itacan-4f-investigation\Itacan\docs\baselines\0.4.0-internal.1\capture.mjs:122:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal.1/ca
+pture.mjs:227:96 {
+  log: [
+    "  - waiting for locator('.calendar-panel [aria-pressed=true]').first()"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+=== button-run-2 ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+node : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4f/implem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.evaluate: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('dialog[open]').last().getByRole('button', { name: 'Cancel', exact: true })
+
+    at Module.task (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-checks.mjs:140:27)
+    at async reviewButtons (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\button-review.mjs:65:13)
+    at async run (C:\Users\El_Baraka
+2025\source\itacan-4f-investigation\Itacan\docs\baselines\0.4.0-internal.1\capture.mjs:122:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal.1/ca
+pture.mjs:227:96 {
+  log: [
+    "  - waiting for locator('dialog[open]').last().getByRole('button', { name: 'Cancel', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+=== button-run-3 ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+node : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4f/implem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(changed.commands[0].width>baseline.commands[0].width)
+
+    at Module.task
+(file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/button-checks.mjs:138:41)
+    at async reviewButtons
+(file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/button-review.mjs:65:13)
+    at async run (file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal
+.1/capture.mjs:122:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal.1/ca
+pture.mjs:227:96 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+=== button-run-4 ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+node : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4f/implem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  [
++   522,
+-   41,
+    36
+  ]
+
+    at Module.workspace
+(file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/button-checks.mjs:179:10)
+    at async reviewButtons
+(file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/button-review.mjs:83:13)
+    at async run (file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal
+.1/capture.mjs:122:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/docs/baselines/0.4.0-internal.1/ca
+pture.mjs:227:96 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: [ 522, 36 ],
+  expected: [ 41, 36 ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+=== button-run-5 ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== button-final ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== button-verified ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== button-accessibility ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== baseline-captures ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== production ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review
+
+=== production-final ===
+Baseline output directory: C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\docs\phase-4f\implementation-review

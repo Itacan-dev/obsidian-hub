@@ -11,7 +11,7 @@ export function menu(anchor, items, event) {
       if (item.items) return menu(anchor,item.items);
       list.hidePopover();
       await item.run();
-    }, { variant: 'quiet' });
+    }, { appearance: 'quiet' });
     control.setAttribute('role', 'menuitem');
     control.disabled = !!item.disabled;
     if (item.items) control.setAttribute('aria-haspopup','menu');
@@ -23,7 +23,7 @@ export function menu(anchor, items, event) {
     };
     if (item.context) {
       const row=el('div','menu-row');
-      const more=button('…',()=>menu(anchor,item.context()),{variant:'quiet'});
+      const more=button('…',()=>menu(anchor,item.context()),{appearance:'quiet'});
       more.setAttribute('aria-label','Manage '+item.label); more.setAttribute('aria-haspopup','menu');
       row.append(control,more); list.append(row);
     } else list.append(control);

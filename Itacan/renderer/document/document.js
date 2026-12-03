@@ -24,7 +24,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   const edit = button('Edit', () => mode(true));
   const live = button('Live Preview',()=>mode('live'));
   modes.append(read,live,edit);
-  const save = button('Save', () => buffer.save(), { variant: 'primary' });
+  const save = button('Save', () => buffer.save(), { appearance: 'primary' });
   const status = el('span', 'save-status');
   const copy = button('Save a copy', async () => {
     const parts = buffer.path.split('/');
@@ -55,7 +55,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     if (draft!==buffer.text) throw Error('The draft changed. Review it before reloading.');
     buffer.reload(record);
     await buffer.clearDraft();
-  },{variant:'quiet'});
+  },{appearance:'quiet'});
   actions.append(status,copy,reload,save);
   toolbar.append(heading, modes, actions);
   root.append(toolbar, preview, source);

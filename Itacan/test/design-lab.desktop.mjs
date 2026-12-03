@@ -7,6 +7,7 @@ import {_electron} from 'playwright-core';
 import preferences from '../contracts/preferences.cjs';
 import {measureContrast} from './design-lab/contrast.mjs';
 import {exerciseTitleMappings} from './typography-metrics.mjs';
+import {inspectButtons} from './design-lab/button-review.mjs';
 import {buildLab} from './design-lab/build.mjs';
 
 const directory = await mkdtemp(path.join(tmpdir(),'itacan-lab-check-'));
@@ -399,6 +400,7 @@ try {
     await tab(section);
     assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
   }
+  await inspectButtons(page,process.env.ITACAN_BUTTON_EVIDENCE);
   if(process.env.ITACAN_ICON_EVIDENCE){
     await page.setViewportSize({width:1240,height:940});
     await tab('Components');

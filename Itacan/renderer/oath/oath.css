@@ -1,3 +1,6 @@
+.button.oath-control.active { color:var(--on-accent); background:var(--accent-fill); border-color:var(--accent-fill); }
+.button.oath-control.active:is(:hover,:active):enabled { background:var(--accent-hover); }
+.button.oath-control.active:focus-visible { outline-color:var(--on-accent); }
 .oath-form { display: grid; gap: 10px; }
 .oath-form [hidden] { display: none; }
 .oath-tasks { display: grid; align-content: start; gap: 5px; max-height: 13rem; overflow: auto; padding: 8px; }

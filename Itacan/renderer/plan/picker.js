@@ -47,7 +47,7 @@ export async function planPicker(ctx, plan, relink) {
   }
 
   function refreshSelection() {
-    const submit = body.closest('dialog')?.querySelector('footer .primary');
+    const submit = body.closest('dialog')?.querySelector('footer [data-submit-action]');
     if (submit) {
       submit.disabled = !selection.size;
       submit.textContent = relink ? 'Relink selected' : 'Add selected (' + selection.size + ')';
@@ -129,7 +129,7 @@ export async function planPicker(ctx, plan, relink) {
       const parts = folder.split('/');
       for (let depth = 2; depth <= parts.length; depth++) {
         const path = parts.slice(0, depth).join('/');
-        trail.append(button(parts[depth - 1], () => { folder = path; return render(); }, {variant:'quiet'}));
+        trail.append(button(parts[depth - 1], () => { folder = path; return render(); }, {appearance:'quiet'}));
       }
 
       for (const entry of entries.filter(e => matches(e.name))) {

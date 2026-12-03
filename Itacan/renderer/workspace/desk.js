@@ -274,7 +274,7 @@ export async function deskView(ctx, anchor) {
   }
   const railToggle = button('', async () => {
     layout.railClosed = !layout.railClosed; styleRail(); await remember();
-  },{variant:'icon-button rail-toggle'});
+  },{appearance:'quiet', variant:'icon-button rail-toggle'});
   function styleRail() {
     grid.classList.toggle('closed-rail',!!layout.railClosed);
     if (layout.railWidth) grid.style.setProperty('--rail-width',layout.railWidth+'px');

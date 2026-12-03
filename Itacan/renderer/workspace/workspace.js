@@ -268,7 +268,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   for (const [key,label] of [['name','Name'],['mtime','Modified'],['ctime','Created']]) {
     const defaultOrder = key === 'name' ? 1 : -1;
-    columns.append(button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {variant:'quiet'}));
+    columns.append(button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {appearance:'quiet'}));
     const labels = key === 'name' ? ['Ascending','Descending'] : ['Oldest','Newest'];
     labels.forEach((order,index) => sortChoices.push({
       label:label+' · '+order, run:() => applySort(key,index===0 ? 1 : -1)
@@ -288,7 +288,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   tree.root.prepend(tools);
   if (isProject) heading.append(button('Attach Resource folder',async()=>{
     if (await attachFolder(ctx,owner)) await tree.refresh();
-  },{variant:'quiet',symbol:'add'}));
+  },{appearance:'quiet',symbol:'add'}));
   content.append(location,columns,list);
   browser.append(tree.root,divider,content); files.append(heading,browser);
   const tasks = taskPanel(ctx,owner);
@@ -309,7 +309,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       const parts = folder.split('/');
       location.replaceChildren(...parts.slice(1).map((name,index) => {
         const target = parts.slice(0,index+2).join('/');
-        return button(index ? name : workspaceName(library,target), () => go(target),{variant:'quiet'});
+        return button(index ? name : workspaceName(library,target), () => go(target),{appearance:'quiet'});
       }));
     }
     newNote.disabled = folder === owner;

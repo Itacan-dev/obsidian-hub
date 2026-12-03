@@ -14,13 +14,13 @@ export function showIcons(host) {
     ['add','Add sample',''],['sortFiles','','icon-command'],['closeDocument','','compact-command'],
     ['folder','Folder','type-body'],['note','Note','type-body'],['file','Attachment','type-body'],
     ['discloseClosed','','icon-command'],['discloseOpen','','icon-command'],
-    ['createNote','Create sample','primary'],['createFolder','Folder creation',''],
-    ['appendToNote','Append sample',''],['showRail','','icon-button'],['hideRail','','icon-button'],
+    ['createNote','Create sample','','primary'],['createFolder','Folder creation',''],
+    ['appendToNote','Append sample',''],['showRail','','icon-button','quiet'],['hideRail','','icon-button','quiet'],
     ['dismissWindow','Dismiss sample',''],['openItem','Open sample',''],['previousPeriod','','compact-command']
   ];
-  for (const [intent,text,variant] of samples) {
+  for (const [intent,text,variant,appearance] of samples) {
     const cell=el('div','icon-example'), output=el('small');
-    const control=button(text,()=>{}, {symbol:intent,variant});
+    const control=button(text,()=>{}, {symbol:intent,variant,appearance});
     if(!text)control.setAttribute('aria-label','Sample '+intent);
     if(intent==='sortFiles')control.setAttribute('aria-pressed','true');
     if(intent==='previousPeriod')control.disabled=true;

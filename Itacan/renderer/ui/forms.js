@@ -22,7 +22,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
   if (fields) body.prepend(fields);
   let rows = [];
   function syncConfirm() {
-    const submit=body.closest('dialog')?.querySelector('footer .primary');
+    const submit=body.closest('dialog')?.querySelector('footer [data-submit-action]');
     if(submit)submit.disabled=!(selected || folder && !fileOnly);
   }
   function render() {
@@ -44,7 +44,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
   }
   async function load(path, candidate = workspace?.value) {
     const ticket = ++generation;
-    const submit = body.closest('dialog')?.querySelector('footer .primary');
+    const submit = body.closest('dialog')?.querySelector('footer [data-submit-action]');
     const keepFocus = list.contains(document.activeElement) || header.contains(document.activeElement);
     if (submit) submit.disabled = true;
     list.inert = true;
@@ -70,7 +70,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
         const root=shared || owner;
         for (const part of path.slice(root.length).split('/').filter(Boolean)) parents.push(parents.at(-1)+'/'+part);
         for (const parent of parents) {
-          const crumb = button(parent.split('/').at(-1), () => load(parent,owner), {variant:'quiet'});
+          const crumb = button(parent.split('/').at(-1), () => load(parent,owner), {appearance:'quiet'});
           crumb.disabled = parent===path;
           header.append(crumb);
         }

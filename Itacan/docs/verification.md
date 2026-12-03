@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 4F buttons · 3 December 2026
+
+The [implementation review](phase-4f/implementation-review/README.md) records production rendering, the launcher and installed bundle, component and native accessibility checks, reversible trials and the desktop-suite exceptions. The package awaits product visual approval.
+
 ## 0.4.0-internal.1 on Windows x64 · 27 November 2026
 
 The internal build runs from the standalone Electron checkout. The Windows checks use disposable libraries and profiles, with network access disabled in the desktop workflows and test-supplied native picker results.

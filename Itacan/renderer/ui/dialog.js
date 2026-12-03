@@ -1,14 +1,47 @@
 import { el, button, icon } from './elements.js';
 
+// Measure at the group's own width. max-content includes text, icons, padding and borders.
+function allocateFooter(footer, leading) {
+  const peers = [...footer.children].filter(control => control !== leading);
+  if (peers.length < 2) return;
+  function fit() {
+    footer.style.removeProperty('--footer-peer-width');
+    const visible = peers.filter(control => control.getClientRects().length);
+    if (visible.length < 2) return;
+    const widths = visible.map(control => control.getBoundingClientRect().width);
+    const gap = parseFloat(getComputedStyle(footer).columnGap);
+    const leadingWidth = leading?.getBoundingClientRect().width || 0;
+    const available = footer.getBoundingClientRect().width - (leadingWidth ? leadingWidth + gap : 0);
+    const room = available - gap * (visible.length - 1);
+    const widest = Math.max(...widths);
+    // Intrinsic peers keep the row only between the equal and wrapping thresholds.
+    if (widest * visible.length <= room || widths.reduce((a,b) => a+b, 0) > room) {
+      footer.style.setProperty('--footer-peer-width', widest + 'px');
+    }
+  }
+  fit();
+  const resize = new ResizeObserver(fit);
+  resize.observe(footer);
+  const changes = new MutationObserver(fit);
+  changes.observe(footer,{childList:true, characterData:true, subtree:true, attributes:true, attributeFilter:['hidden','class']});
+  changes.observe(document.documentElement,{attributes:true,attributeFilter:['data-density','data-text-size','data-theme']});
+  document.fonts.addEventListener('loadingdone',fit);
+  footer.closest('dialog').addEventListener('close', () => {
+    resize.disconnect();
+    changes.disconnect();
+    document.fonts.removeEventListener('loadingdone',fit);
+  }, {once:true});
+}
+
 // Native dialog supplies focus trapping, Escape and focus return. Each caller owns its fields.
-export function showDialog({ title, description, content, actions, footerControls = [], headerControls, wide = false, beforeClose }) {
+export function showDialog({ title, description, content, actions, footerControls = [], leadingControl, headerControls, wide = false, beforeClose }) {
   const dialog = el('dialog', wide ? 'dialog wide' : 'dialog');
   const heading = el('h2', '', title);
   heading.id = 'dialog-' + crypto.randomUUID();
   dialog.setAttribute('aria-labelledby', heading.id);
   const form = el('form');
   const header = el('header', 'section-heading');
-  const close = button('', () => submit({ value: null }), { variant: 'icon-button' });
+  const close = button('', () => submit({ value: null }), { appearance:'quiet', variant: 'icon-button' });
   close.append(icon('dismissWindow'));
   close.setAttribute('aria-label', 'Close dialog');
   const titles = el('div','dialog-titles');
@@ -23,6 +56,10 @@ export function showDialog({ title, description, content, actions, footerControl
     form.append(content);
   }
   const footer = el('footer', 'dialog-actions');
+  if (leadingControl) {
+    leadingControl.classList.add('footer-leading');
+    footer.append(leadingControl);
+  }
   footer.append(...footerControls);
   form.append(footer);
   dialog.append(form);
@@ -42,6 +79,7 @@ export function showDialog({ title, description, content, actions, footerControl
   footer.before(error);
   async function submit(action) {
     if (busy || action.primary && !form.reportValidity()) return;
+    const trigger = document.activeElement;
     busy = true;
     form.inert = true;
     try {
@@ -50,27 +88,35 @@ export function showDialog({ title, description, content, actions, footerControl
       busy = false;
       finish(action.value);
     } catch (problem) { error.textContent = problem.message; }
-    finally { busy = false; form.inert = false; }
+    finally {
+      busy = false;
+      form.inert = false;
+      // A nested dialog cannot return focus to an opener in an inert parent.
+      if (dialog.open && !dialog.contains(document.activeElement)) {
+        (form.contains(trigger) ? trigger : close).focus({preventScroll:true});
+      }
+    }
   }
   for (const action of actions) {
-    const control = button(action.label, () => submit(action), { variant: action.primary ? 'primary' : '' });
-    if (action.destructive) control.dataset.destructive = '';
+    const control = button(action.label, () => submit(action), { appearance: action.appearance ?? (action.primary ? 'primary' : '') });
+    if (action.primary) control.dataset.submitAction = '';
     footer.append(control);
   }
   form.onsubmit = event => { event.preventDefault(); if (primary) void submit(primary); };
   dialog.addEventListener('cancel', event => { event.preventDefault(); void submit({ value: null }); });
   dialog.addEventListener('close', () => { dialog.remove(); resolve(null); }, { once: true });
   dialog.showModal();
+  allocateFooter(footer, leadingControl);
   const first = [...(content?.querySelectorAll('input:enabled, textarea:enabled, select:enabled') || [])].find(control => control.getClientRects().length);
   // A destructive confirmation opens on its cancellation action.
   const cancel=actions.findIndex(a=>a.value===false);
-  const safeDefault=cancel>=0 && !content ? footer.children[footerControls.length+cancel] : null;
+  const safeDefault=cancel>=0 && !content ? footer.children[(leadingControl ? 1 : 0)+footerControls.length+cancel] : null;
   (content?.querySelector('[autofocus]') || first || safeDefault || footer.lastElementChild || close).focus({preventScroll:true});
   return answer;
 }
 
 export function confirmAction(title, description, label, {destructive = false} = {}) {
-  return showDialog({ title, description, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, destructive }] });
+  return showDialog({ title, description, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, appearance: destructive ? 'destructive-confirmation' : 'primary' }] });
 }
 
 export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit) {

@@ -1,0 +1,1023 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-before-buttons-1309cbfa-f79e-405e-891c-f5eb5ec5ad30",
+    "executable": "C:\\Users\\El_Baraka 2025\\source\\itacan-4f-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "electron": "45.4.1",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-erfcKs\\light\\profile",
+    "zoom": 1,
+    "deviceScale": 1,
+    "library": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-erfcKs\\light\\Field station",
+    "app.js": "901fe0dbb6558b632d0aad1db271d679a2f968f2d8ce9dbff7d340fa4304d9bc",
+    "app.css": "8a106adfcadf09129560ae1f51f5f9b7ceec9dc0421529cbcdb228c8a84130e8",
+    "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+  },
+  "bottom": {
+    "width": 465,
+    "scroll": 465,
+    "buttons": [
+      {
+        "label": "The Oath",
+        "lines": 2,
+        "top": 586,
+        "width": 63
+      },
+      {
+        "label": "Log progress",
+        "lines": 2,
+        "top": 586,
+        "width": 91
+      },
+      {
+        "label": "Quick Add",
+        "lines": 2,
+        "top": 586,
+        "width": 69
+      },
+      {
+        "label": "Inbox (2)",
+        "lines": 1,
+        "top": 597,
+        "width": 93
+      },
+      {
+        "label": "Settings",
+        "lines": 1,
+        "top": 597,
+        "width": 87
+      }
+    ]
+  },
+  "widths": [
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 545.140625,
+          "x": 733.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 545.140625,
+          "x": 840.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 545.140625,
+          "x": 921.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "available": 297,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 537.640625,
+          "x": 81.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 537.640625,
+          "x": 188.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 537.640625,
+          "x": 269.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "available": 237,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 496.75,
+          "x": 90.578125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 496.75,
+          "x": 198.125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 540.75,
+          "x": 209.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 545.140625,
+          "x": 733.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 545.140625,
+          "x": 840.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 545.140625,
+          "x": 921.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 547,
+          "x": 715.765625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 547,
+          "x": 832.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 547,
+          "x": 918.09375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "available": 293.265625,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 539.5,
+          "x": 61.890625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 539.5,
+          "x": 178.171875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 539.5,
+          "x": 264.21875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "available": 233.265625,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 496.75,
+          "x": 74.796875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 496.75,
+          "x": 191.078125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 540.75,
+          "x": 204.21875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 547,
+          "x": 715.765625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 547,
+          "x": 832.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 547,
+          "x": 918.09375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 698.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 823.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 914.46875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "available": 289.53125,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 539.703125,
+          "x": 42.515625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 539.703125,
+          "x": 167.515625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 539.703125,
+          "x": 258.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "available": 229.53125,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 494.65625,
+          "x": 59.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 494.65625,
+          "x": 184.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 539.703125,
+          "x": 198.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "available": 526,
+      "gap": 8,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 698.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 823.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 547.203125,
+          "x": 914.46875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 537.140625,
+          "x": 737.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 537.140625,
+          "x": 842.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 537.140625,
+          "x": 921.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "available": 297,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 529.640625,
+          "x": 85.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 529.640625,
+          "x": 190.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 529.640625,
+          "x": 269.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Compact",
+      "textSize": "Standard",
+      "available": 237,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 498.75,
+          "x": 92.578125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 498.75,
+          "x": 198.125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 540.75,
+          "x": 209.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 99.546875,
+          "height": 36,
+          "top": 537.140625,
+          "x": 737.3125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 72.875,
+          "height": 36,
+          "top": 537.140625,
+          "x": 842.859375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 61.265625,
+          "height": 36,
+          "top": 537.140625,
+          "x": 921.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 539,
+          "x": 719.765625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 539,
+          "x": 834.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 539,
+          "x": 918.09375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "available": 293.265625,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 531.5,
+          "x": 65.890625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 531.5,
+          "x": 180.171875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 531.5,
+          "x": 264.21875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Compact",
+      "textSize": "Large",
+      "available": 233.265625,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 498.75,
+          "x": 76.796875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 498.75,
+          "x": 191.078125,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 540.75,
+          "x": 204.21875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 108.28125,
+          "height": 36,
+          "top": 539,
+          "x": 719.765625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 78.046875,
+          "height": 36,
+          "top": 539,
+          "x": 834.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 64.90625,
+          "height": 36,
+          "top": 539,
+          "x": 918.09375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 14.7333px / 20.6267px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 702.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 825.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 914.46875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "available": 289.53125,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 533.46875,
+          "x": 46.515625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 533.46875,
+          "x": 169.515625,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 533.46875,
+          "x": 258.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "available": 229.53125,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 496.65625,
+          "x": 61.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 496.65625,
+          "x": 184.046875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 539.703125,
+          "x": 198.734375,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "available": 526,
+      "gap": 6,
+      "commands": [
+        {
+          "name": "Delete task",
+          "width": 117,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 702.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Cancel",
+          "width": 83.21875,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 825.25,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        },
+        {
+          "name": "Save",
+          "width": 68.53125,
+          "height": 37.046875,
+          "top": 540.96875,
+          "x": 914.46875,
+          "hit": true,
+          "padding": "6px 16px",
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif"
+        }
+      ]
+    }
+  ],
+  "confirmInitial": "Cancel",
+  "confirmReturn": "HomeWorkspaceLast FilePresetsField station\n    Good afternoo",
+  "activeOath": {
+    "rest": [
+      "rgb(255, 255, 255)",
+      "rgb(130, 84, 232)",
+      "rgb(130, 84, 232)",
+      "rgb(255, 255, 255)",
+      "3px"
+    ],
+    "hover": [
+      "rgb(255, 255, 255)",
+      "rgb(117, 70, 215)",
+      "rgb(130, 84, 232)",
+      "rgb(255, 255, 255)",
+      "3px"
+    ],
+    "hold": [
+      "rgb(255, 255, 255)",
+      "rgb(117, 70, 215)",
+      "rgb(130, 84, 232)",
+      "rgb(255, 255, 255)",
+      "3px"
+    ],
+    "focus": [
+      "rgb(255, 255, 255)",
+      "rgb(130, 84, 232)",
+      "rgb(130, 84, 232)",
+      "rgb(255, 255, 255)",
+      "2px"
+    ]
+  },
+  "oathInitial": "Keep Oath",
+  "enter": "Keep activated on keydown",
+  "oathInteraction": "Keep by Enter, dismiss by Escape, confirm by pointer"
+}

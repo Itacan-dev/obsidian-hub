@@ -1,0 +1,13 @@
+=== foundation-review ===
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-4f-typography-b1b56c0e-daaf-48ab-9187-647a309ad6c5
+EXIT typography 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-4f-spacing-a9b99063-9ba4-4bfd-a6b0-d20a73e6813b
+light 108 dashboard and 36 modal measurements passed
+dark 18 dashboard and 36 modal measurements passed
+EXIT spacing 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-4f-boundaries-e09e7ba1-9a7b-4788-b7ee-7548f7856c7a
+EXIT boundaries 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-4f-icons-bc1cf6af-0fca-49bf-b3b5-92f26eba90da
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+PASS approved dark 28 production observations, 28 reversible CSS checks, 12 preference combinations
+EXIT icons 0

@@ -78,7 +78,7 @@ export function launchShortcuts(ctx) {
       ...apps.map(app=>({label:app.label,run:()=>window.itacan.launchDeviceApp(app.id)})),
       {label:'Manage shortcuts',run:()=>settingsDialog(ctx,'Shortcuts')}
     ]);
-  },{variant:'quiet'});
+  },{appearance:'quiet'});
   return control;
 }
 
@@ -94,7 +94,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   const controls = new Map();
   let page = initial;
   for (const name of tabs) {
-    const control = button(name,()=>show(name),{variant:'quiet'});
+    const control = button(name,()=>show(name),{appearance:'quiet'});
     controls.set(name,control); sections.append(control);
   }
   function preference(key) {
@@ -196,7 +196,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];
       } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
       await show(page);
-    },{variant:'quiet'})
+    },{appearance:'quiet'})
   ],actions:[{label:'Cancel',value:null},{label:'Save settings',primary:true,run:async()=>{
     const used=new Set();
     for(const [name,[,standard]] of Object.entries(shortcuts)){

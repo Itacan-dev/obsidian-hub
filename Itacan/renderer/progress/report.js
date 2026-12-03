@@ -75,7 +75,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
   const reports=ctx.progress.reports().filter(r=>r.day===day && !r.removed);
   function changed(r){return r.reviewed || r.score!== (r.initial?.score ?? null) || r.note.value.trim()!==(r.initial?.summary || '');}
   function update(){
-    const save=body.closest('dialog')?.querySelector('footer .primary');
+    const save=body.closest('dialog')?.querySelector('footer [data-submit-action]');
     if (save) save.disabled=![...rows.values()].some(changed);
   }
   function add(owner,expanded=true){

@@ -58,7 +58,7 @@ export function progressPanel(ctx,owner) {
         r.taskId?()=>{const task=ctx.tasks.find(r.taskId);return task && taskEditor(ctx,task);}:
         ()=>r.action.startsWith('project-')?ctx.openFolder(r.owner):ctx.openNote(r.path);
       const available=tab==='Reports' || (!r.removed && (r.taskId?!!ctx.tasks.find(r.taskId):r.action.startsWith('project-') || /\.md$/i.test(r.path)));
-      row.append(available?button(text,open,{variant:'quiet type-body'}):el('span','',text),el('small','muted',[r.owner,r.day,tab==='Reports'?(r.score==null?'Unrated':r.score+'/4'):new Date(r.at).toLocaleTimeString()].join(' · ')));
+      row.append(available?button(text,open,{appearance:'quiet', variant:'type-body'}):el('span','',text),el('small','muted',[r.owner,r.day,tab==='Reports'?(r.score==null?'Unrated':r.score+'/4'):new Date(r.at).toLocaleTimeString()].join(' · ')));
       fragment.append(row);
     }
     if(visible.length>historyLimit)fragment.append(button('Show more',()=>{

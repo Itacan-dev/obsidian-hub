@@ -19,7 +19,6 @@
 .capture-form > [role=status] {position:absolute;bottom:4px;right:10px;pointer-events:none;}
 .capture-form > .button {min-height:44px;}
 .capture-editor .capture-destinations > .button {flex-direction:column;min-height:66px;}
-.dialog:has(.capture-form) footer > :first-child {margin-right:auto;}
 .capture-editor,.capture-files {overflow:auto;}
 .inbox-sidebar,.inbox-detail {min-height:0;}
 

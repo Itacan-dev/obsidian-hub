@@ -129,9 +129,9 @@ for (const [role,label,example] of [
 }
 const typeActions=el('div','row'), typeStatus=el('small','muted','Ready');
 typeStatus.setAttribute('role','status');
-for (const [label,variant] of [['Save observation','primary'],['Next','compact-command'],
-  ['Inspect the afternoon readings from the western sampling station','quiet type-body']]) {
-  typeActions.append(button(label,()=>{typeStatus.textContent=label+' activated.';},{variant}));
+for (const [label,options] of [['Save observation',{appearance:'primary'}],['Next',{variant:'compact-command'}],
+  ['Inspect the afternoon readings from the western sampling station',{appearance:'quiet',variant:'type-body'}]]) {
+  typeActions.append(button(label,()=>{typeStatus.textContent=label+' activated.';},options));
 }
 type.append(typeActions);
 field(type,'Filename','text','Western station afternoon observations.md');
@@ -144,8 +144,8 @@ for(let i=1;i<=7;i++){
 const dimensionActions=el('div','actions');
 const dimensionStatus=el('small','muted','Ready');
 dimensionStatus.setAttribute('role','status');
-for (const [name,variant] of [['Record observation','primary'],['Next year','compact-command']]) {
-  dimensionActions.append(button(name,()=>{dimensionStatus.textContent=name+' activated.';},{variant}));
+for (const [name,options] of [['Record observation',{appearance:'primary'}],['Next year',{variant:'compact-command'}]]) {
+  dimensionActions.append(button(name,()=>{dimensionStatus.textContent=name+' activated.';},options));
 }
 spacing.parentElement.id='spacing-specimen';
 const related=el('div','settings-fields');
@@ -179,16 +179,58 @@ const components=pageBody('components');
 const buttons=specimen(components,'Buttons');
 const status=el('p','muted','Ready');status.setAttribute('role','status');
 const row=el('div','row');
-for (const [label, options] of [['Save note',{variant:'primary'}],['New folder',{symbol:'createFolder'}],['Dismiss',{variant:'quiet'}]]) {
+for (const [label, options] of [['Save note',{appearance:'primary'}],['New folder',{symbol:'createFolder'}],['Dismiss',{appearance:'quiet'}]]) {
   row.append(button(label,()=>{status.textContent=label+' activated.';},options));
 }
 const disabled=button('Restore draft',()=>{});disabled.disabled=true;
 const pressed=button('Pin note',()=>pressed.setAttribute('aria-pressed',String(pressed.getAttribute('aria-pressed')!=='true')));
 pressed.setAttribute('aria-pressed','true');
-const add=button('',()=>{status.textContent='Add note activated.';},{symbol:'createNote',variant:'icon-button'});
+const add=button('',()=>{status.textContent='Add note activated.';},{symbol:'createNote',appearance:'quiet', variant:'icon-button'});
 add.setAttribute('aria-label','Add note');add.title='Add note';
 const secondary=el('div','row');secondary.append(add,pressed,disabled);
-buttons.append(row,secondary,status);
+buttons.parentElement.id='button-specimen';
+const discard=button('Discard draft',async()=>{
+  if(await confirmAction('Discard sample draft?', 'Remove this laboratory draft.', 'Discard',{destructive:true})) status.textContent='Sample discarded.';
+},{appearance:'destructive-entry'});
+const confirmSample=button('Confirm discard',()=>{status.textContent='Confirmed sample discard.';},{appearance:'destructive-confirmation'});
+row.append(discard,confirmSample);
+const compact=button('Next sample',()=>{status.textContent='Advanced one sample.';},{symbol:'nextPeriod',variant:'compact-command'});
+secondary.append(compact);
+function inspectFooter(){
+  const body=el('div','lab-form'), label=el('label','field','Available footer width');
+  const width=el('input'); width.type='range';width.min='130';width.max='510';width.value='510';
+  const reading=el('output');label.append(width,reading);body.append(label);
+  const answer=showDialog({title:'Responsive footer',wide:true,content:body,actions:[
+    {label:'Delete sample',appearance:'destructive-entry',value:'delete'},
+    {label:'Cancel',value:null},{label:'Save',value:'save',primary:true}
+  ]});
+  const footer=body.closest('form').querySelector('footer');
+  footer.style.marginInlineStart='auto';
+  const update=()=>{footer.style.width=width.value+'px';footer.style.maxWidth='100%';};
+  const observer=new ResizeObserver(()=>{
+    const peers=[...footer.children].map(c=>c.getBoundingClientRect());
+    reading.value=Math.round(footer.getBoundingClientRect().width)+' px available · '+peers.map(r=>Math.round(r.width)).join(' / ')+' px · '+new Set(peers.map(r=>r.y)).size+' row(s)';
+  });
+  for(const control of footer.children)observer.observe(control);
+  observer.observe(footer);width.oninput=update;update();
+  return answer.finally(()=>observer.disconnect());
+}
+const inspect=el('output','muted','Focus or point to a command to inspect it.');
+function inspectButton(event){
+  const control=event.target.closest('button');
+  if(!control)return;
+  requestAnimationFrame(()=>{
+    const s=getComputedStyle(control),r=control.getBoundingClientRect();
+    const state=control.disabled?'disabled':control.matches(':active')?'momentarily pressed':control.matches(':hover')?'hover':'rest';
+    inspect.value=(control.getAttribute('aria-label')||control.textContent)+' · '+state+(control.matches(':focus-visible')?' · keyboard focus':'')+
+      (control.getAttribute('aria-pressed')==='true'?' · selected':'')+' · '+Math.round(r.width)+' × '+Math.round(r.height)+' px · padding '+s.padding+' · gap '+s.gap;
+  });
+}
+for(const type of ['pointerover','pointerout','pointerdown','pointerup','focusin','keydown','keyup'])buttons.addEventListener(type,inspectButton);
+const consumers=el('details'), screenshot=el('img');screenshot.src='button-consumers.png';
+screenshot.alt='Classic Dark production details of the Task footer, Break Oath decision, Quick Add, file toolbar, document rail and narrow command bar.';
+consumers.append(el('summary','','Production command groups · Classic Dark'),screenshot);
+buttons.append(row,secondary,status,inspect,button('Inspect responsive footer',inspectFooter),consumers);
 const fields=specimen(components,'Fields');
 field(fields,'Note title','text','North transect observations');
 field(fields,'Destination','select','Field notes',['Field notes','Literature','Archive']);

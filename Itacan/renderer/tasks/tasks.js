@@ -24,7 +24,7 @@ function propertyControl(parent, label, symbol, render, display) {
     setExpanded(true);
     render(section, close);
     section.querySelector('input,textarea,select')?.focus();
-  }, {variant:'quiet'});
+  }, {appearance:'quiet'});
   function close() {
     setExpanded(false);
     section.replaceChildren();
@@ -76,7 +76,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
     if (!source) return;
     Object.assign(task,source);
     locationLabel.textContent = task.location || task.owner;
-  },{variant:'quiet type-meta',symbol:'folder'});
+  },{appearance:'quiet', variant:'type-meta',symbol:'folder'});
   location.append(locationLabel);
   card.append(location);
   const checklist = el('details','task-checklist'); checklist.open = !!task.steps?.length;
@@ -133,7 +133,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
   syncRepeat();
   body.append(card,props);
   const actions = [{label:'Cancel',value:false}];
-  if (task.id) actions.unshift({label:'Delete task',value:true,run:async () => {
+  if (task.id) actions.unshift({label:'Delete task',value:true,appearance:'destructive-entry',run:async () => {
     if (!await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) return false;
     await ctx.tasks.remove({id:task.id});
   }});
@@ -159,7 +159,7 @@ export function taskRow(ctx,task,afterChange = () => {}) {
   };
   const entry=el('div','task-row-title');
   row.append(entry);
-  entry.append(checkTarget(check),button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{variant:'quiet type-body'}));
+  entry.append(checkTarget(check),button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{appearance:'quiet', variant:'type-body'}));
   const schedule = [['start','From'],['until','Until'],['planned','Planned'],['due','Due']]
     .filter(([key])=>task[key]).map(([key,label])=>[label,task[key],task[key+'Time']].filter(Boolean).join(' '));
   const metadata = el('small','muted');

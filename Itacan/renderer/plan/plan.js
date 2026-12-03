@@ -30,7 +30,7 @@ function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=a
       const open=button(entry.label,async()=>{
         await before();
         if(await openEntry(ctx,entry)) leave();
-      },{variant:'quiet type-body'});
+      },{appearance:'quiet', variant:'type-body'});
       open.disabled=!!entry.missing || entry.kind==='task' && !task;
       const status = entry.kind === 'task' ? entry.done == null ? 'State at day end unknown' : entry.done ? 'Completed' : 'Open' : '';
       const route = entry.kind === 'workspace' ? entry.ref.startsWith('Projects/')?'Project':'Resource' : entry.ref.split('/').slice(0,-1).join(' / ');

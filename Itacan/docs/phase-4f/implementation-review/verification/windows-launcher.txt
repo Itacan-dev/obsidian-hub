@@ -1,0 +1,4 @@
+=== launcher-smoke ===
+fresh: C:\Users\El_Baraka 2025\AppData\Local\Temp\itacan-4f-launcher-FoD0PY\Field Library
+choose: C:\Users\El_Baraka 2025\AppData\Local\Temp\itacan-4f-launcher-FoD0PY\Existing test library
+reopen: C:\Users\El_Baraka 2025\AppData\Local\Temp\itacan-4f-launcher-FoD0PY\Existing test library 326 identical build files

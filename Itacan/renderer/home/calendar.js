@@ -42,7 +42,7 @@ export function calendarPanel(ctx) {
       group.append(label);
       const entries = schedule.get(key) || [];
       for (const {task, time, label} of entries.sort((a,b)=>(a.time || '').localeCompare(b.time || ''))) {
-        const row = button([label,time,task.title].filter(Boolean).join(' · '),()=>taskEditor(ctx,task),{variant:'quiet type-body'});
+        const row = button([label,time,task.title].filter(Boolean).join(' · '),()=>taskEditor(ctx,task),{appearance:'quiet', variant:'type-body'});
         row.dataset.key=task.id+label;
         group.append(row);
       }

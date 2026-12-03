@@ -77,8 +77,8 @@ export function report(error) {
   message.onclick = () => { message.hidden = true; };
 }
 
-export function button(label, action, { variant = '', symbol } = {}) {
-  const control = el('button', 'button ' + variant);
+export function button(label, action, { appearance = '', variant = '', symbol } = {}) {
+  const control = el('button', ['button', appearance, variant].filter(Boolean).join(' '));
   control.type = 'button';
   if (symbol) control.append(icon(symbol));
   control.append(document.createTextNode(label));

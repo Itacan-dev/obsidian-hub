@@ -52,7 +52,7 @@ export function homeView(library, ctx) {
   if (!library) {
     const welcome = el('section', 'welcome panel');
     welcome.append(el('h2', 'type-panel', 'Open your library'), el('p', 'muted', 'Choose your Itacan folder, or select an empty folder to start a library on this device.'),
-      button('Choose a folder', chooseLibrary, { variant: 'primary', symbol: 'folder' }),button('Try Field Library',ctx.chooseSample),button('Library guide',libraryGuide,{variant:'quiet'}));
+      button('Choose a folder', chooseLibrary, { appearance: 'primary', symbol: 'folder' }),button('Try Field Library',ctx.chooseSample),button('Library guide',libraryGuide,{appearance:'quiet'}));
     root.append(welcome);
     return { root };
   }

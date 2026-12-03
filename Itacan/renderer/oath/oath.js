@@ -57,7 +57,7 @@ export async function confirmBreak(ctx) {
   if (!oath) return true;
   return showDialog({title:'Break this Oath?',description:'Breaking ends this commitment and records the outcome in Oath history.',actions:[
     {label:'Keep Oath',value:false,primary:true},
-    {label:'Break Oath',value:true,destructive:true,run:()=>ctx.oaths.break({id:oath.id})}
+    {label:'Break Oath',value:true,appearance:'destructive-entry',run:()=>ctx.oaths.break({id:oath.id})}
   ]});
 }
 
@@ -139,7 +139,6 @@ export function oathControl(ctx) {
     root.textContent=oath?'The Oath · '+oath.status:'The Oath';
     const active = !!oath && oath.status!=='scheduled';
     root.classList.toggle('active',active);
-    root.classList.toggle('primary',active);
   }
   return {root,refresh};
 }

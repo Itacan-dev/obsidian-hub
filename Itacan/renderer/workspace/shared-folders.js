@@ -20,12 +20,12 @@ export async function attachFolder(ctx, project) {
     if (ticket !== request) return;
     path = folder;
     const root = source().path;
-    trail.append(button(source().name, () => enter(root), {variant:'quiet'}));
+    trail.append(button(source().name, () => enter(root), {appearance:'quiet'}));
     let current = root;
     for (const name of folder.slice(root.length + 1).split('/').filter(Boolean)) {
       current += '/' + name;
       const target = current;
-      trail.append(button(name, () => enter(target), {variant:'quiet'}));
+      trail.append(button(name, () => enter(target), {appearance:'quiet'}));
     }
     for (const child of children.filter(item => item.kind === 'folder'))
       list.append(button(child.name, () => enter(child.path), {symbol:'folder'}));

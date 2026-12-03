@@ -1,0 +1,110 @@
+=== desktop ===
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+✔ new preset stays modal through persistence and renderer installation, including retry (2166.8093ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2169.6537
+npm.cmd : []
+En línea: 3 Carácter: 1
++ npm.cmd run test:desktop *> 'docs/phase-4f/implementation-review/desk ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([]:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })
+
+    at C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\desktop.mjs:468:74 {
+  log: [
+    "  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+=== remaining-desktop ===
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+EXIT test/commitments.desktop.mjs 0
+node : electronApplication.waitForEvent: Timeout 6000ms exceeded while waiting for event "close"
+En línea: 7 Carácter: 5
++     node $test
++     ~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (electronApplica...r event "close":String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    at quit (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\navigation-desktop.mjs:43:48)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/navigation-desktop.mjs:125:3
+{
+  log: [],
+  name: 'TimeoutError'
+}
+Fieldwork
+Home
+Workspace
+Last File
+Presets
+Research library
+Literature / Papers
+Archive
+Methods.md
+Canopy.jpg
+New folder
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Methods.md
+Resources / Literature / Papers / Archive / Methods
+Read
+Live Preview
+Edit
+Saved
+Save
+Methods
+Measuring canopy
+
+A unique observation.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+electronApplication.waitForEvent: Timeout 6000ms exceeded while waiting for event "close"
+    at quit (C:\Users\El_Baraka 2025\source\itacan-4f-investigation\Itacan\test\navigation-desktop.mjs:43:48)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4f-investigation/Itacan/test/navigation-desktop.mjs:125:3
+{
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+EXIT test/navigation-desktop.mjs 1
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 882, filename: 214, repeatBody: 837, repeatFilename: 214 }
+EXIT test/recovery.desktop.mjs 0
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 522 ms; input through two mounted panes 22 ms. Cross-pane undo and independent scrolling passed.
+EXIT test/manuscript.desktop.mjs 0

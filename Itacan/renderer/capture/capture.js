@@ -37,7 +37,7 @@ export function quickAdd(ctx) {
   const send = button('Send to Inbox',() => run(async () => {
     await ctx.capture.send({text:input.value});
     input.value = ''; feedback.textContent = 'Sent to Inbox.';
-  }),{variant:'primary'});
+  }),{appearance:'primary'});
   for (const [kind,label] of [['task','Create task…'],['note','Create note…'],['append','Add to note…']]) {
     actions.append(button(label,() => run(async () => {
       if (await fileCapturedText(ctx,kind,[{text:input.value}],true)) input.value = '';
@@ -77,7 +77,7 @@ export function quickAdd(ctx) {
     run(async () => ctx.install(await window.itacan.stageFiles(ctx.library.session,incoming),'capture')).catch(report);
   };
   editor.append(actions); body.append(editor,files,choose,feedback); sync();
-  return showDialog({title:'Quick Add',description:'Write down a thought, or choose files',content:body,wide:true,actions:[],footerControls:[clear,place,send],
+  return showDialog({title:'Quick Add',description:'Write down a thought, or choose files',content:body,wide:true,actions:[],leadingControl:clear,footerControls:[place,send],
     beforeClose:async () => {
       if (busy) throw Error('Finish the current capture action first.');
       await checkpoint();
