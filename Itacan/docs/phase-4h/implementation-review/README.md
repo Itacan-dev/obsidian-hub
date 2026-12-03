@@ -1,6 +1,6 @@
 # Phase 4H selection controls implementation
 
-**Ready for Product visual review.** SEL-01–09 and decisions A–G are implemented on `investigation/phase-4h-selection`. The open decision is final visual approval of the rendered implementation.
+**Visually approved and closed on 3 December 2026.** Product reviewed candidate `61740849addf37383d5289fed01b4a213cacd72a`, the verification evidence and all eighteen requested screenshots. Product granted final visual approval and closed SEL-01–09 and all seven decisions A–G.
 
 | Revision | Git object |
 |---|---|
@@ -116,4 +116,4 @@ All 326 launcher build files matched the independent implementation build, inclu
 
 During evidence collection, the first Markdown draft fixture appended text to the end of a table, which did not yield the intended reading-view assertion. The corrected fixture inserts a separate paragraph and checks on-disk manual-save state and the rendered result. A laboratory contract probe initially attempted inline script injection. The successful probe loads the test-only bundle from the existing permitted local source. A held-state replay lost hover during screenshot collection. Trials now measure the actual interaction before taking that capture. The first combined width-and-hover replay also moved the hit target while sampling hover. The successful replay checked pointer paint on stationary targets and exercised allocation separately. The retained checks use the shipped application and existing security policy.
 
-Historical navigation-position, scoped-search, navigation-close and intermittent Project-card reordering issues remain open and non-blocking for Phase 4H. The original [investigation measurements, source inventory and limitations](../verification.md) remain available. Final visual approval and any future subordinate navigation design remain Product decisions.
+Historical navigation-position, scoped-search, navigation-close and intermittent Project-card reordering issues remain open and non-blocking for Phase 4H. The original [investigation measurements, source inventory and limitations](../verification.md) remain available. Any future subordinate navigation design remains a separate Product decision.
