@@ -1,7 +1,6 @@
 import './document.css';
 import { el, button, report } from '../ui/elements.js';
-import { confirmAction } from '../ui/forms.js';
-import { askName } from '../ui/dialog.js';
+import { askName, confirmAction } from '../ui/dialog.js';
 import { renderPreview, scrollToHeading } from './preview.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 

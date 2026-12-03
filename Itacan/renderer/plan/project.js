@@ -1,6 +1,6 @@
 import {button,el} from '../ui/elements.js';
-import {showDialog} from '../ui/dialog.js';
-import {confirmAction,field} from '../ui/forms.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
+import { field } from '../ui/field.js';
 import {taskRow} from '../tasks/tasks.js';
 import {openPlan} from './plan.js';
 

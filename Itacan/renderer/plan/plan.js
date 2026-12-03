@@ -1,7 +1,6 @@
 import { el,button,report } from '../ui/elements.js';
 import { icon } from '../ui/icons.js';
-import { showDialog } from '../ui/dialog.js';
-import { confirmAction } from '../ui/forms.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
 import { taskRow,taskEditor,replaceTaskRow } from '../tasks/tasks.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { planPicker } from './picker.js';

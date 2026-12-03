@@ -1,5 +1,5 @@
-import { askName } from '../ui/dialog.js';
-import { confirmAction, pickPath } from '../ui/forms.js';
+import { askName, confirmAction } from '../ui/dialog.js';
+import { pickPath } from '../ui/forms.js';
 import { fileDrag } from './file-drag.js';
 import { placements } from './tree.js';
 

@@ -1,6 +1,6 @@
 import { button, el, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
-import { field } from '../ui/forms.js';
+import { field } from '../ui/field.js';
 import { taskEditor } from '../tasks/tasks.js';
 import './oath.css';
 

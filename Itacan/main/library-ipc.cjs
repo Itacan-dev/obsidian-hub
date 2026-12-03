@@ -1,4 +1,4 @@
-const { app, dialog, ipcMain, clipboard, shell } = require('electron');
+const { app, dialog, ipcMain, clipboard, nativeTheme, shell } = require('electron');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { openLibrary, atomicReplace } = require('./library.cjs');
@@ -51,7 +51,7 @@ function installRendererIPC(win, selection, answerClose) {
   }
   function currentWork(id) {
     const library = current(id);
-    if (selection.work?.library !== library) selection.work = new LibraryWork(library);
+    if (selection.work?.library !== library) selection.work = new LibraryWork(library, () => nativeTheme.shouldUseDarkColors);
     return selection.work;
   }
   function checked(id, file) {

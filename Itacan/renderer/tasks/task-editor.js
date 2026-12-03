@@ -1,8 +1,9 @@
 import { el, button } from '../ui/elements.js';
 import { icon } from '../ui/icons.js';
-import { showDialog } from '../ui/dialog.js';
+import { showDialog, confirmAction } from '../ui/dialog.js';
 import { reorderRows, reorderHandle } from '../ui/reorder.js';
-import { field, pickPath, confirmAction } from '../ui/forms.js';
+import { field } from '../ui/field.js';
+import { pickPath } from '../ui/forms.js';
 import './tasks.css';
 
 function propertyControl(parent, label, symbol, render, display) {

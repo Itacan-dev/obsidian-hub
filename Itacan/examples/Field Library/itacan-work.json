@@ -93,7 +93,7 @@
     }
   ],
   "lastWorkspace": "Resources/Knowledge",
-  "revision": 99,
+  "revision": 100,
   "workspaceLayouts": {
     "Resources/Research": {
       "active": 1,
@@ -189,7 +189,7 @@
     }
   },
   "settings": {
-    "theme": "dark",
+    "theme": "Classic Dark",
     "accent": "Plum",
     "textSize": "Standard",
     "density": "Compact",

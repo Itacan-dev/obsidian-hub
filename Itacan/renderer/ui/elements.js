@@ -1,4 +1,4 @@
-import { report } from '../shell/notice.js';
+import { report } from './notice.js';
 import { icon } from './icons.js';
 
 export { icon, report };

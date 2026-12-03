@@ -6,7 +6,7 @@ import { homeView } from './home/home.js';
 import { workspaceView } from './workspace/workspace.js';
 import { Documents } from './document/buffers.js';
 import { quickAdd } from './capture/capture.js';
-import { report } from './shell/notice.js';
+import { report } from './ui/notice.js';
 import { recoveryView } from './workspace/recovery.js';
 import preferences from '../contracts/preferences.cjs';
 import { settingsDialog, applyPreferences, matchCommand } from './settings/settings.js';

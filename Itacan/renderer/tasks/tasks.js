@@ -1,6 +1,6 @@
 import { el, button, report } from '../ui/elements.js';
 import { onContext } from '../ui/menu.js';
-import { confirmAction } from '../ui/forms.js';
+import { confirmAction } from '../ui/dialog.js';
 import { taskEditor, chooseTaskSource } from './task-editor.js';
 import './tasks.css';
 

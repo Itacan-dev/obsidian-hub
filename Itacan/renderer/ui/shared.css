@@ -1,3 +1,5 @@
+@import './foundations.css';
+@import './themes.css';
 @import './tokens.css';
 * {
   box-sizing: border-box;

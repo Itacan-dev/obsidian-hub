@@ -1,8 +1,7 @@
 import { dashboardDate } from '../ui/dashboard.js';
 import { el, button, icon, report } from '../ui/elements.js';
 import { inSavedOrder, reorderRows } from '../ui/reorder.js';
-import { confirmAction } from '../ui/forms.js';
-import { askName, showDialog } from '../ui/dialog.js';
+import { askName, showDialog, confirmAction } from '../ui/dialog.js';
 
 import { taskPanel } from '../tasks/tasks.js';
 import { progressPanel } from '../progress/panel.js';
