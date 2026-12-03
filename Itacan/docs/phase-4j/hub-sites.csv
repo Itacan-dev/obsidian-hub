@@ -1,0 +1,309 @@
+source,line,mechanism,declaration or execution context
+.obsidian/plugins/hub-project-menu/lib/athena/src/host/pdf-reader.ts,15,timer,"const timeout = setTimeout(() => { finish(); reject(new AthenaError(""PDF extraction timed out."")); }, 30000);"
+.obsidian/plugins/hub-project-menu/lib/athena/src/integration.ts,62,timer,"plugin.registerInterval(window.setInterval(refresh, 5 * 60 * 1000));"
+.obsidian/plugins/hub-project-menu/lib/athena/src/knowledge/documents.ts,106,timer,"await new Promise(resolve => setTimeout(resolve, 0));"
+.obsidian/plugins/hub-project-menu/lib/athena/src/providers/mock.ts,12,timer,"for (let offset = 0; offset < text.length; offset += 40) { checkAbort(signal); yield { type: ""text"", text: text.slice(offset, offset + 40) }; await new Promise(resolve => setTimeout(resolve, 0)); }"
+.obsidian/plugins/hub-project-menu/lib/athena/src/providers/ollama.ts,21,timer,"const timeout = setTimeout(() => request.destroy(new AthenaError(""Ollama request timed out."")), streaming ? 300000 : 5000);"
+.obsidian/plugins/hub-project-menu/lib/athena/src/providers/ollama.ts,23,timer,"request.setTimeout(streaming ? 120000 : 5000, () => request.destroy(new AthenaError(""Ollama response timed out."")));"
+.obsidian/plugins/hub-project-menu/lib/athena/src/ui/sidebar.ts,114,timer,"private schedule(): void { if (!this.disposed && !this.timer) this.timer = setTimeout(() => { this.timer = undefined; if (!this.disposed) this.render(); }, 50); }"
+.obsidian/plugins/hub-project-menu/lib/athena/src/ui/sidebar.ts,147,scroll,if (stick) this.transcript.scrollTop = this.transcript.scrollHeight;
+.obsidian/plugins/hub-project-menu/lib/atlas/managed/service.js,45,timer,"const abort = new AbortController(), timeout = setTimeout(() => abort.abort(), 30_000); timeout.unref?.();"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/guest-surfaces.js,87,frame,frame = win.requestAnimationFrame(() => { frame = null; sync(); });
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/home-ui.js,95,timer,"const timer = setInterval(() => { refreshPending(); const state = bridge.view(); refreshGrants(state, presentationNow(state)); }, 1000);"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,326,timer,"const scanTimer = setInterval(scan, 500);"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/native.js,39,timer,"const timer = setInterval(() => { if (observing) return; observing = true; runtime.observe().finally(() => { observing = false; }); }, 1000);"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/native.js,45,timer,"const refreshTimer = setInterval(() => { void managed.refresh(); }, 3_600_000); refreshTimer.unref?.();"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,38,scroll,"} for (const [key, node] of navButtons) { const value = key === id ? ""page"" : ""false""; if (node.getAttribute(""aria-current"") !== value) node.setAttribute(""aria-current"", value); node.setAttribute(""aria-selected"", String(key === id)); node.tabIndex = key === id ? 0 : -1; } if (changed) navButtons.get(id)?.scrollIntoView({ block: ""nearest"", inline: ""nearest"" }); };"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,53,scroll,"startupDiagnostics.focus({ preventScroll: true }); startupDiagnostics.scrollIntoView({ block: ""nearest"" }); return;"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,61,scroll,"if (node) { node.tabIndex = -1; node.focus({ preventScroll: true }); node.scrollIntoView({ block: ""nearest"" }); }"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,165,scroll,if (established) section.scrollTop = top;
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,330,scroll,"button(draft, ""Discard draft"", () => { if (model.submission?.status === ""submitting"") { model.feedback = { text: ""Wait for the current save outcome before discarding this local copy."", tone: ""info"" }; paint(notice, model.feedback); return; } session.clearDraft(model.token); draft.remove(); }); sections.get(""sites"").scrollTop = 0; if (!restoring) name.focus({ preventScroll: true }); return draft;"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,669,scroll,"const unsubscribe = bridge.subscribe(refresh); refresh(); for (const [id, node] of sections) { const top = session.scrolls.get(id); if (top) node.scrollTop = top; } if (session.settingsScroll) parent.scrollTop = session.settingsScroll; if (session.route.context) focusRoute();"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,669,scroll,"const unsubscribe = bridge.subscribe(refresh); refresh(); for (const [id, node] of sections) { const top = session.scrolls.get(id); if (top) node.scrollTop = top; } if (session.settingsScroll) parent.scrollTop = session.settingsScroll; if (session.route.context) focusRoute();"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,670,timer,"const timer = setInterval(() => { const state = bridge.view(), next = JSON.stringify([pendingActions(state, Date.now(), session), state.contexts.map(c => [c.id, !bridge.canActOnContext || bridge.canActOnContext(c)]), state.snapshot?.accessState.grants.map(g => presentationNow(state) < g.expiresAt)]); if (next !== temporalSignature) { temporalSignature = next; refresh(); } else { vaultTick?.(); updateCountdowns(parent"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/webviewer.js,134,timer,"guard.setupTimer = setTimeout(() => crashClosed(""INTERCEPTION_SETUP_TIMEOUT""), 10_000);"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/webviewer.js,184,timer,"const timer = setTimeout(() => { void reject(); guard.crashClosed(""NAVIGATION_CHECK_TIMEOUT""); }, 10_000);"
+.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/webviewer.js,209,timer,"guard.deadlineTimer = setTimeout(() => { if (!Number.isSafeInteger(runtime.now()) || runtime.now() >= expiresAt) guard.crashClosed(""AUTHORIZATION_EXPIRED""); else setLease(guard, response); }, delay); guard.deadlineTimer.unref?.();"
+.obsidian/plugins/hub-project-menu/lib/music/iframe-api.js,35,timer,"const timer = setTimeout(fail, 15000); timer.unref?.();"
+.obsidian/plugins/hub-project-menu/lib/music/provider-base.js,34,timer,"timer = setTimeout(() => this.rejectReady(new Error(timeoutMessage)), timeout);"
+.obsidian/plugins/hub-project-menu/lib/music/spotify.js,94,timer,"if (!this.destroyed && this.visible && !this.document.hidden) this.pollTimer = setTimeout(poll, wait);"
+.obsidian/plugins/hub-project-menu/lib/music/spotify.js,96,timer,"this.pollTimer = setTimeout(poll, 5000);"
+.obsidian/plugins/hub-project-menu/lib/music/spotify.js,97,timer,"this.progressTimer = setInterval(() => { if (!this.remoteState?.is_playing || !this.remoteState.item) return; const duration = Number(this.remoteState.item.duration_ms) / 1000; const currentTime = Math.min(duration, ((Number(this.remoteState.progress_ms) || 0) + this.now() - this.receivedAt) / 1000); this.emit({ currentTime: Math.max(0, currentTime) });"
+.obsidian/plugins/hub-project-menu/lib/music/youtube.js,59,timer,"const timer = setInterval(() => this.updateProgress(), 500); timer.unref?.();"
+.obsidian/plugins/hub-project-menu/lib/services/daily-brief.js,289,scroll,"if (target.kind === ""home"") document.querySelector("".home-dashboard .home-upcoming"")?.scrollIntoView({ block: ""center"" });"
+.obsidian/plugins/hub-project-menu/lib/services/data-store.js,87,timer,"setTimeout(resolve, milliseconds) ); }  class HubStateConflictError extends Error {"
+.obsidian/plugins/hub-project-menu/lib/services/global-plan.js,316,timer,"this.dayTimer=setTimeout(()=>void this.ensureLifecycle().catch(error=>{this.status=error.message;this.emit();}),Math.min(2147483647,Math.max(this.retryDelay??0,5,Math.min(...future)-now)));"
+.obsidian/plugins/hub-project-menu/lib/services/global-plan.js,363,timer,"if(note&&this.protected)this.timer=setTimeout(()=>void this.flush().catch(()=>{}),500);"
+.obsidian/plugins/hub-project-menu/lib/services/home-task-read.js,19,timer,"notification = setTimeout(() => { notification = null; if (!closed) changed(); }, 0);"
+.obsidian/plugins/hub-project-menu/lib/services/music-library.js,180,timer,"new Promise(resolve => { timer = setTimeout(() => resolve(null), 3500); })]);"
+.obsidian/plugins/hub-project-menu/lib/services/native-task-host.js,35,timer,"let timer;const refresh=()=>{clearTimeout(timer);timer=setTimeout(()=>void host.refreshInventory().catch(console.error),50)};"
+.obsidian/plugins/hub-project-menu/lib/services/native-task-report-evidence.js,5,timer,"function refresh(){const ticket=++generation;value=null;clearTimeout(timer);timer=setTimeout(async()=>{try{const result=await host.completionFeed.read();if(!closed&&ticket===generation){value=result;document.dispatchEvent(new Event('hub-task-progress-evidence-changed'));}}catch{}},0);}"
+.obsidian/plugins/hub-project-menu/lib/services/oath-dock.js,50,timer,"try { await Promise.race([firstPaint, new Promise((_, reject) => { timer = setTimeout(() => reject(Error(""Dock colors did not initialize."")), 5000); })]); }"
+.obsidian/plugins/hub-project-menu/lib/services/oath-foreground-supervisor.cjs,28,timer,"this.heartbeat ??= setInterval(() => { if (this.child && !this.pending) this.child.postMessage({ action: ""heartbeat"" }); }, 1000);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-foreground-supervisor.cjs,39,timer,"const timer = setTimeout(() => this.invalidate(Error(""Adapter request timed out"")), this.timeoutMs);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-foreground-worker.cjs,17,timer,"setInterval(() => { if (Date.now() - lease > 5000) process.exit(2); }, 500).unref();"
+.obsidian/plugins/hub-project-menu/lib/services/oath-foreground-worker.cjs,18,timer,"setTimeout(() => process.exit(2), 125000).unref();"
+.obsidian/plugins/hub-project-menu/lib/services/oath-fullscreen.js,96,timer,"const timer = setTimeout(() => finish(Object.assign(Error(""Oath fullscreen transition timed out. Window guards have been released; retry restoration before another Oath.""), { code: ""OATH_FULLSCREEN_TIMEOUT"" })), timeout);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-process-observer.js,48,timer,"timer = setTimeout(() => reject(Error(""Window source timeout"")), this.timeoutMs);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-prototype-host.js,72,timer,"timer = setTimeout(() => reject(Error(""Development shortcut verification failed. Strict Oath was not started."")), 2000);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-prototype-host.js,94,timer,"watchdog = setTimeout(() => recover(""development-watchdog""), timeoutMs);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-reminder.js,69,timer,"finally { if (active && !disposed) timer = setTimeout(poll,250); }"
+.obsidian/plugins/hub-project-menu/lib/services/oath-reminder.js,94,timer,"freshness = setInterval(() => { if (now()-lastSuccess > 500) hide(); },100);"
+.obsidian/plugins/hub-project-menu/lib/services/oath-strict-host.js,67,timer,"await new Promise(resolve => setTimeout(resolve, 50));"
+.obsidian/plugins/hub-project-menu/lib/services/oath-strict.js,97,timer,"if (this.current) { this.timer = setTimeout(() => void this.poll(), 5000); this.timer.unref?.(); }"
+.obsidian/plugins/hub-project-menu/lib/services/oath.js,237,timer,"this.timer = setInterval(() => { this.tickDisplay(); void this.refresh(false); }, 1000);"
+.obsidian/plugins/hub-project-menu/lib/services/progress-report.js,111,timer,"if (!this.timer) this.timer = setTimeout(() => { this.timer = null; this.flush().catch(error => console.error(""Could not persist report eligibility"", error)); }, 100);"
+.obsidian/plugins/hub-project-menu/lib/services/spotify-connect.js,81,timer,"this.sleep = options.sleep || (milliseconds => new Promise(resolve => setTimeout(resolve, milliseconds)));"
+.obsidian/plugins/hub-project-menu/lib/services/spotify-connect.js,210,timer,"this.authTimer = setTimeout(() => { if (this.pending === pending) { this.cancelAuth(); this.message = ""Spotify connection timed out. Try again in Settings.""; this.emit(); } }, this.options.authTimeoutMs || 300000); this.authTimer.unref?.(); server.unref?.(); resolve(); });"
+.obsidian/plugins/hub-project-menu/lib/services/task-history-read.js,15,scroll,body.scrollTop = body.scrollHeight;
+.obsidian/plugins/hub-project-menu/lib/services/task-history-read.js,18,scroll,"body.scrollTop = scroll; if (key && !focused.isConnected) { const next = [...body.querySelectorAll(""[role=button]"")].find(row => row.historyReadKey === key); (control >= 0 ? next?.querySelectorAll(controls)[control] : next)?.focus({ preventScroll: true }); }"
+.obsidian/plugins/hub-project-menu/lib/services/task-sync.js,37,timer,"const timer=setInterval(()=>void refresh(),5000);void host.ready.then(refresh,()=>{});"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,13,preference,"const reducedMotion = () => view.matchMedia(""(prefers-reduced-motion: reduce)"").matches;"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,35,completion,"element.classList.remove(cls); element.removeEventListener(""animationend"", finish);"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,52,frame,"effect.frame = view.requestAnimationFrame(() => { if (disposed || !element.isConnected) { finish(); return; } if (cls === ""hub-attention"") { // Capture the actual theme/selection surfaces before applying // one inherited CSS pulse. Foreground colors are never touched."
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,70,completion,"element.addEventListener(""animationend"", finish);"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,72,timer,"effect.timer = view.setTimeout(finish, reducedMotion() ? 700 : cls === ""hub-attention"" ? 2600 : 2500);"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,77,scroll,"const behavior = reducedMotion() ? ""instant"" : ""smooth"";"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,78,scroll,"if (!container) { element.scrollIntoView({ block: ""nearest"", behavior }); return; }"
+.obsidian/plugins/hub-project-menu/lib/ui/attention.js,81,scroll,"container.scrollTo({ top: Math.max(0, container.scrollTop + field.top - bounds.top - 8), behavior });"
+.obsidian/plugins/hub-project-menu/lib/ui/capture-tree.js,17,scroll,"target?.focus({ preventScroll: true }); target?.scrollIntoView({ block: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/capture-tree.js,72,scroll,tree.scrollTop = scroll; if (active && focusPath) focus(focusPath);
+.obsidian/plugins/hub-project-menu/lib/ui/context-search.js,34,scroll,"rows[active].element.scrollIntoView({ block: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/context-search.js,101,timer,"timer = setTimeout(() => void search(token), 100);"
+.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,41,scroll,this.selectedDate = date; this.expanded = false; this.render(); this.contentEl.scrollTop = 0;
+.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,102,scroll,scroll.scrollTop += offsetInScroll(day);
+.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,124,scroll,if (preserve) scroll.scrollTop += offsetInScroll(preserve) - offset;
+.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,202,scroll,"scroll.scrollTop = 0; if (mode === ""agenda"") void renderAgenda(anchor); else void renderPeriod(mode, anchor, revision); }"
+.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,215,frame,"animationFrame = win.requestAnimationFrame(() => { animationFrame = 0; const current = agenda; if (!current?.ready || panel.classList.contains(""hub-panel-moving"") || panel.inert) return; updateVisibleDay();"
+.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,268,timer,"timer = win.setInterval(updateToday, 60000);"
+.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,65,frame,"if (input.isConnected && input.matches("":open"")) frame = view.requestAnimationFrame(watch);"
+.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,75,frame,"if (input.matches("":open"")) frame = view.requestAnimationFrame(watch);"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,26,scroll,"if (offset) lane.scrollBy({ left: offset / (lane.currentCSSZoom || 1), behavior: ""instant"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,79,preference,"const motion = win.matchMedia(""(prefers-reduced-motion: reduce)"");"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,152,scroll,"if (offset) (viewport ?? win).scrollBy({ top: offset / (viewport?.currentCSSZoom || 1), behavior: ""instant"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,202,animation,"const effect = element.animate([{ opacity, visibility: ""visible"" },"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,279,scroll,if (node.scrollTop) copy.dataset.scrollTop = node.scrollTop;
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,313,scroll,for (const copy of outgoing) copy.scrollTop = Number(copy.dataset.scrollTop ?? 0);
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,317,animation,"if (node) fades.push(node.animate([{ opacity: start }, { opacity: end }],"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,335,timer,"midpoint = win.setTimeout(() => {  entry.header.style.inlineSize = Math.max(0, to.width / scale - headerEdgeSpace) + ""px""; showHeader(entry, false); if (bodies) entry.onExpandedChange?.(false);"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,351,animation,"const effect = element.animate([frame(from), frame(to)],"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,369,completion,effect.onfinish = () => { if (animation !== effect) return; stopMotion(); finish?.(); };
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,420,scroll,"if (position) scroller.scrollTo({ ...position, behavior: ""instant"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-tasks.js,21,scroll,"let active = false, disposed = false, scrollTop = 0;"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-tasks.js,33,scroll,"scrollTop = content.querySelector("".hub-expanded-task-list"")?.scrollTop ?? scrollTop;"
+.obsidian/plugins/hub-project-menu/lib/ui/expanded-tasks.js,50,scroll,"list.scrollTop = scrollTop; if (focusedRow) { const replacement = [...content.querySelectorAll(""[data-task-key]"")].find(row => row.dataset.taskKey === focusedRow.dataset.taskKey); (replacement?.querySelectorAll(controls)[focusedIndex] ?? groupButton).focus({ preventScroll: true }); } else if (disclosure) list.querySelector(`[data-task-disclosure=""${disclosure}""]`)?.focus({ preventScroll: true });"
+.obsidian/plugins/hub-project-menu/lib/ui/file-preview.js,16,scroll,function clear() { generation++; host.replaceChildren(); host.scrollTop = 0; }
+.obsidian/plugins/hub-project-menu/lib/ui/focus-restoration.js,12,scroll,"control.scrollIntoView({ block: ""nearest"", inline: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/focus-restoration.js,30,scroll,if (target.left < left) scroll.scrollLeft += target.left - left;
+.obsidian/plugins/hub-project-menu/lib/ui/focus-restoration.js,31,scroll,else if (target.right > right) scroll.scrollLeft += target.right - right;
+.obsidian/plugins/hub-project-menu/lib/ui/full-view-layout.js,67,frame,function schedule() { if (!disposed && frame == null) frame = win.requestAnimationFrame(update); }
+.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,88,frame,function schedule() { if (frame === null) frame = requestAnimationFrame(render); }
+.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,41,scroll,this.refresh();this.list.scrollTop=this.options.resumeState?.scrollTop??0;this.filterButtons[0].button.focus();
+.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,52,frame,"const observer=new win.ResizeObserver(center),resize=()=>win.requestAnimationFrame(center);"
+.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,76,scroll,"});this.list.scrollTop=scroll; this.syncSelection(); } syncSelection(){ const first=this.service.get([...this.checkedIds][0]),group=first?bulkEligibility(first,this.service.activeBulk).group:null;"
+.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,99,scroll,"if(files){this.bulkFilesList=body.createDiv({cls:'hub-capture-attachments hub-inbox-bulk-files-list hub-scrollbar'});attachments(this.bulkFilesList,refs,this.service,{remove:ref=>{void this.deselectFile(ref,refs.indexOf(ref));},removeLabel:'Deselect'});if(batch)for(const button of this.bulkFilesList.querySelectorAll('button')){button.disabled=true;button.title='Finish the retained batch before changing its selection."
+.obsidian/plugins/hub-project-menu/lib/ui/oath.js,253,scroll,"list.scrollTop = scroll; }; this.renderItems(); const duration = this.section(OATH_COPY.duration); const durationChoices = this.choices(duration, ""duration"", [[""25"", ""25 minutes""], [""50"", ""50 minutes""], [""90"", ""90 minutes""], [""custom"", ""Custom""]],"
+.obsidian/plugins/hub-project-menu/lib/ui/plan-list.js,49,scroll,"});scroller.scrollTop=scroll;onRendered?.();if(focused){const row=[...list.children].find(r=>r.dataset.planId===focused);row?.querySelector(control?`[data-plan-control=""${control}""]`:"".hub-plan-title"")?.focus({preventScroll:true});}"
+.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,67,scroll,queueMicrotask(()=>{if(nav.isConnected){nav.scrollLeft=changed?nav.scrollWidth:oldScroll;}});nav.onscroll=()=>{this.breadcrumbScroll=nav.scrollLeft;};
+.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,91,scroll,"this.add.disabled=this.committing||(!this.selected.size&&!this.pendingSave);this.add.textContent=this.pendingSave?""Retry saving"":this.relink?""Relink selected"":""Add selected (""+this.selected.size+"")"";this.body.scrollTop=scroll;this.renderReview();"
+.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,122,scroll,"this.reviewList.scrollTop=scroll;if(focused)[...this.reviewList.querySelectorAll(""button"")].find(b=>b.dataset.reviewKey===focused)?.focus({preventScroll:true});"
+.obsidian/plugins/hub-project-menu/lib/ui/plan.js,146,scroll,"[...columns.querySelectorAll("".hub-plans-scroll"")].forEach((body, index) => { body.scrollTop = scroll[index] ?? 0; });"
+.obsidian/plugins/hub-project-menu/lib/ui/plan.js,153,timer,"const clock = win.setInterval(() => { if (showing) refresh(); }, 30000);"
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,80,scroll,if (bounds.top < viewport.top) stack.scrollTop += bounds.top - viewport.top;
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,81,scroll,else if (bounds.bottom > viewport.bottom) stack.scrollTop += bounds.bottom - viewport.bottom;
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,86,scroll,stack.scrollTop = restoreScroll; if (Math.abs(stack.scrollTop - restoreScroll) < 1) restoreScroll = undefined; }  function run(action) {
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,105,scroll,if (next !== day) stack.scrollTop = 0;
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,296,scroll,if (anchor?.isConnected && anchor === cards.get(selectedId)?.element) stack.scrollTop += anchor.getBoundingClientRect().top - offset;
+.obsidian/plugins/hub-project-menu/lib/ui/planner.js,306,timer,"const refreshTime = window.setInterval(render, 30000);"
+.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,89,frame,"pickerFrame = requestAnimationFrame(() => { pickerFrame = null; if (this.closed || picker !== currentPicker) return; const index = saved?.query === currentPicker.inputEl.value ? currentPicker.getSuggestions(currentPicker.inputEl.value).findIndex(item => taskKey(item.item) === saved.id) : -1; if (index >= 0) currentPicker.chooser?.setSelectedItem?.(index, false); if (currentPicker.resultContainerEl && saved) currentPi"
+.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,93,scroll,if (currentPicker.resultContainerEl && saved) currentPicker.resultContainerEl.scrollTop = saved.scroll;
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,11,preference,"if (!animate || previousTop == null || win.matchMedia(""(prefers-reduced-motion: reduce)"").matches) return;"
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,13,animation,"if (delta) row.animate([{ transform: `translateY(${delta}px)` }, { transform: ""translateY(0)"" }],"
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,48,frame,d.frame = doc.defaultView.requestAnimationFrame(scrollDrag);
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,76,scroll,if (speed) { scroller.scrollTop += speed; positionDrag(); }
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,77,frame,d.frame = doc.defaultView.requestAnimationFrame(scrollDrag);
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,113,timer,"doc.defaultView.setTimeout(() => { suppressClick = false; }, 0);"
+.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js,120,timer,"settling = win.setTimeout(settledSave, duration);"
+.obsidian/plugins/hub-project-menu/lib/ui/presets.js,56,scroll,"row?.focus({ preventScroll: true }); row?.scrollIntoView({ block: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,70,timer,"const timer = setInterval(() => { this.update(); refresh(); }, 1000); this.component.register(() => clearInterval(timer));"
+.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,109,scroll,entry.body.scrollTop = entry.top; } function refresh(key) { const entry = entries.get(key); if (isVisible(key)) entry.top = entry.body.scrollTop;
+.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,127,scroll,entry.body.scrollTop = entry.top; } } onLayout?.(); onViewChange?.();
+.obsidian/plugins/hub-project-menu/lib/ui/project-deletion.js,36,timer,"this.timer = setInterval(() => this.updateCountdown(), 100);"
+.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,35,scroll,"const changeViewport = patch => { Object.assign(state, patch); const current = panel.querySelector("".hub-roadmap-scroll""); if (current) current.scrollLeft = 0; render(); };"
+.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,252,scroll,scroller.scrollLeft = scroll.left; scroller.scrollTop = scroll.top;
+.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,252,scroll,scroller.scrollLeft = scroll.left; scroller.scrollTop = scroll.top;
+.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,257,frame,layoutFrame = requestAnimationFrame(() => { layoutFrame = 0; if (active && !disposed) layoutMilestones(); });
+.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,293,scroll,"target?.focus({ preventScroll: true }); target?.scrollIntoView({ block: ""nearest"", inline: ""nearest"" }); return !!target;"
+.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,86,scroll,this.attachmentList.scrollTop = revealNewest ? 0 : scroll;
+.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,134,timer,"setTimeout(() => { if (!this.closed) this.input.focus(); }, 0);"
+.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,142,timer,"setTimeout(() => { if (!this.closed) this.input.focus(); }, 0);"
+.obsidian/plugins/hub-project-menu/lib/ui/settings.js,51,scroll,"this.disposePage?.(); this.disposeIsland?.(); this.disposeIsland = id === ""atlas"" ? hostColorIsland(this.panel) : null; this.panel.empty(); this.disposePage = renderSettingsPage(this.panel, page, this.plugin); this.panel.scrollTop = 0;"
+.obsidian/plugins/hub-project-menu/lib/ui/task-accordion.js,53,scroll,if (delta > 0) region.scrollTop += delta;
+.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,58,frame,if (frame === undefined) frame = view.requestAnimationFrame(() => { frame = undefined; resize(); });
+.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,294,timer,"pointerTimer = view.setTimeout(flushEmptyBlur, 0);"
+.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,118,preference,"if (!initialized || !state.text?.trim() || !target || element.ownerDocument.defaultView.matchMedia(""(prefers-reduced-motion: reduce)"").matches) return;"
+.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,89,scroll,this.breadcrumbs.scrollLeft = this.breadcrumbs.scrollWidth;
+.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,223,scroll,this.workspaceMenu.element.scrollTop = 0;
+.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,255,scroll,"const changed = this.breadcrumbSelection !== selection, scrollLeft = this.breadcrumbs.scrollLeft;"
+.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,277,scroll,this.breadcrumbs.scrollLeft = changed ? this.breadcrumbs.scrollWidth : scrollLeft;
+.obsidian/plugins/hub-project-menu/lib/ui/task-operation.js,15,frame,"if (view?.requestAnimationFrame) view.requestAnimationFrame(() => setTimeout(resolve, 0));"
+.obsidian/plugins/hub-project-menu/lib/ui/task-operation.js,15,timer,"if (view?.requestAnimationFrame) view.requestAnimationFrame(() => setTimeout(resolve, 0));"
+.obsidian/plugins/hub-project-menu/lib/ui/task-operation.js,16,timer,"else setTimeout(resolve, 0); }); const edit = await run(completed); if (edit.availability === ""current"") { settled = true; onEdit(edit); } else { status.textContent = ""Saved; refreshing…""; onEdit(edit); }"
+.obsidian/plugins/hub-project-menu/lib/ui/task-workspace.js,64,frame,"content.ownerDocument.defaultView.requestAnimationFrame(() => revealHorizontalKeyboardFocus(control, scroll));"
+.obsidian/plugins/hub-project-menu/lib/ui/task-workspace.js,70,timer,"const native = nativeTasks.createPanelRead({ plugin, component, workspace: workspaceRef, changed: () => { nativeAvailable = native?.availability?.() === ""current""; if (nativeReading) { nativeRefreshPending = true; return; } clearTimeout(nativeRefreshTimer); nativeRefreshTimer = setTimeout(() => { if (!disposed) void refresh(); }, 0); } });"
+.obsidian/plugins/hub-project-menu/lib/ui/task-workspace.js,136,timer,"} finally { if (native) { nativeReading = false; if (nativeRefreshPending) { nativeRefreshPending = false; clearTimeout(nativeRefreshTimer); nativeRefreshTimer = setTimeout(() => { if (!disposed) void refresh(); }, 0); } } if (generation === readGeneration) content.removeAttribute(""aria-busy""); }"
+.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,106,timer,refreshTimer = setTimeout(() => { if (disposed || !body.isConnected) return; const scrollTop = body.scrollTop; lastRender?.(); body.scrollTop = scrollTop;
+.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,108,scroll,"const scrollTop = body.scrollTop; lastRender?.(); body.scrollTop = scrollTop; }, Math.max(1, at - renderNow.getTime())); }"
+.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,110,scroll,"body.scrollTop = scrollTop; }, Math.max(1, at - renderNow.getTime())); }  function groups(items) {"
+.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,96,timer,"leaveTimer = win.setTimeout(() => { if (!hovered && !focused && !pinned && !overTooltip) hide(); }, 150);"
+.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,231,timer,"timer = win.setTimeout(() => { if (!root.contains(element) || doc.activeElement !== element) return; target = element; tooltip = doc.createElement(""div""); tooltip.className = ""tooltip""; tooltip.setAttribute(""role"", ""tooltip"");"
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,121,scroll,"row?.focus({ preventScroll: true }); row?.scrollIntoView({ block: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,152,scroll,if (currentPath !== node.path) contents.scrollTop = 0;
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,267,scroll,"if (tree.contains(focused)) focused.scrollIntoView({ block: ""nearest"", inline: ""nearest"" });"
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,270,scroll,"const scrollTop = tree.scrollTop; tree.replaceChildren(); treeRows.clear(); const visiblePaths = []; function branch(parent, node, depth, index, count) {"
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,318,scroll,tree.scrollTop = scrollTop; if (restoreFocus && focusPath) focusNode(focusPath); } function renderDetails() { const scrollTop = contents.scrollTop;
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,322,scroll,const scrollTop = contents.scrollTop;
+.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,369,scroll,syncSelection(); contents.scrollTop = scrollTop;
+.obsidian/plugins/hub-project-menu/plugin.js,313,timer,"setTimeout(resolve, 0); }); }  function focusWizardInput("
+.obsidian/plugins/hub-project-menu/plugin.js,569,frame,"requestAnimationFrame(() => { (confirm.classList.contains(""mod-warning"") ? cancel : confirm).focus(); }); }"
+.obsidian/plugins/hub-project-menu/plugin.js,1269,frame,"requestAnimationFrame(() => { this.contentEl .querySelector("".mod-cta"") ?.focus(); });"
+.obsidian/plugins/hub-project-menu/plugin.js,2915,timer,"setTimeout(renderPage, 0); } }"
+.obsidian/plugins/hub-project-menu/plugin.js,5919,timer,"window.setTimeout(() => { if (this.dragContext === context) this.dragContext = null; }, 1000);"
+.obsidian/plugins/hub-project-menu/plugin.js,6724,timer,window.setTimeout( () => {  this.enqueue( () =>
+.obsidian/plugins/hub-project-menu/plugin.js,8578,timer,window.setTimeout( () => {  this.layoutTimer = null;
+.obsidian/plugins/hub-project-menu/plugin.js,11165,timer,window.setInterval( () => { this.refreshHubConflictWarning() .catch(error => { console.error(
+.obsidian/plugins/hub-project-menu/plugin.js,12088,timer,setTimeout( () => {  this.activityEditTimers .delete(
+.obsidian/plugins/hub-project-menu/styles.css,324,animation,"own paint. */ body.theme-dark .hub-color-scope button.mod-cta:where(:not(.mod-warning, .is-active, .is-selected, [aria-pressed], .hub-oath-actions *, .hub-color-host-island, .hub-color-host-island *)) | transition: var(--hub-button-transition, background 120ms ease, border-color 120ms ease, color 120ms ease, box-shadow 120ms ease)"
+.obsidian/plugins/hub-project-menu/styles.css,441,animation,.tooltip.hub-detail-tooltip | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,442,animation,.tooltip.hub-detail-tooltip | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,857,animation,".hub-button-scope button.hub-task-steps-toggle | transition: background-color 120ms ease, color 120ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,926,animation,".hub-button-scope button.hub-task-group-toggle | transition: background-color 120ms ease, color 120ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,1043,animation,".hub-button-scope .hub-task-live-fields button.hub-task-config-action | transition-property: background, border-color, box-shadow"
+.obsidian/plugins/hub-project-menu/styles.css,1066,animation,.hub-button-scope .hub-task-live-fields .hub-task-config-group.is-expanded > button.hub-task-config-action:enabled | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,1068,animation,.hub-task-live-fields button.hub-task-config-action | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,1099,scroll,.hub-task-config-section.hub-task-phase-live | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1144,animation,".hub-button-scope .hub-task-live-fields .hub-task-step-items button.hub-task-inline-action | transition-property: background, border-color, box-shadow"
+.obsidian/plugins/hub-project-menu/styles.css,1148,animation,.hub-button-scope .hub-task-live-fields button.hub-task-steps-toggle.is-empty-steps | transition-property: background-color
+.obsidian/plugins/hub-project-menu/styles.css,1211,animation,".hub-task-live-dialog .hub-task-step-reorder-list > .hub-task-step-item > :is(.hub-task-step-drag-handle, .hub-task-step-remove) | transition: none"
+.obsidian/plugins/hub-project-menu/styles.css,1227,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,1228,animation,.hub-task-live-fields .hub-attention | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,1412,scroll,.hub-task-popover | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1487,animation,"tton-scope; button dimensions and state * colors belong to their components. hub-button-plain is for inline controls * such as the Progress heading menu and table column headings. */ .hub-button-scope | --hub-button-transition: background 120ms ease, border-color 120ms ease, color 120ms ease, box-shadow 120ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,1545,scroll,.hub-capture-body | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1604,scroll,/* Capture's small paint gutter keeps focus rings/validation pulses visible without shifting content. */ .hub-modal-body | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1684,animation,.hub-button-scope button.hub-capture-attach | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,1684,animation,.hub-button-scope button.hub-capture-attach | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,1705,scroll,.hub-inbox-bulk-files > .hub-inbox-bulk-files-list | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1709,animation,.hub-button-scope .hub-inbox-row | transition: background-color 150ms ease
+.obsidian/plugins/hub-project-menu/styles.css,1719,animation,.hub-inbox-completion-progress | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,1719,animation,.hub-inbox-completion-progress | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,1726,scroll,.hub-inbox-action-body | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1745,animation,.hub-attention | animation: hub-attention-pulse 1250ms ease-in-out 2
+.obsidian/plugins/hub-project-menu/styles.css,1747,animation,".hub-attention[data-hub-attention-surface], .hub-attention [data-hub-attention-surface] | transition: none !important"
+.obsidian/plugins/hub-project-menu/styles.css,1752,animation,.hub-ready-nudge | animation: hub-ready-nudge 1200ms ease-in-out 2
+.obsidian/plugins/hub-project-menu/styles.css,1754,animation,"@keyframes hub-attention-pulse { /* Each pulse: 450ms fade in, 550ms fade out, 250ms resting pause. */ 0%, 80%, 100% { --hub-attention-strength: 0; } 36% { --hub-attention-strength: 1; } }"
+.obsidian/plugins/hub-project-menu/styles.css,1759,animation,"@keyframes hub-ready-nudge { /* 400ms rightward, 500ms return, 300ms stationary pause. */ 0%, 75%, 100% { transform: translateX(0); } 33.333333% { transform: translateX(7px); } }"
+.obsidian/plugins/hub-project-menu/styles.css,1764,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,1765,animation,.hub-attention | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,1766,animation,.hub-ready-nudge | animation: none
+.obsidian/plugins/hub-project-menu/styles.css,1767,animation,.hub-button-scope .hub-inbox-row | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,1787,scroll,.hub-capture-location-tree | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1799,scroll,.hub-note-position-body | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,1874,animation,".hub-button-scope button:where(:not(.hub-button-plain)), .hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])) | transition: var(--hub-button-transition)"
+.obsidian/plugins/hub-project-menu/styles.css,1913,animation,.hub-button-scope button.hub-icon-action | transition: color 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,1926,animation,button.hub-icon-action::before | transition: background-color 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,1957,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,1958,animation,".hub-button-scope button.hub-icon-action, button.hub-icon-action::before | transition: none"
+.obsidian/plugins/hub-project-menu/styles.css,1997,animation,.workspace-split.mod-root.hub-project-note-layout > .hub-project-rail-pane | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,2001,animation,.workspace-split.mod-root.hub-project-note-layout > .hub-project-rail-pane.is-hub-rail-initializing | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,2042,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,2043,animation,.workspace-split.mod-root.hub-project-note-layout > .hub-project-rail-pane | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,2365,scroll,.hub-project-rail .project-tasks-body | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,2389,scroll,.hub-project-rail .project-folder-stack | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,2415,animation,".hub-project-rail .project-dashboard, .hub-project-rail .project-dashboard *, .hub-project-rail .project-dashboard *::before, .hub-project-rail .project-dashboard *::after | animation: none !important"
+.obsidian/plugins/hub-project-menu/styles.css,2416,scroll,".hub-project-rail .project-dashboard, .hub-project-rail .project-dashboard *, .hub-project-rail .project-dashboard *::before, .hub-project-rail .project-dashboard *::after | scroll-behavior: auto !important"
+.obsidian/plugins/hub-project-menu/styles.css,2424,animation,"over feedback. */ .hub-project-rail .project-dashboard, .hub-project-rail .project-dashboard :not(button), .hub-project-rail .project-dashboard *::before, .hub-project-rail .project-dashboard *::after | transition-duration: 0s !important"
+.obsidian/plugins/hub-project-menu/styles.css,2634,animation,".hub-button-scope .hub-heatmap-arrow | transition: opacity 140ms ease, background 140ms ease, color 140ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,2664,animation,.hub-presets-menu .menu-item | transition: background 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,2741,animation,.hub-home-cover-frame::after | transition: box-shadow 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,2814,animation,".home-project-surface | transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,2919,animation,".home-resource-face | transition: transform 140ms ease, border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,2951,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,2957,animation,".home-project-card > .home-project-surface, .home-project-card:hover > .home-project-surface, .home-resource-card > .home-resource-face, .home-resource-card:hover > .home-resource-face | transition: none"
+.obsidian/plugins/hub-project-menu/styles.css,3080,animation,.project-task-row | transition: background 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,3202,animation,"ompletion squares are decoration only in the Oath configuration views. */ .hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus) | transition: none"
+.obsidian/plugins/hub-project-menu/styles.css,3202,animation,"ompletion squares are decoration only in the Oath configuration views. */ .hub-oath-task-row input[type=checkbox]:disabled, .hub-oath-task-row input[type=checkbox]:disabled:is(:hover, :active, :focus) | animation: none"
+.obsidian/plugins/hub-project-menu/styles.css,3209,animation,.hub-oath-task-options .hub-oath-task-option | transition: background-color 150ms ease
+.obsidian/plugins/hub-project-menu/styles.css,3216,preference,@media (prefers-reduced-motion: reduce) { .hub-oath-task-options .hub-oath-task-option { transition: none; } }
+.obsidian/plugins/hub-project-menu/styles.css,3216,animation,.hub-oath-task-options .hub-oath-task-option | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,3728,animation,.hub-project-advancement-modal .hub-report-activity > summary | transition: background 120ms ease
+.obsidian/plugins/hub-project-menu/styles.css,3795,scroll,.hub-settings-panel | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,3925,scroll,/* A zero flex basis prevents list contents from sizing the shared chart row. */ .hub-statistics-ranking | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,3952,scroll,.hub-statistics-project-list | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4081,scroll,.hub-expansion-host.hub-has-expanded-panel .hub-panel-expanded | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4084,scroll,.hub-panel-expanded .hub-scrollbar | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4203,scroll,.hub-file-preview | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4229,scroll,.hub-expanded-task-content > .hub-expanded-task-list | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4238,scroll,.hub-expanded-task-view .hub-task-local-scroll | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4345,scroll,.hub-context-results | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4521,scroll,.hub-roadmap-scroll | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4540,animation,.hub-button-scope button.hub-roadmap-milestone-caption | transition: none
+.obsidian/plugins/hub-project-menu/styles.css,4708,scroll,.hub-music-list | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4764,scroll,.hub-music-local-files | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,4840,scroll,.hub-atlas-settings-section | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5091,scroll,.hub-quick-capture-region > .hub-capture-attachments | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5127,scroll,.hub-plan-editor-scroll | scroll-behavior:contain
+.obsidian/plugins/hub-project-menu/styles.css,5164,scroll,.hub-plan-report-preview | scroll-behavior:contain
+.obsidian/plugins/hub-project-menu/styles.css,5180,scroll,".hub-plan-presentation[data-plan-context=""home""] > .hub-plan-collection | scroll-behavior:contain"
+.obsidian/plugins/hub-project-menu/styles.css,5223,animation,".hub-plan-row .hub-plan-hover | transition:opacity 120ms ease,color 120ms ease,background 120ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,5272,animation,".hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)) | transition:color 120ms ease,background-color 120ms ease"
+.obsidian/plugins/hub-project-menu/styles.css,5312,scroll,.hub-oath-plan-items | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5369,scroll,.hub-plans-columns | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5390,scroll,.hub-plans-scroll | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5451,scroll,.hub-planner-stack | scroll-behavior: contain
+.obsidian/plugins/hub-project-menu/styles.css,5538,preference,@media (prefers-reduced-motion: reduce) {
+.obsidian/plugins/hub-project-menu/styles.css,5696,preference,@media (prefers-reduced-motion: no-preference) {
+.obsidian/plugins/hub-project-menu/styles.css,5697,animation,.hub-file-preview:not([hidden]) | animation: hub-preview-reveal 110ms ease-out
+.obsidian/plugins/hub-project-menu/styles.css,5698,animation,@keyframes hub-preview-reveal { from { opacity: 0; } to { opacity: 1; } }
+.obsidian/snippets/dashbboard.css,88,animation,.dashboard .project-card | transition: 120ms ease
+System/Dashboards/Home/view.css,31,preference,@media (prefers-reduced-motion: reduce) {
+System/Dashboards/Home/view.css,134,animation,.home-recent-clickable | transition: background 120ms ease
+System/Dashboards/Home/view.css,321,animation,.home-project-overflow-indicator | transition: opacity 140ms ease
+System/Dashboards/Home/view.css,481,scroll,.home-projects.hub-panel-expanded .home-project-grid | scroll-behavior: contain
+System/Dashboards/Home/view.css,906,animation,.home-task-row | transition: background 120ms ease
+System/Dashboards/Home/view.css,1014,animation,".hub-button-scope button.home-task-delete | transition: var(--hub-button-transition), opacity 120ms ease"
+System/Dashboards/Home/view.js,353,scroll,"root.scrollIntoView({ behavior: ""smooth"" }); },"
+System/Dashboards/Home/view.js,355,scroll,"""smooth"" }); }, true, openHomeInNewTab,"
+System/Dashboards/Home/view.js,636,scroll,const scrollTop = upcomingBody.scrollTop;
+System/Dashboards/Home/view.js,693,scroll,upcomingBody.scrollTop = scrollTop;
+System/Dashboards/Home/view.js,1072,scroll,"projectGrid.scrollLeft = 0;  el( projectGrid, ""div"","
+System/Dashboards/Home/view.js,1081,frame,requestAnimationFrame( updateProjectOverflowIndicators );  return;
+System/Dashboards/Home/view.js,1141,scroll,"projectGrid.scrollTo({ left: scroll[0], top: scroll[1], behavior: ""instant"" });"
+System/Dashboards/Home/view.js,1142,frame,requestAnimationFrame( updateProjectOverflowIndicators ); }
+System/Dashboards/Home/view.js,1153,preference,"const projectReducedMotion = projectGridWindow.matchMedia(""(prefers-reduced-motion: reduce)"");"
+System/Dashboards/Home/view.js,1204,frame,if (projectScrollAxes.some(axis => axis.speed)) projectEdgeScrollFrame = projectGridWindow.requestAnimationFrame(animateProjectEdgeScroll);
+System/Dashboards/Home/view.js,1222,frame,projectEdgeScrollFrame = projectGridWindow.requestAnimationFrame(animateProjectEdgeScroll);
+System/Dashboards/Home/view.js,1411,animation,card.animate( [ { translate: `${deltaX}px ${deltaY}px`
+System/Dashboards/Home/view.js,1436,completion,animation.finished .catch(() => {}) .finally(() => {  if (
+System/Dashboards/Home/view.js,1687,animation,card.animate( [ { translate: releaseTranslate
+System/Dashboards/Home/view.js,1706,completion,releaseAnimation.finished .catch(() => {}) .finally(() => { releaseAnimation.cancel(); });
+System/Dashboards/Home/view.js,1718,timer,"setTimeout( () => { suppressedProjectCardClicks .delete(card); },"
+System/Dashboards/Home/view.js,2500,frame,requestAnimationFrame( () => {  recentActivityHeightFrame = null;
+System/Dashboards/Home/view.js,2607,scroll,recentBody.scrollTop = recentScrollTarget;   recentScrollFrame =
+System/Dashboards/Home/view.js,2618,scroll,recentBody.scrollTop = current + distance * 0.22;
+System/Dashboards/Home/view.js,2624,frame,requestAnimationFrame( animateRecentScroll ); }
+System/Dashboards/Home/view.js,2779,frame,"requestAnimationFrame( animateRecentScroll ); } },"
+System/Dashboards/Project/view.css,27,preference,@media (prefers-reduced-motion: reduce) {
+System/Dashboards/Project/view.css,628,animation,.project-folder-resize-handle::after | transition: opacity 100ms ease
+System/Dashboards/Project/view.css,1309,animation,".hub-button-scope button.project-task-delete | transition: var(--hub-button-transition), opacity 120ms ease"
+System/Dashboards/Project/view.css,1805,scroll,".hub-explorer-tree, .hub-explorer-contents | scroll-behavior: contain"
+System/Dashboards/Project/view.css,2035,scroll,".project-dashboard.hub-full-view:not(.hub-project-rail *) :is(.hub-task-column-body, .hub-task-calendar-day-body, .hub-task-local-scroll, .hub-roadmap-scroll) | scroll-behavior: contain"
+System/Dashboards/Project/view.js,2895,scroll,const scrollTop = tasksBody.scrollTop;
+System/Dashboards/Project/view.js,2897,scroll,"tasksBody.scrollTop = scrollTop; if (controlIndex >= 0) { const row = [...tasksBody.querySelectorAll(""[data-task-key]"")] .find(el => el.dataset.taskKey === previousRow.dataset.taskKey); (row?.querySelectorAll(controls)[controlIndex] ?? taskGrouping.button)?.focus({ preventScroll: true });"
+System/Dashboards/Project/view.js,2986,scroll,const scroll = tasksBody.scrollTop; renderTaskRows(); tasksBody.scrollTop = scroll;
+System/Dashboards/Project/view.js,3170,frame,requestAnimationFrame( () => {  progressHeightFrame = null;
+System/Dashboards/Project/view.js,3698,frame,requestAnimationFrame( () => {  activityHeightFrame = null;
+System/Dashboards/Project/view.js,3800,scroll,activityBody.scrollTop = activityScrollTarget;   activityScrollFrame =
+System/Dashboards/Project/view.js,3811,scroll,activityBody.scrollTop = current + distance * 0.22;
+System/Dashboards/Project/view.js,3817,frame,requestAnimationFrame( animateActivityScroll ); }
+System/Dashboards/Project/view.js,3957,frame,"requestAnimationFrame( animateActivityScroll ); } },"

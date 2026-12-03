@@ -1,0 +1,48 @@
+scheme,panel,action,interruption,OS Reduced,samples,first sample outside moving state (ms from activation probe),final focus,final page scroll,original body witness still mounted
+light,Calendar,open,,False,30,286,Calendar,0,True
+light,Calendar,close,,False,30,268.8,Expand Calendar,0,True
+light,Plan,open,,False,29,290.1,Plan,0,
+light,Plan,close,,False,30,267.2,Expand Plan,0,
+light,Tasks,open,,False,29,284.5,Tasks,0,
+light,Tasks,close,,False,30,264.7,Expand Tasks,0,
+light,Projects,open,,False,29,287.4,Projects,0,True
+light,Projects,close,,False,30,265.2,Expand Projects,47,True
+light,Progress,open,,False,29,286.5,Progress,31,True
+light,Progress,close,,False,30,269.5,Expand Progress,47,True
+light,Plan,close,,False,31,269.9,Expand Plan,31,
+light,Plan,open,reverse,False,29,399.5,Expand Plan,31,
+light,Plan,open,switch,False,28,149.8,Calendar,31,
+light,active tab,close,,False,30,282.6,Expand Calendar,31,True
+light,Plan,open,,True,31,29.8,Plan,31,
+light,Plan,close,,True,30,29.8,Expand Plan,31,
+light,Plan,close,,True,31,33.4,Expand Plan,31,
+light,Files,close,,False,31,264.9,Expand Files,0,True
+light,Files,open,,False,29,303.6,Files,0,True
+light,Files,close,,False,30,262,Expand Files,0,True
+light,Tasks,open,,False,30,269.5,Tasks,0,
+light,Tasks,close,,False,30,257.8,Expand Tasks,0,
+light,Progress,open,,False,30,268.4,Progress,0,True
+light,Progress,close,,False,30,275.1,Expand Progress,0,True
+dark,Calendar,open,,False,27,340.8,Calendar,0,True
+dark,Calendar,close,,False,28,313.9,Expand Calendar,0,True
+dark,Plan,open,,False,26,360.6,Plan,0,
+dark,Plan,close,,False,29,321.9,Expand Plan,0,
+dark,Tasks,open,,False,26,338.3,Tasks,0,
+dark,Tasks,close,,False,28,325.6,Expand Tasks,0,
+dark,Projects,open,,False,26,343.8,Projects,0,True
+dark,Projects,close,,False,30,292.8,Expand Projects,47,True
+dark,Progress,open,,False,27,322.4,Progress,31,True
+dark,Progress,close,,False,27,336.1,Expand Progress,47,True
+dark,Plan,open,reverse,False,23,560.5,Expand Plan,31,
+dark,Plan,open,switch,False,23,293.4,Calendar,31,
+dark,active tab,close,,False,29,299,Expand Calendar,31,True
+dark,Plan,open,,True,28,71,Plan,31,
+dark,Plan,close,,True,27,75.2,Expand Plan,31,
+dark,Plan,close,,True,25,114.3,Expand Plan,31,
+dark,Files,close,,False,31,285.7,Expand Files,0,True
+dark,Files,open,,False,26,350.4,Files,0,True
+dark,Files,close,,False,30,285.3,Expand Files,0,True
+dark,Tasks,open,,False,27,322.7,Tasks,0,
+dark,Tasks,close,,False,30,290.6,Expand Tasks,0,
+dark,Progress,open,,False,28,304.9,Progress,0,True
+dark,Progress,close,,False,31,277.9,Expand Progress,0,True

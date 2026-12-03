@@ -1,0 +1,39 @@
+source,line,mechanism,declaration or execution context
+Itacan/main/app.cjs,234,timer,const tick = setInterval(async () => { const oath = work?.latest?.oath; const boundary = oath?.status === 'scheduled' ? oath.startsAt : oath?.restUntil || oath?.endsAt; if (!boundary || Date.parse(boundary) > Date.now() || work.ticking) return refreshOath(); const store = work;
+Itacan/renderer/app.js,58,timer,"setTimeout(()=>ctx.openFolder(state.oath?.owner || state.lastFolder),0);"
+Itacan/renderer/app.js,282,scroll,view.scrollTop = 0; } if (route.kind!=='home') ctx.observeWorkspace(route.path); navigation(route.kind === 'note' ? 'desk' : route.kind); frame.inert = false;
+Itacan/renderer/app.js,340,timer,"setTimeout(()=>{checkDay().catch(report);scheduleDay();},next-Date.now()+100);"
+Itacan/renderer/capture/capture.js,59,timer,"input.oninput = () => { feedback.textContent = ''; sync(); clearTimeout(saveTimer); saveTimer=setTimeout(()=>checkpoint().catch(report),300); };"
+Itacan/renderer/capture/inbox.js,103,scroll,"list.scrollTop=listTop; const picks = items.filter(i=>selected.has(i.id)); if (!picks.length) { detail.append(el('p','empty',items.length?'Select an item to organize.':'No captures to show.')); return; } const first=picks[0], bulk=picks.length>1; detail.append(el('h3','type-section',bulk ? picks.length+(first.name?' files selected':' texts selected') : first.name ? 'File' : 'Text'));"
+Itacan/renderer/document/buffers.js,138,timer,"if (!this.failed && this.dirty && this.autosave()) this.timer = setTimeout(()=>this.save().catch(report),1000);"
+Itacan/renderer/document/document.js,91,scroll,if (!pane.edit) preview.scrollTop = position.read;
+Itacan/renderer/document/document.js,93,scroll,"else if (position.editTop) editor.requestMeasure({read:()=>position.editTop,write:top=>{editor.scrollDOM.scrollTop=top;}});"
+Itacan/renderer/document/media.js,35,scroll,function restore(){area.scrollLeft=scrollX;area.scrollTop=scrollY;}
+Itacan/renderer/document/media.js,35,scroll,function restore(){area.scrollLeft=scrollX;area.scrollTop=scrollY;}
+Itacan/renderer/document/preview.js,54,scroll,"container.querySelector('#' + CSS.escape('heading-' + anchor.toLowerCase().trim().replace(/\s+/g,'-')))?.scrollIntoView();"
+Itacan/renderer/home/calendar.js,15,scroll,"const more=button('Next week',()=>appendWeek().scrollIntoView({block:'start',container:'nearest'}));"
+Itacan/renderer/home/calendar.js,26,scroll,if (today) body.scrollTop += today.getBoundingClientRect().top - body.getBoundingClientRect().top;
+Itacan/renderer/home/calendar.js,90,scroll,"else body.scrollTop = top; updateToday(); if (focusKey) body.querySelector('[data-key=""'+CSS.escape(focusKey)+'""]')?.focus({preventScroll:true}); } header.append(el('h2','type-panel','Calendar'),todayButton);"
+Itacan/renderer/home/home.js,78,scroll,"projectGrid.scrollLeft = 0; renderProjects(); }); reorderRows(projectGrid,'.collection-card',async (tile,index,rows)=>{ const order=rows.map(row=>row.dataset.path);"
+Itacan/renderer/oath/oath.js,124,timer,"const interval=setInterval(render,1000);"
+Itacan/renderer/plan/plan.js,74,timer,"notes.oninput=()=>{clearTimeout(pending);pending=setTimeout(()=>flush().catch(report),350);};"
+Itacan/renderer/plan/plan.js,104,timer,"const timer=setTimeout(check,end-Date.now()+100);"
+Itacan/renderer/plan/plan.js,190,scroll,"body.scrollTop=top; } refresh();return {root,refresh}; }"
+Itacan/renderer/progress/panel.js,26,scroll,"tab=name;historyLimit=50;sessionStorage.setItem(key,name);body.scrollTop=0;renderHistory();"
+Itacan/renderer/progress/panel.js,69,scroll,historyLimit+=50;renderHistory();body.scrollTop=top;
+Itacan/renderer/settings/settings.js,38,timer,"coverTimer=setTimeout(()=>applyPreferences(values,session),next-now);"
+Itacan/renderer/ui/choice.js,16,scroll,"if (distance) element.scrollBy({left: distance, behavior: 'instant'});"
+Itacan/renderer/ui/context-search.js,52,timer,"timer = setTimeout(() => search(query,ticket).catch(report),100);"
+Itacan/renderer/ui/context-search.js,130,scroll,"input.setAttribute('aria-activedescendant',rows[index].id); rows[index].scrollIntoView({block:'nearest',container:'nearest'});"
+Itacan/renderer/ui/forms.js,63,scroll,rows = options; render(); list.scrollTop = 0;
+Itacan/renderer/ui/foundations.css,48,preference,":root[data-motion=""Reduced""] *, :root[data-motion=""Reduced""] *::before, :root[data-motion=""Reduced""] *::after { animation-duration: .01ms !important; transition-duration: .01ms !important;"
+Itacan/renderer/ui/foundations.css,49,preference,":root[data-motion=""Reduced""] *::before,"
+Itacan/renderer/ui/foundations.css,50,preference,":root[data-motion=""Reduced""] *::after {"
+Itacan/renderer/ui/foundations.css,51,animation,":root[data-motion=""Reduced""] *, :root[data-motion=""Reduced""] *::before, :root[data-motion=""Reduced""] *::after | animation-duration: .01ms !important"
+Itacan/renderer/ui/foundations.css,52,animation,":root[data-motion=""Reduced""] *, :root[data-motion=""Reduced""] *::before, :root[data-motion=""Reduced""] *::after | transition-duration: .01ms !important"
+Itacan/renderer/ui/foundations.css,53,scroll,":root[data-motion=""Reduced""] *, :root[data-motion=""Reduced""] *::before, :root[data-motion=""Reduced""] *::after | scroll-behavior: auto !important"
+Itacan/renderer/ui/menu.js,124,scroll,"list.scrollTop = top; if (available(control)) control.focus(); else focusFirst(); } function render(entries,title) {"
+Itacan/renderer/ui/menu.js,172,scroll,list.scrollTop = 0; } function keydown(e) { if (!list.contains(e.target) && e.target!==anchor) return; if (e.key==='Tab') {
+Itacan/renderer/ui/menu.js,216,frame,resizeFrame = requestAnimationFrame(() => { position(); resizeFrame = 0; });
+Itacan/renderer/workspace/desk.js,262,scroll,"part.tabs.querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});"
+Itacan/renderer/workspace/workspace.js,329,scroll,"list.scrollTop=changed?0:top; } await openFolder(folder,route); return {root,owner,openFolder,refresh(group, action, id) { progress.refresh(group);"

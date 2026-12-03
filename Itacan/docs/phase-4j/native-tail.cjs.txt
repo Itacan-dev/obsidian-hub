@@ -1,0 +1,118 @@
+    const out = process.env.SPACING_REPORT;
+    const result = {runs:[],project:false};
+    const save = () => fs.writeFileSync(path.join(out,'observations.json'),JSON.stringify(result));
+    async function panelRun(name, command, interrupt) {
+        const expression = async ({name,command,interrupt}) => {
+            const trigger = [...document.querySelectorAll('.hub-expansion-trigger')].find(e=>e.ariaLabel==='Expand '+name && e.checkVisibility());
+            const close = [...document.querySelectorAll('.hub-panel-expanded .hub-expansion-collapse')].find(e=>e.checkVisibility());
+            const control = command==='open' ? trigger : close;
+            if (!control) throw Error('Missing '+name+' '+command);
+            const panel=control.closest('[id="'+CSS.escape(control.getAttribute('aria-controls'))+'"]');
+            const key = e => e?.ariaLabel || e?.className?.toString().slice(0,70) || e?.tagName;
+            const body = [...panel.querySelectorAll('.home-project-card,.hub-explorer-body,.hub-progress-history-scroll,.hub-calendar-event-day')].find(e=>e.checkVisibility());
+            const heading=document.querySelector('.workspace-ribbon'), firstControl=panel.querySelector('button svg');
+            const anchor=panel.closest('.markdown-preview-view') || document.scrollingElement;
+            const round = n=>Math.round(n*10)/10;
+            const start=performance.now(),frames=[];
+            function sample(){
+                const s=getComputedStyle(panel),b=panel.getBoundingClientRect(),scroll=panel.querySelector('.hub-scrollbar');
+                return {ms:round(performance.now()-start),box:[b.x,b.y,b.width,b.height].map(round),clip:s.clipPath,transform:s.transform,
+                    chrome:heading && [heading.offsetWidth,round(heading.getBoundingClientRect().y)],icon:firstControl&&round(firstControl.getBoundingClientRect().width),agendaDays:panel.querySelectorAll('.hub-calendar-event-day').length,pageScroll:anchor.scrollTop,focus:key(document.activeElement),scroll:scroll && [scroll.scrollTop,scroll.clientHeight,scroll.scrollHeight,getComputedStyle(scroll).overflowY],
+                    moving:panel.classList.contains('hub-panel-moving'),expanded:panel.classList.contains('hub-panel-expanded'),
+                    copies:panel.querySelectorAll('.hub-expansion-copy').length,bodyMounted:body ? panel.contains(body):null,
+                    preview:!!panel.querySelector('.hub-file-preview:not([hidden])'),inertParts:panel.querySelectorAll('[inert]').length,
+                    effects:panel.getAnimations({subtree:true}).map(a=>{const t=a.effect.target, k=a.effect.getTiming();return [key(t),k.duration,k.delay,k.easing,getComputedStyle(t).opacity]})
+                };
+            }
+            frames.push(sample()); control.click(); frames.push(sample());
+            if(interrupt==='reverse')setTimeout(()=>panel.querySelector('.hub-expansion-collapse')?.click(),55);
+            if(interrupt==='switch')setTimeout(()=>[...panel.querySelectorAll('[role=tab]')].find(e=>e.getAttribute('aria-selected')==='false')?.click(),55);
+            await new Promise(resolve=>{function tick(){frames.push(sample());const elapsed=performance.now()-start;
+                    if(elapsed<460 || (elapsed<1600 && document.querySelector('.hub-panel-moving')))requestAnimationFrame(tick);else resolve();}requestAnimationFrame(tick);});
+            return {name,command,interrupt:interrupt||null,media:matchMedia('(prefers-reduced-motion: reduce)').matches,viewport:[innerWidth,innerHeight],frames};
+        };
+        result.runs.push(await evaluate('('+expression+')('+JSON.stringify({name,command,interrupt})+')'));save();
+    }
+    const media = value=>call('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value}]});
+    await media('no-preference');
+    result.scheme=await evaluate('document.body.className');
+    const modalState=()=>evaluate("(()=>{const e=[...document.querySelectorAll('.menu,.modal')].reverse().find(e=>e.checkVisibility());return e?{kind:e.className,opacity:getComputedStyle(e).opacity,duration:getComputedStyle(e).transitionDuration,effects:e.getAnimations({subtree:true}).map(a=>a.animationName||a.transitionProperty||a.constructor.name)}:null;})()");
+    await evaluate("[...document.querySelectorAll('.home-project-card')].find(e=>e.checkVisibility()).dispatchEvent(new MouseEvent('contextmenu',{bubbles:true,clientX:240,clientY:240}));void 0");
+    result.contextMenu=await modalState();await key('Escape','Escape',27);
+    await evaluate("app.plugins.plugins['hub-project-menu'].captureControls.openInbox();void 0");await waitFor("!!document.querySelector('.hub-inbox-dialog')");
+    result.inboxModal=await modalState();await key('Escape','Escape',27);
+    const reorderSource=path.join(process.env.HUB_REFERENCE,'.obsidian/plugins/hub-project-menu/lib/ui/pointer-list-reorder.js');
+    const reorderTrial=async(file)=>{
+        const {createPointerListReorder}=require(file);
+        const box=document.createElement('div');Object.assign(box.style,{position:'fixed',left:'15px',top:'15px',width:'200px',height:'100px'});
+        const list=box.appendChild(document.createElement('div'));const rows=['A','B','C'].map(v=>{const e=list.appendChild(document.createElement('div'));e.textContent=v;e.style.height='30px';return e;});
+        document.body.append(box);const start=performance.now(),saves=[];
+        const owner=createPointerListReorder({container:box,animate:true,commit:ordered=>saves.push([performance.now()-start,ordered.map(e=>e.textContent)])});
+        const event=(type,y)=>new PointerEvent(type,{bubbles:true,isPrimary:true,pointerId:66,button:0,clientX:40,clientY:y});
+        try {
+            owner.begin(event('pointerdown',22),rows[0],list);
+            document.dispatchEvent(event('pointermove',85));document.dispatchEvent(event('pointerup',85));
+            const atDrop={ms:performance.now()-start,busy:owner.busy,saves:saves.length,effects:box.getAnimations({subtree:true}).length};
+            await new Promise(resolve=>setTimeout(resolve,220));return {atDrop,saves,busy:owner.busy};
+        } finally {owner.cancel();box.remove();}
+    };
+    result.isolatedReorder={};
+    for(const mode of ['reduce','no-preference']){
+        await media(mode);result.isolatedReorder[mode]=await evaluate('('+reorderTrial+')('+JSON.stringify(reorderSource)+')');
+    }
+    const names=()=>evaluate("[...document.querySelectorAll('.hub-expansion-trigger')].filter(e=>e.checkVisibility()).map(e=>e.ariaLabel.slice(7))");
+    for(const name of await names()){await panelRun(name,'open');await panelRun(name,'close');}
+    if(result.scheme.includes('theme-light')){
+        const begin = await evaluate(`(()=>{
+            const t=[...document.querySelectorAll('[aria-label="Expand Plan"]')].find(e=>e.checkVisibility());
+            t.scrollIntoView({block:'center',behavior:'instant'});t.click();
+            const p=t.ownerDocument.querySelector('.hub-panel-moving'),r=p.getBoundingClientRect();
+            const effects=document.getAnimations().filter(a=>a.effect?.target?.closest('.hub-expansion-moving'));
+            for(const a of effects)a.pause();window.__motionSamples=effects;
+            return {effects:effects.length,y:Math.max(0,Math.floor(r.y)),height:Math.ceil(r.height)};
+        })()`);
+        try {
+            for(const ms of [0,55,110,165,218]){
+                await evaluate("window.__motionSamples.forEach(a=>a.currentTime="+ms+");void 0");
+                const {data}=await call('Page.captureScreenshot',{format:'png'});
+                const bitmap=require('electron').nativeImage.createFromBuffer(Buffer.from(data,'base64'));
+                const bounds=bitmap.getSize(),y=Math.min(begin.y,bounds.height-1);
+                fs.writeFileSync(path.join(out,'plan-'+ms+'.png'),bitmap.crop({x:0,y,width:bounds.width,height:Math.min(begin.height,bounds.height-y)}).toPNG());
+            }
+        }finally{
+            await evaluate("window.__motionSamples.forEach(a=>a.play());delete window.__motionSamples;void 0");
+            await delay(400);await panelRun('Plan','close');
+        }
+    }
+    await panelRun('Plan','open','reverse');
+    await panelRun('Plan','open','switch');
+    await panelRun('active tab','close');
+    await media('reduce');
+    await panelRun('Plan','open');await panelRun('Plan','close');
+    await media('no-preference');
+    // Change the live Chromium media signal while the mounted production expansion is in flight.
+    await evaluate("[...document.querySelectorAll('[aria-label=\"Expand Plan\"]')].find(e=>e.checkVisibility()).click();void 0");
+    result.beforeChange=await evaluate("!!document.querySelector('.hub-panel-moving')");
+    await media('reduce');
+    const checkLive = ()=>evaluate("({os:matchMedia('(prefers-reduced-motion: reduce)').matches,moving:!!document.querySelector('.hub-panel-moving'), focus:document.activeElement?.ariaLabel||document.activeElement?.className,copies:document.querySelectorAll('.hub-expansion-copy').length})");
+    result.mediaChange=[];const changedAt=Date.now();for(const wait of [0,20,50,100,200,350]){await delay(wait);result.mediaChange.push({ms:Date.now()-changedAt,...await checkLive()});}
+    result.afterChange=await evaluate("({moving:!!document.querySelector('.hub-panel-moving'),expanded:!!document.querySelector('.hub-panel-expanded'),copies:document.querySelectorAll('.hub-expansion-copy').length,focus:document.activeElement?.ariaLabel||document.activeElement?.className})");
+    await panelRun('Plan','close');
+    await media('no-preference');
+    await evaluate(`(async()=>{const f=app.vault.getAbstractFileByPath('Projects/Canopy survey/Hub.md');await app.vault.modify(f,(await app.vault.read(f))+'\\n'+String.fromCharCode(96).repeat(3)+'dataviewjs\\nawait dv.view("System/Dashboards/Project")\\n'+String.fromCharCode(96).repeat(3)+'\\n');await app.workspace.getLeaf(false).openFile(f,{state:{mode:'preview'}})})()`);
+    await waitFor("!!document.querySelector('.project-main-grid .hub-expansion-trigger')");
+    result.project=true;
+    const visibleFiles="[...document.querySelectorAll('[aria-label=\"Expand Files\"]')].find(e=>e.checkVisibility())";
+    await evaluate(visibleFiles+".click();void 0");
+    await call('Emulation.setDeviceMetricsOverride',{width:1040,height:720,deviceScaleFactor:1,mobile:false});
+    await delay(450);
+    result.realResize=await evaluate("({width:innerWidth,moving:!!document.querySelector('.hub-panel-moving'),focused:document.activeElement?.textContent,copies:document.querySelectorAll('.hub-expansion-copy').length})");
+    await panelRun('Files','close');
+    await call('Emulation.clearDeviceMetricsOverride');await delay(200);
+    for(const name of await names()){await panelRun(name,'open');await panelRun(name,'close');}
+    await evaluate(visibleFiles+".click();void 0");
+    await evaluate("app.plugins.plugins['hub-project-menu'].workspaceModes.openHome()");
+    await waitFor(homeReady);await delay(350);
+    result.navigation=await evaluate("({active:app.workspace.getActiveFile()?.path,visibleMoving:[...document.querySelectorAll('.hub-panel-moving,.hub-expansion-copy')].filter(e=>e.checkVisibility()).length})");
+    save();
+}
