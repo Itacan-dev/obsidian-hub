@@ -1,260 +1,36 @@
 {
   "version": 1,
-  "tasks": [
-    {
-      "id": "aaaa5cd6-8669-48e9-9fb6-70ce7914dc65",
-      "title": "Polish Itacan",
-      "owner": "Projects/Forest survey",
-      "location": "Projects/Forest survey/Field notes.md",
-      "description": "Hello text",
-      "start": "",
-      "due": "",
-      "startTime": "",
-      "dueTime": "",
-      "until": "",
-      "untilTime": "",
-      "planned": "",
-      "plannedTime": "",
-      "importance": "",
-      "repeat": "",
-      "interval": 1,
-      "steps": [
-        {
-          "id": "6c87721a-89b6-4ef5-9b90-024484ede5e7",
-          "text": "hehge",
-          "done": false
-        },
-        {
-          "id": "63d497fe-ddca-4abf-8d30-70a0a4c66ab7",
-          "text": "hehee",
-          "done": true
-        }
-      ],
-      "done": true,
-      "successor": null
-    }
-  ],
-  "inbox": [
-    {
-      "id": "02e0ad14-3420-44e2-9267-49179bcbaa49",
-      "text": "testet",
-      "created": "2026-11-27T20:29:33.098Z"
-    }
-  ],
+  "tasks": [],
+  "inbox": [],
   "plan": null,
   "history": [],
-  "presets": [
-    {
-      "name": "Preset 1",
-      "layout": {
-        "active": 1,
-        "panes": [
-          {
-            "tabs": [
-              "Projects/Forest survey/Field notes.md",
-              "Resources/Research/Papers/Hello.md"
-            ],
-            "file": "Resources/Research/Papers/Hello.md",
-            "edit": false,
-            "id": "2c201475-a821-4dc7-8220-79637875dd1b",
-            "views": {
-              "Resources/Research/Papers/Hello.md": {
-                "editing": false,
-                "read": 0,
-                "editTop": 0,
-                "selection": {
-                  "anchor": 1,
-                  "head": 1
-                }
-              },
-              "Projects/Forest survey/Field notes.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          },
-          {
-            "tabs": [
-              "Resources/Research/Papers/Sampling protocol.md"
-            ],
-            "file": "Resources/Research/Papers/Sampling protocol.md",
-            "edit": false,
-            "id": "b5c6e0db-d02f-4c69-8e1b-66cf21e72570",
-            "views": {
-              "Resources/Research/Papers/Sampling protocol.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          },
-          {
-            "file": "Resources/Research/Papers/Hello.md",
-            "tabs": [
-              "Resources/Research/Papers/Hello.md"
-            ],
-            "edit": false,
-            "id": "3ff33900-2af9-46f2-b8f9-2a61087880c2",
-            "views": {
-              "Resources/Research/Papers/Hello.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          }
-        ],
-        "expanded": [
-          "Resources/Research/Papers"
-        ],
-        "folder": "Resources/Research/Papers",
-        "split": {
-          "axis": "row",
-          "share": 0.5,
-          "first": "2c201475-a821-4dc7-8220-79637875dd1b",
-          "second": {
-            "axis": "column",
-            "share": 0.5,
-            "first": "b5c6e0db-d02f-4c69-8e1b-66cf21e72570",
-            "second": "3ff33900-2af9-46f2-b8f9-2a61087880c2"
-          }
-        },
-        "workspace": "Resources/Research",
-        "explorer": {
-          "folder": "Resources/Research/Papers",
-          "expanded": []
-        }
-      }
-    },
-    {
-      "name": "Preset 2",
-      "layout": {
-        "active": 0,
-        "panes": [
-          {
-            "tabs": [
-              "Resources/Research/Papers/Sampling protocol.md"
-            ],
-            "file": "Resources/Research/Papers/Sampling protocol.md",
-            "edit": false,
-            "id": "7c87ec9a-c1f3-4962-8b09-1f65e756ea04",
-            "views": {
-              "Resources/Research/Papers/Sampling protocol.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          },
-          {
-            "tabs": [
-              "Projects/Forest survey/Field notes.md",
-              "Resources/Research/Papers/Hello.md"
-            ],
-            "file": "Resources/Research/Papers/Hello.md",
-            "edit": false,
-            "id": "2c201475-a821-4dc7-8220-79637875dd1b",
-            "views": {
-              "Resources/Research/Papers/Hello.md": {
-                "editing": false,
-                "read": 0,
-                "editTop": 0,
-                "selection": {
-                  "anchor": 1,
-                  "head": 1
-                }
-              },
-              "Projects/Forest survey/Field notes.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          },
-          {
-            "file": "Resources/Research/Papers/Hello.md",
-            "tabs": [
-              "Resources/Research/Papers/Hello.md"
-            ],
-            "edit": false,
-            "id": "3ff33900-2af9-46f2-b8f9-2a61087880c2",
-            "views": {
-              "Resources/Research/Papers/Hello.md": {
-                "editing": false,
-                "read": 0
-              }
-            }
-          }
-        ],
-        "expanded": [
-          "Resources/Research/Papers"
-        ],
-        "folder": "Resources/Research/Papers",
-        "split": {
-          "axis": "row",
-          "share": 0.5,
-          "first": {
-            "axis": "column",
-            "share": 0.5,
-            "first": "7c87ec9a-c1f3-4962-8b09-1f65e756ea04",
-            "second": "2c201475-a821-4dc7-8220-79637875dd1b"
-          },
-          "second": "3ff33900-2af9-46f2-b8f9-2a61087880c2"
-        },
-        "workspace": "Resources/Research",
-        "explorer": {
-          "folder": "Resources/Research/Papers",
-          "expanded": []
-        }
-      }
-    }
-  ],
+  "presets": [],
   "lastLayout": {
     "active": 1,
     "panes": [
       {
         "tabs": [
-          "Projects/Forest survey/Field notes.md",
           "Resources/Research/Papers/Hello.md"
         ],
         "file": "Resources/Research/Papers/Hello.md",
         "edit": false,
-        "id": "2c201475-a821-4dc7-8220-79637875dd1b",
+        "id": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
         "views": {
           "Resources/Research/Papers/Hello.md": {
             "editing": false,
-            "read": 0,
-            "editTop": 0,
-            "selection": {
-              "anchor": 1,
-              "head": 1
-            }
-          },
+            "read": 0
+          }
+        }
+      },
+      {
+        "tabs": [
+          "Projects/Forest survey/Field notes.md"
+        ],
+        "file": "Projects/Forest survey/Field notes.md",
+        "edit": false,
+        "id": "ae77e478-e19f-4922-acb6-85a0a0bfb777",
+        "views": {
           "Projects/Forest survey/Field notes.md": {
-            "editing": false,
-            "read": 0
-          }
-        }
-      },
-      {
-        "tabs": [
-          "Resources/Research/Papers/Sampling protocol.md"
-        ],
-        "file": "Resources/Research/Papers/Sampling protocol.md",
-        "edit": false,
-        "id": "b5c6e0db-d02f-4c69-8e1b-66cf21e72570",
-        "views": {
-          "Resources/Research/Papers/Sampling protocol.md": {
-            "editing": false,
-            "read": 0
-          }
-        }
-      },
-      {
-        "file": "Resources/Research/Papers/Hello.md",
-        "tabs": [
-          "Resources/Research/Papers/Hello.md"
-        ],
-        "edit": false,
-        "id": "3ff33900-2af9-46f2-b8f9-2a61087880c2",
-        "views": {
-          "Resources/Research/Papers/Hello.md": {
             "editing": false,
             "read": 0
           }
@@ -264,33 +40,30 @@
     "expanded": [
       "Resources/Research/Papers"
     ],
-    "folder": "Resources/Research/Papers",
+    "folder": "Projects/Forest survey",
     "split": {
       "axis": "row",
       "share": 0.5,
-      "first": "2c201475-a821-4dc7-8220-79637875dd1b",
-      "second": {
-        "axis": "column",
-        "share": 0.5,
-        "first": "b5c6e0db-d02f-4c69-8e1b-66cf21e72570",
-        "second": "3ff33900-2af9-46f2-b8f9-2a61087880c2"
-      }
+      "first": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
+      "second": "ae77e478-e19f-4922-acb6-85a0a0bfb777"
     },
-    "workspace": "Resources/Research",
+    "workspace": "Projects/Forest survey",
+    "railWidth": 481,
     "railClosed": false
   },
+<<<<<<< HEAD
   "lastFolder": "Projects/Forest survey",
+=======
+  "lastFolder": "Resources/Knowledge",
+>>>>>>> 25002095213d3b76cbb68b006fe6b2d933c48a8c
   "explorers": {
     "Projects/Forest survey": {
-      "folder": "Projects/Forest survey",
       "expanded": [],
-      "sort": "name",
-      "direction": 1,
-      "order": []
+      "folder": "Projects/Forest survey"
     },
     "Resources/Research": {
-      "folder": "Resources/Research/Papers",
-      "expanded": []
+      "expanded": [],
+      "folder": "Resources/Research/Papers"
     },
     "Projects/Test": {
       "expanded": [],
@@ -300,21 +73,14 @@
       "expanded": [],
       "folder": "Resources/Explorations/New folder"
     },
-    "Resources/Inspiration": {
-      "expanded": [],
-      "folder": "Resources/Inspiration"
-    },
     "Resources/Knowledge": {
       "expanded": [],
       "folder": "Resources/Knowledge"
-    },
-    "Projects/test": {
-      "expanded": [],
-      "folder": "Projects/test"
     }
   },
   "activity": [
     {
+<<<<<<< HEAD
       "day": "2026-12-03",
       "at": "2026-12-03T07:55:59.520Z",
       "action": "created",
@@ -377,6 +143,8 @@
       "title": "Hello.md"
     },
     {
+=======
+>>>>>>> 25002095213d3b76cbb68b006fe6b2d933c48a8c
       "day": "2026-11-25",
       "at": "2026-11-25T11:44:40.278Z",
       "action": "project-created",
@@ -393,13 +161,109 @@
       "title": "Hello.md"
     }
   ],
+  "lastWorkspace": "Resources/Knowledge",
+  "revision": 99,
+  "workspaceLayouts": {
+    "Resources/Research": {
+      "active": 1,
+      "panes": [
+        {
+          "tabs": [
+            "Resources/Research/Papers/Hello.md"
+          ],
+          "file": "Resources/Research/Papers/Hello.md",
+          "edit": false,
+          "id": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
+          "views": {
+            "Resources/Research/Papers/Hello.md": {
+              "editing": false,
+              "read": 0
+            }
+          }
+        },
+        {
+          "tabs": [
+            "Projects/Forest survey/Field notes.md"
+          ],
+          "file": "Projects/Forest survey/Field notes.md",
+          "edit": false,
+          "id": "ae77e478-e19f-4922-acb6-85a0a0bfb777",
+          "views": {
+            "Projects/Forest survey/Field notes.md": {
+              "editing": false,
+              "read": 0
+            }
+          }
+        }
+      ],
+      "expanded": [
+        "Resources/Research/Papers"
+      ],
+      "folder": "Resources/Research/Papers",
+      "split": {
+        "axis": "row",
+        "share": 0.5,
+        "first": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
+        "second": "ae77e478-e19f-4922-acb6-85a0a0bfb777"
+      },
+      "workspace": "Resources/Research",
+      "railWidth": 481,
+      "railClosed": false
+    },
+    "Projects/Forest survey": {
+      "active": 1,
+      "panes": [
+        {
+          "tabs": [
+            "Resources/Research/Papers/Hello.md"
+          ],
+          "file": "Resources/Research/Papers/Hello.md",
+          "edit": false,
+          "id": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
+          "views": {
+            "Resources/Research/Papers/Hello.md": {
+              "editing": false,
+              "read": 0
+            }
+          }
+        },
+        {
+          "tabs": [
+            "Projects/Forest survey/Field notes.md"
+          ],
+          "file": "Projects/Forest survey/Field notes.md",
+          "edit": false,
+          "id": "ae77e478-e19f-4922-acb6-85a0a0bfb777",
+          "views": {
+            "Projects/Forest survey/Field notes.md": {
+              "editing": false,
+              "read": 0
+            }
+          }
+        }
+      ],
+      "expanded": [
+        "Resources/Research/Papers"
+      ],
+      "folder": "Projects/Forest survey",
+      "split": {
+        "axis": "row",
+        "share": 0.5,
+        "first": "b473e5ac-52f1-43e5-beb1-0c8cccf8b780",
+        "second": "ae77e478-e19f-4922-acb6-85a0a0bfb777"
+      },
+      "workspace": "Projects/Forest survey",
+      "railWidth": 481,
+      "railClosed": false
+    }
+  },
   "settings": {
-    "theme": "Classic Dark",
-    "accent": "Theme default",
+    "theme": "dark",
+    "accent": "Plum",
     "textSize": "Standard",
-    "density": "Comfortable",
-    "motion": "System",
-    "readingWidth": "Standard",
+    "density": "Compact",
+    "motion": "Reduced",
+    "readingWidth": "Wide",
     "editorMode": "read",
     "saveMode": "auto",
     "covers": {
@@ -424,6 +288,7 @@
         "position": 47
       }
     },
+<<<<<<< HEAD
     "shortcuts": {
       "quickAdd": "Mod+Shift+Space",
       "save": "Mod+S",
@@ -692,5 +557,9 @@
   },
   "roadmaps": {
     "Projects/Forest survey": []
+=======
+    "websites": [],
+    "musicEnabled": true
+>>>>>>> 25002095213d3b76cbb68b006fe6b2d933c48a8c
   }
 }
