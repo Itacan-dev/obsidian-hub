@@ -1,0 +1,17 @@
+[]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('menuitem', { name: 'Reading position', exact: true })
+
+    at C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\test\desktop.mjs:413:63 {
+  log: [
+    "  - waiting for getByRole('menuitem', { name: 'Reading position', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1

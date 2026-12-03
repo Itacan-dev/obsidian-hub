@@ -1,0 +1,33 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-np4kymwk\icons --icons
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-np4kymwk\icons
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
++ actual - expected
+
++ 'rgb(34, 34, 34)'
+- 'rgb(35, 88, 140)'
+        ^
+
+    at reviewIcons (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/test/icon-review.mjs:102:16)
+    at async run (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:128:7)
+    at async file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:227:96 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 'rgb(34, 34, 34)',
+  expected: 'rgb(35, 88, 140)',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-xzknhn0x\icons --icons
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-xzknhn0x\icons
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+PASS approved dark 28 production observations, 28 reversible CSS checks, 12 preference combinations
+
+Exit 0

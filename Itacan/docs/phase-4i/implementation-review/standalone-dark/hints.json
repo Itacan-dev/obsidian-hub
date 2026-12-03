@@ -1,0 +1,150 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-AtQaF6\\dark\\profile",
+    "pid": 40208,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "samples": [
+    {
+      "label": "Scored day",
+      "text": "",
+      "title": "2026-11-28 · Projects/Canopy survey 3",
+      "name": "2026-11-28 · Projects/Canopy survey 3",
+      "description": null,
+      "width": 6,
+      "content": 6,
+      "height": 8,
+      "overflow": "clip",
+      "wrap": "normal",
+      "focused": false,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "2026-11-28 · Projects/Canopy survey 3",
+        "2026-11-28 · Projects/Canopy survey 3"
+      ]
+    },
+    {
+      "label": "Open dialog rating hover",
+      "text": "3",
+      "title": "A few substantive advances",
+      "name": null,
+      "description": null,
+      "width": 31,
+      "content": 31,
+      "height": 34,
+      "overflow": "clip",
+      "wrap": "normal",
+      "focused": false,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "3",
+        "A few substantive advances"
+      ]
+    },
+    {
+      "label": "Icon hover",
+      "text": "",
+      "title": "Sort by",
+      "name": "Sort by",
+      "description": null,
+      "width": 41,
+      "content": 41,
+      "height": 36,
+      "overflow": "ellipsis",
+      "wrap": "normal",
+      "focused": false,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "Sort by",
+        "Sort by"
+      ]
+    },
+    {
+      "label": "Icon with menu open",
+      "text": "",
+      "title": "Sort by",
+      "name": "Sort by",
+      "description": null,
+      "width": 41,
+      "content": 41,
+      "height": 36,
+      "overflow": "ellipsis",
+      "wrap": "normal",
+      "focused": false,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "Sort by",
+        "Sort by"
+      ]
+    },
+    {
+      "label": "Icon keyboard return",
+      "text": "",
+      "title": "Sort by",
+      "name": "Sort by",
+      "description": null,
+      "width": 41,
+      "content": 41,
+      "height": 36,
+      "overflow": "ellipsis",
+      "wrap": "normal",
+      "focused": true,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "Sort by",
+        "Sort by"
+      ]
+    },
+    {
+      "label": "Long document tab rest",
+      "text": "Northern transect reference measurements and observations for the winter sampling season.md",
+      "title": "Projects/Canopy survey/Northern transect reference measurements and observations for the winter sampling season.md",
+      "name": null,
+      "description": null,
+      "width": 115,
+      "content": 583,
+      "height": 27,
+      "overflow": "ellipsis",
+      "wrap": "nowrap",
+      "focused": false,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "Northern transect reference measurements and observations for the winter sampling season.md",
+        "Projects/Canopy survey/Northern transect reference measurements and observations for the winter sampling season.md"
+      ]
+    },
+    {
+      "label": "Long document tab keyboard",
+      "text": "Northern transect reference measurements and observations for the winter sampling season.md",
+      "title": "Projects/Canopy survey/Northern transect reference measurements and observations for the winter sampling season.md",
+      "name": null,
+      "description": null,
+      "width": 115,
+      "content": 115,
+      "height": 172,
+      "overflow": "ellipsis",
+      "wrap": "normal",
+      "focused": true,
+      "appTooltip": 0,
+      "ax": [
+        "button",
+        "Northern transect reference measurements and observations for the winter sampling season.md",
+        "Projects/Canopy survey/Northern transect reference measurements and observations for the winter sampling season.md"
+      ]
+    }
+  ]
+}

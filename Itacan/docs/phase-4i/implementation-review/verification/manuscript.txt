@@ -1,0 +1,1 @@
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 637 ms; input through two mounted panes 44 ms. Cross-pane undo and independent scrolling passed.

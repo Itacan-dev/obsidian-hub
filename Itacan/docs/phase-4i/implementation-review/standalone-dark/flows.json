@@ -1,0 +1,968 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-UTnOur\\dark\\profile",
+    "pid": 12244,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "events": [
+    {
+      "label": "Home arrow wrap and endpoints",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Open"
+      ]
+    },
+    {
+      "label": "Native sequential Tab",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "Soil archive"
+      ]
+    },
+    {
+      "label": "Native sequential Shift+Tab",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "New project"
+      ]
+    },
+    {
+      "label": "Pointer 0,0",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Pointer 1439,899",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Pointer 0,899",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Pointer 1439,0",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Keyboard context above anchor",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Owning panel scrolled",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "Observations.md12/3/202612/3/2026"
+      ]
+    },
+    {
+      "label": "Remounted file focus",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "Observations.md12/3/202612/3/2026"
+      ]
+    },
+    {
+      "label": "Removed file uses Files fallback",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "Sort by"
+      ]
+    },
+    {
+      "label": "Disabled sort fallback",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "New folder"
+      ]
+    },
+    {
+      "label": "pointer returns to Manage",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "Enter returns to Manage",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "Space returns to Manage",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "ArrowRight returns to Restore",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "ContextMenu returns to Restore",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "Shift+F10 returns to Restore",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "right-click returns to Restore",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ]
+    },
+    {
+      "label": "Repeated replacement and cleanup",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        "Presets"
+      ]
+    }
+  ],
+  "captures": {
+    "home-context": {
+      "box": {
+        "x": 154,
+        "y": 553,
+        "width": 147.765625,
+        "height": 255.78125
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "command-hover": {
+      "box": {
+        "x": 163,
+        "y": 723.1875,
+        "width": 129.765625,
+        "height": 36.296875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "command-held": {
+      "box": {
+        "x": 163,
+        "y": 723.1875,
+        "width": 129.765625,
+        "height": 36.296875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "command-focus": {
+      "box": {
+        "x": 163,
+        "y": 562,
+        "width": 129.765625,
+        "height": 36.296875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "command-rest": {
+      "box": {
+        "x": 163,
+        "y": 602.296875,
+        "width": 129.765625,
+        "height": 36.296875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "empty-disabled": {
+      "box": {
+        "x": 1297,
+        "y": 33,
+        "width": 110.890625,
+        "height": 54.296875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "inbox-sort": {
+      "box": {
+        "x": 615.34375,
+        "y": 246.34375,
+        "width": 141.078125,
+        "height": 134.890625
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "inbox-dialog": {
+      "box": {
+        "x": 230,
+        "y": 100,
+        "width": 980,
+        "height": 700
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "files-sort-rest": {
+      "box": {
+        "x": 123,
+        "y": 563.03125,
+        "width": 188.28125,
+        "height": 255.78125
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "files-context": {
+      "box": {
+        "x": 338.4375,
+        "y": 386.1875,
+        "width": 199.65625,
+        "height": 416.96875
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "file-placement": {
+      "box": {
+        "x": 338.4375,
+        "y": 668.265625,
+        "width": 112.296875,
+        "height": 134.890625
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "last-visible": {
+      "box": {
+        "x": 119.875,
+        "y": 101,
+        "width": 256.125,
+        "height": 315
+      },
+      "viewport": [
+        380,
+        420
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "preset-root": {
+      "box": {
+        "x": 373.71875,
+        "y": 102,
+        "width": 450,
+        "height": 114.890625
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "preset-management": {
+      "box": {
+        "x": 373.71875,
+        "y": 102,
+        "width": 131.546875,
+        "height": 215.484375
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "preset-return": {
+      "box": {
+        "x": 373.71875,
+        "y": 102,
+        "width": 450,
+        "height": 114.890625
+      },
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "motion": "System",
+      "readingWidth": "Standard"
+    },
+    "long-preset": {
+      "box": {
+        "x": 4,
+        "y": 205.40625,
+        "width": 372,
+        "height": 156.8125
+      },
+      "viewport": [
+        380,
+        650
+      ],
+      "scale": 1,
+      "theme": "Classic Dark",
+      "scheme": "dark",
+      "accent": "Theme default",
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "motion": "System",
+      "readingWidth": "Standard"
+    }
+  },
+  "home": {
+    "box": [
+      154,
+      553,
+      147.765625,
+      255.78125
+    ],
+    "client": [
+      146,
+      254
+    ],
+    "scroll": [
+      146,
+      254,
+      0
+    ],
+    "ink": "rgb(224, 224, 224)",
+    "surface": "rgb(40, 40, 40)",
+    "border": "1px solid rgb(53, 53, 53)",
+    "radius": "8px",
+    "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+    "padding": "8px",
+    "gap": "4px",
+    "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+    "outline": "rgb(224, 224, 224) none 3px",
+    "offset": "0px",
+    "stroke": "none",
+    "focus": false,
+    "hover": false,
+    "held": false
+  },
+  "entry": {
+    "box": [
+      163,
+      562,
+      129.765625,
+      36.296875
+    ],
+    "client": [
+      128,
+      34
+    ],
+    "scroll": [
+      128,
+      34,
+      0
+    ],
+    "ink": "rgb(224, 224, 224)",
+    "surface": "rgb(40, 40, 40)",
+    "border": "1px solid rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "shadow": "none",
+    "padding": "7px 12px",
+    "gap": "8px",
+    "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+    "outline": "rgb(224, 224, 224) none 3px",
+    "offset": "0px",
+    "stroke": "none",
+    "focus": false,
+    "hover": false,
+    "held": false
+  },
+  "homeAX": [
+    {
+      "role": "RootWebArea",
+      "name": "Itacan",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menu",
+      "name": "Canopy survey actions",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Open",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "Add to plan",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Move to Future",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Move to Shelved",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Rename",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Delete",
+      "props": {}
+    }
+  ],
+  "inboxAX": [
+    {
+      "role": "RootWebArea",
+      "name": "Itacan",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menu",
+      "name": "Inbox sort order",
+      "props": {}
+    },
+    {
+      "role": "menuitemradio",
+      "name": "Newest first",
+      "props": {
+        "focused": true,
+        "checked": "false"
+      }
+    },
+    {
+      "role": "menuitemradio",
+      "name": "Oldest first",
+      "props": {
+        "checked": "true"
+      }
+    },
+    {
+      "role": "menuitemradio",
+      "name": "Item type",
+      "props": {
+        "checked": "false"
+      }
+    },
+    {
+      "role": "button",
+      "name": "Sort by",
+      "props": {
+        "hasPopup": "menu",
+        "expanded": true
+      }
+    }
+  ],
+  "persisted": {
+    "inbox": "Oldest",
+    "files": [
+      "name",
+      -1
+    ]
+  },
+  "stress": {
+    "menu": {
+      "box": [
+        178,
+        222.15625,
+        570,
+        573.84375
+      ],
+      "client": [
+        568,
+        572
+      ],
+      "scroll": [
+        568,
+        572,
+        0
+      ],
+      "ink": "rgb(224, 224, 224)",
+      "surface": "rgb(40, 40, 40)",
+      "border": "1px solid rgb(53, 53, 53)",
+      "radius": "8px",
+      "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+      "padding": "8px",
+      "gap": "4px",
+      "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "rgb(224, 224, 224) none 3px",
+      "offset": "0px",
+      "stroke": "none",
+      "focus": false,
+      "hover": false,
+      "held": false
+    },
+    "row": {
+      "box": [
+        187,
+        231.15625,
+        552,
+        144.515625
+      ],
+      "client": [
+        550,
+        143
+      ],
+      "scroll": [
+        550,
+        143,
+        0
+      ],
+      "ink": "rgb(224, 224, 224)",
+      "surface": "rgb(40, 40, 40)",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "6px",
+      "shadow": "none",
+      "padding": "7px 12px",
+      "gap": "8px",
+      "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "rgb(187, 160, 255) solid 2px",
+      "offset": "-2px",
+      "stroke": "none",
+      "focus": true,
+      "hover": false,
+      "held": false
+    }
+  },
+  "unbroken": {
+    "box": [
+      187,
+      256.859375,
+      552,
+      118.8125
+    ],
+    "client": [
+      550,
+      117
+    ],
+    "scroll": [
+      550,
+      117,
+      0
+    ],
+    "ink": "rgb(224, 224, 224)",
+    "surface": "rgb(40, 40, 40)",
+    "border": "1px solid rgba(0, 0, 0, 0)",
+    "radius": "6px",
+    "shadow": "none",
+    "padding": "7px 12px",
+    "gap": "8px",
+    "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+    "outline": "rgb(187, 160, 255) solid 2px",
+    "offset": "-2px",
+    "stroke": "none",
+    "focus": true,
+    "hover": false,
+    "held": false
+  },
+  "presetAX": [
+    {
+      "role": "RootWebArea",
+      "name": "Itacan",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menu",
+      "name": "Presets",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Save as new preset",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "props": {
+        "hasPopup": "menu",
+        "expanded": false
+      }
+    },
+    {
+      "role": "button",
+      "name": "Hide workspace rail",
+      "props": {
+        "expanded": true
+      }
+    },
+    {
+      "role": "button",
+      "name": "Presets",
+      "props": {
+        "hasPopup": "menu",
+        "expanded": true
+      }
+    }
+  ],
+  "managementAX": [
+    {
+      "role": "RootWebArea",
+      "name": "Itacan",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menu",
+      "name": "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Rename",
+      "props": {}
+    },
+    {
+      "role": "menuitem",
+      "name": "Update preset",
+      "props": {
+        "focused": true
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "Move up",
+      "props": {
+        "disabled": true
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "Move down",
+      "props": {
+        "disabled": true
+      }
+    },
+    {
+      "role": "menuitem",
+      "name": "Delete",
+      "props": {}
+    },
+    {
+      "role": "button",
+      "name": "Hide workspace rail",
+      "props": {
+        "expanded": true
+      }
+    },
+    {
+      "role": "button",
+      "name": "Presets",
+      "props": {
+        "hasPopup": "menu",
+        "expanded": true
+      }
+    }
+  ],
+  "long": {
+    "menu": {
+      "x": 4,
+      "y": 205.40625,
+      "width": 372,
+      "height": 156.8125
+    },
+    "primary": {
+      "box": [
+        13,
+        260.109375,
+        310.609375,
+        93.109375
+      ],
+      "client": [
+        309,
+        91
+      ],
+      "scroll": [
+        309,
+        91,
+        0
+      ],
+      "ink": "rgb(224, 224, 224)",
+      "surface": "rgb(40, 40, 40)",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "6px",
+      "shadow": "none",
+      "padding": "7px 12px",
+      "gap": "8px",
+      "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "rgb(224, 224, 224) none 3px",
+      "offset": "0px",
+      "stroke": "none",
+      "focus": false,
+      "hover": false,
+      "held": false
+    },
+    "manage": {
+      "box": [
+        327.609375,
+        260.109375,
+        39.390625,
+        93.109375
+      ],
+      "client": [
+        37,
+        91
+      ],
+      "scroll": [
+        37,
+        91,
+        0
+      ],
+      "ink": "rgb(224, 224, 224)",
+      "surface": "rgb(40, 40, 40)",
+      "border": "1px solid rgba(0, 0, 0, 0)",
+      "radius": "6px",
+      "shadow": "none",
+      "padding": "7px 12px",
+      "gap": "8px",
+      "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+      "outline": "rgb(187, 160, 255) solid 2px",
+      "offset": "-2px",
+      "stroke": "none",
+      "focus": true,
+      "hover": false,
+      "held": false
+    }
+  },
+  "activeListeners": {
+    "document": [
+      "keydown",
+      "keydown",
+      "scroll"
+    ],
+    "window": [
+      "resize"
+    ]
+  },
+  "restoredListeners": {
+    "document": [
+      "keydown"
+    ],
+    "window": []
+  }
+}

@@ -1,0 +1,9 @@
+Button/input radius and button/field gap: {
+  before: [ '6px', '6px', '8px', '8px' ],
+  changed: [ '19px', '19px', '13px', '13px' ],
+  restored: [ '6px', '6px', '8px', '8px' ],
+  initialDimensions: [ 115.484375, 26.1875 ],
+  measuredDimensions: [ 120.484375, 31.1875 ],
+  restoredDimensions: [ 115.484375, 26.1875 ]
+}
+Passed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts.

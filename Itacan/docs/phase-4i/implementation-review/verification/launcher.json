@@ -1,0 +1,106 @@
+{
+  "branch": "investigation/phase-4i-menus",
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "build": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "launcher": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\Open Itacan.cmd",
+  "checkedJSON": [
+    "examples/Field Library/.itacan-recovery/before-format-2.json",
+    "examples/Field Library/itacan-library.json",
+    "examples/Field Library/itacan-work.json",
+    "package.json"
+  ],
+  "buildFiles": 326,
+  "publicFiles": 292,
+  "sessions": [
+    {
+      "step": "fresh",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 33440,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "sortName": "Oldest first",
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\Field Library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "choose",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 9884,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "sortName": "Oldest first",
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "reopen",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 18352,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+        "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "sortName": "Oldest first",
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-AUqJOd\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    }
+  ]
+}

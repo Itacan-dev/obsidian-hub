@@ -1,0 +1,4 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-np4kymwk\boundaries --boundaries
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-np4kymwk\boundaries
+
+Exit 0

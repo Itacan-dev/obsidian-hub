@@ -1,0 +1,7 @@
+{
+  "spokenWording": "unverified",
+  "readerPid": 40280,
+  "pid": 28964,
+  "limitation": "Windows focus is outside the expected sort entry",
+  "cleanup": "Command failed: powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\reader.ps1 stop 40280\nNarrator did not exit\r\nEn C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\reader.ps1: 18 \r\nCar�cter: 71\r\n+ ... turePid -ErrorAction SilentlyContinue){throw 'Narrator did not exit'}\r\n+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : OperationStopped: (Narrator did not exit:String) [], RuntimeException\r\n    + FullyQualifiedErrorId : Narrator did not exit\r\n \r\n"
+}

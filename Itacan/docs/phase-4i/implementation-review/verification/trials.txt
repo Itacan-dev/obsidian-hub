@@ -1,0 +1,139 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-kfkw30z3
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: G edge clearance restore
++ actual - expected
+... Skipped lines
+
+  {
+    icon: {
+      appearance: 'none',
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      gap: 'normal',
+...
+        'rgb(34, 34, 34)',
++       'rgb(104, 67, 188) solid 2px',
+-       'rgb(34, 34, 34) none 3px',
+        '1px solid rgba(0, 0, 0, 0)',
+        'none',
+        '6px'
+      ],
+      size: [
+
+    at trial (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/phase-4i/implementation-review/trials.mjs:29:12)
+    at async Module.run (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/phase-4i/implementation-review/trials.mjs:118:3)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-kfkw30z3/driver.mjs:121:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-kfkw30z3/driver.mjs:129:40 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    menu: { x: 4, y: 4, width: 199.65625, height: 416.96875 },
+    row: {
+      paint: [
+        'rgba(0, 0, 0, 0)',
+        'rgb(34, 34, 34)',
+        'rgb(104, 67, 188) solid 2px',
+        '1px solid rgba(0, 0, 0, 0)',
+        'none',
+        '6px'
+      ],
+      size: [ 181.65625, 36.296875 ],
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      padding: '7px 12px',
+      gap: '8px',
+      appearance: 'auto'
+    },
+    icon: {
+      paint: [
+        'rgba(0, 0, 0, 0)',
+        'rgb(34, 34, 34)',
+        'rgb(34, 34, 34) none 3px',
+        '0px none rgb(34, 34, 34)',
+        'none',
+        '0px'
+      ],
+      size: [ 16, 16 ],
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      padding: '0px',
+      gap: 'normal',
+      appearance: 'none'
+    },
+    panel: {
+      paint: [
+        'rgb(246, 246, 246)',
+        'rgb(34, 34, 34)',
+        'rgb(34, 34, 34) none 3px',
+        '1px solid rgb(226, 226, 226)',
+        'none',
+        '8px'
+      ],
+      size: [ 903.328125, 736 ],
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      padding: '0px',
+      gap: 'normal',
+      appearance: 'none'
+    }
+  },
+  expected: {
+    menu: { x: 4, y: 4, width: 199.65625, height: 416.96875 },
+    row: {
+      paint: [
+        'rgba(0, 0, 0, 0)',
+        'rgb(34, 34, 34)',
+        'rgb(34, 34, 34) none 3px',
+        '1px solid rgba(0, 0, 0, 0)',
+        'none',
+        '6px'
+      ],
+      size: [ 181.65625, 36.296875 ],
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      padding: '7px 12px',
+      gap: '8px',
+      appearance: 'auto'
+    },
+    icon: {
+      paint: [
+        'rgba(0, 0, 0, 0)',
+        'rgb(34, 34, 34)',
+        'rgb(34, 34, 34) none 3px',
+        '0px none rgb(34, 34, 34)',
+        'none',
+        '0px'
+      ],
+      size: [ 16, 16 ],
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      padding: '0px',
+      gap: 'normal',
+      appearance: 'none'
+    },
+    panel: {
+      paint: [
+        'rgb(246, 246, 246)',
+        'rgb(34, 34, 34)',
+        'rgb(34, 34, 34) none 3px',
+        '1px solid rgb(226, 226, 226)',
+        'none',
+        '8px'
+      ],
+      size: [ 903.328125, 736 ],
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      padding: '0px',
+      gap: 'normal',
+      appearance: 'none'
+    }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\review.py", line 9, in <module>
+    exec(compile(driver.read_text('utf8'),str(driver),'exec'))
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\review.py", line 28, in <module>
+    subprocess.run(['node',str(entry),tmp],cwd=checkout,check=True)
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-kfkw30z3\\driver.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-kfkw30z3']' returned non-zero exit status 1.

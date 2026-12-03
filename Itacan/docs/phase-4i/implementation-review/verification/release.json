@@ -1,0 +1,106 @@
+{
+  "implementation": "c88ab99d7d028f52cda39302014840ff9902196c",
+  "renderer": "966a98bc4990b77aa4d1f9d800493f2983b938ad",
+  "branch": "investigation/phase-4i-menus",
+  "sourceChanges": [
+    "Itacan/renderer/app.js",
+    "Itacan/renderer/capture/inbox.js",
+    "Itacan/renderer/home/home.js",
+    "Itacan/renderer/progress/report.js",
+    "Itacan/renderer/settings/settings.js",
+    "Itacan/renderer/tasks/tasks.js",
+    "Itacan/renderer/ui/elements.js",
+    "Itacan/renderer/ui/menu.js",
+    "Itacan/renderer/ui/shared.css",
+    "Itacan/renderer/workspace/desk.js",
+    "Itacan/renderer/workspace/presets.js",
+    "Itacan/renderer/workspace/tree.js",
+    "Itacan/renderer/workspace/workspace.js"
+  ],
+  "served": {
+    "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+    "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+    "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+  },
+  "schemes": {
+    "light": {
+      "matrix": 60,
+      "trials": [
+        "A search results",
+        "C result spacing",
+        "F result bounds",
+        "A dialog",
+        "F dialog",
+        "D independent controls",
+        "H selected mode",
+        "E independent controls",
+        "A menu paint",
+        "B container inset",
+        "C entry spacing",
+        "D hover",
+        "D held",
+        "E native checkbox",
+        "H native checkbox",
+        "C picker row",
+        "D file selection",
+        "E checked focus",
+        "H checked and reserved slots",
+        "J native title",
+        "G edge clearance",
+        "F stress constraints",
+        "I compound gap",
+        "F long Preset constraints"
+      ],
+      "events": 20,
+      "minima": {
+        "text": 15.909984431773273,
+        "hover": 5.935384498181659,
+        "held": 5.935384498181659,
+        "focus": 6.735861727500576,
+        "focusOnHover": 5.752394581045776,
+        "check": 15.909984431773273,
+        "hoveredCheck": 5.935384498181659
+      }
+    },
+    "dark": {
+      "matrix": 60,
+      "trials": [
+        "A search results",
+        "C result spacing",
+        "F result bounds",
+        "A dialog",
+        "F dialog",
+        "D independent controls",
+        "H selected mode",
+        "E independent controls",
+        "A menu paint",
+        "B container inset",
+        "C entry spacing",
+        "D hover",
+        "D held",
+        "E native checkbox",
+        "H native checkbox",
+        "C picker row",
+        "D file selection",
+        "E checked focus",
+        "H checked and reserved slots",
+        "J native title",
+        "G edge clearance",
+        "F stress constraints",
+        "I compound gap",
+        "F long Preset constraints"
+      ],
+      "events": 20,
+      "minima": {
+        "text": 11.168425471528174,
+        "hover": 6.6698326438609525,
+        "held": 6.6698326438609525,
+        "focus": 6.729440178715792,
+        "focusOnHover": 6.211892760044789,
+        "check": 11.168425471528174,
+        "hoveredCheck": 6.6698326438609525
+      }
+    }
+  },
+  "launcherFiles": 326
+}

@@ -1,0 +1,87 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-31oemr0j
+Foreground window belongs to a different process
+En C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\reader.ps1: 26
+Car�cter: 28
++ ... FixturePid){throw 'Foreground window belongs to a different process'} ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Foreground wind...fferent process:String) [], RuntimeException
+    + FullyQualifiedErrorId : Foreground window belongs to a different process
+
+Stop-Process : No se puede detener el proceso "Narrator (21796)" debido al error siguiente: Acceso denegado
+En C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\reader.ps1: 12
+Car�cter: 57
++ ... -and $reader.ProcessName -eq 'Narrator'){Stop-Process -Id $reader.Id}
++                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : CloseError: (System.Diagnostics.Process (Narrator):Process) [Stop-Process], ProcessComma
+   ndException
+    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand
+
+node:internal/errors:986
+  const err = new Error(message);
+              ^
+
+Error: Command failed: powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\reader.ps1 stop 21796
+Stop-Process : No se puede detener el proceso "Narrator (21796)" debido al error siguiente: Acceso denegado
+
+En C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\reader.ps1: 12
+
+Car�cter: 57
+
++ ... -and $reader.ProcessName -eq 'Narrator'){Stop-Process -Id $reader.Id}
+
++                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : CloseError: (System.Diagnostics.Process (Narrator):Process) [Stop-Process], ProcessComma
+
+   ndException
+
+    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand
+
+
+
+
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at checkExecSyncError (node:child_process:943:11)
+    at execFileSync (node:child_process:979:15)
+    at command (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/phase-4i/implementation-review/reader.mjs:7:36)
+    at Module.run (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/phase-4i/implementation-review/reader.mjs:19:21)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-31oemr0j/driver.mjs:121:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-31oemr0j/driver.mjs:129:32 {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '',
+    'Stop-Process : No se puede detener el proceso "Narrator (21796)" debido al error siguiente: Acceso denegado\r\n' +
+      'En C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\reader.ps1: 12 \r\n' +
+      'Car�cter: 57\r\n' +
+      "+ ... -and $reader.ProcessName -eq 'Narrator'){Stop-Process -Id $reader.Id}\r\n" +
+      '+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n' +
+      '    + CategoryInfo          : CloseError: (System.Diagnostics.Process (Narrator):Process) [Stop-Process], ProcessComma \r\n' +
+      '   ndException\r\n' +
+      '    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand\r\n' +
+      ' \r\n'
+  ],
+  pid: 11592,
+  stdout: '',
+  stderr: 'Stop-Process : No se puede detener el proceso "Narrator (21796)" debido al error siguiente: Acceso denegado\r\n' +
+    'En C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\reader.ps1: 12 \r\n' +
+    'Car�cter: 57\r\n' +
+    "+ ... -and $reader.ProcessName -eq 'Narrator'){Stop-Process -Id $reader.Id}\r\n" +
+    '+                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n' +
+    '    + CategoryInfo          : CloseError: (System.Diagnostics.Process (Narrator):Process) [Stop-Process], ProcessComma \r\n' +
+    '   ndException\r\n' +
+    '    + FullyQualifiedErrorId : CouldNotStopProcess,Microsoft.PowerShell.Commands.StopProcessCommand\r\n' +
+    ' \r\n'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\review.py", line 12, in <module>
+    exec(compile(driver.read_text('utf8'),str(driver),'exec'))
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\review.py", line 28, in <module>
+    subprocess.run(['node',str(entry),tmp],cwd=checkout,check=True)
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-31oemr0j\\driver.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-31oemr0j']' returned non-zero exit status 1.

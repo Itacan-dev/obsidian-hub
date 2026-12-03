@@ -1,0 +1,79 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-rB0XjS\\light\\profile",
+    "pid": 22216,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "events": [
+    {
+      "event": {
+        "trusted": true,
+        "x": 0,
+        "y": 0,
+        "button": 2,
+        "type": "mouse"
+      },
+      "bounds": {
+        "x": 4,
+        "y": 4,
+        "width": 199.65625,
+        "height": 416.96875
+      }
+    },
+    {
+      "event": {
+        "trusted": true,
+        "x": 1439,
+        "y": 0,
+        "button": 2,
+        "type": "mouse"
+      },
+      "bounds": {
+        "x": 1236.34375,
+        "y": 4,
+        "width": 199.65625,
+        "height": 416.96875
+      }
+    },
+    {
+      "event": {
+        "trusted": true,
+        "x": 0,
+        "y": 899,
+        "button": 2,
+        "type": "mouse"
+      },
+      "bounds": {
+        "x": 4,
+        "y": 479.03125,
+        "width": 199.65625,
+        "height": 416.96875
+      }
+    },
+    {
+      "event": {
+        "trusted": true,
+        "x": 1439,
+        "y": 899,
+        "button": 2,
+        "type": "mouse"
+      },
+      "bounds": {
+        "x": 1236.34375,
+        "y": 479.03125,
+        "width": 199.65625,
+        "height": 416.96875
+      }
+    }
+  ],
+  "captures": {},
+  "restored": true
+}

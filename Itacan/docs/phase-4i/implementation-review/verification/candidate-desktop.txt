@@ -1,0 +1,19 @@
+[]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 8000ms exceeded.
+Call log:
+  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })
+
+    at C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\test\desktop.mjs:468:74 {
+  log: [
+    "  - waiting for getByRole('option', { name: /Session.md.*Undo after remount/ })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+Exit 1

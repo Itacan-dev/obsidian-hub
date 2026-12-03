@@ -1,0 +1,3042 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-tGGdAb\\light\\profile",
+    "pid": 40060,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "da365c12b95cf8a630249c8fe2e0d35c28914589ec652270ce4ada077d4da8c9",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "events": [],
+  "captures": {},
+  "trials": {
+    "A search results": {
+      "selector": ".action-menu",
+      "values": {
+        "background": "rgb(241, 238, 215)",
+        "color": "rgb(41, 54, 60)"
+      },
+      "before": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      }
+    },
+    "C result spacing": {
+      "selector": ".action-menu:popover-open",
+      "values": {
+        "gap": "8px"
+      },
+      "before": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      }
+    },
+    "F result bounds": {
+      "selector": ".action-menu",
+      "values": {
+        "max-width": "min(20rem, calc(100vw - 2 * var(--menu-clearance)))"
+      },
+      "before": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "list": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            1244.328125,
+            228.375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "row": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1226.328125,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "12px",
+          "appearance": "auto"
+        }
+      }
+    },
+    "A dialog": {
+      "selector": ".action-menu",
+      "values": {
+        "background": "rgb(241, 238, 215)",
+        "color": "rgb(41, 54, 60)"
+      },
+      "before": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      },
+      "during": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      },
+      "restored": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      }
+    },
+    "F dialog": {
+      "selector": ".action-menu",
+      "values": {
+        "max-width": "min(20rem, calc(100vw - 2 * var(--menu-clearance)))"
+      },
+      "before": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      },
+      "during": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      },
+      "restored": {
+        "surface": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "rgba(21, 21, 21, 0.208) 0px 18px 70px 0px",
+            "12px"
+          ],
+          "size": [
+            415,
+            231.484375
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "26px 16px 16px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "footer": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            381,
+            53
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "16px 0px 0px",
+          "gap": "8px",
+          "appearance": "none"
+        },
+        "peers": [
+          72.875,
+          72.875
+        ]
+      }
+    },
+    "D independent controls": {
+      "selector": ".action-menu .button:hover:enabled",
+      "values": {
+        "background": "rgb(206, 225, 209)",
+        "color": "rgb(34, 65, 50)"
+      },
+      "before": {
+        "ordinary": {
+          "paint": [
+            "rgb(239, 235, 250)",
+            "rgb(101, 64, 189)",
+            "rgb(101, 64, 189) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(117, 70, 215)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) none 3px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "ordinary": {
+          "paint": [
+            "rgb(239, 235, 250)",
+            "rgb(101, 64, 189)",
+            "rgb(101, 64, 189) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(117, 70, 215)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) none 3px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "ordinary": {
+          "paint": [
+            "rgb(239, 235, 250)",
+            "rgb(101, 64, 189)",
+            "rgb(101, 64, 189) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(117, 70, 215)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) none 3px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      }
+    },
+    "H selected mode": {
+      "selector": ".action-menu [role=menuitemradio]",
+      "values": {
+        "gap": "16px"
+      },
+      "before": {
+        "paint": [
+          "rgb(130, 84, 232)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255) none 3px",
+          "1px solid rgb(120, 80, 203)",
+          "none",
+          "6px 0px 0px 6px"
+        ],
+        "size": [
+          81.765625,
+          36
+        ],
+        "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "6px 13px 6px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      },
+      "during": {
+        "paint": [
+          "rgb(130, 84, 232)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255) none 3px",
+          "1px solid rgb(120, 80, 203)",
+          "none",
+          "6px 0px 0px 6px"
+        ],
+        "size": [
+          81.765625,
+          36
+        ],
+        "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "6px 13px 6px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      },
+      "restored": {
+        "paint": [
+          "rgb(130, 84, 232)",
+          "rgb(255, 255, 255)",
+          "rgb(255, 255, 255) none 3px",
+          "1px solid rgb(120, 80, 203)",
+          "none",
+          "6px 0px 0px 6px"
+        ],
+        "size": [
+          81.765625,
+          36
+        ],
+        "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "6px 13px 6px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      }
+    },
+    "E independent controls": {
+      "selector": ".action-menu .button:focus-visible",
+      "values": {
+        "outline-color": "rgb(182, 63, 135)"
+      },
+      "before": {
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(130, 84, 232)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) solid 2px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 1px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(130, 84, 232)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) solid 2px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 1px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "mode": {
+          "paint": [
+            "rgb(130, 84, 232)",
+            "rgb(255, 255, 255)",
+            "rgb(255, 255, 255) solid 2px",
+            "1px solid rgb(120, 80, 203)",
+            "none",
+            "6px 0px 0px 6px"
+          ],
+          "size": [
+            81.765625,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 13px 6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "nativeSearch": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 1px",
+            "1px solid rgb(136, 136, 136)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            1244.328125,
+            44
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "8px 12px",
+          "gap": "normal",
+          "appearance": "auto"
+        }
+      }
+    },
+    "A menu paint": {
+      "selector": ".action-menu",
+      "values": {
+        "background": "rgb(241, 238, 215)",
+        "color": "rgb(41, 54, 60)"
+      },
+      "before": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "during": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(41, 54, 60)",
+        "surface": "rgb(241, 238, 215)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "restored": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      }
+    },
+    "B container inset": {
+      "selector": ".action-menu",
+      "values": {
+        "padding": "12px"
+      },
+      "before": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "during": {
+        "size": [
+          155.765625,
+          263.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 13,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "restored": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      }
+    },
+    "C entry spacing": {
+      "selector": ".action-menu:popover-open",
+      "values": {
+        "gap": "8px"
+      },
+      "before": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "during": {
+        "size": [
+          147.765625,
+          275.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 8,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "restored": {
+        "size": [
+          147.765625,
+          255.78125
+        ],
+        "ink": "rgb(34, 34, 34)",
+        "surface": "rgb(255, 255, 255)",
+        "frame": "1px solid rgb(226, 226, 226)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "entry": [
+          129.765625,
+          36.296875
+        ],
+        "entryPadding": "7px 12px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "inset": 9,
+        "gap": 4,
+        "ordinary": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            121.703125,
+            36
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            404
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 14px 14px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      }
+    },
+    "D hover": {
+      "selector": ".action-menu .button:hover:enabled",
+      "values": {
+        "background": "rgb(206, 225, 209)",
+        "color": "rgb(34, 65, 50)"
+      },
+      "before": {
+        "hover": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ]
+      },
+      "during": {
+        "hover": [
+          "rgb(34, 65, 50)",
+          "rgb(206, 225, 209)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ]
+      },
+      "restored": {
+        "hover": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ]
+      }
+    },
+    "D held": {
+      "selector": ".action-menu .button:active:enabled",
+      "values": {
+        "background": "rgb(213, 192, 228)"
+      },
+      "before": {
+        "hover": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ]
+      },
+      "during": {
+        "hover": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(213, 192, 228)"
+        ]
+      },
+      "restored": {
+        "hover": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ],
+        "held": [
+          "rgb(101, 64, 189)",
+          "rgb(239, 235, 250)"
+        ]
+      }
+    },
+    "E native checkbox": {
+      "selector": ".action-menu .button:focus-visible",
+      "values": {
+        "outline-color": "rgb(182, 63, 135)"
+      },
+      "before": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "during": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "restored": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      }
+    },
+    "H native checkbox": {
+      "selector": ".action-menu [role=menuitemradio]",
+      "values": {
+        "gap": "16px"
+      },
+      "before": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "during": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "restored": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "0px none rgb(34, 34, 34)",
+          "none",
+          "0px"
+        ],
+        "size": [
+          13,
+          13
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "0px",
+        "gap": "normal",
+        "appearance": "auto"
+      }
+    },
+    "C picker row": {
+      "selector": ".action-menu:popover-open",
+      "values": {
+        "gap": "8px"
+      },
+      "before": {
+        "paint": [
+          "rgb(255, 255, 255)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "1px solid rgb(226, 226, 226)",
+          "none",
+          "6px"
+        ],
+        "size": [
+          511,
+          36.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      },
+      "during": {
+        "paint": [
+          "rgb(255, 255, 255)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "1px solid rgb(226, 226, 226)",
+          "none",
+          "6px"
+        ],
+        "size": [
+          511,
+          36.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      },
+      "restored": {
+        "paint": [
+          "rgb(255, 255, 255)",
+          "rgb(34, 34, 34)",
+          "rgb(34, 34, 34) none 3px",
+          "1px solid rgb(226, 226, 226)",
+          "none",
+          "6px"
+        ],
+        "size": [
+          511,
+          36.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "appearance": "auto"
+      }
+    },
+    "D file selection": {
+      "selector": ".action-menu .button:hover:enabled",
+      "values": {
+        "background": "rgb(206, 225, 209)",
+        "color": "rgb(34, 65, 50)"
+      },
+      "before": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(101, 64, 189)",
+          "rgb(101, 64, 189) none 3px",
+          "0px none rgb(101, 64, 189)",
+          "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "0px"
+        ],
+        "size": [
+          580.890625,
+          37.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "8px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "during": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(101, 64, 189)",
+          "rgb(101, 64, 189) none 3px",
+          "0px none rgb(101, 64, 189)",
+          "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "0px"
+        ],
+        "size": [
+          580.890625,
+          37.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "8px",
+        "gap": "normal",
+        "appearance": "auto"
+      },
+      "restored": {
+        "paint": [
+          "rgba(0, 0, 0, 0)",
+          "rgb(101, 64, 189)",
+          "rgb(101, 64, 189) none 3px",
+          "0px none rgb(101, 64, 189)",
+          "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "0px"
+        ],
+        "size": [
+          580.890625,
+          37.296875
+        ],
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "padding": "8px",
+        "gap": "normal",
+        "appearance": "auto"
+      }
+    },
+    "E checked focus": {
+      "selector": ".action-menu .button:focus-visible",
+      "values": {
+        "outline-color": "rgb(182, 63, 135)"
+      },
+      "before": {
+        "outline": "rgb(104, 67, 188) solid 2px",
+        "offset": "-2px",
+        "checked": "true"
+      },
+      "during": {
+        "outline": "rgb(182, 63, 135) solid 2px",
+        "offset": "-2px",
+        "checked": "true"
+      },
+      "restored": {
+        "outline": "rgb(104, 67, 188) solid 2px",
+        "offset": "-2px",
+        "checked": "true"
+      }
+    },
+    "H checked and reserved slots": {
+      "selector": ".action-menu [role=menuitemradio]",
+      "values": {
+        "gap": "16px"
+      },
+      "before": {
+        "width": 188.28125,
+        "otherIcon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "rows": [
+          [
+            "true",
+            "visible",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ]
+        ]
+      },
+      "during": {
+        "width": 196.28125,
+        "otherIcon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "rows": [
+          [
+            "true",
+            "visible",
+            281.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            281.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            281.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            281.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            281.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            281.28125,
+            16
+          ]
+        ]
+      },
+      "restored": {
+        "width": 188.28125,
+        "otherIcon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "rows": [
+          [
+            "true",
+            "visible",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ],
+          [
+            "false",
+            "hidden",
+            273.28125,
+            16
+          ]
+        ]
+      }
+    },
+    "J native title": {
+      "owner": "workspace fileTool.title",
+      "before": {
+        "sort": [
+          "Sort by",
+          "Sort by"
+        ],
+        "sibling": [
+          "New folder",
+          "Create notes inside a workspace folder"
+        ],
+        "menu": "Files sort order",
+        "focused": "Name · Ascending"
+      },
+      "during": {
+        "sort": [
+          "Sort by",
+          "Choose the order of files"
+        ],
+        "sibling": [
+          "New folder",
+          "Create notes inside a workspace folder"
+        ],
+        "menu": "Files sort order",
+        "focused": "Name · Ascending"
+      },
+      "restored": {
+        "sort": [
+          "Sort by",
+          "Sort by"
+        ],
+        "sibling": [
+          "New folder",
+          "Create notes inside a workspace folder"
+        ],
+        "menu": "Files sort order",
+        "focused": "Name · Ascending"
+      },
+      "unaffectedDialogFocus": [
+        "TEXTAREA",
+        "",
+        true
+      ]
+    },
+    "G edge clearance": {
+      "selector": ".action-menu",
+      "values": {
+        "--menu-clearance": "14px"
+      },
+      "before": {
+        "menu": {
+          "x": 4,
+          "y": 4,
+          "width": 199.65625,
+          "height": 416.96875
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            181.65625,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "icon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            736
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "during": {
+        "menu": {
+          "x": 14,
+          "y": 14,
+          "width": 199.65625,
+          "height": 416.96875
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            181.65625,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "icon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            736
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      },
+      "restored": {
+        "menu": {
+          "x": 4,
+          "y": 4,
+          "width": 199.65625,
+          "height": 416.96875
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            181.65625,
+            36.296875
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "icon": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "0px"
+          ],
+          "size": [
+            16,
+            16
+          ],
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "panel": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            903.328125,
+            736
+          ],
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        }
+      }
+    },
+    "F stress constraints": {
+      "selector": ".action-menu",
+      "values": {
+        "max-width": "min(20rem, calc(100vw - 2 * var(--menu-clearance)))"
+      },
+      "before": {
+        "size": {
+          "x": 178,
+          "y": 41.65625,
+          "width": 570,
+          "height": 573.84375
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            552,
+            144.515625
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "scroll": [
+          572,
+          572
+        ],
+        "dashboard": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            699.40625,
+            652
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "control": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            41,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "size": {
+          "x": 257.25,
+          "y": 15.5,
+          "width": 380,
+          "height": 600
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            347,
+            247.328125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "scroll": [
+          598,
+          675
+        ],
+        "dashboard": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            699.40625,
+            652
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "control": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            41,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "size": {
+          "x": 178,
+          "y": 41.65625,
+          "width": 570,
+          "height": 573.84375
+        },
+        "row": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            552,
+            144.515625
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "scroll": [
+          572,
+          572
+        ],
+        "dashboard": {
+          "paint": [
+            "rgb(246, 246, 246)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "8px"
+          ],
+          "size": [
+            699.40625,
+            652
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "0px",
+          "gap": "normal",
+          "appearance": "none"
+        },
+        "control": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "0px none rgb(34, 34, 34)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            41,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "6px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      }
+    },
+    "I compound gap": {
+      "selector": ".menu-row",
+      "values": {
+        "gap": "12px"
+      },
+      "before": {
+        "bounds": {
+          "x": 4,
+          "y": 205.40625,
+          "width": 372,
+          "height": 156.8125
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            310.609375,
+            93.109375
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            93.109375
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            354,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "bounds": {
+          "x": 4,
+          "y": 205.40625,
+          "width": 372,
+          "height": 156.8125
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            302.609375,
+            93.109375
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            93.109375
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            354,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "bounds": {
+          "x": 4,
+          "y": 205.40625,
+          "width": 372,
+          "height": 156.8125
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            310.609375,
+            93.109375
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            93.109375
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            354,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      }
+    },
+    "F long Preset constraints": {
+      "selector": ".action-menu",
+      "values": {
+        "max-width": "min(15rem, calc(100vw - 2 * var(--menu-clearance)))"
+      },
+      "before": {
+        "bounds": {
+          "x": 4,
+          "y": 205.40625,
+          "width": 372,
+          "height": 156.8125
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            310.609375,
+            93.109375
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            93.109375
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            354,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "during": {
+        "bounds": {
+          "x": 91,
+          "y": 205.40625,
+          "width": 285,
+          "height": 208.21875
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            223.609375,
+            144.515625
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            144.515625
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            267,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      },
+      "restored": {
+        "bounds": {
+          "x": 4,
+          "y": 205.40625,
+          "width": 372,
+          "height": 156.8125
+        },
+        "primary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            310.609375,
+            93.109375
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "manage": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(104, 67, 188) solid 2px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            39.390625,
+            93.109375
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "names": [
+          "Restore Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+          "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+        ],
+        "ordinary": {
+          "paint": [
+            "rgba(0, 0, 0, 0)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgba(0, 0, 0, 0)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            354,
+            41.703125
+          ],
+          "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "7px 12px",
+          "gap": "8px",
+          "appearance": "auto"
+        },
+        "trigger": {
+          "paint": [
+            "rgb(255, 255, 255)",
+            "rgb(34, 34, 34)",
+            "rgb(34, 34, 34) none 3px",
+            "1px solid rgb(226, 226, 226)",
+            "none",
+            "6px"
+          ],
+          "size": [
+            82.5,
+            36
+          ],
+          "font": "600 16.4667px / 23.0533px system-ui, \"Segoe UI\", sans-serif",
+          "padding": "5px 8px",
+          "gap": "8px",
+          "appearance": "auto"
+        }
+      }
+    }
+  }
+}

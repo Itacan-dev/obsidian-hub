@@ -1,0 +1,78 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-s4gmm10p
+Excepci�n al llamar a "FindAll" con los argumentos "2": "El valor no puede ser nulo.
+Nombre del par�metro: condition"
+En C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\sort-uia.ps1: 9
+Car�cter: 1
++ $rows=$menu.FindAll([Windows.Automation.TreeScope]::Descendants,[Wind ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : ArgumentNullException
+
+node:internal/errors:986
+  const err = new Error(message);
+              ^
+
+Error: Command failed: powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\sort-uia.ps1 23372
+Excepci�n al llamar a "FindAll" con los argumentos "2": "El valor no puede ser nulo.
+
+Nombre del par�metro: condition"
+
+En C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\sort-uia.ps1: 9
+
+Car�cter: 1
+
++ $rows=$menu.FindAll([Windows.Automation.TreeScope]::Descendants,[Wind ...
+
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException
+
+    + FullyQualifiedErrorId : ArgumentNullException
+
+
+
+
+    at genericNodeError (node:internal/errors:986:15)
+    at wrappedFn (node:internal/errors:540:14)
+    at checkExecSyncError (node:child_process:943:11)
+    at execFileSync (node:child_process:979:15)
+    at Module.run (file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/docs/phase-4i/implementation-review/flows.mjs:63:31)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-s4gmm10p/driver.mjs:121:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-s4gmm10p/driver.mjs:129:40 {
+  status: 1,
+  signal: null,
+  output: [
+    null,
+    '',
+    'Excepci�n al llamar a "FindAll" con los argumentos "2": "El valor no puede ser nulo.\r\n' +
+      'Nombre del par�metro: condition"\r\n' +
+      'En C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\sort-uia.ps1: 9 \r\n' +
+      'Car�cter: 1\r\n' +
+      '+ $rows=$menu.FindAll([Windows.Automation.TreeScope]::Descendants,[Wind ...\r\n' +
+      '+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n' +
+      '    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException\r\n' +
+      '    + FullyQualifiedErrorId : ArgumentNullException\r\n' +
+      ' \r\n'
+  ],
+  pid: 40760,
+  stdout: '',
+  stderr: 'Excepci�n al llamar a "FindAll" con los argumentos "2": "El valor no puede ser nulo.\r\n' +
+    'Nombre del par�metro: condition"\r\n' +
+    'En C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\docs\\phase-4i\\implementation-review\\sort-uia.ps1: 9 \r\n' +
+    'Car�cter: 1\r\n' +
+    '+ $rows=$menu.FindAll([Windows.Automation.TreeScope]::Descendants,[Wind ...\r\n' +
+    '+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n' +
+    '    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException\r\n' +
+    '    + FullyQualifiedErrorId : ArgumentNullException\r\n' +
+    ' \r\n'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\review.py", line 12, in <module>
+    exec(compile(driver.read_text('utf8'),str(driver),'exec'))
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\review.py", line 28, in <module>
+    subprocess.run(['node',str(entry),tmp],cwd=checkout,check=True)
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-s4gmm10p\\driver.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-s4gmm10p']' returned non-zero exit status 1.

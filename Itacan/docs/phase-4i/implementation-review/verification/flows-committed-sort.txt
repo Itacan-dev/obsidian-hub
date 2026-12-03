@@ -1,0 +1,24 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-wsbc47jt
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+cdpSession.send: Protocol error (Page.getResourceContent): Content unavailable. Resource was not cached
+    at identity (C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\measure.mjs:13:27)
+    at async evidence (C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\evidence.mjs:9:25)
+    at async Module.run (C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\flows.mjs:8:42)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-wsbc47jt\driver.mjs:121:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-wsbc47jt/driver.mjs:129:40 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\review.py", line 9, in <module>
+    exec(compile(driver.read_text('utf8'),str(driver),'exec'))
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\review.py", line 28, in <module>
+    subprocess.run(['node',str(entry),tmp],cwd=checkout,check=True)
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-wsbc47jt\\driver.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-wsbc47jt']' returned non-zero exit status 1.

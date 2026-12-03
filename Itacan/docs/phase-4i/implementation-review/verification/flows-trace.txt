@@ -1,0 +1,32 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-8wcfu8hw
+Closed during resize [
+  [ 'resize', undefined, undefined, 752, 800 ],
+  [ 'scroll', '', undefined, 752, 800 ],
+  [ 'beforetoggle', 'action-menu', 'closed', 752, 800 ]
+]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.evaluate: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.action-menu:popover-open').getByRole('menuitem').first()
+
+    at Module.run (C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\flows.mjs:77:17)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\selection-implementation-8wcfu8hw\driver.mjs:121:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/selection-implementation-8wcfu8hw/driver.mjs:129:40 {
+  log: [
+    "  - waiting for locator('.action-menu:popover-open').getByRole('menuitem').first()"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4i\implementation-review\review.py", line 9, in <module>
+    exec(compile(driver.read_text('utf8'),str(driver),'exec'))
+  File "C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan\docs\phase-4h\implementation-review\review.py", line 28, in <module>
+    subprocess.run(['node',str(entry),tmp],cwd=checkout,check=True)
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-8wcfu8hw\\driver.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\selection-implementation-8wcfu8hw']' returned non-zero exit status 1.

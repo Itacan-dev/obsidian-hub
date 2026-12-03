@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 4I menus and tooltips · 3 December 2026
+
+The [implementation review](phase-4i/implementation-review/README.md) records the approved conventions, 16 requested views, both Classic schemes, the 120-case production preference matrix, 48 reversible records, trusted pointer and keyboard checks, and release-to-launcher identity. Final Product visual review is pending. The broad desktop run retained the historical scoped-search timeout. Windows UI Automation verified selection and focus. Narrator keyboard operation, speech and native tooltip timing remain unverified.
+
 ## Phase 4F buttons · 3 December 2026
 
 The [implementation review](phase-4f/implementation-review/README.md) records production rendering, the launcher and installed bundle, component and native accessibility checks, reversible trials and the desktop-suite exceptions. Product visually approved the implementation and closed Phase 4F. The historical scoped-search and navigation-close failures remain open and non-blocking.
