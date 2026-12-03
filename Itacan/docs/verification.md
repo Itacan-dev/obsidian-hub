@@ -2,7 +2,7 @@
 
 ## Phase 4F buttons · 3 December 2026
 
-The [implementation review](phase-4f/implementation-review/README.md) records production rendering, the launcher and installed bundle, component and native accessibility checks, reversible trials and the desktop-suite exceptions. The package awaits product visual approval.
+The [implementation review](phase-4f/implementation-review/README.md) records production rendering, the launcher and installed bundle, component and native accessibility checks, reversible trials and the desktop-suite exceptions. Product visually approved the implementation and closed Phase 4F. The historical scoped-search and navigation-close failures remain open and non-blocking.
 
 ## 0.4.0-internal.1 on Windows x64 · 27 November 2026
 

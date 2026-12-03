@@ -1,6 +1,6 @@
 # Phase 4F button implementation review
 
-**Ready for product visual review · 3 December 2026.** The Task editor now distinguishes Delete task, Cancel and Save by purpose and prominence. At ordinary dimensions those commands share the width required by Delete task. In the Break Oath decision, Keep Oath is the sole accent-filled action and receives initial focus. Break Oath retains its existing position and commits the break with a framed destructive treatment.
+**Visually approved and closed · 3 December 2026.** The Task editor now distinguishes Delete task, Cancel and Save by purpose and prominence. At ordinary dimensions those commands share the width required by Delete task. In the Break Oath decision, Keep Oath is the sole accent-filled action and receives initial focus. Break Oath retains its existing position and commits the break with a framed destructive treatment.
 
 [Classic Light appearance sheet](appearance-light.png) · [Classic Dark appearance sheet](appearance-dark.png) · [Production command groups at native scale](production-details.png) · [BUTTON-01 through BUTTON-08](../../ui-conventions.md#approved-buttons) · [Maintainer edit paths](../../ui.md#adjust-buttons)
 
@@ -10,7 +10,7 @@
 | --- | --- |
 | A · Five appearances | Ordinary, principal and quiet express prominence. Framed destructive communicates destructive purpose on the ordinary surface. Filled destructive identifies the usual final destructive commit. Both Classic themes use the same component rules. |
 | B · Destructive entry | Delete task, Inbox Delete and persisted Roadmap milestone/phase Delete use the button-owned destructive foreground. The Inbox retains its deletion hook for keyboard and context-menu dispatch. |
-| C · Oath trial | Keep Oath remains the primary submit and safe initial target. Break Oath directly commits and records the outcome. Its framed treatment is the approved exception for this competing decision. Final aesthetic approval is pending. |
+| C · Oath trial | Keep Oath remains the primary submit and safe initial target. Break Oath directly commits and records the outcome. Its framed treatment is the approved exception for this competing decision. Product visually approved this contextual exception. |
 | D · Temporary states | Rest, hover, native active, keyboard focus and disabled have identifiable owners. Hover and hold initially use the same semantic colours through separate selectors. The feature still sets pressed, expanded, current and pending state. |
 | E · Responsive footer | Each dialog measures its own visible peers. At sufficient width all equal the widest peer. They revert to intrinsic sizes if this preserves one row. Otherwise the footer wraps equal peers with a maximum of its usable width. |
 | F · Presentation | Labeled Add task and New project, the separate named creation tools, sort icon, rail, document tools, geometry and action order retain their existing owners. |
@@ -161,4 +161,4 @@ npm.cmd test
 npm.cmd run test:desktop
 ```
 
-Final product visual approval remains open, including the Oath hierarchy and narrow bottom-bar trial. Persistent-selection appearance belongs to Phase 4H. The existing navigation and scoped-search failures retain their separate owners.
+Product reviewed the implementation report, verification evidence and supplied production screenshots for commit `9007033fa2fd8a132729b4abdcbfb69ef62e7056` and closed BUTTON-01 through BUTTON-08 and decisions A–G. Final approval includes Keep Oath as the principal action and Break Oath as the framed destructive exception, equal-width modal footers with intrinsic-width and wrapping fallbacks, and whole-command wrapping in the bottom bar. The historical scoped-search and navigation-close failures remain open and non-blocking. Persistent-selection appearance belongs to Phase 4H.
