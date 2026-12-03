@@ -134,6 +134,8 @@ try {
   assert.deepEqual(await bounds('.resource-grid'),resourceBounds);
   await btn('Future (1)').click();
   await context(btn('Experiment'),'Move to Active'); await btn('Active (1)').click();
+  // Compare both headers at the top of the view after interacting with Home cards.
+  await page.locator('#view').evaluate(view=>{view.scrollTop=0;});
   const navigationBounds = await bounds('#navigation');
   await measure('openWorkspace',async()=>{await btn('Experiment').click(); await btn('New folder').waitFor();});
   assert.deepEqual(await bounds('#navigation'),navigationBounds);
