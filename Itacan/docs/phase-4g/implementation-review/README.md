@@ -1,6 +1,6 @@
 # Phase 4G input implementation review
 
-Product approved INPUT-01 through INPUT-09 and decisions A–F for implementation. **Final visual approval is pending.** The candidate runs on `investigation/phase-4g-inputs`. The sheets below compare the approved Phase 4F renderer with the implemented renderer on the same Windows host.
+**Product visually approved and closed INPUT-01 through INPUT-09 and decisions A–F on 3 December 2026** after reviewing the report, verification evidence and all sixteen requested screenshots. Approval covers the field and Name migration, ordinary and specialized textarea geometry and resize behavior, native select/date/time/number widgets, bounded checkbox focus and intrinsic glyph sizing, the single connected-search seam with independent focus, and intrinsic Roadmap allocation. The approved review candidate is `4c018c6d45e5d4a805b811d222b75f7081de5f52`. The sheets below compare the approved Phase 4F renderer with the implemented renderer on the same Windows host.
 
 [Classic Light comparison](classic-light.png) · [Classic Dark comparison](classic-dark.png) · [Convention registry](../../ui-conventions.md#phase-4g-input-conventions) · [Maintainer’s adjustment guide](../../ui.md#adjusting-inputs)
 
@@ -130,7 +130,7 @@ From the candidate’s `Itacan` directory, run the following against disposable 
 ```powershell
 npm.cmd run build
 python docs/phase-4g/implementation-review/launcher.py
-$env:ITACAN_INPUT_BASELINE = 'C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan'
+$env:ITACAN_INPUT_BASELINE = 'C:\path\to\separate-phase-4f-checkout\Itacan'
 python docs/phase-4g/implementation-review/collect.py --before
 python docs/phase-4g/implementation-review/collect.py
 python docs/phase-4g/implementation-review/collect.py --persistence
@@ -139,4 +139,4 @@ python docs/phase-4g/implementation-review/sheets.py
 python docs/phase-4g/implementation-review/regressions.py domain lab appearance typography spacing boundaries icons buttons preset commitments recovery manuscript navigation desktop
 ```
 
-Run `collect.py --narrator` separately in an interactive Windows session, with Narrator initially closed. The helper starts its own reader and verifies the test window owns system focus before operating it. Image analysis and sheets use Pillow. The feature captures are available from the Fields specimen in `npm run design-lab`. The ordinary main checkout and remote main remain on approved Phase 4F while Product reviews this local branch.
+Run `collect.py --narrator` separately in an interactive Windows session, with Narrator initially closed. The helper starts its own reader and verifies the test window owns system focus before operating it. Image analysis and sheets use Pillow. The feature captures are available from the Fields specimen in `npm run design-lab`.

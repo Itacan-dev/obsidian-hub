@@ -172,6 +172,8 @@ The sample size and library size limit these figures to a responsiveness check. 
 
 ## Phase 4G input verification
 
+Product reviewed the implementation evidence and all sixteen requested screenshots on 3 December 2026. INPUT-01–09 and decisions A–F have final visual approval. Navigation-position, scoped-search, navigation-close and intermittent Project-card reordering remain open and non-blocking. The native pixel measurements apply to the tested Windows renderer. Narrator keyboard operation was verified and its spoken wording remains unverified.
+
 The Windows input review replays the same disposable library against the pre-change release and the candidate. It checks loaded-asset correspondence with the normal launcher, actual native and accessible states, focus on each search constituent, checkbox contrast and restoration after local stylesheet edits. The complete desktop command and independent affected workflows have separate transcripts.
 
 [Review package, commands and limitations](phase-4g/implementation-review/README.md)
