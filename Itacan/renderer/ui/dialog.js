@@ -1,14 +1,21 @@
 import { el, button, icon } from './elements.js';
 
+export function dialogActionButton(action, activate) {
+  const appearance = action.appearance ?? (action.primary && !action.destructive ? 'primary' : '');
+  const control = button(action.label, activate, {variant:appearance});
+  if (action.destructive) control.dataset.destructive = '';
+  return control;
+}
+
 // Native dialog supplies focus trapping, Escape and focus return. Each caller owns its fields.
-export function showDialog({ title, description, content, actions, footerControls = [], headerControls, wide = false, beforeClose }) {
+export function showDialog({ title, description, content, actions, footerControls = [], leadingFooterControl, headerControls, wide = false, beforeClose }) {
   const dialog = el('dialog', wide ? 'dialog wide' : 'dialog');
   const heading = el('h2', '', title);
   heading.id = 'dialog-' + crypto.randomUUID();
   dialog.setAttribute('aria-labelledby', heading.id);
   const form = el('form');
   const header = el('header', 'section-heading');
-  const close = button('', () => submit({ value: null }), { variant: 'icon-button' });
+  const close = button('', () => submit({ value: null }), { variant: 'quiet icon-button' });
   close.append(icon('dismissWindow'));
   close.setAttribute('aria-label', 'Close dialog');
   const titles = el('div','dialog-titles');
@@ -23,7 +30,10 @@ export function showDialog({ title, description, content, actions, footerControl
     form.append(content);
   }
   const footer = el('footer', 'dialog-actions');
-  footer.append(...footerControls);
+  const peers = el('div', 'dialog-action-peers');
+  peers.append(...footerControls);
+  if (leadingFooterControl) footer.append(leadingFooterControl);
+  if (footerControls.length || actions.length) footer.append(peers);
   form.append(footer);
   dialog.append(form);
   document.body.append(dialog);
@@ -42,6 +52,7 @@ export function showDialog({ title, description, content, actions, footerControl
   footer.before(error);
   async function submit(action) {
     if (busy || action.primary && !form.reportValidity()) return;
+    const trigger = document.activeElement;
     busy = true;
     form.inert = true;
     try {
@@ -50,12 +61,18 @@ export function showDialog({ title, description, content, actions, footerControl
       busy = false;
       finish(action.value);
     } catch (problem) { error.textContent = problem.message; }
-    finally { busy = false; form.inert = false; }
+    finally {
+      busy = false;
+      form.inert = false;
+      // A nested confirmation can close while its opener is still inert.
+      if (dialog.open && document.activeElement === document.body && form.contains(trigger)) {
+        trigger.focus({preventScroll:true});
+      }
+    }
   }
   for (const action of actions) {
-    const control = button(action.label, () => submit(action), { variant: action.primary ? 'primary' : '' });
-    if (action.destructive) control.dataset.destructive = '';
-    footer.append(control);
+    const control = dialogActionButton(action, () => submit(action));
+    peers.append(control);
   }
   form.onsubmit = event => { event.preventDefault(); if (primary) void submit(primary); };
   dialog.addEventListener('cancel', event => { event.preventDefault(); void submit({ value: null }); });
@@ -64,8 +81,8 @@ export function showDialog({ title, description, content, actions, footerControl
   const first = [...(content?.querySelectorAll('input:enabled, textarea:enabled, select:enabled') || [])].find(control => control.getClientRects().length);
   // A destructive confirmation opens on its cancellation action.
   const cancel=actions.findIndex(a=>a.value===false);
-  const safeDefault=cancel>=0 && !content ? footer.children[footerControls.length+cancel] : null;
-  (content?.querySelector('[autofocus]') || first || safeDefault || footer.lastElementChild || close).focus({preventScroll:true});
+  const safeDefault=cancel>=0 && !content ? peers.children[footerControls.length+cancel] : null;
+  (content?.querySelector('[autofocus]') || first || safeDefault || peers.lastElementChild || leadingFooterControl || close).focus({preventScroll:true});
   return answer;
 }
 

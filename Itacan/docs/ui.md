@@ -16,6 +16,24 @@ Choose the smallest scope that covers the intended consumers. A global edit can 
 | Modal separator spacing · SPACE-02 | Edit the shared separator clearance. The footer and opt-in divided body each own their adjacent edges. | Window width, body overflow and workflows remain feature-owned. |
 | Dashboard allocation · SPACE-04/07 | Adjust the common canvas and responsive tracks in [shared.css](../renderer/ui/shared.css). | Home and workspaces own spans within the shared tracks. |
 
+### Adjust buttons
+
+Use the native `button(label, callback, options)` factory for commands. Its optional symbol and its accessible name describe the operation. Select an appearance independently of `icon-button` or `compact-command` geometry. Dialogs pass an action label, operation and principal/default status to the shared action builder. The builder gives a final destructive commit its semantic hook while preserving its existing submit and validation path. [Factory](../renderer/ui/elements.js) · [Dialog](../renderer/ui/dialog.js)
+
+| To adjust | Edit and inspect |
+| --- | --- |
+| Ordinary resting surface, border and ink | Edit `.button` in shared CSS. It uses `--button`, `--line` and inherited foreground. Delete task and Inbox Delete deliberately inherit its surface. Compare Cancel, a Files tool and a primary commit. |
+| Quiet | Edit `.button.quiet` resting fill and border. Compare dialog dismiss, a quiet text command and the independently sized ordinary file tools. |
+| Primary | Edit `.button.primary` resting fill, border and on-accent ink. Change `--primary-button-hover` on this selector for hover only. The held selector maps to the existing accent hover fill. Oath’s active bottom-bar state has its own mappings in oath.css. |
+| Destructive entry | Change `--destructive-entry-foreground` on `.button.destructive-entry`. This local mapping supplies rest, hover and hold for Task and Inbox entry. Compare a form error, Cancel and final Delete. |
+| Destructive confirmation | Edit `.button[data-destructive]`, its enabled hover/active rule and focus-visible rule. The approved pairs are danger/on-danger and danger-hover/on-danger. Compare the nested Task and Inbox confirms. |
+| Momentary, selected, focused or disabled | Change ordinary/quiet hover at `.button:hover:enabled` and the held surface at `--button-press-surface` on `.button`. The held rule owns active ink. Persistent `aria-pressed` paint, generic and filled focus rules, and the opacity/cursor of `button:disabled` have separate selectors. Keyboard Space exposes the held state. |
+| Modal command widths | Edit `.dialog-action-peers` in shared CSS. Its max-content grid and equal fractional columns share the largest intrinsic requirement including footer padding. The group can shrink to the available inline size and wrap labels. Container queries stack three or more controls at 18em and any group at 12em. Use the actual Task, Settings and confirmation windows to check alignment and body scrolling. |
+| A feature group | For the three Quick Add tiles, edit `.capture-editor .capture-destinations` in capture.css. Clear is a leading footer command. Attached files expose the two trailing footer peers. The full-width file command, routes, header actions and Files toolbar each keep their existing layout. |
+| Specialized sizes | Ordinary and compact floors are 36/24 px. Dashboard routes use a 33 px floor, document tools 28 px, dialog dismiss 28×28, tab close 24×24 and rail toggle 26×26. Files tools use 41×36, Quick Add uses 44/66 px file/tile floors. Follow the SPACE and ICON source owners for changes to those dimensions. |
+
+Run `npm run design-lab`, choose **Components → Buttons**, and try pointer hold, keyboard Space, focus, selection, deletion and **Inspect action widths**. Change density and text size and narrow the window. Open the production details disclosure to inspect the actual feature groups. Verify both Classic themes after a paint change. [Shared rules](../renderer/ui/shared.css) · [Quick Add](../renderer/capture/capture.css) · [Oath](../renderer/oath/oath.css) · [Rendered trials and captures](phase-4f/implementation-review/README.md)
+
 ### Adjust spacing and sizing
 
 The [closure fixture](phase-4c/closure/README.md#repeat-the-focused-review) exercises the panel-inset owner and both active list-row mappings, checks their independent consumers and restores each declaration.

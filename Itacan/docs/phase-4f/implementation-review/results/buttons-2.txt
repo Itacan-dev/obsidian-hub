@@ -1,0 +1,3 @@
+Baseline output directory: C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\docs\phase-4f\implementation-review
+light 100 footer observations, 21 reversible trials, 15 state samples
+dark 100 footer observations, 21 reversible trials, 15 state samples

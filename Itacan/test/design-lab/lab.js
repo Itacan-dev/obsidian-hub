@@ -9,7 +9,7 @@ import {bindAppearance} from '../../renderer/ui/appearance.js';
 import {el, button} from '../../renderer/ui/elements.js';
 import {field} from '../../renderer/ui/field.js';
 import {menu} from '../../renderer/ui/menu.js';
-import {confirmAction, showDialog} from '../../renderer/ui/dialog.js';
+import {confirmAction, dialogActionButton, showDialog} from '../../renderer/ui/dialog.js';
 
 const values = {...preferences.defaults};
 const apply = bindAppearance(document.documentElement);
@@ -185,10 +185,28 @@ for (const [label, options] of [['Save note',{variant:'primary'}],['New folder',
 const disabled=button('Restore draft',()=>{});disabled.disabled=true;
 const pressed=button('Pin note',()=>pressed.setAttribute('aria-pressed',String(pressed.getAttribute('aria-pressed')!=='true')));
 pressed.setAttribute('aria-pressed','true');
-const add=button('',()=>{status.textContent='Add note activated.';},{symbol:'createNote',variant:'icon-button'});
+const add=button('',()=>{status.textContent='Add note activated.';},{symbol:'createNote',variant:'quiet icon-button'});
 add.setAttribute('aria-label','Add note');add.title='Add note';
 const secondary=el('div','row');secondary.append(add,pressed,disabled);
-buttons.append(row,secondary,status);
+const previous=button('',()=>{status.textContent='Previous period activated.';},{symbol:'previousPeriod',variant:'compact-command'});
+previous.setAttribute('aria-label','Previous sample period');
+const deleteDraft=()=>{status.textContent='Sample draft deleted.';};
+const entry=button('Delete sample…',async()=>{
+  if(await confirmAction('Delete sample draft?', 'North transect observations', 'Delete sample draft',{destructive:true})) deleteDraft();
+},{variant:'destructive-entry'});
+const final=dialogActionButton({label:'Confirm deletion',destructive:true},deleteDraft);
+const footerExample=button('Inspect action widths',()=>showDialog({title:'Save observations',actions:[
+  {label:'Cancel',value:false},
+  {label:'Save observations',primary:true,value:true,run:async()=>{
+    await new Promise(resolve=>setTimeout(resolve,700));
+    status.textContent='Observations saved.';
+  }}
+]}));
+const cases=el('div','row');cases.append(previous,entry,final,footerExample);
+const capture=el('details');capture.append(el('summary','','Production task and capture actions'));
+const image=el('img');image.src='./button-consumers.png';image.alt='Task editor footer, final confirmation and Quick Add destination tiles at native scale';
+image.style.maxWidth='100%';capture.append(image);
+buttons.append(row,secondary,cases,status,capture);
 const fields=specimen(components,'Fields');
 field(fields,'Note title','text','North transect observations');
 field(fields,'Destination','select','Field notes',['Field notes','Literature','Archive']);

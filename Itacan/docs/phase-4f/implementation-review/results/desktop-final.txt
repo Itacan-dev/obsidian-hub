@@ -1,0 +1,12 @@
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 446,
+  openWorkspace: 49,
+  switchTab: 46,
+  openQuickAdd: 20,
+  openPlan: 66,
+  completeTask: 49,
+  restoreTwoPanes: 52,
+  openProgress: 22,
+  openStatistics: 106,
+  openDocument: 68
+}

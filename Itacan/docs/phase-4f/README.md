@@ -1,5 +1,7 @@
 # Phase 4F · Button system investigation
 
+Product subsequently approved the eight decisions, with Decision 5 revised to equal-width modal footer peers. The findings and recommendations below describe the investigation build at `f16b40f`. [Implemented conventions and visual review](implementation-review/README.md)
+
 **3 December 2026 · Product review requested.** Retain the native button factory. The strongest case for shared work is to separate appearance from icon-only geometry, give destructive entry and confirmation distinct meanings, and make momentary feedback independently adjustable. The containing feature already has the information needed to allocate width and choose its principal action. [Classic specification](classic-buttons.md) · [Eight product decisions](decisions-and-migration.md)
 
 Phase 4E has final visual approval. ICON-01 through ICON-06 and all nine associated decisions are closed. The Phase 4F proposals are open. [Phase 4E closeout and thirteen reviewed images](../phase-4e/implementation-review/README.md#final-product-disposition)

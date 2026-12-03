@@ -116,7 +116,7 @@ export function inbox(ctx) {
         else await ctx.inbox.remove({id:p.id});
       }
     }));
-    remove.classList.add('inbox-delete');
+    remove.classList.add('inbox-delete','destructive-entry');
     const clear=button('Clear selection',()=>act(()=>{selected.clear();emptySelection=true;anchor=null;}));
     detail.append(actions,bulk?clear:remove);
   }

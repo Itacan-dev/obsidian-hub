@@ -4,6 +4,10 @@ The Phase 2 decision of 28 November 2026 establishes how standalone Itacan UI wo
 
 Use the [convention registry](ui-conventions.md) to find an owner, the [manual guide](ui.md) to find an edit point, and the [source map](architecture.md) to trace application services.
 
+## Button ownership
+
+The native factory in `renderer/ui/elements.js` owns command construction, accessible content composition and guarded callbacks. `renderer/ui/shared.css` owns paint, native-state mappings and the shared modal footer tracks. `renderer/ui/dialog.js` groups peers, maps action intent, and owns validation, safe focus, busy state and completion. Features supply their commands, stages, principal action and any separately positioned leading control. Quick Add owns its destination grid. The active Oath is a domain state with independently adjustable paint. Production styles and factories support both Classic themes and are imported by the isolated developer laboratory. [Approved conventions](ui-conventions.md#approved-buttons) · [Implementation review](phase-4f/implementation-review/README.md)
+
 ## Governing rules
 
 | Rule | What an implementer does |
@@ -49,6 +53,7 @@ M1 covers shared foundations, static theme values and visual preferences. M2, M3
 | M2 · Dialog regions | Extend `showDialog`. Inventory the task form, Quick Add and Inbox header/body boundaries and shared footer. Leave each feature in charge of its working dimensions. | Confirm native focus return, validation, errors, body scrolling and footer placement in real dialogs. Remove only migrated separator borders and spacing. |
 | M3 · Panels and choice groups | Inventory Calendar, Plan, Tasks, Progress, Collections and Workspace Files. Start with Tasks on a dashboard and in the desk rail. For segments, include Home status, Plan picker, Progress history, Statistics ranges and Inbox filters. | Verify each family in multiple contexts and both themes. Preserve focus, selection and scroll during refresh. Retire duplicate assembly and redundant selector overrides after the last matching consumer. |
 | Phase 4E · Iconography (visually approved and closed, 3 December 2026) | Moved the baseline fixed box, tab override, feature-selected drawings and app-owned disclosure/year characters to the validated local icon catalogue, four semantic sizes and shared weight. Containers retain their targets. | [ICON-01–06](ui-conventions.md#approved-iconography) · [Implemented mapping and reversible checks](phase-4e/implementation-review/README.md). |
+| Phase 4F · Buttons (implemented, visual review pending) | Split icon geometry, semantic paint and transient state. Shared dialog peers allocate the widest intrinsic requirement. Task and Inbox entry, final confirmation and active Oath have distinct paint ownership. | [BUTTON-01–08](ui-conventions.md#approved-buttons) · [Measured production results and visual pairs](phase-4f/implementation-review/README.md). |
 | M4 · Feature cleanup | Move feature-owned rules out of shared CSS. Review suspected unused selectors such as `.cover-date` and `.view-title` against source and mounted views. | Remove proven dead declarations. Update the guide and registry to point to the sole remaining owner. |
 
 ## Icon ownership

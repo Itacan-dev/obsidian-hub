@@ -3,3 +3,8 @@
 .oath-tasks { display: grid; align-content: start; gap: 5px; max-height: 13rem; overflow: auto; padding: 8px; }
 .oath-tasks label { display: flex; gap: 8px; align-items: baseline; }
 .oath-pledge { font-style: italic; }
+
+/* The active Oath is a domain status on the bottom bar. */
+.button.oath-control.active { color:var(--on-accent); background:var(--accent-fill); border-color:var(--accent-fill); }
+.button.oath-control.active:is(:hover,:active):enabled { color:var(--on-accent); background:var(--accent-hover); }
+.button.oath-control.active:focus-visible { outline-color:var(--on-accent); }

@@ -133,7 +133,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
   syncRepeat();
   body.append(card,props);
   const actions = [{label:'Cancel',value:false}];
-  if (task.id) actions.unshift({label:'Delete task',value:true,run:async () => {
+  if (task.id) actions.unshift({label:'Delete task',appearance:'destructive-entry',value:true,run:async () => {
     if (!await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) return false;
     await ctx.tasks.remove({id:task.id});
   }});

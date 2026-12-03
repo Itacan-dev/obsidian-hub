@@ -30,6 +30,9 @@ async function seed(dir,theme,empty) {
   await library.create('Projects','Soil archive','folder');
   await library.create(project,'Observations','note','# Canopy observations\n\nThe north transect contains twelve sampling plots.\n\n## Instrument check\n\nCompare the light meter with the reference reading before the afternoon pass.\n\n| Plot | Relative light |\n| --- | --- |\n| North 1 | 0.62 |\n| North 2 | 0.47 |');
   await library.create('Resources/Literature','Sampling handbook','note','## Reference method\n\nUse a paired reading in each plot.');
+  if (process.argv.includes('--buttons')) {
+    await library.create(project,'Button review reference','note','[Field observation](./Observations.md)');
+  }
   if (process.argv.includes('--icons')) {
     for(const name of ['Samples','Archive']) await library.create(project,name,'folder');
     await library.create(project+'/Samples','Notebook','note','Synthetic field record.');
@@ -68,7 +71,7 @@ async function run(theme) {
   const populated = path.join(temp,theme,'Field station'), empty = path.join(temp,theme,'Empty library');
   await seed(populated,theme,false); await seed(empty,theme,true);
   const app = await _electron.launch({executablePath:createRequire(import.meta.url)('electron'),env,
-    args:['--lang=en-US','--force-device-scale-factor=1','--user-data-dir='+path.join(temp,theme,'profile'),await fs.realpath(path.resolve(process.argv.includes('--icons') && process.env.ITACAN_ICON_APP || 'build/app'))]});
+    args:['--lang=en-US','--force-device-scale-factor=1','--user-data-dir='+path.join(temp,theme,'profile'),await fs.realpath(path.resolve(process.argv.includes('--buttons') && process.env.ITACAN_BUTTON_APP || process.argv.includes('--icons') && process.env.ITACAN_ICON_APP || 'build/app'))]});
   try {
     await app.evaluate((_,now)=>process.getBuiltinModule('node:test').mock.timers.enable({apis:['Date'],now}),fixed);
     const page = await app.firstWindow();
@@ -117,6 +120,12 @@ async function run(theme) {
       },{theme,view}));
     }
     async function close(){await db('Close dialog').click();}
+    if (process.argv.includes('--buttons')) {
+      const {reviewButtons}=await import('../../../test/button-review.mjs');
+      await reviewButtons({page,app,out,theme,btn,db,dlg,close,task,size,settle,openLibrary,populated});
+      if(errors.length) throw Error(JSON.stringify(errors));
+      return;
+    }
     if (process.argv.includes('--icons')) {
       const {reviewIcons}=await import('../../../test/icon-review.mjs');
       await reviewIcons({page,app,fs,path,out,theme,btn,db,dlg,close,task,size,settle,openLibrary,populated,project});
@@ -221,7 +230,7 @@ try {
   for(const theme of process.argv.includes('--spacing-closure') ? ['light'] : ['light','dark'])await run(theme);
 } finally {
   await fs.mkdir(out,{recursive:true});
-  if (!process.argv.includes('--icons') && !process.argv.includes('--boundaries') && !process.argv.includes('--typography') && !process.argv.includes('--spacing') && !process.argv.includes('--spacing-closure')) await fs.writeFile(path.join(out,'measurements.json'),JSON.stringify({screens,measurements,errors},null,2)+'\n');
+  if (!process.argv.includes('--buttons') && !process.argv.includes('--icons') && !process.argv.includes('--boundaries') && !process.argv.includes('--typography') && !process.argv.includes('--spacing') && !process.argv.includes('--spacing-closure')) await fs.writeFile(path.join(out,'measurements.json'),JSON.stringify({screens,measurements,errors},null,2)+'\n');
   await fs.rm(temp,{recursive:true,force:true,maxRetries:5,retryDelay:200});
   mock.timers.reset();
 }

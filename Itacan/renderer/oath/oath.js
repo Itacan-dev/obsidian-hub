@@ -139,7 +139,6 @@ export function oathControl(ctx) {
     root.textContent=oath?'The Oath · '+oath.status:'The Oath';
     const active = !!oath && oath.status!=='scheduled';
     root.classList.toggle('active',active);
-    root.classList.toggle('primary',active);
   }
   return {root,refresh};
 }

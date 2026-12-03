@@ -1,0 +1,34 @@
+{
+  "contrast.json": {},
+  "final-boundaries-dark-adjustments.json": {},
+  "final-boundaries-dark-geometry.json": {
+    "[].rows..dialog-actions .primary.box.width": 4,
+    "[].rows..dialog-actions .primary.box.x": 4,
+    "[].rows..dialog-actions .primary": 1,
+    "[].rows..dialog-actions [data-destructive].box.width": 1,
+    "[].rows..dialog-actions [data-destructive].box.x": 1
+  },
+  "final-boundaries-dark-keyboard.json": {
+    "[].box[]": 2
+  },
+  "final-boundaries-light-geometry.json": {
+    "[].rows..dialog-actions .primary.box.width": 4,
+    "[].rows..dialog-actions .primary.box.x": 4,
+    "[].rows..dialog-actions .primary": 1,
+    "[].rows..dialog-actions [data-destructive].box.width": 1,
+    "[].rows..dialog-actions [data-destructive].box.x": 1
+  },
+  "final-boundaries-light-keyboard.json": {
+    "[].box[]": 2
+  },
+  "spacing-dark-geometry.json": {
+    ".desk[].split.first": 6,
+    ".desk[].split.second": 6
+  },
+  "spacing-light-geometry.json": {
+    ".desk[].split.first": 6,
+    ".desk[].split.second": 6
+  },
+  "typography-dark-type.json": {},
+  "typography-light-type.json": {}
+}
