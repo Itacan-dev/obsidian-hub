@@ -155,10 +155,19 @@ async function start() {
     if(channel==='launch-device-app') checkExternal();
     return action(...args);
   }),app,dialog,shell,window:()=>win});
-  handle('search', (id,request)=>search.query(current(id),work?.latest || {},request,
-    request.phase === 'content' && request.stream ? matches=>{
-      if (library?.session === id && !win.isDestroyed()) win.webContents.send('search-matches',id,request.token,matches);
-    } : undefined));
+  handle('search', async (id, request) => {
+    const selected = current(id);
+    const state = work?.latest || {};
+    if (request.phase !== 'content' || !request.stream) return search.query(selected, state, request);
+    await search.query(selected, state, request, matches => {
+      if (library?.session === id && !win.isDestroyed()) {
+        win.webContents.send('search-matches', id, request.token, matches);
+      }
+    });
+    // The invoke reply can arrive before the last batch. End the original token's
+    // stream even when switching libraries cancelled its scan.
+    if (!win.isDestroyed()) win.webContents.send('search-matches', id, request.token, null);
+  });
   handle('cancel-search', (id,token)=>{current(id);search.cancel(token);});
   handle('get-draft',(id,file)=>drafts.get(checked(id,file),file));
   handle('put-draft',(id,file,draft)=>drafts.put(current(id),file,draft));
