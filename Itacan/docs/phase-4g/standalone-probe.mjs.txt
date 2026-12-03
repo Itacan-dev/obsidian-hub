@@ -1,0 +1,178 @@
+    const dest=path.join(process.env.SPACING_REPORT,theme);await fs.mkdir(dest,{recursive:true});
+    const read=await fs.readFile(path.join(process.env.SPACING_REPORT,'observe.js'),'utf8');
+    const names=eval('('+await fs.readFile(path.join(process.env.SPACING_REPORT,'ax.cjs'),'utf8')+')');
+    const cdp=await page.context().newCDPSession(page),call=(m,p)=>cdp.send(m,p),ev=e=>page.evaluate(e);
+    const runtime=await app.evaluate(({app,BrowserWindow})=>({source:app.getAppPath(),exe:process.execPath,profile:app.getPath('userData'),electron:process.versions.electron,zoom:BrowserWindow.getAllWindows()[0].webContents.getZoomFactor()}));
+    const gate=JSON.parse(await fs.readFile('docs/phase-4g/launcher.json'));
+    if(await fs.realpath(runtime.source)!==await fs.realpath('build/app')||runtime.zoom!==1||page.url()!=='itacan://app/index.html')throw Error('Incorrect app');
+    const {createHash}=await import('node:crypto');
+    for(const [name,hash] of Object.entries(gate.sessions[0].served)){
+      if(createHash('sha256').update(await fs.readFile(path.join(runtime.source,'public',name))).digest('hex')!==hash)throw Error('Launcher mismatch: '+name);
+    }
+    const result={runtime,library:populated,fixed,served:gate.sessions[0].served,samples:[],checks:[],matrix:[]};
+    const save=()=>fs.writeFile(path.join(dest,'observations.json'),JSON.stringify(result));
+    async function record(view,selector){
+      await settle();const d=await ev('('+read+')()');await names(d,call,ev);
+      result.samples.push({view,...d});await save();
+      if(selector)await page.locator(selector).last().screenshot({path:path.join(dest,view+'.png'),caret:'hide'});
+    }
+    async function nativeParts(locator,label){
+      await locator.evaluate(e=>e.setAttribute('data-native-inspect',''));
+      try{
+        const {root}=await call('DOM.getDocument',{depth:0});
+        const {nodeId}=await call('DOM.querySelector',{nodeId:root.nodeId,selector:'[data-native-inspect]'});
+        const {node}=await call('DOM.describeNode',{nodeId,depth:-1,pierce:true});
+        const parts=[];
+        async function walk(n){
+          if(n.nodeType===1){
+            let bounds=null;
+            try{const {model}=await call('DOM.getBoxModel',{backendNodeId:n.backendNodeId});bounds=[model.width,model.height];}catch{}
+            parts.push({tag:n.localName,pseudo:n.pseudoType,attributes:n.attributes,bounds});
+          }
+          for(const child of [...(n.children||[]),...(n.shadowRoots||[])])await walk(child);
+        }
+        for(const shadow of node.shadowRoots||[])await walk(shadow);
+        result.checks.push({test:'native parts',label,parts});
+      }finally{await locator.evaluate(e=>e.removeAttribute('data-native-inspect'));}
+    }
+    const prefs=v=>page.locator('html').evaluate((e,v)=>Object.assign(e.dataset,v),v);
+    await size(1440,900);await openLibrary('Choose a folder',populated);
+    await record('Home','.dashboard-context');
+    const home=page.getByRole('combobox',{name:'Search Itacan'});await home.fill('Canopy');await page.locator('.search-results [role=option]').first().waitFor();
+    await home.press('ArrowDown');await record('Home suggestions');await home.press('Escape');
+    await btn(task).first().click();await record('Task editor','dialog[open]');
+    const title=dlg().getByLabel('Title',{exact:true}),check=dlg().getByLabel('Task complete',{exact:true});
+    await title.fill('');await db('Save').click();await record('Required title');
+    await title.fill('A long observation '.repeat(15));await title.press('End');
+    result.checks.push(await title.evaluate(e=>({test:'long title',end:e.selectionEnd,length:e.value.length,scroll:e.scrollLeft,visible:e.clientWidth,content:e.scrollWidth})));
+    await title.press('Control+a');result.checks.push(await title.evaluate(e=>({test:'select all',start:e.selectionStart,end:e.selectionEnd})));await title.fill(task);
+    await dlg().locator('.task-checklist summary').click();await db('Add step').click();await dlg().getByLabel('Step text').fill('Review specimen');
+    await record('Task steps');
+    const initial=await check.isChecked();await check.locator('..').click({position:{x:2,y:2}});
+    if(await check.isChecked()===initial)throw Error('Label edge did not activate task checkbox');
+    await check.press('Space');result.checks.push({test:'label edge toggled, Space restored',restored:await check.isChecked()===initial});
+    for(const density of ['Comfortable','Compact'])for(const textSize of ['Standard','Large','Extra large'])for(const accent of ['Theme default','Blue']){
+      await prefs({density,textSize,accent});await settle();
+      const bounds=()=>check.evaluate(e=>{const b=n=>[n.getBoundingClientRect().width,n.getBoundingClientRect().height];return {glyph:b(e),target:b(e.labels[0]),checked:e.checked,accent:getComputedStyle(e).accentColor,outline:getComputedStyle(e).outline,offset:getComputedStyle(e).outlineOffset};});
+      await check.focus();await check.press('Tab');await page.keyboard.press('Shift+Tab');
+      const textField=await title.evaluate(e=>{const s=getComputedStyle(e);return {height:e.offsetHeight,font:s.font,padding:s.padding,border:s.border,radius:s.borderRadius};});
+      const focus=await bounds();if(focus.target.some(n=>n<24))throw Error('Checkbox target');
+      await check.hover();const hover=await bounds();await page.mouse.move(0,0);
+      for(const checked of [false,true]){
+        if(await check.isChecked()!==checked)await check.press('Space');
+        const b=await bounds();
+        if(textSize==='Standard'&&density==='Comfortable'){
+          await title.click();
+          await check.locator('..').screenshot({path:path.join(dest,'checkbox-'+accent+'-'+checked+'.png')});
+          await check.focus();await check.press('Tab');await page.keyboard.press('Shift+Tab');
+          await check.locator('..').screenshot({path:path.join(dest,'checkbox-focus-'+accent+'-'+checked+'.png')});
+        }
+        result.matrix.push({density,textSize,accentSetting:accent,textField,focus,hover,...b});
+      }
+    }
+    await prefs({density:'Comfortable',textSize:'Standard',accent:'Theme default'});
+    for(const label of ['Start date','Due date','Until date','Planned date','Set importance','Description','Repeat task']){
+      await db(label).click();await record('Task '+label,label==='Start date'?'.task-property-fields:visible':undefined);
+      if(label==='Start date'){
+        const date=dlg().locator('input[type=date]:visible').first(),time=dlg().locator('input[type=time]:visible').first();
+        await nativeParts(date,'date');await nativeParts(time,'time');await date.focus();await date.press('Alt+ArrowDown');
+        result.checks.push({test:'native date picker keyboard',open:await date.evaluate(e=>e.matches(':open'))});await date.press('Escape');
+        if(await date.isVisible()){
+          await date.fill('2026-11-29');await time.fill('09:45');
+          await time.focus();await time.press('Alt+ArrowDown');result.checks.push({test:'time picker keyboard',open:await time.evaluate(e=>e.matches(':open'))});await time.press('Escape');
+          await nativeParts(time,'enabled time');
+          await date.screenshot({path:path.join(dest,'date-value.png')});await time.screenshot({path:path.join(dest,'time-value.png')});await record('Entered date and time');
+        }
+      }
+      if(label==='Description'){
+        const area=dlg().locator('textarea:visible').first();await area.fill('Multiline observation\n'.repeat(22));await area.press('Control+End');await record('Multiline editing');
+      }
+      if(label==='Repeat task'){
+        const number=dlg().locator('input[type=number]:visible').first();await nativeParts(number,'number');await number.hover();await settle();
+        await number.screenshot({path:path.join(dest,'number-hover.png')});await number.fill('367');await record('Number exceeds maximum');
+        await number.fill('2');await number.press('ArrowUp');result.checks.push({test:'number arrow',value:await number.inputValue()});
+      }
+      if(await dlg().locator('.task-property-fields:visible').count())await page.keyboard.press('Escape');
+    }
+    await dlg().locator('.task-preview > button').first().click();await record('Task location');await close();
+    await size(380,650);await prefs({textSize:'Extra large',density:'Compact'});await settle();
+    result.checks.push(await dlg().evaluate(d=>({test:'narrow task',body:[d.querySelector('.dialog-body').clientHeight,d.querySelector('.dialog-body').scrollHeight],footerBottom:d.querySelector('footer').getBoundingClientRect().bottom,viewport:innerHeight})));
+    await close();await size(1440,900);await prefs({textSize:'Standard',density:'Comfortable'});
+    for(const label of ['New project','Quick Add','Log progress','Settings','The Oath','Edit plan']){
+      await btn(label).click();await record(label);
+      if(label==='Settings'){
+        const select=dlg().getByLabel('Text size',{exact:true});await nativeParts(select,'select');await select.focus();await select.press('Alt+ArrowDown');
+        result.checks.push({test:'open native select',open:await select.evaluate(e=>e.matches(':open'))});
+        const popup=await call('Accessibility.getFullAXTree');
+        result.checks.push({test:'open select AX',items:popup.nodes.filter(n=>!n.ignored&&['option','MenuListPopup'].includes(n.role?.value)).map(n=>[n.role.value,n.name?.value])});
+        await select.press('ArrowDown');await select.press('Enter');await record('Keyboard selected value');
+        result.selectMatrix=[];
+        for(const density of ['Comfortable','Compact'])for(const textSize of ['Standard','Large','Extra large']){
+          await prefs({density,textSize});await settle();
+          result.selectMatrix.push({density,textSize,...await select.evaluate(e=>({label:e.getAttribute('aria-label'),box:[e.offsetWidth,e.offsetHeight],font:getComputedStyle(e).font,padding:getComputedStyle(e).padding,gap:getComputedStyle(e.parentElement).gap}))});
+        }
+        await prefs({density:'Comfortable',textSize:'Standard'});
+        await select.screenshot({path:path.join(dest,'select-value.png')});
+        // Exercise native edge cases on the actual Settings select, without saving synthetic options.
+        const edgeCase=await select.evaluate(e=>{
+          const initial=e.value,style=e.getAttribute('style'),focus=document.activeElement;
+          const long=new Option('Extended specimen choice for a constrained field','probe-long');
+          const unavailable=new Option('Unavailable specimen choice','probe-disabled');unavailable.disabled=true;
+          try{
+            e.append(long,unavailable);e.value=long.value;e.style.width='110px';e.focus();
+            const p={test:'isolated native select edge cases',selected:e.selectedOptions[0].text,
+              width:e.offsetWidth,optionDisabled:unavailable.matches(':disabled'),value:e.value};
+            e.disabled=true;p.controlDisabled=e.matches(':disabled');p.releasedFocus=document.activeElement!==e;
+            return p;
+          }finally{
+            e.disabled=false;long.remove();unavailable.remove();e.value=initial;
+            if(style===null)e.removeAttribute('style');else e.setAttribute('style',style);focus?.focus();
+          }
+        });result.checks.push({...edgeCase,restored:await select.inputValue()});
+        await db('Editing').click();await record('Document settings');await db('Shortcuts').click();await record('Shortcut recorder');
+      }
+      if(label==='Edit plan'){await db('Add to plan').click();await record('Plan picker');await close();}
+      if(label==='The Oath'){await dlg().getByLabel('Start',{exact:true}).selectOption('Schedule');await record('Scheduled Oath');}
+      await close();
+    }
+    await btn('Settings').click();await db('Music').click();await dlg().getByLabel('Local music player').selectOption('Enabled');await db('Save settings').click();
+    await btn('Music').click();await record('Music transport');await close();
+    await btn('Literature').click();await page.locator('.files').waitFor();await record('Resource');
+    await btn('Home').click();await btn('Canopy survey').click();await page.locator('.files .file-row').first().waitFor();
+    const group=page.locator('.scoped-search'),scope=group.locator('select'),search=group.locator('input');
+    for(const width of [1440,380]){
+      await size(width,width===380?650:900);await scope.focus();await scope.press('Tab');await page.keyboard.press('Shift+Tab');
+      await record('Scope focus '+width);await scope.press('Tab');await record('Project search '+width,'.scoped-search');
+      const seam=await group.evaluate(g=>{const s=g.querySelector('select'),i=g.querySelector('input'),r=g.querySelector('.search-results'),box=e=>[e.offsetLeft,e.offsetTop,e.offsetWidth,e.offsetHeight];return {scope:box(s),input:box(i),group:box(g),resultTop:getComputedStyle(r).top,focus:document.activeElement===i,seam:parseFloat(getComputedStyle(s).borderRightWidth)+parseFloat(getComputedStyle(i).borderLeftWidth),distance:i.getBoundingClientRect().left-s.getBoundingClientRect().right};});
+      result.checks.push({test:'connected search',width,...seam});
+    }
+    await size(1440,900);await settle();
+    const beforeSeam=await group.evaluate(e=>e.getBoundingClientRect().width);
+    const trialStyle=await page.addStyleTag({content:'.scoped-search > select.search-scope {border-inline-end-width:0;border-start-end-radius:0;border-end-end-radius:0;} .scoped-search > input {border-start-start-radius:0;border-end-start-radius:0;}'});
+    try{
+      const edges=await group.evaluate(g=>{
+        const a=getComputedStyle(g.querySelector('select')),b=getComputedStyle(g.querySelector('input'));
+        return {test:'preview adjoining edges',scopeEdge:a.borderInlineEndWidth,searchEdge:b.borderInlineStartWidth,
+          radii:[a.borderStartStartRadius,a.borderStartEndRadius,b.borderStartStartRadius,b.borderStartEndRadius]};
+      });
+      if(edges.scopeEdge!=='0px'||edges.searchEdge!=='1px'||edges.radii.join(',')!=='6px,0px,0px,6px')throw Error(JSON.stringify(edges));
+      result.checks.push(edges);
+      await scope.focus();await scope.press('Tab');await page.keyboard.press('Shift+Tab');await record('Preview scope focus','.scoped-search');
+      await scope.press('Tab');await record('Preview search focus','.scoped-search');
+    }finally{await trialStyle.evaluate(e=>e.remove());}
+    await settle();result.checks.push({test:'seam restoration',before:beforeSeam,after:await group.evaluate(e=>e.getBoundingClientRect().width),border:await scope.evaluate(e=>getComputedStyle(e).borderRightWidth)});
+    await scope.selectOption('folder');await record('Changed search scope');
+    await search.fill('Observations');await page.locator('.search-results [role=option]').first().waitFor();await search.press('ArrowDown');await record('Project suggestions');result.checks.push(await group.evaluate(e=>{
+      const i=e.querySelector('input'),l=e.querySelector('[role=listbox]');return {test:'expanded search result',expanded:i.getAttribute('aria-expanded'),selectedOption:!!l.querySelector('[aria-selected=true]'),controls:i.getAttribute('aria-controls')===l.id,active:document.getElementById(i.getAttribute('aria-activedescendant'))?.textContent,offset:l.getBoundingClientRect().top-e.getBoundingClientRect().bottom,width:l.getBoundingClientRect().width};}));await search.press('Escape');
+    await btn('Roadmap').click();await db('Add milestone').click();await record('Roadmap milestone');await close();await close();
+    await btn('New folder').first().click();await page.getByLabel('Item name').waitFor();await record('Create folder');await page.getByLabel('Item name').press('Escape');
+    await page.getByRole('option').filter({hasText:'Observations.md'}).dblclick();await page.locator('.reading-title').waitFor();await record('Document rail');
+    await btn('Edit').click();await page.locator('.cm-content').waitFor();await record('Document editor');
+    await btn('Presets').click();await page.getByRole('menuitem',{name:'Save as new preset'}).click();await record('Save preset');await dlg().getByLabel('Name',{exact:true}).fill('Input specimen');await db('Save').click();
+    await btn('Presets').click();await page.getByRole('menuitem',{name:'Input specimen',exact:true}).press('ArrowRight');await page.getByRole('menuitem',{name:'Rename',exact:true}).click();
+    await record('Rename preset');await close();
+    await btn('Workspace').click();await btn('The Oath').click();
+    await dlg().getByLabel('Workspace',{exact:true}).selectOption(project);await dlg().getByLabel('Start',{exact:true}).selectOption('Schedule');
+    await dlg().getByLabel('Scheduled start').fill('2026-12-01T10:00');await dlg().getByRole('checkbox',{name:task,exact:true}).check();
+    await db('Take Oath').click();await btn('The Oath · scheduled').click();await record('Scheduled task availability');await close();
+    await save();if(errors.length)throw Error(JSON.stringify(errors));

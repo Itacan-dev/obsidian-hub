@@ -1,0 +1,2938 @@
+{
+  "archive": "obsidian-1.15.1.asar",
+  "samples": [
+    {
+      "view": "Home",
+      "dialogs": [],
+      "rows": {
+        ".home-cover img": true,
+        ".hub-context-search": true,
+        ".home-project-content": true,
+        ".home-project-tabs button:first-child": true,
+        ".home-project-tabs button:last-child": true,
+        ".home-progress-tabs button:last-child": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".home-dashboard": true,
+        ".home-cover": true,
+        ".home-header": true,
+        ".home-greeting": true,
+        ".home-context": true,
+        ".home-nav": true,
+        ".home-nav-button": true,
+        ".home-main-grid": true,
+        ".home-calendar": true,
+        ".home-glance": true,
+        ".home-upcoming": true,
+        ".home-projects": true,
+        ".home-recent": true,
+        ".hub-expansion-header-band": true,
+        ".hub-panel-identity": true,
+        ".hub-expansion-trigger": true,
+        ".hub-expansion-trigger svg": true,
+        ".home-calendar-row": true,
+        ".home-calendar-day-heading": true,
+        ".home-tasks-body": true,
+        ".home-task-row": true,
+        ".home-task-checkbox": true,
+        ".hub-plan-home": true,
+        ".hub-plan-title": true,
+        ".home-progress-tabs button": true,
+        ".home-project-tabs button": true,
+        ".home-workspaces-body": true,
+        ".home-project-card": true,
+        ".home-resource-grid": true,
+        ".home-resource-card": true,
+        ".hub-context-search input": true,
+        ".status-bar": true,
+        ".hub-context-bar": true,
+        ".hub-plan-home-footer": true,
+        ".hub-plan-home-footer button": true,
+        ".hub-calendar-footer": true,
+        ".hub-calendar-event": true,
+        ".home-upcoming .home-task-row": true,
+        ".home-resource-heading": true,
+        ".home-project-surface": true,
+        ".home-resource-thumbnail": true,
+        ".home-resource-face": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            76,
+            50.14,
+            34.84,
+            16.89
+          ],
+          "contentBox": [
+            35,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Home",
+          "scroll": [
+            35,
+            35,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Home",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search Itacan",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            75,
+            541.69,
+            1306,
+            30
+          ],
+          "contentBox": [
+            1306,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search Itacan…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            1306,
+            1306,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": "",
+          "axRole": "combobox",
+          "axName": "Search Itacan",
+          "axState": {
+            "invalid": "false",
+            "required": false,
+            "expanded": false
+          }
+        },
+        {
+          "id": "2",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "home-task-checkbox",
+          "parent": "hub-plan-leading",
+          "box": [
+            522.66,
+            720.69,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "normal",
+          "parentGap": "12px",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        },
+        {
+          "id": "3",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "home-task-checkbox",
+          "parent": "home-task-row hub-planned-task-row",
+          "box": [
+            985.33,
+            673.41,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "home-context-bar hub-dashboard-enter-row hub-context-bar",
+            "box": [
+              32,
+              534.69,
+              1364,
+              44
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                41,
+                541.69,
+                1346,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              41,
+              541.69,
+              1346,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                47,
+                547.69,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search Itacan",
+              "box": [
+                75,
+                541.69,
+                1306,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                47,
+                556.19,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Project",
+      "dialogs": [],
+      "rows": {
+        ".hub-context-search": true,
+        ".hub-explorer-tree": true,
+        ".notice": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".hub-expansion-header-band": true,
+        ".hub-panel-identity": true,
+        ".hub-expansion-trigger": true,
+        ".hub-expansion-trigger svg": true,
+        ".hub-context-search input": true,
+        ".project-main-grid": true,
+        ".project-folder-stack": true,
+        ".hub-workspace-explorer": true,
+        ".hub-explorer-heading": true,
+        ".hub-explorer-body": true,
+        ".hub-explorer-detail-row": true,
+        ".project-tasks": true,
+        ".project-progress": true,
+        ".status-bar": true,
+        ".hub-context-bar": true,
+        ".project-header": true,
+        ".hub-explorer-detail-name": true,
+        ".hub-explorer-tree-row": true,
+        ".hub-workspace-explorer button": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            239.3,
+            50.14,
+            24.23,
+            16.89
+          ],
+          "contentBox": [
+            24,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Hub",
+          "scroll": [
+            24,
+            24,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Hub",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search this project",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            307.64,
+            234.88,
+            1073.36,
+            30
+          ],
+          "contentBox": [
+            1073,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search this project…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            1073,
+            1073,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": "",
+          "axRole": "combobox",
+          "axName": "Search this project",
+          "axState": {
+            "invalid": "false",
+            "required": false,
+            "expanded": false
+          }
+        },
+        {
+          "id": "2",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "project-task-checkbox",
+          "parent": "project-task-row hub-planned-task-row",
+          "box": [
+            985.33,
+            373.59,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "project-shortcuts hub-context-bar hub-dashboard-enter-row hub-task-workspace-nav",
+            "box": [
+              32,
+              227.88,
+              1364,
+              44
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Workspace mode",
+              "box": [
+                41,
+                235.38,
+                224.64,
+                29
+              ],
+              "border": "",
+              "borderWidths": "0px 1px 0px 0px",
+              "radius": "0px",
+              "padding": "0px 12px 0px 0px",
+              "gap": "6px",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                273.64,
+                234.88,
+                1113.36,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              273.64,
+              234.88,
+              1113.36,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                279.64,
+                240.88,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search this project",
+              "box": [
+                307.64,
+                234.88,
+                1073.36,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                279.64,
+                249.38,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Project search focus",
+      "dialogs": [],
+      "rows": {
+        ".hub-context-search": true,
+        ".hub-explorer-tree": true,
+        ".notice": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".hub-expansion-header-band": true,
+        ".hub-panel-identity": true,
+        ".hub-expansion-trigger": true,
+        ".hub-expansion-trigger svg": true,
+        ".hub-context-search input": true,
+        ".project-main-grid": true,
+        ".project-folder-stack": true,
+        ".hub-workspace-explorer": true,
+        ".hub-explorer-heading": true,
+        ".hub-explorer-body": true,
+        ".hub-explorer-detail-row": true,
+        ".project-tasks": true,
+        ".project-progress": true,
+        ".status-bar": true,
+        ".hub-context-bar": true,
+        ".project-header": true,
+        ".hub-explorer-detail-name": true,
+        ".hub-explorer-tree-row": true,
+        ".hub-workspace-explorer button": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            239.3,
+            50.14,
+            24.23,
+            16.89
+          ],
+          "contentBox": [
+            24,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Hub",
+          "scroll": [
+            24,
+            24,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Hub",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search this project",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            386.66,
+            234.88,
+            994.34,
+            30
+          ],
+          "contentBox": [
+            994,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search this project…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": true,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            994,
+            994,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": "",
+          "axRole": "combobox",
+          "axName": "Search this project",
+          "axState": {
+            "invalid": "false",
+            "focused": true,
+            "required": false,
+            "expanded": false
+          }
+        },
+        {
+          "id": "2",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "project-task-checkbox",
+          "parent": "project-task-row hub-planned-task-row",
+          "box": [
+            985.33,
+            373.59,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "project-shortcuts hub-context-bar hub-dashboard-enter-row hub-task-workspace-nav",
+            "box": [
+              32,
+              227.88,
+              1364,
+              44
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Workspace mode",
+              "box": [
+                41,
+                235.38,
+                303.66,
+                29
+              ],
+              "border": "",
+              "borderWidths": "0px 1px 0px 0px",
+              "radius": "0px",
+              "padding": "0px 12px 0px 0px",
+              "gap": "6px",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                352.66,
+                234.88,
+                1034.34,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              352.66,
+              234.88,
+              1034.34,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                358.66,
+                240.88,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search this project",
+              "box": [
+                386.66,
+                234.88,
+                994.34,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                358.66,
+                249.38,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Project narrow",
+      "dialogs": [],
+      "rows": {
+        ".hub-context-search": true,
+        ".hub-explorer-tree": true,
+        ".notice": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".hub-expansion-header-band": true,
+        ".hub-panel-identity": true,
+        ".hub-expansion-trigger": true,
+        ".hub-expansion-trigger svg": true,
+        ".hub-context-search input": true,
+        ".project-main-grid": true,
+        ".project-folder-stack": true,
+        ".hub-workspace-explorer": true,
+        ".hub-explorer-heading": true,
+        ".hub-explorer-body": true,
+        ".hub-explorer-detail-row": true,
+        ".project-tasks": true,
+        ".project-progress": true,
+        ".status-bar": true,
+        ".hub-context-bar": true,
+        ".project-header": true,
+        ".hub-explorer-detail-name": true,
+        ".hub-explorer-tree-row": true,
+        ".hub-workspace-explorer button": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            239.3,
+            49.75,
+            24.23,
+            16.89
+          ],
+          "contentBox": [
+            24,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Hub",
+          "scroll": [
+            24,
+            24,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Hub",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search this project",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            75,
+            273.09,
+            246,
+            30
+          ],
+          "contentBox": [
+            246,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search this project…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": true,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            246,
+            246,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": "",
+          "axRole": "combobox",
+          "axName": "Search this project",
+          "axState": {
+            "invalid": "false",
+            "focused": true,
+            "required": false,
+            "expanded": false
+          }
+        },
+        {
+          "id": "2",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "project-task-checkbox",
+          "parent": "project-task-row hub-planned-task-row",
+          "box": [
+            68,
+            883.81,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "project-shortcuts hub-context-bar hub-dashboard-enter-row hub-task-workspace-nav",
+            "box": [
+              32,
+              237.09,
+              304,
+              73
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Workspace mode",
+              "box": [
+                41,
+                244.09,
+                224.64,
+                29
+              ],
+              "border": "",
+              "borderWidths": "0px 1px 0px 0px",
+              "radius": "0px",
+              "padding": "0px 12px 0px 0px",
+              "gap": "6px",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                41,
+                273.09,
+                286,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              41,
+              273.09,
+              286,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                47,
+                279.09,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search this project",
+              "box": [
+                75,
+                273.09,
+                246,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                47,
+                287.59,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        380,
+        650
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "File menu",
+      "rows": {
+        ".menu": true,
+        ".menu-item": true,
+        ".menu-item-icon": true,
+        ".menu-item-title": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            239.3,
+            50.14,
+            24.23,
+            16.89
+          ],
+          "contentBox": [
+            24,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Hub",
+          "scroll": [
+            24,
+            24,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": ""
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search this project",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            655.25,
+            234.88,
+            725.75,
+            30
+          ],
+          "contentBox": [
+            726,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search this project…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": true,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            726,
+            726,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": ""
+        },
+        {
+          "id": "2",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "project-task-checkbox",
+          "parent": "project-task-row hub-planned-task-row",
+          "box": [
+            985.33,
+            373.59,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": ""
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "project-shortcuts hub-context-bar hub-dashboard-enter-row hub-task-workspace-nav",
+            "box": [
+              32,
+              227.88,
+              1364,
+              44
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Workspace mode",
+              "box": [
+                41,
+                235.38,
+                572.25,
+                29
+              ],
+              "border": "",
+              "borderWidths": "0px 1px 0px 0px",
+              "radius": "0px",
+              "padding": "0px 12px 0px 0px",
+              "gap": "6px",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                621.25,
+                234.88,
+                765.75,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              621.25,
+              234.88,
+              765.75,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                627.25,
+                240.88,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search this project",
+              "box": [
+                655.25,
+                234.88,
+                725.75,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                627.25,
+                249.38,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419"
+    },
+    {
+      "view": "Desk",
+      "dialogs": [],
+      "rows": {
+        ".hub-explorer-tree": true,
+        ".notice": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".project-main-grid": true,
+        ".project-folder-stack": true,
+        ".hub-workspace-explorer": true,
+        ".hub-explorer-body": true,
+        ".project-tasks": true,
+        ".status-bar": true,
+        ".hub-explorer-tree-row": true,
+        ".hub-workspace-explorer button": true,
+        ".hub-project-rail-pane": true,
+        ".hub-project-rail .project-tasks-body": true,
+        ".hub-project-rail .hub-explorer-body": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "search",
+          "tag": "input",
+          "name": "Search files in this workspace",
+          "className": "hub-explorer-search-input",
+          "parent": "hub-explorer-search",
+          "box": [
+            59,
+            175.16,
+            471,
+            34
+          ],
+          "contentBox": [
+            471,
+            34
+          ],
+          "gap": "8px",
+          "parentGap": "normal",
+          "font": "13.44px / 20.16px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "20.16px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "5px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholder": "Search files...",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            471,
+            471,
+            34,
+            34
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "searchbox",
+          "axName": "Search files in this workspace",
+          "axState": {
+            "invalid": "false"
+          }
+        },
+        {
+          "id": "1",
+          "type": "checkbox",
+          "tag": "input",
+          "name": "Complete task: Calibrate the light meter",
+          "className": "project-task-checkbox",
+          "parent": "project-task-row hub-planned-task-row",
+          "box": [
+            48,
+            709.36,
+            16,
+            16
+          ],
+          "contentBox": [
+            14,
+            14
+          ],
+          "gap": "9px 12px",
+          "parentGap": "normal",
+          "font": "12.48px Arial",
+          "fontFamily": "Arial",
+          "fontSize": "12.48px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "1px solid rgb(102, 102, 102)",
+          "borderWidths": "1px",
+          "radius": "4px",
+          "ink": "rgb(255, 255, 255)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "",
+          "placeholderInk": "rgb(255, 255, 255)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(255, 255, 255) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "on",
+          "scroll": [
+            14,
+            14,
+            14,
+            14
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axRole": "checkbox",
+          "axName": "Complete task: Calibrate the light meter",
+          "axState": {
+            "invalid": "false",
+            "checked": "false"
+          }
+        },
+        {
+          "id": "2",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            854.47,
+            50.14,
+            75.17,
+            16.89
+          ],
+          "contentBox": [
+            75,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Observations",
+          "scroll": [
+            75,
+            75,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Observations",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "3",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "inline-title",
+          "parent": "cm-sizer",
+          "box": [
+            646,
+            110.19,
+            700,
+            31.06
+          ],
+          "contentBox": [
+            700,
+            31
+          ],
+          "gap": "normal",
+          "parentGap": "normal",
+          "font": "700 25.888px / 31.0656px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "25.888px",
+          "line": "31.0656px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(218, 218, 218)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Observations",
+          "scroll": [
+            700,
+            700,
+            32,
+            31
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Observations",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "4",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "cm-content cm-lineWrapping",
+          "parent": "cm-contentContainer",
+          "box": [
+            646,
+            154.19,
+            700,
+            678.81
+          ],
+          "contentBox": [
+            700,
+            285
+          ],
+          "gap": "normal",
+          "parentGap": "normal",
+          "font": "16px / 24px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "16px",
+          "line": "24px",
+          "padding": "0px 0px 394px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(218, 218, 218)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": true,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Synthetic one",
+          "scroll": [
+            700,
+            700,
+            679,
+            679
+          ],
+          "inert": false,
+          "role": "textbox",
+          "expanded": null,
+          "title": "",
+          "axValue": "Synthetic one",
+          "axRole": "textbox",
+          "axName": "",
+          "axState": {
+            "focused": true,
+            "readonly": false,
+            "required": false
+          }
+        }
+      ],
+      "groups": [],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    },
+    {
+      "view": "Resource",
+      "dialogs": [],
+      "rows": {
+        ".hub-context-search": true,
+        ".hub-explorer-tree": true,
+        ".notice": true,
+        ".workspace-leaf.mod-active": true,
+        ".markdown-preview-view": true,
+        ".hub-expansion-header-band": true,
+        ".hub-panel-identity": true,
+        ".hub-expansion-trigger": true,
+        ".hub-expansion-trigger svg": true,
+        ".hub-context-search input": true,
+        ".project-main-grid": true,
+        ".project-folder-stack": true,
+        ".hub-workspace-explorer": true,
+        ".hub-explorer-heading": true,
+        ".hub-explorer-body": true,
+        ".project-tasks": true,
+        ".project-progress": true,
+        ".status-bar": true,
+        ".hub-context-bar": true,
+        ".project-header": true,
+        ".hub-explorer-tree-row": true,
+        ".hub-workspace-explorer button": true,
+        ".resource-dashboard .hub-workspace-explorer": true,
+        ".resource-dashboard .project-tasks": true,
+        ".resource-dashboard .project-progress": true
+      },
+      "controls": [
+        {
+          "id": "0",
+          "type": "div",
+          "tag": "div",
+          "name": "",
+          "className": "view-header-title",
+          "parent": "view-header-title-container mod-at-start mod-fade mod-at-end",
+          "box": [
+            231.66,
+            50.14,
+            63.97,
+            16.89
+          ],
+          "contentBox": [
+            64,
+            17
+          ],
+          "gap": "4px",
+          "parentGap": "8px",
+          "font": "13px / 16.9px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13px",
+          "line": "16.9px",
+          "padding": "0px",
+          "minHeight": "auto",
+          "minWidth": "auto",
+          "border": "0px none rgb(179, 179, 179)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(179, 179, 179)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(28, 28, 28)",
+          "outerBacking": "rgb(28, 28, 28)",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "none",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(179, 179, 179) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "constraints": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "value": "Knowledge",
+          "scroll": [
+            64,
+            64,
+            17,
+            17
+          ],
+          "inert": false,
+          "role": null,
+          "expanded": null,
+          "title": "",
+          "axValue": "Knowledge",
+          "axRole": "generic",
+          "axName": "",
+          "axState": {}
+        },
+        {
+          "id": "1",
+          "type": "search",
+          "tag": "input",
+          "name": "Search Knowledge",
+          "className": "hub-context-search-input",
+          "parent": "hub-context-search",
+          "box": [
+            229.91,
+            204.23,
+            1151.09,
+            30
+          ],
+          "contentBox": [
+            1151,
+            30
+          ],
+          "gap": "10px",
+          "parentGap": "0px",
+          "font": "13.44px \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontFamily": "\"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+          "fontSize": "13.44px",
+          "line": "normal",
+          "padding": "0px",
+          "minHeight": "30px",
+          "minWidth": "0px",
+          "border": "0px none rgb(218, 218, 218)",
+          "borderWidths": "0px",
+          "radius": "0px",
+          "ink": "rgb(218, 218, 218)",
+          "surface": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(40, 40, 40)",
+          "outerBacking": "rgb(40, 40, 40)",
+          "placeholder": "Search Knowledge…",
+          "placeholderInk": "rgb(179, 179, 179)",
+          "accent": "auto",
+          "appearance": "auto",
+          "resize": "none",
+          "caret": "rgb(218, 218, 218)",
+          "outline": "rgb(218, 218, 218) none 0px",
+          "offset": "0px",
+          "focus": false,
+          "hover": false,
+          "disabled": false,
+          "readonly": false,
+          "checked": false,
+          "indeterminate": false,
+          "required": false,
+          "valid": true,
+          "validation": "",
+          "constraints": [
+            "",
+            "",
+            "",
+            -1
+          ],
+          "value": "",
+          "scroll": [
+            1151,
+            1151,
+            30,
+            30
+          ],
+          "inert": false,
+          "role": "combobox",
+          "expanded": "false",
+          "title": "",
+          "axRole": "combobox",
+          "axName": "Search Knowledge",
+          "axState": {
+            "invalid": "false",
+            "required": false,
+            "expanded": false
+          }
+        }
+      ],
+      "groups": [
+        {
+          "group": {
+            "tag": "div",
+            "name": "project-shortcuts hub-context-bar hub-dashboard-enter-row hub-task-workspace-nav",
+            "box": [
+              32,
+              197.23,
+              1364,
+              44
+            ],
+            "border": "1px solid rgb(51, 51, 51)",
+            "borderWidths": "1px",
+            "radius": "8px",
+            "padding": "6px 8px",
+            "gap": "0px",
+            "background": "rgb(40, 40, 40)"
+          },
+          "children": [
+            {
+              "tag": "div",
+              "name": "Workspace mode",
+              "box": [
+                41,
+                204.73,
+                146.91,
+                29
+              ],
+              "border": "",
+              "borderWidths": "0px 1px 0px 0px",
+              "radius": "0px",
+              "padding": "0px 12px 0px 0px",
+              "gap": "6px",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-search",
+              "box": [
+                195.91,
+                204.23,
+                1191.09,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px 6px",
+              "gap": "10px",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        },
+        {
+          "group": {
+            "tag": "div",
+            "name": "hub-context-search",
+            "box": [
+              195.91,
+              204.23,
+              1191.09,
+              30
+            ],
+            "border": "0px none rgb(218, 218, 218)",
+            "borderWidths": "0px",
+            "radius": "0px",
+            "padding": "0px 6px",
+            "gap": "10px",
+            "background": "rgba(0, 0, 0, 0)"
+          },
+          "children": [
+            {
+              "tag": "span",
+              "name": "hub-context-search-icon",
+              "box": [
+                201.91,
+                210.23,
+                18,
+                18
+              ],
+              "border": "0px none rgb(179, 179, 179)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "input",
+              "name": "Search Knowledge",
+              "box": [
+                229.91,
+                204.23,
+                1151.09,
+                30
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            },
+            {
+              "tag": "div",
+              "name": "hub-context-status",
+              "box": [
+                201.91,
+                218.73,
+                1,
+                1
+              ],
+              "border": "0px none rgb(218, 218, 218)",
+              "borderWidths": "0px",
+              "radius": "0px",
+              "padding": "0px",
+              "gap": "normal",
+              "background": "rgba(0, 0, 0, 0)"
+            }
+          ]
+        }
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "scale": 1,
+      "prefs": {},
+      "scheme": "dark",
+      "locale": "es-419",
+      "host": {
+        "size-2-1": "2px",
+        "size-4-1": "4px",
+        "size-4-2": "8px",
+        "size-4-3": "12px",
+        "size-4-4": "16px",
+        "size-4-6": "24px",
+        "size-4-8": "32px",
+        "size-4-12": "48px",
+        "input-height": "30px",
+        "checkbox-size": "16px",
+        "input-padding": "4px 8px",
+        "size-4-5": "20px"
+      }
+    }
+  ],
+  "homeAX": [
+    {
+      "role": "button",
+      "name": "The Oath"
+    },
+    {
+      "role": "button",
+      "name": "Quick Add"
+    },
+    {
+      "role": "button",
+      "name": "Inbox"
+    },
+    {
+      "role": "button",
+      "name": "Log progress"
+    },
+    {
+      "role": "button",
+      "name": "Daily brief: Today?s Daily Brief is not available yet."
+    },
+    {
+      "role": "button",
+      "name": "Settings"
+    },
+    {
+      "role": "button",
+      "name": "Overleaf"
+    },
+    {
+      "role": "button",
+      "name": "ChatGPT"
+    },
+    {
+      "role": "button",
+      "name": "Zotero"
+    },
+    {
+      "role": "button",
+      "name": "Atlas"
+    },
+    {
+      "role": "button",
+      "name": "Navegar atrás"
+    },
+    {
+      "role": "button",
+      "name": "Navegar adelante"
+    },
+    {
+      "role": "button",
+      "name": "Vista actual: lectura Clic para editar Ctrl+Clic para abrir en una nueva pestaña"
+    },
+    {
+      "role": "button",
+      "name": "Más opciones"
+    },
+    {
+      "role": "button",
+      "name": "Home"
+    },
+    {
+      "role": "button",
+      "name": "Go to last opened Project or Resource"
+    },
+    {
+      "role": "button",
+      "name": "Go to last opened file"
+    },
+    {
+      "role": "button",
+      "name": "Saved note-mode configurations"
+    },
+    {
+      "role": "button",
+      "name": "Delete Plan"
+    },
+    {
+      "role": "button",
+      "name": "Edit active Plan"
+    },
+    {
+      "role": "button",
+      "name": "Finish Plan"
+    },
+    {
+      "role": "button",
+      "name": "Hide Resources"
+    },
+    {
+      "role": "button",
+      "name": "Expand Calendar"
+    },
+    {
+      "role": "button",
+      "name": "Planner"
+    },
+    {
+      "role": "button",
+      "name": "New Plan"
+    },
+    {
+      "role": "button",
+      "name": "Expand Plan"
+    },
+    {
+      "role": "button",
+      "name": "Group by"
+    },
+    {
+      "role": "button",
+      "name": "Add task"
+    },
+    {
+      "role": "button",
+      "name": "Expand Tasks"
+    },
+    {
+      "role": "button",
+      "name": "Sort projects"
+    },
+    {
+      "role": "button",
+      "name": "New project"
+    },
+    {
+      "role": "button",
+      "name": "Expand Projects"
+    },
+    {
+      "role": "button",
+      "name": "Hub"
+    },
+    {
+      "role": "button",
+      "name": "Knowledge"
+    },
+    {
+      "role": "button",
+      "name": "Research"
+    },
+    {
+      "role": "button",
+      "name": "Explorations"
+    },
+    {
+      "role": "button",
+      "name": "Inspiration"
+    },
+    {
+      "role": "button",
+      "name": "Add report"
+    },
+    {
+      "role": "button",
+      "name": "Expand Progress"
+    },
+    {
+      "role": "button",
+      "name": "Reports"
+    },
+    {
+      "role": "button",
+      "name": "Tasks"
+    },
+    {
+      "role": "button",
+      "name": "Plans"
+    },
+    {
+      "role": "button",
+      "name": "Oaths"
+    },
+    {
+      "role": "button",
+      "name": "Activity"
+    },
+    {
+      "role": "button",
+      "name": "Agenda"
+    },
+    {
+      "role": "button",
+      "name": "Week"
+    },
+    {
+      "role": "button",
+      "name": "Month"
+    },
+    {
+      "role": "checkbox",
+      "name": "Complete task: Calibrate the light meter"
+    },
+    {
+      "role": "button",
+      "name": "Active (1)"
+    },
+    {
+      "role": "button",
+      "name": "Future (0)"
+    },
+    {
+      "role": "button",
+      "name": "Shelved (0)"
+    },
+    {
+      "role": "button",
+      "name": "Observations.md"
+    },
+    {
+      "role": "button",
+      "name": "Hub"
+    },
+    {
+      "role": "button",
+      "name": "Edit task: Calibrate the light meter"
+    },
+    {
+      "role": "checkbox",
+      "name": "Complete task: Calibrate the light meter"
+    },
+    {
+      "role": "button",
+      "name": "Calibrate the light meter"
+    }
+  ],
+  "unavailable": [
+    {
+      "view": "Quick Add",
+      "reason": "Shell method did not mount a modal"
+    },
+    {
+      "view": "Oath setup",
+      "reason": "Shell method did not mount a modal"
+    },
+    {
+      "view": "Log progress",
+      "reason": "Shell method did not mount a modal"
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+product,scheme,view,name,relationship,foreground,backing,ratio,threshold
+standalone,light,Home,Search Itacan,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Home,Search Itacan,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Home,Search Itacan,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Home,Search Itacan,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Home suggestions,Search Itacan,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Home suggestions,Search Itacan,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Home suggestions,Search Itacan,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Home suggestions,Search Itacan,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Home suggestions,Search Itacan,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task editor,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task editor,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task editor,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task editor,Title,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task editor,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Required title,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Required title,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Required title,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Required title,Title,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Required title,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task steps,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task steps,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task steps,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task steps,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task steps,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task steps,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task steps,Step text,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task steps,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Start date,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Start date,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Start date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Start date,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Start date,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Start date,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Start date,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Start date,Start date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Start date,Start date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Start date,Start date,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Start date,Start date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Entered date and time,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Entered date and time,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Entered date and time,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Entered date and time,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Entered date and time,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Start date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Start date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Entered date and time,Start date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Start time,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Entered date and time,Start time,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Entered date and time,Start time,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Entered date and time,Start time,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Due date,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Due date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Due date,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Due date,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Due date,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Due date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Due date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Due date,Due date,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Due date,Due date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Due time,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Due date,Due time,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Due date,Due time,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Until date,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Until date,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Until date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Until date,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Until date,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Until date,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Until date,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Until date,Until date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Until date,Until date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Until date,Until date,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Until date,Until date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Planned date,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Planned date,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Planned date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Planned date,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Planned date,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Planned date,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Planned date,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Planned date,Planned date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Planned date,Planned date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Planned date,Planned date,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Planned date,Planned date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Set importance,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Set importance,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Set importance,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Set importance,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Set importance,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Set importance,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Set importance,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Set importance,Set importance,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Set importance,Set importance,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Set importance,Set importance,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Set importance,Set importance,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Description,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Description,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Description,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Description,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Description,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Description,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Description,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Description,Description,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Description,Description,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Description,Description,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Description,Description,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Multiline editing,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Multiline editing,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Multiline editing,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Multiline editing,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Multiline editing,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Multiline editing,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Multiline editing,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Multiline editing,Description,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Multiline editing,Description,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Multiline editing,Description,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Multiline editing,Description,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Repeat task,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Repeat task,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Task Repeat task,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Task Repeat task,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Repeat task,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Repeat frequency,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Repeat frequency,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Repeat task,Repeat frequency,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task Repeat task,Repeat frequency,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Repeat interval,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task Repeat task,Repeat interval,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task Repeat task,Repeat interval,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Title,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Number exceeds maximum,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Number exceeds maximum,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Number exceeds maximum,Title,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Step text,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Number exceeds maximum,Step text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Number exceeds maximum,Step text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Repeat frequency,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Repeat frequency,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Number exceeds maximum,Repeat frequency,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Repeat interval,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Number exceeds maximum,Repeat interval,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Number exceeds maximum,Repeat interval,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Number exceeds maximum,Repeat interval,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task location,Workspace,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task location,Workspace,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task location,Workspace,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Task location,Workspace,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task location,Filter,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Task location,Filter,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Task location,Filter,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,New project,Name,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,New project,Name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,New project,Name,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,New project,Name,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Quick Add,Capture text,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Quick Add,Capture text,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Quick Add,Capture text,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Quick Add,Capture text,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Quick Add,Capture text,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Log progress,Reflection for Projects/Canopy survey,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Log progress,Reflection for Projects/Canopy survey,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Log progress,Reflection for Projects/Canopy survey,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Log progress,Reflection for Projects/Canopy survey,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Log progress,Reflection for Projects/Canopy survey,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Theme,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Theme,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Settings,Theme,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Settings,Theme,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Accent colour,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Accent colour,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Settings,Accent colour,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Text size,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Text size,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Settings,Text size,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Density,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Density,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Settings,Density,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Motion,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Settings,Motion,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Settings,Motion,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Theme,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Theme,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Keyboard selected value,Theme,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Accent colour,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Accent colour,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Keyboard selected value,Accent colour,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Text size,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Text size,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Keyboard selected value,Text size,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Keyboard selected value,Text size,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Density,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Density,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Keyboard selected value,Density,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Motion,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Keyboard selected value,Motion,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Keyboard selected value,Motion,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Default document mode,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Default document mode,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Document settings,Default document mode,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Saving,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Saving,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Document settings,Saving,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Reading width,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document settings,Reading width,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Document settings,Reading width,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Quick Add,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Quick Add,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Quick Add,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Save document,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Save document,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Save document,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Close tab,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Close tab,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Close tab,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Next tab,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Next tab,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Next tab,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Previous tab,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Previous tab,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Previous tab,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Open settings,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Shortcut recorder,Open settings,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Shortcut recorder,Open settings,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Workspace,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Workspace,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,The Oath,Workspace,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,The Oath,Workspace,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Start,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Start,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,The Oath,Start,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Fulfilment,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Fulfilment,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,The Oath,Fulfilment,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Duration in minutes,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,The Oath,Duration in minutes,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,The Oath,Duration in minutes,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Workspace,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Workspace,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled Oath,Workspace,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Scheduled Oath,Workspace,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Start,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Start,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled Oath,Start,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Scheduled start,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Scheduled start,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled Oath,Scheduled start,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Fulfilment,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Fulfilment,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled Oath,Fulfilment,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Duration in minutes,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled Oath,Duration in minutes,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled Oath,Duration in minutes,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Edit plan,Plan notes,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Edit plan,Plan notes,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Edit plan,Plan notes,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Edit plan,Plan notes,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Edit plan,Plan notes,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Plan picker,Filter items,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Plan picker,Filter items,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Plan picker,Filter items,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Plan picker,Filter items,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Plan picker,Filter items,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Plan picker,Workspace,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Plan picker,Workspace,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Plan picker,Workspace,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Resource,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Resource,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Resource,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Resource,Search Literature,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Resource,Search Literature,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Resource,Search Literature,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Resource,Search Literature,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 1440,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 1440,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scope focus 1440,Search scope,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Scope focus 1440,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 1440,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 1440,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scope focus 1440,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Scope focus 1440,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 1440,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 1440,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project search 1440,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 1440,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 1440,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project search 1440,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Project search 1440,Search this project,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Project search 1440,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 380,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 380,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scope focus 380,Search scope,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Scope focus 380,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 380,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scope focus 380,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scope focus 380,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Scope focus 380,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 380,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 380,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project search 380,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 380,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project search 380,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project search 380,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Project search 380,Search this project,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Project search 380,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Preview scope focus,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Preview scope focus,Search scope,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Preview scope focus,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Preview scope focus,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Preview scope focus,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Preview scope focus,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Preview search focus,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Preview search focus,Search this project,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Preview search focus,Search this project,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Preview search focus,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Preview search focus,Search this project,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Preview search focus,Search this project,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Changed search scope,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Changed search scope,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Changed search scope,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Changed search scope,Search current folder,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Changed search scope,Search current folder,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Changed search scope,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Changed search scope,Search current folder,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Changed search scope,Search current folder,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project suggestions,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project suggestions,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project suggestions,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project suggestions,Search current folder,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Project suggestions,Search current folder,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Project suggestions,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Project suggestions,Search current folder,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Project suggestions,Search current folder,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Roadmap milestone,Name,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Roadmap milestone,Name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Roadmap milestone,Name,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Roadmap milestone,Name,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Roadmap milestone,Milestone date,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Roadmap milestone,Milestone date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Roadmap milestone,Milestone date,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Create folder,Search scope,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Create folder,Search scope,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Create folder,Search scope,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Create folder,Search current folder,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Create folder,Search current folder,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Create folder,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Create folder,Search current folder,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Create folder,Item name,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Create folder,Item name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Create folder,Item name,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Create folder,Item name,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document rail,Search workspace files,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Document rail,Search workspace files,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Document rail,Search workspace files,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Document rail,Search workspace files,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Document editor,Search workspace files,border on exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+standalone,light,Document editor,Search workspace files,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Document editor,Search workspace files,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+standalone,light,Document editor,Search workspace files,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Save preset,Name,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Save preset,Name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Save preset,Name,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Save preset,Name,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Rename preset,Name,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Rename preset,Name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Rename preset,Name,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Rename preset,Name,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled task availability,Additional task,border on exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+standalone,light,Scheduled task availability,Additional task,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+standalone,light,Scheduled task availability,Additional task,focus on interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+standalone,light,Scheduled task availability,Additional task,border on interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+prototype,light,Home,Search Itacan,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Home,Search Itacan,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Project,Search this project,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Project,Search this project,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Project search focus,Search this project,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Project search focus,Search this project,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Project narrow,Search this project,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Project narrow,Search this project,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,File menu,Search this project,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,File menu,Search this project,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Desk,Search files in this workspace,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Desk,Search files in this workspace,placeholder,"(92, 92, 92)","(255, 255, 255)",6.687,4.5
+prototype,light,Resource,Search Knowledge,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Resource,Search Knowledge,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Task editing,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task checkbox hover,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task checkbox after Space,Task,value,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Task steps,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task steps,New step,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task steps,New step,placeholder,"(92, 92, 92)","(246, 246, 246)",6.188,4.5
+prototype,light,Task Add start date,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task Add start date,Start date,border on exterior,"(92, 92, 92)","(255, 255, 255)",6.687,3
+prototype,light,Task Add start date,Start date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Task Add start date,Start date,border on interior,"(92, 92, 92)","(255, 255, 255)",6.687,3
+prototype,light,Task Add due date,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task Add due date,Due date,border on exterior,"(92, 92, 92)","(255, 255, 255)",6.687,3
+prototype,light,Task Add due date,Due date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Task Add due date,Due date,border on interior,"(92, 92, 92)","(255, 255, 255)",6.687,3
+prototype,light,Task Set importance,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task Add description,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task Add description,Description,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Task Add description,Description,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Task Add description,Description,placeholder,"(92, 92, 92)","(255, 255, 255)",6.687,4.5
+prototype,light,Task Add description,Description,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Task Assign to Phase,Task,value,"(34, 34, 34)","(246, 246, 246)",14.722,4.5
+prototype,light,Task Assign to Phase,Description,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Task Assign to Phase,Description,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Task Assign to Phase,Description,placeholder,"(92, 92, 92)","(255, 255, 255)",6.687,4.5
+prototype,light,Task Assign to Phase,Description,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Planner,Planner date,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Planner,Planner date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Planner,Planner date,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Roadmap milestone,Title,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Roadmap milestone,Title,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Roadmap milestone,Title,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Roadmap milestone,Date,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Roadmap milestone,Date,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Roadmap milestone,Date,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Project name,Project name,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Project name,Project name,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Project name,Project name,placeholder,"(92, 92, 92)","(255, 255, 255)",6.687,4.5
+prototype,light,Project name,Project name,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Quick Add,Write something,border on exterior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+prototype,light,Quick Add,Write something,value,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+prototype,light,Quick Add,Write something,placeholder,"(92, 92, 92)","(255, 255, 255)",6.687,4.5
+prototype,light,Quick Add,Write something,border on interior,"(228, 228, 228)","(255, 255, 255)",1.271,3
+standalone,dark,Home,Search Itacan,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Home,Search Itacan,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Home,Search Itacan,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Home,Search Itacan,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Home suggestions,Search Itacan,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Home suggestions,Search Itacan,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Home suggestions,Search Itacan,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Home suggestions,Search Itacan,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Home suggestions,Search Itacan,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task editor,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task editor,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task editor,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task editor,Title,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task editor,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Required title,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Required title,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Required title,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Required title,Title,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Required title,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task steps,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task steps,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task steps,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task steps,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task steps,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task steps,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task steps,Step text,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task steps,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Start date,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Start date,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Start date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Start date,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Start date,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Start date,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Start date,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Start date,Start date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Start date,Start date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Start date,Start date,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Start date,Start date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Entered date and time,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Entered date and time,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Entered date and time,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Entered date and time,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Entered date and time,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Entered date and time,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Entered date and time,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Entered date and time,Start date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Entered date and time,Start date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Entered date and time,Start date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Entered date and time,Start time,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Entered date and time,Start time,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Entered date and time,Start time,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Entered date and time,Start time,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Due date,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Due date,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Due date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Due date,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Due date,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Due date,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Due date,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Due date,Due date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Due date,Due date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Due date,Due date,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Due date,Due date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Due date,Due time,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Due date,Due time,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Due date,Due time,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Until date,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Until date,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Until date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Until date,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Until date,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Until date,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Until date,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Until date,Until date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Until date,Until date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Until date,Until date,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Until date,Until date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Planned date,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Planned date,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Planned date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Planned date,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Planned date,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Planned date,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Planned date,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Planned date,Planned date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Planned date,Planned date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Planned date,Planned date,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Planned date,Planned date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Set importance,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Set importance,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Set importance,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Set importance,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Set importance,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Set importance,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Set importance,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Set importance,Set importance,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Set importance,Set importance,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Set importance,Set importance,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Set importance,Set importance,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Description,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Description,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Description,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Description,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Description,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Description,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Description,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Description,Description,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Description,Description,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Description,Description,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Description,Description,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Multiline editing,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Multiline editing,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Multiline editing,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Multiline editing,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Multiline editing,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Multiline editing,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Multiline editing,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Multiline editing,Description,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Multiline editing,Description,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Multiline editing,Description,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Multiline editing,Description,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Repeat task,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Repeat task,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Repeat task,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Task Repeat task,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Repeat task,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Repeat task,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Repeat task,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Repeat task,Repeat frequency,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Repeat task,Repeat frequency,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Repeat task,Repeat frequency,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task Repeat task,Repeat frequency,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task Repeat task,Repeat interval,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task Repeat task,Repeat interval,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task Repeat task,Repeat interval,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Number exceeds maximum,Title,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Number exceeds maximum,Title,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Number exceeds maximum,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Number exceeds maximum,Title,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Number exceeds maximum,Step text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Number exceeds maximum,Step text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Number exceeds maximum,Step text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Number exceeds maximum,Repeat frequency,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Number exceeds maximum,Repeat frequency,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Number exceeds maximum,Repeat frequency,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Number exceeds maximum,Repeat interval,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Number exceeds maximum,Repeat interval,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Number exceeds maximum,Repeat interval,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Number exceeds maximum,Repeat interval,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task location,Workspace,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task location,Workspace,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task location,Workspace,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Task location,Workspace,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Task location,Filter,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Task location,Filter,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Task location,Filter,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,New project,Name,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,New project,Name,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,New project,Name,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,New project,Name,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Quick Add,Capture text,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Quick Add,Capture text,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Quick Add,Capture text,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Quick Add,Capture text,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Quick Add,Capture text,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Log progress,Reflection for Projects/Canopy survey,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Log progress,Reflection for Projects/Canopy survey,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Log progress,Reflection for Projects/Canopy survey,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Log progress,Reflection for Projects/Canopy survey,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Log progress,Reflection for Projects/Canopy survey,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Settings,Theme,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Settings,Theme,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Settings,Theme,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Settings,Theme,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Settings,Accent colour,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Settings,Accent colour,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Settings,Accent colour,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Settings,Text size,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Settings,Text size,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Settings,Text size,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Settings,Density,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Settings,Density,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Settings,Density,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Settings,Motion,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Settings,Motion,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Settings,Motion,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Keyboard selected value,Theme,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Keyboard selected value,Theme,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Keyboard selected value,Theme,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Keyboard selected value,Accent colour,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Keyboard selected value,Accent colour,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Keyboard selected value,Accent colour,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Keyboard selected value,Text size,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Keyboard selected value,Text size,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Keyboard selected value,Text size,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Keyboard selected value,Text size,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Keyboard selected value,Density,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Keyboard selected value,Density,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Keyboard selected value,Density,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Keyboard selected value,Motion,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Keyboard selected value,Motion,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Keyboard selected value,Motion,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Document settings,Default document mode,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Document settings,Default document mode,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Document settings,Default document mode,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Document settings,Saving,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Document settings,Saving,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Document settings,Saving,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Document settings,Reading width,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Document settings,Reading width,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Document settings,Reading width,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Quick Add,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Quick Add,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Quick Add,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Save document,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Save document,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Save document,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Close tab,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Close tab,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Close tab,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Next tab,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Next tab,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Next tab,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Previous tab,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Previous tab,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Previous tab,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Shortcut recorder,Open settings,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Shortcut recorder,Open settings,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Shortcut recorder,Open settings,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,The Oath,Workspace,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,The Oath,Workspace,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,The Oath,Workspace,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,The Oath,Workspace,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,The Oath,Start,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,The Oath,Start,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,The Oath,Start,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,The Oath,Fulfilment,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,The Oath,Fulfilment,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,The Oath,Fulfilment,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,The Oath,Duration in minutes,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,The Oath,Duration in minutes,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,The Oath,Duration in minutes,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled Oath,Workspace,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled Oath,Workspace,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled Oath,Workspace,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Scheduled Oath,Workspace,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled Oath,Start,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled Oath,Start,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled Oath,Start,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled Oath,Scheduled start,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled Oath,Scheduled start,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled Oath,Scheduled start,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled Oath,Fulfilment,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled Oath,Fulfilment,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled Oath,Fulfilment,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled Oath,Duration in minutes,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled Oath,Duration in minutes,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled Oath,Duration in minutes,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Edit plan,Plan notes,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Edit plan,Plan notes,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Edit plan,Plan notes,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Edit plan,Plan notes,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Edit plan,Plan notes,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Plan picker,Filter items,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Plan picker,Filter items,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Plan picker,Filter items,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Plan picker,Filter items,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Plan picker,Filter items,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Plan picker,Workspace,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Plan picker,Workspace,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Plan picker,Workspace,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Resource,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Resource,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Resource,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Resource,Search Literature,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Resource,Search Literature,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Resource,Search Literature,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Resource,Search Literature,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 1440,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 1440,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scope focus 1440,Search scope,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Scope focus 1440,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 1440,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 1440,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scope focus 1440,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Scope focus 1440,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 1440,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 1440,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project search 1440,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 1440,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 1440,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project search 1440,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Project search 1440,Search this project,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Project search 1440,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 380,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 380,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scope focus 380,Search scope,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Scope focus 380,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 380,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scope focus 380,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scope focus 380,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Scope focus 380,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 380,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 380,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project search 380,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 380,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project search 380,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project search 380,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Project search 380,Search this project,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Project search 380,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Preview scope focus,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Preview scope focus,Search scope,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Preview scope focus,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Preview scope focus,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Preview scope focus,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Preview scope focus,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Preview search focus,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Preview search focus,Search this project,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Preview search focus,Search this project,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Preview search focus,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Preview search focus,Search this project,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Preview search focus,Search this project,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Changed search scope,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Changed search scope,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Changed search scope,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Changed search scope,Search current folder,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Changed search scope,Search current folder,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Changed search scope,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Changed search scope,Search current folder,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Changed search scope,Search current folder,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project suggestions,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project suggestions,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project suggestions,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project suggestions,Search current folder,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Project suggestions,Search current folder,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Project suggestions,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Project suggestions,Search current folder,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Project suggestions,Search current folder,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Roadmap milestone,Name,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Roadmap milestone,Name,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Roadmap milestone,Name,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Roadmap milestone,Name,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Roadmap milestone,Milestone date,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Roadmap milestone,Milestone date,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Roadmap milestone,Milestone date,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Create folder,Search scope,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Create folder,Search scope,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Create folder,Search scope,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Create folder,Search current folder,border on exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Create folder,Search current folder,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Create folder,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Create folder,Search current folder,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Create folder,Item name,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Create folder,Item name,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Create folder,Item name,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Create folder,Item name,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Document rail,Search workspace files,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Document rail,Search workspace files,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Document rail,Search workspace files,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Document rail,Search workspace files,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Document editor,Search workspace files,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Document editor,Search workspace files,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Document editor,Search workspace files,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+standalone,dark,Document editor,Search workspace files,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Save preset,Name,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Save preset,Name,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Save preset,Name,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Save preset,Name,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Rename preset,Name,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Rename preset,Name,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Rename preset,Name,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Rename preset,Name,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+standalone,dark,Scheduled task availability,Additional task,border on exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+standalone,dark,Scheduled task availability,Additional task,value,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+standalone,dark,Scheduled task availability,Additional task,focus on interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+standalone,dark,Scheduled task availability,Additional task,border on interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+prototype,dark,Home,Search Itacan,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Home,Search Itacan,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Project,Search this project,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Project,Search this project,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Project search focus,Search this project,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Project search focus,Search this project,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Project narrow,Search this project,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Project narrow,Search this project,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,File menu,Search this project,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,File menu,Search this project,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Desk,Search files in this workspace,value,"(218, 218, 218)","(28, 28, 28)",12.191,4.5
+prototype,dark,Desk,Search files in this workspace,placeholder,"(179, 179, 179)","(28, 28, 28)",8.128,4.5
+prototype,dark,Resource,Search Knowledge,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Resource,Search Knowledge,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Task editing,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task checkbox hover,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task checkbox after Space,Task,value,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Task steps,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task steps,New step,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task steps,New step,placeholder,"(179, 179, 179)","(40, 40, 40)",7.032,4.5
+prototype,dark,Task Add start date,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task Add start date,Start date,border on exterior,"(179, 179, 179)","(28, 28, 28)",8.128,3
+prototype,dark,Task Add start date,Start date,value,"(218, 218, 218)","(28, 28, 28)",12.191,4.5
+prototype,dark,Task Add start date,Start date,border on interior,"(179, 179, 179)","(28, 28, 28)",8.128,3
+prototype,dark,Task Add due date,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task Add due date,Due date,border on exterior,"(179, 179, 179)","(28, 28, 28)",8.128,3
+prototype,dark,Task Add due date,Due date,value,"(218, 218, 218)","(28, 28, 28)",12.191,4.5
+prototype,dark,Task Add due date,Due date,border on interior,"(179, 179, 179)","(28, 28, 28)",8.128,3
+prototype,dark,Task Set importance,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task Add description,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task Add description,Description,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Task Add description,Description,value,"(218, 218, 218)","(28, 28, 28)",12.191,4.5
+prototype,dark,Task Add description,Description,placeholder,"(179, 179, 179)","(28, 28, 28)",8.128,4.5
+prototype,dark,Task Add description,Description,border on interior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Task Assign to Phase,Task,value,"(218, 218, 218)","(40, 40, 40)",10.546,4.5
+prototype,dark,Task Assign to Phase,Description,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Task Assign to Phase,Description,value,"(218, 218, 218)","(28, 28, 28)",12.191,4.5
+prototype,dark,Task Assign to Phase,Description,placeholder,"(179, 179, 179)","(28, 28, 28)",8.128,4.5
+prototype,dark,Task Assign to Phase,Description,border on interior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Planner,Planner date,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Planner,Planner date,value,"(218, 218, 218)","(46, 46, 46)",9.714,4.5
+prototype,dark,Planner,Planner date,border on interior,"(51, 51, 51)","(46, 46, 46)",1.075,3
+prototype,dark,Roadmap milestone,Title,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Roadmap milestone,Title,value,"(218, 218, 218)","(46, 46, 46)",9.714,4.5
+prototype,dark,Roadmap milestone,Title,border on interior,"(51, 51, 51)","(46, 46, 46)",1.075,3
+prototype,dark,Roadmap milestone,Date,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Roadmap milestone,Date,value,"(218, 218, 218)","(46, 46, 46)",9.714,4.5
+prototype,dark,Roadmap milestone,Date,border on interior,"(51, 51, 51)","(46, 46, 46)",1.075,3
+prototype,dark,Project name,Project name,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Project name,Project name,value,"(218, 218, 218)","(46, 46, 46)",9.714,4.5
+prototype,dark,Project name,Project name,placeholder,"(179, 179, 179)","(46, 46, 46)",6.477,4.5
+prototype,dark,Project name,Project name,border on interior,"(51, 51, 51)","(46, 46, 46)",1.075,3
+prototype,dark,Quick Add,Write something,border on exterior,"(51, 51, 51)","(28, 28, 28)",1.349,3
+prototype,dark,Quick Add,Write something,value,"(218, 218, 218)","(46, 46, 46)",9.714,4.5
+prototype,dark,Quick Add,Write something,placeholder,"(179, 179, 179)","(46, 46, 46)",6.477,4.5
+prototype,dark,Quick Add,Write something,border on interior,"(51, 51, 51)","(46, 46, 46)",1.075,3

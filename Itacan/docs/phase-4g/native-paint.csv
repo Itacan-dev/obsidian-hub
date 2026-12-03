@@ -1,0 +1,23 @@
+scheme,part,adjacent,core RGB,background RGB,ratio,core pixels
+light,date indicator core,field,"(0, 0, 0)","(255, 255, 255)",21.0,20
+light,time indicator core,field,"(0, 0, 0)","(255, 255, 255)",21.0,7
+light,select indicator core,field,"(34, 34, 34)","(255, 255, 255)",15.91,8
+light,"Theme default checkbox focus, checked=true",outer panel,"(104, 67, 188)","(246, 246, 246)",6.233,88
+light,"Theme default checkbox focus, checked=true",interior fill,"(104, 67, 188)","(130, 84, 232)",1.406,88
+light,"Theme default checkbox focus, checked=false",outer panel,"(104, 67, 188)","(246, 246, 246)",6.233,88
+light,"Theme default checkbox focus, checked=false",interior fill,"(104, 67, 188)","(255, 255, 255)",6.736,88
+light,"Blue checkbox focus, checked=true",outer panel,"(104, 67, 188)","(246, 246, 246)",6.233,88
+light,"Blue checkbox focus, checked=true",interior fill,"(104, 67, 188)","(52, 103, 152)",1.135,88
+light,"Blue checkbox focus, checked=false",outer panel,"(104, 67, 188)","(246, 246, 246)",6.233,88
+light,"Blue checkbox focus, checked=false",interior fill,"(104, 67, 188)","(255, 255, 255)",6.736,88
+dark,date indicator core,field,"(255, 255, 255)","(28, 28, 28)",17.042,20
+dark,time indicator core,field,"(255, 255, 255)","(28, 28, 28)",17.042,7
+dark,select indicator core,field,"(224, 224, 224)","(28, 28, 28)",12.91,8
+dark,"Theme default checkbox focus, checked=true",outer panel,"(187, 160, 255)","(40, 40, 40)",6.729,88
+dark,"Theme default checkbox focus, checked=true",interior fill,"(187, 160, 255)","(130, 84, 232)",2.187,88
+dark,"Theme default checkbox focus, checked=false",outer panel,"(187, 160, 255)","(40, 40, 40)",6.729,88
+dark,"Theme default checkbox focus, checked=false",interior fill,"(187, 160, 255)","(59, 59, 59)",5.113,88
+dark,"Blue checkbox focus, checked=true",outer panel,"(187, 160, 255)","(40, 40, 40)",6.729,88
+dark,"Blue checkbox focus, checked=true",interior fill,"(187, 160, 255)","(135, 183, 231)",1.039,88
+dark,"Blue checkbox focus, checked=false",outer panel,"(187, 160, 255)","(40, 40, 40)",6.729,88
+dark,"Blue checkbox focus, checked=false",interior fill,"(187, 160, 255)","(59, 59, 59)",5.113,88

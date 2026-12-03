@@ -1,0 +1,4076 @@
+[
+  {
+    "view": "Task editing",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Add start date"
+      ],
+      [
+        "button",
+        "Add due date"
+      ],
+      [
+        "button",
+        "Set importance"
+      ],
+      [
+        "button",
+        "Add description"
+      ],
+      [
+        "button",
+        "Delete task"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save"
+      ],
+      [
+        "checkbox",
+        "Complete task: Task"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Add steps"
+      ],
+      [
+        "button",
+        "Change task location: Fixture / Folder / Note.md"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-task-dialog-actions": true,
+      ".hub-task-dialog-actions button": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal textarea": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          366.63,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          358.63,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task checkbox hover",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          366.63,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(179, 179, 179)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": true,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          358.63,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task checkbox after Space",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row is-completed",
+        "box": [
+          482,
+          366.63,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(166, 138, 249)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgb(166, 138, 249)",
+        "backing": "rgb(166, 138, 249)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(153, 153, 153) solid 2px",
+        "offset": "2px",
+        "focus": true,
+        "hover": true,
+        "disabled": false,
+        "readonly": false,
+        "checked": true,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          15,
+          14,
+          15,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "checked": "true"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          358.63,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(179, 179, 179)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(179, 179, 179)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(179, 179, 179) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task steps",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "2",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "New step complete",
+        "className": "",
+        "parent": "hub-task-step-item hub-task-step-draft",
+        "box": [
+          502,
+          405.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "label": "",
+        "labelBox": [
+          502,
+          400.89,
+          463,
+          24
+        ],
+        "gap": "8px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "labelFont": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "50%",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "New step complete",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "3",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "New step",
+        "className": "hub-task-card-edit-input",
+        "parent": "hub-task-step-text",
+        "box": [
+          526,
+          403.89,
+          415,
+          17.45
+        ],
+        "contentBox": [
+          415,
+          17
+        ],
+        "gap": "normal",
+        "parentGap": "8px",
+        "font": "12.48px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "17.472px",
+        "padding": "0px",
+        "minHeight": "17.4531px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "Describe this step...",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          415,
+          415,
+          17,
+          17
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "New step",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task Add start date",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "2",
+        "type": "date",
+        "tag": "input",
+        "name": "Start date",
+        "className": "",
+        "parent": "hub-task-date-surface is-empty is-native-editing",
+        "box": [
+          510,
+          465.89,
+          206,
+          36
+        ],
+        "contentBox": [
+          149,
+          26
+        ],
+        "gap": "normal",
+        "parentGap": "8px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "17.472px",
+        "padding": "4px 27px 4px 28px",
+        "minHeight": "36px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(179, 179, 179)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          204,
+          204,
+          34,
+          34
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "Date",
+        "axName": "Start date",
+        "axState": {
+          "invalid": "false"
+        }
+      },
+      {
+        "id": "3",
+        "type": "time",
+        "tag": "input",
+        "name": "Start date time",
+        "className": "",
+        "parent": "hub-task-date-surface is-empty is-disabled",
+        "box": [
+          724,
+          465.89,
+          206,
+          36
+        ],
+        "contentBox": [
+          149,
+          26
+        ],
+        "gap": "normal",
+        "parentGap": "8px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "17.472px",
+        "padding": "4px 27px 4px 28px",
+        "minHeight": "36px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgba(0, 0, 0, 0)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgba(0, 0, 0, 0)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgba(0, 0, 0, 0) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          204,
+          204,
+          34,
+          34
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "InputTime",
+        "axName": "Start date time",
+        "axState": {
+          "disabled": true,
+          "invalid": "false"
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task Add due date",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "2",
+        "type": "date",
+        "tag": "input",
+        "name": "Due date",
+        "className": "",
+        "parent": "hub-task-date-surface is-empty is-native-editing",
+        "box": [
+          510,
+          497.89,
+          206,
+          36
+        ],
+        "contentBox": [
+          149,
+          26
+        ],
+        "gap": "normal",
+        "parentGap": "8px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "17.472px",
+        "padding": "4px 27px 4px 28px",
+        "minHeight": "36px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(179, 179, 179)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          204,
+          204,
+          34,
+          34
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "Date",
+        "axName": "Due date",
+        "axState": {
+          "invalid": "false"
+        }
+      },
+      {
+        "id": "3",
+        "type": "time",
+        "tag": "input",
+        "name": "Due date time",
+        "className": "",
+        "parent": "hub-task-date-surface is-empty is-disabled",
+        "box": [
+          724,
+          497.89,
+          206,
+          36
+        ],
+        "contentBox": [
+          149,
+          26
+        ],
+        "gap": "normal",
+        "parentGap": "8px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "17.472px",
+        "padding": "4px 27px 4px 28px",
+        "minHeight": "36px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgba(0, 0, 0, 0)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgba(0, 0, 0, 0)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgba(0, 0, 0, 0) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          204,
+          204,
+          34,
+          34
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "InputTime",
+        "axName": "Due date time",
+        "axState": {
+          "disabled": true,
+          "invalid": "false"
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task Set importance",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task Add description",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "2",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Description",
+        "className": "hub-task-description",
+        "parent": "hub-task-config-section hub-button-scope hub-capture-form-scope hub-task-description-editor",
+        "box": [
+          510,
+          561.89,
+          420,
+          96
+        ],
+        "contentBox": [
+          398,
+          78
+        ],
+        "gap": "normal",
+        "parentGap": "normal",
+        "font": "13.44px / 20.16px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "20.16px",
+        "padding": "8px 10px",
+        "minHeight": "90px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(28, 28, 28)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "Add a description...",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "vertical",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          418,
+          418,
+          94,
+          94
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "Description",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Task Assign to Phase",
+    "mounted": true,
+    "rows": {},
+    "controls": [
+      {
+        "id": "0",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "Complete task: Task",
+        "className": "project-task-checkbox",
+        "parent": "project-task-row hub-planned-task-row",
+        "box": [
+          482,
+          342.89,
+          16,
+          16
+        ],
+        "contentBox": [
+          14,
+          14
+        ],
+        "gap": "0px 12px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Complete task: Task",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      },
+      {
+        "id": "1",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Task",
+        "className": "hub-task-title-input hub-task-card-edit-input",
+        "parent": "project-task-text hub-task-markdown",
+        "box": [
+          510,
+          334.89,
+          455,
+          18
+        ],
+        "contentBox": [
+          455,
+          18
+        ],
+        "gap": "normal",
+        "parentGap": "normal 0px",
+        "font": "13.44px / 18.144px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "18.144px",
+        "padding": "0px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(40, 40, 40)",
+        "outerBacking": "rgb(40, 40, 40)",
+        "placeholder": "",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "Task",
+        "scroll": [
+          455,
+          455,
+          18,
+          18
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Task",
+        "axRole": "textbox",
+        "axName": "Task",
+        "axState": {
+          "invalid": "false",
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "2",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Description",
+        "className": "hub-task-description",
+        "parent": "hub-task-config-section hub-button-scope hub-capture-form-scope hub-task-description-editor",
+        "box": [
+          510,
+          561.89,
+          420,
+          96
+        ],
+        "contentBox": [
+          398,
+          78
+        ],
+        "gap": "normal",
+        "parentGap": "normal",
+        "font": "13.44px / 20.16px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "13.44px",
+        "line": "20.16px",
+        "padding": "8px 10px",
+        "minHeight": "90px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(28, 28, 28)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "Add a description...",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "vertical",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          418,
+          418,
+          94,
+          94
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "Description",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Settings",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Reset colors to Default"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Custom colors are not available yet"
+      ],
+      [
+        "button",
+        "System"
+      ],
+      [
+        "button",
+        "Light"
+      ],
+      [
+        "button",
+        "Dark"
+      ],
+      [
+        "button",
+        "Small"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Large"
+      ],
+      [
+        "button",
+        "Comfortable"
+      ],
+      [
+        "button",
+        "Default"
+      ],
+      [
+        "button",
+        "Compact"
+      ],
+      [
+        "button",
+        "Full"
+      ],
+      [
+        "button",
+        "Reduced"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-settings-header": true,
+      ".hub-settings-body": true,
+      ".hub-settings-panel": true,
+      ".hub-modal-separator": true,
+      ".modal select": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "select-one",
+        "tag": "select",
+        "name": "Theme pack",
+        "className": "dropdown",
+        "parent": "hub-settings-row-control",
+        "box": [
+          999,
+          342.81,
+          174,
+          30
+        ],
+        "contentBox": [
+          134.064,
+          30
+        ],
+        "gap": "normal",
+        "parentGap": "12px 20px",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "16.224px",
+        "padding": "0px 29.952px 0px 9.984px",
+        "minHeight": "0px",
+        "minWidth": "174px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(51, 51, 51)",
+        "backing": "rgb(51, 51, 51)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "value": "Default",
+        "scroll": [
+          174,
+          174,
+          30,
+          30
+        ],
+        "inert": false,
+        "options": [
+          [
+            "Default",
+            false
+          ]
+        ],
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Default",
+        "axRole": "combobox",
+        "axName": "Theme pack",
+        "axState": {
+          "disabled": true,
+          "invalid": "false",
+          "expanded": false
+        }
+      },
+      {
+        "id": "1",
+        "type": "select-one",
+        "tag": "select",
+        "name": "Interface font",
+        "className": "dropdown",
+        "parent": "hub-settings-row-control",
+        "box": [
+          999,
+          821.47,
+          174,
+          30
+        ],
+        "contentBox": [
+          134.064,
+          30
+        ],
+        "gap": "normal",
+        "parentGap": "12px 20px",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "16.224px",
+        "padding": "0px 29.952px 0px 9.984px",
+        "minHeight": "0px",
+        "minWidth": "174px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(51, 51, 51)",
+        "backing": "rgb(51, 51, 51)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "value": "Default (system)",
+        "scroll": [
+          174,
+          174,
+          30,
+          30
+        ],
+        "inert": false,
+        "options": [
+          [
+            "Default (system)",
+            false
+          ]
+        ],
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Default (system)",
+        "axRole": "combobox",
+        "axName": "Interface font",
+        "axState": {
+          "disabled": true,
+          "invalid": "false",
+          "expanded": false
+        }
+      },
+      {
+        "id": "2",
+        "type": "select-one",
+        "tag": "select",
+        "name": "Editor font",
+        "className": "dropdown",
+        "parent": "hub-settings-row-control",
+        "box": [
+          999,
+          871.47,
+          174,
+          30
+        ],
+        "contentBox": [
+          134.064,
+          30
+        ],
+        "gap": "normal",
+        "parentGap": "12px 20px",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "16.224px",
+        "padding": "0px 29.952px 0px 9.984px",
+        "minHeight": "0px",
+        "minWidth": "174px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(51, 51, 51)",
+        "backing": "rgb(51, 51, 51)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "value": "Default (monospace)",
+        "scroll": [
+          174,
+          174,
+          30,
+          30
+        ],
+        "inert": false,
+        "options": [
+          [
+            "Default (monospace)",
+            false
+          ]
+        ],
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Default (monospace)",
+        "axRole": "combobox",
+        "axName": "Editor font",
+        "axState": {
+          "disabled": true,
+          "invalid": "false",
+          "expanded": false
+        }
+      },
+      {
+        "id": "3",
+        "type": "select-one",
+        "tag": "select",
+        "name": "Corner style",
+        "className": "dropdown",
+        "parent": "hub-settings-row-control",
+        "box": [
+          999,
+          1087.27,
+          174,
+          30
+        ],
+        "contentBox": [
+          134.064,
+          30
+        ],
+        "gap": "normal",
+        "parentGap": "12px 20px",
+        "font": "12.48px / 16.224px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "16.224px",
+        "padding": "0px 29.952px 0px 9.984px",
+        "minHeight": "0px",
+        "minWidth": "174px",
+        "border": "0px none rgb(218, 218, 218)",
+        "borderWidths": "0px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(51, 51, 51)",
+        "backing": "rgb(51, 51, 51)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": true,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "value": "Default",
+        "scroll": [
+          174,
+          174,
+          30,
+          30
+        ],
+        "inert": false,
+        "options": [
+          [
+            "Default",
+            false
+          ]
+        ],
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "Default",
+        "axRole": "combobox",
+        "axName": "Corner style",
+        "axState": {
+          "disabled": true,
+          "invalid": "false",
+          "expanded": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Confirmation",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Remove"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-capture-confirmation": true,
+      ".modal button.mod-warning": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true
+    },
+    "controls": [],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Planner",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "New Plan"
+      ],
+      [
+        "button",
+        "Focused"
+      ],
+      [
+        "button",
+        "Full day"
+      ],
+      [
+        "button",
+        "Previous day"
+      ],
+      [
+        "button",
+        "Next day"
+      ],
+      [
+        "button",
+        "Mostrar el selector de fechas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-planner-window": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "date",
+        "tag": "input",
+        "name": "Planner date",
+        "className": "",
+        "parent": "hub-plans-day-navigation",
+        "box": [
+          668.83,
+          778.5,
+          102.33,
+          28
+        ],
+        "contentBox": [
+          72,
+          18
+        ],
+        "gap": "4px",
+        "parentGap": "8px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "4px 4px 4px 24px",
+        "minHeight": "auto",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(46, 46, 46)",
+        "backing": "rgb(46, 46, 46)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "2026-12-03",
+        "scroll": [
+          100,
+          100,
+          26,
+          26
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "2026-12-03",
+        "axRole": "Date",
+        "axName": "Planner date",
+        "axState": {
+          "invalid": "false"
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Roadmap milestone",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Add milestone"
+      ],
+      [
+        "checkbox",
+        "Achieved"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Mostrar el selector de fechas"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-task-dialog-actions": true,
+      ".hub-task-dialog-actions button": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "text",
+        "tag": "input",
+        "name": "Title",
+        "className": "",
+        "parent": "",
+        "box": [
+          397,
+          410.39,
+          646,
+          40
+        ],
+        "contentBox": [
+          628,
+          30
+        ],
+        "label": "Title",
+        "labelBox": [
+          397,
+          384.92,
+          646,
+          53.47
+        ],
+        "gap": "normal",
+        "parentGap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "labelFont": "13.44px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "padding": "4px 8px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(46, 46, 46)",
+        "backing": "rgb(46, 46, 46)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": true,
+        "valid": false,
+        "validation": "Completa este campo",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          644,
+          644,
+          38,
+          38
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "Title",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": true
+        }
+      },
+      {
+        "id": "1",
+        "type": "date",
+        "tag": "input",
+        "name": "Date",
+        "className": "",
+        "parent": "",
+        "box": [
+          397,
+          501.33,
+          127,
+          40
+        ],
+        "contentBox": [
+          93,
+          30
+        ],
+        "label": "Date",
+        "labelBox": [
+          397,
+          475.86,
+          127,
+          65.47
+        ],
+        "gap": "normal",
+        "parentGap": "20px",
+        "font": "",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "labelFont": "13.44px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "padding": "4px 8px 4px 24px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(46, 46, 46)",
+        "backing": "rgb(46, 46, 46)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(218, 218, 218)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": true,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "2026-12-03",
+        "scroll": [
+          125,
+          125,
+          38,
+          38
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axValue": "2026-12-03",
+        "axRole": "Date",
+        "axName": "Date",
+        "axState": {
+          "invalid": "false"
+        }
+      },
+      {
+        "id": "2",
+        "type": "checkbox",
+        "tag": "input",
+        "name": "",
+        "className": "",
+        "parent": "hub-milestone-achieved-label",
+        "box": [
+          397,
+          568.03,
+          15,
+          15
+        ],
+        "contentBox": [
+          13,
+          13
+        ],
+        "label": "",
+        "labelBox": [
+          397,
+          566.8,
+          646,
+          17.47
+        ],
+        "gap": "8px",
+        "parentGap": "normal",
+        "font": "12.48px Arial",
+        "fontFamily": "Arial",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "labelFont": "13.44px / 17.472px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "padding": "0px",
+        "minHeight": "auto",
+        "minWidth": "auto",
+        "border": "1px solid rgb(102, 102, 102)",
+        "borderWidths": "1px",
+        "radius": "4px",
+        "ink": "rgb(255, 255, 255)",
+        "surface": "rgba(0, 0, 0, 0)",
+        "backing": "rgb(28, 28, 28)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "",
+        "placeholderInk": "rgb(255, 255, 255)",
+        "accent": "auto",
+        "appearance": "none",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(255, 255, 255) none 0px",
+        "offset": "0px",
+        "focus": false,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "on",
+        "scroll": [
+          13,
+          13,
+          13,
+          13
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "checkbox",
+        "axName": "Achieved",
+        "axState": {
+          "invalid": "false",
+          "checked": "false"
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Project wizard",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Physics Research"
+      ],
+      [
+        "button",
+        "Manage Physics Research"
+      ],
+      [
+        "button",
+        "Nonfiction Book"
+      ],
+      [
+        "button",
+        "Manage Nonfiction Book"
+      ],
+      [
+        "button",
+        "Fiction Book"
+      ],
+      [
+        "button",
+        "Manage Fiction Book"
+      ],
+      [
+        "button",
+        "Add category"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-project-wizard": true,
+      ".hub-project-wizard button": true,
+      ".hub-modal-separator": true
+    },
+    "controls": [],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Project name",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Back"
+      ],
+      [
+        "button",
+        "Create Project"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-project-wizard": true,
+      ".hub-project-wizard button": true,
+      ".hub-modal-separator": true,
+      ".modal input": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "text",
+        "tag": "input",
+        "name": "Project name",
+        "className": "hub-project-wizard-input",
+        "parent": "hub-modal-body hub-scrollbar",
+        "box": [
+          457,
+          440.63,
+          526,
+          30
+        ],
+        "contentBox": [
+          508,
+          20
+        ],
+        "gap": "normal",
+        "parentGap": "normal",
+        "font": "12.48px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "normal",
+        "padding": "4px 8px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(46, 46, 46)",
+        "backing": "rgb(46, 46, 46)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "Project name",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "0px",
+        "focus": true,
+        "hover": false,
+        "disabled": false,
+        "readonly": false,
+        "checked": false,
+        "indeterminate": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          "",
+          "",
+          "",
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          524,
+          524,
+          28,
+          28
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "Project name",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Quick Add",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Choose files"
+      ],
+      [
+        "button",
+        "Clear"
+      ],
+      [
+        "button",
+        "Send to Inbox"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Create task..."
+      ],
+      [
+        "button",
+        "Create note..."
+      ],
+      [
+        "button",
+        "Add to note..."
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-quick-add-dialog": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-capture-header": true,
+      ".hub-modal-separator": true,
+      ".modal textarea": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [
+      {
+        "id": "0",
+        "type": "textarea",
+        "tag": "textarea",
+        "name": "Write something",
+        "className": "hub-quick-add-input",
+        "parent": "hub-capture-text-editor",
+        "box": [
+          462,
+          358.13,
+          516,
+          90
+        ],
+        "contentBox": [
+          490,
+          64
+        ],
+        "gap": "normal",
+        "parentGap": "normal",
+        "font": "12.48px / 18.72px \"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontFamily": "\"??\", \"??\", \"??\", ui-sans-serif, -apple-system, BlinkMacSystemFont, system-ui, \"Segoe UI\", \"Google Sans Flex\", Roboto, \"Inter Variable\", Inter, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", sans-serif",
+        "fontSize": "12.48px",
+        "line": "18.72px",
+        "padding": "12px",
+        "minHeight": "0px",
+        "minWidth": "0px",
+        "border": "1px solid rgb(51, 51, 51)",
+        "borderWidths": "1px",
+        "radius": "5px",
+        "ink": "rgb(218, 218, 218)",
+        "surface": "rgb(46, 46, 46)",
+        "backing": "rgb(46, 46, 46)",
+        "outerBacking": "rgb(28, 28, 28)",
+        "placeholder": "Start typing...",
+        "placeholderInk": "rgb(179, 179, 179)",
+        "accent": "auto",
+        "appearance": "auto",
+        "resize": "none",
+        "caret": "rgb(218, 218, 218)",
+        "outline": "rgb(218, 218, 218) none 0px",
+        "offset": "2px",
+        "focus": true,
+        "hover": true,
+        "disabled": false,
+        "readonly": false,
+        "required": false,
+        "valid": true,
+        "validation": "",
+        "constraints": [
+          null,
+          null,
+          null,
+          -1
+        ],
+        "value": "",
+        "scroll": [
+          514,
+          514,
+          88,
+          88
+        ],
+        "inert": false,
+        "role": null,
+        "expanded": null,
+        "title": "",
+        "axRole": "textbox",
+        "axName": "Write something",
+        "axState": {
+          "invalid": "false",
+          "focused": true,
+          "readonly": false,
+          "required": false
+        }
+      }
+    ],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Oath setup",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Open Plans"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-oath-dialog": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-modal-separator": true
+    },
+    "controls": [],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  },
+  {
+    "view": "Log progress",
+    "axButtons": [
+      [
+        "button",
+        "The Oath"
+      ],
+      [
+        "button",
+        "Quick Add"
+      ],
+      [
+        "button",
+        "Inbox"
+      ],
+      [
+        "button",
+        "Log progress"
+      ],
+      [
+        "button",
+        "Daily brief: Today?s Daily Brief is not available yet."
+      ],
+      [
+        "button",
+        "Settings"
+      ],
+      [
+        "button",
+        "Explorar bóveda en Modo Restringido"
+      ],
+      [
+        "button",
+        "Confiar en el autor y activar complementos"
+      ],
+      [
+        "button",
+        "Cancel"
+      ],
+      [
+        "button",
+        "Save progress"
+      ],
+      [
+        "button",
+        "Overleaf"
+      ],
+      [
+        "button",
+        "ChatGPT"
+      ],
+      [
+        "button",
+        "Zotero"
+      ],
+      [
+        "button",
+        "Atlas"
+      ],
+      [
+        "button",
+        "Navegar atrás"
+      ],
+      [
+        "button",
+        "Navegar adelante"
+      ],
+      [
+        "button",
+        "Más opciones"
+      ],
+      [
+        "button",
+        "Nueva nota"
+      ],
+      [
+        "button",
+        "Nueva base"
+      ],
+      [
+        "button",
+        "Nuevo lienzo"
+      ],
+      [
+        "button",
+        "Ir a archivo"
+      ]
+    ],
+    "mounted": true,
+    "rows": {
+      ".hub-progress-editor": true,
+      ".modal": true,
+      ".modal-content": true,
+      ".hub-window-title": true,
+      ".hub-modal-separator": true,
+      ".modal button.mod-cta": true
+    },
+    "controls": [],
+    "groups": [],
+    "viewport": [
+      1440,
+      900
+    ],
+    "scale": 1,
+    "prefs": {},
+    "scheme": "dark",
+    "locale": "es-419"
+  }
+]

@@ -1,0 +1,22 @@
+const props=await evaluate("[...document.querySelectorAll('.hub-task-config-action')].map(e=>[e.dataset.taskProperty,e.getAttribute('aria-label')])");
+fs.writeFileSync(path.join(dir,'task-affordances.json'),JSON.stringify(props));
+async function inputs(view){
+  const sample=await evaluate('('+read+')("",{querySelectorAll:s=>[...document.querySelectorAll(s)].filter(e=>e.closest(".modal,.hub-task-property-popover,.hub-task-popover,.hub-task-date-endpoint,[role=dialog]"))})');
+  await addNames(sample,call,evaluate);
+  samples.push({view,mounted:true,...sample});
+}
+const cb=await evaluate("(()=>{const e=document.querySelector('.hub-task-editor input[type=checkbox],.modal input[type=checkbox]'),r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()");
+await call('Input.dispatchMouseEvent',{type:'mouseMoved',x:cb[0],y:cb[1]});
+await inputs('Task checkbox hover');
+await evaluate("document.querySelector('.hub-task-editor input[type=checkbox],.modal input[type=checkbox]').focus();void 0");
+await key(' ','Space',32);await inputs('Task checkbox after Space');
+fs.writeFileSync(path.join(dir,'hub-checked.png'),Buffer.from((await call('Page.captureScreenshot',{format:'png',fromSurface:true})).data,'base64'));
+await key(' ','Space',32);
+await evaluate("document.querySelector('.hub-task-steps-toggle')?.click();void 0");await inputs('Task steps');
+for(const [property,name] of props){
+  await evaluate("document.querySelector('[data-task-property="+property+"]')?.click();void 0");
+  await delay(120);
+  await inputs('Task '+name);
+  if(property==='start')fs.writeFileSync(path.join(dir,'hub-dates.png'),Buffer.from((await call('Page.captureScreenshot',{format:'png',fromSurface:true})).data,'base64'));
+  await evaluate("document.querySelector('.hub-task-config-actions')?.dispatchEvent(new PointerEvent('pointerdown',{bubbles:true}));void 0");
+}
