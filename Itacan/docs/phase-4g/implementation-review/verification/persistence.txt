@@ -1,0 +1,118 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-o9oqwb2l
+python : node:internal/modules/run_main:107
+En línea: 2 Carácter: 1
++ python docs/phase-4g/implementation-review/collect.py --persistence 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Roadmap', exact: true }) to be visible
+
+    at checkPersistence (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\persistence.mjs:39:44)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-o9oqwb2l\review.mjs:121:167)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-o9oqwb2l/review.mjs:128:96 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Roadmap', exact: true }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 53, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-o9oqwb2l\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-o9oqwb2l']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-teh9y0hq
+python : node:internal/modules/run_main:107
+En línea: 2 Carácter: 1
++ python docs/phase-4g/implementation-review/collect.py --persistence 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.scoped-search').getByRole('option').first() to be visible
+    16 × locator resolved to hidden <option value="workspace">Workspace</option>
+
+    at checkPersistence (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\persistence.mjs:62:63)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-teh9y0hq\review.mjs:121:167)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-teh9y0hq/review.mjs:128:96 {
+  log: [
+    "  - waiting for locator('.scoped-search').getByRole('option').first() to be visible",
+    '    16 × locator resolved to hidden <option value="workspace">Workspace</option>'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 53, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-teh9y0hq\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-teh9y0hq']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-8hmnpmyy
+python : node:internal/modules/run_main:107
+En línea: 2 Carácter: 1
++ python docs/phase-4g/implementation-review/collect.py --persistence 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.fill: Error: strict mode violation: locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+resolved to 2 elements:
+    1) <button type="button" class="button quiet" aria-expanded="true" aria-label="Start date"
+aria-controls="property-7190749d-ef5b-4ed8-a936-71fcc987b621">…</button> aka getByRole('button', { name: 'Start date'
+})
+    2) <input type="date" aria-label="Start date"/> aka getByRole('textbox', { name: 'Start date' })
+
+Call log:
+  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+
+    at checkPersistence (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\persistence.mjs:34:49)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-8hmnpmyy\review.mjs:121:167)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-8hmnpmyy/review.mjs:128:96 {
+  log: [
+    "  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })"
+  ]
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 53, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-8hmnpmyy\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-8hmnpmyy']' returned non-zero exit status 1.

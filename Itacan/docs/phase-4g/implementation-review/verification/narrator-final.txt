@@ -1,0 +1,24 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-1uv9nzkj
+{
+  readerPid: 35628,
+  electronPid: 31860,
+  unchecked: true,
+  beforeSpace: { name: 'Task complete', role: 'ControlType.CheckBox', state: 'Off' },
+  checked: true,
+  afterSpace: { name: 'Task complete', role: 'ControlType.CheckBox', state: 'On' },
+  spokenMatches: []
+}
+
+Exit 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-xlfgtf_s
+{
+  readerPid: 26604,
+  electronPid: 17768,
+  unchecked: true,
+  beforeSpace: { name: 'Task complete', role: 'ControlType.CheckBox', state: 'Off' },
+  checked: true,
+  afterSpace: { name: 'Task complete', role: 'ControlType.CheckBox', state: 'On' },
+  spokenMatches: []
+}
+
+Exit 0

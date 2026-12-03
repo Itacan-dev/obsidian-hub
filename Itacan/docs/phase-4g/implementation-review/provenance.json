@@ -1,0 +1,28 @@
+{
+  "branch": "investigation/phase-4g-inputs",
+  "implementationCommit": "f25fee488542f499d4d5fd5f5315dee112f0d3bb",
+  "investigationCommit": "c79c595951231974bc8315cbea1e271fdedb3752",
+  "sharedMain": "083a9f3b99cfa74d834dec3ad4e55f928cb1c9d5",
+  "startingInvestigationPaths": 84,
+  "standaloneTreeAtImplementation": "1183e0ed4a595d726f13686a46d17a324cb34f73",
+  "productionSourceGitObjects": {
+    "renderer": "a6383a3e615cb2708dece2e2ff2172cffebd6e85",
+    "main": "20508daa58f7c77d0735fcd53e0f26e746a5553f",
+    "contracts": "4f288c3bf7242ec8fcb7376a0cf167483003cadb",
+    "assets": "c23437ce214a2fd9d5a3f050975241898f944049",
+    "examples": "5813ebc5be252bec50757e5d32a9393e31f9f7f9",
+    "scripts": "25682f607e1b7ea11994ed5f15db4741aa36d861",
+    "Open Itacan.cmd": "a311d68dd3d91c311233612d747973e4abf299e0",
+    "Open Itacan.app": "34c4a14ece073b02a65f224b2857ddd761441887",
+    "package.json": "bac5604e3be15149df227c76baaea161ed28a8de",
+    "package-lock.json": "ae3ee27dc7c203cfa6e07baf3935f713f84202ee"
+  },
+  "productionBuildSHA256": "69c99453467bdcf7b30513890ffcd72b41f6e01d54c94928e4652fbd55c619a5",
+  "buildDigestMethod": "SHA256 of UTF8 lines: lowercase SHA256, two spaces, POSIX path relative to build/app, LF; sorted by path.",
+  "buildFiles": 326,
+  "served": {
+    "app.js": "35333f76d312a8eb311b3d935129353aadf6e02786ff8f466b4805e145357f8d",
+    "app.css": "da43148f6398864991b71437366c18197d1074b8fd6f19b9aeddaa3fe1dc282c",
+    "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+  }
+}

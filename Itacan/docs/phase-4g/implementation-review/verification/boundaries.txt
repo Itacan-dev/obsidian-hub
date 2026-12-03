@@ -1,0 +1,25 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\boundaries --boundaries
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\boundaries
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: Input radius measured 0px, expected 6px
+    at checkInitial (eval at evaluate (:370:30), <anonymous>:72:32)
+    at measureBoundaryEdits (eval at evaluate (:370:30), <anonymous>:68:35)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at record (C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\test\boundary-review.mjs:36:32)
+    at async reviewBoundaries (C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\test\boundary-review.mjs:97:37)
+    at async run (C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\baselines\0.4.0-internal.1\capture.mjs:134:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:227:96 {
+  log: []
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-_y_c4m_w\boundaries --boundaries
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-_y_c4m_w\boundaries
+
+Exit 0

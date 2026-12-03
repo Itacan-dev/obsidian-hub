@@ -1,0 +1,120 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\icons --icons
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\icons
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+PASS approved dark 28 production observations, 28 reversible CSS checks, 12 preference combinations
+
+Exit 0
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-23iwtr2q\icons --icons
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-23iwtr2q\icons
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: statistics close restore
++ actual - expected
+... Skipped lines
+
+  {
+    box: [
+      6,
+      6,
+      12,
+...
+      1181,
++     80.5,
+-     404.08,
+      16,
+      16
+    ],
+    grid: '0 0 24 24',
+    hidden: 'true',
+...
+      1175,
++     74.5,
+-     398.08,
+      28,
+      28
+    ],
+    text: undefined,
+    title: '',
+
+    at trial (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/icon-review.mjs:73:58)
+    at async reviewIcons (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/icon-review.mjs:109:66)
+    at async run (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:128:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:227:96 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    intent: 'dismissWindow',
+    role: 'command',
+    path: 'm6 6 12 12 M18 6 6 18',
+    glyph: [ 1181, 80.5, 16, 16 ],
+    target: [ 1175, 74.5, 28, 28 ],
+    box: [ 6, 6, 12, 12 ],
+    effective: 1.3333333333333333,
+    units: '2px',
+    cap: 'round',
+    join: 'round',
+    grid: '0 0 24 24',
+    hidden: 'true',
+    fill: 'none',
+    stroke: 'rgb(224, 224, 224)',
+    color: 'rgb(224, 224, 224)',
+    offset: [ 0, 0 ],
+    gap: null,
+    text: undefined,
+    label: 'Close dialog',
+    title: '',
+    disabled: false,
+    expanded: null,
+    pressed: null,
+    padding: '4px',
+    font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+    outline: '3px',
+    focus: false,
+    tab: 0
+  },
+  expected: {
+    intent: 'dismissWindow',
+    role: 'command',
+    path: 'm6 6 12 12 M18 6 6 18',
+    glyph: [ 1181, 404.08, 16, 16 ],
+    target: [ 1175, 398.08, 28, 28 ],
+    box: [ 6, 6, 12, 12 ],
+    effective: 1.3333333333333333,
+    units: '2px',
+    cap: 'round',
+    join: 'round',
+    grid: '0 0 24 24',
+    hidden: 'true',
+    fill: 'none',
+    stroke: 'rgb(224, 224, 224)',
+    color: 'rgb(224, 224, 224)',
+    offset: [ 0, 0 ],
+    gap: null,
+    text: undefined,
+    label: 'Close dialog',
+    title: '',
+    disabled: false,
+    expanded: null,
+    pressed: null,
+    padding: '4px',
+    font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+    outline: '3px',
+    focus: false,
+    tab: 0
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-nwq4uatz\icons --icons
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-nwq4uatz\icons
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+PASS approved dark 28 production observations, 28 reversible CSS checks, 12 preference combinations
+
+Exit 0

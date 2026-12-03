@@ -1,0 +1,4 @@
+Command node test/recovery.desktop.mjs
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 892, filename: 212, repeatBody: 838, repeatFilename: 209 }
+
+Exit 0

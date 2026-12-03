@@ -1,0 +1,26 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\typography --typography
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-en_6vkys\typography
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: {"view":"Home","width":1069,"value":"Standard","labels":[{"name":"Home","lines":1,"fits":true},{"name":"Workspace","lines":1,"fits":true},{"name":"Last File","lines":1,"fits":true},{"name":"Presets","lines":1,"fits":true},{"name":"Active (2)","lines":1,"fits":true},{"name":"Future (0)","lines":1,"fits":true},{"name":"Shelved (0)","lines":1,"fits":true},{"name":"Knowledge","lines":1,"fits":true},{"name":"Literature","lines":1,"fits":true},{"name":"Explorations","lines":1,"fits":true},{"name":"Inspiration","lines":1,"fits":true},{"name":"Reports","lines":1,"fits":true},{"name":"Activity","lines":1,"fits":true},{"name":"Tasks","lines":1,"fits":true},{"name":"Oaths","lines":1,"fits":true},{"name":"Inbox (2)","lines":1,"fits":true}],"taskLines":4,"beside":false,"accessible":true,"intactWords":true,"unbrokenFits":true,"independent":true,"pageOverflow":0}
+    at checkWrapping (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/typography-review.mjs:76:14)
+    at async reviewTypography (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/typography-review.mjs:132:29)
+    at async run (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:154:7)
+    at async file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/baselines/0.4.0-internal.1/capture.mjs:227:96 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-_y_c4m_w\typography --typography
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-_y_c4m_w\typography
+
+Exit 0

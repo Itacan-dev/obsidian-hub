@@ -1,0 +1,42 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-l8gxw7cg
+python : Test process 31196 does not own system focus (foreground PID 23744)
+En línea: 2 Carácter: 1
++ python docs/phase-4g/implementation-review/collect.py --narrator 2>&1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Test process 31...ound PID 23744):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+En C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\narrator.ps1: 57
+Car�cter: 38
++ ... tedProcess){throw "Test process $ExpectedProcess does not own system  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Test process 31...ound PID 23744):String) [], RuntimeException
+    + FullyQualifiedErrorId : Test process 31196 does not own system focus (foreground PID 23744)
+
+{
+  readerPid: 29456,
+  electronPid: 31196,
+  unchecked: true,
+  limitation: ' \r '
+}
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-r2bqiqsc
+python : Test process 15880 does not own system focus (foreground ApplicationFrameHost)
+En línea: 2 Carácter: 1
++ python docs/phase-4g/implementation-review/collect.py --narrator 2>&1 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Test process 15...ationFrameHost):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+En C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\narrator.ps1: 68
+Car�cter: 38
++ ... tedProcess){throw "Test process $ExpectedProcess does not own system  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Test process 15...ationFrameHost):String) [], RuntimeException
+    + FullyQualifiedErrorId : Test process 15880 does not own system focus (foreground ApplicationFrameHost)
+
+{
+  readerPid: 7140,
+  electronPid: 15880,
+  unchecked: true,
+  limitation: 'Test process 15880 does not own system focus (foreground ApplicationFrameHost)'
+}

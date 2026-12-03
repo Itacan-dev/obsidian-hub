@@ -1,0 +1,22 @@
+{
+  "light": {
+    "bottom": true,
+    "widths": true,
+    "thresholds": true,
+    "contrast": true,
+    "confirmInitial": true,
+    "confirmReturn": true,
+    "oathInitial": true,
+    "footerSamples": 24
+  },
+  "dark": {
+    "bottom": true,
+    "widths": true,
+    "thresholds": true,
+    "contrast": true,
+    "confirmInitial": true,
+    "confirmReturn": true,
+    "oathInitial": true,
+    "footerSamples": 24
+  }
+}

@@ -1,0 +1,85 @@
+scheme,part,accent,state,foreground,backing,ratio
+light,none focus/panel,Theme default,true,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Theme default,true,"(130, 84, 232)","(246, 246, 246)",4.434
+light,none mark or edge/interior,Theme default,true,"(255, 255, 255)","(130, 84, 232)",4.792
+light,none focus/panel,Theme default,false,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Theme default,false,"(118, 118, 118)","(246, 246, 246)",4.203
+light,none mark or edge/interior,Theme default,false,"(118, 118, 118)","(255, 255, 255)",4.542
+light,none focus/panel,Blue,true,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Blue,true,"(52, 103, 152)","(246, 246, 246)",5.49
+light,none mark or edge/interior,Blue,true,"(255, 255, 255)","(52, 103, 152)",5.933
+light,none focus/panel,Blue,false,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Blue,false,"(118, 118, 118)","(246, 246, 246)",4.203
+light,none mark or edge/interior,Blue,false,"(118, 118, 118)","(255, 255, 255)",4.542
+light,none focus/panel,Forest,true,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Forest,true,"(49, 92, 75)","(246, 246, 246)",7.033
+light,none mark or edge/interior,Forest,true,"(255, 255, 255)","(49, 92, 75)",7.6
+light,none focus/panel,Forest,false,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Forest,false,"(118, 118, 118)","(246, 246, 246)",4.203
+light,none mark or edge/interior,Forest,false,"(118, 118, 118)","(255, 255, 255)",4.542
+light,none focus/panel,Plum,true,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Plum,true,"(132, 79, 122)","(246, 246, 246)",5.748
+light,none mark or edge/interior,Plum,true,"(255, 255, 255)","(132, 79, 122)",6.212
+light,none focus/panel,Plum,false,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Plum,false,"(118, 118, 118)","(246, 246, 246)",4.203
+light,none mark or edge/interior,Plum,false,"(118, 118, 118)","(255, 255, 255)",4.542
+light,none focus/panel,Amber,true,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Amber,true,"(128, 90, 34)","(246, 246, 246)",5.709
+light,none mark or edge/interior,Amber,true,"(255, 255, 255)","(128, 90, 34)",6.17
+light,none focus/panel,Amber,false,"(104, 67, 188)","(246, 246, 246)",6.233
+light,none fill or edge/panel,Amber,false,"(118, 118, 118)","(246, 246, 246)",4.203
+light,none mark or edge/interior,Amber,false,"(118, 118, 118)","(255, 255, 255)",4.542
+light,active focus/panel,Theme default,true,"(0, 0, 0)","(255, 255, 255)",21.0
+light,active fill or edge/panel,Theme default,true,"(55, 0, 110)","(255, 255, 255)",15.134
+light,active mark or edge/interior,Theme default,true,"(255, 255, 255)","(55, 0, 110)",15.134
+light,active focus/panel,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+light,active fill or edge/panel,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+light,active mark or edge/interior,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+light,form focus/dialog,Theme default,true,"(104, 67, 188)","(255, 255, 255)",6.736
+light,form focus/dialog,Theme default,false,"(104, 67, 188)","(255, 255, 255)",6.736
+light,number native arrow/track,Theme default,hover,"(139, 139, 139)","(252, 252, 252)",3.321
+light,date native core,Theme default,enabled,"(0, 0, 0)","(255, 255, 255)",21.0
+light,time native core,Theme default,enabled,"(0, 0, 0)","(255, 255, 255)",21.0
+light,select native core,Theme default,enabled,"(34, 34, 34)","(255, 255, 255)",15.91
+dark,none focus/panel,Theme default,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Theme default,true,"(130, 84, 232)","(40, 40, 40)",3.077
+dark,none mark or edge/interior,Theme default,true,"(255, 255, 255)","(130, 84, 232)",4.792
+dark,none focus/panel,Theme default,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Theme default,false,"(133, 133, 133)","(40, 40, 40)",3.995
+dark,none mark or edge/interior,Theme default,false,"(133, 133, 133)","(59, 59, 59)",3.036
+dark,none focus/panel,Blue,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Blue,true,"(135, 183, 231)","(40, 40, 40)",6.991
+dark,none mark or edge/interior,Blue,true,"(59, 59, 59)","(135, 183, 231)",5.312
+dark,none focus/panel,Blue,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Blue,false,"(133, 133, 133)","(40, 40, 40)",3.995
+dark,none mark or edge/interior,Blue,false,"(133, 133, 133)","(59, 59, 59)",3.036
+dark,none focus/panel,Forest,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Forest,true,"(144, 186, 164)","(40, 40, 40)",6.842
+dark,none mark or edge/interior,Forest,true,"(59, 59, 59)","(144, 186, 164)",5.198
+dark,none focus/panel,Forest,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Forest,false,"(133, 133, 133)","(40, 40, 40)",3.995
+dark,none mark or edge/interior,Forest,false,"(133, 133, 133)","(59, 59, 59)",3.036
+dark,none focus/panel,Plum,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Plum,true,"(209, 159, 195)","(40, 40, 40)",6.64
+dark,none mark or edge/interior,Plum,true,"(59, 59, 59)","(209, 159, 195)",5.045
+dark,none focus/panel,Plum,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Plum,false,"(133, 133, 133)","(40, 40, 40)",3.995
+dark,none mark or edge/interior,Plum,false,"(133, 133, 133)","(59, 59, 59)",3.036
+dark,none focus/panel,Amber,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Amber,true,"(213, 179, 116)","(40, 40, 40)",7.392
+dark,none mark or edge/interior,Amber,true,"(59, 59, 59)","(213, 179, 116)",5.617
+dark,none focus/panel,Amber,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,none fill or edge/panel,Amber,false,"(133, 133, 133)","(40, 40, 40)",3.995
+dark,none mark or edge/interior,Amber,false,"(133, 133, 133)","(59, 59, 59)",3.036
+dark,active focus/panel,Theme default,true,"(0, 0, 0)","(255, 255, 255)",21.0
+dark,active fill or edge/panel,Theme default,true,"(55, 0, 110)","(255, 255, 255)",15.134
+dark,active mark or edge/interior,Theme default,true,"(255, 255, 255)","(55, 0, 110)",15.134
+dark,active focus/panel,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+dark,active fill or edge/panel,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+dark,active mark or edge/interior,Theme default,false,"(0, 0, 0)","(255, 255, 255)",21.0
+dark,form focus/dialog,Theme default,true,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,form focus/dialog,Theme default,false,"(187, 160, 255)","(40, 40, 40)",6.729
+dark,number native arrow/track,Theme default,hover,"(159, 159, 159)","(44, 44, 44)",5.276
+dark,date native core,Theme default,enabled,"(255, 255, 255)","(28, 28, 28)",17.042
+dark,time native core,Theme default,enabled,"(255, 255, 255)","(28, 28, 28)",17.042
+dark,select native core,Theme default,enabled,"(224, 224, 224)","(28, 28, 28)",12.91

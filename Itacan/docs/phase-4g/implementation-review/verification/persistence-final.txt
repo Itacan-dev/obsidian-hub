@@ -1,0 +1,40 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-0y64dskv
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.cm-content') to be visible
+
+    at checkPersistence (C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\persistence.mjs:86:65)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-0y64dskv\review.mjs:121:167)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-0y64dskv/review.mjs:128:96 {
+  log: [ "  - waiting for locator('.cm-content') to be visible" ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py", line 53, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes' if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-0y64dskv\\review.mjs', 'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-0y64dskv']' returned non-zero exit status 1.
+
+Exit 1
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-dlkyc27_
+light passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+dark passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+
+Exit 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-2uj1u8_5
+light passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+dark passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+
+Exit 0
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-o8mqf1nd
+light passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+dark passed step save and row toggle, completion order and reload, Roadmap stored checkboxes and Resource scope/result activation.
+
+Exit 0

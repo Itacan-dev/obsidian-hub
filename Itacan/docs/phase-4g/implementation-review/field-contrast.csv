@@ -1,0 +1,779 @@
+scheme,view,name,role,fg,back,ratio,minimum
+light,Home,Search Itacan,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Home,Search Itacan,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Home,Search Itacan,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Home,Search Itacan,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Home suggestions,Search Itacan,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Home suggestions,Search Itacan,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Home suggestions,Search Itacan,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Home suggestions,Search Itacan,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Home suggestions,Search Itacan,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Home suggestions,Search Itacan,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task editor,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task editor,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task editor,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task editor,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task editor,Title,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task editor,Title,field focus/exterior,"(104, 67, 188)","(246, 246, 246)",6.233,3
+light,Required title,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Required title,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Required title,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Required title,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Required title,Title,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Required title,Title,field focus/exterior,"(104, 67, 188)","(246, 246, 246)",6.233,3
+light,Task steps,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task steps,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task steps,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task steps,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task steps,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task steps,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task steps,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task steps,Step text,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task steps,Step text,field focus/exterior,"(104, 67, 188)","(246, 246, 246)",6.233,3
+light,Task Start date,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Start date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Start date,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Start date,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Start date,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Start date,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Start date,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Start date,Start date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Start date,Start date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Start date,Start date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Start date,Start date,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Start date,Start date,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Entered date and time,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Entered date and time,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Entered date and time,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Entered date and time,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Entered date and time,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Entered date and time,Start date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Entered date and time,Start date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Start date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Start time,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Entered date and time,Start time,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Start time,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Entered date and time,Start time,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Entered date and time,Start time,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Due date,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Due date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Due date,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Due date,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Due date,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Due date,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Due date,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Due date,Due date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Due date,Due date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Due date,Due date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Due date,Due date,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Due date,Due date,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Due date,Due time,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Due date,Due time,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Due date,Due time,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Until date,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Until date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Until date,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Until date,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Until date,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Until date,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Until date,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Until date,Until date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Until date,Until date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Until date,Until date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Until date,Until date,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Until date,Until date,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Planned date,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Planned date,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Planned date,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Planned date,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Planned date,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Planned date,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Planned date,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Planned date,Planned date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Planned date,Planned date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Planned date,Planned date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Planned date,Planned date,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Planned date,Planned date,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Set importance,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Set importance,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Set importance,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Set importance,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Set importance,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Set importance,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Set importance,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Set importance,Set importance,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Set importance,Set importance,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Set importance,Set importance,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Set importance,Set importance,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Set importance,Set importance,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Description,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Description,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Description,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Description,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Description,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Description,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Description,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Description,Description,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Description,Description,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Description,Description,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Description,Description,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Description,Description,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Multiline editing,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Multiline editing,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Multiline editing,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Multiline editing,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Multiline editing,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Multiline editing,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Multiline editing,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Multiline editing,Description,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Multiline editing,Description,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Multiline editing,Description,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Multiline editing,Description,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Multiline editing,Description,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Repeat task,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Repeat task,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Task Repeat task,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Repeat task,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Repeat task,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Repeat task,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Repeat task,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Task Repeat task,Repeat frequency,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Repeat task,Repeat frequency,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Repeat task,Repeat frequency,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Repeat task,Repeat frequency,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Repeat task,Repeat frequency,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task Repeat task,Repeat interval,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task Repeat task,Repeat interval,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task Repeat task,Repeat interval,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Title,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Number exceeds maximum,Title,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Number exceeds maximum,Title,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Title,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Number exceeds maximum,Step text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Number exceeds maximum,Step text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Step text,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Number exceeds maximum,Repeat frequency,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Number exceeds maximum,Repeat frequency,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Repeat frequency,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Repeat interval,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Number exceeds maximum,Repeat interval,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Repeat interval,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Number exceeds maximum,Repeat interval,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Number exceeds maximum,Repeat interval,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task location,Workspace,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task location,Workspace,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task location,Workspace,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task location,Workspace,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task location,Workspace,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Task location,Filter,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Task location,Filter,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Task location,Filter,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,New project,Name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,New project,Name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,New project,Name,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,New project,Name,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,New project,Name,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Quick Add,Capture text,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Quick Add,Capture text,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Quick Add,Capture text,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Quick Add,Capture text,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Quick Add,Capture text,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Quick Add,Capture text,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Log progress,Reflection for Projects/Canopy survey,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Log progress,Reflection for Projects/Canopy survey,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Log progress,Reflection for Projects/Canopy survey,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Log progress,Reflection for Projects/Canopy survey,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Log progress,Reflection for Projects/Canopy survey,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Log progress,Reflection for Projects/Canopy survey,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Settings,Theme,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Settings,Theme,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Theme,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Theme,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Settings,Theme,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Settings,Accent colour,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Settings,Accent colour,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Accent colour,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Text size,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Settings,Text size,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Text size,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Density,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Settings,Density,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Density,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Motion,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Settings,Motion,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Settings,Motion,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Theme,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Keyboard selected value,Theme,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Theme,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Accent colour,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Keyboard selected value,Accent colour,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Accent colour,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Text size,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Keyboard selected value,Text size,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Text size,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Text size,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Keyboard selected value,Text size,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Keyboard selected value,Density,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Keyboard selected value,Density,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Density,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Motion,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Keyboard selected value,Motion,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Keyboard selected value,Motion,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Default document mode,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Document settings,Default document mode,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Default document mode,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Saving,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Document settings,Saving,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Saving,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Reading width,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Document settings,Reading width,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document settings,Reading width,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Quick Add,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Quick Add,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Quick Add,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Quick Add,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Shortcut recorder,Quick Add,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Shortcut recorder,Save document,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Save document,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Save document,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Close tab,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Close tab,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Close tab,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Next tab,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Next tab,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Next tab,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Previous tab,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Previous tab,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Previous tab,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Open settings,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Shortcut recorder,Open settings,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Shortcut recorder,Open settings,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Workspace,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,The Oath,Workspace,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Workspace,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Start,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,The Oath,Start,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Start,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Fulfilment,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,The Oath,Fulfilment,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Fulfilment,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Duration in minutes,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,The Oath,Duration in minutes,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,The Oath,Duration in minutes,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Workspace,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled Oath,Workspace,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Workspace,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Start,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled Oath,Start,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Start,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Scheduled start,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled Oath,Scheduled start,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Scheduled start,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Fulfilment,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled Oath,Fulfilment,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Fulfilment,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Duration in minutes,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled Oath,Duration in minutes,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled Oath,Duration in minutes,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Edit plan,Plan notes,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Edit plan,Plan notes,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Edit plan,Plan notes,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Edit plan,Plan notes,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Edit plan,Plan notes,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Edit plan,Plan notes,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Plan picker,Filter items,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Plan picker,Filter items,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Plan picker,Filter items,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Plan picker,Filter items,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Plan picker,Filter items,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Plan picker,Filter items,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Plan picker,Workspace,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Plan picker,Workspace,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Plan picker,Workspace,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Resource,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Resource,Search Literature,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Resource,Search Literature,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Resource,Search Literature,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Resource,Search Literature,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scope focus 1440,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scope focus 1440,Search scope,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scope focus 1440,Search scope,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scope focus 1440,Search this project,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scope focus 1440,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Scope focus 1440,Search this project,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scope focus 1440,Search this project,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 1440,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project search 1440,Search this project,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project search 1440,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Project search 1440,Search this project,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 1440,Search this project,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 1440,Search this project,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Project search 1440,Search this project,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scope focus 380,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scope focus 380,Search scope,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scope focus 380,Search scope,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scope focus 380,Search this project,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scope focus 380,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Scope focus 380,Search this project,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scope focus 380,Search this project,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 380,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project search 380,Search this project,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project search 380,Search this project,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Project search 380,Search this project,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 380,Search this project,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project search 380,Search this project,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Project search 380,Search this project,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Changed search scope,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Changed search scope,Search current folder,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Changed search scope,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Changed search scope,Search current folder,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Changed search scope,Search current folder,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Changed search scope,Search current folder,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Changed search scope,Search current folder,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Project suggestions,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project suggestions,Search current folder,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Project suggestions,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Project suggestions,Search current folder,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project suggestions,Search current folder,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Project suggestions,Search current folder,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Project suggestions,Search current folder,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Roadmap milestone,Name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Roadmap milestone,Name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap milestone,Name,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap milestone,Milestone date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Roadmap milestone,Milestone date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap milestone,Milestone date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,Name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Roadmap phase,Name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,Name,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,Start date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Roadmap phase,Start date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,Start date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,End date,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Roadmap phase,End date,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Roadmap phase,End date,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Create folder,Search scope,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Create folder,Search current folder,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Create folder,Search current folder,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Create folder,Search current folder,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Create folder,Search current folder,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Create folder,Item name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Create folder,Item name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Create folder,Item name,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Create folder,Item name,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Create folder,Item name,field focus/exterior,"(104, 67, 188)","(246, 246, 246)",6.233,3
+light,Document rail,Search workspace files,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Document rail,Search workspace files,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Document rail,Search workspace files,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document rail,Search workspace files,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Document editor,Search workspace files,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Document editor,Search workspace files,placeholder,"(102, 102, 102)","(255, 255, 255)",5.742,4.5
+light,Document editor,Search workspace files,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Document editor,Search workspace files,frame/exterior,"(136, 136, 136)","(246, 246, 246)",3.28,3
+light,Save preset,Name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Save preset,Name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Save preset,Name,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Save preset,Name,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Save preset,Name,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Rename preset,Name,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Rename preset,Name,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Rename preset,Name,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Rename preset,Name,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Rename preset,Name,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scheduled task availability,Additional task,entered ink,"(34, 34, 34)","(255, 255, 255)",15.91,4.5
+light,Scheduled task availability,Additional task,frame/interior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled task availability,Additional task,frame/exterior,"(136, 136, 136)","(255, 255, 255)",3.545,3
+light,Scheduled task availability,Additional task,field focus/interior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Scheduled task availability,Additional task,field focus/exterior,"(104, 67, 188)","(255, 255, 255)",6.736,3
+light,Settings collision,Form error,error/dialog,"(158, 47, 59)","(255, 255, 255)",7.183,4.5
+dark,Home,Search Itacan,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Home,Search Itacan,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Home,Search Itacan,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Home,Search Itacan,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Home suggestions,Search Itacan,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Home suggestions,Search Itacan,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Home suggestions,Search Itacan,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Home suggestions,Search Itacan,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Home suggestions,Search Itacan,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Home suggestions,Search Itacan,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task editor,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task editor,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task editor,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task editor,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task editor,Title,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task editor,Title,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Required title,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Required title,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Required title,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Required title,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Required title,Title,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Required title,Title,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task steps,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task steps,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task steps,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task steps,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task steps,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task steps,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task steps,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task steps,Step text,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task steps,Step text,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Start date,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Start date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Start date,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Start date,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Start date,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Start date,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Start date,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Start date,Start date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Start date,Start date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Start date,Start date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Start date,Start date,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Start date,Start date,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Entered date and time,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Entered date and time,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Entered date and time,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Entered date and time,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Entered date and time,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Entered date and time,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Entered date and time,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Entered date and time,Start date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Entered date and time,Start date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Entered date and time,Start date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Entered date and time,Start time,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Entered date and time,Start time,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Entered date and time,Start time,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Entered date and time,Start time,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Entered date and time,Start time,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Due date,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Due date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Due date,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Due date,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Due date,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Due date,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Due date,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Due date,Due date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Due date,Due date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Due date,Due date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Due date,Due date,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Due date,Due date,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Due date,Due time,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Due date,Due time,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Due date,Due time,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Until date,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Until date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Until date,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Until date,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Until date,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Until date,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Until date,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Until date,Until date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Until date,Until date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Until date,Until date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Until date,Until date,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Until date,Until date,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Planned date,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Planned date,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Planned date,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Planned date,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Planned date,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Planned date,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Planned date,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Planned date,Planned date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Planned date,Planned date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Planned date,Planned date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Planned date,Planned date,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Planned date,Planned date,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Set importance,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Set importance,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Set importance,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Set importance,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Set importance,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Set importance,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Set importance,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Set importance,Set importance,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Set importance,Set importance,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Set importance,Set importance,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Set importance,Set importance,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Set importance,Set importance,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Description,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Description,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Description,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Description,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Description,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Description,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Description,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Description,Description,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Description,Description,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Description,Description,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Description,Description,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Description,Description,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Multiline editing,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Multiline editing,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Multiline editing,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Multiline editing,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Multiline editing,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Multiline editing,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Multiline editing,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Multiline editing,Description,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Multiline editing,Description,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Multiline editing,Description,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Multiline editing,Description,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Multiline editing,Description,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Repeat task,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Repeat task,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Task Repeat task,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Repeat task,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Repeat task,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Repeat task,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Repeat task,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Repeat task,Repeat frequency,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Repeat task,Repeat frequency,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Repeat task,Repeat frequency,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task Repeat task,Repeat frequency,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task Repeat task,Repeat frequency,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task Repeat task,Repeat interval,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task Repeat task,Repeat interval,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task Repeat task,Repeat interval,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Number exceeds maximum,Title,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Number exceeds maximum,Title,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Number exceeds maximum,Title,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Number exceeds maximum,Title,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Number exceeds maximum,Step text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Number exceeds maximum,Step text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Number exceeds maximum,Step text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Number exceeds maximum,Repeat frequency,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Number exceeds maximum,Repeat frequency,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Number exceeds maximum,Repeat frequency,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Number exceeds maximum,Repeat interval,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Number exceeds maximum,Repeat interval,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Number exceeds maximum,Repeat interval,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Number exceeds maximum,Repeat interval,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Number exceeds maximum,Repeat interval,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task location,Workspace,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task location,Workspace,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task location,Workspace,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Task location,Workspace,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Task location,Workspace,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Task location,Filter,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Task location,Filter,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Task location,Filter,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,New project,Name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,New project,Name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,New project,Name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,New project,Name,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,New project,Name,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Quick Add,Capture text,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Quick Add,Capture text,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Quick Add,Capture text,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Quick Add,Capture text,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Quick Add,Capture text,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Quick Add,Capture text,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Log progress,Reflection for Projects/Canopy survey,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Log progress,Reflection for Projects/Canopy survey,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Log progress,Reflection for Projects/Canopy survey,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Log progress,Reflection for Projects/Canopy survey,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Log progress,Reflection for Projects/Canopy survey,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Log progress,Reflection for Projects/Canopy survey,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Settings,Theme,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Settings,Theme,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Settings,Theme,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Settings,Theme,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Settings,Theme,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Settings,Accent colour,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Settings,Accent colour,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Settings,Accent colour,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Settings,Text size,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Settings,Text size,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Settings,Text size,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Settings,Density,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Settings,Density,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Settings,Density,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Settings,Motion,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Settings,Motion,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Settings,Motion,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Keyboard selected value,Theme,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Keyboard selected value,Theme,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Keyboard selected value,Theme,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Keyboard selected value,Accent colour,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Keyboard selected value,Accent colour,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Keyboard selected value,Accent colour,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Keyboard selected value,Text size,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Keyboard selected value,Text size,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Keyboard selected value,Text size,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Keyboard selected value,Text size,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Keyboard selected value,Text size,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Keyboard selected value,Density,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Keyboard selected value,Density,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Keyboard selected value,Density,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Keyboard selected value,Motion,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Keyboard selected value,Motion,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Keyboard selected value,Motion,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Document settings,Default document mode,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Document settings,Default document mode,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Document settings,Default document mode,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Document settings,Saving,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Document settings,Saving,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Document settings,Saving,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Document settings,Reading width,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Document settings,Reading width,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Document settings,Reading width,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Quick Add,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Quick Add,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Quick Add,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Quick Add,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Shortcut recorder,Quick Add,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Shortcut recorder,Save document,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Save document,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Save document,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Close tab,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Close tab,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Close tab,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Next tab,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Next tab,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Next tab,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Previous tab,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Previous tab,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Previous tab,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Shortcut recorder,Open settings,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Shortcut recorder,Open settings,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Shortcut recorder,Open settings,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,The Oath,Workspace,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,The Oath,Workspace,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,The Oath,Workspace,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,The Oath,Start,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,The Oath,Start,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,The Oath,Start,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,The Oath,Fulfilment,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,The Oath,Fulfilment,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,The Oath,Fulfilment,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,The Oath,Duration in minutes,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,The Oath,Duration in minutes,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,The Oath,Duration in minutes,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled Oath,Workspace,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled Oath,Workspace,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled Oath,Workspace,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled Oath,Start,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled Oath,Start,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled Oath,Start,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled Oath,Scheduled start,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled Oath,Scheduled start,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled Oath,Scheduled start,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled Oath,Fulfilment,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled Oath,Fulfilment,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled Oath,Fulfilment,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled Oath,Duration in minutes,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled Oath,Duration in minutes,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled Oath,Duration in minutes,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Edit plan,Plan notes,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Edit plan,Plan notes,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Edit plan,Plan notes,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Edit plan,Plan notes,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Edit plan,Plan notes,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Edit plan,Plan notes,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Plan picker,Filter items,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Plan picker,Filter items,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Plan picker,Filter items,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Plan picker,Filter items,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Plan picker,Filter items,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Plan picker,Filter items,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Plan picker,Workspace,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Plan picker,Workspace,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Plan picker,Workspace,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Resource,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Resource,Search Literature,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Resource,Search Literature,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Resource,Search Literature,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Resource,Search Literature,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scope focus 1440,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scope focus 1440,Search scope,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scope focus 1440,Search scope,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scope focus 1440,Search this project,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scope focus 1440,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Scope focus 1440,Search this project,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scope focus 1440,Search this project,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 1440,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project search 1440,Search this project,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project search 1440,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Project search 1440,Search this project,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 1440,Search this project,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 1440,Search this project,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Project search 1440,Search this project,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scope focus 380,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scope focus 380,Search scope,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scope focus 380,Search scope,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scope focus 380,Search this project,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scope focus 380,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Scope focus 380,Search this project,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scope focus 380,Search this project,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 380,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project search 380,Search this project,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project search 380,Search this project,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Project search 380,Search this project,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 380,Search this project,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project search 380,Search this project,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Project search 380,Search this project,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Changed search scope,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Changed search scope,Search current folder,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Changed search scope,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Changed search scope,Search current folder,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Changed search scope,Search current folder,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Changed search scope,Search current folder,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Changed search scope,Search current folder,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Project suggestions,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project suggestions,Search current folder,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Project suggestions,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Project suggestions,Search current folder,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project suggestions,Search current folder,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Project suggestions,Search current folder,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Project suggestions,Search current folder,field focus/exterior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Roadmap milestone,Name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Roadmap milestone,Name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Roadmap milestone,Name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Roadmap milestone,Milestone date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Roadmap milestone,Milestone date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Roadmap milestone,Milestone date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Roadmap phase,Name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Roadmap phase,Name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Roadmap phase,Name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Roadmap phase,Start date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Roadmap phase,Start date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Roadmap phase,Start date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Roadmap phase,End date,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Roadmap phase,End date,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Roadmap phase,End date,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Create folder,Search scope,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Create folder,Search current folder,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Create folder,Search current folder,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Create folder,Search current folder,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Create folder,Search current folder,frame/exterior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Create folder,Item name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Create folder,Item name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Create folder,Item name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Create folder,Item name,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Create folder,Item name,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Document rail,Search workspace files,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Document rail,Search workspace files,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Document rail,Search workspace files,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Document rail,Search workspace files,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Document editor,Search workspace files,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Document editor,Search workspace files,placeholder,"(160, 160, 160)","(28, 28, 28)",6.517,4.5
+dark,Document editor,Search workspace files,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Document editor,Search workspace files,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Save preset,Name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Save preset,Name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Save preset,Name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Save preset,Name,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Save preset,Name,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Rename preset,Name,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Rename preset,Name,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Rename preset,Name,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Rename preset,Name,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Rename preset,Name,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Scheduled task availability,Additional task,entered ink,"(224, 224, 224)","(28, 28, 28)",12.91,4.5
+dark,Scheduled task availability,Additional task,frame/interior,"(121, 121, 121)","(28, 28, 28)",3.915,3
+dark,Scheduled task availability,Additional task,frame/exterior,"(121, 121, 121)","(40, 40, 40)",3.387,3
+dark,Scheduled task availability,Additional task,field focus/interior,"(187, 160, 255)","(28, 28, 28)",7.779,3
+dark,Scheduled task availability,Additional task,field focus/exterior,"(187, 160, 255)","(40, 40, 40)",6.729,3
+dark,Settings collision,Form error,error/dialog,"(255, 173, 181)","(40, 40, 40)",8.352,4.5

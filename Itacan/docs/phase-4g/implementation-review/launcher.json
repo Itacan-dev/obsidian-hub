@@ -1,0 +1,104 @@
+{
+  "branch": "investigation/phase-4g-inputs",
+  "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan",
+  "build": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan\\build\\app",
+  "launcher": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan\\Open Itacan.cmd",
+  "checkedJSON": [
+    "examples/Field Library/.itacan-recovery/before-format-2.json",
+    "examples/Field Library/itacan-library.json",
+    "examples/Field Library/itacan-work.json",
+    "package.json"
+  ],
+  "buildFiles": 326,
+  "publicFiles": 292,
+  "sessions": [
+    {
+      "step": "fresh",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 13564,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "35333f76d312a8eb311b3d935129353aadf6e02786ff8f466b4805e145357f8d",
+        "app.css": "da43148f6398864991b71437366c18197d1074b8fd6f19b9aeddaa3fe1dc282c",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\Field Library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "choose",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 17028,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "35333f76d312a8eb311b3d935129353aadf6e02786ff8f466b4805e145357f8d",
+        "app.css": "da43148f6398864991b71437366c18197d1074b8fd6f19b9aeddaa3fe1dc282c",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    },
+    {
+      "step": "reopen",
+      "runtime": {
+        "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan",
+        "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\profile",
+        "executable": "C:\\Users\\El_Baraka 2025\\source\\itacan-4g-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+        "pid": 32804,
+        "electron": "45.4.1"
+      },
+      "prefs": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      },
+      "served": {
+        "app.js": "35333f76d312a8eb311b3d935129353aadf6e02786ff8f466b4805e145357f8d",
+        "app.css": "da43148f6398864991b71437366c18197d1074b8fd6f19b9aeddaa3fe1dc282c",
+        "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+      },
+      "library": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-4f-launcher-bqrsUL\\Existing test library",
+      "widths": [
+        72.875,
+        72.875
+      ]
+    }
+  ],
+  "nameFactoryVerified": true
+}

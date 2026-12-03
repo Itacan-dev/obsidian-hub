@@ -1,0 +1,17 @@
+{
+  "readerPid": 26604,
+  "electronPid": 17768,
+  "unchecked": true,
+  "beforeSpace": {
+    "name": "Task complete",
+    "role": "ControlType.CheckBox",
+    "state": "Off"
+  },
+  "checked": true,
+  "afterSpace": {
+    "name": "Task complete",
+    "role": "ControlType.CheckBox",
+    "state": "On"
+  },
+  "spokenMatches": []
+}

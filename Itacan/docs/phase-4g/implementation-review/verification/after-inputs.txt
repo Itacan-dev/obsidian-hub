@@ -1,0 +1,663 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-sy7u_k58
+python : node:internal/modules/run_main:107
+En línea: 4 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py  2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.focus: Error: strict mode violation: locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+resolved to 2 elements:
+    1) <button type="button" class="button quiet" aria-expanded="true" aria-label="Start date"
+aria-controls="property-279c87b2-5c55-44aa-94ed-64ac33f94ccc">…</button> aka getByRole('button', { name: 'Start date'
+})
+    2) <input type="date" aria-label="Start date"/> aka getByRole('textbox', { name: 'Start date' })
+
+Call log:
+  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+
+    at keyboard (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:13:42)
+    at Object.visit (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:111:68)
+    at record (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-sy7u_k58\review.mjs:136:20)
+    at run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-sy7u_k58\review.mjs:196:37)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-sy7u_k58/review.mjs:294:96 {
+  log: [
+    "  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })"
+  ]
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-sy7u_k58\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-sy7u_k58']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-o3l2h0u4
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py  2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(await s.evaluate(e=>e.matches(':open')))
+
+    at seam (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implementation-revie
+w/review.mjs:87:47)
+    at async Object.visit (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implem
+entation-review/review.mjs:126:151)
+    at async record (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-o3l2h0u4/review.mjs:136:7)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-o3l2h0u4/review.mjs:266:67)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-o3l2h0u4/review.mjs:294:96 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-o3l2h0u4\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-o3l2h0u4']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-w_dahhgt
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py  2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 6000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'New project', exact: true })
+
+    at Object.finish (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:159:30)
+    at run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-w_dahhgt\review.mjs:286:18)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-w_dahhgt/review.mjs:294:96 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'New project', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-w_dahhgt\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-w_dahhgt']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-1y0tl0cu
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py  2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 6000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Home', exact: true })
+    - locator resolved to <button disabled type="button" class="button" aria-current="page">Home</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    11 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+    at Object.finish (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:160:79)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-1y0tl0cu\review.mjs:286:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-1y0tl0cu/review.mjs:294:96 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Home', exact: true })",
+    '    - locator resolved to <button disabled type="button" class="button" aria-current="page">Home</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    11 × waiting for element to be visible, enabled and stable',
+    '       - element is not enabled',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-1y0tl0cu\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-1y0tl0cu']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-v8bh6v3o
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py  2>&1 | ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: H restoration in Project search 380
++ actual - expected
+... Skipped lines
+
+  {
+    button: {
+      accent: 'rgb(130, 84, 232)',
+      box: [
+        100.38,
+...
+        461.59,
++       66.95,
+-       80.19,
+        44
+      ],
+      caret: 'rgb(34, 34, 34)',
+      content: [
++       66,
+-       79,
+        42
+      ],
+      end: '0px',
+      font: '14px system-ui, "Segoe UI", sans-serif',
+      frame: 'rgb(136, 136, 136)',
+...
+      box: [
++       125.36,
+-       138.59,
+        461.59,
++       133.53,
+-       120.3,
+        44
+      ],
+      caret: 'rgb(34, 34, 34)',
+      content: [
++       108,
+-       94,
+        26
+      ],
+      end: '1px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      frame: 'rgb(136, 136, 136)',
+
+    at trial (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implementation-revi
+ew/trials.mjs:74:10)
+    at async adjust (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implementati
+on-review/review.mjs:26:25)
+    at async Object.visit (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implem
+entation-review/review.mjs:132:5)
+    at async record (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-v8bh6v3o/review.mjs:136:7)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-v8bh6v3o/review.mjs:266:67)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-v8bh6v3o/review.mjs:294:96 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: {
+    search: {
+      box: [ 125.36, 461.59, 133.53, 44 ],
+      height: 44,
+      content: [ 108, 26 ],
+      min: [ '0px', '44px' ],
+      padding: '8px 12px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '0px 6px 6px 0px',
+      end: '1px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(136, 136, 136)',
+      hint: 'rgb(102, 102, 102)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(104, 67, 188) solid 1px',
+      offset: '-1px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    scope: {
+      box: [ 58.41, 461.59, 66.95, 44 ],
+      height: 44,
+      content: [ 66, 42 ],
+      min: [ '0px', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '14px system-ui, "Segoe UI", sans-serif',
+      width: '1px 0px 1px 1px',
+      radius: '6px 0px 0px 6px',
+      end: '0px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(136, 136, 136)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    group: {
+      box: [ 58.41, 461.59, 200.48, 44 ],
+      height: 44,
+      content: [ 200, 44 ],
+      min: [ '0px', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '8px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '0px',
+      end: '0px',
+      surface: 'rgba(0, 0, 0, 0)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(34, 34, 34)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    button: {
+      box: [ 100.38, 308.69, 56.16, 33 ],
+      height: 33,
+      content: [ 30, 25 ],
+      min: [ '50px', '33px' ],
+      padding: '3px 12px',
+      gap: '8px',
+      parentGap: '8px',
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '6px',
+      end: '1px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(226, 226, 226)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    panel: {
+      box: [ 16, 561.59, 333, 652 ],
+      height: 652,
+      content: [ 331, 650 ],
+      min: [ '0px', '0px' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '12px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '8px',
+      end: '1px',
+      surface: 'rgb(246, 246, 246)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(226, 226, 226)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    support: {
+      box: [ 303.52, 404.98, 45.48, 16 ],
+      height: 16,
+      content: [ 0, 0 ],
+      min: [ '0px', '0px' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '12px / 16.8px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '0px',
+      end: '0px',
+      surface: 'rgba(0, 0, 0, 0)',
+      ink: 'rgb(102, 102, 102)',
+      frame: 'rgb(102, 102, 102)',
+      hint: 'rgb(102, 102, 102)',
+      caret: 'rgb(102, 102, 102)',
+      outline: 'rgb(102, 102, 102) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    selected: {
+      box: [ 31, 1965.33, 71.75, 36 ],
+      height: 36,
+      content: [ 46, 22 ],
+      min: [ 'auto', '36px' ],
+      padding: '6px 12px',
+      gap: '8px',
+      parentGap: 'normal',
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '6px 0px 0px 6px',
+      end: '1px',
+      surface: 'rgb(239, 235, 250)',
+      ink: 'rgb(101, 64, 189)',
+      frame: 'rgb(120, 80, 203)',
+      hint: 'rgb(101, 64, 189)',
+      caret: 'rgb(101, 64, 189)',
+      outline: 'rgb(101, 64, 189) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    domain: {
+      box: [ 59.61, 1870.44, 4.67, 8 ],
+      height: 8,
+      content: [ 5, 8 ],
+      min: [ 'auto', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '1px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '1px',
+      end: '0px',
+      surface: 'rgb(232, 232, 232)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(34, 34, 34)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    }
+  },
+  expected: {
+    search: {
+      box: [ 138.59, 461.59, 120.3, 44 ],
+      height: 44,
+      content: [ 94, 26 ],
+      min: [ '0px', '44px' ],
+      padding: '8px 12px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '0px 6px 6px 0px',
+      end: '1px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(136, 136, 136)',
+      hint: 'rgb(102, 102, 102)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(104, 67, 188) solid 1px',
+      offset: '-1px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    scope: {
+      box: [ 58.41, 461.59, 80.19, 44 ],
+      height: 44,
+      content: [ 79, 42 ],
+      min: [ '0px', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '14px system-ui, "Segoe UI", sans-serif',
+      width: '1px 0px 1px 1px',
+      radius: '6px 0px 0px 6px',
+      end: '0px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(136, 136, 136)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    group: {
+      box: [ 58.41, 461.59, 200.48, 44 ],
+      height: 44,
+      content: [ 200, 44 ],
+      min: [ '0px', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '8px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '0px',
+      end: '0px',
+      surface: 'rgba(0, 0, 0, 0)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(34, 34, 34)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    button: {
+      box: [ 100.38, 308.69, 56.16, 33 ],
+      height: 33,
+      content: [ 30, 25 ],
+      min: [ '50px', '33px' ],
+      padding: '3px 12px',
+      gap: '8px',
+      parentGap: '8px',
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '6px',
+      end: '1px',
+      surface: 'rgb(255, 255, 255)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(226, 226, 226)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    panel: {
+      box: [ 16, 561.59, 333, 652 ],
+      height: 652,
+      content: [ 331, 650 ],
+      min: [ '0px', '0px' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '12px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '8px',
+      end: '1px',
+      surface: 'rgb(246, 246, 246)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(226, 226, 226)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    support: {
+      box: [ 303.52, 404.98, 45.48, 16 ],
+      height: 16,
+      content: [ 0, 0 ],
+      min: [ '0px', '0px' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: 'normal',
+      font: '12px / 16.8px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '0px',
+      end: '0px',
+      surface: 'rgba(0, 0, 0, 0)',
+      ink: 'rgb(102, 102, 102)',
+      frame: 'rgb(102, 102, 102)',
+      hint: 'rgb(102, 102, 102)',
+      caret: 'rgb(102, 102, 102)',
+      outline: 'rgb(102, 102, 102) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    selected: {
+      box: [ 31, 1965.33, 71.75, 36 ],
+      height: 36,
+      content: [ 46, 22 ],
+      min: [ 'auto', '36px' ],
+      padding: '6px 12px',
+      gap: '8px',
+      parentGap: 'normal',
+      font: '600 13px / 18.2px system-ui, "Segoe UI", sans-serif',
+      width: '1px',
+      radius: '6px 0px 0px 6px',
+      end: '1px',
+      surface: 'rgb(239, 235, 250)',
+      ink: 'rgb(101, 64, 189)',
+      frame: 'rgb(120, 80, 203)',
+      hint: 'rgb(101, 64, 189)',
+      caret: 'rgb(101, 64, 189)',
+      outline: 'rgb(101, 64, 189) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    },
+    domain: {
+      box: [ 59.61, 1870.44, 4.67, 8 ],
+      height: 8,
+      content: [ 5, 8 ],
+      min: [ 'auto', 'auto' ],
+      padding: '0px',
+      gap: 'normal',
+      parentGap: '1px',
+      font: '14px / 20.3px system-ui, "Segoe UI", sans-serif',
+      width: '0px',
+      radius: '1px',
+      end: '0px',
+      surface: 'rgb(232, 232, 232)',
+      ink: 'rgb(34, 34, 34)',
+      frame: 'rgb(34, 34, 34)',
+      hint: 'rgb(34, 34, 34)',
+      caret: 'rgb(34, 34, 34)',
+      outline: 'rgb(34, 34, 34) none 3px',
+      offset: '0px',
+      accent: 'rgb(130, 84, 232)',
+      resize: 'none',
+      target: undefined,
+      track: 'none'
+    }
+  },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 50, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-v8bh6v3o\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-v8bh6v3o']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-wpsm5mzb
+Release replay
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-_tvp41tw
+
+Exit 0

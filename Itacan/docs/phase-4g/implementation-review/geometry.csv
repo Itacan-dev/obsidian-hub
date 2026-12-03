@@ -1,0 +1,19 @@
+scheme,view,control,before,after,beforeMin,afterMin,resize
+light,Task Description,Description,"[502, 58.59]","[487, 78]",36px,78px,vertical
+light,Roadmap milestone,Milestone date,"[381, 126.22]","[381, 40.3]",36px,36px,none
+light,Roadmap phase,Start date,"[366, 43.06]","[366, 40.3]",36px,36px,none
+light,Roadmap phase,End date,"[366, 40.3]","[366, 40.3]",36px,36px,none
+light,Roadmap milestone,Milestone achieved,"[381, 13]","[13, 13]",auto,auto,none
+light,Task editor,Task complete,"[13, 13]","[13, 13]",auto,auto,none
+light,Quick Add,Capture text,"[516, 90]","[516, 90]",36px,36px,none
+light,Log progress,Reflection for Projects/Canopy survey,"[652, 60]","[652, 60]",60px,60px,vertical
+light,Edit plan,Plan notes,"[646, 56]","[646, 56]",48px,48px,vertical
+dark,Task Description,Description,"[502, 58.59]","[487, 78]",36px,78px,vertical
+dark,Roadmap milestone,Milestone date,"[381, 126.22]","[381, 40.3]",36px,36px,none
+dark,Roadmap phase,Start date,"[366, 43.06]","[366, 40.3]",36px,36px,none
+dark,Roadmap phase,End date,"[366, 40.3]","[366, 40.3]",36px,36px,none
+dark,Roadmap milestone,Milestone achieved,"[381, 13]","[13, 13]",auto,auto,none
+dark,Task editor,Task complete,"[13, 13]","[13, 13]",auto,auto,none
+dark,Quick Add,Capture text,"[516, 90]","[516, 90]",36px,36px,none
+dark,Log progress,Reflection for Projects/Canopy survey,"[652, 60]","[652, 60]",60px,60px,vertical
+dark,Edit plan,Plan notes,"[646, 56]","[646, 56]",48px,48px,vertical

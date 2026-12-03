@@ -1,0 +1,92 @@
+Command npm.cmd run test:desktop
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+✔ new preset stays modal through persistence and renderer installation, including retry (2037.2542ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2039.6758
+[]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    height: 34,
+    width: 957.8125,
+    x: 25.59375,
++   y: 303
+-   y: 0
+  }
+
+    at file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/desktop.mjs:139:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { x: 25.59375, y: 303, width: 957.8125, height: 34 },
+  expected: { x: 25.59375, y: 0, width: 957.8125, height: 34 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command npm.cmd run test:desktop
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+✔ new preset stays modal through persistence and renderer installation, including retry (1991.5598ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1994.1371
+[]
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
++ actual - expected
+
+  {
+    height: 34,
+    width: 957.8125,
+    x: 25.59375,
++   y: 303
+-   y: 0
+  }
+
+    at file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/test/desktop.mjs:139:10 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: { x: 25.59375, y: 303, width: 957.8125, height: 34 },
+  expected: { x: 25.59375, y: 0, width: 957.8125, height: 34 },
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+
+Exit 1

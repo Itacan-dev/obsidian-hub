@@ -1,0 +1,194 @@
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-95ha0ze0
+python : node:internal/modules/run_main:107
+En línea: 4 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py --befor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.focus: Error: strict mode violation: locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+resolved to 2 elements:
+    1) <button type="button" class="button quiet" aria-expanded="true" aria-label="Start date"
+aria-controls="property-7d8ad82b-985e-4279-a1f6-0b98fdf0328e">…</button> aka getByRole('button', { name: 'Start date'
+})
+    2) <input type="date" aria-label="Start date"/> aka getByRole('textbox', { name: 'Start date' })
+
+Call log:
+  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })
+
+    at keyboard (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:13:42)
+    at Object.visit (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:111:68)
+    at record (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-95ha0ze0\review.mjs:136:20)
+    at run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-95ha0ze0\review.mjs:196:37)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-95ha0ze0/review.mjs:294:96 {
+  log: [
+    "  - waiting for locator('dialog[open]').last().getByLabel('Start date', { exact: true })"
+  ]
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-95ha0ze0\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-95ha0ze0']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-cnozi6cr
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py --befor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(await s.evaluate(e=>e.matches(':open')))
+
+    at seam (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implementation-revie
+w/review.mjs:87:47)
+    at async Object.visit (file:///C:/Users/El_Baraka%202025/source/itacan-4g-investigation/Itacan/docs/phase-4g/implem
+entation-review/review.mjs:126:151)
+    at async record (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-cnozi6cr/review.mjs:136:7)
+    at async run (file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-cnozi6cr/review.mjs:266:67)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-cnozi6cr/review.mjs:294:96 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-cnozi6cr\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-cnozi6cr']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-key021iz
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py --befor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 6000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'New project', exact: true })
+
+    at Object.finish (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:159:30)
+    at run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-key021iz\review.mjs:286:18)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-key021iz/review.mjs:294:96 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'New project', exact: true })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-key021iz\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-key021iz']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-zvb5sahf
+python : node:internal/modules/run_main:107
+En línea: 3 Carácter: 1
++ python -X utf8 docs/phase-4g/implementation-review/collect.py --befor ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 6000ms exceeded.
+Call log:
+  - waiting for getByRole('button', { name: 'Home', exact: true })
+    - locator resolved to <button disabled type="button" class="button" aria-current="page">Home</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is not enabled
+    - retrying click action
+      - waiting 100ms
+    11 × waiting for element to be visible, enabled and stable
+       - element is not enabled
+     - retrying click action
+       - waiting 500ms
+
+    at Object.finish (C:\Users\El_Baraka
+2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\review.mjs:160:79)
+    at async run (C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-zvb5sahf\review.mjs:286:5)
+    at async file:///C:/Users/EL_BAR%7E1/AppData/Local/Temp/input-review-zvb5sahf/review.mjs:294:96 {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Home', exact: true })",
+    '    - locator resolved to <button disabled type="button" class="button" aria-current="page">Home</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is not enabled',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    11 × waiting for element to be visible, enabled and stable',
+    '       - element is not enabled',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+Traceback (most recent call last):
+  File "C:\Users\El_Baraka 2025\source\itacan-4g-investigation\Itacan\docs\phase-4g\implementation-review\collect.py",
+line 48, in <module>
+    subprocess.run(['node',str(temp/'review.mjs'),str(temp)],cwd=app,check=True,env={**os.environ,'INPUT_BEFORE':'yes'
+if before else 'no','INPUT_BUILD':str(source/'build/app'),'INPUT_GATE':str(here/('baseline-launcher.json' if before
+else 'launcher.json')),'SPACING_REPORT':str(out)})
+  File "C:\Users\El_Baraka 2025\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['node',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-zvb5sahf\\review.mjs',
+'C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\input-review-zvb5sahf']' returned non-zero exit status 1.
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-x8xbwsjv
+Release replay
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\input-review-9ddep9p0
+
+Exit 0

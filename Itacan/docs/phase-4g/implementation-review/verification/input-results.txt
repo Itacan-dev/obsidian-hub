@@ -1,0 +1,4 @@
+Native samples 84 field relationships 778 paired sizes 18
+Below threshold: 0 []
+Below threshold: 0 []
+Exit 0

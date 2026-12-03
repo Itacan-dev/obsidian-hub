@@ -1,0 +1,4 @@
+Command node test/manuscript.desktop.mjs
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 440 ms; input through two mounted panes 21 ms. Cross-pane undo and independent scrolling passed.
+
+Exit 0

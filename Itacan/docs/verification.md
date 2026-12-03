@@ -169,3 +169,9 @@ Milliseconds on the same Mac with a small temporary library and a fresh profile 
 | Complete a task and refresh its Home row | 58 | 56 | 55 |
 
 The sample size and library size limit these figures to a responsiveness check. The [README](../README.md) contains reproduction commands and the [source map](architecture.md) identifies the implementation behind each workflow.
+
+## Phase 4G input verification
+
+The Windows input review replays the same disposable library against the pre-change release and the candidate. It checks loaded-asset correspondence with the normal launcher, actual native and accessible states, focus on each search constituent, checkbox contrast and restoration after local stylesheet edits. The complete desktop command and independent affected workflows have separate transcripts.
+
+[Review package, commands and limitations](phase-4g/implementation-review/README.md)
