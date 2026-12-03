@@ -47,7 +47,7 @@
 
 /* CodeMirror owns its caret blink inside the editor. */
 @scope (:root[data-motion="Reduced"]) to (.cm-editor) {
-  :scope, *, ::before, ::after {
+  :scope, :scope::before, :scope::after, *, ::before, ::after {
     animation: none !important;
     transition-property: none !important;
     transition-duration: 0ms !important;
@@ -58,7 +58,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   @scope (:root[data-motion="System"]) to (.cm-editor) {
-    :scope, *, ::before, ::after {
+    :scope, :scope::before, :scope::after, *, ::before, ::after {
       animation: none !important;
       transition-property: none !important;
       transition-duration: 0ms !important;
