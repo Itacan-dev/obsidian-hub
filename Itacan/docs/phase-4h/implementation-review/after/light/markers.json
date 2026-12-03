@@ -1,0 +1,539 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-EpAzMf\\light\\profile",
+    "pid": 34960,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "views": {
+    "Workspace": {
+      "before": {
+        "file": {
+          "name": "Observations.md12/3/202612/3/2026",
+          "pressed": null,
+          "selected": "true",
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(246, 246, 246)",
+          "frame": "rgb(101, 64, 189) rgb(101, 64, 189) rgb(226, 226, 226)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            731.5625,
+            37.296875
+          ],
+          "padding": "8px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            715.546875,
+            20.296875
+          ],
+          "icon": null,
+          "group": [
+            732,
+            732,
+            0
+          ],
+          "fits": true,
+          "current": null
+        },
+        "location": {
+          "name": "Canopy survey",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            375.765625,
+            35
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "6px",
+          "font": "600 14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            118.4375,
+            19
+          ],
+          "icon": [
+            17,
+            17,
+            "2px"
+          ],
+          "group": [
+            376,
+            376,
+            0
+          ],
+          "fits": true,
+          "current": "location"
+        },
+        "score": {
+          "name": "2026-11-28 · Projects/Canopy survey 3",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "color(srgb 0.385882 0.656471 0.484706)",
+          "backing": "color(srgb 0.385882 0.656471 0.484706)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            8.453125,
+            8
+          ],
+          "padding": "0px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "1px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            500,
+            500,
+            0
+          ],
+          "fits": true,
+          "current": null
+        }
+      },
+      "during": {
+        "file": {
+          "name": "Observations.md12/3/202612/3/2026",
+          "pressed": null,
+          "selected": "true",
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(246, 246, 246)",
+          "frame": "rgb(101, 64, 189) rgb(101, 64, 189) rgb(226, 226, 226)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "rgb(104, 67, 188) 2px 0px 0px 0px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            731.5625,
+            37.296875
+          ],
+          "padding": "8px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            715.546875,
+            20.296875
+          ],
+          "icon": null,
+          "group": [
+            732,
+            732,
+            0
+          ],
+          "fits": true,
+          "current": null
+        },
+        "location": {
+          "name": "Canopy survey",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            375.765625,
+            35
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "6px",
+          "font": "600 14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            118.4375,
+            19
+          ],
+          "icon": [
+            17,
+            17,
+            "2px"
+          ],
+          "group": [
+            376,
+            376,
+            0
+          ],
+          "fits": true,
+          "current": "location"
+        },
+        "score": {
+          "name": "2026-11-28 · Projects/Canopy survey 3",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "color(srgb 0.385882 0.656471 0.484706)",
+          "backing": "color(srgb 0.385882 0.656471 0.484706)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            8.453125,
+            8
+          ],
+          "padding": "0px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "1px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            500,
+            500,
+            0
+          ],
+          "fits": true,
+          "current": null
+        }
+      },
+      "restored": true
+    },
+    "Desk": {
+      "before": {
+        "open": {
+          "name": "Observations.md",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            156.90625,
+            35
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "6px",
+          "font": "600 14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            132.90625,
+            19
+          ],
+          "icon": [
+            17,
+            17,
+            "2px"
+          ],
+          "group": [
+            531,
+            531,
+            0
+          ],
+          "fits": true,
+          "current": "page"
+        },
+        "tab": {
+          "name": "Observations.md",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            118.203125,
+            29
+          ],
+          "padding": "4px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            100.203125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            142,
+            142,
+            0
+          ],
+          "fits": true,
+          "current": null
+        },
+        "read": {
+          "name": "Read",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            47.28125,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            29.28125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true,
+          "current": null
+        }
+      },
+      "during": {
+        "open": {
+          "name": "Observations.md",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            156.90625,
+            35
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "6px",
+          "font": "600 14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            132.90625,
+            19
+          ],
+          "icon": [
+            17,
+            17,
+            "2px"
+          ],
+          "group": [
+            531,
+            531,
+            0
+          ],
+          "fits": true,
+          "current": "page"
+        },
+        "tab": {
+          "name": "Observations.md",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            118.203125,
+            29
+          ],
+          "padding": "4px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            100.203125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            142,
+            142,
+            0
+          ],
+          "fits": true,
+          "current": null
+        },
+        "read": {
+          "name": "Read",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            47.28125,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            29.28125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true,
+          "current": null
+        }
+      },
+      "restored": true
+    }
+  }
+}

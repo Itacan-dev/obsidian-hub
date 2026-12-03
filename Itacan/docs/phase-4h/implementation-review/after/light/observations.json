@@ -1,0 +1,5348 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-LunjR1\\light\\profile",
+    "pid": 25080,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "states": {
+    "active-first": {
+      "name": "Active (2)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": false,
+      "held": false,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(130, 84, 232)",
+      "backing": "rgb(130, 84, 232)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        81.765625,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "6px 0px 0px 6px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        55.765625,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "inactive-hover": {
+      "name": "Future (0)",
+      "pressed": "false",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": true,
+      "held": false,
+      "ink": "rgb(101, 64, 189)",
+      "bg": "rgb(239, 235, 250)",
+      "backing": "rgb(239, 235, 250)",
+      "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(101, 64, 189) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        83.4375,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        57.4375,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "active-hover": {
+      "name": "Active (2)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": true,
+      "held": false,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(117, 70, 215)",
+      "backing": "rgb(117, 70, 215)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        81.765625,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "6px 0px 0px 6px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        55.765625,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "active-held": {
+      "name": "Active (2)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": true,
+      "held": true,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(117, 70, 215)",
+      "backing": "rgb(117, 70, 215)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        81.765625,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "6px 0px 0px 6px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        55.765625,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "active-focus": {
+      "name": "Active (2)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": true,
+      "hover": false,
+      "held": false,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(130, 84, 232)",
+      "backing": "rgb(130, 84, 232)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) solid 2px",
+      "offset": "-2px",
+      "opacity": "1",
+      "box": [
+        81.765625,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "6px 0px 0px 6px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        55.765625,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "inactive-focus": {
+      "name": "Future (0)",
+      "pressed": "false",
+      "selected": null,
+      "disabled": false,
+      "focus": true,
+      "hover": false,
+      "held": false,
+      "ink": "rgb(34, 34, 34)",
+      "bg": "rgb(255, 255, 255)",
+      "backing": "rgb(255, 255, 255)",
+      "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(104, 67, 188) solid 2px",
+      "offset": "-2px",
+      "opacity": "1",
+      "box": [
+        83.4375,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        57.4375,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "active-middle": {
+      "name": "Future (0)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": false,
+      "held": false,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(130, 84, 232)",
+      "backing": "rgb(130, 84, 232)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        83.4375,
+        36
+      ],
+      "padding": "6px 13px 6px 12px",
+      "border": [
+        "1px",
+        "0px"
+      ],
+      "radius": "0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        57.4375,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    },
+    "active-last": {
+      "name": "Shelved (0)",
+      "pressed": "true",
+      "selected": null,
+      "disabled": false,
+      "focus": false,
+      "hover": false,
+      "held": false,
+      "ink": "rgb(255, 255, 255)",
+      "bg": "rgb(130, 84, 232)",
+      "backing": "rgb(130, 84, 232)",
+      "frame": "rgb(120, 80, 203)",
+      "start": "rgb(120, 80, 203)",
+      "shadow": "none",
+      "outline": "rgb(255, 255, 255) none 3px",
+      "offset": "0px",
+      "opacity": "1",
+      "box": [
+        91.609375,
+        36
+      ],
+      "padding": "6px 12px",
+      "border": [
+        "1px",
+        "1px"
+      ],
+      "radius": "0px 6px 6px 0px",
+      "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+      "label": [
+        65.609375,
+        17
+      ],
+      "icon": null,
+      "group": [
+        257,
+        257,
+        0
+      ],
+      "fits": true
+    }
+  },
+  "groups": {
+    "Project status": {
+      "label": "Project status",
+      "role": "group",
+      "options": [
+        [
+          "Active (2)",
+          "true",
+          false
+        ],
+        [
+          "Future (0)",
+          "false",
+          false
+        ],
+        [
+          "Shelved (0)",
+          "false",
+          false
+        ]
+      ]
+    },
+    "History category": {
+      "label": "History category",
+      "role": "group",
+      "options": [
+        [
+          "Reports",
+          "false",
+          false
+        ],
+        [
+          "Activity",
+          "true",
+          false
+        ],
+        [
+          "Tasks",
+          "false",
+          false
+        ],
+        [
+          "Oaths",
+          "false",
+          false
+        ]
+      ]
+    },
+    "Statistics range": {
+      "label": "Statistics range",
+      "role": "group",
+      "options": [
+        [
+          "7 days",
+          "false",
+          false
+        ],
+        [
+          "30 days",
+          "true",
+          false
+        ],
+        [
+          "3 months",
+          "false",
+          false
+        ],
+        [
+          "1 year",
+          "false",
+          false
+        ],
+        [
+          "All time",
+          "false",
+          false
+        ]
+      ]
+    },
+    "Item type": {
+      "label": "Item type",
+      "role": "group",
+      "options": [
+        [
+          "Tasks",
+          "false",
+          false
+        ],
+        [
+          "Files",
+          "false",
+          false
+        ],
+        [
+          "Workspaces",
+          "true",
+          false
+        ]
+      ]
+    },
+    "Filter items": {
+      "label": "Filter items",
+      "role": "group",
+      "options": [
+        [
+          "All (2)",
+          "false",
+          false
+        ],
+        [
+          "Texts (2)",
+          "true",
+          false
+        ],
+        [
+          "Files (0)",
+          "false",
+          false
+        ]
+      ]
+    }
+  },
+  "ax": {
+    "Home": [
+      {
+        "role": "group",
+        "name": "Project status",
+        "state": {}
+      },
+      {
+        "role": "group",
+        "name": "History category",
+        "state": {}
+      },
+      {
+        "role": "DisclosureTriangle",
+        "name": "Future (1)",
+        "state": {
+          "focusable": true,
+          "expanded": false
+        }
+      },
+      {
+        "role": "button",
+        "name": "Active (2)",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Future (0)",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Shelved (0)",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "false"
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Future (1)",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Active (2)",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Future (0)",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Shelved (0)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Future (1)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Active (2)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Future (0)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Shelved (0)",
+        "state": {}
+      }
+    ],
+    "Plan": [
+      {
+        "role": "group",
+        "name": "Item type",
+        "state": {}
+      },
+      {
+        "role": "button",
+        "name": "Calibrate the light meter",
+        "description": "Projects/Canopy survey In plan",
+        "state": {
+          "disabled": true,
+          "invalid": "false",
+          "pressed": "true",
+          "describedby": "pick-context-9ad97bc8-f6f9-4a28-94c2-ea1660d5b812 pick-status-6feda4c1-cd7b-4271-9a41-bec39209fa65"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record.",
+        "description": "Projects/Canopy survey New",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true",
+          "describedby": "pick-context-0bfc3165-3412-4957-9274-ac19e8b7deb1 pick-status-629726d4-c06e-425e-8a99-f51c2356414d"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Add selected (2)",
+        "state": {
+          "invalid": "false",
+          "focusable": true
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Calibrate the light meter",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record.",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Add selected (2)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Calibrate the light meter",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Review canopy measurements, compare the stations across repeated intervals and document ",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Add selected (2)",
+        "state": {}
+      }
+    ],
+    "Inbox": [
+      {
+        "role": "group",
+        "name": "Filter items",
+        "state": {}
+      },
+      {
+        "role": "button",
+        "name": "Edited canopy capture",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Check the reference sensor before the next visit.",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "role": "button",
+        "name": "Texts (2)",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "pressed": "true"
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Edited canopy capture",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Check the reference sensor before the next visit.",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Texts (2)",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Edited canopy capture",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Check the reference sensor before the next visit.",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Texts (2)",
+        "state": {}
+      }
+    ],
+    "Search": [
+      {
+        "role": "combobox",
+        "name": "Search this project",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "focused": true,
+          "editable": "plaintext",
+          "settable": true,
+          "hasPopup": "listbox",
+          "required": false,
+          "expanded": true,
+          "controls": "results-f4587368-814c-4b84-b440-bfe9c882a00d"
+        }
+      },
+      {
+        "role": "option",
+        "name": "Observations.md Projects/Canopy survey/Observations.md",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "selected": true
+        }
+      },
+      {
+        "role": "option",
+        "name": "Observations.md # Canopy observations",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "selected": false
+        }
+      },
+      {
+        "role": "option",
+        "name": "Observations.md 12/3/2026 12/3/2026",
+        "state": {
+          "invalid": "false",
+          "focusable": true,
+          "selected": false
+        }
+      },
+      {
+        "role": "StaticText",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "StaticText",
+        "name": "Projects/Canopy survey/Observations.md",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Observations.md",
+        "state": {}
+      },
+      {
+        "role": "InlineTextBox",
+        "name": "Projects/Canopy survey/Observations.md",
+        "state": {}
+      }
+    ]
+  },
+  "adjustments": {
+    "Home active-first": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "next": {
+              "box": [
+                84.4375,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "third": {
+              "box": [
+                92.609375,
+                36
+              ],
+              "border": [
+                "2px",
+                "1px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "next": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "third": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    },
+    "Home inactive-hover": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Home active-hover": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(117, 70, 215)",
+          "backing": "rgb(117, 70, 215)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(130, 84, 232)",
+              "backing": "rgb(130, 84, 232)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Home active-held": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": true,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(117, 70, 215)",
+          "backing": "rgb(117, 70, 215)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(130, 84, 232)",
+              "backing": "rgb(130, 84, 232)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Home active-focus": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "outline": "color(srgb 0.970588 0.959765 0.994588) solid 2px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "next": {
+              "box": [
+                84.4375,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "third": {
+              "box": [
+                92.609375,
+                36
+              ],
+              "border": [
+                "2px",
+                "1px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "next": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "third": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    },
+    "Home inactive-focus": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(104, 67, 188) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "next": {
+              "box": [
+                84.4375,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "third": {
+              "box": [
+                92.609375,
+                36
+              ],
+              "border": [
+                "2px",
+                "1px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "next": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "third": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    },
+    "Home active-middle": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226) rgb(226, 226, 226) rgb(226, 226, 226) rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "next": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "next": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "next": {
+              "box": [
+                84.4375,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "third": {
+              "box": [
+                92.609375,
+                36
+              ],
+              "border": [
+                "2px",
+                "1px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "next": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "third": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    },
+    "Home active-last": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "next": {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "third": {
+          "name": "Shelved (0)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "third": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "third": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "next": {
+              "box": [
+                84.4375,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            },
+            "third": {
+              "box": [
+                92.609375,
+                36
+              ],
+              "border": [
+                "2px",
+                "1px"
+              ],
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "next": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            },
+            "third": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    },
+    "Settings": {
+      "before": {
+        "navigation": {
+          "name": "Editing",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            67.484375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            41.484375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            626,
+            626,
+            0
+          ],
+          "fits": true
+        },
+        "field": {
+          "name": "Default document mode",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(136, 136, 136)",
+          "start": "rgb(136, 136, 136)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            614,
+            39
+          ],
+          "padding": "8px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            614,
+            614,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Create footer": {
+      "before": {
+        "principal": {
+          "name": "Create",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(130, 84, 232)",
+          "start": "rgb(130, 84, 232)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            72.875,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            38,
+            17
+          ],
+          "icon": null,
+          "group": [
+            381,
+            381,
+            0
+          ],
+          "fits": true
+        },
+        "footer": {
+          "name": "Cancel",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            72.875,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            38.875,
+            17
+          ],
+          "icon": null,
+          "group": [
+            381,
+            381,
+            0
+          ],
+          "fits": true
+        },
+        "field": {
+          "name": "Name",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(136, 136, 136)",
+          "start": "rgb(136, 136, 136)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            381,
+            38.296875
+          ],
+          "padding": "8px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            381,
+            381,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Task checkbox": {
+      "before": {
+        "check": {
+          "name": "",
+          "pressed": null,
+          "selected": null,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(246, 246, 246)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(104, 67, 188) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            24,
+            24
+          ],
+          "padding": "0px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            13,
+            13
+          ],
+          "icon": null,
+          "group": [
+            494,
+            494,
+            0
+          ],
+          "fits": true
+        },
+        "field": {
+          "name": "Task complete",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(246, 246, 246)",
+          "frame": "rgb(34, 34, 34)",
+          "start": "rgb(34, 34, 34)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            13,
+            13
+          ],
+          "padding": "0px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            24,
+            24,
+            0
+          ],
+          "fits": true
+        },
+        "ordinary": {
+          "name": "Set importance",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            526,
+            36
+          ],
+          "padding": "3px 22px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            480,
+            18.1875
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            526,
+            526,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Plan": {
+      "before": {
+        "pick": {
+          "name": "Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record. Review canopy measurements, compare the stations across repeated intervals and document every discrepancy in the sampling record.",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "rgb(120, 80, 203) 0px 0px 0px 1px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            631,
+            151.078125
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            601.203125,
+            135.078125
+          ],
+          "icon": null,
+          "group": [
+            631,
+            631,
+            0
+          ],
+          "fits": true
+        },
+        "support": {
+          "name": "Projects/Canopy survey",
+          "pressed": null,
+          "selected": null,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(101, 64, 189)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            123.875,
+            16.796875
+          ],
+          "padding": "0px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "12px / 16.8px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            123.875,
+            16
+          ],
+          "icon": null,
+          "group": [
+            629,
+            629,
+            0
+          ],
+          "fits": true
+        },
+        "member": {
+          "name": "Calibrate the light meter",
+          "pressed": "true",
+          "selected": null,
+          "disabled": true,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "0.5",
+          "box": [
+            631,
+            69.890625
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            150.359375,
+            53.890625
+          ],
+          "icon": null,
+          "group": [
+            631,
+            631,
+            0
+          ],
+          "fits": true
+        },
+        "choice": {
+          "name": "Tasks",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            203.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            30.75,
+            17
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        },
+        "principal": {
+          "name": "Add selected (2)",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(130, 84, 232)",
+          "start": "rgb(130, 84, 232)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            129.6875,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.6875,
+            17
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        },
+        "field": {
+          "name": "Filter items",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(136, 136, 136)",
+          "start": "rgb(136, 136, 136)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            646,
+            38.296875
+          ],
+          "padding": "8px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {
+            "pick": {
+              "shadow": "rgb(120, 80, 203) 0px 0px 0px 2px inset"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "box": [
+                203.109375,
+                36
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Inbox": {
+      "before": {
+        "inbox1": {
+          "name": "Edited canopy capture",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(101, 64, 189) rgb(101, 64, 189) rgb(226, 226, 226)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            437.09375,
+            54.09375
+          ],
+          "padding": "8px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            421.09375,
+            37.09375
+          ],
+          "icon": null,
+          "group": [
+            437,
+            437,
+            0
+          ],
+          "fits": true
+        },
+        "inbox2": {
+          "name": "Check the reference sensor before the next visit.",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(101, 64, 189) rgb(101, 64, 189) rgb(226, 226, 226)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "outline": "rgb(104, 67, 188) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            437.09375,
+            54.09375
+          ],
+          "padding": "8px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            421.09375,
+            37.09375
+          ],
+          "icon": null,
+          "group": [
+            437,
+            437,
+            0
+          ],
+          "fits": true
+        },
+        "choice": {
+          "name": "Texts (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            75.0625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            49.0625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            207,
+            207,
+            0
+          ],
+          "fits": true
+        },
+        "ordinary": {
+          "name": "Clear selection",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            475.890625,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            85.921875,
+            17
+          ],
+          "icon": null,
+          "group": [
+            492,
+            492,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {
+            "inbox1": {
+              "shadow": "rgb(104, 67, 188) 2px 0px 0px 0px inset"
+            },
+            "inbox2": {
+              "shadow": "rgb(104, 67, 188) 2px 0px 0px 0px inset"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "box": [
+                76.0625,
+                36
+              ],
+              "border": [
+                "2px",
+                "0px"
+              ],
+              "group": [
+                209,
+                209,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Remove confirmation": {
+      "before": {
+        "destructive": {
+          "name": "Remove",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(126, 37, 52)",
+          "backing": "rgb(126, 37, 52)",
+          "frame": "rgb(155, 49, 64)",
+          "start": "rgb(155, 49, 64)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.34375,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            47.34375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            381,
+            381,
+            0
+          ],
+          "fits": true
+        },
+        "ordinary": {
+          "name": "Cancel",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.34375,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            38.875,
+            17
+          ],
+          "icon": null,
+          "group": [
+            381,
+            381,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Search and files": {
+      "before": {
+        "file": {
+          "name": "Transect 01.md12/3/202612/3/2026",
+          "pressed": null,
+          "selected": "true",
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(246, 246, 246)",
+          "frame": "rgb(101, 64, 189) rgb(101, 64, 189) rgb(226, 226, 226)",
+          "start": "rgb(101, 64, 189)",
+          "shadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            580.890625,
+            37.296875
+          ],
+          "padding": "8px",
+          "border": [
+            "0px",
+            "0px"
+          ],
+          "radius": "0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            564.890625,
+            20.296875
+          ],
+          "icon": null,
+          "group": [
+            581,
+            581,
+            0
+          ],
+          "fits": true
+        },
+        "result": {
+          "name": "Observations.mdProjects/Canopy survey/Observations.md",
+          "pressed": null,
+          "selected": "true",
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            987.671875,
+            36.296875
+          ],
+          "padding": "7px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            961.671875,
+            19
+          ],
+          "icon": null,
+          "group": [
+            988,
+            988,
+            0
+          ],
+          "fits": true
+        },
+        "field": {
+          "name": "Search this project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(136, 136, 136)",
+          "start": "rgb(136, 136, 136)",
+          "shadow": "none",
+          "outline": "rgb(104, 67, 188) solid 1px",
+          "offset": "-1px",
+          "opacity": "1",
+          "box": [
+            908.3125,
+            44
+          ],
+          "padding": "8px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            1006,
+            1006,
+            0
+          ],
+          "fits": true
+        },
+        "scope": {
+          "name": "Search scope",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(136, 136, 136)",
+          "start": "rgb(136, 136, 136)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            97.359375,
+            44
+          ],
+          "padding": "0px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "14px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            1006,
+            1006,
+            0
+          ],
+          "fits": true
+        },
+        "route": {
+          "name": "Workspace",
+          "pressed": null,
+          "selected": null,
+          "disabled": true,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "0.5",
+          "box": [
+            96,
+            33
+          ],
+          "padding": "3px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            64.71875,
+            17
+          ],
+          "icon": null,
+          "group": [
+            408,
+            408,
+            0
+          ],
+          "fits": true
+        },
+        "choice": {
+          "name": "Reports",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            71.75,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            45.75,
+            17
+          ],
+          "icon": null,
+          "group": [
+            259,
+            259,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(117, 70, 215)",
+              "backing": "rgb(117, 70, 215)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {
+            "file": {
+              "shadow": "rgb(104, 67, 188) 2px 0px 0px 0px inset"
+            },
+            "result": {
+              "shadow": "rgb(104, 67, 188) 2px 0px 0px 0px inset"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                262,
+                262,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Document": {
+      "before": {
+        "mode": {
+          "name": "Edit",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(117, 70, 215)",
+          "backing": "rgb(117, 70, 215)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            40.65625,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            22.65625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true
+        },
+        "otherMode": {
+          "name": "Read",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            47.28125,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            29.28125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true
+        },
+        "save": {
+          "name": "Save",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(130, 84, 232)",
+          "start": "rgb(130, 84, 232)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            45.265625,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            27.265625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            146,
+            146,
+            0
+          ],
+          "fits": true
+        },
+        "tab": {
+          "name": "Observations.md",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            118.203125,
+            29
+          ],
+          "padding": "4px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            100.203125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            142,
+            142,
+            0
+          ],
+          "fits": true
+        },
+        "rail": {
+          "name": "Hide workspace rail",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgba(0, 0, 0, 0)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            26,
+            26
+          ],
+          "padding": "0px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            16,
+            16
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            1425,
+            1425,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "mode": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)",
+              "outline": "color(srgb 0.995098 0.993294 0.999098) none 3px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {
+            "mode": {
+              "bg": "rgb(130, 84, 232)",
+              "backing": "rgb(130, 84, 232)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    }
+  },
+  "narrowBefore": {
+    "scroll": 0,
+    "width": 288,
+    "content": 304,
+    "page": 0,
+    "panels": [
+      [
+        0,
+        362
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "selected": "Active (2)",
+    "lastInside": false
+  },
+  "narrowAfter": {
+    "scroll": 16,
+    "width": 288,
+    "content": 304,
+    "page": 0,
+    "panels": [
+      [
+        0,
+        362
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "selected": "Active (2)",
+    "lastInside": true
+  },
+  "picker": {
+    "lines": 5,
+    "content": [
+      {
+        "text": "Projects/Canopy survey",
+        "inside": true
+      },
+      {
+        "text": "New",
+        "inside": true
+      }
+    ],
+    "height": 151.078125,
+    "scrollHeight": 149,
+    "clientHeight": 149
+  }
+}

@@ -167,3 +167,19 @@ Use Components → Fields in the developer lab for ordinary controls. Tab betwee
 | Feature allocation | `.daily-plan.roadmap-fields` in Plan CSS supplies intrinsic tracks and start alignment for milestone and phase editing. The Task date pair, working/historical Plan and other dialog allocations belong to their existing feature. | Date height, field order, modal body and footer at ordinary and constrained sizes. |
 
 [Reversible measurements and production captures](phase-4g/implementation-review/README.md)
+
+## Selection controls
+
+Run `npm run design-lab`, open **Components → Selection** and change the theme or accent. Click the first, middle and last choices. Move the pointer away, hold the button, then Tab through the choices and activate with Space. Use **Add sample project** to change the count and **Constrain group width** to inspect local reveal. The disclosure contains actual standalone captures. The adjacent Buttons and Fields specimens provide independent command, toggle and native comparisons.
+
+| To adjust | Edit the production owner | Check in the app |
+|---|---|---|
+| Resting fill and text | In `renderer/ui/shared.css`, change `--choice-fill` or `--choice-ink` on `.mode-choices`. The shipped mappings use `--accent-fill` and `--on-accent`. | Home status and separate document modes after pointer exit. Compare principal Save and Create. |
+| Selected hover or hold | Adjust `--choice-hover` or `--choice-held` separately. Both ship with `--accent-hover`. | Hover, mouse down, release outside and keyboard Space. |
+| Selected focus | Adjust `--choice-focus`, initially `--on-accent`. Use the shared 2 px outline with −2 px offset. | Tab to active and inactive faces and compare a focused native field and checkbox. |
+| Selected row stripe | Adjust the shared inset shadow on selected file rows, result options and pressed Inbox rows in `renderer/ui/shared.css`. Their feature styles own their surfaces. | Check a Ctrl-selected pair, the focused Inbox row and a result with input focus. |
+| Framed pending pick | In `renderer/plan/plan.css`, adjust the inset on an enabled pressed Plan option. Scope supporting ink to the item. The picker supplies New, In plan and the accessible description. | Check a wrapped title, its owner and status, a disabled member and an independently focused target. |
+| Connected seam and corners | In `renderer/ui/shared.css`, the preceding face removes its inline-end edge and compensates with padding. The following face owns inline-start. The active border and selected predecessor rule use `--accent-indicator`. | Measure both touching edges with first, middle and last active. Compare the independent connected-search seam. |
+| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics and History use their Progress layouts, Plan its picker row and Inbox its sidebar toolbar. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
+
+Document navigation and Markdown mode switches have different source owners in `renderer/workspace/desk.js` and `renderer/document/document.js`. Settings navigation, score controls, music tracks, completion, commitments and native checked inputs retain their scoped rules. See the [migration inventory and rendered trials](phase-4h/implementation-review/README.md).

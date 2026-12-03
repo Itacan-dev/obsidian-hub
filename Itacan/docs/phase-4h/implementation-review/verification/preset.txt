@@ -1,0 +1,24 @@
+Command node test/preset-save.desktop.mjs
+✔ new preset stays modal through persistence and renderer installation, including retry (1704.4046ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1707.0695
+
+Exit 0
+Command node test/preset-save.desktop.mjs
+✔ new preset stays modal through persistence and renderer installation, including retry (2246.4745ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2249.74
+
+Exit 0

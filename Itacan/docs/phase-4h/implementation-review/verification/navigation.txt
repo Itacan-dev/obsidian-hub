@@ -1,0 +1,186 @@
+Command node test/navigation-desktop.mjs
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+jueves, 3 de diciembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+2026
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node test/navigation-desktop.mjs
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+jueves, 3 de diciembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+2026
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+Exit 1

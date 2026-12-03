@@ -1,0 +1,33 @@
+Command node test/manuscript.desktop.mjs
+node:internal/fs/promises:1741
+  const result = await PromisePrototypeThen(
+                 ^
+
+Error: ENOENT: no such file or directory, lstat 'C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\build\app\public\pdf\cmaps\UniJISPro-UCS2-V.bcmap'
+    at async lstat (node:internal/fs/promises:1741:18)
+    at async Promise.all (index 0)
+    at async checkPaths (node:internal/fs/cp/cp:77:39)
+    at async copyDir (node:internal/fs/cp/cp:335:35)
+    at async mkDirAndCopy (node:internal/fs/cp/cp:322:3)
+    at async copyDir (node:internal/fs/cp/cp:336:19)
+    at async mkDirAndCopy (node:internal/fs/cp/cp:322:3)
+    at async copyDir (node:internal/fs/cp/cp:336:19)
+    at async mkDirAndCopy (node:internal/fs/cp/cp:322:3)
+    at async copyDir (node:internal/fs/cp/cp:336:19) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'lstat',
+  path: 'C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app\\public\\pdf\\cmaps\\UniJISPro-UCS2-V.bcmap'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command node test/manuscript.desktop.mjs
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 439 ms; input through two mounted panes 25 ms. Cross-pane undo and independent scrolling passed.
+
+Exit 0
+Command node test/manuscript.desktop.mjs
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 528 ms; input through two mounted panes 46 ms. Cross-pane undo and independent scrolling passed.
+
+Exit 0

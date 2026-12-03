@@ -1,0 +1,27 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-ati8R4\\light\\profile",
+    "pid": 14184,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "beforeDOM": "false",
+  "before": {
+    "name": "Future (0)",
+    "role": "ControlType.Button",
+    "state": "Off"
+  },
+  "afterDOM": "true",
+  "after": {
+    "name": "Future (0)",
+    "role": "ControlType.Button",
+    "state": "On"
+  }
+}

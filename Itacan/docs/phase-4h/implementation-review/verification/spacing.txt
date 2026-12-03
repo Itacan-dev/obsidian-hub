@@ -1,0 +1,12 @@
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-bfzmrwjf\spacing --spacing
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-bfzmrwjf\spacing
+light 108 dashboard and 36 modal measurements passed
+dark 18 dashboard and 36 modal measurements passed
+
+Exit 0
+Command node docs/baselines/0.4.0-internal.1/capture.mjs C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-cssnmxsc\spacing --spacing
+Baseline output directory: C:\Users\EL_BAR~1\AppData\Local\Temp\itacan-input-regressions-cssnmxsc\spacing
+light 108 dashboard and 36 modal measurements passed
+dark 18 dashboard and 36 modal measurements passed
+
+Exit 0

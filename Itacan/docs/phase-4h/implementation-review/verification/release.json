@@ -1,0 +1,519 @@
+{
+  "branch": "investigation/phase-4h-selection",
+  "worktree": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan",
+  "baseline": "bf7e6f9950c55b002c4ff9d86a36daad4a92d1dc",
+  "investigation": "7bae97a13fbffc00881eddc9e360fb34563dd1a3",
+  "implementation": "27dbdac88f028d8fcec5aa6ffd674e044eb2c381",
+  "standaloneTreeAtImplementation": "599692c74e3d78d011eb41390270a83da9c7414c",
+  "rendererTree": "43f9add6ad5d01155ea7464077e943041766fa27",
+  "productionTrees": {
+    "main": "20508daa58f7c77d0735fcd53e0f26e746a5553f",
+    "contracts": "4f288c3bf7242ec8fcb7376a0cf167483003cadb",
+    "assets": "c23437ce214a2fd9d5a3f050975241898f944049",
+    "examples": "5813ebc5be252bec50757e5d32a9393e31f9f7f9",
+    "scripts": "25682f607e1b7ea11994ed5f15db4741aa36d861"
+  },
+  "codeChangePaths": [
+    "Itacan/renderer/capture/inbox.js",
+    "Itacan/renderer/document/document.js",
+    "Itacan/renderer/home/home.css",
+    "Itacan/renderer/home/home.js",
+    "Itacan/renderer/music/music.js",
+    "Itacan/renderer/plan/picker.js",
+    "Itacan/renderer/plan/plan.css",
+    "Itacan/renderer/progress/panel.js",
+    "Itacan/renderer/progress/statistics.js",
+    "Itacan/renderer/ui/choice.js",
+    "Itacan/renderer/ui/shared.css"
+  ],
+  "releaseFiles": 326,
+  "publicFiles": 292,
+  "fileManifestSHA256": "ec55a2d2388f7c9a79c553af851ecdc67f3cc31721ed6754ee29a52b348ec719",
+  "releaseComparedTo4G": {
+    "bundle": [
+      "public/app.css",
+      "public/app.js"
+    ],
+    "added": [
+      "public/chunks/chunk-JSMUT3NQ.js",
+      "public/chunks/desk-NFNOQAHD.js",
+      "public/chunks/statistics-PY243PYA.js"
+    ],
+    "replaced": [
+      "public/chunks/chunk-ZOPQ3UGM.js",
+      "public/chunks/desk-I5MCOON6.js",
+      "public/chunks/statistics-X5K5QUWJ.js"
+    ],
+    "lineEndings": [
+      "examples/Field Library/Resources/Research/Papers/Hello.md",
+      "examples/Field Library/itacan-library.json"
+    ]
+  },
+  "served": {
+    "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+    "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+    "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+  },
+  "counts": {
+    "light": {
+      "preferences": 60,
+      "boundaryPositions": 15,
+      "planAccentSets": 5,
+      "inputCheckboxStates": 24
+    },
+    "dark": {
+      "preferences": 60,
+      "boundaryPositions": 15,
+      "planAccentSets": 5,
+      "inputCheckboxStates": 24
+    }
+  },
+  "contrastMinima": {
+    "light": {
+      "text": 4.791748509598354,
+      "hover": 5.811211293855407,
+      "held": 5.811211293855407,
+      "inactive": 15.909984431773273,
+      "focus": 4.791748509598354,
+      "focusOverHover": 5.811211293855407,
+      "inactiveFocus": 6.735861727500576,
+      "seam": 5.514072204251518,
+      "seamOverHover": 4.7089920117765445,
+      "pickText": 5.935384498181659,
+      "pickSupport": 5.935384498181659,
+      "pickInset": 4.7089920117765445,
+      "rowStripe": 4.7089920117765445,
+      "inboxFocus": 5.752394581045776,
+      "temporaryForeground": 4.730718598693909
+    },
+    "dark": {
+      "text": 4.791748509598354,
+      "hover": 4.5885830661580735,
+      "held": 4.5885830661580735,
+      "inactive": 9.99793688576399,
+      "focus": 4.791748509598354,
+      "focusOverHover": 4.5885830661580735,
+      "inactiveFocus": 6.024172194625286,
+      "seam": 4.8660251210269285,
+      "seamOverHover": 5.017656408704869,
+      "pickText": 6.6698326438609525,
+      "pickSupport": 6.6698326438609525,
+      "pickInset": 5.017656408704869,
+      "rowStripe": 5.017656408704869,
+      "inboxFocus": 6.211892760044789,
+      "temporaryForeground": 4.5301407636991025
+    }
+  },
+  "groups": {
+    "light": {
+      "Home": {
+        "width": 256.8125,
+        "targetBoxes": [
+          [
+            81.765625,
+            36
+          ],
+          [
+            83.4375,
+            36
+          ],
+          [
+            91.609375,
+            36
+          ]
+        ]
+      },
+      "History": {
+        "width": 259.21875,
+        "targetBoxes": [
+          [
+            71.75,
+            36
+          ],
+          [
+            70.234375,
+            36
+          ],
+          [
+            56.75,
+            36
+          ],
+          [
+            60.484375,
+            36
+          ]
+        ]
+      },
+      "Statistics": {
+        "width": 347.1875,
+        "targetBoxes": [
+          [
+            63.375,
+            36
+          ],
+          [
+            70.84375,
+            36
+          ],
+          [
+            81.53125,
+            36
+          ],
+          [
+            59.828125,
+            36
+          ],
+          [
+            71.609375,
+            36
+          ]
+        ]
+      },
+      "Plan": {
+        "width": 646,
+        "targetBoxes": [
+          [
+            203.765625,
+            36
+          ],
+          [
+            198.875,
+            36
+          ],
+          [
+            243.359375,
+            36
+          ]
+        ]
+      },
+      "Inbox": {
+        "width": 207.28125,
+        "targetBoxes": [
+          [
+            60.953125,
+            36
+          ],
+          [
+            75.0625,
+            36
+          ],
+          [
+            71.265625,
+            36
+          ]
+        ]
+      },
+      "Document": {
+        "width": 186.59375,
+        "targetBoxes": [
+          [
+            47.28125,
+            28
+          ],
+          [
+            90.65625,
+            28
+          ],
+          [
+            40.65625,
+            28
+          ]
+        ]
+      }
+    },
+    "dark": {
+      "Home": {
+        "width": 256.8125,
+        "targetBoxes": [
+          [
+            81.765625,
+            36
+          ],
+          [
+            83.4375,
+            36
+          ],
+          [
+            91.609375,
+            36
+          ]
+        ]
+      },
+      "History": {
+        "width": 259.21875,
+        "targetBoxes": [
+          [
+            71.75,
+            36
+          ],
+          [
+            70.234375,
+            36
+          ],
+          [
+            56.75,
+            36
+          ],
+          [
+            60.484375,
+            36
+          ]
+        ]
+      },
+      "Statistics": {
+        "width": 347.1875,
+        "targetBoxes": [
+          [
+            63.375,
+            36
+          ],
+          [
+            70.84375,
+            36
+          ],
+          [
+            81.53125,
+            36
+          ],
+          [
+            59.828125,
+            36
+          ],
+          [
+            71.609375,
+            36
+          ]
+        ]
+      },
+      "Plan": {
+        "width": 646,
+        "targetBoxes": [
+          [
+            203.765625,
+            36
+          ],
+          [
+            198.875,
+            36
+          ],
+          [
+            243.359375,
+            36
+          ]
+        ]
+      },
+      "Inbox": {
+        "width": 207.28125,
+        "targetBoxes": [
+          [
+            60.953125,
+            36
+          ],
+          [
+            75.0625,
+            36
+          ],
+          [
+            71.265625,
+            36
+          ]
+        ]
+      },
+      "Document": {
+        "width": 186.59375,
+        "targetBoxes": [
+          [
+            47.28125,
+            28
+          ],
+          [
+            90.65625,
+            28
+          ],
+          [
+            40.65625,
+            28
+          ]
+        ]
+      }
+    }
+  },
+  "adjustments": {
+    "light": {
+      "scenes": 27,
+      "passes": 237,
+      "changedIn": {
+        "A": [
+          "Home active-first",
+          "Home inactive-hover",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox",
+          "Separate resting mode"
+        ],
+        "B": [
+          "Home active-first",
+          "Home inactive-hover",
+          "Home active-hover",
+          "Home active-held",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Document",
+          "Native Space hold",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox",
+          "Separate resting mode"
+        ],
+        "H": [
+          "Home active-first",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Native Space hold",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox"
+        ],
+        "I": [
+          "Home active-first",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Native Space hold",
+          "Home"
+        ],
+        "C": [
+          "Home active-hover",
+          "Document"
+        ],
+        "D": [
+          "Home active-held",
+          "Native Space hold"
+        ],
+        "E": [
+          "Home active-focus",
+          "Native Space hold"
+        ],
+        "G": [
+          "Plan"
+        ],
+        "F": [
+          "Inbox",
+          "Search and files"
+        ]
+      }
+    },
+    "dark": {
+      "scenes": 27,
+      "passes": 237,
+      "changedIn": {
+        "A": [
+          "Home active-first",
+          "Home inactive-hover",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox",
+          "Separate resting mode"
+        ],
+        "B": [
+          "Home active-first",
+          "Home inactive-hover",
+          "Home active-hover",
+          "Home active-held",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Document",
+          "Native Space hold",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox",
+          "Separate resting mode"
+        ],
+        "H": [
+          "Home active-first",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Plan",
+          "Inbox",
+          "Search and files",
+          "Native Space hold",
+          "Home",
+          "History",
+          "Statistics",
+          "Group Plan",
+          "Group Inbox"
+        ],
+        "I": [
+          "Home active-first",
+          "Home active-focus",
+          "Home inactive-focus",
+          "Home active-middle",
+          "Home active-last",
+          "Native Space hold",
+          "Home"
+        ],
+        "C": [
+          "Home active-hover",
+          "Document"
+        ],
+        "D": [
+          "Home active-held",
+          "Native Space hold"
+        ],
+        "E": [
+          "Home active-focus",
+          "Native Space hold"
+        ],
+        "G": [
+          "Plan"
+        ],
+        "F": [
+          "Inbox",
+          "Search and files"
+        ]
+      }
+    }
+  }
+}

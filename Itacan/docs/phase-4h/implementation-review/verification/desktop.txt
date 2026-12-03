@@ -1,0 +1,246 @@
+Command npm.cmd run test:desktop
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+✔ new preset stays modal through persistence and renderer installation, including retry (2443.0979ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2446.1679
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 452,
+  openWorkspace: 57,
+  switchTab: 46,
+  openQuickAdd: 24,
+  openPlan: 74,
+  completeTask: 55,
+  restoreTwoPanes: 114,
+  openProgress: 33,
+  openStatistics: 56,
+  openDocument: 79
+}
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+jueves, 3 de diciembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+2026
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+Exit 1
+Command npm.cmd run test:desktop
+
+> itacan@0.4.0-internal.1 test:desktop
+> npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs
+
+
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+
+✔ new preset stays modal through persistence and renderer installation, including retry (1869.7544ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1872.2754
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 379,
+  openWorkspace: 64,
+  switchTab: 46,
+  openQuickAdd: 20,
+  openPlan: 66,
+  completeTask: 46,
+  restoreTwoPanes: 105,
+  openProgress: 21,
+  openStatistics: 104,
+  openDocument: 81
+}
+Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+Home
+Workspace
+Last File
+Presets
+Research library
+Fieldwork
+
+PROJECT
+
+jueves, 3 de diciembre de 2026
+Week 49
+WORK
+Workspace
+Current folder
+Roadmap
+Today’s plan
+App shortcuts
+Files
+Attach Resource folder
+Fieldwork
+Literature / Papers
+Fieldwork
+Name
+Modified
+Created
+
+This folder is empty.
+
+Tasks
+Add task
+Scope check shared source
+Literature
+Location
+Progress
+2026
+ene
+feb
+mar
+abr
+may
+jun
+jul
+ago
+sept
+oct
+nov
+dic
+Mon
+Wed
+Fri
+History
+Reports
+Activity
+Tasks
+Oaths
+
+No progress reports yet.
+
+The Oath
+Log progress
+Quick Add
+Inbox
+Music
+Settings []
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+locator.waitFor: Timeout 6000ms exceeded.
+Call log:
+  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible
+
+    at C:\Users\El_Baraka 2025\source\itacan-4h-investigation\Itacan\test\navigation-desktop.mjs:103:72 {
+  log: [
+    "  - waiting for locator('.search-results').getByRole('option', { name: /Scope check shared source/ }) to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v24.22.1
+
+Exit 1

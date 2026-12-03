@@ -1,0 +1,890 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-k4cq76\\light\\profile",
+    "pid": 18524,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "35333f76d312a8eb311b3d935129353aadf6e02786ff8f466b4805e145357f8d",
+      "app.css": "da43148f6398864991b71437366c18197d1074b8fd6f19b9aeddaa3fe1dc282c",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "groups": {
+    "Home": {
+      "width": 256.8125,
+      "buttons": [
+        {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Future (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            83.4375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            57.4375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Shelved (0)",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            91.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            65.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    },
+    "History": {
+      "width": 259.21875,
+      "buttons": [
+        {
+          "name": "Reports",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            71.75,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            45.75,
+            17
+          ],
+          "icon": null,
+          "group": [
+            259,
+            259,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Activity",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            70.234375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            44.234375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            259,
+            259,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Tasks",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            56.75,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            30.75,
+            17
+          ],
+          "icon": null,
+          "group": [
+            259,
+            259,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Oaths",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            60.484375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            34.484375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            259,
+            259,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    },
+    "Statistics": {
+      "width": 347.1875,
+      "buttons": [
+        {
+          "name": "7 days",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            63.375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            37.375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            347,
+            347,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "30 days",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            70.84375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            44.84375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            347,
+            347,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "3 months",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            81.53125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.53125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            347,
+            347,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "1 year",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            59.828125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            33.828125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            347,
+            347,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "All time",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            71.609375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            45.609375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            347,
+            347,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    },
+    "Plan": {
+      "width": 646,
+      "buttons": [
+        {
+          "name": "Tasks",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            203.765625,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            30.75,
+            17
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Files",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            198.875,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            25.84375,
+            17
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Workspaces",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            243.359375,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            70.328125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            646,
+            646,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    },
+    "Inbox": {
+      "width": 207.28125,
+      "buttons": [
+        {
+          "name": "All",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgb(120, 80, 203)",
+          "start": "rgb(120, 80, 203)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            60.953125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            34.953125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            207,
+            207,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Texts",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            75.0625,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            49.0625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            207,
+            207,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Files",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgb(226, 226, 226)",
+          "start": "rgb(226, 226, 226)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            71.265625,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "0px 6px 6px 0px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            45.265625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            207,
+            207,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    },
+    "Document": {
+      "width": 186.59375,
+      "buttons": [
+        {
+          "name": "Read",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(101, 64, 189)",
+          "bg": "rgb(239, 235, 250)",
+          "backing": "rgb(239, 235, 250)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(101, 64, 189) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            47.28125,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            29.28125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Live Preview",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            90.65625,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            72.65625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true
+        },
+        {
+          "name": "Edit",
+          "pressed": "false",
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(34, 34, 34)",
+          "bg": "rgb(255, 255, 255)",
+          "backing": "rgb(255, 255, 255)",
+          "frame": "rgba(0, 0, 0, 0)",
+          "start": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(34, 34, 34) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            40.65625,
+            28
+          ],
+          "padding": "3px 8px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            22.65625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            187,
+            187,
+            0
+          ],
+          "fits": true
+        }
+      ]
+    }
+  },
+  "adjustments": {},
+  "rows": [],
+  "historyRestored": true
+}

@@ -1,0 +1,6 @@
+{
+  "readerPid": 23284,
+  "electronPid": 19136,
+  "unchecked": true,
+  "limitation": "Test process 19136 does not own system focus (foreground ApplicationFrameHost)"
+}

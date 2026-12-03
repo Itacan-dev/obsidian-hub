@@ -1,0 +1,1109 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\source\\itacan-4h-investigation\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-SVAZ7i\\dark\\profile",
+    "pid": 7380,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "adjustments": {
+    "Principal Save focus": {
+      "before": {
+        "principal": {
+          "name": "Save progress",
+          "pressed": null,
+          "selected": null,
+          "disabled": true,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(130, 84, 232)",
+          "start": "rgb(130, 84, 232)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "0.5",
+          "box": [
+            115.78125,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            81.78125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            686,
+            686,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Native field focus": {
+      "before": {
+        "field": {
+          "name": "Reflection for Projects/Canopy survey",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(224, 224, 224)",
+          "bg": "rgb(28, 28, 28)",
+          "backing": "rgb(28, 28, 28)",
+          "frame": "rgb(121, 121, 121)",
+          "start": "rgb(121, 121, 121)",
+          "shadow": "none",
+          "outline": "rgb(187, 160, 255) solid 1px",
+          "offset": "-1px",
+          "opacity": "1",
+          "box": [
+            652,
+            60
+          ],
+          "padding": "8px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            0,
+            0
+          ],
+          "icon": null,
+          "group": [
+            652,
+            652,
+            0
+          ],
+          "fits": true
+        },
+        "principal": {
+          "name": "Save progress",
+          "pressed": null,
+          "selected": null,
+          "disabled": true,
+          "focus": false,
+          "hover": false,
+          "held": false,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(130, 84, 232)",
+          "backing": "rgb(130, 84, 232)",
+          "frame": "rgb(130, 84, 232)",
+          "start": "rgb(130, 84, 232)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) none 3px",
+          "offset": "0px",
+          "opacity": "0.5",
+          "box": [
+            115.78125,
+            36
+          ],
+          "padding": "6px 16px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            81.78125,
+            17
+          ],
+          "icon": null,
+          "group": [
+            686,
+            686,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Ordinary hover": {
+      "before": {
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": false,
+          "ink": "rgb(195, 167, 255)",
+          "bg": "rgb(48, 44, 56)",
+          "backing": "rgb(48, 44, 56)",
+          "frame": "rgb(53, 53, 53)",
+          "start": "rgb(53, 53, 53)",
+          "shadow": "none",
+          "outline": "rgb(195, 167, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Ordinary hold": {
+      "before": {
+        "command": {
+          "name": "New project",
+          "pressed": null,
+          "selected": null,
+          "disabled": false,
+          "focus": false,
+          "hover": true,
+          "held": true,
+          "ink": "rgb(195, 167, 255)",
+          "bg": "rgb(48, 44, 56)",
+          "backing": "rgb(48, 44, 56)",
+          "frame": "rgb(53, 53, 53)",
+          "start": "rgb(53, 53, 53)",
+          "shadow": "none",
+          "outline": "rgb(195, 167, 255) none 3px",
+          "offset": "0px",
+          "opacity": "1",
+          "box": [
+            121.703125,
+            36
+          ],
+          "padding": "6px 12px",
+          "border": [
+            "1px",
+            "1px"
+          ],
+          "radius": "6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            95.703125,
+            17.09375
+          ],
+          "icon": [
+            16,
+            16,
+            "2px"
+          ],
+          "group": [
+            873,
+            873,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {},
+          "restored": true
+        }
+      ]
+    },
+    "Native Space hold": {
+      "before": {
+        "choice": {
+          "name": "Active (2)",
+          "pressed": "true",
+          "selected": null,
+          "disabled": false,
+          "focus": true,
+          "hover": false,
+          "held": true,
+          "ink": "rgb(255, 255, 255)",
+          "bg": "rgb(134, 87, 235)",
+          "backing": "rgb(134, 87, 235)",
+          "frame": "rgb(173, 136, 255)",
+          "start": "rgb(173, 136, 255)",
+          "shadow": "none",
+          "outline": "rgb(255, 255, 255) solid 2px",
+          "offset": "-2px",
+          "opacity": "1",
+          "box": [
+            81.765625,
+            36
+          ],
+          "padding": "6px 13px 6px 12px",
+          "border": [
+            "1px",
+            "0px"
+          ],
+          "radius": "6px 0px 0px 6px",
+          "font": "600 13px / 18.2px system-ui, \"Segoe UI\", sans-serif",
+          "label": [
+            55.765625,
+            17
+          ],
+          "icon": null,
+          "group": [
+            257,
+            257,
+            0
+          ],
+          "fits": true
+        }
+      },
+      "runs": [
+        {
+          "id": "A",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-fill)",
+          "property": "--choice-fill",
+          "value": "var(--accent-hover)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "B",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-ink",
+          "value": "color-mix(in srgb,var(--on-accent) 99%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "ink": "color(srgb 0.995098 0.993294 0.999098)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "C",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-hover",
+          "value": "var(--accent-fill)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "D",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--accent-hover)",
+          "property": "--choice-held",
+          "value": "var(--accent-fill)",
+          "differences": {
+            "choice": {
+              "bg": "rgb(130, 84, 232)",
+              "backing": "rgb(130, 84, 232)"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "E",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".mode-choices",
+          "old": "var(--on-accent)",
+          "property": "--choice-focus",
+          "value": "color-mix(in srgb,var(--on-accent) 94%,var(--accent-fill))",
+          "differences": {
+            "choice": {
+              "outline": "color(srgb 0.970588 0.959765 0.994588) solid 2px"
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "F",
+          "owner": "renderer/ui/shared.css",
+          "selector": ":is(.file-row, .search-results [role=\"option\"])[aria-selected=\"true\"], .inbox-row[aria-pressed=\"true\"]",
+          "old": "inset 2px 0 var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 2px 0 var(--focus-ring)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "G",
+          "owner": "renderer/plan/plan.css",
+          "selector": ".plan-picker .picker-list .button:enabled[aria-pressed=\"true\"]",
+          "old": "inset 0 0 0 1px var(--accent-indicator)",
+          "property": "box-shadow",
+          "value": "inset 0 0 0 2px var(--accent-indicator)",
+          "differences": {},
+          "restored": true
+        },
+        {
+          "id": "H",
+          "owner": "renderer/ui/shared.css",
+          "selector": ".segmented-controls > .button + .button",
+          "old": "var(--control-frame-width)",
+          "property": "border-inline-start-width",
+          "value": "2px",
+          "differences": {
+            "choice": {
+              "group": [
+                259,
+                259,
+                0
+              ]
+            }
+          },
+          "restored": true
+        },
+        {
+          "id": "I",
+          "owner": "renderer/home/home.css",
+          "selector": ".home-section > header > .segmented-controls",
+          "old": "0 1 auto",
+          "property": "flex",
+          "value": "0 1 152px",
+          "differences": {
+            "choice": {
+              "group": [
+                152,
+                257,
+                0
+              ]
+            }
+          },
+          "restored": true
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "kind": "row",
+      "accent": "Theme default",
+      "stripe": 5.435705338784032,
+      "text": 7.225533587380291
+    },
+    {
+      "kind": "option",
+      "accent": "Theme default",
+      "stripe": 5.017656408704869,
+      "text": 6.6698326438609525
+    },
+    {
+      "kind": "row",
+      "accent": "Blue",
+      "stripe": 6.990744574199064,
+      "text": 8.385055824728338
+    },
+    {
+      "kind": "option",
+      "accent": "Blue",
+      "stripe": 6.453100771315078,
+      "text": 7.740178408145289
+    },
+    {
+      "kind": "row",
+      "accent": "Plum",
+      "stripe": 6.640321736154312,
+      "text": 7.943129245094223
+    },
+    {
+      "kind": "option",
+      "accent": "Plum",
+      "stripe": 6.129628233809002,
+      "text": 7.332239493823237
+    },
+    {
+      "kind": "row",
+      "accent": "Amber",
+      "stripe": 7.392308195032584,
+      "text": 9.463473912443526
+    },
+    {
+      "kind": "option",
+      "accent": "Amber",
+      "stripe": 6.8237809590731535,
+      "text": 8.735657576318491
+    },
+    {
+      "kind": "row",
+      "accent": "Forest",
+      "stripe": 8.444174875988988,
+      "text": 8.444174875988988
+    },
+    {
+      "kind": "option",
+      "accent": "Forest",
+      "stripe": 7.794750734632161,
+      "text": 7.794750734632161
+    }
+  ],
+  "original": {
+    "start": {
+      "width": 288,
+      "scroll": 0,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "middle": {
+      "width": 288,
+      "scroll": 0,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "end": {
+      "width": 288,
+      "scroll": 16,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "trial": {
+    "start": {
+      "width": 152,
+      "scroll": 0,
+      "permitted": 152,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "middle": {
+      "width": 152,
+      "scroll": 43,
+      "permitted": 152,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "end": {
+      "width": 152,
+      "scroll": 152,
+      "permitted": 152,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "restored": {
+    "start": {
+      "width": 288,
+      "scroll": 0,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "middle": {
+      "width": 288,
+      "scroll": 0,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "end": {
+      "width": 288,
+      "scroll": 16,
+      "permitted": 16,
+      "selected": "Active (2)",
+      "page": 0,
+      "regions": [
+        [
+          0,
+          362
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "countUpdate": {
+    "label": "Texts (1)",
+    "pressed": "true",
+    "connected": true
+  },
+  "relink": "second replacement committed"
+}

@@ -191,3 +191,9 @@ The ordinary Windows checkout fast-forwarded from `083a9f3b99cfa74d834dec3ad4e55
 | Earlier conventions | The 120-combination lab matrix, production appearance, typography, spacing, boundaries, icons and deterministic Preset-save checks passed. All 24 Phase 4F footer samples in each Classic scheme, bottom-bar wrapping and focus defaults matched the approved observations. |
 
 The historical issues and accessibility qualifications above remain open under their original scope.
+
+## Phase 4H selection implementation
+
+The release replay covers Home, Statistics, Plan type, Inbox filtering, History, separate Markdown modes and contextual objects. The 120-case production matrix measures surfaces, selected joins, focus and target geometry in Classic Light and Classic Dark. The developer laboratory runs its own 120-combination appearance matrix. The [implementation report](phase-4h/implementation-review/README.md) links the matched images, independent adjustment trials, baseline comparison and exact launcher provenance.
+
+The full desktop command reached the historical scoped-search timeout after Preset, the main offline workflows and commitments had passed. Recovery and manuscript passed separately. The navigation-position, scoped-search, navigation-close and intermittent Project-card reordering issues retain their previous non-blocking disposition. Windows UI Automation read and toggled the real Home choice. The guarded Narrator attempt focused that choice but did not activate it with Space. Spoken wording remains unverified. Product visual approval is pending.
