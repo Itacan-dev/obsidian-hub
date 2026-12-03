@@ -1,4 +1,5 @@
 import { build } from 'esbuild';
+import { checkRendererStyles } from './renderer-styles.mjs';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 
 const out = 'build/app';
@@ -21,6 +22,7 @@ const result = await build({
   loader: { '.woff2': 'file', '.woff': 'file', '.ttf': 'file' },
   external: ['/assets/*'], minify: true, metafile: true, legalComments: 'eof', logLevel: 'warning'
 });
+await checkRendererStyles(result.metafile.outputs[out + '/public/app.css'].inputs);
 // Carry license texts for the packages actually bundled, including the local fonts.
 const packages = new Set();
 for (const input of Object.keys(result.metafile.inputs)) {
