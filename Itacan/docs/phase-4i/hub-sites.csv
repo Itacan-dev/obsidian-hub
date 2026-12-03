@@ -1,0 +1,212 @@
+source family,owner in repository,line,matching source
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,196,const menu = new Menu();
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,200,menu.showAtMouseEvent(event);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,220,"record.statusCopy.title = detail ?? """";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,224,"idden = !pending.length; record.pendingButton.title = pending.map(item => item.label + "": "" + item.detail).join(""\n"");"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/integration.js,360,"}, () => new Menu());"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/note-context.js,60,"tem.setTitle(""Open Atlas"").setIcon(""compass"").setSection(""open"")"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/note-context.js,78,ventDefault(); event.stopPropagation(); menu.showAtMouseEvent(event);
+Context trigger,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/note-context.js,80,"document.addEventListener(""contextmenu"", contextmenu);"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/note-context.js,83,"; if (listener) document.removeEventListener(""contextmenu"", listener); documents.delete(document); };"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,67,if (feedback.detail) target.title = feedback.detail;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,135,"ataset.atlasNotReady = String(foreign); retry.title = foreign ? ""Review storage ownership below; retrying alone cannot remove another computer's lock."" : """"; }"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,335,"tlas: ${state.status.toLowerCase()}`); status.title = state.reason ?? """";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/atlas/obsidian/settings-ui.js,630,"."" : """"); error.dataset.tone = ""error""; error.title = m?.error ?? """"; error.hidden = !m?.error;"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/music/spotify-embed.js,40,"if (frame) { frame.title = ""Spotify music player""; frame.setAttribute(""allow"", ""autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture""); }"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/music/youtube.js,57,"if (frame) { frame.title = ""YouTube music player""; frame.setAttribute(""referrerpolicy"", ""strict-origin-when-cross-origin""); }"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/services/home-covers.js,82,"component.registerDomEvent(cover, ""contextmenu"", event => {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/services/home-covers.js,84,const menu = ownMenuColors(new Menu());
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/services/home-covers.js,86,menu.showAtMouseEvent(event);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/services/music-controller.js,167,} else if (this.item) this.state.title = this.item.name;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/services/task-sync.js,10,on':labels[status.state]??status.state));item.title=gitError?.error??status.error??'OneDrive synchronizes personal devices; explicitly shared Projects exchange tasks through your manual Git workflow. Click for details.';}catc
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,28,"button.createSpan({ text: label }); setHubTooltip(button, label, ""top""); return button;"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,37,"setHubTooltip(inboxButton, blocked ? ""Inbox is unavailable during an active Oath"" : service.count ? `Inbox · ${service.count} unresolved Captures` : ""Inbox"", ""top"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-flow.js,81,"\d{2}-\d{2}$/.test(draft.title ?? """")) draft.title = quickNoteTitle();"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-form.js,56,if (state.title == null) state.title = noteTitle(state);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-modal.js,30,"this.modalEl.setAttribute(""aria-describedby"", this.prefix + ""-description"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-picker-trigger.js,23,"button.title = [title, subtitle].filter(Boolean).join("" · "");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-pickers.js,70,card.title = context.name ?? context.label;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/capture-tree.js,42,row.title = item.path;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/context-search.js,63,"etAttribute(""aria-disabled"", ""true""); element.title = ""Refresh Search before opening this task."";"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,14,"setHubTooltip(button, label);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,61,const active = menu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,63,active.addItem(item => item.setTitle(title).setChecked(id === selected()).onClick(() => {
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,79,"active.showAtPosition({ x: bounds.left, y: bounds.bottom });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,15,"setHubTooltip(button, reason ? `Daily brief: ${reason}` : ""Daily brief"", ""top"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,52,"setHubTooltip(button, label);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,114,"setHubTooltip(button, null);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,122,"setHubTooltip(button, value);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,185,"setHubTooltip(previous, ""Previous year"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,186,"setHubTooltip(next, ""Next year"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,83,const tooltips = createImmediateHubTooltip(host);
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,123,"tooltips.bind(trigger, { title: ""Expand "" + navigationLabel, description: """" });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,124,"tooltips.bind(tab, { title: navigationLabel, description: """" });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,143,"tooltips.bind(collapseControl, { title: ""Collapse panel"", description: """" });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/file-preview.js,102,"setHubTooltip(button, label);"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,194,"anageMenu) component.registerDomEvent(cover, ""contextmenu"", event => {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,196,const menu = ownMenuColors(new Menu());
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,198,menu.showAtMouseEvent(event);
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,39,const menu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,41,.setDisabled(!!preview.editor?.editing).onClick(() => this.chooseImage(preview)));
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,43,.setDisabled(!preview.editor || this.previews.some(p => p !== preview && p.editor?.editing))
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,45,"if (event.type === ""contextmenu"") menu.showAtMouseEvent(event);"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,45,"if (event.type === ""contextmenu"") menu.showAtMouseEvent(event);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,46,"rect = anchor.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom }); }"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,49,"this.owner.registerDomEvent(frame, ""contextmenu"", showMenu);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,20,"const ids = (control.getAttribute(""aria-describedby"") ?? """").split(/\s+/).filter(id => id && id !== hintId);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,21,"if (ids.length) control.setAttribute(""aria-describedby"", ids.join("" "")); else control.removeAttribute(""aria-describedby"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,32,"const ids = new Set((control.getAttribute(""aria-describedby"") ?? """").split(/\s+/).filter(Boolean));"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,33,"ids.add(hintId); control.setAttribute(""aria-describedby"", [...ids].join("" ""));"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,47,const menu=this.sortMenu=ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,48,complete')))menu.addItem(i=>i.setTitle(label).setChecked(key===this.sortOrder).onClick(async()=>{if(!await this.flushEdits())return;await this.service.setSortPreference(key);this.sortOrder=key;this.refresh()}));
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,55,"nst r=this.sort.getBoundingClientRect();menu.showAtPosition({x:r.left,y:r.bottom});verticalGap=menu.dom.offsetTop-r.bottom;center();observer.observe(menu.dom);observer.observe(this.sort.parentElement);win.addEventListener('re"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,74,".size===1&&this.selectedId===capture.id)this.showItemMenu(capture.id,{x:e.clientX,y:e.clientY})};}"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,74,"is.changeSelection(capture.id,e,true)};button.oncontextmenu=async e=>{e.preventDefault();await this.openItem(capture.id);if(this.checkedIds.size===1&&this.selectedId===capture.id)this.showItemMenu(capture.id,{x:e.clientX,y:e."
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,75,".title.textContent=preview(capture);row.title.title=row.title.textContent;row.date.textContent=formatDateTime(new Date(capture.createdAt));row.button.classList.toggle('is-selected',this.checkedIds.has(capture.id));row.button."
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,99,torAll('button')){button.disabled=true;button.title='Finish the retained batch before changing its selection.';}this.bulkFilesList.scrollTop=this.bulkFileScroll;}
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,119,"showItemMenu(id,position){const c=this.service.get(id);if(!c||this.busy)return;const menu=ownMenuColors(new Menu());menu.addItem(i=>i.setTitle('Open').setIcon('panel-right-open').onClick(()=>this.select(id)));if(!c.attach"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,119,lectedId===id)await this.createTask()}));menu.addSeparator();menu.addItem(i=>i.setTitle('Delete').setIcon('trash-2').setWarning(true).onClick(()=>this.remove(id)));menu.showAtPosition(position)}
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/music-item-editor.js,82,"(""aria-label"", ""Remove "" + file.name); remove.title = ""Remove "" + file.name;"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,22,".setAttribute(""aria-label"", label); component.setDisabled(busy);"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,33,toggles.forEach(component => component.setDisabled(true));
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,143,"const menu = itemMenu = ownMenuColors(new Menu()), doc = host.ownerDocument;"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,156,"ption.setTitle(""Move up"").setIcon(""arrow-up"").setDisabled(index === 0).onClick(() => { manage(() => service.move(item.id, -1)); }));"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,157,"n.setTitle(""Move down"").setIcon(""arrow-down"").setDisabled(index === state.items.length - 1).onClick(() => { manage(() => service.move(item.id, 1)); }));"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,158,menu.addSeparator();
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,160,"t = menuButton.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/music-settings.js,162,"ttribute(""aria-haspopup"", ""menu""); menuButton.title = ""Music options"";"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/music.js,110,"setHubTooltip(this.playButton, isPlaying ? ""Pause"" : ""Play"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/music.js,131,"button.setAttribute(""aria-label"", label); setHubTooltip(button, label); return button;"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/music.js,170,"button.createSpan({ text: ""Music"" }); setHubTooltip(button, ""Music"", ""top"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,115,"setHubTooltip(text, text.scrollWidth > text.clientWidth ? value : null);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,124,nst menu = this.positionMenu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,125,u.addItem(item => item.setTitle(option.label).setDisabled(!!option.disabled).setChecked(
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,136,"rect = button.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/note-rail.js,45,"setHubTooltip(button, label);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.js,19,"button.title = ""Open application; it may create another window. Use Alt+Tab for existing windows."";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,116,"radio.setAttribute(""aria-describedby"", hint.id);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,332,const menu = this.unitMenu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,334,.setChecked(this.customValue.unit === value).onClick(() => {
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,345,"menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/plan-delete.js,38,"setHubTooltip(button, protectedPlan ? ""End the Oath before deleting its Plan"" : ""Delete Plan"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/plan-finish.js,22,"button.title=protectedPlan?""End the Oath before finishing its Plan"":!plan.canFinish(planId)?""Add a note or item before finishing this Plan"":"""";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/plan-marker.js,11,if (el.title !== description) el.title = description;
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,28,Button.onclick=()=>{const menu=ownMenuColors(new Menu());for(const option of this.workspaceScope.options)menu.addItem(i=>i.setTitle(option.text).setChecked(option.value===this.workspaceScope.value).onClick(()=>{this.workspace
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,28,tions)menu.addItem(i=>i.setTitle(option.text).setChecked(option.value===this.workspaceScope.value).onClick(()=>{this.workspaceScope.value=option.value;this.workspaceScope.onchange();}));const r=this.workspaceButton.getBoundin
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/plan-presentation.js,13,host.title=path;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,45,control.title = label;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,196,card.status.title = label;
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,8,"function showPresetsMenu(anchor, presets) {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,138,const context = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,150,"tem.setTitle(""Update preset"").setIcon(""save"").setDisabled(!presets.canSave)"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,153,"item.setTitle(""Move up"").setIcon(""arrow-up"").setDisabled(index <= 0)"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,155,"m.setTitle(""Move down"").setIcon(""arrow-down"").setDisabled(index < 0 || index === presets.items.length - 1)"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,157,context.addSeparator();
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,158,"=> item.setTitle(""Delete"").setIcon(""trash-2"").setWarning(true)"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,160,"if (event.type === ""contextmenu"") context.showAtMouseEvent(event);"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,160,"if (event.type === ""contextmenu"") context.showAtMouseEvent(event);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,161,"rect = item.getBoundingClientRect(); context.showAtPosition({ x: rect.left, y: rect.bottom }); }"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,163,"item.addEventListener(""contextmenu"", showContextMenu);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,93,"setHubTooltip(b, option.title + "" "" + option.description, ""top""); row.buttons.push(b);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,102,"row.input.setAttribute(""aria-describedby"", helpId);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,198,"button.createSpan({ text: ""Log progress"" }); setHubTooltip(button, ""Log progress"", ""top"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/progress-heatmap.js,165,label.title = MONTH_NAMES[index];
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,23,"const dismissDateTooltip = bindHubFocusTooltip(panel, component, "".hub-roadmap-milestone, .hub-roadmap-milestone-caption"");"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,51,const menu = activeMenu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,52,es) menu.addItem(item => item.setTitle(label).setChecked(value === state.roadmapZoom)
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,59,"ect = dropdown.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,65,"(surface, track) => surface.addEventListener(""contextmenu"", event => {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,74,const menu = activeMenu = ownMenuColors(new Menu());
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,78,"menu.showAtPosition({ x: event.clientX, y: event.clientY });"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,135,"setHubTooltip(marker, tooltip); marker.dataset.hubFocusTooltip = exactDate;"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,143,"setHubTooltip(label, tooltip); label.dataset.hubFocusTooltip = exactDate;"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,191,u(); const menu = activeMenu = ownMenuColors(new Menu());
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,197,"t = moreButton.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,228,"-button-plain hub-roadmap-phase-name""); title.title = phase.name;"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,234,"ase.start)} to ${dateLabel(phase.end)}`); bar.title = bar.getAttribute(""aria-label"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,101,"this.clear.title = locked ? ""Finish or review the saved action before clearing this draft."" : ""Discard this draft"";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,105,"this.send.title = pendingBatch ? ""Retry the saved file placement before sending files separately to Inbox."" : """";"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,88,"button.createSpan({ text: ""Settings"" }); setHubTooltip(button, ""Settings"", ""top"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/statistics-charts.js,90,"detail.setAttribute(""role"", ""tooltip"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,42,this.helpTooltips = createImmediateHubTooltip(this.contentEl);
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,124,this.helpTooltips = createImmediateHubTooltip(this.contentEl);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,133,"this.workspaceSelect.title = this.workspaceSelect.selectedOptions[0]?.textContent ?? ""All workspaces"";"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,39,"tooltip = require(""./tooltips"").createImmediateHubTooltip(row, { interactive: true, contentOnly: true });"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,41,"type of [""pointerdown"", ""click"", ""keydown"", ""contextmenu""]) indicator.addEventListener(type, event => {"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,98,"if (overdue) { dateSpan.title = ""Overdue""; dateSpan.setAttribute(""aria-label"", presentation.label + "" (overdue)""); }"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,117,"source.title = native.full; source.classList.toggle(""is-location-unavailable"", !native.available);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,124,sourceControl.title = native?.full ?? label;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,129,"phase.textContent = phaseText; phase.title = ""Phase: "" + phaseText;"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,154,"for (const event of [""click"", ""keydown"", ""contextmenu""]) host.addEventListener(event, e => e.stopPropagation());"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,15,"date(text) { label.textContent = text; button.title = name + "": "" + text; button.setAttribute(""aria-label"", text === name ? name : name + "": "" + text); } };"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,41,"""aria-controls"": input.id, ""aria-describedby"": input.id + ""-copy"" } });"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,51,"if (!allowOwnerChange) this.workspaceButton.title = ""Existing task ownership cannot be changed."";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,116,"ove(); tooltip = null; name.removeAttribute(""aria-describedby""); };"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,129,"tooltip.setAttribute(""role"", ""tooltip""); tooltip.setAttribute(""popover"", ""manual"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,136,"name.setAttribute(""aria-describedby"", tooltip.id);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,184,"button.title = w?.name ?? w?.label ?? ""Choose workspace"";"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,18,"el.setAttribute(""aria-label"", label); el.title = label; return el;"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,27,"el.title = ""Edit task and Steps""; el.setAttribute(""aria-label"", task.text + "": "" + completed + "" of "" + task.steps.length + "" Steps complete"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,47,"el.title = native?.full ?? label; el.setAttribute(""aria-label"", ""Open location: "" + label);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,78,textEl.title = task.text;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/task-view-timeline.js,55,"bar.title = task.text + "" · "" + schedule; bar.setAttribute(""aria-label"", bar.title);"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,145,marker.title = mark;
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,178,"row.addEventListener(""contextmenu"", event => {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,181,const menu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,185,"=> item.setTitle(""Delete"").setIcon(""trash-2"").setWarning(true)"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,192,menu.showAtMouseEvent(event);
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,219,const menu = groupMenu = ownMenuColors(new Menu());
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,220,"e(""Clear completed tasks"").setIcon(""trash-2"").setWarning(true)"
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,221,.setDisabled(options.canClear?.() === false)
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,232,"menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,233,} else menu.showAtMouseEvent(event);
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,235,"button.addEventListener(""contextmenu"", showMenu);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,3,"function setHubTooltip(element, text, position = ""bottom"") {"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,7,"element.removeAttribute(""data-tooltip-position"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,11,"element.setAttribute(""data-tooltip-position"", position);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,14,"function watchHubTooltips(root, component) {"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,25,"setHubTooltip(element, text);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,29,"ibute(""aria-label"") === labels.get(element)) setHubTooltip(element, null);"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,35,"if (element.hasAttribute?.(""title"")) setHubTooltip(element, element.getAttribute(""title""));"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,67,"function createImmediateHubTooltip(root, { interactive = false, contentOnly = false } = {}) {"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,76,const descriptions = (active.getAttribute('aria-describedby') ?? '').split(/\s+/).filter(value => value && value !== id);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,77,"f (descriptions.length) active.setAttribute('aria-describedby', descriptions.join(' '));"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,78,else active.removeAttribute('aria-describedby');
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,107,"tooltip.id = id; tooltip.setAttribute('role', 'tooltip');"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,128,"button.setAttribute('aria-describedby', [button.getAttribute('aria-describedby'), id].filter(Boolean).join(' '));"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,190,button.removeAttribute('data-tooltip-position');
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,214,"function bindHubFocusTooltip(root, component, selector) {"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,219,"target?.removeAttribute(""aria-describedby"");"
+Host or owned hint,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,235,"className = ""tooltip""; tooltip.setAttribute(""role"", ""tooltip"");"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,240,".body.append(tooltip); element.setAttribute(""aria-describedby"", tooltip.id);"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-cards.js,82,"if (resource) card.addEventListener(""contextmenu"", event => {"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-cards.js,87,menu.showAtMouseEvent(event);
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,13,if (!entry) { menu.addSeparator(); continue; }
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,15,item.setTitle(entry.title).setDisabled(!!entry.disabled);
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,17,if (entry.checked !== undefined) item.setChecked(entry.checked);
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,18,if (entry.warning) item.setWarning(true);
+Menu hierarchy or state,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,19,"item.setSubmenu === ""function"") populate(item.setSubmenu(), entry.items, rootMenu);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,22,"const submenu = ownMenuColors(new Menu()); populate(submenu, entry.items);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,23,"submenu.showAtPosition({ x: bounds?.left ?? 0, y: bounds?.top ?? 0 });"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,39,"const menu = ownMenuColors(new Menu()); populate(menu, entries);"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,57,"menu.showAtPosition({ x: target.left, y: target.bottom });"
+Host menu construction,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer-menu.js,79,} else menu.showAtMouseEvent(event);
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,33,result.title = label;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,199,name.title = node.name;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,203,row.title = `${node.name}\n${origin}`;
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,204,} else row.title = node.path;
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,251,"row.addEventListener(""contextmenu"", event => {"
+Native tooltip or description,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,361,"cell.title = value ? formatDateTime(new Date(value)) : ""Folder timestamps are not available"";"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,747,"dispatchEvent(new doc.defaultView.MouseEvent(""contextmenu"", { bubbles: true, clientX: r.left + 20, clientY: r.top + r.height / 2 }));"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,761,"tree.addEventListener(""contextmenu"", event => {"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,798,"nst context = new doc.defaultView.MouseEvent(""contextmenu"", {"
+Context trigger,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,820,"element.addEventListener(""contextmenu"", event => {"
+Native tooltip or description,System/Dashboards/Home/view.js,2994,reportTime.title = Number.isFinite(report.timestamp)
+Native tooltip or description,System/Dashboards/Home/view.js,3200,"tribute(""data-history-undated"", ""true""); time.title = ""Completion time unavailable"";"
+Native tooltip or description,System/Dashboards/Home/view.js,3203,time.title = formatDateTime(when);
+Native tooltip or description,System/Dashboards/Home/view.js,3527,timestamp.title = formatDateTime(when);
+Context trigger,System/Dashboards/Project/view.js,206,"""contextmenu"","
+Native tooltip or description,System/Dashboards/Project/view.js,4251,time.title = Number.isFinite(report.timestamp)
+Native tooltip or description,System/Dashboards/Project/view.js,4436,"tribute(""data-history-undated"", ""true""); time.title = ""Completion time unavailable"";"
+Native tooltip or description,System/Dashboards/Project/view.js,4439,time.title = formatDateTime(when);
+Native tooltip or description,System/Dashboards/Project/view.js,4651,time.title = formatDateTime(when);

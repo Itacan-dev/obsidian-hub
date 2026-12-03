@@ -1,0 +1,3256 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-77qWT8\\dark\\profile",
+    "pid": 20552,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "events": [
+    {
+      "label": "Home ArrowDown",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Add to plan"
+      ]
+    },
+    {
+      "label": "Home End",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Delete"
+      ]
+    },
+    {
+      "label": "Home Home",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Open"
+      ]
+    },
+    {
+      "label": "Home ArrowUp",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Delete"
+      ]
+    },
+    {
+      "label": "Home Tab",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        null,
+        "Workspace"
+      ]
+    },
+    {
+      "label": "Home Shift+Tab",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Delete"
+      ]
+    },
+    {
+      "label": "Home Escape",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        null,
+        "Canopy survey"
+      ]
+    },
+    {
+      "label": "Outside click",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "MAIN",
+        null,
+        "HomeWorkspaceLast FilePresetsField station\n    Good afternoonYou have "
+      ]
+    },
+    {
+      "label": "All disabled Escape",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        null,
+        "Presets"
+      ]
+    },
+    {
+      "label": "Dialog sort Space",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        null,
+        "Sort by"
+      ]
+    },
+    {
+      "label": "ContextMenu within file menu",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Anchor removed",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Add selected files to plan"
+      ]
+    },
+    {
+      "label": "Removed anchor Escape",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BODY",
+        null,
+        "HomeWorkspaceLast FilePresetsField station\n    Canopy surveyProjectSat"
+      ]
+    },
+    {
+      "label": "Management Escape",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        null,
+        "Presets"
+      ]
+    },
+    {
+      "label": "ContextMenu skips unavailable moves",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Update preset"
+      ]
+    },
+    {
+      "label": "Shift+F10 skips unavailable moves",
+      "open": 1,
+      "mounted": 1,
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Update preset"
+      ]
+    },
+    {
+      "label": "Rename command destination",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "INPUT",
+        null,
+        "Name"
+      ]
+    },
+    {
+      "label": "Rename cancelled",
+      "open": 0,
+      "mounted": 0,
+      "focus": [
+        "BUTTON",
+        null,
+        "Presets"
+      ]
+    }
+  ],
+  "samples": {
+    "project-context": {
+      "surface": {
+        "label": "OpenAdd to planMove to FutureMove to ShelvedRenameDelete",
+        "role": "menu",
+        "box": [
+          154,
+          553,
+          147.765625,
+          255.78125
+        ],
+        "client": [
+          146,
+          254
+        ],
+        "scroll": [
+          146,
+          254,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Add to plan",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move to Future",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move to Shelved",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Open",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          163,
+          562,
+          129.765625,
+          36.296875
+        ],
+        "client": [
+          128,
+          34
+        ],
+        "scroll": [
+          128,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Open"
+      ]
+    },
+    "keyboard-context": {
+      "surface": {
+        "label": "OpenAdd to planMove to FutureMove to ShelvedRenameDelete",
+        "role": "menu",
+        "box": [
+          47,
+          618.03125,
+          147.765625,
+          255.78125
+        ],
+        "client": [
+          146,
+          254
+        ],
+        "scroll": [
+          146,
+          254,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Add to plan",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move to Future",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move to Shelved",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Open",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          56,
+          627.03125,
+          129.765625,
+          36.296875
+        ],
+        "client": [
+          128,
+          34
+        ],
+        "scroll": [
+          128,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Open"
+      ]
+    },
+    "empty-presets": {
+      "surface": {
+        "label": "No presets",
+        "role": "menu",
+        "box": [
+          1297,
+          33,
+          110.890625,
+          54.296875
+        ],
+        "client": [
+          109,
+          52
+        ],
+        "scroll": [
+          109,
+          52,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "No presets",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "No presets",
+        "role": "menuitem",
+        "disabled": true,
+        "box": [
+          1306,
+          42,
+          92.890625,
+          36.296875
+        ],
+        "client": [
+          91,
+          34
+        ],
+        "scroll": [
+          91,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        null,
+        "Presets"
+      ]
+    },
+    "dialog-sort": {
+      "surface": {
+        "label": "Newest firstOldest firstItem type",
+        "role": "menu",
+        "box": [
+          615.34375,
+          246.34375,
+          117.078125,
+          134.890625
+        ],
+        "client": [
+          115,
+          133
+        ],
+        "scroll": [
+          115,
+          133,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Newest first",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Oldest first",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Item type",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Newest first",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          624.34375,
+          255.34375,
+          99.078125,
+          36.296875
+        ],
+        "client": [
+          97,
+          34
+        ],
+        "scroll": [
+          97,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Newest first"
+      ]
+    },
+    "toolbar-sort": {
+      "surface": {
+        "label": "Name · AscendingName · DescendingModified · OldestModified · NewestCreated · OldestCreated · Newest",
+        "role": "menu",
+        "box": [
+          123,
+          563.03125,
+          164.28125,
+          255.78125
+        ],
+        "client": [
+          162,
+          254
+        ],
+        "scroll": [
+          162,
+          254,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Name · Ascending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Name · Descending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Name · Ascending",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          132,
+          572.03125,
+          146.28125,
+          36.296875
+        ],
+        "client": [
+          144,
+          34
+        ],
+        "scroll": [
+          144,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Name · Ascending"
+      ]
+    },
+    "file-context": {
+      "surface": {
+        "label": "Add selected files to planOpenOpen in…Show in system explorerRenameMoveDeleteCutCopyCopy path",
+        "role": "menu",
+        "box": [
+          628,
+          479,
+          199.65625,
+          416.96875
+        ],
+        "client": [
+          198,
+          415
+        ],
+        "scroll": [
+          198,
+          415,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": true,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Add selected files to plan",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open in…",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Show in system explorer",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Cut",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy path",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Add selected files to plan",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          637,
+          488,
+          181.65625,
+          36.296875
+        ],
+        "client": [
+          180,
+          34
+        ],
+        "scroll": [
+          180,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Add selected files to plan"
+      ]
+    },
+    "stress-baseline": {
+      "surface": {
+        "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace OpenOpen in…Show in system explorerRenameMoveDeleteCutCopyCopy path",
+        "role": "menu",
+        "box": [
+          628,
+          479,
+          124,
+          600
+        ],
+        "client": [
+          107,
+          598
+        ],
+        "scroll": [
+          107,
+          2088,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": true,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace ",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open in…",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Show in system explorer",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Cut",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy path",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          637,
+          488,
+          91,
+          1558.1875
+        ],
+        "client": [
+          89,
+          1556
+        ],
+        "scroll": [
+          89,
+          1556,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Open the selected reference document in the adjacent workspace Open th"
+      ]
+    },
+    "stress-candidate": {
+      "surface": {
+        "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace OpenOpen in…Show in system explorerRenameMoveDeleteCutCopyCopy path",
+        "role": "menu",
+        "box": [
+          4,
+          479,
+          570,
+          573.84375
+        ],
+        "client": [
+          568,
+          572
+        ],
+        "scroll": [
+          568,
+          572,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace ",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open in…",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Show in system explorer",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Cut",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy path",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          13,
+          488,
+          552,
+          144.515625
+        ],
+        "client": [
+          550,
+          143
+        ],
+        "scroll": [
+          550,
+          143,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Open the selected reference document in the adjacent workspace Open th"
+      ]
+    },
+    "stress-unbroken": {
+      "surface": {
+        "label": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXOpenOpen in…Show in system explorerRenameMoveDeleteCutCopyCopy path",
+        "role": "menu",
+        "box": [
+          4,
+          479,
+          570,
+          548.140625
+        ],
+        "client": [
+          568,
+          546
+        ],
+        "scroll": [
+          568,
+          546,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Open in…",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Show in system explorer",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Cut",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Copy path",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          13,
+          488,
+          552,
+          118.8125
+        ],
+        "client": [
+          550,
+          117
+        ],
+        "scroll": [
+          550,
+          117,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "17.7333px / 25.7133px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "25.7133px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+      ]
+    },
+    "after-resize": {
+      "surface": {
+        "label": "Name · AscendingName · DescendingModified · OldestModified · NewestCreated · OldestCreated · Newest",
+        "role": "menu",
+        "box": [
+          123,
+          193.03125,
+          164.28125,
+          255.78125
+        ],
+        "client": [
+          162,
+          254
+        ],
+        "scroll": [
+          162,
+          254,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Name · Ascending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Name · Descending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Name · Ascending",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          132,
+          202.03125,
+          146.28125,
+          36.296875
+        ],
+        "client": [
+          144,
+          34
+        ],
+        "scroll": [
+          144,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Name · Ascending"
+      ]
+    },
+    "forced-colors": {
+      "surface": {
+        "label": "Name · AscendingName · DescendingModified · OldestModified · NewestCreated · OldestCreated · Newest",
+        "role": "menu",
+        "box": [
+          123,
+          193.03125,
+          164.28125,
+          255.78125
+        ],
+        "client": [
+          162,
+          254
+        ],
+        "scroll": [
+          162,
+          254,
+          0
+        ],
+        "ink": "rgb(0, 0, 0)",
+        "bg": "rgb(255, 255, 255)",
+        "back": "rgb(255, 255, 255)",
+        "border": "1px solid rgb(0, 0, 0)",
+        "radius": "8px",
+        "shadow": "none",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(0, 0, 0) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Name · Ascending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Name · Descending",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Modified · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Oldest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Created · Newest",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Name · Ascending",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          132,
+          202.03125,
+          146.28125,
+          36.296875
+        ],
+        "client": [
+          144,
+          34
+        ],
+        "scroll": [
+          144,
+          34,
+          0
+        ],
+        "ink": "rgb(0, 0, 0)",
+        "bg": "rgba(255, 255, 255, 0)",
+        "back": "rgba(255, 255, 255, 0)",
+        "border": "1px solid rgb(55, 0, 110)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(55, 0, 110) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Name · Ascending"
+      ]
+    },
+    "preset-compound": {
+      "surface": {
+        "label": "Save as new presetCanopy research desk…",
+        "role": "menu",
+        "box": [
+          373.71875,
+          102,
+          219.46875,
+          94.59375
+        ],
+        "client": [
+          217,
+          93
+        ],
+        "scroll": [
+          217,
+          93,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Save as new preset",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Canopy research desk",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Manage Canopy research desk",
+          "role": null,
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Save as new preset",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          382.71875,
+          111,
+          201.46875,
+          36.296875
+        ],
+        "client": [
+          199,
+          34
+        ],
+        "scroll": [
+          199,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Save as new preset"
+      ]
+    },
+    "preset-management": {
+      "surface": {
+        "label": "RenameUpdate presetMove upMove downDelete",
+        "role": "menu",
+        "box": [
+          373.71875,
+          102,
+          131.546875,
+          215.484375
+        ],
+        "client": [
+          130,
+          213
+        ],
+        "scroll": [
+          130,
+          213,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Update preset",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move up",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Move down",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Rename",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          382.71875,
+          111,
+          113.546875,
+          36.296875
+        ],
+        "client": [
+          112,
+          34
+        ],
+        "scroll": [
+          112,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Rename"
+      ]
+    },
+    "Manage via ContextMenu": {
+      "surface": {
+        "label": "RenameUpdate presetMove upMove downDelete",
+        "role": "menu",
+        "box": [
+          373.71875,
+          102,
+          131.546875,
+          215.484375
+        ],
+        "client": [
+          130,
+          213
+        ],
+        "scroll": [
+          130,
+          213,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": true,
+        "held": true
+      },
+      "rows": [
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Update preset",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move up",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Move down",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Rename",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          382.71875,
+          111,
+          113.546875,
+          36.296875
+        ],
+        "client": [
+          112,
+          34
+        ],
+        "scroll": [
+          112,
+          34,
+          0
+        ],
+        "ink": "rgb(195, 167, 255)",
+        "bg": "rgb(48, 44, 56)",
+        "back": "rgb(48, 44, 56)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": true,
+        "held": true
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Rename"
+      ]
+    },
+    "Manage via Shift+F10": {
+      "surface": {
+        "label": "RenameUpdate presetMove upMove downDelete",
+        "role": "menu",
+        "box": [
+          373.71875,
+          102,
+          131.546875,
+          215.484375
+        ],
+        "client": [
+          130,
+          213
+        ],
+        "scroll": [
+          130,
+          213,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgb(40, 40, 40)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgb(53, 53, 53)",
+        "radius": "8px",
+        "shadow": "rgba(0, 0, 0, 0.133) 0px 6px 20px 0px",
+        "padding": "8px",
+        "gap": "4px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "0px",
+        "line": "20.3px",
+        "outline": "rgb(224, 224, 224) none 3px",
+        "offset": "0px",
+        "icon": null,
+        "focus": false,
+        "hover": false,
+        "held": false
+      },
+      "rows": [
+        {
+          "label": "Rename",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Update preset",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        },
+        {
+          "label": "Move up",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Move down",
+          "role": "menuitem",
+          "disabled": true,
+          "checked": null
+        },
+        {
+          "label": "Delete",
+          "role": "menuitem",
+          "disabled": false,
+          "checked": null
+        }
+      ],
+      "first": {
+        "label": "Rename",
+        "role": "menuitem",
+        "disabled": false,
+        "box": [
+          382.71875,
+          111,
+          113.546875,
+          36.296875
+        ],
+        "client": [
+          112,
+          34
+        ],
+        "scroll": [
+          112,
+          34,
+          0
+        ],
+        "ink": "rgb(224, 224, 224)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "back": "rgb(40, 40, 40)",
+        "border": "1px solid rgba(0, 0, 0, 0)",
+        "radius": "6px",
+        "shadow": "none",
+        "padding": "7px 12px",
+        "gap": "8px",
+        "font": "14px / 20.3px system-ui, \"Segoe UI\", sans-serif",
+        "min": "35px",
+        "line": "20.3px",
+        "outline": "rgb(187, 160, 255) solid 2px",
+        "offset": "-2px",
+        "icon": null,
+        "focus": true,
+        "hover": false,
+        "held": false
+      },
+      "focus": [
+        "BUTTON",
+        "menuitem",
+        "Rename"
+      ]
+    }
+  },
+  "matrix": [
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Theme default",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Blue",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Plum",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Amber",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Forest",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Theme default",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Blue",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Plum",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Amber",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Forest",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Theme default",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Blue",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Plum",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Amber",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Forest",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Theme default",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Blue",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Plum",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Amber",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Forest",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.28125,
+      "bottom": 818.8125
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Theme default",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Blue",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Plum",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Amber",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Forest",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.265625,
+      "bottom": 834.9375
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Theme default",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Blue",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Plum",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Amber",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 1440,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Forest",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 319.328125,
+      "bottom": 851.25
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Theme default",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Blue",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Plum",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Amber",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "accent": "Forest",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Theme default",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Blue",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Plum",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Amber",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Large",
+      "accent": "Forest",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Theme default",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Blue",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Plum",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Amber",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "accent": "Forest",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Theme default",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Blue",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Plum",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Amber",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Standard",
+      "accent": "Forest",
+      "height": 36.296875,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 271.28125,
+      "bottom": 553.890625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Theme default",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Blue",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Plum",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Amber",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Large",
+      "accent": "Forest",
+      "height": 38.984375,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 287.265625,
+      "bottom": 570.015625
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Theme default",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 6.6698326438609525,
+      "heldText": 6.6698326438609525,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Blue",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.740178408145289,
+      "heldText": 7.740178408145289,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Plum",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.332239493823237,
+      "heldText": 7.332239493823237,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Amber",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 8.735657576318491,
+      "heldText": 8.735657576318491,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    },
+    {
+      "width": 380,
+      "density": "Compact",
+      "textSize": "Extra large",
+      "accent": "Forest",
+      "height": 41.703125,
+      "labelClipped": false,
+      "focusVisible": true,
+      "hover": true,
+      "held": true,
+      "rest": 11.168425471528174,
+      "hoverText": 7.794750734632161,
+      "heldText": 7.794750734632161,
+      "focusContrast": 6.729440178715792,
+      "focusOnHover": 6.211892760044789,
+      "hoverWhileFocused": true,
+      "right": 303.328125,
+      "bottom": 586.328125
+    }
+  ],
+  "hints": [
+    {
+      "control": "Workspace sort",
+      "name": "Sort by",
+      "title": "Sort by",
+      "domTooltip": 0
+    },
+    {
+      "state": "keyboard focus",
+      "focus": [
+        "BUTTON",
+        null,
+        "Sort by"
+      ],
+      "description": null
+    }
+  ],
+  "preferences": {
+    "theme": "Classic Dark",
+    "scheme": "dark",
+    "accent": "Theme default",
+    "density": "Comfortable",
+    "textSize": "Standard",
+    "motion": "System",
+    "readingWidth": "Standard",
+    "dpr": 1
+  },
+  "ax": {
+    "Home": [
+      {
+        "role": "menu",
+        "name": "",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Open",
+        "props": {
+          "focused": true
+        }
+      },
+      {
+        "role": "menuitem",
+        "name": "Add to plan",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Move to Future",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Move to Shelved",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Rename",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Delete",
+        "props": {}
+      }
+    ],
+    "Compound": [
+      {
+        "role": "menu",
+        "name": "",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Save as new preset",
+        "props": {
+          "focused": true
+        }
+      },
+      {
+        "role": "menuitem",
+        "name": "Canopy research desk",
+        "props": {}
+      },
+      {
+        "role": "button",
+        "name": "Manage Canopy research desk",
+        "props": {
+          "hasPopup": "menu"
+        }
+      }
+    ],
+    "Management": [
+      {
+        "role": "menu",
+        "name": "",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Rename",
+        "props": {
+          "focused": true
+        }
+      },
+      {
+        "role": "menuitem",
+        "name": "Update preset",
+        "props": {}
+      },
+      {
+        "role": "menuitem",
+        "name": "Move up",
+        "props": {
+          "disabled": true
+        }
+      },
+      {
+        "role": "menuitem",
+        "name": "Move down",
+        "props": {
+          "disabled": true
+        }
+      },
+      {
+        "role": "menuitem",
+        "name": "Delete",
+        "props": {}
+      }
+    ]
+  },
+  "dialogParent": "DIALOG"
+}

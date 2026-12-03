@@ -1,0 +1,48 @@
+source family,owner in repository,line,matching source
+Native tooltip,Itacan/renderer/app.js,163,libraryButton.title = 'Choose library folder';
+Action or object menu,Itacan/renderer/capture/inbox.js,35,"const sortButton = button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({"
+Pointer or keyboard entry,Itacan/renderer/capture/inbox.js,75,row.oncontextmenu=async e=>{
+Action or object menu,Itacan/renderer/capture/inbox.js,80,"if(current)menu(current,commands.map(b=>({label:b.textContent,run:()=>b.click()})),e);"
+Pointer or keyboard entry,Itacan/renderer/capture/inbox.js,83,tKey && e.key==='F10'){e.preventDefault();row.oncontextmenu(e).catch(report);return;}
+Native tooltip,Itacan/renderer/document/document.js,13,heading.title = heading.textContent;
+Native tooltip,Itacan/renderer/document/media.js,10,title.title=record.path;
+Native tooltip,Itacan/renderer/home/home.js,24,control.title = entry.name;
+Action or object menu,Itacan/renderer/home/home.js,100,"onContext(tile, () => [...cardActions(p),...statuses.filter(s => s !== status).map(s => ({"
+Action or object menu,Itacan/renderer/home/home.js,118,"onContext(tile,()=>cardActions(resource));grid.append(tile);"
+Native tooltip,Itacan/renderer/music/music.js,77,"),()=>play(track),{variant:'type-body'});name.title=track;"
+Accessible description,Itacan/renderer/plan/picker.js,93,"control.setAttribute('aria-describedby',context.id+' '+status.id);"
+Native tooltip,Itacan/renderer/plan/plan.js,182,"label.title=[p.reason,p.timeZone].filter(Boolean).join(' · ');"
+Native tooltip,Itacan/renderer/progress/heatmap.js,30,"cell.title=day+' · '+(reports.length?reports.map(r=>r.owner+' '+(r.score??'Unrated')).join(', '):'No progress recorded');"
+Native tooltip,Itacan/renderer/progress/report.js,98,.reviewed=true;rate(n);});b.dataset.score=n;b.title=title;controls.append(b);
+Native tooltip,Itacan/renderer/progress/statistics.js,28,"bar.title=new Date((ordinal(start)+i*step)*86400000).toISOString().slice(0,10)+' · '+series.map((name,j)=>name+' '+values[j]).join(', ');"
+Action or object menu,Itacan/renderer/settings/settings.js,76,"menu(control,["
+Accessible description,Itacan/renderer/settings/settings.js,136,"input.setAttribute('aria-describedby',help.id);"
+Action or object menu,Itacan/renderer/tasks/tasks.js,198,"onContext(row,()=>["
+Action or object menu,Itacan/renderer/ui/menu.js,4,"export function menu(anchor, items, event) {"
+Action or object menu,Itacan/renderer/ui/menu.js,11,"if (item.items) return menu(anchor,item.items);"
+Pointer or keyboard entry,Itacan/renderer/ui/menu.js,18,if (item.context) control.oncontextmenu = e => {
+Action or object menu,Itacan/renderer/ui/menu.js,19,"e.preventDefault(); menu(anchor, item.context(), e);"
+Pointer or keyboard entry,Itacan/renderer/ui/menu.js,22,ey) || e.shiftKey && e.key === 'F10') control.oncontextmenu(e);
+Action or object menu,Itacan/renderer/ui/menu.js,26,"const more=button('…',()=>menu(anchor,item.context()),{appearance:'quiet'});"
+Action or object menu,Itacan/renderer/ui/menu.js,51,"export function onContext(control, items) {"
+Pointer or keyboard entry,Itacan/renderer/ui/menu.js,52,control.oncontextmenu = event => {
+Action or object menu,Itacan/renderer/ui/menu.js,54,"try { menu(control, items(), event); } catch (error) { report(error); }"
+Pointer or keyboard entry,Itacan/renderer/ui/menu.js,57,vent.shiftKey && event.key === 'F10') control.oncontextmenu(event);
+Native tooltip,Itacan/renderer/ui/reorder.js,7,"handle.title='Drag to reorder, or press Alt+Up or Alt+Down';"
+Action or object menu,Itacan/renderer/workspace/desk.js,143,"onContext(tab,()=>{"
+Native tooltip,Itacan/renderer/workspace/desk.js,211,"tab.title=tab.dataset.path=path;bindTab(tab,pane,path);"
+Native tooltip,Itacan/renderer/workspace/desk.js,213,"close.title='Close '+name;close.setAttribute('aria-label',close.title);"
+Native tooltip,Itacan/renderer/workspace/desk.js,285,railToggle.title = layout.railClosed ? 'Show workspace rail' : 'Hide workspace rail';
+Child list or management,Itacan/renderer/workspace/presets.js,22,context:() => [
+Action or object menu,Itacan/renderer/workspace/presets.js,37,"const list=menu(anchor,options);"
+Child list or management,Itacan/renderer/workspace/tree.js,8,"return [{label:'Open',run:()=>open('replace')},{label:'Open in…',items:["
+Action or object menu,Itacan/renderer/workspace/tree.js,43,"if (folderMenu) onContext(control,()=>folderMenu(path));"
+Action or object menu,Itacan/renderer/workspace/tree.js,44,"else onContext(control,()=>["
+Action or object menu,Itacan/renderer/workspace/tree.js,100,"onContext(b,() => placements(ctx,entry,workspace));"
+Action or object menu,Itacan/renderer/workspace/workspace.js,231,"onContext(row,() => {"
+Pointer or keyboard entry,Itacan/renderer/workspace/workspace.js,240,content.oncontextmenu=e=>{
+Action or object menu,Itacan/renderer/workspace/workspace.js,242,"e.preventDefault(); menu(content,folderMenu(folder),e);"
+Native tooltip,Itacan/renderer/workspace/workspace.js,280,control.title=label;
+Action or object menu,Itacan/renderer/workspace/workspace.js,285,"utton = fileTool('Sort by','sortFiles',() => menu(sortButton,sortChoices));"
+Action or object menu,Itacan/renderer/workspace/workspace.js,287,"if (isProject) onContext(titleBox,()=>manageOptions([owner]));"
+Native tooltip,Itacan/renderer/workspace/workspace.js,316,newNote.title = newNote.disabled ? 'Create notes inside a workspace folder' : 'New note';

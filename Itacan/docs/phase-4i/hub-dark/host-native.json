@@ -1,0 +1,24 @@
+{
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work",
+  "root": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\hub-explorer-runtime-xEEPWq\\vault",
+  "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\hub-explorer-runtime-xEEPWq\\profile",
+  "hostExecutable": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-4i-host-dependencies\\node_modules\\electron\\dist\\electron.exe",
+  "hostPid": 35672,
+  "electron": "39.8.3",
+  "archive": "C:\\Users\\El_Baraka 2025\\AppData\\Roaming\\obsidian\\obsidian-1.15.1.asar",
+  "zoom": 1,
+  "plugin": "1.1.0",
+  "dataview": "0.5.68",
+  "fixtureExports": "module.exports.__explorerRuntimeApi = require(\"obsidian\");",
+  "hashes": {
+    "bundleBeforeFixtureExports": "efb29afe87a8dcad96fb245a44a0e5585f3e12e2dce15654790db9f89677a2bf",
+    "fixtureBundle": "9a935eb6d39b96002eb5d4ba67c3686628095990524180d584680c683d3dee56",
+    ".obsidian/plugins/hub-project-menu/manifest.json": "b7fe16378796fd59c84d09c69cb34ab23ec5b0500b5b25d260d92c58cda6bd1b",
+    ".obsidian/plugins/hub-project-menu/styles.css": "5d186f82f7ca0814cecf4eac9e1070aa39edfe7143eff13e888b1fbd677b4f9b",
+    ".obsidian/plugins/dataview/main.js": "bcdb7a7882051a30427a3fa370533c1052019591e7551bcc12611bb9a726bbb3",
+    "System/Dashboards/Home/view.css": "9217f9d95edac9c726263a2285661434643388bfac66ee2a21880092592fa10c",
+    "System/Dashboards/Home/view.js": "394aaf3a6c510aca6b13f553387144c2b8f73731a5c391c330e01e9b321a2462",
+    "System/Dashboards/Project/view.css": "c8659ca5bc7f1bbbe170942a833fb4adc9f6f26841be4f7f514d1fb18e1627f5",
+    "System/Dashboards/Project/view.js": "940a6682c9805cf1a3fb95dca35a1e0d137015338ef8970703f4d2204756886b"
+  }
+}

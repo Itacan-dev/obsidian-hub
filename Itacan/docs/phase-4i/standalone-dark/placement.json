@@ -1,0 +1,536 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-tVuQJW\\dark\\profile",
+    "pid": 11512,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "1cc9bfe3f9d075982ea3872f22dad817bf2a7903f00c6b8c13c149a05532c4fa",
+      "app.css": "9a6590a009a992f3dbb6e21bb518b745c416af2138d62daafa90c22205bc4853",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "events": [
+    {
+      "name": "Keyboard ContextMenu key",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        338.4375,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Open in ArrowRight",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        338.4375,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Open in…"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Open in Enter",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        338.4375,
+        636.328125,
+        112.296875,
+        134.890625
+      ],
+      "rows": [
+        "New tab",
+        "Right split",
+        "Split below"
+      ],
+      "focus": [
+        "BUTTON",
+        "New tab"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Placement ArrowLeft",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        338.4375,
+        636.328125,
+        112.296875,
+        134.890625
+      ],
+      "rows": [
+        "New tab",
+        "Right split",
+        "Split below"
+      ],
+      "focus": [
+        "BUTTON",
+        "New tab"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Placement Escape",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": null,
+      "rows": [],
+      "focus": [
+        "BUTTON",
+        "Observations.md12/3/202612/3/2026"
+      ],
+      "mounted": 0
+    },
+    {
+      "name": "Boundary coordinate 0,0",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        338.4375,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Boundary coordinate 1439,899",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        1236,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Boundary coordinate 1,898",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        4,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Boundary coordinate 1438,1",
+      "anchor": [
+        338.4375,
+        599.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        1236,
+        4,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Ancestor scrolled",
+      "anchor": [
+        338.4375,
+        479.03125,
+        580.890625,
+        37.296875
+      ],
+      "menu": [
+        628,
+        479,
+        199.65625,
+        416.96875
+      ],
+      "rows": [
+        "Add selected files to plan",
+        "Open",
+        "Open in…",
+        "Show in system explorer",
+        "Rename",
+        "Move",
+        "Delete",
+        "Cut",
+        "Copy",
+        "Copy path"
+      ],
+      "focus": [
+        "BUTTON",
+        "Add selected files to plan"
+      ],
+      "mounted": 1
+    },
+    {
+      "name": "Disabled trigger on Escape",
+      "anchor": [
+        123,
+        527.03125,
+        41,
+        36
+      ],
+      "menu": null,
+      "rows": [],
+      "focus": [
+        "BODY",
+        "HomeWorkspaceLast FilePresetsField station\n    Canopy s"
+      ],
+      "mounted": 0
+    },
+    {
+      "name": "Remounted trigger on Escape",
+      "anchor": [
+        123,
+        527.03125,
+        41,
+        36
+      ],
+      "menu": null,
+      "rows": [],
+      "focus": [
+        "BODY",
+        "HomeWorkspaceLast FilePresetsField station\n    Canopy s"
+      ],
+      "mounted": 0
+    },
+    {
+      "name": "Actual long Preset restored",
+      "anchor": [
+        100.5,
+        169.40625,
+        82.5,
+        36
+      ],
+      "menu": [
+        4,
+        205.40625,
+        372,
+        156.8125
+      ],
+      "rows": [
+        "Save as new preset",
+        "Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+        "…"
+      ],
+      "focus": [
+        "BUTTON",
+        "Manage Canopy survey field notes and annotated reference observations for all twelve sampling stations"
+      ],
+      "mounted": 1
+    }
+  ],
+  "combined": {
+    "before": {
+      "surface": [
+        628,
+        479,
+        124,
+        600
+      ],
+      "item": [
+        637,
+        488,
+        91,
+        1558.1875
+      ],
+      "scroll": [
+        598,
+        2088,
+        0
+      ],
+      "focus": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace "
+    },
+    "trial": {
+      "surface": [
+        178,
+        222.15625,
+        570,
+        573.84375
+      ],
+      "item": [
+        187,
+        231.15625,
+        552,
+        144.515625
+      ],
+      "scroll": [
+        572,
+        572,
+        0
+      ],
+      "focus": "Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace Open the selected reference document in the adjacent workspace "
+    },
+    "lastVisible": true,
+    "restored": {
+      "surface": [
+        628,
+        479,
+        124,
+        600
+      ],
+      "item": [
+        637,
+        488,
+        91,
+        118.8125
+      ],
+      "scroll": [
+        598,
+        649,
+        0
+      ],
+      "focus": "Add selected files to plan"
+    }
+  },
+  "shortViewport": {
+    "start": {
+      "visible": true,
+      "focus": "Add selected files to plan",
+      "height": 313,
+      "content": 469,
+      "top": 0,
+      "bottom": 416
+    },
+    "end": {
+      "visible": true,
+      "focus": "Copy path",
+      "height": 313,
+      "content": 469,
+      "top": 156,
+      "bottom": 416
+    },
+    "home": {
+      "visible": true,
+      "focus": "Add selected files to plan",
+      "height": 313,
+      "content": 469,
+      "top": 0,
+      "bottom": 416
+    }
+  },
+  "longPreset": {
+    "before": {
+      "surface": [
+        4,
+        205.40625,
+        372,
+        156.8125
+      ],
+      "primary": [
+        13,
+        260.109375,
+        310.609375,
+        93.109375
+      ],
+      "secondary": [
+        327.609375,
+        260.109375,
+        39.390625,
+        93.109375
+      ],
+      "text": "Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "scroll": [
+        370,
+        370,
+        155,
+        155
+      ]
+    },
+    "trial": {
+      "surface": [
+        4,
+        205.40625,
+        372,
+        156.8125
+      ],
+      "primary": [
+        13,
+        260.109375,
+        310.609375,
+        93.109375
+      ],
+      "secondary": [
+        327.609375,
+        260.109375,
+        39.390625,
+        93.109375
+      ],
+      "text": "Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "scroll": [
+        370,
+        370,
+        155,
+        155
+      ]
+    },
+    "restored": {
+      "surface": [
+        4,
+        205.40625,
+        372,
+        156.8125
+      ],
+      "primary": [
+        13,
+        260.109375,
+        310.609375,
+        93.109375
+      ],
+      "secondary": [
+        327.609375,
+        260.109375,
+        39.390625,
+        93.109375
+      ],
+      "text": "Canopy survey field notes and annotated reference observations for all twelve sampling stations",
+      "scroll": [
+        370,
+        370,
+        155,
+        155
+      ]
+    }
+  }
+}

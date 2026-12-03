@@ -1,0 +1,72 @@
+    const out=process.env.SPACING_REPORT;
+    await waitFor("[...document.querySelectorAll('.home-project-card')].some(e=>e.checkVisibility())");
+    const result={scheme:await evaluate("document.body.className"),events:[]};
+    const mouse=(type,x,y,button='none')=>call('Input.dispatchMouseEvent',{type,x,y,button,clickCount:button==='none'?0:1});
+    async function point(selector){
+      return evaluate("(()=>{const e=[...document.querySelectorAll("+JSON.stringify(selector)+")].find(n=>n.checkVisibility());if(!e)return null;e.scrollIntoView({block:'center'});const r=e.getBoundingClientRect();return [r.x+r.width/2,r.y+r.height/2]})()");
+    }
+    const inspect=()=>evaluate(`(()=>{
+      const m=[...document.querySelectorAll('.menu')].find(e=>e.checkVisibility()),f=document.activeElement,t=document.querySelector('.tooltip');
+      const metric=e=>{if(!e)return null;const s=getComputedStyle(e),b=e.getBoundingClientRect();return {text:e.textContent.trim().slice(0,200),role:e.getAttribute('role'),rect:b.toJSON(),padding:s.padding,gap:s.gap,border:s.borderTop,radius:s.borderRadius,shadow:s.boxShadow,background:s.backgroundColor,ink:s.color,font:s.font,min:s.minHeight,outline:s.outline,disabled:e.matches(':disabled,.is-disabled,[aria-disabled=true]'),icon:e.querySelector('svg')?.getBoundingClientRect().toJSON()};};
+      return {surface:metric(m),rows:m?[...m.querySelectorAll('.menu-item,.menu-separator')].map(metric):[],focus:f?.className,tooltip:metric(t),described:f?.getAttribute('aria-describedby')};
+    })()`);
+    const save=()=>fs.writeFileSync(path.join(out,'observations.json'),JSON.stringify(result,null,2));
+    async function snapshot(label){const state=await inspect();result.events.push({label,...state});save();return state;}
+    async function capture(name,r){
+      // Capture the current viewport. A clipped CDP capture can resize it and dismiss a live hint.
+      await delay(250);
+      const {data}=await call('Page.captureScreenshot',{format:'png'});
+      const bitmap=require('electron').nativeImage.createFromBuffer(Buffer.from(data,'base64'));
+      const rect=Object.fromEntries(['x','y','width','height'].map(key=>[key,Math.floor(r[key])]));
+      fs.writeFileSync(path.join(out,name),bitmap.crop(rect).toPNG());
+      console.log('Captured '+name);
+    }
+    const pos=await point('.home-project-card');
+    await mouse('mousePressed',...pos,'right');await mouse('mouseReleased',...pos,'right');await delay(400);
+    const opened=await snapshot('Project card context');
+    if(opened.surface){
+      console.log('Read mounted host accessibility tree');
+      const ax=await call('Accessibility.getFullAXTree');result.menuAX=ax.nodes.filter(n=>!n.ignored&&/menu/i.test(n.role?.value)).map(n=>[n.role.value,n.name?.value]);
+      const r=opened.surface.rect;
+      await capture('project-menu.png',r);
+      await key('ArrowDown','ArrowDown',40);await snapshot('ArrowDown');
+      const openRow=opened.rows.find(row=>row.text==='Open').rect;
+      await mouse('mouseMoved',openRow.x+openRow.width/2,openRow.y+openRow.height/2);await delay(180);await snapshot('Pointer hover Open');
+      await key('Escape','Escape',27);await delay(250);await snapshot('Escape');
+    }
+    const tip='button[data-tooltip-position][aria-label]';
+    const target=await point(tip);
+    if(target){
+      result.tooltipTarget=await evaluate("(()=>{const e=[...document.querySelectorAll("+JSON.stringify(tip)+")].find(e=>e.checkVisibility());return [e.outerHTML.slice(0,420),e.getAttribute('aria-label')]})()");
+      await mouse('mouseMoved',...target);await delay(1100);await snapshot('Host hover after 1100ms');
+      await mouse('mouseMoved',2,2);
+      await evaluate("[...document.querySelectorAll("+JSON.stringify(tip)+")].find(e=>e.checkVisibility()).focus();void 0");await key('Tab','Tab',9);await delay(900);await snapshot('Host Tab focus');
+      await key('Escape','Escape',27);await delay(120);await snapshot('Host hint Escape');
+    }
+    const expand='.hub-expansion-trigger',targetPoint=await point(expand);
+    if(targetPoint){
+      await mouse('mouseMoved',2,2);await mouse('mouseMoved',...targetPoint);await delay(200);const h=await snapshot('Expansion hover');
+      if(h.tooltip){
+        const r=h.tooltip.rect;
+        await capture('expansion-hint.png',r);
+      }
+      await mouse('mouseMoved',2,2);await delay(240);
+      await evaluate("[...document.querySelectorAll('.hub-expansion-trigger')].find(e=>e.checkVisibility()).focus();void 0");
+      await delay(240);await snapshot('Expansion focus');await key('Escape','Escape',27);await delay(170);await snapshot('Expansion hint Escape');
+    }
+    await evaluate("app.plugins.plugins['hub-project-menu'].captureControls.openInbox();void 0");
+    await waitFor("!!document.querySelector('.hub-inbox-dialog')");
+    const sortSelector=".hub-inbox-dialog button[aria-label='Sort by'],.hub-inbox-dialog .hub-inbox-sort";
+    const sortPoint=await point(sortSelector);
+    if(sortPoint){
+      await mouse('mousePressed',...sortPoint,'left');await mouse('mouseReleased',...sortPoint,'left');await delay(200);
+      const sorted=await snapshot('Inbox sort');
+      if(sorted.surface){
+        result.sortMarkers=await evaluate("[...document.querySelectorAll('.menu .menu-item')].map(e=>[e.textContent,e.className,e.getAttribute('aria-checked'),e.querySelector('.menu-item-icon')?.innerHTML.slice(0,200)])");
+        const r=sorted.surface.rect;
+        await capture('inbox-sort.png',r);
+        await key('Escape','Escape',27);await delay(120);await snapshot('Inbox sort Escape');
+      }
+    }else result.inboxControls=await evaluate("[...document.querySelectorAll('.hub-inbox-dialog button')].map(e=>[e.className,e.textContent,e.getAttribute('aria-label')])");
+    save();
+}
