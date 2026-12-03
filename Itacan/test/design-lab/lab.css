@@ -60,3 +60,8 @@
 .input-captures img {display:block;max-width:none;}
 :root[data-scheme=dark] .input-captures img[data-scheme=light],
 :root[data-scheme=light] .input-captures img[data-scheme=dark] {display:none;}
+
+#selection-specimen {min-width:0;grid-template-columns:minmax(0,1fr);}
+#selection-specimen .segmented-controls {justify-self:start;}
+#selection-specimen details {overflow:auto;}
+#selection-specimen img {display:block;max-width:none;}

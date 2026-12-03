@@ -11,8 +11,10 @@
 .plan-entry:hover .entry-controls,.plan-entry:focus-within .entry-controls {opacity:1;}
 .plan-picker {display:grid;gap:var(--related-gap);}
 .plan-collection {min-height:0;overflow:auto;scrollbar-gutter:stable;}
-.plan-picker .picker-list {align-content:start;min-height:12vh;}
-.plan-picker .picker-list .button:has(small) {display:grid;justify-items:start;gap:0;}
+.plan-picker .picker-list {align-content:start;min-height:12vh;grid-auto-rows:max-content;grid-template-columns:minmax(0,1fr);}
+.plan-picker .picker-list .button:has(small) {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:0;}
+.plan-picker .picker-list .button:enabled[aria-pressed=true] {box-shadow:inset 0 0 0 1px var(--accent-indicator);}
+.plan-picker .picker-list .button:enabled[aria-pressed=true] small {color:inherit;}
 .plan-review {max-height:24vh;overflow:auto;}
 
 .dialog:has(.daily-plan:not(.historical-plan)) {--dialog-height:554px;}

@@ -1,3 +1,4 @@
+import {choiceGroup} from '../ui/choice.js';
 import {createHeatmap} from './heatmap.js';
 import {el,button} from '../ui/elements.js';
 import {dailyReport,progressEditor,localDay,eventLabel} from './report.js';
@@ -14,15 +15,17 @@ export function progressPanel(ctx,owner) {
   const prev=button('',()=>changeYear(-1),{variant:'compact-command',symbol:'previousPeriod'}),next=button('',()=>changeYear(1),{variant:'compact-command',symbol:'nextPeriod'});
   prev.setAttribute('aria-label','Previous year');next.setAttribute('aria-label','Next year');nav.append(prev,label,next);
   const heat=createHeatmap(day=>dailyReport(ctx,day,owner));
-  const selectors=el('div','segmented-controls'),history=el('header','section-heading'),body=el('div','scroll-body progress-history');
-  history.append(el('h3','type-section','History'),selectors);
+  const history=el('header','section-heading'),body=el('div','scroll-body progress-history');
   const key=owner?'workspace-progress':'home-progress';
   let historyLimit=50;
-  let tab=sessionStorage.getItem(key) || 'Reports';
-  for (const name of ['Reports','Activity','Tasks','Oaths']) selectors.append(button(name,()=>{
+  const categories=['Reports','Activity','Tasks','Oaths'].map(id=>({id}));
+  const stored=sessionStorage.getItem(key);
+  let tab=categories.some(option=>option.id===stored)?stored:'Reports';
+  const choices=choiceGroup('History category',name=>{
     if(tab===name)return;
     tab=name;historyLimit=50;sessionStorage.setItem(key,name);body.scrollTop=0;renderHistory();
-  }));
+  });
+  history.append(el('h3','type-section','History'),choices.element);
   root.append(heading,nav,heat.root,history,body);
   const matches=e=>!owner || e.owner===owner && !e.removedWorkspace;
   function calendar(){
@@ -32,7 +35,7 @@ export function progressPanel(ctx,owner) {
     heat.refresh(year,now,ctx.progress.reports().filter(matches));
   }
   function renderHistory(){
-    for(const b of selectors.children)b.setAttribute('aria-pressed',String(b.textContent===tab));
+    choices.update(categories,tab);
     const fragment=document.createDocumentFragment();
     const rows=tab==='Oaths'?ctx.oaths.history():tab==='Reports'?[...ctx.progress.reports()].sort((a,b)=>b.day.localeCompare(a.day)||b.updated.localeCompare(a.updated)):
       ctx.progress.activity().filter(e=>!e.reopened && (tab==='Tasks')===['task','step'].includes(e.action));

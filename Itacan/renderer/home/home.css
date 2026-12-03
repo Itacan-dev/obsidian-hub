@@ -8,6 +8,7 @@
 }
 
 .project-grid, .resource-grid { block-size:144px; overflow:auto; gap:var(--s4); }
+.home-section > header > .segmented-controls {flex:0 1 auto;}
 .project-grid { display:flex; align-items:start; }
 .project-grid .collection-card { flex:0 0 clamp(150px,18vw,215px); }
 .project-grid .empty { flex:1; align-self:stretch; border:var(--surface-frame-width) dashed var(--line); border-radius:var(--card-radius); }

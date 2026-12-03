@@ -1,3 +1,4 @@
+import {choiceGroup} from '../ui/choice.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder, reorderRows } from '../ui/reorder.js';
 import { askName, showDialog, confirmAction } from '../ui/dialog.js';
@@ -69,13 +70,14 @@ export function homeView(library, ctx) {
   }, { symbol: 'add' }));
   projects.append(projectHeader);
   const projectGrid = el('div', 'project-grid');
-  const selectors = el('div','segmented-controls');
+  const statuses = ['Active','Future','Shelved'];
   let status = 'Active';
-  for (const value of ['Active','Future','Shelved']) {
-    const control = button(value, () => { if(status===value)return;status = value; projectGrid.scrollLeft = 0; renderProjects(); });
-    control.dataset.status = value;
-    selectors.append(control);
-  }
+  const choices = choiceGroup('Project status', value => {
+    if (status === value) return;
+    status = value;
+    projectGrid.scrollLeft = 0;
+    renderProjects();
+  });
   reorderRows(projectGrid,'.collection-card',async (tile,index,rows)=>{
     const order=rows.map(row=>row.dataset.path);
     order.splice(index,0,order.splice(rows.indexOf(tile),1)[0]);
@@ -89,29 +91,25 @@ export function homeView(library, ctx) {
   ];
   function renderProjects() {
     projectGrid.replaceChildren();
-    for (const control of selectors.children) {
-      const value = control.dataset.status;
-      const matching = library.projects.filter(p => ctx.workspaces.status(p.path) === value);
-      control.textContent = value+' ('+matching.length+')';
-      control.setAttribute('aria-pressed',String(status === value));
-      if (value !== status) continue;
-      for (const p of inSavedOrder(matching,ctx.workspaces.projectOrder(value))) {
-        const tile = card(p,'project',openFolder);
-        tile.draggable=true;tile.dataset.reorder='';tile.dataset.path=p.path;
-        onContext(tile, () => [...cardActions(p),...['Active','Future','Shelved'].filter(s => s !== value).map(s => ({
-          label:'Move to '+s, run:async () => { await ctx.workspaces.setStatus({path:p.path,status:s}); renderProjects();selectors.querySelector('[aria-pressed=true]').focus({preventScroll:true}); }
-        })),{label:'Rename',run:async()=>{
-          const name=await askName('Rename workspace',p.name,'Rename');
-          if(name && name!==p.name && await ctx.changeFile(p.path,'Projects',name)) await ctx.refresh();
-        }},{label:'Delete',run:async()=>{
-          if(await confirmAction('Delete workspace?',p.name,'Delete',{destructive:true}) && await ctx.changeFile(p.path,'Projects',p.name,true)) await ctx.refresh();
-        }}]);
-        projectGrid.append(tile);
-      }
-      if (!matching.length) projectGrid.append(el('p','empty','No '+value.toLowerCase()+' projects.'));
+    const matches = value => library.projects.filter(p => ctx.workspaces.status(p.path) === value);
+    choices.update(statuses.map(id => ({id, label: id+' ('+matches(id).length+')'})), status);
+    const matching = matches(status);
+    for (const p of inSavedOrder(matching,ctx.workspaces.projectOrder(status))) {
+      const tile = card(p,'project',openFolder);
+      tile.draggable=true;tile.dataset.reorder='';tile.dataset.path=p.path;
+      onContext(tile, () => [...cardActions(p),...statuses.filter(s => s !== status).map(s => ({
+        label:'Move to '+s, run:async () => { await ctx.workspaces.setStatus({path:p.path,status:s}); renderProjects();choices.element.querySelector('[aria-pressed=true]').focus({preventScroll:true}); }
+      })),{label:'Rename',run:async()=>{
+        const name=await askName('Rename workspace',p.name,'Rename');
+        if(name && name!==p.name && await ctx.changeFile(p.path,'Projects',name)) await ctx.refresh();
+      }},{label:'Delete',run:async()=>{
+        if(await confirmAction('Delete workspace?',p.name,'Delete',{destructive:true}) && await ctx.changeFile(p.path,'Projects',p.name,true)) await ctx.refresh();
+      }}]);
+      projectGrid.append(tile);
     }
+    if (!matching.length) projectGrid.append(el('p','empty','No '+status.toLowerCase()+' projects.'));
   }
-  renderProjects(); projectHeader.lastElementChild.before(selectors); projects.append(projectGrid);
+  renderProjects(); projectHeader.lastElementChild.before(choices.element); projects.append(projectGrid);
   const resources = el('section', 'home-section');
   resources.append(el('h2', 'type-panel', 'Resources'));
   const grid = el('div', 'resource-grid');

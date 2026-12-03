@@ -22,7 +22,7 @@ export function showIcons(host) {
     const cell=el('div','icon-example'), output=el('small');
     const control=button(text,()=>{}, {symbol:intent,variant,appearance});
     if(!text)control.setAttribute('aria-label','Sample '+intent);
-    if(intent==='sortFiles')control.setAttribute('aria-pressed','true');
+    if(intent==='sortFiles'){control.classList.add('context-choice');control.setAttribute('aria-pressed','true');}
     if(intent==='previousPeriod')control.disabled=true;
     if(intent==='openItem')control.classList.add('muted');
     cell.append(el('strong','',intent),control,output);

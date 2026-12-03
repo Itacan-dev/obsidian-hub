@@ -75,7 +75,7 @@ export function musicButton(ctx) {
       tracks.forEach((track,i)=>{
         const row=el('div','section-heading');
         const name=button(track.split('/').at(-1),()=>play(track),{variant:'type-body'});name.title=track;
-        name.disabled=!allowed(track);name.setAttribute('aria-pressed',String(track===playingPath));
+        name.classList.add('context-choice');name.disabled=!allowed(track);name.setAttribute('aria-pressed',String(track===playingPath));
         const up=button('↑',()=>shift(i,i-1),{variant:'icon-command'}),down=button('↓',()=>shift(i,i+1),{variant:'icon-command'});
         up.setAttribute('aria-label','Move up '+track);down.setAttribute('aria-label','Move down '+track);
         up.disabled=i===0;down.disabled=i+1===tracks.length;

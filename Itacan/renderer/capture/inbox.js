@@ -1,3 +1,4 @@
+import {choiceGroup} from '../ui/choice.js';
 import { el, button, report } from '../ui/elements.js';
 import { field } from '../ui/field.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
@@ -34,11 +35,10 @@ export function inbox(ctx) {
   const sortButton = button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({
     label:({Newest:'Newest first',Oldest:'Oldest first',Type:'Item type'})[label],run:() => act(async () => { await ctx.inbox.setSort({sort:label}); sort = label; })
   }))));
-  const filters = ['All','Texts','Files'].map(label => button(label,() => act(() => {
-    filter = label; emptySelection = false; selected.clear(); anchor = null;
-  })));
-  const filterGroup=el('div','segmented-controls'); filterGroup.setAttribute('aria-label','Filter items'); filterGroup.append(...filters);
-  toolbar.append(filterGroup,sortButton); aside.append(toolbar,list); body.append(aside,detail);
+  const filterGroup=choiceGroup('Filter items',label=>act(()=>{
+    filter=label; emptySelection=false; selected.clear(); anchor=null;
+  }));
+  toolbar.append(filterGroup.element,sortButton); aside.append(toolbar,list); body.append(aside,detail);
   function select(item,event) {
     const items = visible();
     return act(() => {
@@ -61,10 +61,9 @@ export function inbox(ctx) {
     const listTop=list.scrollTop;
     edit = null; editedId = null;
     list.replaceChildren(); detail.replaceChildren();
-    filters.forEach((b,i) => b.setAttribute('aria-pressed',String(['All','Texts','Files'][i]===filter)));
     const items = visible();
     const counts = [ctx.inbox.list().length,ctx.inbox.list().filter(i=>!i.name).length,ctx.inbox.list().filter(i=>i.name).length];
-    filters.forEach((b,i)=>{ const label=['All','Texts','Files'][i]; b.setAttribute('aria-label',label); b.textContent=label+' ('+counts[i]+')'; });
+    filterGroup.update(['All','Texts','Files'].map((id,i)=>({id,label:id+' ('+counts[i]+')'})),filter);
     for (const id of selected) if (!items.some(i => i.id===id)) selected.delete(id);
     if (!emptySelection && !selected.size && items.length) { selected.add(items[0].id); anchor=items[0].id; }
     for (const [index,item] of items.entries()) {

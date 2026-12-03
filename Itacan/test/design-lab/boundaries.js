@@ -7,7 +7,7 @@ export function showBoundaries(host,heatmap) {
   const commands=el('div','actions'), fields=el('div','settings-fields');
   const results=el('dl','boundary-readings');
   const selection=button('Pinned',()=>selection.setAttribute('aria-pressed',String(selection.getAttribute('aria-pressed')!=='true')));
-  selection.setAttribute('aria-pressed','true');
+  selection.classList.add('context-choice');selection.setAttribute('aria-pressed','true');
   const compact=button('Inspect',()=>input.focus(),{variant:'compact-command'});
   const icon=button('',()=>input.focus(),{appearance:'quiet', variant:'icon-button',symbol:'note'});
   icon.setAttribute('aria-label','Focus boundary field');

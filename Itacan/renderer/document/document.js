@@ -14,7 +14,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
   const toolbar = el('div', 'document-tools');
-  const modes = el('div', 'switcher');
+  const modes = el('div', 'switcher mode-choices');
   const actions = el('div', 'actions');
   const preview = el('article', 'prose');
   const source = el('div', 'source');

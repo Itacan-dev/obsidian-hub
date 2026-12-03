@@ -1,4 +1,5 @@
-import {button,el} from '../ui/elements.js';
+import {choiceGroup} from '../ui/choice.js';
+import {el} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import {localDay,workspaces} from './report.js';
 
@@ -30,19 +31,23 @@ function chart(host,days,start,end,series){
   host.append(el('small','muted',series.map((name,i)=>name+' '+days.filter(d=>d.series===i).length).join(' · ')),bars,el('small','muted',start+' — '+end));
 }
 export async function statistics(ctx) {
-  const body=el('div','statistics'),filters=el('div','statistics-filters'),ranges=el('div','segmented-controls');
+  const body=el('div','statistics'),filters=el('div','statistics-filters');
   const all='All workspaces';
   const owners=workspaces(ctx).map(w=>w.path);
   const scope=el('select','text-input'); scope.setAttribute('aria-label','Statistics workspace');
   for(const name of [all,...owners]) scope.add(new Option(name,name));
   filters.append(scope);
-  const grid=el('div','statistics-grid scroll-body');body.append(grid);filters.append(ranges);
+  const grid=el('div','statistics-grid scroll-body');body.append(grid);
   let range='All time',notes;
+  const options=['7 days','30 days','3 months','1 year','All time'].map(id=>({id}));
+  const ranges=choiceGroup('Statistics range',name=>{if(range!==name){range=name;render();}});
+  filters.append(ranges.element);
+  ranges.update(options,range);
   const activity=ctx.progress.activity().filter(e=>!e.reopened),reports=ctx.progress.reports(),oaths=ctx.oaths.history();
   const card=(title,wide=false)=>{const node=el('section',wide?'panel content-card stat-card wide':'panel content-card stat-card');node.append(el('h3','type-card',title));grid.append(node);return node;};
   function render(){
+    ranges.update(options,range);
     if(!notes)return;
-    for(const b of ranges.children)b.setAttribute('aria-pressed',String(b.textContent===range));
     grid.replaceChildren();
     const end=localDay(),start=startDate(range,[...reports,...activity,...oaths].map(i=>i.day),new Date());
     const period=r=>r.day>=start && r.day<=end;
@@ -78,7 +83,6 @@ export async function statistics(ctx) {
     if(total){const ring=el('div','stat-ring');ring.style.setProperty('--share',(100*totals[0]/total)+'%');compare.append(ring);}
     compare.append(el('p','','Projects '+totals[0]+' pts · Resources '+totals[1]+' pts'));
   }
-  for(const name of ['7 days','30 days','3 months','1 year','All time'])ranges.append(button(name,()=>{if(range!==name){range=name;render();}}));
   scope.onchange=render;
   grid.append(el('p','muted','Loading Statistics…'));
   const answer=showDialog({title:'Statistics',wide:true,headerControls:filters,content:body,actions:[]});

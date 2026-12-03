@@ -2,6 +2,7 @@ import '../../renderer/ui/shared.css';
 import '../../renderer/tasks/tasks.css';
 import './lab.css';
 import {showIcons} from './icons.js';
+import {showChoices} from './choices.js';
 import {showBoundaries} from './boundaries.js';
 import {createHeatmap} from '../../renderer/progress/heatmap.js';
 import {measureContrast} from './contrast.mjs';
@@ -185,7 +186,7 @@ for (const [label, options] of [['Save note',{appearance:'primary'}],['New folde
 }
 const disabled=button('Restore draft',()=>{});disabled.disabled=true;
 const pressed=button('Pin note',()=>pressed.setAttribute('aria-pressed',String(pressed.getAttribute('aria-pressed')!=='true')));
-pressed.setAttribute('aria-pressed','true');
+pressed.classList.add('context-choice');pressed.setAttribute('aria-pressed','true');
 const add=button('',()=>{status.textContent='Add note activated.';},{symbol:'createNote',appearance:'quiet', variant:'icon-button'});
 add.setAttribute('aria-label','Add note');add.title='Add note';
 const secondary=el('div','row');secondary.append(add,pressed,disabled);
@@ -232,6 +233,8 @@ const consumers=el('details'), screenshot=el('img');screenshot.src='button-consu
 screenshot.alt='Classic Dark production details of the Task footer, Break Oath decision, Quick Add, file toolbar, document rail and narrow command bar.';
 consumers.append(el('summary','','Production command groups · Classic Dark'),screenshot);
 buttons.append(row,secondary,status,inspect,button('Inspect responsive footer',inspectFooter),consumers);
+const selection=specimen(components,'Selection');
+selection.id='selection-specimen';showChoices(selection);
 const fields=specimen(components,'Fields');
 field(fields,'Note title','text','North transect observations');
 field(fields,'Author','text');

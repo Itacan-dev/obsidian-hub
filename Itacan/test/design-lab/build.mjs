@@ -13,6 +13,7 @@ export async function buildLab(directory) {
     path.join(directory,'boundary-corners.png'));
   await copyFile(path.join(source,'../../docs/phase-4e/implementation-review/production-details.png'),path.join(directory,'icon-consumers.png'));
   await copyFile(path.join(source,'../../docs/phase-4f/implementation-review/production-details.png'),path.join(directory,'button-consumers.png'));
+  await copyFile(path.join(source,'../../docs/phase-4h/implementation-review/choice-consumers.png'),path.join(directory,'choice-consumers.png'));
   for(const scheme of ['light','dark'])for(const sheet of ['classic','specialized']){
     const image=sheet+'-'+scheme+'.png';
     await copyFile(path.join(source,'../../docs/phase-4g/implementation-review',image),path.join(directory,'input-'+image));

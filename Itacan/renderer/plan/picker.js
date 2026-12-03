@@ -1,3 +1,4 @@
+import {choiceGroup} from '../ui/choice.js';
 import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 
@@ -6,9 +7,8 @@ const groupFor = kind => kind === 'task' ? 'Tasks' : kind === 'workspace' ? 'Wor
 
 export async function planPicker(ctx, plan, relink) {
   const body = el('div', 'plan-picker');
-  const tabs = el('div', 'segmented-controls');
-  tabs.setAttribute('role', 'group');
-  tabs.setAttribute('aria-label', 'Item type');
+  const types = categories.map(id => ({id, disabled: !!relink && id !== 'Files'}));
+  const tabs = choiceGroup('Item type', changeCategory);
   const workspaces = [...ctx.library.projects, ...ctx.library.resources];
   const names = workspaces.map(w => w.path);
   const all = 'All workspaces';
@@ -20,10 +20,11 @@ export async function planPicker(ctx, plan, relink) {
   const trail = el('div', 'actions');
   const list = el('div', 'picker-list');
   const review = el('details', 'plan-review');
-  body.prepend(tabs);
+  body.prepend(tabs.element);
   body.append(trail, list, review);
 
   let category = relink ? 'Files' : 'Tasks';
+  tabs.update(types, category);
   let folder = '', generation = 0;
   const selection = new Map();
   async function matchingFiles(roots, query, ticket) {
@@ -86,7 +87,11 @@ export async function planPicker(ctx, plan, relink) {
       refreshSelection();
     });
     control.setAttribute('aria-label', label);
-    control.append(el('small', 'muted', detail));
+    const context = el('small','muted',detail);
+    context.id = 'pick-context-'+crypto.randomUUID();
+    status.id = 'pick-status-'+crypto.randomUUID();
+    control.setAttribute('aria-describedby',context.id+' '+status.id);
+    control.append(context);
     control.disabled = plan.entries.some(e => !e.missing && e.ref === ref && e.id !== relink?.id);
     status.textContent=control.disabled?'In plan':selection.has(key)?'New':'';
     control.append(status);
@@ -110,7 +115,7 @@ export async function planPicker(ctx, plan, relink) {
     list.replaceChildren();
     trail.replaceChildren();
     refreshSelection();
-    for (const tab of tabs.children) tab.setAttribute('aria-pressed', String(tab.textContent === category));
+    tabs.update(types, category);
     scope.hidden = category === 'Workspaces';
     if (category === 'Tasks') {
       for (const task of ctx.tasks.list()) {
@@ -144,16 +149,12 @@ export async function planPicker(ctx, plan, relink) {
     if (!list.children.length) list.append(el('p', 'empty', 'No available items.'));
   }
 
-  for (const name of categories) {
-    const tab = button(name, () => {
-      category = name;
-      search.value = '';
-      if (name === 'Files' && !folder && scope.value === all)
-        scope.value = ctx.workspaces.lastFolder()?.split('/').slice(0, 2).join('/') || workspaces.find(w => w.name === 'Explorations')?.path || names[0];
-      return render();
-    });
-    tab.disabled = !!relink && name !== 'Files';
-    tabs.append(tab);
+  function changeCategory(name) {
+    category = name;
+    search.value = '';
+    if (name === 'Files' && !folder && scope.value === all)
+      scope.value = ctx.workspaces.lastFolder()?.split('/').slice(0, 2).join('/') || workspaces.find(w => w.name === 'Explorations')?.path || names[0];
+    return render();
   }
   scope.onchange = () => { folder = ''; render().catch(report); };
   search.oninput = () => render().catch(report);
