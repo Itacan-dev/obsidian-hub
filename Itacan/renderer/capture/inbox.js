@@ -2,7 +2,7 @@ import {choiceGroup} from '../ui/choice.js';
 import { el, button, report } from '../ui/elements.js';
 import { field } from '../ui/field.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
-import { menu } from '../ui/menu.js';
+import { menu, menuTrigger, bindContext } from '../ui/menu.js';
 import { fileAttachments, fileCapturedText } from './actions.js';
 
 export function inbox(ctx) {
@@ -32,9 +32,18 @@ export function inbox(ctx) {
       try { await fn(); } finally { render(); }
     } finally { busy = false; body.inert = false; }
   }
-  const sortButton = button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({
-    label:({Newest:'Newest first',Oldest:'Oldest first',Type:'Item type'})[label],run:() => act(async () => { await ctx.inbox.setSort({sort:label}); sort = label; })
-  }))));
+  const sortButton = menuTrigger(button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({
+    checked:sort===label,
+    label:({Newest:'Newest first',Oldest:'Oldest first',Type:'Item type'})[label],
+    run:async () => {
+      try { await act(async () => { await ctx.inbox.setSort({sort:label}); sort = label; }); }
+      finally {
+        const dialog=body.closest('dialog[open]');
+        if (dialog && (document.activeElement===document.body || document.activeElement===dialog))
+          sortButton.focus({preventScroll:true});
+      }
+    }
+  })),{name:'Inbox sort order',fallback:()=>filterGroup.element.querySelector('[aria-pressed=true]')})));
   const filterGroup=choiceGroup('Filter items',label=>act(()=>{
     filter=label; emptySelection=false; selected.clear(); anchor=null;
   }));
@@ -72,15 +81,16 @@ export function inbox(ctx) {
       row.append(el('small','muted',new Date(item.created).toLocaleString()));
       row.dataset.id=item.id; row.setAttribute('aria-pressed',String(selected.has(item.id)));
       row.onclick=e=>select(item,e).catch(report);
-      row.oncontextmenu=async e=>{
-        e.preventDefault();
+      bindContext(row,async event=>{
         if(!selected.has(item.id))await select(item,{});
         const current=[...list.children].find(b=>b.dataset.id===item.id);
         const commands=[...detail.querySelectorAll('.capture-destinations button,.inbox-delete')];
-        if(current)menu(current,commands.map(b=>({label:b.textContent,run:()=>b.click()})),e);
-      };
+        if(current && selected.has(item.id)) menu(current,commands.map(b=>({label:b.textContent,disabled:b.disabled,run:()=>b.click()})),{
+          name:current.getAttribute('aria-label')+' actions',event,
+          resolveFocus:()=>list.querySelector('[data-id="'+CSS.escape(item.id)+'"]'),fallback:()=>sortButton
+        });
+      });
       row.onkeydown=e=>{
-        if(e.key==='ContextMenu' || e.shiftKey && e.key==='F10'){e.preventDefault();row.oncontextmenu(e).catch(report);return;}
         if(e.key==='Escape' && selected.size>1){e.preventDefault();e.stopPropagation();select(item,{}).catch(report);return;}
         if (e.key==='Delete') {e.preventDefault();detail.querySelector('.inbox-delete')?.click();return;}
         if (!['ArrowUp','ArrowDown','Home','End'].includes(e.key)) return;

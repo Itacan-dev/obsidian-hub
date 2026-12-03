@@ -144,12 +144,12 @@ try {
   await button('Fieldwork').click();await button('Last File').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await page.locator('.rail-heading').getByRole('button',{name:'Fieldwork',exact:true}).waitFor();
-  await button('Home').click();await button('Presets').click();await item('Literature desk').click();
+  await button('Home').click();await button('Presets').click();await item('Restore Literature desk').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await quit();
   await fs.rename(path.join(moved,archived),path.join(moved,papers,'Recovered.md'));
   await launch('repair-profile',moved);
-  await button('Presets').click();await item('Literature desk').click();
+  await button('Presets').click();await item('Restore Literature desk').click();
   await button('Relink document').click();
   for (const name of ['Literature','Papers','Recovered.md','Choose']) await choose(name).click();
   await page.getByRole('heading',{name:'Recovered',exact:true}).waitFor();

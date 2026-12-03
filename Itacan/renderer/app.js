@@ -4,6 +4,7 @@ import { homeView } from './home/home.js';
 import { workspaceView } from './workspace/workspace.js';
 import { Documents } from './document/buffers.js';
 import { quickAdd, inbox } from './capture/capture.js';
+import { menuTrigger } from './ui/menu.js';
 import { presetMenu } from './workspace/presets.js';
 import { button, report } from './ui/elements.js';
 import './ui/shared.css';
@@ -141,7 +142,7 @@ const fileButton = button('Last File',async ()=>{
   if (mode === 'folder' && lastDesk()) layout=structuredClone(lastDesk());
   await ctx.showDesk();
 });
-const presets = button('Presets', () => presetMenu(ctx, presets, mode === 'desk'));
+const presets = menuTrigger(button('Presets', () => presetMenu(ctx, presets, mode === 'desk')));
 bar.querySelector('#routes').append(homeButton, workspaceButton, fileButton, presets);
 function navigation(kind) {
   mode = kind;

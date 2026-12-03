@@ -6,6 +6,7 @@ export function el(tag, className, text) {
 }
 
 const strokes = {
+  check: 'm4 12 5 5L20 6',
   calendar: 'M3 5h18v16H3z M7 3v5m10-5v5M3 11h18',
   flag: 'M5 21V4q4-3 8 0t7 0v9q-4 3-7 0t-8 0',
   lines: 'M4 6h16M4 12h16M4 18h10',
@@ -28,6 +29,7 @@ const strokes = {
 };
 // The action owner chooses intent. Each mapping pairs one drawing with one size role.
 const icons = {
+  currentSort: ['check', 'command'],
   add: ['plus', 'command'],
   createNote: ['notePlus', 'command'],
   createFolder: ['folderPlus', 'command'],

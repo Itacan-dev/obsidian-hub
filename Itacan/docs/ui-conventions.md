@@ -176,3 +176,21 @@ On 3 December 2026, Product gave final visual approval to INPUT-01 through INPUT
 | INPUT-09 | Theme and foundation mappings serve both Classic schemes. Shared CSS and feature selectors own their respective geometry. | Production trials, preference matrix, corresponding launcher and developer specimen. |
 
 [Implementation and product decisions A–F](phase-4g/implementation-review/README.md) · [Manual adjustment paths](ui.md#adjusting-inputs)
+
+## Approved menus and supplementary information
+
+Product approved the following Phase 4I conventions and decisions A–G for implementation. Final visual review is pending. The [implementation review](phase-4i/implementation-review/README.md) records the release evidence and the [manual guide](ui.md#adjust-menus-and-supplementary-information) identifies the adjustment points.
+
+| ID | Approved rule and scope | Owner and acceptance |
+| --- | --- | --- |
+| MENU-01 | Named native auto popover inside the containing dialog or body. Classic floating frame 1 px, radius 8 px, padding 8 px, gap 4 px and theme-owned 0/6/20 shadow. | Feature names, shared menu helper and shared CSS. Compare named Home context and dialog-local Inbox sort. |
+| MENU-02 | Quiet native command entries use Body, minimum 35 px, 7 × 12 px padding and 6 px radius. Hover, held, focus and disabled availability are independent. | Shared button and menu selectors. Confirm names, 2 px inset focus and feature-owned destructive confirmation. |
+| MENU-03 | Files and Inbox exclusively check their committed sort. All options reserve the same trailing 16 px mark and 8 px gap. | Feature sort state, shared menuitemradio and currentSort icon. Exactly one checked value on reopen, with focus independent of commitment. |
+| MENU-04 | Intrinsic max-content width up to 30rem and viewport minus twice the clearance. Maximum height 75vh, internal scrolling, word wrapping and emergency breaking. | Shared menu CSS. Check 752 px repeated-command fixture, unbroken text, narrow saved Preset and native Home/End reveal. |
+| MENU-05 | Measure final dimensions. Prefer leading/below, then above when it fits, then clamp. Use real pointer coordinates including zero. Reposition on resize. Close on anchor-moving scroll or invalidation. | Shared helper with menu-local 4 px clearance. Preserve dialog ownership and dispose the active session’s listeners and observers. |
+| MENU-06 | First enabled focus, wrapping arrows, Home/End, native Enter/Space, root Escape, native light dismissal and one sequential Tab/Shift+Tab step. | Shared helper plus live feature resolver/fallback. Verify remount, disabled trigger, modal-local Tab, command-result focus and expanded state. |
+| MENU-07 | One-level replacement for file placement and Preset management. Left/Escape return to the exact invoking parent action. Restore and Manage are independently named native menuitems. | Shared helper and feature models. Check direct Manage, primary context shortcuts and deterministic Preset save/retry. |
+| TIP-01 | Explicit command names, supplementary native titles and direct keyboard disclosure for meaningful truncated labels. | Feature controls, document tab focus-wrap and native provider. Check the sort icon and complete tab filename/path in Chromium AX. |
+| TIP-02 | Features own metadata and meaningful descriptions. Native, editor and operating-system surfaces retain their providers. | Progress rating/heatmap, folder tools and native fields. Check accessible scale meaning, contextual reason and unaffected dialog focus. |
+
+Decisions A–G approve the Classic command appearance, committed sort indicator, intrinsic size and placement, reason-specific keyboard dismissal, one-level child return and Preset actions, native information ownership, and refinement of the existing helper and laboratory.

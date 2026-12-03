@@ -382,6 +382,8 @@ try {
   await page.getByRole('menuitem',{name:'Northern transect reference observations'}).waitFor();
   await capture('dark-compact-menu');
   await page.keyboard.press('Escape');
+  assert.equal(await page.evaluate(()=>document.activeElement.textContent),'Project folders');
+  await page.keyboard.press('Escape');
   assert.ok(await choose.evaluate(node=>node===document.activeElement));
   await select('Theme','Classic Light');
   await select('Accent colour','Forest');

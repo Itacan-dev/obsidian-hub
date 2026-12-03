@@ -133,9 +133,9 @@ export async function reviewIcons({page,fs,path,out,theme,btn,db,dlg,close,task,
     await btn('Canopy survey').click();await loc('.files .file-row').waitFor();await snap('project');
     const sort=btn('Sort by');await capture('sort',sort);await trial('sort',sort);await sort.press('Enter');
     const firstName=loc('.files .file-name');
-    await page.getByRole('menuitem',{name:'Name · Descending'}).click();
+    await page.getByRole('menuitemradio',{name:'Name · Descending'}).click();
     assert.equal(await firstName.innerText(),'Samples');
-    await sort.click();await page.getByRole('menuitem',{name:'Name · Ascending'}).press('Enter');
+    await sort.click();await page.getByRole('menuitemradio',{name:'Name · Ascending'}).press('Enter');
     assert.equal(await firstName.innerText(),'Archive');
     await capture('new-note',btn('New note'));assert.ok(await btn('New note').isDisabled());await capture('new-folder',btn('New folder').first());
     await btn('New folder').first().click();await page.getByLabel('Item name').press('Escape');

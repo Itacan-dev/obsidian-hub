@@ -40,12 +40,13 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
     input.focus();
   }
   function bindFolder(control,path) {
-    if (folderMenu) onContext(control,()=>folderMenu(path));
+    const options={name:path+' actions',resolveFocus:()=>rail.querySelector('[data-folder="'+CSS.escape(path)+'"]'),fallback:()=>filter};
+    if (folderMenu) onContext(control,()=>folderMenu(path),options);
     else onContext(control,()=>[
       {label:'New note',run:()=>createAt('note',path)},
       {label:'New folder',run:()=>createAt('folder',path)},
       {label:'Open workspace',run:()=>ctx.openFolder(path)}
-    ]);
+    ],options);
   }
   bindFolder(header,workspace);
   if (!foldersOnly) rail.append(button('New folder',()=>createAt('folder',workspace)),editor);
@@ -97,7 +98,7 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
         if (entry.path===activeFile?.()) b.setAttribute('aria-current','page');
         fileDrag?.source(b,()=>[entry.path]);
         b.onauxclick=e=>{if(e.button===1){e.preventDefault();ctx.openNote(entry.path,undefined,'','split',workspace).catch(report);}};
-        onContext(b,() => placements(ctx,entry,workspace));
+        onContext(b,() => placements(ctx,entry,workspace),{name:entry.name+' actions',resolveFocus:()=>tree.querySelector('[data-path="'+CSS.escape(entry.path)+'"]'),fallback:()=>filter});
         parent.append(b);
       }
     }

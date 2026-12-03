@@ -221,13 +221,19 @@ h1, h2, h3, p { margin: 0; }
   margin:var(--panel-header-top) var(--panel-inset) var(--panel-header-clearance);
 }
 .dashboard-cover { flex:none; background-size:cover; background-position:center; min-height:var(--cover-height); border-radius:10px; }
-.action-menu { position:fixed; margin:0; padding:var(--s2); border:var(--floating-frame-width) solid var(--line); border-radius:var(--menu-radius); background:var(--menu); color:var(--ink); box-shadow:0 6px 20px var(--menu-shadow); }
+.action-menu { --menu-clearance:4px; position:fixed; inset:0 auto auto 0; margin:0; width:max-content; max-width:min(30rem, calc(100vw - 2 * var(--menu-clearance))); max-height:75vh; overflow:auto; padding:var(--s2); border:var(--floating-frame-width) solid var(--line); border-radius:var(--menu-radius); background:var(--menu); color:var(--ink); box-shadow:0 6px 20px var(--menu-shadow); }
 .action-menu:popover-open { display:grid; gap:var(--s1); }
-.action-menu .button { justify-content:flex-start; text-align:start; }
-.action-menu { max-width:calc(100vw - 8px); }
+.action-menu .button { justify-content:flex-start; text-align:start; color:inherit; }
+.action-menu .button:hover:enabled { color:var(--accent-text); background:var(--tint); }
+.action-menu .button:active:enabled { color:var(--accent-text); background:var(--tint); }
+.action-menu .button:focus-visible { outline-color:var(--focus-ring); }
+.action-menu [role=menuitemradio] { justify-content:space-between; gap:var(--s2); }
+.action-menu [aria-checked=false] .icon { visibility:hidden; }
+.menu-row { display:flex; justify-content:space-between; gap:var(--s1); }
+.menu-row > .menu-manage { flex:none; }
 .menu-row > [role=menuitem] { min-width:0; }
 .button.compact-command { padding:2px var(--s2); gap:var(--s1); min-width:var(--command-compact-min); min-height:var(--command-compact-min); }
-.type-body, .button.type-body, .action-menu [role="menuitem"], .picker-list .button, .search-results .button { font:var(--type-body); text-align:start; white-space:normal; overflow-wrap:anywhere; }
+.type-body, .button.type-body, .action-menu .button:not(.menu-manage), .picker-list .button, .search-results .button { font:var(--type-body); text-align:start; white-space:normal; overflow-wrap:anywhere; }
 /* A result, filename or task title is clickable content with its own text metrics. */
 .button.type-body, :is(.picker-list,.action-menu,.search-results) .button { min-height:35px; padding-block:7px; }
 .dashboard-date, .agenda-day > strong, .agenda-day .button, .progress-years, .file-row small { font-variant-numeric:tabular-nums; }
@@ -244,8 +250,6 @@ h1, h2, h3, p { margin: 0; }
 .search-results {border-width:var(--floating-frame-width);border-radius:var(--menu-radius);background:var(--menu);position:absolute; inset:100% 0 auto; max-height:50vh; overflow:auto; padding:var(--s2); z-index:3;}
 .search-results button {display:flex; width:100%; justify-content:space-between; gap:var(--s3); text-align:left;}
 .search-results [aria-selected=true] {background:var(--tint);}
-.menu-row {display:flex;justify-content:space-between;gap:var(--s1);}
-.action-menu {max-height:75vh;overflow:auto;}
 .segmented-controls {display:flex;align-items:stretch;max-width:100%;overflow-x:auto;}
 .segmented-controls > .button {flex:1 0 auto;}
 .label-nowrap, #routes .button, .segmented-controls > .button {white-space:nowrap;}

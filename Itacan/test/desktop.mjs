@@ -196,9 +196,9 @@ try {
   await left.locator('.tabs').getByText('Results.md',{exact:true}).click();
 
   await btn('Presets').click(); await item('Save as new preset').click(); await nameDialog('Field desk','Save');
-  await btn('Presets').click(); await context(item('Field desk'),'Rename'); await nameDialog('Review desk','Rename');
+  await btn('Presets').click(); await context(item('Restore Field desk'),'Rename'); await nameDialog('Review desk','Rename');
   await right.getByRole('textbox').fill('Draft retained by preset');
-  await btn('Home').click();await btn('Presets').click();await item('Review desk').click();
+  await btn('Home').click();await btn('Presets').click();await item('Restore Review desk').click();
   assert.equal(await right.getByRole('textbox').innerText(),'Draft retained by preset');
   await left.getByText('Draft retained by preset',{exact:true}).waitFor();
   await left.getByText('Unsaved changes',{exact:true}).waitFor();
@@ -233,7 +233,7 @@ try {
   await db('Create task…').click(); await db('Cancel').click(); assert.equal(await draft.inputValue(),'Collect sample');
   await page.keyboard.press('Escape'); await btn('Quick Add').click(); assert.equal(await draft.inputValue(),'Collect sample');
   await capture('Collect sample'); await capture('Local abstract'); await db('Close dialog').click();
-  await btn('Inbox').click(); await db('Texts (2)').click(); await db('Sort by').click(); await item('Oldest first').click();
+  await btn('Inbox').click(); await db('Texts (2)').click(); await db('Sort by').click(); await page.getByRole('menuitemradio',{name:'Oldest first',exact:true}).click();
   await db('Collect sample').click(); await db('Create task…').click(); await db('Add task').click();
   await dialog().getByLabel('Captured text').fill('Edited abstract');
   await db('Create note…').click(); await db('Experiment').click(); await nameDialog('Abstract','Create note');
@@ -276,7 +276,7 @@ try {
     await page.locator('.plan-panel').getByRole('checkbox',{name:'Reopen Review results'}).waitFor();
   });
   await btn('Presets').click();
-  await measure('restoreTwoPanes',async()=>{await item('Review desk').click();await left.getByRole('heading',{name:'Field results',exact:true}).waitFor();});
+  await measure('restoreTwoPanes',async()=>{await item('Restore Review desk').click();await left.getByRole('heading',{name:'Field results',exact:true}).waitFor();});
   assert.ok(Math.abs((await left.boundingBox()).width-adjusted)<2);
   assert.equal(await right.getByRole('textbox').innerText(),'Shared edit');
   await btn('Home').click();
@@ -386,7 +386,7 @@ try {
   await context(rail('canopy.jpg'),'Right split');
   await page.waitForFunction(()=>document.querySelector('.media-image')?.naturalWidth>0);
   await btn('Presets').click();await item('Save as new preset').click();await nameDialog('Mixed desk','Save');
-  await btn('Home').click();await btn('Presets').click();await item('Mixed desk').click();
+  await btn('Home').click();await btn('Presets').click();await item('Restore Mixed desk').click();
   await page.waitForFunction(()=>document.querySelector('.media-page-number')?.value==='2' && document.querySelector('.media-image')?.naturalWidth>0);
   await context(page.locator('.tabs').getByRole('button',{name:'canopy.jpg',exact:true}),'Close pane');
   await btn('Workspace').click();
@@ -410,7 +410,7 @@ try {
   assert.ok(readingOffset > 0);
   await btn('Presets').click();await item('Save as new preset').click();await nameDialog('Reading position','Save');
   await page.locator('.prose').evaluate(el=>{el.scrollTop=0;});
-  await btn('Presets').click();await item('Reading position').click();
+  await btn('Presets').click();await item('Restore Reading position').click();
   await page.waitForFunction(top=>document.querySelector('.prose')?.scrollTop===top,readingOffset);
   await btn('Home').click(); await btn('Last File').click();
   assert.equal(await page.locator('.prose').evaluate(el => el.scrollTop),readingOffset);
@@ -419,7 +419,7 @@ try {
   const surface=page.locator('.pane'), box=await surface.boundingBox();
   await readingTab.dragTo(surface,{targetPosition:{x:Math.floor(box.width/2),y:Math.floor(box.height)-8}});
   await page.waitForFunction(top=>document.querySelector('.split-group.stacked .pane:last-child .prose')?.scrollTop===top,readingOffset);
-  await btn('Presets').click();await item('Reading position').click();
+  await btn('Presets').click();await item('Restore Reading position').click();
   await page.getByRole('link', { name: 'Linked method' }).click();
   await page.locator('article #heading-method').waitFor();
   await btn('Home').click(); await btn('Forest survey').click(); await row('Field notes.md').dblclick();
@@ -439,7 +439,7 @@ try {
   await btn('Field Library').waitFor();
   await btn('Forest survey').waitFor();
   if (testAliases) {
-    await btn('Presets').click(); await item('Legacy casing').click();
+    await btn('Presets').click(); await item('Restore Legacy casing').click();
     const left = page.locator('.pane').first();
     const right = page.locator('.pane').nth(1);
     await left.getByRole('heading', {name:'Field notes', exact:true}).waitFor();

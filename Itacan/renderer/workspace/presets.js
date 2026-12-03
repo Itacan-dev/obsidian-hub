@@ -18,7 +18,7 @@ export function presetMenu(ctx, anchor, inDesk) {
     });
   };
   const options = items.map((preset,index) => ({
-    label:preset.name, run:() => ctx.restore(preset),
+    label:preset.name, name:'Restore '+preset.name, available:()=>ctx.presets.list().some(p=>p.name===preset.name), run:() => ctx.restore(preset),
     context:() => [
       {label:'Rename', run:async () => {
         const name = await askName('Rename preset', preset.name, 'Rename');
@@ -34,7 +34,7 @@ export function presetMenu(ctx, anchor, inDesk) {
   }));
   if (inDesk) options.unshift({label:'Save as new preset',run:save});
   if (!options.length) options.push({label:'No presets',disabled:true});
-  const list=menu(anchor,options);
+  const list=menu(anchor,options,{name:'Presets'});
   for (const label of list.querySelectorAll('.menu-row > button:first-child')) {
     label.draggable=true;label.dataset.reorder='';
   }

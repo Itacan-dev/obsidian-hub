@@ -4,7 +4,7 @@ import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 import { field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
-import { menu } from '../ui/menu.js';
+import { menu, menuTrigger } from '../ui/menu.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
 const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
@@ -77,9 +77,9 @@ export function launchShortcuts(ctx) {
       ...sites.map(site=>({label:site.label,run:()=>window.itacan.openWebLink(site.url)})),
       ...apps.map(app=>({label:app.label,run:()=>window.itacan.launchDeviceApp(app.id)})),
       {label:'Manage shortcuts',run:()=>settingsDialog(ctx,'Shortcuts')}
-    ]);
+    ],{name:'App shortcuts'});
   },{appearance:'quiet'});
-  return control;
+  return menuTrigger(control);
 }
 
 export async function settingsDialog(ctx,initial='Appearance') {

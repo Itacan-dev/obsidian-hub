@@ -152,10 +152,11 @@ export async function deskView(ctx, anchor) {
         if(at>=0 && at<pane.tabs.length)options.push({label,run:()=>moveTab(pane,path,pane,at)});
       }
       return options;
-    });
+    },{name:path.split('/').at(-1)+' tab actions',resolveFocus:()=>document.querySelector('.pane[data-pane-id="'+CSS.escape(pane.id)+'"] .document-tab button[data-path="'+CSS.escape(path)+'"]'),fallback:()=>document.querySelector('.document-tab button')});
   }
   function createPane(pane) {
     const host = el('div', 'pane');
+    host.dataset.paneId=pane.id;
     const tabs = el('div', 'tabs');
     host.append(tabs);
     function select() {

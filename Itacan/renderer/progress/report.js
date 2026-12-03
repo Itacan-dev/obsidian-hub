@@ -95,7 +95,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       note.disabled=value===0; update();
     }
     ratingTitles[owner.split('/')[0]].forEach((title,n)=>{
-      const b=button(String(n),()=>{row.reviewed=true;rate(n);});b.dataset.score=n;b.title=title;controls.append(b);
+      const b=button(String(n),()=>{row.reviewed=true;rate(n);});b.dataset.score=n;b.title=title;b.setAttribute('aria-description',title);controls.append(b);
     });
     controls.append(button('Clear rating',()=>{row.reviewed=true;rate(null);}));
     row.useSaved=latest=>{

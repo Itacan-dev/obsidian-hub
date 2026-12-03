@@ -183,3 +183,19 @@ Run `npm run design-lab`, open **Components → Selection** and change the theme
 | Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics and History use their Progress layouts, Plan its picker row and Inbox its sidebar toolbar. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
 
 Document navigation and Markdown mode switches have different source owners in `renderer/workspace/desk.js` and `renderer/document/document.js`. Settings navigation, score controls, music tracks, completion, commitments and native checked inputs retain their scoped rules. See the [migration inventory and rendered trials](phase-4h/implementation-review/README.md).
+
+## Adjust menus and supplementary information
+
+| Adjustment | Edit point and scope check |
+| --- | --- |
+| Surface, foreground, border, radius and shadow | Map the existing theme roles on `.action-menu` in `renderer/ui/shared.css`. The quiet entry inherits this foreground. The theme’s `--menu` also paints search results. Changing the component mapping isolates a menu-only adjustment. Keep the approved frame, radius and shadow geometry. |
+| Inset and spacing | Container padding uses `--s2`. The open grid gap uses `--s1`. Edit the mapping on the corresponding menu selector. Compare the dialog, picker, results and an ordinary command. |
+| Entry dimensions | Body wrapping is mapped on the menu's primary buttons. The shared content-row selector supplies 35 px minimum and 7 px block padding, the button supplies 12 px inline padding. For a menu-only change, scope the declaration to the menu. Keep the compact trailing management action’s existing control typography. |
+| Hover, held and keyboard focus | The enabled menu `:hover` and `:active` rules independently map tint and accent text. The menu `:focus-visible` rule maps ring paint. Global focus owns the 2 px outline with −2 px offset. Compare a checked row, an ordinary button, native fields and a pressed mode. |
+| Width, height and clearance | `.action-menu` holds max-content width, the smaller of 30rem and available width, the 75vh cap and overflow. Set `--menu-clearance` **in CSS px** on that selector. CSS subtracts both margins and `menu.js` reads the same value after layout. Reopen or resize after an edit and test all four edges, internal scroll and the repeated command. |
+| Checked sort indicator | Files and Inbox provide checkedness. `elements.js` maps currentSort to the check drawing and existing ordinary icon role. `.action-menu [role=menuitemradio]` sets the 8 px gap. Unchecked marks use visibility so their allocation stays in the layout. Adjust the sort selector for local spacing, or the semantic drawing for the glyph. |
+| Compound row | `.menu-row` controls the gap. Its primary can shrink and wrap, its management button has intrinsic inline size. Test both actions on the 380 px long Preset. `workspace/presets.js` owns the labels, availability, restore and saved-layout operations. |
+| Name, context and return focus | Use `menuTrigger()` on explicit menu buttons, `onContext()` on objects and `bindContext()` for an asynchronous feature such as Inbox. Supply the actual context name and live resolver/fallback where rows remount. Keep the command’s result and dialogs in the feature. |
+| Native titles and descriptions | Edit the producer, for example Files tools in `workspace/workspace.js`, progress scores in `progress/report.js` and full paths in the document desk. Keep an icon command’s independent accessible name. The enabled New folder control describes the root-level restriction on creating notes. Native balloon paint and timing belong to the platform. |
+
+Review Components → Menus in the developer lab and the [production captures and reversible checks](phase-4i/implementation-review/README.md).

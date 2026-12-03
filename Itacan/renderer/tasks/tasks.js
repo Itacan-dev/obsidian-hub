@@ -200,7 +200,7 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     {label:'Relink source',run:relink},
     {label:'Edit',run:async()=>{await taskEditor(ctx,task);afterChange();}},
     {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
-  ]);
+  ],{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
   if (task.description) {
     const description=el('details'); description.append(el('summary','','Description'),el('p','multiline',task.description)); row.append(description);
   }

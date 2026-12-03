@@ -1,6 +1,6 @@
 import {button,el} from '../../renderer/ui/elements.js';
 import {field} from '../../renderer/ui/field.js';
-import {menu} from '../../renderer/ui/menu.js';
+import {menu,menuTrigger} from '../../renderer/ui/menu.js';
 import {showDialog} from '../../renderer/ui/dialog.js';
 
 export function showBoundaries(host,heatmap) {
@@ -19,10 +19,10 @@ export function showBoundaries(host,heatmap) {
   const check=el('input');check.type='checkbox';check.setAttribute('aria-label','Reviewed');
   label.append(check);commands.append(selection,compact,icon,disabled,label);
   const launches=el('div','actions');
-  const menuButton=button('Inspect menu',()=>{
+  const menuButton=menuTrigger(button('Inspect menu',()=>{
     menu(menuButton,[{label:'North station',run:()=>{select.value='North';}}]);
     measureFloat('Action menu',document.querySelector('.action-menu:popover-open'));
-  });
+  }));
   const windowButton=button('Inspect window',()=>{
     const body=el('div','divided-body');field(body,'Sample location','text','Western station');
     const pending=showDialog({title:'Boundary inspection',content:body,actions:[{label:'Done',value:true,primary:true}]});

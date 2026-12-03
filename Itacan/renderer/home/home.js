@@ -104,7 +104,7 @@ export function homeView(library, ctx) {
         if(name && name!==p.name && await ctx.changeFile(p.path,'Projects',name)) await ctx.refresh();
       }},{label:'Delete',run:async()=>{
         if(await confirmAction('Delete workspace?',p.name,'Delete',{destructive:true}) && await ctx.changeFile(p.path,'Projects',p.name,true)) await ctx.refresh();
-      }}]);
+      }}],{name:p.name+' actions',resolveFocus:()=>projectGrid.querySelector('[data-path="'+CSS.escape(p.path)+'"]'),fallback:()=>choices.element.querySelector('[aria-pressed=true]')});
       projectGrid.append(tile);
     }
     if (!matching.length) projectGrid.append(el('p','empty','No '+status.toLowerCase()+' projects.'));
@@ -115,7 +115,7 @@ export function homeView(library, ctx) {
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
     const tile=card(resource, resourceArt[resource.name] || 'research', openFolder);
-    onContext(tile,()=>cardActions(resource));grid.append(tile);
+    onContext(tile,()=>cardActions(resource),{name:resource.name+' actions',fallback:()=>choices.element.querySelector('[aria-pressed=true]')});grid.append(tile);
   }
   resources.append(grid);
   if (library.extraResources?.length) {

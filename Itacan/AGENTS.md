@@ -8,6 +8,7 @@ Before adding a shared control, changing a shared style, or overriding one in a 
 
 Change the owner for shared behavior. Record a scoped exception when one is necessary. Update the registry, guide and verification references in the same change that moves ownership or replaces a convention. Product and shared design decisions need product-owner approval. Implementers may make routine choices within an approved convention. The standalone baseline records observed behavior. Use the developer laboratory as a visual reference for a convention once its standalone treatment has explicit product approval.
 
+- Follow MENU-01–07 and TIP-01–02 for native command menus, sort choices, replacement actions and supplementary descriptions. Use the existing menu helper, Components → Menus and the Phase 4I review.
 - Follow INPUT-01 through INPUT-09 for native fields. Keep constraints and persistence in the feature. Use Components → Fields and the Phase 4G implementation review to verify changes to a shared owner.
 - Follow BUTTON-01 through BUTTON-08 for native commands. Features choose appearance and operation. The shared dialog allocates footer peers. Use Components → Buttons and the Phase 4F implementation review to verify an adjustment.
 - Follow SEL-01 through SEL-09 for recurring joined single-choice groups. Reuse `renderer/ui/choice.js` and keep the committed value, options and operation with the feature. Use Components → Selection and the Phase 4H production review for paint, seam and local focus-reveal checks.

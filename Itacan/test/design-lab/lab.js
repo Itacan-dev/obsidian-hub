@@ -10,7 +10,7 @@ import preferences from '../../contracts/preferences.cjs';
 import {bindAppearance} from '../../renderer/ui/appearance.js';
 import {el, button} from '../../renderer/ui/elements.js';
 import {field} from '../../renderer/ui/field.js';
-import {menu} from '../../renderer/ui/menu.js';
+import {menu, menuTrigger, onContext} from '../../renderer/ui/menu.js';
 import {confirmAction, showDialog} from '../../renderer/ui/dialog.js';
 
 const values = {...preferences.defaults};
@@ -265,13 +265,25 @@ fields.append(inputCaptures);
 
 const menus=specimen(components,'Menus');
 const menuStatus=el('p','muted','No destination selected.');menuStatus.setAttribute('role','status');
-const choose=button('Choose destination',()=>menu(choose,[
+const choose=menuTrigger(button('Choose destination',()=>menu(choose,[
   {label:'Field notes',run:()=>{menuStatus.textContent='Field notes selected.';},
     context:()=>[{label:'Pin destination',run:()=>{menuStatus.textContent='Field notes pinned.';}}]},
   {label:'Project folders',items:[{label:'Northern transect reference observations',run:()=>{menuStatus.textContent='Northern transect selected.';}}]},
   {label:'Archived',disabled:true}
-]));
-menus.append(choose,menuStatus);
+],{name:'Choose destination'})));
+const example=button('Field notebook',()=>{menuStatus.textContent='Field notebook opened.';});
+onContext(example,()=>[
+  {label:'Open the field notebook in the adjacent workspace for comparison',run:()=>example.click()},
+  {label:'Survey'+'0123456789'.repeat(16),run:()=>example.click()},
+  ...Array.from({length:12},(_,i)=>({label:'Open section '+(i+1),run:()=>{menuStatus.textContent='Opened section '+(i+1);}}))
+],{name:'Field notebook actions'});
+let order='Name';
+const sortMenu=menuTrigger(button('',()=>menu(sortMenu,['Name','Modified'].map(label=>({
+  label,checked:order===label,run:()=>{order=label;menuStatus.textContent='Sorted by '+label+'.';}
+})),{name:'Notebook sort order'}),{variant:'icon-command',symbol:'sortFiles'}));
+sortMenu.setAttribute('aria-label','Sort notebooks');
+sortMenu.title='Sort notebooks';
+menus.append(choose,example,sortMenu,menuStatus);
 const dialogs=specimen(components,'Dialogs');
 function editNote(wide = false){
   const form=el('div','lab-form');

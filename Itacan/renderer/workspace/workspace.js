@@ -1,5 +1,5 @@
 import { el, button, report, dashboardDate } from '../ui/elements.js';
-import { menu, onContext } from '../ui/menu.js';
+import { menu, menuTrigger, onContext } from '../ui/menu.js';
 import { progressPanel } from '../progress/panel.js';
 import { taskPanel } from '../tasks/tasks.js';
 import { pickPath } from '../ui/forms.js';
@@ -231,7 +231,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       onContext(row,() => {
         if (!selected.has(entry.path)) { selected.clear(); selected.add(entry.path); sync(); }
         return fileOptions(entry);
-      });
+      },{name:entry.name+' actions',resolveFocus:()=>list.querySelector('[data-path="'+CSS.escape(entry.path)+'"]'),fallback:()=>sortButton});
       list.append(row);
     }
     sync();
@@ -239,7 +239,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   content.oncontextmenu=e=>{
     if (e.defaultPrevented) return;
-    e.preventDefault(); menu(content,folderMenu(folder),e);
+    e.preventDefault(); menu(content,folderMenu(folder),{name:folder+' actions',event:e,fallback:()=>sortButton});
   };
   files.onkeydown=e=>{
     if (e.target.closest('input')) return;
@@ -271,6 +271,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     columns.append(button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {appearance:'quiet'}));
     const labels = key === 'name' ? ['Ascending','Descending'] : ['Oldest','Newest'];
     labels.forEach((order,index) => sortChoices.push({
+      get checked() { return sort===key && direction===(index===0 ? 1 : -1); },
       label:label+' · '+order, run:() => applySort(key,index===0 ? 1 : -1)
     }));
   }
@@ -282,9 +283,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   const newNote = fileTool('New note','createNote',() => create('note'));
   const newFolder = fileTool('New folder','createFolder',() => create('folder'));
-  const sortButton = fileTool('Sort by','sortFiles',() => menu(sortButton,sortChoices));
+  const sortButton = menuTrigger(fileTool('Sort by','sortFiles',() => menu(sortButton,sortChoices,{name:'Files sort order',fallback:()=>newFolder})));
   tools.append(newNote,newFolder,sortButton);
-  if (isProject) onContext(titleBox,()=>manageOptions([owner]));
+  if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>sortButton});
   tree.root.prepend(tools);
   if (isProject) heading.append(button('Attach Resource folder',async()=>{
     if (await attachFolder(ctx,owner)) await tree.refresh();
@@ -314,6 +315,8 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     }
     newNote.disabled = folder === owner;
     newNote.title = newNote.disabled ? 'Create notes inside a workspace folder' : 'New note';
+    if (newNote.disabled) newFolder.setAttribute('aria-description',newNote.title);
+    else newFolder.removeAttribute('aria-description');
     if (options.refreshTree) {
       const saved=ctx.workspaces.explorer(owner);
       if(saved?.order)order.splice(0,order.length,...saved.order);

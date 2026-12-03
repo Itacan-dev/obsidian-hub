@@ -100,7 +100,7 @@ test('new preset stays modal through persistence and renderer installation, incl
   assert.equal(await app.evaluate(() => globalThis.presetTest.attempts),2);
   await app.evaluate(() => globalThis.presetTest.reply.resolve());
   await button('Presets').click();
-  await item('Field desk').click({button:'right'});
+  await item('Restore Field desk').click({button:'right'});
   await item('Rename').click();
   const rename = page.getByRole('dialog',{name:'Rename preset'});
   await rename.getByLabel('Name').fill('Review desk');
@@ -108,7 +108,7 @@ test('new preset stays modal through persistence and renderer installation, incl
   await button('Home').click();
   async function restore() {
     await button('Presets').click();
-    await item('Review desk').click();
+    await item('Restore Review desk').click();
     await page.getByRole('heading',{name:'Field notes',exact:true}).waitFor();
     assert.ok((await diskPresets()).some(p => p.name === 'Review desk' && p.layout.panes.some(pane => pane.file === 'Projects/Forest survey/Field notes.md')));
   }
