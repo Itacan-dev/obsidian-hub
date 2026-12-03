@@ -8,6 +8,12 @@ Double-click **Open Itacan.app** in this folder in Finder, or **Open Itacan.cmd*
 
 On a fresh checkout, install dependencies once on the machine you are using, as described under **Run and build from source**. Keep the launcher in the Itacan folder. On macOS you can drag it to the Dock for one-click access.
 
+### Development checkout
+
+On this Windows machine, work in `C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work\Itacan`. Its Git root is the parent `Work` directory. Run standalone commands and the everyday launcher from `Itacan`. Check `git status --short --branch` before switching phase branches with `git switch`.
+
+Use `git diff <revision> -- renderer` for source comparisons and the committed phase evidence for historical measurements. For the Phase 4H record, `python docs/phase-4h/implementation-review/verify.py` checks the recorded Git identities and evidence from this checkout. Archived transcripts retain the paths of the original runs. Temporary profiles, libraries and isolated test fixtures remain available for new checks.
+
 ## Open a library
 
 Choose an empty folder to initialize a library, or select an existing Itacan library. To try the bundled example, choose **Try Field Library** and select where to create your copy. Itacan gives the copy a numbered name if Field Library already exists there. **Library guide** is available before choosing a folder. Open **Forest survey → Field notes.md** to try a local image, an equation and a link to a note in Literature.

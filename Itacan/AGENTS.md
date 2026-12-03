@@ -2,6 +2,8 @@
 
 Itacan is a private, offline desktop application for everyday personal work. Use Obsidian Hub as the primary source of visual and interaction design knowledge when refining a workflow. Keep the standalone implementation, assets and runtime dependencies inside `Itacan/`.
 
+Use the ordinary `Work/Itacan` checkout for every standalone investigation, implementation and verification. Switch phase branches in that checkout. Consult Git history and retained evidence for earlier revisions. Keep disposable profiles, libraries and isolated test fixtures in temporary storage. Do not create additional clones, permanent worktrees, implementation copies or backup repositories.
+
 Before adding a shared control, changing a shared style, or overriding one in a feature, read the [UI architecture rules](docs/design-system.md#governing-rules). Find the applicable ID, owner and approval status in the [convention registry](docs/ui-conventions.md), then follow the [manual adjustment guide](docs/ui.md) to the source. Search actual consumers before adding another implementation.
 
 Change the owner for shared behavior. Record a scoped exception when one is necessary. Update the registry, guide and verification references in the same change that moves ownership or replaces a convention. Product and shared design decisions need product-owner approval. Implementers may make routine choices within an approved convention. The standalone baseline records observed behavior. Use the developer laboratory as a visual reference for a convention once its standalone treatment has explicit product approval.

@@ -1,10 +1,8 @@
-"""Check the evidence against the release on disk. Pass the approved baseline checkout and code commit."""
+"""Check published evidence by default. A fresh capture can compare a disposable baseline build."""
 import hashlib,json,re,subprocess,sys
 from pathlib import Path
 here=Path(__file__).resolve().parent
 app=here.parents[2]
-base=Path(sys.argv[1]).resolve()
-commit=sys.argv[2]
 read=lambda f:json.loads(f.read_text('utf8'))
 sha=lambda data:hashlib.sha256(data).hexdigest()
 def git(*args):
@@ -13,13 +11,30 @@ def files(root):
     return {f.relative_to(root).as_posix():f for f in root.rglob('*') if f.is_file()}
 baseline='bf7e6f9950c55b002c4ff9d86a36daad4a92d1dc'
 start='7bae97a13fbffc00881eddc9e360fb34563dd1a3'
-branch='investigation/phase-4h-selection'
-assert git('branch','--show-current')==branch
+if len(sys.argv)==1:
+    closure='3b2953aa2669b3836a72d251959b50e546be48a8'
+    record=read(here/'verification/release.json')
+    revision=record['implementation']
+    for path,tree in {'Itacan':record['standaloneTreeAtImplementation'],'Itacan/renderer':record['rendererTree']}.items():
+        if git('rev-parse',revision+':'+path)!=tree:
+            sys.exit('Recorded Git tree differs for '+path)
+    if git('rev-parse',closure+':Itacan/renderer')!=record['rendererTree']:
+        sys.exit('Published renderer differs from the implementation')
+    for item in ['before','after','verification','selection-light.png','selection-dark.png','objects-light.png','objects-dark.png','choice-consumers.png']:
+        subprocess.run(['git','diff','--exit-code',closure,'--',str(here/item)],cwd=app,check=True)
+    print('Published Phase 4H source identities and retained evidence match.')
+    sys.exit(0)
+if len(sys.argv)!=4 or sys.argv[1]!='--baseline-build':
+    sys.exit('Usage: verify.py [--baseline-build BUILD_DIRECTORY IMPLEMENTATION_COMMIT]')
+prior=Path(sys.argv[2]).resolve()
+commit=sys.argv[3]
+branch=git('branch','--show-current')
 subprocess.run(['git','merge-base','--is-ancestor',start,commit],cwd=app,check=True)
 assert git('rev-parse',baseline+':Itacan/renderer')==git('rev-parse',start+':Itacan/renderer')=='a6383a3e615cb2708dece2e2ff2172cffebd6e85'
 assert all(p.startswith('Itacan/docs/phase-4h/') for p in git('diff','--name-only',baseline,start).splitlines())
 assert not git('diff',commit,'--','renderer','main','contracts','assets','examples','scripts','package.json','package-lock.json','Open Itacan.cmd')
-root=app/'build/app'; prior=base/'build/app'
+root=app/'build/app'
+assert prior!=root.resolve()
 bl,release=files(prior),files(root)
 hashes={p:sha(file.read_bytes()) for p,file in release.items()}
 diffs={'bundle':[],'added':sorted(release.keys()-bl.keys()),'replaced':sorted(bl.keys()-release.keys()),'lineEndings':[]}

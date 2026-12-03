@@ -1,9 +1,9 @@
-"""Exercise the standard .cmd in the supplied checkout with the established disposable profile."""
+"""Exercise the standard .cmd in the current checkout with the established disposable profile."""
 import json,subprocess,sys
 from pathlib import Path
 here=Path(__file__).resolve().parent
-checkout=Path(sys.argv[1]).resolve()
-stage=sys.argv[2]
+checkout=here.parents[2]
+stage=sys.argv[1]
 assert stage in ('before','after')
 out=here/'verification'
 out.mkdir(exist_ok=True)
