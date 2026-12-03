@@ -12,6 +12,7 @@ export async function buildLab(directory) {
   await copyFile(path.join(source,'../../docs/phase-4d/implementation-review/corner-comparison.png'),
     path.join(directory,'boundary-corners.png'));
   await copyFile(path.join(source,'../../docs/phase-4e/implementation-review/production-details.png'),path.join(directory,'icon-consumers.png'));
+  await copyFile(path.join(source,'../../docs/phase-4f/implementation-review/button-consumers.png'),path.join(directory,'button-consumers.png'));
   for (const file of ['index.html','host.cjs'])
     await copyFile(path.join(source,file),path.join(directory,file));
 }

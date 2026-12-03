@@ -1,0 +1,982 @@
+app,source,line,category,excerpt
+standalone,Itacan/renderer/app.js,31,markup or call-site candidate,"const inboxButton = button('Inbox', () => inbox(ctx), {variant:'label-nowrap'});"
+standalone,Itacan/renderer/app.js,118,markup or call-site candidate,"const settingsButton = button('Settings',()=>settingsDialog(ctx));"
+standalone,Itacan/renderer/app.js,125,markup or call-site candidate,"tools.append(oathButton.root,button('Log progress',async()=>{"
+standalone,Itacan/renderer/app.js,128,markup or call-site candidate,"}),button('Quick Add', () => quickAdd(ctx)), inboxButton,music.root,settingsButton);"
+standalone,Itacan/renderer/app.js,130,markup or call-site candidate,"const homeButton = button('Home', ctx.refresh);"
+standalone,Itacan/renderer/app.js,131,markup or call-site candidate,"const workspaceButton = button('Workspace', () => {"
+standalone,Itacan/renderer/app.js,140,markup or call-site candidate,"const fileButton = button('Last File',async ()=>{"
+standalone,Itacan/renderer/app.js,144,markup or call-site candidate,"const presets = button('Presets', () => presetMenu(ctx, presets, mode === 'desk'));"
+standalone,Itacan/renderer/capture/capture.css,20,CSS candidate,.capture-form > .button {min-height:44px;}
+standalone,Itacan/renderer/capture/capture.css,21,CSS candidate,.capture-editor .capture-destinations > .button {flex-direction:column;min-height:66px;}
+standalone,Itacan/renderer/capture/capture.js,28,markup or call-site candidate,"const choose = button('Choose files',() => run(async () => {"
+standalone,Itacan/renderer/capture/capture.js,32,markup or call-site candidate,"const clear = button('Clear',() => run(async () => {"
+standalone,Itacan/renderer/capture/capture.js,36,markup or call-site candidate,"const place = button('Add files to…',() => run(() => fileAttachments(ctx,[...records()],true)));"
+standalone,Itacan/renderer/capture/capture.js,37,markup or call-site candidate,"const send = button('Send to Inbox',() => run(async () => {"
+standalone,Itacan/renderer/capture/capture.js,42,markup or call-site candidate,"actions.append(button(label,() => run(async () => {"
+standalone,Itacan/renderer/capture/capture.js,55,markup or call-site candidate,"row.append(el('span','',item.name),button('Remove '+item.name,() => run(() => fileAttachments(ctx,[item],true,true))));"
+standalone,Itacan/renderer/capture/inbox.js,34,markup or call-site candidate,"const sortButton = button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({"
+standalone,Itacan/renderer/capture/inbox.js,37,markup or call-site candidate,"const filters = ['All','Texts','Files'].map(label => button(label,() => act(() => {"
+standalone,Itacan/renderer/capture/inbox.js,71,markup or call-site candidate,"const row = el('button','inbox-row',item.name || item.text.split('\n')[0]);"
+standalone,Itacan/renderer/capture/inbox.js,100,markup or call-site candidate,"if (first.name) for (const item of picks) detail.append(button('Deselect '+(item.name||item.text.split('\n')[0]),() => select(item,{ctrlKey:true})));"
+standalone,Itacan/renderer/capture/inbox.js,107,markup or call-site candidate,"if (first.name) actions.append(button(bulk?'Add files to…':'Add file to…',() => act(() => fileAttachments(ctx,picks,false))));"
+standalone,Itacan/renderer/capture/inbox.js,110,markup or call-site candidate,"actions.append(button(text,() => act(() => fileCapturedText(ctx,kind,picks.map(p=>ctx.inbox.list().find(i=>i.id===p.id))))));"
+standalone,Itacan/renderer/capture/inbox.js,112,markup or call-site candidate,"const remove=button('Delete',() => act(async () => {"
+standalone,Itacan/renderer/capture/inbox.js,120,markup or call-site candidate,"const clear=button('Clear selection',()=>act(()=>{selected.clear();emptySelection=true;anchor=null;}));"
+standalone,Itacan/renderer/document/document.css,19,CSS candidate,.switcher .button { border-color: transparent; }
+standalone,Itacan/renderer/document/document.css,43,CSS candidate,.document-tools .button {min-height:28px;padding:3px 8px;}
+standalone,Itacan/renderer/document/document.js,23,markup or call-site candidate,"const read = button('Read', () => mode(false));"
+standalone,Itacan/renderer/document/document.js,24,markup or call-site candidate,"const edit = button('Edit', () => mode(true));"
+standalone,Itacan/renderer/document/document.js,25,markup or call-site candidate,"const live = button('Live Preview',()=>mode('live'));"
+standalone,Itacan/renderer/document/document.js,27,markup or call-site candidate,"const save = button('Save', () => buffer.save(), { variant: 'primary' });"
+standalone,Itacan/renderer/document/document.js,29,markup or call-site candidate,"const copy = button('Save a copy', async () => {"
+standalone,Itacan/renderer/document/document.js,51,markup or call-site candidate,"const reload=button('Reload from disk',async()=>{"
+standalone,Itacan/renderer/document/media.js,20,markup or call-site candidate,"const previous=button('Previous page',()=>turn(page-1)),next=button('Next page',()=>turn(page+1));"
+standalone,Itacan/renderer/document/media.js,27,markup or call-site candidate,"const fit=button('Fit',()=>magnify(0));"
+standalone,Itacan/renderer/document/media.js,28,markup or call-site candidate,"const smaller=button('−',()=>magnify(Math.max(.25,(zoom||1)/1.25)));"
+standalone,Itacan/renderer/document/media.js,29,markup or call-site candidate,"const larger=button('+',()=>magnify(Math.min(4,(zoom||1)*1.25)));"
+standalone,Itacan/renderer/home/calendar.js,14,markup or call-site candidate,"const todayButton=button('Today',goToToday);"
+standalone,Itacan/renderer/home/calendar.js,15,markup or call-site candidate,"const more=button('Next week',()=>appendWeek().scrollIntoView({block:'start',container:'nearest'}));"
+standalone,Itacan/renderer/home/calendar.js,45,markup or call-site candidate,"const row = button([label,time,task.title].filter(Boolean).join(' · '),()=>taskEditor(ctx,task),{variant:'quiet type-body'});"
+standalone,Itacan/renderer/home/home.css,39,CSS candidate,.agenda-day button {justify-self:start;white-space:normal;text-align:left;}
+standalone,Itacan/renderer/home/home.js,22,markup or call-site candidate,"const control = el('button', 'collection-card');"
+standalone,Itacan/renderer/home/home.js,55,markup or call-site candidate,"button('Choose a folder', chooseLibrary, { variant: 'primary', symbol: 'folder' }),button('Try Field Library',ctx.chooseSample),button('Library guide',libraryGuide,{variant:'quiet'}));"
+standalone,Itacan/renderer/home/home.js,62,markup or call-site candidate,"projectHeader.append(el('h2', 'type-panel', 'Projects'), button('New project', async () => {"
+standalone,Itacan/renderer/home/home.js,75,markup or call-site candidate,"const control = button(value, () => { if(status===value)return;status = value; projectGrid.scrollLeft = 0; renderProjects(); });"
+standalone,Itacan/renderer/home/home.js,128,markup or call-site candidate,"for (const entry of library.extraResources) others.append(button(entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));"
+standalone,Itacan/renderer/music/music.js,6,markup or call-site candidate,"const root=button('Music',open);"
+standalone,Itacan/renderer/music/music.js,57,markup or call-site candidate,"const toggle=button('Play',()=>!player.paused ? player.pause() : play(playingPath || ctx.music.playlist().find(allowed)));"
+standalone,Itacan/renderer/music/music.js,58,markup or call-site candidate,"const previous=button('Previous',()=>adjacent(-1)),next=button('Next',()=>adjacent(1));"
+standalone,Itacan/renderer/music/music.js,63,markup or call-site candidate,"button('Add local track',async()=>{"
+standalone,Itacan/renderer/music/music.js,77,markup or call-site candidate,"const name=button(track.split('/').at(-1),()=>play(track),{variant:'type-body'});name.title=track;"
+standalone,Itacan/renderer/music/music.js,79,markup or call-site candidate,"const up=button('↑',()=>shift(i,i-1),{variant:'icon-command'}),down=button('↓',()=>shift(i,i+1),{variant:'icon-command'});"
+standalone,Itacan/renderer/music/music.js,82,markup or call-site candidate,"const actions=el('div','actions');actions.append(up,down,button('Remove',()=>store(tracks.filter(p=>p!==track))));"
+standalone,Itacan/renderer/oath/oath.js,40,markup or call-site candidate,"body.append(list,button('New task',async()=>{"
+standalone,Itacan/renderer/oath/oath.js,104,markup or call-site candidate,"actions.append(select,button('Add task to Oath',async()=>{await changed(ctx.oaths.addTask,{taskId:select.value});render();}));"
+standalone,Itacan/renderer/oath/oath.js,106,markup or call-site candidate,"if(current.status==='active' && current.condition==='manual') actions.append(button('End Oath',async()=>{"
+standalone,Itacan/renderer/oath/oath.js,116,markup or call-site candidate,"actions.append(button('Start rest',async()=>{await changed(ctx.oaths.rest,{minutes:minutes.valueAsNumber});render();}));"
+standalone,Itacan/renderer/oath/oath.js,118,markup or call-site candidate,"if(current.status==='rest') actions.append(button('Resume now',async()=>{await changed(ctx.oaths.resume);render();}));"
+standalone,Itacan/renderer/oath/oath.js,120,markup or call-site candidate,"if(current.status==='scheduled' && day < current.day) actions.append(button('Cancel scheduled Oath',async()=>{await changed(ctx.oaths.cancelScheduled);render();}));"
+standalone,Itacan/renderer/oath/oath.js,121,markup or call-site candidate,"else actions.append(button('Break Oath',async()=>{await confirmBreak(ctx);render();}));"
+standalone,Itacan/renderer/oath/oath.js,130,markup or call-site candidate,"const root=button('The Oath',async()=>{"
+standalone,Itacan/renderer/plan/picker.js,63,markup or call-site candidate,"const remove = button('Remove', () => { selection.delete(key); return render(); });"
+standalone,Itacan/renderer/plan/picker.js,74,markup or call-site candidate,"const control = button(label, () => {"
+standalone,Itacan/renderer/plan/picker.js,80,markup or call-site candidate,if (relink) for (const other of list.querySelectorAll('button:enabled[aria-pressed=true]')) {
+standalone,Itacan/renderer/plan/picker.js,125,markup or call-site candidate,"else list.append(button(workspace.name, () => { scope.value = folder = workspace.path; return render(); }));"
+standalone,Itacan/renderer/plan/picker.js,132,markup or call-site candidate,"trail.append(button(parts[depth - 1], () => { folder = path; return render(); }, {variant:'quiet'}));"
+standalone,Itacan/renderer/plan/picker.js,136,markup or call-site candidate,"if (entry.kind === 'folder') list.append(button(entry.name, () => {"
+standalone,Itacan/renderer/plan/picker.js,148,markup or call-site candidate,"const tab = button(name, () => {"
+standalone,Itacan/renderer/plan/plan.css,15,CSS candidate,.plan-picker .picker-list .button:has(small) {display:grid;justify-items:start;gap:0;}
+standalone,Itacan/renderer/plan/plan.js,30,markup or call-site candidate,"const open=button(entry.label,async()=>{"
+standalone,Itacan/renderer/plan/plan.js,42,markup or call-site candidate,"const relink=button('Relink',async()=>{await before();await planPicker(ctx,plan,entry);refresh();});"
+standalone,Itacan/renderer/plan/plan.js,56,markup or call-site candidate,"controls.append(grip,button('Remove',()=>change(ctx.plans.remove,{id:entry.id})));row.append(controls);"
+standalone,Itacan/renderer/plan/plan.js,83,markup or call-site candidate,"body.append(collection,button('Add to plan',async()=>{await flush();await planPicker(ctx,ctx.plans.current());refresh();}));"
+standalone,Itacan/renderer/plan/plan.js,129,markup or call-site candidate,"for (const [i,p] of records.entries()) host.append(button(i?'Earlier plan · '+new Date(p.finished).toLocaleTimeString():p===ctx.plans.current()?'Edit plan':'View plan',async()=>{await openPlan(ctx,p);render();}));"
+standalone,Itacan/renderer/plan/plan.js,140,markup or call-site candidate,"const configure=button('Plan',async()=>{"
+standalone,Itacan/renderer/plan/plan.js,170,markup or call-site candidate,"if(active)footer.append(button('Finish plan',async()=>{"
+standalone,Itacan/renderer/plan/plan.js,173,markup or call-site candidate,"else footer.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({})));"
+standalone,Itacan/renderer/plan/plan.js,176,markup or call-site candidate,"if(past.length)footer.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{historyOpen=!historyOpen;refresh();}));"
+standalone,Itacan/renderer/plan/project.js,38,markup or call-site candidate,"for(const kind of ['phase','milestone']) actions.append(button('Add '+kind,async()=>{await editItem(ctx,owner,kind);draw();}));"
+standalone,Itacan/renderer/plan/project.js,46,markup or call-site candidate,"button(item.title,async()=>{await editItem(ctx,owner,item.kind,item);draw();},{variant:'quiet type-body'}));"
+standalone,Itacan/renderer/plan/project.js,67,markup or call-site candidate,"else list.append(button(entry.label,async()=>{"
+standalone,Itacan/renderer/plan/project.js,74,markup or call-site candidate,"body.append(list,button('Edit daily plan',async()=>{"
+standalone,Itacan/renderer/progress/heatmap.js,53,markup or call-site candidate,"const cell=button('',()=>openDay(day));"
+standalone,Itacan/renderer/progress/panel.js,10,markup or call-site candidate,"if (!owner) heading.append(button('Statistics',async()=>{const {statistics}=await import('./statistics.js');return statistics(ctx);}));"
+standalone,Itacan/renderer/progress/panel.js,14,markup or call-site candidate,"const prev=button('',()=>changeYear(-1),{variant:'compact-command',symbol:'previousPeriod'}),next=button('',()=>changeYear(1),{variant:'compact-command',symbol:'nextPeriod'});"
+standalone,Itacan/renderer/progress/panel.js,22,markup or call-site candidate,"for (const name of ['Reports','Activity','Tasks','Oaths']) selectors.append(button(name,()=>{"
+standalone,Itacan/renderer/progress/panel.js,61,markup or call-site candidate,"row.append(available?button(text,open,{variant:'quiet type-body'}):el('span','',text),el('small','muted',[r.owner,r.day,tab==='Reports'?(r.score==null?'Unrated':r.score+'/4'):new Date(r.at).toLocaleTimeString()].join(' · ')));"
+standalone,Itacan/renderer/progress/panel.js,64,markup or call-site candidate,"if(visible.length>historyLimit)fragment.append(button('Show more',()=>{"
+standalone,Itacan/renderer/progress/panel.js,67,markup or call-site candidate,body.children[historyLimit-50]?.querySelector('button')?.focus({preventScroll:true});
+standalone,Itacan/renderer/progress/progress.css,5,CSS candidate,.progress-row .button {white-space:normal;text-align:left;justify-content:start;}
+standalone,Itacan/renderer/progress/report.js,61,markup or call-site candidate,"list.append(button(w.name,()=>{selected=w.path;body.closest('dialog').close();}));"
+standalone,Itacan/renderer/progress/report.js,98,markup or call-site candidate,"const b=button(String(n),()=>{row.reviewed=true;rate(n);});b.dataset.score=n;b.title=title;controls.append(b);"
+standalone,Itacan/renderer/progress/report.js,100,markup or call-site candidate,"controls.append(button('Clear rating',()=>{row.reviewed=true;rate(null);}));"
+standalone,Itacan/renderer/progress/report.js,113,markup or call-site candidate,"body.append(cards,button('Add workspace',async()=>{const owner=await chooseWorkspace(ctx);if(owner)add(owner);}),reportPlan(ctx,day));"
+standalone,Itacan/renderer/progress/statistics.js,81,markup or call-site candidate,"for(const name of ['7 days','30 days','3 months','1 year','All time'])ranges.append(button(name,()=>{if(range!==name){range=name;render();}}));"
+standalone,Itacan/renderer/settings/settings.js,73,markup or call-site candidate,"const control = button('App shortcuts',async()=>{"
+standalone,Itacan/renderer/settings/settings.js,97,markup or call-site candidate,"const control = button(name,()=>show(name),{variant:'quiet'});"
+standalone,Itacan/renderer/settings/settings.js,114,markup or call-site candidate,"const choose = button('Choose library image',async()=>{"
+standalone,Itacan/renderer/settings/settings.js,120,markup or call-site candidate,"group.append(file,choose,button('Use bundled image',()=>{cover.path='';file.textContent='Using bundled image';}));"
+standalone,Itacan/renderer/settings/settings.js,148,markup or call-site candidate,"panel.append(list,button('Add website',()=>{sites.push({label:'',url:''});render();list.lastElementChild.querySelector('input').focus();}));"
+standalone,Itacan/renderer/settings/settings.js,155,markup or call-site candidate,"row.append(button('Remove',()=>{sites.splice(i,1);render();}));list.append(row);"
+standalone,Itacan/renderer/settings/settings.js,180,markup or call-site candidate,"panel.append(list,button('Choose application',async()=>render(await window.itacan.chooseDeviceApp())));"
+standalone,Itacan/renderer/settings/settings.js,185,markup or call-site candidate,"row.append(el('span','',app.label),button('Remove',async()=>render(await window.itacan.removeDeviceApp(app.id))));list.append(row);"
+standalone,Itacan/renderer/settings/settings.js,194,markup or call-site candidate,"button('Restore defaults',async()=>{"
+standalone,Itacan/renderer/tasks/tasks.css,21,CSS candidate,.task-preview > .button {justify-self:start;min-height:var(--command-compact-min);padding:2px var(--s2);margin-left:25px;}
+standalone,Itacan/renderer/tasks/tasks.css,23,CSS candidate,".task-property > .button {display:grid;grid-template-columns:auto minmax(0,1fr) auto;text-align:left;width:100%;min-height:var(--command-min);padding:3px 22px;}"
+standalone,Itacan/renderer/tasks/tasks.css,24,CSS candidate,.task-property > .button span {overflow:hidden;text-overflow:ellipsis;}
+standalone,Itacan/renderer/tasks/tasks.css,25,CSS candidate,.task-property > .button[aria-expanded=true] {background:var(--tint);}
+standalone,Itacan/renderer/tasks/tasks.js,20,markup or call-site candidate,"const trigger = button('', () => {"
+standalone,Itacan/renderer/tasks/tasks.js,74,markup or call-site candidate,"const location = button('',async () => {"
+standalone,Itacan/renderer/tasks/tasks.js,99,markup or call-site candidate,"row.append(grip,checkTarget(check),input,button('Remove',() => { row.remove(); updateCount(); }));"
+standalone,Itacan/renderer/tasks/tasks.js,103,markup or call-site candidate,"checklist.append(summary,steps,button('Add step',() => addStep().focus())); card.append(checklist);"
+standalone,Itacan/renderer/tasks/tasks.js,112,markup or call-site candidate,"pop.append(button('Cancel',close),button('Apply',() => { task[key] = date.value; task[key+'Time'] = time.value; syncRepeat(); close(); }));"
+standalone,Itacan/renderer/tasks/tasks.js,119,markup or call-site candidate,"pop.append(button('Cancel',close),button('Apply',() => { task[key] = input.value; close(); }));"
+standalone,Itacan/renderer/tasks/tasks.js,126,markup or call-site candidate,"pop.append(button('Cancel',close),button('Apply',() => {"
+standalone,Itacan/renderer/tasks/tasks.js,162,markup or call-site candidate,"entry.append(checkTarget(check),button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{variant:'quiet type-body'}));"
+standalone,Itacan/renderer/tasks/tasks.js,181,markup or call-site candidate,"if (task.location) row.append(button('Location',async() => {"
+standalone,Itacan/renderer/tasks/tasks.js,202,markup or call-site candidate,"row.append(el('small','muted','Missing source · '+(task.missingLocation || task.missingOwner)),button('Relink',relink));"
+standalone,Itacan/renderer/tasks/tasks.js,245,markup or call-site candidate,"header.append(el('h2','type-panel','Tasks'),button('Add task',() => {"
+standalone,Itacan/renderer/ui/context-search.js,74,markup or call-site candidate,"const option=button(label,async()=>{close();await open();});"
+standalone,Itacan/renderer/ui/dialog.js,11,markup or call-site candidate,"const close = button('', () => submit({ value: null }), { variant: 'icon-button' });"
+standalone,Itacan/renderer/ui/dialog.js,56,markup or call-site candidate,"const control = button(action.label, () => submit(action), { variant: action.primary ? 'primary' : '' });"
+standalone,Itacan/renderer/ui/elements.js,80,markup or call-site candidate,"export function button(label, action, { variant = '', symbol } = {}) {"
+standalone,Itacan/renderer/ui/elements.js,81,markup or call-site candidate,"const control = el('button', 'button ' + variant);"
+standalone,Itacan/renderer/ui/forms.js,31,markup or call-site candidate,"if (item.kind === 'folder') list.append(button(item.name, () => load(item.path), { symbol: 'folder' }));"
+standalone,Itacan/renderer/ui/forms.js,35,markup or call-site candidate,"const row = button(item.name, async () => {"
+standalone,Itacan/renderer/ui/forms.js,73,markup or call-site candidate,"const crumb = button(parent.split('/').at(-1), () => load(parent,owner), {variant:'quiet'});"
+standalone,Itacan/renderer/ui/forms.js,79,markup or call-site candidate,"if (path && path !== start) header.append(button('Back', () => load(path.split('/').length === 2 ? '' : path.split('/').slice(0, -1).join('/'))));"
+standalone,Itacan/renderer/ui/menu.js,10,markup or call-site candidate,"const control = button(item.label, async () => {"
+standalone,Itacan/renderer/ui/menu.js,26,markup or call-site candidate,"const more=button('…',()=>menu(anchor,item.context()),{variant:'quiet'});"
+standalone,Itacan/renderer/ui/reorder.js,4,markup or call-site candidate,"const handle=button('↕',()=>{},{variant:variant+' icon-command'});"
+standalone,Itacan/renderer/ui/shared.css,54,CSS candidate,"button, input, select, textarea { font:var(--type-body); letter-spacing:inherit; color:inherit; }"
+standalone,Itacan/renderer/ui/shared.css,55,CSS candidate,button { cursor: pointer; }
+standalone,Itacan/renderer/ui/shared.css,59,CSS candidate,.button:active:enabled {background:var(--tint);}
+standalone,Itacan/renderer/ui/shared.css,68,CSS candidate,button:disabled { opacity: .5; cursor: default; }
+standalone,Itacan/renderer/ui/shared.css,78,CSS candidate,".type-meta, .button.type-meta, :where(small:not(.prose *, .source *, .media-paper *)), .context-label, .dashboard-date { font:var(--type-meta); }"
+standalone,Itacan/renderer/ui/shared.css,84,CSS candidate,#library-button { max-width: 30%; overflow: hidden; }
+standalone,Itacan/renderer/ui/shared.css,87,CSS candidate,.button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); padding: 6px var(--s3); min-height: var(--command-min); border: var(--control-frame-width) solid var(--line); border-radius: var(--control-radius); background: var(--button); font:var(--type-control); max-width:100%; white-space:normal; overflow-wrap:normal; }
+standalone,Itacan/renderer/ui/shared.css,88,CSS candidate,".button:hover:enabled, .button[aria-pressed=""true""] { background: var(--tint); color: var(--accent-text); }"
+standalone,Itacan/renderer/ui/shared.css,89,CSS candidate,.button.primary { color: var(--on-accent); background: var(--accent-fill); border-color: var(--accent-fill); }
+standalone,Itacan/renderer/ui/shared.css,90,CSS candidate,".button.primary:is(:hover,:active):enabled { color:var(--on-accent); background:var(--accent-hover); }"
+standalone,Itacan/renderer/ui/shared.css,91,CSS candidate,".button.quiet, .button.icon-button { background: transparent; border-color: transparent; }"
+standalone,Itacan/renderer/ui/shared.css,92,CSS candidate,".button.icon-button, .button.icon-command { min-width:var(--command-min); }"
+standalone,Itacan/renderer/ui/shared.css,93,CSS candidate,.button.icon-button { padding:var(--s2); }
+standalone,Itacan/renderer/ui/shared.css,109,CSS candidate,.dialog form > header > .icon-button {position:absolute;top:6px;right:6px;min-width:28px;min-height:28px;padding:4px;}
+standalone,Itacan/renderer/ui/shared.css,115,CSS candidate,.dialog-actions > .button { padding-inline:var(--s4); }
+standalone,Itacan/renderer/ui/shared.css,140,CSS candidate,.picker-list .button { justify-content:flex-start; }
+standalone,Itacan/renderer/ui/shared.css,146,CSS candidate,#library-button {order:-1;}
+standalone,Itacan/renderer/ui/shared.css,148,CSS candidate,"#routes .button {min-width:clamp(50px,8vw,96px);}"
+standalone,Itacan/renderer/ui/shared.css,153,CSS candidate,.view-width > .app-bar .button {min-height:33px;padding-block:3px;}
+standalone,Itacan/renderer/ui/shared.css,204,CSS candidate,.action-menu .button { justify-content:flex-start; text-align:start; }
+standalone,Itacan/renderer/ui/shared.css,207,CSS candidate,.button.compact-command { padding:2px var(--s2); gap:var(--s1); min-width:var(--command-compact-min); min-height:var(--command-compact-min); }
+standalone,Itacan/renderer/ui/shared.css,208,CSS candidate,".type-body, .button.type-body, .action-menu [role=""menuitem""], .picker-list .button, .search-results .button { font:var(--type-body); text-align:start; white-space:normal; overflow-wrap:anywhere; }"
+standalone,Itacan/renderer/ui/shared.css,210,CSS candidate,".button.type-body, :is(.picker-list,.action-menu,.search-results) .button { min-height:35px; padding-block:7px; }"
+standalone,Itacan/renderer/ui/shared.css,211,CSS candidate,".dashboard-date, .agenda-day > strong, .agenda-day .button, .progress-years, .file-row small { font-variant-numeric:tabular-nums; }"
+standalone,Itacan/renderer/ui/shared.css,220,CSS candidate,.search-results button {display:flex; width:100%; justify-content:space-between; gap:var(--s3); text-align:left;}
+standalone,Itacan/renderer/ui/shared.css,225,CSS candidate,.segmented-controls > .button {flex:1 0 auto;}
+standalone,Itacan/renderer/ui/shared.css,226,CSS candidate,".label-nowrap, #routes .button, .segmented-controls > .button {white-space:nowrap;}"
+standalone,Itacan/renderer/ui/shared.css,227,CSS candidate,.segmented-controls > .button:not(:first-child) {border-start-start-radius:0;border-end-start-radius:0;}
+standalone,Itacan/renderer/ui/shared.css,228,CSS candidate,.segmented-controls > .button:not(:last-child) {border-start-end-radius:0;border-end-end-radius:0;}
+standalone,Itacan/renderer/ui/shared.css,231,CSS candidate,".button[aria-pressed=""true""] { border-color:var(--accent-indicator); }"
+standalone,Itacan/renderer/ui/shared.css,232,CSS candidate,.button.primary:focus-visible { outline-color:var(--on-accent); }
+standalone,Itacan/renderer/ui/shared.css,233,CSS candidate,.dialog .button[data-destructive] { color:var(--on-danger); background:var(--danger); border-color:var(--danger); }
+standalone,Itacan/renderer/ui/shared.css,234,CSS candidate,".dialog .button[data-destructive]:is(:hover,:active):enabled { background:var(--danger-hover); color:var(--on-danger); }"
+standalone,Itacan/renderer/ui/shared.css,235,CSS candidate,.dialog .button[data-destructive]:focus-visible { outline-color:var(--on-danger); }
+standalone,Itacan/renderer/workspace/desk.css,21,CSS candidate,.tabs .button:focus-visible { white-space:normal; overflow-wrap:anywhere; }
+standalone,Itacan/renderer/workspace/desk.css,22,CSS candidate,.tabs .button { white-space:nowrap; display:block; min-width:0; overflow:hidden; text-overflow:ellipsis; min-height:29px; padding:4px 8px; }
+standalone,Itacan/renderer/workspace/desk.css,33,CSS candidate,.selected-pane .tabs .button[aria-pressed=true] { border-color:var(--accent-indicator); }
+standalone,Itacan/renderer/workspace/desk.css,43,CSS candidate,.rail-heading .button {min-width:0;overflow:hidden;text-overflow:ellipsis;}
+standalone,Itacan/renderer/workspace/desk.css,47,CSS candidate,.rail-navigation #routes .button {min-width:0;padding:5px 8px;}
+standalone,Itacan/renderer/workspace/desk.css,48,CSS candidate,.rail-navigation #library-button {position:absolute;bottom:calc(100% + 16px);left:0;max-width:23%;padding:3px 4px;overflow:hidden;text-overflow:ellipsis;}
+standalone,Itacan/renderer/workspace/desk.css,53,CSS candidate,.rail-toggle.button {position:absolute;top:6px;left:calc(var(--rail-size) - 32px);min-width:26px;min-height:26px;padding:0;z-index:2;}
+standalone,Itacan/renderer/workspace/desk.css,54,CSS candidate,.closed-rail .rail-toggle.button {left:3px;}
+standalone,Itacan/renderer/workspace/desk.css,58,CSS candidate,.rail-navigation #library-button {position:static;max-width:100%;}
+standalone,Itacan/renderer/workspace/desk.js,142,markup or call-site candidate,"tab.onauxclick=e=>{if(e.button===1){e.preventDefault();closeTabs(pane,[path]).catch(report);}};"
+standalone,Itacan/renderer/workspace/desk.js,207,markup or call-site candidate,"const tab=button(name,async()=>{"
+standalone,Itacan/renderer/workspace/desk.js,212,markup or call-site candidate,"const close=button('',()=>closeTabs(pane,[path]),{variant:'tab-close',symbol:'closeDocument'});"
+standalone,Itacan/renderer/workspace/desk.js,236,markup or call-site candidate,"content.append(el('p','','Document unavailable · '+path+' · '+error.message),button('Relink document',async()=>{"
+standalone,Itacan/renderer/workspace/desk.js,275,markup or call-site candidate,"const railToggle = button('', async () => {"
+standalone,Itacan/renderer/workspace/presets.js,38,markup or call-site candidate,for (const label of list.querySelectorAll('.menu-row > button:first-child')) {
+standalone,Itacan/renderer/workspace/recovery.js,18,markup or call-site candidate,"location.replaceChildren(button('Workspaces',()=>open()),el('strong','',folder || ''));"
+standalone,Itacan/renderer/workspace/recovery.js,19,markup or call-site candidate,"if (folder?.split('/').length>2) location.append(button('Parent folder',()=>open(folder.slice(0,folder.lastIndexOf('/')))));"
+standalone,Itacan/renderer/workspace/recovery.js,20,markup or call-site candidate,"rows.replaceChildren(...entries.map(entry=>button(entry.name,async()=>{"
+standalone,Itacan/renderer/workspace/recovery.js,30,markup or call-site candidate,"button('Reopen or choose another library',choose),location,rows,article);"
+standalone,Itacan/renderer/workspace/shared-folders.js,23,markup or call-site candidate,"trail.append(button(source().name, () => enter(root), {variant:'quiet'}));"
+standalone,Itacan/renderer/workspace/shared-folders.js,28,markup or call-site candidate,"trail.append(button(name, () => enter(target), {variant:'quiet'}));"
+standalone,Itacan/renderer/workspace/shared-folders.js,31,markup or call-site candidate,"list.append(button(child.name, () => enter(child.path), {symbol:'folder'}));"
+standalone,Itacan/renderer/workspace/tree.js,17,markup or call-site candidate,"const header = button(workspaceName(ctx.library,workspace), () => ctx.openFolder(workspace,{workspace}), {variant:'type-body',symbol:'folder'});"
+standalone,Itacan/renderer/workspace/tree.js,28,markup or call-site candidate,"const commit=button('Create',async()=>{"
+standalone,Itacan/renderer/workspace/tree.js,39,markup or call-site candidate,"editor.replaceChildren(el('strong','',parent),input,commit,button('Cancel',()=>editor.replaceChildren()));"
+standalone,Itacan/renderer/workspace/tree.js,51,markup or call-site candidate,"if (!foldersOnly) rail.append(button('New folder',()=>createAt('folder',workspace)),editor);"
+standalone,Itacan/renderer/workspace/tree.js,67,markup or call-site candidate,"const toggle = button('', async () => {"
+standalone,Itacan/renderer/workspace/tree.js,75,markup or call-site candidate,"const folder = button(entry.name,() => select ? select(entry.path) : toggle.click(),{variant:'type-body',symbol:'folder'});"
+standalone,Itacan/renderer/workspace/tree.js,95,markup or call-site candidate,"const b = button(entry.name,() => ctx.openNote(entry.path,undefined,'','replace',workspace),{variant:'type-body',symbol:entry.kind});"
+standalone,Itacan/renderer/workspace/tree.js,99,markup or call-site candidate,"b.onauxclick=e=>{if(e.button===1){e.preventDefault();ctx.openNote(entry.path,undefined,'','split',workspace).catch(report);}};"
+standalone,Itacan/renderer/workspace/workspace.css,10,CSS candidate,.file-tree .button[data-toggle] {width:var(--command-min);justify-content:center;}
+standalone,Itacan/renderer/workspace/workspace.css,18,CSS candidate,.file-tree .explorer-tools .button {justify-content:center;}
+standalone,Itacan/renderer/workspace/workspace.css,47,CSS candidate,.file-tree .button { display:flex; max-width:100%; justify-content:flex-start; overflow:hidden; text-overflow:ellipsis; border:0; }
+standalone,Itacan/renderer/workspace/workspace.js,29,markup or call-site candidate,"if (isProject) shortcuts.append(button('Roadmap', () => roadmapDialog(ctx,owner)),button('Today’s plan', () => workspacePlan(ctx,owner)));"
+standalone,Itacan/renderer/workspace/workspace.js,201,markup or call-site candidate,"const row = el('button','file-row');"
+standalone,Itacan/renderer/workspace/workspace.js,211,markup or call-site candidate,"if(e.button===1){e.preventDefault();ctx.openNote(entry.path,undefined,'','split',owner).catch(report);}"
+standalone,Itacan/renderer/workspace/workspace.js,271,markup or call-site candidate,"columns.append(button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {variant:'quiet'}));"
+standalone,Itacan/renderer/workspace/workspace.js,278,markup or call-site candidate,"const control = button('',run,{variant:'icon-command',symbol});"
+standalone,Itacan/renderer/workspace/workspace.js,289,markup or call-site candidate,"if (isProject) heading.append(button('Attach Resource folder',async()=>{"
+standalone,Itacan/renderer/workspace/workspace.js,312,markup or call-site candidate,"return button(index ? name : workspaceName(library,target), () => go(target),{variant:'quiet'});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/app-shortcuts.js,10,markup or call-site candidate,"const group = bar.createDiv({ cls: ""hub-shell-shortcuts hub-button-scope"", attr: { role: ""group"", ""aria-label"": ""App shortcuts"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/app-shortcuts.js,34,markup or call-site candidate,"const button = group.createEl(""button"", { cls: ""hub-shell-shortcut"", attr: { type: ""button"", title: shortcut.label, ""aria-label"": shortcut.label } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/app-shortcuts.js,35,markup or call-site candidate,"const icon = button.createSpan({ cls: ""hub-shell-shortcut-icon"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/app-shortcuts.js,39,markup or call-site candidate,"button.createSpan({ cls: ""hub-shell-shortcut-label"", text: shortcut.label });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/app-shortcuts.js,40,markup or call-site candidate,"button.addEventListener(""click"", async event => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,12,markup or call-site candidate,"const button=swatches.createEl(""button"",{cls:""hub-settings-swatch"",attr:{type:""button"",role:""radio"",""aria-label"":palette.label}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,13,markup or call-site candidate,button.style.backgroundColor=`var(${palette.previewToken})`;
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,22,markup or call-site candidate,"swatches.createEl(""button"",{cls:""hub-settings-custom-color"",text:""+"",attr:{type:""button"",disabled:"""",""aria-label"":""Custom colors are not available yet""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,24,markup or call-site candidate,"const toggle=toggleHost.createEl(""button"",{cls:""checkbox-container hub-settings-toggle hub-settings-color-toggle"",attr:{type:""button"",role:""switch"",""aria-label"":""Coordinate interface colors""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,26,markup or call-site candidate,"const reset=row(group,""Reset colors"").createEl(""button"",{text:""Reset colors to Default"",attr:{type:""button""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,34,markup or call-site candidate,"buttons.forEach((button,index)=>{ const selected=PALETTES[index].id===value.paletteId; button.classList.toggle(""is-selected"",selected); button.setAttribute(""aria-checked"",String(selected)); button.tabIndex=selected?0:-1; button.disabled=!available; });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/appearance-controls.js,39,markup or call-site candidate,"modes?.querySelectorAll(""button"").forEach(button=>{const selected=button.textContent===(dark?""Dark"":""Light"");button.classList.toggle(""is-selected"",selected);button.setAttribute(""aria-pressed"",String(selected));});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/attention.js,7,markup or call-site candidate,"const surfaceSelector = 'button,textarea,select,input:not([type=""checkbox""]):not([type=""radio""]):not([type=""hidden""]),.hub-oath-choice,.project-task-row,[role=""button""]';"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-actions.js,19,markup or call-site candidate,"const button = action(host, choice.label, choice.icon, () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,24,markup or call-site candidate,"const button = (label, icon, cls) => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,25,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-oath-button "" + cls,"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,27,markup or call-site candidate,"setHubIcon(button.createSpan({ cls: ""hub-oath-icon"", attr: { ""aria-hidden"": ""true"" } }), icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,28,markup or call-site candidate,"button.createSpan({ text: label }); setHubTooltip(button, label, ""top""); return button;"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,30,markup or call-site candidate,"const quickButton = button(""Quick Add"", ""zap"", ""hub-quick-add-button"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-controls.js,31,markup or call-site candidate,"const inboxButton = button(""Inbox"", ""inbox"", ""hub-inbox-button"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-form.js,19,markup or call-site candidate,"const button = types.createEl(""button"", { cls: ""hub-capture-type"" + (selected === type ? "" is-active"" : """"), attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-form.js,23,markup or call-site candidate,"const graphic = button.createSpan({ attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-form.js,29,markup or call-site candidate,button.createSpan({ text: title });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-form.js,88,markup or call-site candidate,"if (!disposed) [...element.querySelectorAll(""button"")].find(button => button.getAttribute(""aria-label"") === label)?.focus({ preventScroll: true });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-modal.js,10,markup or call-site candidate,"const button = host.createEl(""button"", { cls, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-modal.js,11,markup or call-site candidate,"if (icon) setHubIcon(button.createSpan({ cls: ""hub-capture-icon"", attr: { ""aria-hidden"": ""true"" } }), icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-modal.js,12,markup or call-site candidate,button.createSpan({ text });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-picker-trigger.js,6,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-capture-picker-trigger"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-picker-trigger.js,10,markup or call-site candidate,"const graphic = renderIcon ? null : button.createSpan({ cls: ""hub-capture-icon"", attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-picker-trigger.js,12,markup or call-site candidate,"const copy = button.createSpan({ cls: ""hub-capture-picker-copy"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-picker-trigger.js,15,markup or call-site candidate,"setHubIcon(button.createSpan({ cls: ""hub-capture-icon"", attr: { ""aria-hidden"": ""true"" } }), ""chevron-down"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-pickers.js,24,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).addEventListener(""click"", () => modal.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/capture-tree.js,37,markup or call-site candidate,"const row = wrapper.createEl(""button"", { cls: ""hub-button-plain hub-explorer-tree-row hub-capture-location-row"" + (selected ? "" is-selected"" : """"), attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,10,markup or call-site candidate,"function createIconAction(host, label, icon, action) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,11,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-button-plain hub-icon-action hub-control-icon"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,13,markup or call-site candidate,"setHubIcon(button.createSpan({ cls: ""hub-icon-action-glyph"", attr: { ""aria-hidden"": ""true"" } }), icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,23,markup or call-site candidate,"const button = group.createEl(""button"", { text: title, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/controls.js,24,markup or call-site candidate,"button.addEventListener(""click"", () => { if (button.getAttribute(""aria-pressed"") !== ""true"") choose(id); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,7,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-oath-button hub-daily-brief-button"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,9,markup or call-site candidate,"setIcon(button.createSpan({ cls: ""hub-oath-icon"", attr: { ""aria-hidden"": ""true"" } }), ""newspaper""); // Lucide Newspaper"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,10,markup or call-site candidate,"button.createSpan({ text: ""Daily brief"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,15,markup or call-site candidate,"setHubTooltip(button, reason ? `Daily brief: ${reason}` : ""Daily brief"", ""top"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,17,markup or call-site candidate,"plugin.registerDomEvent(button, ""click"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief-control.js,25,markup or call-site candidate,"return { button, destroy() { stop(); button.remove(); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,28,markup or call-site candidate,"const button = parent.createEl(""button"", { cls, text: label, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,29,markup or call-site candidate,"button.addEventListener(""click"", async () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,65,markup or call-site candidate,"button.createSpan({ cls: ""hub-brief-action-label"" }).createSpan({ text: this.recommendation.actionLabel });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,66,markup or call-site candidate,"if (this.recommendation.secondaryLabel) button.createSpan({ cls: ""hub-brief-action-context"", text: this.recommendation.secondaryLabel });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,74,markup or call-site candidate,button.createSpan({ text: briefDateLabel(day.date) });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,75,markup or call-site candidate,"const icon = button.createSpan({ attr: { ""aria-hidden"": ""true"" } }); setIcon(icon, ""chevron-right"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,99,markup or call-site candidate,"const icon = button.createSpan({ attr: { ""aria-hidden"": ""true"" } }); setIcon(icon, ""file-text"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-brief.js,100,markup or call-site candidate,"button.createSpan({ text: file.path.split(""/"").pop() });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-report.js,130,markup or call-site candidate,"if (this.onEdit) actions.createEl(""button"", { text: ""Edit progress"" }).addEventListener(""click"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/daily-report.js,133,markup or call-site candidate,"actions.createEl(""button"", { text: ""Close"" }).addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,27,markup or call-site candidate,"const previous = createIconAction(period, ""Previous week"", ""chevron-left"", () => move(-1));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,29,markup or call-site candidate,"const next = createIconAction(period, ""Next week"", ""chevron-right"", () => move(1));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,36,markup or call-site candidate,"const back = footer.createEl(""button"", { text: ""Back to today"", cls: ""hub-panel-action"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,48,markup or call-site candidate,"for (const [button, direction] of [[previous, ""Previous""], [next, ""Next""]]) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,161,markup or call-site candidate,"const button = grid.createEl(""button"", { cls: ""hub-calendar-month-day hub-button-plain"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,167,markup or call-site candidate,button.createSpan({ text: String(date.getDate()) });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,169,markup or call-site candidate,"button.createSpan({ cls: ""hub-calendar-event-count"", text: String(list.length), attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,170,markup or call-site candidate,"button.createSpan({ cls: ""hub-calendar-month-summary"", text: list.map(event => event.title).join("" ? ""),"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-calendar.js,173,markup or call-site candidate,"button.addEventListener(""click"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,12,markup or call-site candidate,"for (const button of parent.querySelectorAll(""[data-hub-nav]"")) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,99,markup or call-site candidate,"const button = parent.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,113,markup or call-site candidate,"if (button.classList.contains(""is-active"")) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,129,markup or call-site candidate,"button.addEventListener(""click"", event => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,130,markup or call-site candidate,"if (button.classList.contains(""is-active"")) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,139,markup or call-site candidate,"button.addEventListener(""auxclick"", event => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,140,markup or call-site candidate,if (event.button !== 1) {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,167,markup or call-site candidate,"const button = navButton(parent, ""Presets"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,168,markup or call-site candidate,"if (button.getAttribute(""aria-expanded"") === ""true"") { menu?.close(); return; }"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/dashboard-ui.js,202,markup or call-site candidate,"for (const [button, edge] of [[previous, bounds.left], [next, bounds.right]]) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,26,markup or call-site candidate,"const clear = surface.createEl(""button"", { cls: ""hub-task-date-clear"", attr: { type: ""button"", ""aria-label"": ""Clear "" + label.toLowerCase() } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,92,markup or call-site candidate,"const control = field.createEl(""button"", { cls: ""hub-date-time-control hub-date-time-trigger"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,125,markup or call-site candidate,"this.clearTime = timeRow.createEl(""button"", { text: ""Clear time"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,132,markup or call-site candidate,"actions.createEl(""button"", { text: ""Clear date"", attr: { type: ""button"" } }).onclick = () => update("""", """");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/date-time.js,133,markup or call-site candidate,"actions.createEl(""button"", { text: ""Done"", attr: { type: ""button"" } }).onclick = () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/disclosure.js,2,markup or call-site candidate,function disclosureIcons(button) {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/disclosure.js,8,markup or call-site candidate,"const icon = button.createEl(""span"", { cls: `hub-presets-chevron is-${state}` });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,89,markup or call-site candidate,"function button(className, label, icon) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,90,markup or call-site candidate,"const control = doc.createElement(""button"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,102,markup or call-site candidate,"const collapseControl = button(""hub-expansion-collapse"" + toggleClasses, ""Collapse panel"", ""minimize"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,111,markup or call-site candidate,"const trigger = button(""hub-expansion-trigger"" + toggleClasses, ""Expand "" + navigationLabel, ""expand"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js,112,markup or call-site candidate,"const tab = button(""hub-expansion-tab hub-button-plain hub-icon-action"", navigationLabel, icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/file-operation-recovery.js,17,markup or call-site candidate,"const status=modal.contentEl.createEl(""p"",{attr:{role:""status"",""aria-live"":""polite""}}),button=modal.contentEl.createEl(""button"",{text:""Recheck evidence""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/file-operation-recovery.js,24,markup or call-site candidate,"for(const [label,decision]of choices){const action=modal.contentEl.createEl(""button"",{text:label});buttons.push(action);action.onclick=()=>void perform(decision);}"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/file-preview.js,82,markup or call-site candidate,"const button = createIconAction(header, ""Preview selected file"", ""eye"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/file-preview.js,133,markup or call-site candidate,"button.addEventListener(""click"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/file-preview.js,164,markup or call-site candidate,"return { button, show, dispose, setExpanded(active) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,110,markup or call-site candidate,"const cancel = controls.createEl(""button"", { text: ""Cancel"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/header-image.js,111,markup or call-site candidate,"const done = controls.createEl(""button"", { text: ""Done"", cls: ""mod-cta"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,24,markup or call-site candidate,"const menuButton = heading.createEl(""button"", { cls: ""hub-home-cover-menu"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,25,markup or call-site candidate,"type: ""button"", ""aria-label"": `${period.label} cover image options`, ""aria-haspopup"": ""menu"""
+hub,.obsidian/plugins/hub-project-menu/lib/ui/home-covers.js,66,markup or call-site candidate,"actions.createEl(""button"", { text: ""Close"" }).addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,19,markup or call-site candidate,"for (const control of [element, ...element.querySelectorAll(""button,input,textarea,select"")]) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox-guidance.js,31,markup or call-site candidate,"for (const control of [...target.querySelectorAll(""button,input,textarea,select"")]) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,29,markup or call-site candidate,"this.filterButtons=[[""all"",""All""],[""text"",""Texts""],[""files"",""Files""]].map(([key,label])=>({key,label,button:action(filters,label,null,()=>{void this.changeFilter(key)})}));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,74,markup or call-site candidate,"captures.forEach((capture,index)=>{let row=this.rows.get(capture.id);if(!row){const button=this.list.createEl('button',{cls:'hub-inbox-row',attr:{type:'button','data-capture-id':capture.id}}),icon=button.createSpan({cls:'hub-capture-icon'}),copy=button.createDiv({cls:'hub-inbox-row-copy'}),title=copy.createDiv({cls:'hub-inbox-row-title'}),date=copy.createDiv"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,89,markup or call-site candidate,"this.resetForm();this.loadSelected();this.refresh();if(focus)this.rows.get(id)?.button.focus({preventScroll:modifiers.type!==""keydown""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,99,markup or call-site candidate,"if(files){this.bulkFilesList=body.createDiv({cls:'hub-capture-attachments hub-inbox-bulk-files-list hub-scrollbar'});attachments(this.bulkFilesList,refs,this.service,{remove:ref=>{void this.deselectFile(ref,refs.indexOf(ref));},removeLabel:'Deselect'});if(batch)for(const button of this.bulkFilesList.querySelectorAll('button')){button.disabled=true;button.tit"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,102,markup or call-site candidate,"const inputs=batch?remainingMembers(batch).map(m=>m.input):captures,count=choice.mode==='file'?distinctFileCount(inputs):inputs.length,button=captureAction(actions,{...choice,label:bulkLabel(choice.mode,count,true)},mode=>{void this.showBulkAction(mode,batch?.id)});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,117,markup or call-site candidate,"(buttons?.[Math.min(index,buttons.length-1)]??this.rows.get(this.selectedId)?.button??this.filterButtons.find(f=>f.key===this.filter)?.button)?.focus({preventScroll:true});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/inbox.js,135,markup or call-site candidate,"const button=captureAction(actions,choice,mode=>{void this.showAction(mode);});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/markdown.js,53,markup or call-site candidate,"for (const control of preview.querySelectorAll(""input, button, select, textarea"")) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music-item-editor.js,47,markup or call-site candidate,"const save = footer.createEl(""button"", { cls: ""mod-cta"", text: this.item ? ""Save"" : ""Add music"", attr: { type: ""submit"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,66,markup or call-site candidate,"const row = this.list.createEl(""button"", { cls: ""hub-inbox-row hub-music-row"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,104,markup or call-site candidate,"this.transport.querySelectorAll(""button"").forEach(button => { button.disabled = loading; });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,167,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-oath-button hub-music-button"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,169,markup or call-site candidate,"setHubIcon(button.createSpan({ cls: ""hub-oath-icon"", attr: { ""aria-hidden"": ""true"" } }), ""music"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,170,markup or call-site candidate,"button.createSpan({ text: ""Music"" }); setHubTooltip(button, ""Music"", ""top"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/music.js,182,markup or call-site candidate,"return { button, open, destroy() { destroyed = true; stop(); modal?.close(); button.remove(); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/native-capture-task.js,17,markup or call-site candidate,"const notice=element.createDiv({cls:""hub-task-error"",attr:{role:""status""}}),toggle=element.createEl(""button"",{text:details?""Hide task details"":""Task details"",attr:{type:""button"",""aria-expanded"":String(details)}}),body=element.createDiv({cls:""hub-native-capture-details""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/native-capture-task.js,24,markup or call-site candidate,"if(full.phaseId){notice.textContent='This item has a recorded Phase. Native capture cannot assign Phases.';const clear=element.createEl('button',{text:'Leave Phase unassigned for this task',attr:{type:'button'}});clear.onclick=()=>{state.phaseId=null;full.phaseId=null;notice.textContent='';clear.remove();changed()};}"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/native-task-recovery.js,7,markup or call-site candidate,"class Recovery extends Modal{onOpen(){ ownModalColors(this);this.titleEl.setText('Local task recovery');mountModalSeparators(this);const host=plugin.nativeTaskHost;this.contentEl.createEl('p',{text:'Tasks are stored on this device. Task synchronization is unavailable.'});const pending=host.pendingOperations();this.contentEl.createEl('p',{text:pending.length?"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,26,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).onclick = () => this.close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,27,markup or call-site candidate,"this.use = actions.createEl(""button"", { text: ""Use this position"", cls: ""mod-cta"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,107,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-note-position-select"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,112,markup or call-site candidate,"const text = button.createSpan({ text: value, attr: { id: valueId } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,113,markup or call-site candidate,"setHubIcon(button.createSpan({ cls: ""hub-capture-icon"", attr: { ""aria-hidden"": ""true"" } }), ""chevron-down"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,114,markup or call-site candidate,"if (kind === ""target"") button.addEventListener(""pointerover"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,119,markup or call-site candidate,"button.onkeydown = event => { if (event.key === ""ArrowDown"") { event.preventDefault(); open(); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,122,markup or call-site candidate,"showPositionMenu(button, kind, options, onSelect) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,134,markup or call-site candidate,if (!this.closed && button.isConnected) button.focus({ preventScroll: true }); });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-position-picker.js,136,markup or call-site candidate,"const rect = button.getBoundingClientRect(); menu.showAtPosition({ x: rect.left, y: rect.bottom });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-rail.js,15,markup or call-site candidate,"const button = controls.appendChild(doc.createElement(""button""));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/note-rail.js,43,markup or call-site candidate,"if (button.getAttribute(""aria-expanded"") !== String(!closed)) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-applications.js,9,markup or call-site candidate,"const add = controls.createEl(""button"", { text: ""Add path"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-applications.js,10,markup or call-site candidate,"const browse = controls.createEl(""button"", { text: ""Browse…"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-applications.js,18,markup or call-site candidate,"const remove = item.createEl(""button"", { text: ""Remove"", attr: { type: ""button"", ""aria-label"": ""Remove "" + value } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,4,CSS candidate,button { flex-shrink: 0; background: var(--hub-dock-button); color: inherit; border: 1px solid var(--hub-dock-border); border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.css,5,CSS candidate,button:focus-visible { outline: 2px solid var(--hub-dock-focus); } button:disabled { opacity: .5; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.js,3,markup or call-site candidate,"async function request(action, index, button) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-dock/dock.js,18,markup or call-site candidate,"const button = document.createElement(""button""); button.type = ""button""; button.textContent = ""Open "" + name;"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-prototype/recovery.css,1,CSS candidate,body { font: 14px system-ui; padding: 16px; } h1 { font-size: 20px; } button { padding: 8px 14px; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-reminder/style.css,1,CSS candidate,"body{font:14px system-ui;background:#202126;color:#e8e7e3;margin:0;padding:20px;line-height:1.5}header{font-weight:600;font-size:18px;padding:4px 0}p{color:#bbbcc3}button,textarea{font:inherit;background:#30323a;color:inherit;border:1px solid #555965;border-radius:6px;padding:8px 12px}button{cursor:pointer;margin:4px}textarea,label{display:block;width:95%;ma"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-settings.js,16,markup or call-site candidate,"const retry = recovery.createEl(""button"", { text: ""Restore window"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-settings.js,35,markup or call-site candidate,"const verify = development.createEl(""button"", { text: ""Verify development recovery"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath-settings.js,42,markup or call-site candidate,"const release = development.createEl(""button"", { text: ""Release Strict Oath (development)"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,72,markup or call-site candidate,"this.contentEl.createEl(""button"", { text: ""Open Plans"" }).onclick = () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,317,markup or call-site candidate,"const unit = editor.createEl(""button"", { cls: ""hub-oath-duration-unit"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,398,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"" }).addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,399,markup or call-site candidate,"const next = actions.createEl(""button"", { text: ""Review Oath"", cls: ""mod-cta hub-guided-submit"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,515,markup or call-site candidate,"refresh = section.createEl(""button"", { text: ""Refresh application checks"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,525,markup or call-site candidate,"const back = actions.createEl(""button"", { text: ""Back"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,526,markup or call-site candidate,"const take = actions.createEl(""button"", { text: ""Take the Oath"", cls: ""mod-cta"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,611,markup or call-site candidate,"work.createEl(""button"", { text: ""View Plan"" }).onclick = () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,632,markup or call-site candidate,"const open = applications.createEl(""button"", { text: ""Open "" + executable.split(""\\"").pop(), attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,640,markup or call-site candidate,"applications.createEl(""button"", { text: ""Return to Itacan"", attr: { type: ""button"" } }).addEventListener(""click"", () => service.strict.host.focus());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,644,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel Oath"" }).addEventListener(""click"", () => run(() => service.end(this.id, ""cancel"")));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,645,markup or call-site candidate,"actions.createEl(""button"", { text: ""Close"", cls: ""mod-cta"" }).addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,648,markup or call-site candidate,"const end = actions.createEl(""button"", { text: service.isStrict && !service.fulfilled ? ""Available after fulfillment"" : ""End Oath"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,653,markup or call-site candidate,"actions.createEl(""button"", { text: ""Close"", cls: ""mod-cta"" }).addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,682,markup or call-site candidate,"const breakOath = actions.createEl(""button"", { text: ""Break Oath"", cls: ""hub-oath-break"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,683,markup or call-site candidate,"const keep = actions.createEl(""button"", { text: ""Keep Oath"", cls: ""mod-cta"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,709,markup or call-site candidate,"const button = item.createEl(""button"", { cls: ""hub-oath-button"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,710,markup or call-site candidate,"setIcon(button.createSpan({ cls: ""hub-oath-icon"" }), ""shield-user"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,727,markup or call-site candidate,"const update=actions.createEl(""button"",{text:""Update Plan""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/oath.js,728,markup or call-site candidate,"const keep=actions.createEl(""button"",{text:""Continue current Plan""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-delete.js,12,markup or call-site candidate,"const button = createIconAction(host, ""Delete Plan"", ""trash-2"", async () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-finish.js,14,markup or call-site candidate,"const button=root.createEl(""button"",{cls:""hub-button-plain hub-icon-action hub-plan-finish"",attr:{type:""button""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-finish.js,15,markup or call-site candidate,"const icon=button.createSpan({cls:""hub-icon-action-glyph"",attr:{""aria-hidden"":""true""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-finish.js,18,markup or call-site candidate,"button.createSpan({text:""Finish Plan""});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-home.js,43,markup or call-site candidate,"const pencil = host.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-home.js,57,markup or call-site candidate,"footer.createEl(""button"", { cls: ""hub-button-plain hub-plan-hide"", text: ""Hide"" }).onclick = () => plan.dismissHomePlan(record.id);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-list.js,19,markup or call-site candidate,"if(editable){const grip=row.createEl(""button"",{cls:""hub-button-plain hub-plan-hover"",attr:{""aria-label"":""Reorder ""+item.label,""data-plan-control"":""grip"",""aria-keyshortcuts"":""Alt+ArrowUp Alt+ArrowDown Alt+Home Alt+End"",""aria-description"":""Drag to reorder. Alt+Up or Down moves one position; Alt+Home or End moves to the first or last position."",title:""Drag to r"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-list.js,39,markup or call-site candidate,"content=row.createDiv({cls:""hub-plan-content""});title=content.createEl(canOpen?""button"":""span"",{cls:""hub-button-plain hub-plan-title"",text:item.label||""Unavailable reference""});if(canOpen){title.disabled=item.historical?item.navigationAvailability!==""current"":!available;title.onclick=()=>void plan.references.open(item).catch(report);}"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-list.js,48,markup or call-site candidate,"if(editable){row.append(row.querySelector(""[data-plan-control=grip]""));if(entry.kind===""file""&&!available){const relink=row.createEl(""button"",{text:""Relink""});relink.disabled=!!plan.busy;relink.dataset.planControl=""relink"";relink.onclick=()=>onRelink(entry,relink);}const remove=row.createEl(""button"",{cls:""hub-button-plain hub-plan-hover"",attr:{""aria-label"":"""
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,20,markup or call-site candidate,"this.categoryEl.createEl(""option"",{attr:{value},text});const b=tabs.createEl(""button"",{text,attr:{type:""button""}});b.disabled=!!this.relink&&value!==""file"";b.onclick=()=>{this.categoryEl.value=value;this.categoryEl.onchange();};this.categoryButtons.push({b,value});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,27,markup or call-site candidate,"this.workspaceButton=controls.createEl(""button"",{cls:""hub-task-location-workspace-row"",attr:{""aria-haspopup"":""menu""}});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,30,markup or call-site candidate,"this.body=this.contentEl.createDiv({cls:""hub-plan-picker-body""});this.results=this.body.createDiv();this.results.onkeydown=e=>{if(![""ArrowDown"",""ArrowUp"",""Home"",""End""].includes(e.key))return;const controls=[...this.results.querySelectorAll(""button,[data-selection-key]"")].filter(el=>!el.disabled);const index=controls.indexOf(e.target);if(index<0)return;e.prev"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,31,markup or call-site candidate,"this.review=this.contentEl.createDiv({cls:""hub-plan-review"",attr:{hidden:""""}});this.reviewToggle=this.review.createEl(""button"",{text:""Review selection"",cls:""hub-button-plain"",attr:{""aria-expanded"":""false""}});this.reviewList=this.review.createDiv({cls:""hub-plan-review-list hub-scrollbar"",attr:{hidden:""""}});this.reviewToggle.onclick=()=>{this.reviewOpen=!this."
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,32,markup or call-site candidate,"const footer=this.contentEl.createDiv({cls:""hub-project-advancement-actions""});const cancel=footer.createEl(""button"",{text:""Cancel""});cancel.onclick=()=>this.close();this.add=footer.createEl(""button"",{text:""Add selected (0)"",cls:""mod-cta""});this.add.disabled=true;this.add.onclick=()=>this.commit();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,53,markup or call-site candidate,"if(!q)for(const owner of owners.values()){const w=this.plan.references.workspace(owner);if(!w)continue;const b=this.results.createEl(""button"",{cls:""hub-button-plain hub-task-location-entry hub-plan-folder""});setHubIcon(b.createSpan(),w.icon??""folder"");b.createSpan({text:w.name??w.label});setHubIcon(b.createSpan(),""chevron-right"");b.onclick=()=>{this.workspac"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,61,markup or call-site candidate,"const crumb=(text,target)=>{const b=nav.createEl(""button"",{cls:""hub-button-plain"",attr:{type:""button"",title:target}});b.createSpan({cls:""hub-task-location-segment-label"",text});b.dataset.locationPath=target;b.onclick=()=>{this.folder=target;this.render();};};"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,72,markup or call-site candidate,"if(!q)for(const folder of [...folders].sort()){const b=this.results.createEl(""button"",{cls:""hub-button-plain hub-task-location-entry hub-plan-folder""});setHubIcon(b.createSpan({cls:""hub-task-location-icon""}),""folder"");b.createSpan({cls:""hub-task-location-name"",text:folder.split(""/"").at(-1)});setHubIcon(b.createSpan({cls:""hub-task-location-icon""}),""chevron-ri"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,77,markup or call-site candidate,"const k=identity(item.entry),inPlan=existing.has(k),pending=this.selected.has(k),row=this.results.createDiv({cls:""hub-plan-picker-row""+(inPlan?"" is-in-plan"":pending?"" is-new"":""""),attr:{role:""button"",tabindex:""0"",""aria-pressed"":String(inPlan||pending),""aria-disabled"":String(inPlan),""aria-label"":item.label+(inPlan?"", already in plan"":pending?"", selected for pl"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,119,markup or call-site candidate,"const remove=row.createEl(""button"",{cls:""hub-button-plain"",text:""Remove"",attr:{""aria-label"":""Remove ""+e.lastKnownLabel+"" from selection""}});remove.dataset.reviewKey=k;remove.onclick=()=>{const keys=[...this.reviewList.querySelectorAll(""[data-review-key]"")].map(b=>b.dataset.reviewKey),index=keys.indexOf(k);this.selected.delete(k);this.render();const buttons=["
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan-picker.js,122,markup or call-site candidate,"this.reviewList.scrollTop=scroll;if(focused)[...this.reviewList.querySelectorAll(""button"")].find(b=>b.dataset.reviewKey===focused)?.focus({preventScroll:true});"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan.js,16,markup or call-site candidate,"function button(parent, text, onclick, cls) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan.js,17,markup or call-site candidate,"const control = parent.createEl(""button"", { text, cls, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan.js,67,markup or call-site candidate,"const edit = createIconAction(host, ""Edit Plan"", ""pencil"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/plan.js,95,markup or call-site candidate,"const control = button(article, """", () => showPlan(record.id), ""hub-plans-record"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner-start.js,22,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).onclick = () => close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner-start.js,23,markup or call-site candidate,"const apply = actions.createEl(""button"", { text: ""Apply"", cls: ""mod-cta"", attr: { type: ""submit"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,39,markup or call-site candidate,"const focused = button(modes, ""Focused"", () => { fullDay = false; render(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,40,markup or call-site candidate,"const full = button(modes, ""Full day"", () => { fullDay = true; render(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,43,markup or call-site candidate,"const control = button(navigation, """", () => reveal({ date: shiftDay(day, delta) }), ""hub-planner-day-button"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,73,markup or call-site candidate,"const create = button(footer, """", () => createNew(contextualDay || day !== today() ? day : null), ""mod-cta hub-planner-create"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,128,markup or call-site candidate,"button(recovery, ""Keep saved Plans"", () => run(() => plan.resolveConflict(false)));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,129,markup or call-site candidate,"button(recovery, ""Restore recovered changes"", () => run(() => plan.resolveConflict(true)));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,131,markup or call-site candidate,"button(recovery, ""Retry saving"", () => run(async () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,137,markup or call-site candidate,"if (plan.deferredInput) button(recovery, ""Copy preserved note"", () => run(() =>"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,182,markup or call-site candidate,"card.add = button(body, """", () => picker(record, card.add), ""hub-button-plain hub-planner-add"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,264,markup or call-site candidate,"const heading = button(title, """", () => select(record.id), ""hub-button-plain"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planner.js,268,markup or call-site candidate,"const start = button(actions, """", () => openStart(card, record.id), ""hub-button-plain hub-plan-set-start"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,63,markup or call-site candidate,"const remove = row.createEl(""button"", { text: ""Remove"", attr: { type: ""button"", ""aria-label"": ""Remove phase from "" + task.text } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,77,markup or call-site candidate,"const add = taskSection.createEl(""button"", { text: ""Add tasks"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,138,markup or call-site candidate,"const remove = actions.createEl(""button"", { cls: ""hub-task-remove"", text: ""Delete "" + noun, attr: { type: ""button"" } }); remove.hidden = !value;"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,139,markup or call-site candidate,"const cancel = actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }); cancel.addEventListener(""click"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,140,markup or call-site candidate,"actions.createEl(""button"", { text: value ? ""Save"" : ""Add "" + noun, cls: ""mod-cta"", attr: { type: ""submit"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/planning-editor.js,145,markup or call-site candidate,"const controls = [...form.querySelectorAll(""input,textarea,button"")], disabled = controls.map(control => control.disabled); controls.forEach(control => { control.disabled = true; });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,68,markup or call-site candidate,"const cancel = actions.createEl(""button"", { text: ""Cancel"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,69,markup or call-site candidate,"const done = actions.createEl(""button"", { text: ""Save"", cls: ""mod-cta"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/presets.js,164,markup or call-site candidate,"const more = item.appendChild(doc.createElement(""button""));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,59,markup or call-site candidate,"this.button(this.footer, this.closeButton ? ""Keep working"" : ""Cancel"", () => this.close());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,60,markup or call-site candidate,"if (this.closeButton) this.button(this.footer, ""Skip report"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,64,markup or call-site candidate,"this.saveButton = this.button(this.footer, this.closeButton ? ""Save and close"" : ""Save progress"", () => this.save());"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,73,markup or call-site candidate,"button(parent, text, action) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,74,markup or call-site candidate,"const b = parent.createEl(""button"", { text, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,91,markup or call-site candidate,"const b = this.button(ratings, String(option.score), () => { row.rating = row.rating === option.score ? null : option.score; row.reviewed = true; this.update(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,127,markup or call-site candidate,"for (const b of row.buttons) { const selected = Number(b.dataset.score) === row.rating; b.classList.toggle(""is-selected"", selected); b.setAttribute(""aria-pressed"", String(selected)); }"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,145,markup or call-site candidate,"this.button(this.conflicts, ""Load latest"", () => { row.initial = error.latest; row.rating = error.latest.rating; row.input.value = error.latest.log?.summary ?? """"; row.reviewed = false; this.conflicts.empty(); this.update(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,146,markup or call-site candidate,"this.button(this.conflicts, ""Use my draft"", () => { row.initial = error.latest; this.conflicts.empty(); this.error.textContent = ""Review your draft and save again.""; this.update(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,197,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-oath-button hub-log-progress-button"", attr: { type: ""button"", ""aria-label"": ""Log progress"", ""aria-haspopup"": ""dialog"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-editor.js,198,markup or call-site candidate,"setIcon(button.createSpan({ cls: ""hub-oath-icon"", attr: { ""aria-hidden"": ""true"" } }), ""clipboard-pen""); button.createSpan({ text: ""Log progress"" }); setHubTooltip(button, ""Log progress"", ""top"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,45,markup or call-site candidate,"const button = linked.createEl(""button"", { text: plan.snapshot ? ""Open Plan snapshot"" : ""Open Plan"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,46,markup or call-site candidate,button.onclick = () => {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,149,markup or call-site candidate,"const row = body.createEl(""button"", { cls: ""hub-lifecycle-history-row"", attr: { type: ""button"", ""data-record"": event.key } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/progress-history.js,167,markup or call-site candidate,"if (focusKey) [...body.querySelectorAll(""button"")].find(row => row.dataset.record === focusKey)?.focus({ preventScroll: true });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-deletion.js,69,markup or call-site candidate,"const cancel = this.cancel = actions.createEl(""button"", { text: ""Cancel"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-deletion.js,70,markup or call-site candidate,"this.confirm = actions.createEl(""button"", { text: ""Delete"", cls: ""mod-warning"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-deletion.js,71,markup or call-site candidate,"this.countdown = actions.createEl(""button"", { cls: ""mod-warning hub-project-deletion-status"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,42,markup or call-site candidate,"const dropdown = button(actions, choices.find(([value]) => value === state.roadmapZoom)?.[1] ?? ""Entire project"", () => showRanges(), ""hub-panel-action hub-roadmap-range-select"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,63,markup or call-site candidate,"button(creation, ""Phase"", () => edit(""phases""), ""hub-panel-action hub-roadmap-add-phase"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,64,markup or call-site candidate,"button(creation, ""Milestone"", () => edit(""milestones""), ""hub-panel-action hub-roadmap-add-milestone"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,94,markup or call-site candidate,"button(navigation, ""Today"", () => changeViewport(roadmapToday(data, state)), ""hub-panel-action"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,131,markup or call-site candidate,"const marker = button(milestones.track, """", () => edit(""milestones"", item), ""hub-button-plain hub-roadmap-milestone"" + (item.achieved ? "" is-achieved"" : """"));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,141,markup or call-site candidate,"const label = button(milestones.track, """", () => edit(""milestones"", item), ""hub-button-plain hub-roadmap-milestone-caption"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,190,markup or call-site candidate,"moreButton = button(milestones.track, layout.overflow.length + "" more milestones"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,225,markup or call-site candidate,"const handle = label.createEl(""button"", { cls: ""hub-button-plain hub-roadmap-drag-handle"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,228,markup or call-site candidate,"const title = button(label, phase.name, () => edit(""phases"", phase), ""hub-button-plain hub-roadmap-phase-name""); title.title = phase.name;"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/project-roadmap.js,232,markup or call-site candidate,"const bar = button(track, """", () => edit(""phases"", phase), ""hub-roadmap-phase-bar"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/quick-add.js,109,markup or call-site candidate,this.actionButtons.forEach(button => {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/schedule-toolbar.js,24,markup or call-site candidate,"if (!context.embeddedSchedule) button(navigation, ""Today"", event => { state.anchor = new Date(); context.render(event); }, ""hub-panel-action"").dataset.scheduleControl = ""today"";"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/schedule-toolbar.js,32,markup or call-site candidate,"const choice = button(modes, label, event => { state.scheduleView = value; context.render(event); }, view === value ? ""is-active"" : """");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/schedule-toolbar.js,36,markup or call-site candidate,"if (!context.embeddedSchedule) button(actions, ""Task"", () => context.create({}), ""hub-full-add-task hub-panel-action"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings-pages.js,41,markup or call-site candidate,"for (const value of values) group.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings-pages.js,61,markup or call-site candidate,"const swatch = swatches.createEl(""button"", { cls: ""hub-settings-swatch"" + (name === ""Purple"" ? "" is-selected"" : """"),"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings-pages.js,65,markup or call-site candidate,"swatches.createEl(""button"", { cls: ""hub-settings-custom-color"", text: ""+"", attr: { type: ""button"", disabled: """", ""aria-label"": ""Custom color"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings-pages.js,87,markup or call-site candidate,"const launch = parent.createEl(""button"", { text: ""Open Statistics"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,24,markup or call-site candidate,this.buttons = SETTINGS_PAGES.map(page => {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,25,markup or call-site candidate,"const button = this.tabs.createEl(""button"", { text: page.title, cls: ""hub-settings-category"" + (page.id === ""about"" ? "" hub-settings-about"" : """"),"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,26,markup or call-site candidate,"attr: { type: ""button"", role: ""tab"", id: `${this.prefix}-${page.id}`, ""aria-controls"": `${this.prefix}-panel` } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,45,markup or call-site candidate,"this.buttons.forEach((button, index) => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,79,markup or call-site candidate,"attach(button) { fallback = button; },"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,80,markup or call-site candidate,detach(button) { if (fallback === button) fallback = null; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,85,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-oath-button hub-settings-button"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,87,markup or call-site candidate,"setIcon(button.createSpan({ cls: ""hub-oath-icon"", attr: { ""aria-hidden"": ""true"" } }), ""settings"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,88,markup or call-site candidate,"button.createSpan({ text: ""Settings"" }); setHubTooltip(button, ""Settings"", ""top"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/settings.js,92,markup or call-site candidate,"return { button, open, isOpen: owner.isOpen, destroy() { destroyed = true; owner.close(); owner.detach(button); button.remove(); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,56,markup or call-site candidate,"const button = ranges.createEl(""button"", { text: label, attr: { type: ""button"", ""aria-pressed"": String(key === this.range) } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,58,markup or call-site candidate,"button.addEventListener(""click"", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,99,markup or call-site candidate,"const retry = this.status.createEl(""button"", { text: ""Retry"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/statistics.js,112,markup or call-site candidate,"const help = heading.createEl(""button"", { cls: ""hub-panel-action hub-panel-action-icon hub-statistics-help"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-accordion.js,64,markup or call-site candidate,"const chevron = control.button.createSpan({ cls: ""hub-task-config-chevron"", attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-accordion.js,74,markup or call-site candidate,if (restore && control.button.isConnected && !control.button.disabled) control.button.focus({ preventScroll: true });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,34,markup or call-site candidate,"indicator = info.createEl(""button"", { cls: ""hub-task-description-indicator"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,64,markup or call-site candidate,"source.empty(); sourceControl = source.createEl(""button"", { cls: ""hub-button-plain hub-task-location-trigger"", attr: { type: ""button"", ""aria-haspopup"": ""dialog"", ""aria-label"": ""Change task location"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-card.js,155,markup or call-site candidate,"const toggle = host.createEl(""button"", { cls: ""hub-task-steps-toggle"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,11,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-task-property"", attr: { type: ""button"", ""aria-label"": name, ""aria-expanded"": ""false"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,12,markup or call-site candidate,"const graphic = button.createSpan({ cls: ""hub-task-property-icon"", attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,14,markup or call-site candidate,"const label = button.createSpan({ cls: ""hub-task-property-value"", text: name });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,15,markup or call-site candidate,"return { button, graphic, label, update(text) { label.textContent = text; button.title = name + "": "" + text; button.setAttribute(""aria-label"", text === name ? name : name + "": "" + text); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,24,markup or call-site candidate,"picker = openTaskPopover(control.button, { ...options, onClose: () => { picker = null; options.onClose?.(); } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,28,markup or call-site candidate,"control.button.addEventListener(""keydown"", event => { if (event.key === ""ArrowDown"") { event.preventDefault(); open(); } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,35,markup or call-site candidate,"const action = section.createEl(""button"", { cls: ""hub-task-inline-action hub-task-description-action"", attr: {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,40,markup or call-site candidate,"const preview = section.createEl(""button"", { cls: ""hub-task-description-preview"", attr: { type: ""button"", ""aria-label"": ""Edit description"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,102,markup or call-site candidate,"actions.createEl(""button"", { text: ""Clear all"", attr: { type: ""button"" } }).onclick = () => { for (const key of Object.keys(draft)) draft[key] = """"; fields.forEach(field => field.sync()); error.textContent = """"; fields[0].date.focus(); };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,103,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).onclick = () => close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,104,markup or call-site candidate,"const apply = actions.createEl(""button"", { text: ""Apply"", cls: ""mod-cta"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,116,markup or call-site candidate,"const button = body.createEl(""button"", { cls: ""hub-task-property-option"", attr: { type: ""button"", role: ""menuitemradio"", ""aria-checked"": String(selected), ""data-value"": value } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,117,markup or call-site candidate,"if (marker || reserveMarker) button.createSpan({ cls: ""hub-task-necessity-bar "" + (marker ? ""is-"" + marker : ""hub-task-necessity-spacer""), attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,118,markup or call-site candidate,button.createSpan({ text: label }); button.onclick = onSelect;
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,155,markup or call-site candidate,"actions.createEl(""button"", { text: ""Clear"", attr: { type: ""button"", ""aria-label"": ""Clear "" + terminology } }).onclick = () => select(null);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-compact-form.js,156,markup or call-site candidate,"actions.createEl(""button"", { text: ""Done"", cls: ""mod-cta"", attr: { type: ""button"" } }).onclick = () => close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-editor.js,79,markup or call-site candidate,"const remove = actions.createEl(""button"", { text: ""Delete task"", cls: ""hub-task-remove"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-editor.js,80,markup or call-site candidate,"const cancel = actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-editor.js,81,markup or call-site candidate,"const save = actions.createEl(""button"", { text: creation ? ""Add task"" : ""Save"", cls: ""mod-cta"", attr: { type: ""submit"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-editor.js,93,markup or call-site candidate,"const previews = [...form.querySelectorAll('[role=""button""]')].map(element => ({ element, tabIndex: element.tabIndex }));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,181,markup or call-site candidate,"const handle = row.createEl(""button"", { cls: ""hub-task-step-drag-handle"", attr: { type: ""button"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,203,markup or call-site candidate,"const remove = row.createEl(""button"", { cls: ""hub-task-step-remove"", attr: { type: ""button"", ""aria-label"": ""Remove step "" + (index + 1) } }); setHubIcon(remove, ""x"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,230,markup or call-site candidate,"const cancelDraft = draft?.createEl(""button"", { attr: { type: ""button"", ""aria-label"": ""Cancel new step"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-form.js,232,markup or call-site candidate,"const add = (checklist?.list ?? steps).createEl(""button"", { cls: ""hub-task-add-step"" + (inlineAdd ? "" hub-task-inline-action"" : """"), attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,15,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-task-config-action"", attr: { type: ""button"", ""aria-label"": name, ""data-task-property"": property } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,16,markup or call-site candidate,"const graphic = button.createSpan({ attr: { ""aria-hidden"": ""true"" } }); setHubIcon(graphic, icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,17,markup or call-site candidate,"const label = button.createSpan({ cls: ""hub-task-config-label"", text: name });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,18,markup or call-site candidate,"const indicator = button.createSpan({ cls: ""hub-task-config-check"", attr: { ""aria-hidden"": ""true"" } }); setHubIcon(indicator, ""check"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,19,markup or call-site candidate,"return { button, graphic, update(value) { label.textContent = value; button.setAttribute(""aria-label"", value + (button.classList.contains(""is-configured"") ? "", configured"" : """")); } };"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,52,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).onclick = () => close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,53,markup or call-site candidate,"const apply = actions.createEl(""button"", { text: ""Apply"", cls: ""mod-cta"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,82,markup or call-site candidate,"actions.createEl(""button"", { text: ""Clear"", attr: { type: ""button"" } }).onclick = () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,85,markup or call-site candidate,"actions.createEl(""button"", { text: ""Done"", cls: ""mod-cta"", attr: { type: ""button"" } }).onclick = () => close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-live-form.js,179,markup or call-site candidate,if (event.button === 0 && event.target !== input && !input.disabled) { event.preventDefault(); editTitle(); }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,49,markup or call-site candidate,"this.workspaceButton = workspaceField.createEl(""button"", { cls: ""hub-task-location-workspace-row"", attr: { type: ""button"", ""aria-label"": ""Owning workspace"", ""aria-haspopup"": ""dialog"", ""aria-expanded"": ""false"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,63,markup or call-site candidate,"actions.createEl(""button"", { text: ""Cancel"", attr: { type: ""button"" } }).onclick = () => this.close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,64,markup or call-site candidate,"this.confirm = actions.createEl(""button"", { text: confirmLabel ?? config.action, cls: ""mod-cta"", attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,179,markup or call-site candidate,"const copy = button.createSpan({ cls: ""hub-capture-picker-copy"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,183,markup or call-site candidate,if (!button.disabled) {
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,185,markup or call-site candidate,"this.workspaceChevron = button.createSpan({ cls: ""hub-task-location-icon"", attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,205,markup or call-site candidate,"const row = group.createEl(""button"", { text: w.name, cls: ""hub-button-plain hub-task-location-entry"" + (selected ? "" is-selected"" : """"),"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,224,markup or call-site candidate,"this.workspaceMenu.body.querySelector(""button:not(:disabled)"")?.focus({ preventScroll: true });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,264,markup or call-site candidate,"const element = this.breadcrumbs.createEl(segment.note ? ""span"" : ""button"", {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,266,markup or call-site candidate,"attr: { ...(segment.note ? {} : { type: ""button"" }), title: segment.path, ...(current ? { ""aria-current"": ""location"" } : {}) } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,289,markup or call-site candidate,"const row = this.list.createEl(""button"", { cls: ""hub-button-plain hub-task-location-entry"", attr: { type: ""button"", title: item.name } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-location-picker.js,309,markup or call-site candidate,"if (focusedPath && !this.list.contains(this.contentEl.ownerDocument.activeElement)) this.breadcrumbs.querySelector(""button:last-of-type"")?.focus({ preventScroll: true });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-popover.js,19,markup or call-site candidate,"const dismiss = header.createEl(""button"", { cls: ""hub-button-plain"", attr: { type: ""button"", ""aria-label"": ""Close "" + title } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-popover.js,88,markup or call-site candidate,"if (autofocus) (body.querySelector('[aria-checked=""true""]') ?? body.querySelector('input:not(:disabled)') ?? body.querySelector('textarea,button,select,[tabindex=""0""]') ?? dismiss).focus({ preventScroll: true });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-recurrence.js,16,markup or call-site candidate,"actions.createEl('button',{text:'Cancel',attr:{type:'button'}}).onclick=()=>close();"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-recurrence.js,17,markup or call-site candidate,"actions.createEl('button',{text:'Apply',cls:'mod-cta',attr:{type:'button'}}).onclick=()=>{"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-calendar.js,73,markup or call-site candidate,"const link = panel.createEl(""button"", { cls: ""hub-panel-action hub-calendar-undated"", text: count + "" undated "" + (count === 1 ? ""task"" : ""tasks""),"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-location.js,13,markup or call-site candidate,"const heading = button(panel, """", () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-location.js,33,markup or call-site candidate,"button(inner, ""Add task"", () => context.create({ location: node.path }), ""hub-task-column-add"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-location.js,43,markup or call-site candidate,"button(content, ""Add task"", () => context.create({}), ""hub-task-column-add"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,10,markup or call-site candidate,"function button(host, label, action, cls = """", icon = null) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,11,markup or call-site candidate,"const el = host.createEl(""button"", { cls, attr: { type: ""button"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,17,markup or call-site candidate,"const el = button(host, """", action, ""hub-task-icon-button"", icon);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,26,markup or call-site candidate,"const el = button(host, completed + "" / "" + task.steps.length + "" steps"", () => edit(task), ""hub-button-plain hub-full-steps"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-primitives.js,41,markup or call-site candidate,"const el = button(host, """", async event => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-table.js,15,markup or call-site candidate,"const sort = button(cell, label, () => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-timeline.js,12,markup or call-site candidate,"button(toolbar, ""Today"", () => { state.timelineAnchor = new Date(context.now.getFullYear(), context.now.getMonth(), 1); context.render(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-view-timeline.js,53,markup or call-site candidate,"const bar = button(track, """", () => context.edit(task), ""hub-button-plain hub-task-timeline-bar is-"" + placement.kind + (task.necessity ? "" is-"" + task.necessity : """"));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/task-workspace.js,37,markup or call-site candidate,"const control = button(modeGroup, label, () => mode(value), ""hub-task-mode"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,44,markup or call-site candidate,"const button = createIconAction(header, ""Group by"", ""layers"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,48,markup or call-site candidate,"const dispose = bindChoiceMenu(button, { options, selected: () => state.mode, choose: value => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,153,markup or call-site candidate,"textEl.tabIndex = 0; textEl.setAttribute(""role"", ""button""); textEl.setAttribute(""aria-label"", `Edit task: ${task.text}`);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,204,markup or call-site candidate,"const button = host.createEl(""button"", { cls: ""hub-task-group-toggle"", attr: { type: ""button"", ""data-task-disclosure"": kind } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,206,markup or call-site candidate,"const chevron = button.createSpan({ cls: ""hub-task-group-chevron"", attr: { ""aria-hidden"": ""true"" } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,208,markup or call-site candidate,"button.createSpan({ text: `${items.length} ${kind} ${items.length === 1 ? ""task"" : ""tasks""}` });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,210,markup or call-site candidate,"button.addEventListener(""click"", () => { if (open) sections.delete(kind); else sections.add(kind); lastRender?.(); options.onToggle?.(); });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,228,markup or call-site candidate,if (keyboard && !disposed && button.isConnected) button.focus({ preventScroll: true });
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,236,markup or call-site candidate,"button.addEventListener(""keydown"", event => {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,271,markup or call-site candidate,"function addButton(header, options = {}, iconOnly = false) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,274,markup or call-site candidate,"const button = createIconAction(header, ""Add task"", ""plus"", () => createTask(options));"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,278,markup or call-site candidate,"const button = header.createEl(""button"", { cls: ""hub-panel-action hub-panel-add hub-task-add"","
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,280,markup or call-site candidate,"setIcon(button.createSpan({ cls: ""hub-task-add-icon"", attr: { ""aria-hidden"": ""true"" } }), ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tasks.js,281,markup or call-site candidate,"button.createSpan({ text: ""Task"" });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,100,markup or call-site candidate,if (!button || !root.contains(button) || button.disabled) { if (interactive) leave(); else hide(); return; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,181,markup or call-site candidate,if (pinned === button) dismiss(); else { pinned = button; show(); }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,187,markup or call-site candidate,"bind(button, definition) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,199,markup or call-site candidate,"if (!button.hasAttribute('aria-description')) button.setAttribute('aria-description', contentOnly ? definition.description : `${definition.title} ${definition.description}`);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,201,markup or call-site candidate,"update(button, definition) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/tooltips.js,204,markup or call-site candidate,if (active === button) { activeDescription = text; tooltip.querySelector('.hub-detail-tooltip-description').textContent = definition.description; position(); }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-cards.js,53,markup or call-site candidate,"attr: { role: ""button"", tabindex: ""0"", ""aria-label"": context.name ?? context.label } });"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,29,markup or call-site candidate,"function button(parent, cls, label, name) {"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,47,markup or call-site candidate,"const sortButton = createIconAction(heading, ""Sort by"", ""arrow-up-down"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,49,markup or call-site candidate,"const createButton = createIconAction(heading, ""Create item in selected folder"", ""plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,74,markup or call-site candidate,"const newFolder = button(footer, ""hub-explorer-new-folder"", ""New workspace folder"", ""folder-plus"");"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,236,markup or call-site candidate,if (!isNoteView() && event.button === 0 && selectionPane !== pane) { clearFullSelection(); selectionPane = pane; }
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,289,markup or call-site candidate,"const disclosure = button(row, ""hub-explorer-disclosure"", `${isExpanded(node) ? ""Collapse"" : ""Expand""} ${node.name}`,"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,329,markup or call-site candidate,"const crumb = button(breadcrumb, ""hub-explorer-crumb"", ancestor.name);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,338,markup or call-site candidate,"const heading = button(columns, ""hub-explorer-column"", `Sort by ${label.toLowerCase()}`);"
+hub,.obsidian/plugins/hub-project-menu/lib/ui/workspace-explorer.js,472,markup or call-site candidate,"const cancel = button(editor, ""project-create-cancel"", ""Cancel creation"", ""x"");"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,543,markup or call-site candidate,"actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,549,markup or call-site candidate,"actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1395,markup or call-site candidate,"const close = actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1408,markup or call-site candidate,"const repair = actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1488,markup or call-site candidate,"const cancel = actions.createEl(""button"", { text: ""Cancel"" });"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1489,markup or call-site candidate,"const save = actions.createEl(""button"", { text: ""Save changes"" });"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1749,markup or call-site candidate,"row.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1769,markup or call-site candidate,"row.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1798,markup or call-site candidate,"list.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1848,markup or call-site candidate,"actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,1933,markup or call-site candidate,"actions.createEl(""button"", {"
+hub,.obsidian/plugins/hub-project-menu/plugin.js,2832,markup or call-site candidate,"actions.createEl(""button"", {"
+hub,System/Dashboards/Home/view.css,618,CSS candidate,.home-nav-button {
+hub,System/Dashboards/Home/view.css,632,CSS candidate,.home-nav-button.is-active {
+hub,System/Dashboards/Home/view.css,700,CSS candidate,.home-shortcut-button {
+hub,System/Dashboards/Home/view.css,718,CSS candidate,.home-shortcut-button:disabled {
+hub,System/Dashboards/Home/view.css,1013,CSS candidate,.hub-button-scope button.home-task-delete {
+hub,System/Dashboards/Home/view.js,557,markup or call-site candidate,"const addPlanButton = window.hubCreateIconAction(focusHeader, ""New Plan"", ""plus"", () =>"
+hub,System/Dashboards/Home/view.js,624,markup or call-site candidate,"const addTaskButton = upcomingBody.hubTaskUi?.addButton(upcomingHeader, { locationWorkspace: null }, true);"
+hub,System/Dashboards/Home/view.js,696,markup or call-site candidate,"row?.querySelectorAll(""button,input,textarea,select,a[href],[tabindex]"")[focusIndex]?.focus({ preventScroll: true });"
+hub,System/Dashboards/Home/view.js,698,markup or call-site candidate,"[...upcomingBody.querySelectorAll("".hub-task-group-toggle"")].find(button => button.textContent.replace(/^\d+\s*/, """") === focusedGroup)?.focus({ preventScroll: true });"
+hub,System/Dashboards/Home/view.js,772,markup or call-site candidate,"const sortButton = window.hubCreateIconAction(projectTabs, ""Sort projects"", ""arrow-up-down"");"
+hub,System/Dashboards/Home/view.js,843,markup or call-site candidate,"const resourceToggle = window.hubCreateIconAction(resourceHeading, ""Show Resources"", ""chevron-right"");"
+hub,System/Dashboards/Home/view.js,1956,markup or call-site candidate,"const addProject = window.hubCreateIconAction(projectTabs, ""New project"", ""plus"", () => {"
+hub,System/Dashboards/Home/view.js,2087,markup or call-site candidate,"const reportAction = window.hubCreateIconAction(progressHeader, ""Add report"", ""plus"", () => window.hubLogProgress?.());"
+hub,System/Dashboards/Project/view.css,87,CSS candidate,.project-nav-button {
+hub,System/Dashboards/Project/view.css,105,CSS candidate,.project-nav-button.is-active {
+hub,System/Dashboards/Project/view.css,235,CSS candidate,.project-shortcut-button {
+hub,System/Dashboards/Project/view.css,254,CSS candidate,.project-shortcut-button:disabled {
+hub,System/Dashboards/Project/view.css,1308,CSS candidate,.hub-button-scope button.project-task-delete {
+hub,System/Dashboards/Project/view.css,1846,CSS candidate,".hub-workspace-explorer :is(button, .hub-explorer-detail-row):focus-visible:where(:not(.hub-icon-action)) {"
+hub,System/Dashboards/Project/view.css,1849,CSS candidate,.hub-workspace-explorer button.hub-button-plain:where(:not(.hub-icon-action)) {
+hub,System/Dashboards/Project/view.css,1852,CSS candidate,".hub-workspace-explorer button.hub-explorer-disclosure, .hub-explorer-disclosure-space {"
+hub,System/Dashboards/Project/view.css,1860,CSS candidate,".hub-workspace-explorer button.hub-explorer-disclosure:is(:hover, :active) {"
+hub,System/Dashboards/Project/view.css,1885,CSS candidate,.hub-workspace-explorer button.hub-explorer-crumb { display: block; min-width: 0; height: 26px; padding: 0 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+hub,System/Dashboards/Project/view.css,1893,CSS candidate,.hub-workspace-explorer button.hub-explorer-column { display: flex; align-items: center; justify-content: flex-start; gap: 5px; min-width: 0; padding: 6px; font-size: var(--hub-font-compact); }
+hub,System/Dashboards/Project/view.css,1899,CSS candidate,.hub-workspace-explorer button.hub-explorer-new-folder { display: flex; align-items: center; gap: 7px; min-height: 26px; padding: 0; color: var(--text-muted); font-size: var(--hub-font-compact); }
+hub,System/Dashboards/Project/view.css,1919,CSS candidate,".hub-workspace-explorer button.hub-explorer-column:last-child, .hub-explorer-time:last-child { display: none; }"
+hub,System/Dashboards/Project/view.css,1924,CSS candidate,".hub-workspace-explorer button.hub-explorer-column:not(:first-child), .hub-explorer-time { display: none; }"
+hub,System/Dashboards/Project/view.css,1943,CSS candidate,.hub-workspace-explorer:not(.is-note-explorer) button.hub-explorer-crumb { display: inline-flex; align-items: center; flex: 0 0 auto; }
+hub,System/Dashboards/Project/view.js,2844,markup or call-site candidate,"const projectTaskAdd = tasksBody.hubTaskUi?.addButton(tasksTitle, { root: projectRoot }, true);"
+hub,System/Dashboards/Project/view.js,2901,markup or call-site candidate,(row?.querySelectorAll(controls)[controlIndex] ?? taskGrouping.button)?.focus({ preventScroll: true });
+hub,System/Dashboards/Project/view.js,3212,markup or call-site candidate,"const reportAction = window.hubCreateIconAction(progressHeader, ""Add report"", ""plus"", () => window.hubLogProgress?.());"
+hub,.obsidian/plugins/hub-project-menu/styles.css,312,CSS candidate,"body.theme-dark .hub-color-scope button.mod-warning:not(.hub-color-host-island, .hub-color-host-island *) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,321,CSS candidate,"body.theme-dark .hub-color-scope button.mod-cta:where(:not(.mod-warning, .is-active, .is-selected, [aria-pressed], .hub-oath-actions *, .hub-color-host-island, .hub-color-host-island *)) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,326,CSS candidate,"body.theme-dark .hub-color-scope button.mod-cta:where(:not(.mod-warning, .is-active, .is-selected, [aria-pressed], [aria-disabled=true], .mod-disabled, .hub-oath-actions *, .hub-color-host-island, .hub-color-host-island *)):enabled:hover {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,329,CSS candidate,body.theme-dark .hub-color-scope .hub-inbox-action-footer button.mod-cta .hub-inbox-submit-arrow:where(:not(.hub-color-host-island *)) { color: inherit; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,331,CSS candidate,"body.theme-dark .hub-color-scope :is(.home-nav-button, .project-nav-button, .hub-capture-actions > button:not(.mod-cta,.mod-warning), .hub-task-dialog-actions > button:not(.mod-cta,.mod-warning), .hub-project-wizard-actions > button:not(.mod-cta,.mod-warning), .hub-project-advancement-actions > button:not(.mod-cta,.mod-warning)):focus-visible:where(:not(.hub"
+hub,.obsidian/plugins/hub-project-menu/styles.css,409,CSS candidate,":where(.hub-button-scope, .daily-project-list, .daily-project-empty, .home-project-card, .hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel, .hub-atlas-navigation-status) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,471,CSS candidate,.hub-button-scope { --hub-panel-control-height: 23px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,477,CSS candidate,".hub-button-scope .hub-option-group > :is(button.is-active, button.is-selected, [aria-pressed=true], :has(> input[type=radio]:checked)) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,480,CSS candidate,".hub-button-scope .hub-option-group > :is(button.is-active, button.is-selected, [aria-pressed=true], :has(> input[type=radio]:checked)):hover {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,483,CSS candidate,.hub-button-scope button.hub-panel-action-icon {
+hub,.obsidian/plugins/hub-project-menu/styles.css,488,CSS candidate,.hub-button-scope .hub-panel-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,497,CSS candidate,.hub-button-scope .hub-panel-selectors > button { color: var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,498,CSS candidate,.hub-button-scope .hub-panel-selectors > button.is-active {
+hub,.obsidian/plugins/hub-project-menu/styles.css,505,CSS candidate,.hub-button-scope button.hub-panel-add {
+hub,.obsidian/plugins/hub-project-menu/styles.css,548,CSS candidate,":where(.hub-button-scope) :where(button, input, textarea, select) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,552,CSS candidate,".hub-button-scope :is(input, textarea)::placeholder {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,565,CSS candidate,".hub-button-scope :is(.home-task-location, .project-task-location) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,579,CSS candidate,.hub-oath-control .hub-oath-button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,584,CSS candidate,.hub-oath-control .hub-oath-button:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,585,CSS candidate,.hub-oath-control .hub-oath-button.is-active {
+hub,.obsidian/plugins/hub-project-menu/styles.css,588,CSS candidate,".theme-light .hub-oath-control .hub-oath-button.is-active { color: var(--hub-oath-active-text, #4d3196); background: var(--hub-oath-active-background, #ede6ff); border-color: var(--hub-oath-active-border, #9e86db); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,589,CSS candidate,.hub-oath-control .hub-oath-button.is-scheduled { border-color: var(--background-modifier-border); color: var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,594,CSS candidate,.hub-oath-control > .hub-oath-button { min-width: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,596,CSS candidate,.hub-oath-control > .hub-oath-button > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-inline-end: 1px; margin-inline-end: -1px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,597,CSS candidate,".hub-oath-control .hub-daily-brief-button[aria-disabled=""true""] { color: var(--text-faint); cursor: default; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,598,CSS candidate,".hub-oath-control .hub-daily-brief-button[aria-disabled=""true""]:hover { background: transparent; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,599,CSS candidate,.hub-oath-control .hub-daily-brief-button:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,616,CSS candidate,.hub-button-scope .hub-oath-choice {
+hub,.obsidian/plugins/hub-project-menu/styles.css,648,CSS candidate,.hub-oath-dialog button[aria-pressed=true] {
+hub,.obsidian/plugins/hub-project-menu/styles.css,663,CSS candidate,.hub-button-scope .hub-oath-duration-choices .hub-oath-choice.is-editor { padding-inline: 8px; gap: 6px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,675,CSS candidate,".hub-oath-custom input::-webkit-inner-spin-button, .hub-oath-custom input::-webkit-outer-spin-button { appearance: none; margin: 0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,676,CSS candidate,.hub-button-scope button.hub-oath-duration-unit {
+hub,.obsidian/plugins/hub-project-menu/styles.css,687,CSS candidate,.hub-button-scope .hub-oath-duration-choices .hub-oath-choice.is-editor { padding-inline: 6px; gap: 4px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,698,CSS candidate,.hub-oath-selected > button { flex-shrink: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,704,CSS candidate,.hub-button-scope .hub-oath-remove-task {
+hub,.obsidian/plugins/hub-project-menu/styles.css,709,CSS candidate,.hub-button-scope .hub-oath-remove-task:hover { background: var(--background-modifier-hover); color: var(--text-normal); box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,715,CSS candidate,.hub-button-scope .hub-oath-actions button { min-height: 35px; padding: 7px 16px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,716,CSS candidate,".hub-button-scope .hub-oath-actions .mod-cta { background: var(--hub-oath-action-background, #7150cc); border-color: var(--hub-oath-action-background, #7150cc); color: var(--hub-oath-action-text, #fff); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,717,CSS candidate,".hub-button-scope .hub-oath-actions .mod-cta:hover:not(:disabled) { background: var(--hub-oath-action-hover, #8060d8); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,718,CSS candidate,.hub-button-scope .hub-oath-actions .mod-cta:disabled { opacity: 0.45; cursor: default; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,757,CSS candidate,.hub-button-scope .hub-oath-choice { padding: 12px 10px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,767,CSS candidate,.hub-button-scope {
+hub,.obsidian/plugins/hub-project-menu/styles.css,772,CSS candidate,.hub-button-scope .hub-planned-task-row {
+hub,.obsidian/plugins/hub-project-menu/styles.css,851,CSS candidate,.hub-button-scope button.hub-task-steps-toggle {
+hub,.obsidian/plugins/hub-project-menu/styles.css,859,CSS candidate,".hub-button-scope button.hub-task-steps-toggle:enabled:is(:hover, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,863,CSS candidate,.hub-button-scope button.hub-task-steps-toggle:focus-visible { outline: 1px solid var(--text-muted); outline-offset: 2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,902,CSS candidate,.hub-button-scope .hub-task-step-item { display: flex; align-items: flex-start; gap: var(--hub-task-step-gap); padding-block: var(--hub-task-step-padding); min-width: 0; font-size: var(--hub-font-compact); cursor: pointer; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,909,CSS candidate,.hub-button-scope button.hub-task-group-toggle {
+hub,.obsidian/plugins/hub-project-menu/styles.css,928,CSS candidate,".hub-button-scope button.hub-task-group-toggle:enabled:is(:hover, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,937,CSS candidate,.hub-button-scope button.hub-task-group-toggle:enabled:active { background: var(--background-secondary); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,940,CSS candidate,".hub-button-scope :is(.hub-task-add, .home-focus-edit.hub-panel-add) { flex-shrink:0; gap:4px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,941,CSS candidate,.hub-button-scope .hub-task-add { margin-left:6px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,952,CSS candidate,.hub-button-scope button.hub-task-description-indicator {
+hub,.obsidian/plugins/hub-project-menu/styles.css,960,CSS candidate,".hub-button-scope button.hub-task-description-indicator:enabled:is(:hover,:active) { background: var(--background-modifier-hover); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,991,CSS candidate,":is(.home-tasks-body, .project-tasks-body, .hub-task-live-dialog) .hub-planned-task-row:not(.hub-full-task-card):not(.hub-oath-task-row) button.hub-task-description-indicator {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1000,CSS candidate,":is(.home-tasks-body, .project-tasks-body, .hub-task-live-dialog) .hub-planned-task-row:not(.hub-full-task-card):not(.hub-oath-task-row):has(.hub-task-dates) button.hub-task-description-indicator {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1030,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1038,CSS candidate,.hub-button-scope .hub-task-live-fields button.hub-task-config-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1052,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action):disabled {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1055,CSS candidate,.hub-button-scope .hub-task-live-fields button.hub-task-config-action:disabled { color: var(--text-faint); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1063,CSS candidate,.hub-button-scope .hub-task-live-fields .hub-task-config-group.is-expanded > button.hub-task-config-action:enabled {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1068,CSS candidate,.hub-task-live-fields button.hub-task-config-action { transition: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1103,CSS candidate,.hub-task-config-section.hub-task-phase-live button.hub-task-property-option { justify-content: flex-start; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1114,CSS candidate,":is(.modal.hub-task-live-dialog, .hub-native-capture-task) .project-task-text[role=button]:focus-visible { outline: 1px solid var(--text-muted); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1116,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-config-action,.hub-task-inline-action):enabled:is(:hover,:active) { background: var(--background-modifier-hover); box-shadow: none; transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1128,CSS candidate,.hub-button-scope .hub-task-live-fields .hub-task-step-item > button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1132,CSS candidate,.hub-task-live-fields .hub-task-step-item > button svg { width: 16px; height: 16px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1140,CSS candidate,.hub-button-scope .hub-task-live-fields .hub-task-step-items button.hub-task-inline-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1147,CSS candidate,.hub-button-scope .hub-task-live-fields button.hub-task-steps-toggle:disabled { color: var(--text-faint); opacity: 1; background: transparent; cursor: default; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1148,CSS candidate,.hub-button-scope .hub-task-live-fields button.hub-task-steps-toggle.is-empty-steps { transition-property: background-color; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1149,CSS candidate,.hub-button-scope .hub-task-live-fields button.hub-task-steps-toggle.is-empty-steps:enabled { color: var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1150,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1155,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus { border: 0; box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1156,CSS candidate,".hub-button-scope .hub-task-live-fields button:is(.hub-task-steps-toggle,.hub-task-inline-action):focus-visible { outline: 1px solid var(--text-muted); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1168,CSS candidate,".hub-button-scope .hub-task-live-fields .hub-task-step-item > button:enabled:is(:hover,:active) { background: var(--background-modifier-hover); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1171,CSS candidate,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > :is(.hub-task-step-drag-handle, .hub-task-step-remove) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1176,CSS candidate,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > .hub-task-step-drag-handle {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1180,CSS candidate,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > button:enabled:is(:hover, :active, :focus-visible) { background: var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1181,CSS candidate,".hub-button-scope .hub-task-step-reorder-list > :is(.hub-task-step-item, .hub-task-step) > button:focus-visible { outline: 1px solid var(--text-muted); outline-offset: 1px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1184,CSS candidate,".hub-button-scope .hub-task-step-reorder-list.is-sorting-steps > :is(.hub-task-step-item, .hub-task-step) > .hub-task-step-drag-handle { cursor: grabbing; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1224,CSS candidate,.hub-task-phase-popover.is-titleless button.hub-task-property-option { justify-content: flex-start; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1226,CSS candidate,.hub-task-description-editor .hub-task-popover-actions > button:first-child { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1247,CSS candidate,".hub-task-form :is(button,input,select,textarea):focus-visible { outline: 2px solid var(--text-muted); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1248,CSS candidate,.hub-button-scope input.hub-task-title-input { width: 100%; min-width: 0; height: 46px; font-size: var(--hub-font-heading); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1253,CSS candidate,.hub-button-scope button.hub-task-necessity-choice {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1258,CSS candidate,.hub-task-form button.hub-task-clear-necessity {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1262,CSS candidate,.hub-task-form button.hub-task-clear-necessity:enabled:hover { color: var(--text-normal); background: var(--background-modifier-hover); box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1284,CSS candidate,.hub-task-date-time-picker .hub-task-time-field button { flex: 0 0 auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1285,CSS candidate,.hub-task-date-time-picker .hub-capture-actions > button:first-child { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1290,CSS candidate,.hub-task-step > button { padding: 3px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1292,CSS candidate,.hub-button-scope .hub-task-add-step { display: flex; gap: 10px; align-items: center; justify-content: center; width: 100%; height: 44px; padding-inline: 12px; color: var(--text-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1296,CSS candidate,.hub-button-scope .hub-task-dialog-actions button { min-height: 36px; padding-inline: 18px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1297,CSS candidate,.hub-button-scope .hub-task-dialog-actions .mod-cta { background: var(--interactive-accent); color: var(--text-on-accent); border-color: var(--interactive-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1298,CSS candidate,".hub-button-scope .hub-task-remove { margin-right: auto; color: var(--hub-color-destructive, var(--color-red)); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1352,CSS candidate,.hub-button-scope .hub-task-content .hub-task-step > button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1356,CSS candidate,".hub-button-scope .hub-task-content .hub-task-step > button:enabled:is(:hover,:active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1360,CSS candidate,.hub-task-content .hub-task-step-draft > button { grid-column: 3; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1362,CSS candidate,.hub-button-scope .hub-task-content button.hub-task-inline-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1370,CSS candidate,.hub-button-scope .hub-task-content button.hub-task-add-step { padding-inline: 10px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1372,CSS candidate,".hub-button-scope .hub-task-content button.hub-task-inline-action:enabled:is(:hover,:active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1379,CSS candidate,.hub-button-scope .hub-task-content button.hub-task-description-preview {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1389,CSS candidate,".hub-button-scope .hub-task-content button.hub-task-description-preview:enabled:is(:hover,:active) { background: var(--background-modifier-hover); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1392,CSS candidate,.hub-button-scope button.hub-task-property {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1399,CSS candidate,".hub-button-scope button.hub-task-property:enabled:is(:hover,:active) { background: var(--background-modifier-hover); border-color: var(--background-modifier-border-hover); transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1421,CSS candidate,.hub-task-popover.hub-button-scope .hub-task-popover-heading > button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1425,CSS candidate,".hub-task-popover.hub-button-scope .hub-task-popover-heading > button:enabled:is(:hover,:active) { background: var(--background-modifier-hover); color: var(--text-normal); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1451,CSS candidate,":is(.hub-task-popover,.hub-task-config-section).hub-button-scope button.hub-task-date-clear {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1457,CSS candidate,":is(.hub-task-popover,.hub-task-config-section).hub-button-scope button.hub-task-date-clear:enabled:is(:hover,:active) { background: var(--background-modifier-hover); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1459,CSS candidate,.hub-task-popover-actions > button { min-height: 32px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1460,CSS candidate,.hub-task-popover-clear-actions > button:first-child { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1461,CSS candidate,.hub-task-phase-live.hub-button-scope button.hub-task-property-option { justify-content: flex-start; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1462,CSS candidate,.hub-task-dates-popover .hub-task-popover-actions > button:first-child { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1464,CSS candidate,.hub-button-scope button.hub-task-property-option { display: flex; align-items: center; gap: 9px; width: 100%; height: auto; min-height: 34px; padding: 7px 10px; text-align: left; white-space: normal; overflow-wrap: anywhere; border-color: transparent; box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1465,CSS candidate,.hub-button-scope button.hub-task-property-option[aria-checked=true] { background: var(--interactive-accent); color: var(--text-on-accent); border-color: var(--interactive-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1466,CSS candidate,.hub-button-scope button.hub-task-property-option[aria-checked=true]:enabled:hover { background: var(--interactive-accent-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1467,CSS candidate,.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option { justify-content: flex-start; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1470,CSS candidate,".hub-task-compact-dialog .hub-task-form :is(button,input,select,textarea):focus-visible { outline: 2px solid var(--text-muted); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1486,CSS candidate,.hub-button-scope {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1513,CSS candidate,body .hub-scrollbar::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1525,CSS candidate,body .hub-scrollbar::-webkit-scrollbar-button { all: revert; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1535,CSS candidate,".hub-button-scope.hub-capture-content button.mod-warning { color: var(--hub-color-text-on-destructive, var(--text-on-accent)); background: var(--hub-color-destructive, var(--color-red)); border-color: var(--hub-color-destructive, var(--color-red)); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1536,CSS candidate,".modal:is(.hub-task-dialog,.hub-quick-add-dialog,.hub-inbox-dialog,.hub-capture-location-picker,.hub-capture-workspace-picker) .modal-close-button { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1551,CSS candidate,.hub-button-scope button.hub-capture-clear { position: absolute; top: 8px; right: 8px; display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; min-height: 24px; padding: 3px; border: 0; background: transparent; box-shadow: none; color: var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1554,CSS candidate,.hub-inbox-action-footer > button:first-of-type { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1555,CSS candidate,".hub-button-scope .hub-capture-actions button { min-height: 36px; padding-inline: var(--size-4-4, 16px); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1558,CSS candidate,".hub-button-scope :is(.hub-capture-actions, .hub-task-dialog-actions, .hub-oath-actions, .hub-project-advancement-actions, .hub-project-wizard-actions) > button { min-height: 36px; padding-inline: var(--size-4-4, 16px); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1559,CSS candidate,".hub-button-scope :is(.hub-capture-actions, .hub-task-dialog-actions, .hub-oath-actions, .hub-project-advancement-actions, .hub-project-wizard-actions) > button.mod-cta { border-width: 0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1609,CSS candidate,.hub-button-scope .hub-capture-choices > .hub-capture-type { display: flex; align-items: center; justify-content: center; gap: 8px; height: 36px; min-height: 36px; padding: 6px 10px; font-size: var(--hub-font-body); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1629,CSS candidate,".hub-button-scope :is(button.hub-capture-picker-trigger, button.hub-date-time-trigger, .hub-task-select-control) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1637,CSS candidate,.hub-button-scope .hub-task-select-control:has(> select:enabled):hover {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1642,CSS candidate,".hub-button-scope .hub-task-select-control:has(> select:disabled) { opacity: var(--input-disabled-opacity, .5); cursor: default; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1643,CSS candidate,.hub-button-scope div.hub-task-select-control { padding: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1644,CSS candidate,.hub-button-scope .hub-task-select-control > select {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1651,CSS candidate,".hub-button-scope .hub-task-select-control > select:is(:focus, :focus-visible) { outline: none; box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1652,CSS candidate,.hub-button-scope .hub-task-select-control > select:disabled { cursor: default; opacity: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1665,CSS candidate,".hub-button-scope.hub-capture-form-scope :where(input:not([type=checkbox], [type=radio]),textarea,select,button:not(.is-active,.is-selected,.mod-cta,.mod-warning,[aria-pressed=true])):focus { border-color: var(--background-modifier-border); box-shadow: var(--input-shadow); outline: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1666,CSS candidate,".hub-button-scope.hub-capture-form-scope :is(button,input,textarea,select):focus-visible { outline: 2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint))); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1676,CSS candidate,".hub-button-scope button.hub-capture-small-action { display: flex; align-items: center; justify-content: center; gap: 4px; flex: 0 0 auto; min-width: 28px; min-height: 28px; padding: 4px 6px; border: 0; border-radius: var(--radius-s, 6px); background: transparent; box-shadow: none; color: var(--text-muted); transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1677,CSS candidate,".hub-button-scope button.hub-capture-small-action:enabled:is(:hover,:active) { border: 0; background: var(--background-modifier-hover); box-shadow: none; color: var(--text-normal); transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1678,CSS candidate,.hub-button-scope button.hub-capture-small-action:focus { border: 0; box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1679,CSS candidate,".hub-button-scope button.hub-capture-small-action:focus-visible { outline: 2px solid var(--hub-color-focus-ring, var(--background-modifier-border-hover, var(--text-faint))); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1680,CSS candidate,.hub-button-scope button.hub-capture-attach {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1686,CSS candidate,".hub-button-scope button.hub-capture-attach:enabled:is(:hover, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1690,CSS candidate,".hub-button-scope button:is(.hub-capture-clear, .hub-capture-attach)[hidden] { display: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1696,CSS candidate,.hub-button-scope button.hub-inbox-sort-button { display: inline-flex; align-items: center; gap: 6px; height: 30px; min-height: 30px; max-width: 100%; margin-inline-start: auto; padding: 5px 10px; font-size: var(--hub-font-body); line-height: 1; white-space: nowrap; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1697,CSS candidate,.hub-inbox-sort-button > .hub-capture-icon { color: var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1701,CSS candidate,.hub-button-scope button.hub-inbox-sort-button[aria-expanded=true] { background: var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1709,CSS candidate,.hub-button-scope .hub-inbox-row { display: flex; align-items: center; width: 100%; min-width: 0; gap: 10px; text-align: left; white-space: normal; height: auto; padding: 12px 10px; border-color: transparent; background: transparent; box-shadow: none; transform: none; transition: background-color 150ms ease; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1710,CSS candidate,".hub-button-scope button.hub-inbox-row:not(.is-selected):is(:hover,:active) { border-color: transparent; background: var(--background-modifier-hover); box-shadow: none; transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1711,CSS candidate,".hub-button-scope .hub-inbox-row.is-selected, .hub-button-scope .hub-inbox-row.is-selected:is(:hover,:active) { border-color: transparent; background: color-mix(in srgb, var(--interactive-accent) 17%, transparent); box-shadow: none; transform: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1732,CSS candidate,.hub-inbox-unsorted-footer > button:first-of-type { margin-right: 0; margin-left: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1733,CSS candidate,.hub-inbox-footer > button { margin-left: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1740,CSS candidate,.hub-inbox-detail-actions button { display: inline-flex; align-items: center; gap: 6px; min-height: 30px; padding: 4px 10px; white-space: nowrap; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1741,CSS candidate,".hub-button-scope .hub-capture-delete { display: inline-flex; align-items: center; gap: var(--size-4-2, 8px); color: var(--hub-color-destructive, var(--color-red)); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1749,CSS candidate,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: var(--interactive-accent); color: var(--text-on-accent); border-color: var(--interactive-accent); box-shadow: var(--input-shadow); outline: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1751,CSS candidate,.hub-button-scope .hub-inbox-action-footer .hub-guided-submit:focus-visible { outline: 2px solid var(--text-muted); outline-offset: 2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1767,CSS candidate,.hub-button-scope .hub-inbox-row { transition: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1771,CSS candidate,.hub-oath-control > .hub-inbox-button > span:nth-child(2) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; padding-inline-end: 1px; margin-inline-end: -1px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1772,CSS candidate,.hub-oath-control > .hub-inbox-button > span.hub-inbox-badge { overflow: visible; text-overflow: clip; padding-inline-end: 4px; margin-inline-end: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1773,CSS candidate,".hub-oath-control :is(.hub-quick-add-button,.hub-inbox-button):focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1790,CSS candidate,".hub-button-scope button.hub-capture-location-row { display: flex; align-items: center; gap: 8px; width: 100%; min-width: 0; min-height: 36px; height: auto; padding: 7px 10px; padding-left: calc(10px + var(--hub-tree-depth, 0) * 16px); text-align: left; background: transparent; border-color: transparent; box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1795,CSS candidate,".hub-button-scope button.hub-capture-location-row.is-selected { border-color: var(--interactive-accent); background: color-mix(in srgb, var(--interactive-accent) 12%, var(--background-primary)); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1796,CSS candidate,.hub-button-scope button.hub-capture-location-row:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1801,CSS candidate,.hub-note-position-picker .hub-capture-actions > button:first-of-type { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1803,CSS candidate,".hub-button-scope button.hub-note-position-select { display: flex; align-items: center; gap: var(--size-4-2, 8px); width: 100%; min-width: 0; height: 36px; padding: var(--size-4-2, 8px) var(--size-4-3, 12px); text-align: left; font-size: var(--hub-font-body); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1807,CSS candidate,.hub-note-target-row > button[data-note-selector=target] { flex: 1 1 200px; width: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1808,CSS candidate,.hub-note-target-row > button[data-note-selector=position] { flex: 0 0 auto; width: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1809,CSS candidate,.hub-note-target-row > button[data-note-selector=position] > span:first-child { overflow: visible; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1810,CSS candidate,".hub-button-scope button.hub-note-position-select:enabled:is(:hover,:active) { background: var(--background-modifier-hover); border-color: var(--background-modifier-border); transform: none; box-shadow: var(--input-shadow); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1816,CSS candidate,.hub-button-scope .hub-capture-actions button { padding-inline: 10px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1819,CSS candidate,.hub-button-scope .hub-capture-note-actions > .hub-capture-type { height: auto; min-height: 36px; white-space: normal; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1820,CSS candidate,.hub-note-target-row > button[data-note-selector=target] { flex-basis: 100%; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1844,CSS candidate,.home-project-card > .hub-image-placement-controls button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1868,CSS candidate,.hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])) {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1878,CSS candidate,.hub-button-scope button.mod-cta { border-color: var(--interactive-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1879,CSS candidate,.hub-button-scope button.mod-cta:focus-visible { outline: 2px solid var(--text-muted); outline-offset: 2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,1883,CSS candidate,.hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])) {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1889,CSS candidate,.hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])):enabled:hover {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1895,CSS candidate,.hub-task-config-section.hub-task-necessity-popover.hub-button-scope button.hub-task-property-option:where(:not([aria-checked=true])):enabled:hover {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1900,CSS candidate,button.hub-icon-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1907,CSS candidate,.hub-button-scope button.hub-icon-action {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1915,CSS candidate,button.hub-icon-action::before {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1928,CSS candidate,".hub-button-scope button.hub-icon-action:enabled:is(:hover, :focus-visible, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1935,CSS candidate,"button.hub-icon-action:enabled:is(:hover, :focus-visible, :active)::before {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,1938,CSS candidate,button.hub-icon-action:enabled:active::before {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1941,CSS candidate,.hub-button-scope button.hub-icon-action:focus-visible {
+hub,.obsidian/plugins/hub-project-menu/styles.css,1958,CSS candidate,".hub-button-scope button.hub-icon-action, button.hub-icon-action::before { transition: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,2263,CSS candidate,.hub-project-rail .project-nav-button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,2277,CSS candidate,".project-nav-button[data-hub-nav=""project""] {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,2287,CSS candidate,".project-nav-button[data-hub-nav=""project""]:hover {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,2294,CSS candidate,".project-nav-button[data-hub-nav=""last-file""] {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,2547,CSS candidate,.hub-button-scope .hub-disclosure { display: inline-flex; align-items: center; justify-content: center; gap: 4px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,2627,CSS candidate,.hub-button-scope .hub-heatmap-arrow {
+hub,.obsidian/plugins/hub-project-menu/styles.css,2636,CSS candidate,.hub-button-scope .hub-heatmap-arrow.is-near { opacity: 0.5; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,2637,CSS candidate,".hub-button-scope .hub-heatmap-arrow:is(:hover, :focus-visible) { opacity: 0.8; background: var(--background-modifier-hover); color: var(--text-normal); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,2639,CSS candidate,.hub-button-scope .hub-heatmap-arrow:not(:disabled) { opacity: 0.5; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,2679,CSS candidate,.hub-presets-menu button.hub-preset-more {
+hub,.obsidian/plugins/hub-project-menu/styles.css,2699,CSS candidate,".hub-presets-menu button.hub-preset-more:is(:hover, :focus-visible) { color: var(--text-normal); background: var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,3207,CSS candidate,.hub-button-scope .hub-oath-add-tasks { display: flex; align-items: center; justify-content: center; width: 100%; height: 42px; margin-top: 8px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3220,CSS candidate,.hub-button-scope .hub-oath-task-row:has(.hub-oath-remove-task) { padding-right: 38px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3222,CSS candidate,.hub-button-scope .hub-oath-task-row.is-already-selected { padding-right: 76px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3243,CSS candidate,.hub-project-wizard-options > button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,3286,CSS candidate,.hub-project-wizard-category-button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,3370,CSS candidate,.hub-project-wizard-shortcut-order button {
+hub,.obsidian/plugins/hub-project-menu/styles.css,3755,CSS candidate,.hub-brief-section-heading > button { flex-shrink: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3761,CSS candidate,.hub-button-scope .hub-brief-file { display: flex; align-items: center; justify-content: flex-start; gap: 8px; width: 100%; height: auto; padding: 10px 0 0; margin-top: 10px; border: 0; border-top: 1px solid var(--background-modifier-border); border-radius: 0; background: none; box-shadow: none; font-size: var(--hub-font-compact); color: var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3767,CSS candidate,.hub-button-scope .hub-brief-primary { display: flex; flex-direction: column; justify-content: center; gap: 3px; width: 100%; height: auto; min-height: 48px; padding: 12px 16px; margin-top: 12px; background: var(--interactive-accent); color: var(--text-on-accent); border-color: var(--interactive-accent); white-space: normal; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3773,CSS candidate,.hub-button-scope .hub-brief-day { display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; height: auto; padding: 9px 0; border: 0; border-radius: 0; background: none; box-shadow: none; color: var(--text-muted); font-size: var(--hub-font-compact); text-align: left; white-space: normal; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3775,CSS candidate,".hub-button-scope :is(.hub-brief-file, .hub-brief-day):hover { color: var(--text-normal); background: var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,3779,CSS candidate,.hub-oath-control .hub-settings-button:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3789,CSS candidate,.hub-button-scope .hub-settings-category { flex-shrink: 0; width: 100%; min-height: 29px; height: auto; padding: 5px 10px; border: 0; box-shadow: none; background: transparent; color: var(--text-muted); text-align: left; justify-content: flex-start; white-space: normal; line-height: 1.3; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3790,CSS candidate,.hub-button-scope .hub-settings-category:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3791,CSS candidate,".hub-button-scope .hub-settings-category[aria-selected=""true""] { color: var(--interactive-accent); background: color-mix(in srgb, var(--interactive-accent) 14%, transparent); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,3793,CSS candidate,.hub-button-scope .hub-settings-about { margin-top: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3808,CSS candidate,.hub-settings-segments > button { padding-inline: 10px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3811,CSS candidate,.hub-settings-swatches > button { width: 22px; height: 22px; min-width: 22px; padding: 0; border-radius: 50%; box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3828,CSS candidate,.hub-button-scope .hub-settings-category { padding-inline: 6px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3878,CSS candidate,.hub-button-scope .hub-lifecycle-history-row {
+hub,.obsidian/plugins/hub-project-menu/styles.css,3893,CSS candidate,.hub-button-scope .hub-lifecycle-history-row:hover { background: var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3914,CSS candidate,.hub-statistics-ranges button { white-space: nowrap; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,3967,CSS candidate,".hub-statistics-modal :is(button, select, summary, [tabindex]):focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4146,CSS candidate,.hub-button-scope .hub-panel-identity .hub-panel-heading-label {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4152,CSS candidate,.hub-expansion-tabs > button.hub-expansion-tab {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4162,CSS candidate,.hub-expansion-tabs > button.hub-expansion-tab:first-child { padding-inline-start: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4163,CSS candidate,".hub-expansion-tabs > button.hub-expansion-tab[aria-selected=""true""] { inline-size: max-content; color: var(--text-normal); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4182,CSS candidate,.hub-button-scope button.hub-expansion-toggle {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4190,CSS candidate,.hub-button-scope .hub-header-right button.hub-icon-action .hub-icon-action-glyph {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4194,CSS candidate,".hub-button-scope button.hub-icon-action[aria-pressed=""true""].hub-file-preview-action {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4377,CSS candidate,.hub-button-scope .hub-full-task-card { padding: 8px 8px 8px 10px; margin-bottom: 7px; border: 1px solid var(--background-modifier-border); background: var(--background-primary); border-radius: 6px; column-gap: 8px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4390,CSS candidate,.hub-button-scope button.hub-task-column-add { width: 100%; height: 28px; display: flex; align-items: center; justify-content: center; gap: 6px; background: transparent; border: 1px dashed var(--background-modifier-border); box-shadow: none; font-size: var(--hub-font-secondary); color: var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4399,CSS candidate,.hub-button-scope .hub-full-task-table .hub-planned-task-row { display: table-row; padding: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4426,CSS candidate,".hub-button-scope .hub-location-task { display: grid; grid-template-columns: 16px minmax(140px, 2fr) minmax(100px, 1.3fr) 85px 95px; align-items: center; gap: 10px; position: relative; padding: 6px 10px; border-top: 1px solid var(--background-modifier-border); min-width: 540px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4432,CSS candidate,".hub-task-date-toolbar button, .hub-task-date-toolbar select { height: 27px; font-size: var(--hub-font-secondary); padding: 2px 10px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4433,CSS candidate,.hub-task-date-toolbar .hub-task-icon-button { width: 28px; padding: 0; display: grid; place-items: center; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4445,CSS candidate,.hub-task-calendar-day-heading .hub-task-icon-button { display: grid; place-items: center; width: 22px; height: 22px; padding: 0; border: 0; box-shadow: none; background: transparent; color: var(--text-muted); opacity: .3; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4446,CSS candidate,".hub-task-calendar-day:hover .hub-task-icon-button, .hub-task-calendar-day:focus-within .hub-task-icon-button { opacity: 1; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4448,CSS candidate,".hub-button-scope .is-calendar-task { padding: 5px 5px 5px 7px; grid-template-columns: 13px minmax(0, 1fr); gap: 6px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4456,CSS candidate,".hub-button-scope .hub-task-timeline-name.hub-planned-task-row { display: grid; grid-template-columns: 16px minmax(0, 1fr); align-items: center; gap: 8px; padding: 5px 10px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4476,CSS candidate,".hub-task-section[hidden], .hub-task-dialog-actions button[hidden] { display: none !important; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4509,CSS candidate,.hub-button-scope .hub-roadmap-creation > button { width: 100%; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4513,CSS candidate,".hub-planning-toolbar button, .hub-planning-toolbar select, .hub-roadmap-axis-navigation button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: auto; min-height: var(--hub-panel-control-height); padding: 1px 10px; font-size: var(--hub-font-secondary); white-space: nowrap; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4514,CSS candidate,".hub-planning-toolbar .hub-task-icon-button, .hub-roadmap-axis-navigation .hub-task-icon-button { width: var(--hub-panel-control-height); min-width: var(--hub-panel-control-height); padding: 0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4537,CSS candidate,.hub-button-scope button.hub-roadmap-milestone { position: absolute; min-height: 0; padding: 0; border: 0; background: transparent; box-shadow: none; z-index: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4540,CSS candidate,".hub-button-scope button.hub-roadmap-milestone-caption { height: auto; min-height: 0; box-shadow: none; transition: none; white-space: normal; position: absolute; display: grid; gap: 5px; padding: 6px; border: 1px solid color-mix(in srgb, var(--interactive-accent) 28%, transparent); border-radius: 4px; background: transparent; text-align: left; font-size: va"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4541,CSS candidate,.hub-button-scope button.hub-roadmap-milestone-caption[hidden] { display: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4544,CSS candidate,.hub-button-scope button.hub-roadmap-more { position: absolute; z-index: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4546,CSS candidate,.hub-button-scope button.hub-roadmap-phase-name { flex: 1; min-width: 0; justify-content: flex-start; text-align: left; height: auto; padding: 0; border: 0; background: transparent; box-shadow: none; font-size: var(--hub-font-compact); font-weight: 400; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4549,CSS candidate,.hub-button-scope button.hub-roadmap-drag-handle { flex: 0 0 18px; display: grid; place-items: center; width: 18px; height: 24px; min-height: 0; padding: 0; border: 0; border-radius: 3px; background: transparent; box-shadow: none; color: var(--text-muted); cursor: grab; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4555,CSS candidate,".hub-button-scope button.hub-roadmap-drag-handle:is(:hover, :focus-visible) { color: var(--text-normal); background: var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4562,CSS candidate,".hub-button-scope button.hub-roadmap-phase-bar { position: absolute; top: 50%; transform: translateY(-50%); height: 20px; min-width: 2px; padding: 0; border: 1px solid color-mix(in srgb, var(--hub-phase-color) 65%, var(--text-normal)); border-radius: 4px; background: var(--hub-phase-color); box-shadow: none; z-index: 1; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4578,CSS candidate,".hub-atlas-panel button, .hub-atlas-overview button { margin: 4px 8px 4px 0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4599,CSS candidate,.hub-schedule-toolbar .hub-equal-selectors > button:nth-child(1) { grid-column: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4600,CSS candidate,.hub-schedule-toolbar .hub-equal-selectors > button:nth-child(2) { grid-column: 3; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4601,CSS candidate,.hub-schedule-toolbar .hub-equal-selectors > button:nth-child(3) { grid-column: 5; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4607,CSS candidate,.hub-schedule-context .hub-planning-navigation button { flex-shrink: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4616,CSS candidate,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4621,CSS candidate,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea):is(:focus, :focus-visible) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4625,CSS candidate,":is(.hub-button-scope, .home-dashboard, .project-dashboard) :is(input:not([type]), input[type=text], input[type=search], input[type=email], input[type=url], input[type=tel], input[type=password], textarea).hub-keyboard-focus:focus:focus-visible {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4637,CSS candidate,.hub-button-scope .hub-panel-heading-label {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4700,CSS candidate,.hub-oath-control .hub-music-button[hidden] { display: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4709,CSS candidate,".hub-button-scope .hub-music-row { gap: var(--size-4-3, 12px); padding: var(--size-4-3, 12px) var(--size-4-2, 8px); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4729,CSS candidate,.hub-button-scope .hub-music-transport-button { width: 36px; height: 36px; min-height: 36px; padding: 0; justify-content: center; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4730,CSS candidate,.hub-music-transport-button > span:empty { display: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4737,CSS candidate,.hub-music-actions > button:first-child { margin-right: auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4738,CSS candidate,".hub-music-actions > button, .hub-music-empty > button, .hub-music-settings .hub-settings-row-control > button, .hub-music-client-control > button, .hub-music-item-field > button { display: inline-flex; align-items: center; justify-content: center; gap: var(--size-4-2, 8px); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4750,CSS candidate,.hub-button-scope .hub-music-library-menu { padding: 0; width: 28px; height: 28px; justify-content: center; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4765,CSS candidate,".modal:is(.hub-music-dialog, .hub-music-item-dialog) .modal-close-button { width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4805,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button { border: 1px solid var(--atlas-line); background: transparent; color: var(--atlas-olive); border-radius: 6px; padding: 8px 13px; box-shadow: none; height: auto; cursor: pointer; font-size: var(--hub-font-body); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4806,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:hover { background: var(--atlas-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4807,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(button, input, select, textarea):focus-visible { outline: 2px solid var(--atlas-olive); outline-offset: 3px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4808,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:disabled { opacity: 0.5; cursor: default; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4820,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:is(:hover, :focus, :focus-visible, :active) { color: var(--atlas-olive); background-color: var(--atlas-hover); border-color: var(--atlas-line); box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4821,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:focus-visible { outline: 2px solid var(--atlas-olive); outline-offset: 2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4822,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button:disabled { color: var(--atlas-muted); background-color: var(--atlas-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4823,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button.hub-atlas-primary { background: var(--atlas-primary); color: var(--atlas-primary-ink); border-color: var(--atlas-olive); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4824,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button.hub-atlas-primary:is(:hover, :focus, :active) { background: var(--atlas-primary-hover); color: var(--atlas-primary-ink); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4825,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) button.hub-atlas-primary:disabled { background: var(--atlas-hover); border-color: var(--atlas-line); color: var(--atlas-muted); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4835,CSS candidate,.hub-atlas-card details button { font-size: var(--hub-font-secondary); display: block; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4838,CSS candidate,.hub-atlas-settings-shell > nav button { text-align: left; border: 0; margin: 0; font-size: var(--hub-font-compact); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4839,CSS candidate,.hub-atlas-settings-shell > nav button[aria-current=page] { color: var(--atlas-ink); background: var(--atlas-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4864,CSS candidate,.hub-atlas-vault-actions button { margin: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4868,CSS candidate,.hub-atlas-draft-conflict button { margin: 4px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4872,CSS candidate,.hub-atlas-settings-shell > nav button { white-space: nowrap; flex: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4876,CSS candidate,.hub-atlas-site-actions button { margin: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4884,CSS candidate,.hub-settings-panel.hub-atlas-overview .hub-atlas-settings-shell > nav button { flex: none; white-space: nowrap; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4885,CSS candidate,".hub-atlas-settings-shell > nav button[data-pending-count]:not([data-pending-count=""""])::after { content: attr(data-pending-count); border-radius: 12px; background: var(--atlas-hover); margin-left: 6px; padding: 1px 6px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4893,CSS candidate,".hub-atlas-message button, .hub-atlas-replace-draft button { margin: 4px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4897,CSS candidate,.hub-atlas-edit-session button { margin: 2px 6px; padding: 4px 8px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4909,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(button, input, select) { min-height: 34px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4910,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(small, summary, .hub-atlas-source, .hub-atlas-pending-row p, .hub-atlas-site-row p, .hub-atlas-edit-session, .hub-atlas-card details, .hub-atlas-card details button) { font-size: var(--hub-font-body); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4913,CSS candidate,":is(.hub-atlas-home, .hub-atlas-overview, .hub-atlas-panel) :is(p, label, strong, h3, h4, button) { overflow-wrap: anywhere; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4916,CSS candidate,.hub-atlas-context-actions button { margin: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4919,CSS candidate,.hub-atlas-settings-shell > nav button { font-size: var(--hub-font-body); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4964,CSS candidate,.hub-button-scope button.hub-task-location-workspace-row { display: flex; align-items: center; gap: 10px; width: 100%; height: auto; min-height: 56px; padding: 8px 10px; text-align: left; color: var(--text-normal); background: transparent; box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4972,CSS candidate,".hub-task-location-dialog .hub-task-location-breadcrumbs button, .hub-task-location-note { box-sizing: border-box; display: flex; align-items: center; text-align: left; flex: 0 0 auto; max-width: none; min-width: 0; height: 24px; margin: 0; padding: 2px 6px; overflow: visible; white-space: nowrap; border: 0; border-radius: var(--radius-s, 4px); font: inherit"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4974,CSS candidate,".hub-task-location-dialog .hub-task-location-breadcrumbs button:is(:hover, :active, :focus), .hub-task-location-dialog .hub-task-location-breadcrumbs button { background: transparent; box-shadow: none; text-decoration: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4975,CSS candidate,.hub-task-location-dialog .hub-task-location-breadcrumbs button:not([aria-current]):hover { background: var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4980,CSS candidate,".hub-button-scope button.hub-task-location-entry { display: flex; align-items: center; gap: 8px; width: 100%; height: 32px; min-height: 32px; margin: 0; padding: 5px 8px; text-align: left; border: 0; border-radius: var(--radius-s, 4px); box-shadow: none; background: transparent; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4981,CSS candidate,.hub-button-scope.hub-task-location-workspaces button.hub-task-location-entry { display: block; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,4982,CSS candidate,".hub-button-scope button.hub-task-location-entry:is(:hover, :focus, :active) { box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4983,CSS candidate,".hub-button-scope button.hub-task-location-entry:not(.is-selected):enabled:is(:hover,:focus-visible) { background: var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4984,CSS candidate,".hub-button-scope button.hub-task-location-entry.is-selected, .hub-button-scope button.hub-task-location-entry.is-selected:is(:hover,:focus-visible,:active) { background: color-mix(in srgb, var(--interactive-accent) 17%, transparent); border-color: transparent; box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4985,CSS candidate,".hub-button-scope button.hub-task-location-entry:focus-visible, .hub-task-location-workspace-row:focus-visible { outline: 2px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus)); outline-offset: -2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4986,CSS candidate,".hub-task-location-dialog .hub-task-location-breadcrumbs button:focus-visible { outline: 1px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus)); outline-offset: 0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,4991,CSS candidate,.hub-button-scope button.hub-task-location-trigger {
+hub,.obsidian/plugins/hub-project-menu/styles.css,4998,CSS candidate,".hub-button-scope button.hub-task-location-trigger:is(:hover, :active) { background: var(--background-modifier-hover); color: inherit; box-shadow: none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5001,CSS candidate,.hub-button-scope.hub-capture-form-scope button.hub-task-location-trigger:focus { box-shadow: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5002,CSS candidate,".hub-button-scope button.hub-task-location-trigger:focus-visible { outline: 2px solid var(--hub-color-focus-ring, var(--background-modifier-border-focus)); outline-offset: -2px; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5035,CSS candidate,.hub-native-capture-task > button { align-self: flex-start; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5059,CSS candidate,.hub-button-scope .hub-settings-color-toggle { padding: 0; min-width: 0; box-shadow: none; border: 0; display: inline-block; border-radius: var(--toggle-radius); pointer-events: auto; opacity: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5072,CSS candidate,".hub-button-scope .hub-capture-destination { display: flex; align-items: center; justify-content: flex-start; gap: var(--size-4-2, 8px); width: 100%; min-width: 0; min-height: 44px; height: auto; padding: var(--size-4-3, 12px); font-size: var(--hub-font-compact); font-weight: 400; line-height: 1.4; white-space: normal; text-align: left; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5075,CSS candidate,".hub-button-scope :is(.hub-quick-capture-actions, .hub-capture-action-row) > .hub-capture-destination:disabled { opacity: 0.65; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5079,CSS candidate,.hub-button-scope.hub-capture-content .hub-capture-attach:disabled { opacity: 0.65; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5096,CSS candidate,".hub-quick-add-dialog .hub-capture-actions > button { padding-inline: var(--size-4-2, 8px); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5105,CSS candidate,.hub-progress-ratings button[aria-pressed=true] { background: var(--interactive-accent); color: var(--text-on-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5112,CSS candidate,.hub-shell-icons-only > .hub-oath-button > span:not(.hub-oath-icon) { display: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5113,CSS candidate,.hub-oath-control .hub-oath-button:focus-visible { outline: 2px solid var(--interactive-accent); outline-offset: -2px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5151,CSS candidate,".hub-plan-title,button.hub-plan-title { vertical-align:top; border:0; background:transparent; box-shadow:none; padding:0; margin:0; height:auto; color:var(--text-normal); font:inherit; text-align:left; cursor:pointer; line-height:1.35; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5160,CSS candidate,.hub-plan-row button.hub-plan-hover { flex:0 0 24px; width:24px; height:24px; padding:3px; background:transparent; border:0; box-shadow:none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5214,CSS candidate,button.hub-plan-legacy { display:block; background:transparent; border:0; box-shadow:none; padding:4px 0; margin:4px 0 8px; color:var(--text-muted); font-size:var(--hub-font-secondary); height:auto; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5216,CSS candidate,button.hub-plan-legacy:hover { color:var(--text-normal); text-decoration:underline; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5218,CSS candidate,.hub-button-scope .hub-plan-row > button.hub-plan-hover { display:inline-flex; align-self:center; align-items:center; justify-content:center; box-sizing:border-box; flex:0 0 28px; width:28px; height:28px; min-height:28px; margin:-4px 0; padding:6px; border:0; border-radius:4px; background:transparent; box-shadow:none; color:var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5219,CSS candidate,.hub-button-scope .hub-plan-row > [data-plan-control=grip] { margin-inline-start:auto; margin-inline-end:-4px; cursor:grab; touch-action:none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5220,CSS candidate,".hub-button-scope .hub-plan-row > button.hub-plan-hover:enabled:is(:hover,:active,:focus-visible) { background:var(--background-modifier-hover); box-shadow:none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5221,CSS candidate,.hub-button-scope .hub-plan-row > button.hub-plan-hover:focus-visible { outline:1px solid var(--text-muted); outline-offset:1px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5226,CSS candidate,.hub-plan-picker-tabs button { flex:1; min-width:0; margin:0; border-radius:0; box-shadow:none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5227,CSS candidate,.hub-plan-picker-tabs button:first-child { border-radius:6px 0 0 6px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5228,CSS candidate,.hub-plan-picker-tabs button:last-child { border-radius:0 6px 6px 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5229,CSS candidate,.hub-plan-picker-tabs button + button { border-left:0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5231,CSS candidate,".hub-plan-picker .hub-task-location-breadcrumbs button { box-sizing:border-box; display:flex; align-items:center; flex:0 0 auto; height:24px; margin:0; padding:2px 6px; border:0; border-radius:var(--radius-s,4px); font:inherit; color:var(--text-normal); background:transparent; box-shadow:none; white-space:nowrap; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5232,CSS candidate,.hub-plan-picker .hub-task-location-breadcrumbs button:not([aria-current]):hover { background:var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5234,CSS candidate,".hub-plan-picker .hub-task-location-breadcrumbs button:focus-visible { outline:1px solid var(--hub-color-focus-ring,var(--background-modifier-border-focus)); outline-offset:0; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5236,CSS candidate,.hub-plan-picker-tabs button { width:100%; box-sizing:border-box; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5253,CSS candidate,.hub-plan-review > button { flex:0 0 auto; width:100%; text-align:left; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5257,CSS candidate,.hub-plan-review-row > button { flex-shrink:0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5272,CSS candidate,.hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)) { display:inline-flex; align-items:center; justify-content:center; gap:8px; width:auto; min-height:32px; height:auto; padding:6px 10px; margin:0; border:0; border-radius:var(--radius-s); background:transparent; box-shadow:none; color:var(--text-muted); font-size:var(--hub-font-sec
+hub,.obsidian/plugins/hub-project-menu/styles.css,5274,CSS candidate,".hub-button-scope .hub-plan-home-footer > button:where(:not(.hub-icon-action)):enabled:is(:hover,:focus,:active) { color:var(--text-normal); background:var(--background-modifier-hover); border:0; box-shadow:none; transform:none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5275,CSS candidate,button.hub-plan-finish {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5284,CSS candidate,.hub-button-scope button.hub-plan-history-row { display:block; width:100%; height:auto; margin:0; padding:8px; text-align:left; white-space:normal; background:transparent; border:0; border-radius:0; box-shadow:none; transform:none; color:var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5285,CSS candidate,".hub-button-scope button.hub-plan-history-row:enabled:is(:hover,:focus-visible,:active) { background:var(--background-modifier-hover); border:0; box-shadow:none; transform:none; }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5296,CSS candidate,.hub-button-scope .hub-plan-home-footer > button.hub-plan-history-toggle { color:var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5297,CSS candidate,".hub-button-scope .hub-plan-home-footer > button.hub-plan-history-toggle:is(:hover,:focus-visible) { color:var(--text-normal); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5405,CSS candidate,.hub-plans button.hub-plans-record {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5415,CSS candidate,".hub-plans button.hub-plans-record[aria-current=""true""] { color: var(--text-accent); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5447,CSS candidate,.hub-button-scope .hub-plans-day-navigation > .hub-planner-day-button { width:25px; padding-inline:3px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5448,CSS candidate,.hub-planner-day-button span { display: flex; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5449,CSS candidate,.hub-planner-day-button svg { width: 15px; height: 15px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5457,CSS candidate,.hub-planner-card-title button { font: inherit; height: auto; text-align: start; background: transparent; box-shadow: none; padding: 2px 4px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5458,CSS candidate,.hub-planner-card-title button { white-space:normal; padding-inline:0 4px; border:0; color:var(--text-normal); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5459,CSS candidate,.hub-planner-card-title button:hover { background: var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5468,CSS candidate,.hub-button-scope .hub-planner-add { display:flex; align-items:center; justify-content:center; gap:6px; width:100%; height:auto; min-height:32px; margin-block-start:10px; border:1px solid var(--background-modifier-border); box-shadow:none; background:transparent; color:var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5469,CSS candidate,".hub-button-scope .hub-planner-add:enabled:is(:hover,:focus-visible) { color:var(--text-normal); border-color:var(--background-modifier-border-hover); background:var(--background-modifier-hover); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5470,CSS candidate,.hub-plan-note-rectangle > button.hub-plan-note-pencil { --hub-icon-action-glyph-size:14px; grid-column:3; justify-self:end; width:24px; height:24px; padding:3px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5476,CSS candidate,.hub-button-scope .hub-planner-modes > button { min-width:0; padding-inline:3px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5479,CSS candidate,.hub-button-scope .hub-plans-day-navigation > .hub-planner-day-button { width:21px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5498,CSS candidate,.hub-plan-home-footer > button.hub-plan-hide { grid-column:3; grid-row:1; justify-self:end; color:var(--text-muted); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5504,CSS candidate,".hub-button-scope :is(.home-nav, .project-nav) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5508,CSS candidate,".hub-button-scope :is(.home-nav-button, .project-nav-button) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5517,CSS candidate,".hub-button-scope :is(.home-nav-button, .project-nav-button)[aria-current=""page""] {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5522,CSS candidate,.hub-button-scope button.hub-control-icon {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5529,CSS candidate,.hub-button-scope button.hub-panel-add { gap: 4px; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5562,CSS candidate,.hub-button-scope .hub-plans button.hub-plans-record.is-active-plan { border-color: var(--interactive-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5575,CSS candidate,.hub-button-scope .hub-plans-summary-card > button.hub-plans-record {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5583,CSS candidate,.hub-plan-home-actions > button { margin-inline-start: 0; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5586,CSS candidate,.hub-button-scope button.hub-plan-set-start {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5620,CSS candidate,.hub-calendar-period button:first-child { grid-column: 1; grid-row: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5621,CSS candidate,.hub-calendar-period button:last-child { grid-column: 3; grid-row: 1; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5622,CSS candidate,.hub-calendar-period button[hidden] { display: none; }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5642,CSS candidate,.hub-button-scope .hub-calendar-month-grid > button.hub-calendar-month-day {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5658,CSS candidate,.hub-button-scope .hub-calendar-month-grid > button.is-other-month { color: var(--text-faint); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5659,CSS candidate,.hub-button-scope .hub-calendar-month-grid > button.is-today { color: var(--interactive-accent); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5660,CSS candidate,".hub-button-scope .hub-calendar-month-grid > button[aria-pressed=""true""] { border-color: var(--interactive-accent); }"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5661,CSS candidate,.hub-button-scope .hub-calendar-month-grid > button:hover { background: var(--background-modifier-hover); }
+hub,.obsidian/plugins/hub-project-menu/styles.css,5705,CSS candidate,.hub-button-scope .hub-panel-selectors > button:focus-visible {
+hub,.obsidian/plugins/hub-project-menu/styles.css,5711,CSS candidate,":is(.hub-capture-actions, .hub-task-dialog-actions, .hub-project-advancement-actions, .hub-project-wizard-actions, .hub-oath-actions):has(> button ~ button):not(:has(> :not(button))) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5719,CSS candidate,":is(.hub-capture-actions, .hub-task-dialog-actions, .hub-project-advancement-actions, .hub-project-wizard-actions, .hub-oath-actions):has(> button ~ button):not(:has(> :not(button))) > button {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5725,CSS candidate,":is(.hub-capture-actions, .hub-task-dialog-actions, .hub-project-advancement-actions, .hub-project-wizard-actions, .hub-oath-actions):has(> button ~ button):not(:has(> :not(button))) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5742,CSS candidate,".hub-button-scope .hub-dashboard-segments > button:enabled:is(:hover, :focus-visible, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5758,CSS candidate,".hub-button-scope .hub-dashboard-segments > button[aria-pressed=""false""]:hover {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5763,CSS candidate,".hub-button-scope .hub-dashboard-segments > button[aria-pressed=""true""]:enabled:is(:hover, :focus-visible, :active) {"
+hub,.obsidian/plugins/hub-project-menu/styles.css,5767,CSS candidate,.hub-button-scope .hub-dashboard-segments > button:focus-visible {

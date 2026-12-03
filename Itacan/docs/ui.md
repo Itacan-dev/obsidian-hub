@@ -1,36 +1,151 @@
-# Editing the Itacan interface
+# Changing the interface
 
-Start in `renderer/` and open the folder named for the surface you see on screen. Its JavaScript creates the elements in reading order. Its CSS sets their appearance and geometry. The app shell places navigation and the bottom toolbar around those screens.
+Start with the [convention registry](ui-conventions.md) to check scope and approval, then locate the current owner below. Each feature’s JavaScript builds its layout in reading order. The stylesheet loaded for that feature controls its spatial allocation. [Architecture and migration records](design-system.md)
 
-## Where to edit
+## Manual adjustments
 
-| Visible change | Composition and behavior | Appearance |
-| --- | --- | --- |
-| Global palette, accent presets, typefaces, text sizes, spacing or radii | Settings applies the selected preferences as attributes on the document root. | [UI tokens](../renderer/ui/tokens.css) defines the light and dark palettes, accent colors, fonts, density and reduced-motion rules. |
-| Standard buttons, focus outlines, headings, panels or drag indicators | [DOM and button helpers](../renderer/ui/elements.js). Edit SVG paths in [icons.js](../renderer/ui/icons.js). | [Shared controls](../renderer/ui/shared.css) includes button variants, icon dimensions and strokes, focus and insertion states. |
-| Main navigation, library selector, notices or bottom toolbar | [Shell](../renderer/shell/shell.js) creates the controls and places the same navigation bar in the dashboard or rail. [Notices](../renderer/shell/notice.js) routes feedback to the open dialog or global alert. | [Shell CSS](../renderer/shell/shell.css). The narrower arrangement inside the document rail belongs to [desk-rail.css](../renderer/workspace/desk-rail.css). |
-| Home greeting, Resource cards, cover or dashboard proportions | [Home](../renderer/home/home.js) composes the panels. [Artwork](../renderer/home/artwork.js) maps Resources to images and selects the period-specific cover. [Calendar](../renderer/home/calendar.js) builds the agenda. | [Home CSS](../renderer/home/home.css) owns the upper and lower row heights, grid breakpoints and cards. Home and Workspace share the canvas, responsive cover height and heading styles in [dashboard.css](../renderer/ui/dashboard.css). |
-| Project or Resource Full view | [Workspace](../renderer/workspace/workspace.js) places Files, Tasks and Progress. [File browser](../renderer/workspace/file-browser.js) builds the explorer and breadcrumbs, [file list](../renderer/workspace/file-list.js) builds rows and selection, and [file actions](../renderer/workspace/file-actions.js) defines the menus and commands. | [Workspace CSS](../renderer/workspace/workspace.css) sets panel allocation and responsive layout. [File browser CSS](../renderer/workspace/file-browser.css) sets columns and toolbar layout. [Tree CSS](../renderer/workspace/tree.css) sets folder-row styling in both explorers. |
-| Document tabs, panes or contextual rail | [Desk](../renderer/workspace/desk.js) mounts pane views. [Tabs](../renderer/workspace/desk-tabs.js) owns tab controls, transfer and placement. [Rail](../renderer/workspace/desk-rail.js) composes the contextual tree and task list. [Splits](../renderer/workspace/splits.js) owns the split tree. | [Desk CSS](../renderer/workspace/desk.css) defines rail-width limits and pane geometry. [Tab CSS](../renderer/workspace/desk-tabs.css), [rail CSS](../renderer/workspace/desk-rail.css) and [divider CSS](../renderer/workspace/divider.css) control their respective surfaces. |
-| Document toolbar, saving state, text width, Live Preview or local media | [Document](../renderer/document/document.js) composes the toolbar and reading/editing area. [Live Preview](../renderer/document/live-preview.js) defines editor decorations. [Media](../renderer/document/media.js) builds PDF and image viewers. | [Document CSS](../renderer/document/document.css) controls the toolbar and reading widths. [Live Preview CSS](../renderer/document/live-preview.css) and [media CSS](../renderer/document/media.css) control inline widgets and local viewers. |
-| Tasks and their editor | [Tasks](../renderer/tasks/tasks.js) creates list groups, rows and step controls. [Task editor](../renderer/tasks/task-editor.js) builds the form and property pickers used from all entry points. | [Tasks CSS](../renderer/tasks/tasks.css). Workspace name, importance and each date have separate inline elements under `.task-metadata`. |
-| Quick Add and Inbox | [Quick Add](../renderer/capture/capture.js), [Inbox](../renderer/capture/inbox.js) and [filing actions](../renderer/capture/actions.js). | [Capture CSS](../renderer/capture/capture.css). |
-| Daily Plan or Project roadmap | [Daily Plan](../renderer/plan/plan.js), [item picker](../renderer/plan/picker.js) and [Project planning](../renderer/plan/project.js). | [Plan CSS](../renderer/plan/plan.css) controls the preview, editor, picker, history and dialog sizes. |
-| Oath setup, active session or toolbar control | [Oath](../renderer/oath/oath.js) creates the pledge, selected work, rest and Break controls. | [Oath CSS](../renderer/oath/oath.css). The toolbar position belongs to the shell and completed Oaths appear in Progress history. |
-| Progress, reports and Statistics | [Progress panel](../renderer/progress/panel.js) owns the heatmap and history. [Report](../renderer/progress/report.js) and [Statistics](../renderer/progress/statistics.js) own their dialogs. | [Progress CSS](../renderer/progress/progress.css) controls cells, rows, charts and dialog layout. Home and Workspace set the space allocated to the panel. |
-| Settings and launch shortcuts | [Settings](../renderer/settings/settings.js) builds the preference sections, keybinding fields and launch menu. | [Settings CSS](../renderer/settings/settings.css) controls the dialog layout, covers and link fields. Palette values live in the UI tokens. |
-| Music player, transport and playlist | [Music](../renderer/music/music.js) creates the track list, playback controls and sliders. The audio element continues playing when the dialog closes. | [Music CSS](../renderer/music/music.css) owns the player layout. Buttons and fields use the common control styles. |
+Choose the smallest scope that covers the intended consumers. A global edit can affect every screen, a component-family edit follows one kind of control across screens, and a feature edit applies to its own composition. After editing an owner, inspect another consumer and a compact or dark case where relevant. The [Phase 1 captures](baselines/0.4.0-internal.1/README.md#screenshot-inventory) provide comparison points.
 
-## Shared components
+| Adjustment and scope | Current edit path | Proposed ownership where incomplete |
+|---|---|---|
+| Theme, surfaces and accent (global, COL-01–10) | Edit the named theme block in [themes.css](../renderer/ui/themes.css). Classic Light uses the initial root values. The later scheme/accent selectors override interactive roles only. Use the [catalog](../contracts/preferences.cjs) for identity, intrinsic scheme and availability. | Inspect Classic and Forest in the lab, then run the contrast matrix and open the same real screen. [Refined Phase 4A evidence](phase-4a/2026-11-29-final/README.md). |
+| Typography and spacing (global) | [Typography edit paths](#adjust-typography) and [spacing edit paths](#adjust-spacing-and-sizing). | Compare both densities and all three text sizes. |
+| Command dimensions · SPACE-03 | Edit the ordinary or compact minimum and the matching padding in [shared.css](../renderer/ui/shared.css). Check the short and multiline controls in the lab. | The dialog footer specializes inline padding. |
+| Boundary dimensions · BORDER-01–07 | Adjust the named family at its [authoritative edit point](#adjust-boundary-geometry). | Full-dashboard and rail panels have independent owners. |
+| Dashboard header alignment · SPACE-02 | Edit the panel inset, header top, minimum and clearance in [shared.css](../renderer/ui/shared.css). | The document rail retains its 12 px inset. |
+| Modal separator spacing · SPACE-02 | Edit the shared separator clearance. The footer and opt-in divided body each own their adjacent edges. | Window width, body overflow and workflows remain feature-owned. |
+| Dashboard allocation · SPACE-04/07 | Adjust the common canvas and responsive tracks in [shared.css](../renderer/ui/shared.css). | Home and workspaces own spans within the shared tracks. |
 
-For library recovery, [recovery.js](../renderer/workspace/recovery.js) builds the read-only browser and file preview. Its layout belongs to [workspace.css](../renderer/workspace/workspace.css).
+### Adjust buttons
 
-- **Dialogs** use [dialog.js](../renderer/ui/dialog.js) and [dialog.css](../renderer/ui/dialog.css) for the native dialog, header, action row, errors, Escape and focus return. A feature can set `--dialog-width` or `--dialog-height` in its own CSS.
-- **Fields and destination pickers** use [forms.js](../renderer/ui/forms.js) and [forms.css](../renderer/ui/forms.css). The shared picker browses one folder at a time.
-- **Context menus** use [menu.js](../renderer/ui/menu.js) and [menu.css](../renderer/ui/menu.css). Features supply their actions.
-- **Context search** uses [context-search.js](../renderer/ui/context-search.js) and [context-search.css](../renderer/ui/context-search.css). The hosting screen determines its position.
-- **Reordering** uses [reorder.js](../renderer/ui/reorder.js) for insertion and keyboard order. Features decide what to save.
+Use the native `button(label, callback, options)` factory for commands. Its optional symbol and its accessible name describe the operation. Select an appearance independently of `icon-button` or `compact-command` geometry. Dialogs pass an action label, operation and principal/default status to the shared action builder. The builder gives a final destructive commit its semantic hook while preserving its existing submit and validation path. [Factory](../renderer/ui/elements.js) · [Dialog](../renderer/ui/dialog.js)
 
-Keep a visual rule beside the component that needs it. Shared tokens and controls are appropriate when multiple surfaces should change together. For example, changing the standard button radius belongs in the tokens, resizing the Home task panel belongs in Home, and changing the task metadata inside that panel belongs in Tasks.
+| To adjust | Edit and inspect |
+| --- | --- |
+| Ordinary resting surface, border and ink | Edit `.button` in shared CSS. It uses `--button`, `--line` and inherited foreground. Delete task and Inbox Delete deliberately inherit its surface. Compare Cancel, a Files tool and a primary commit. |
+| Quiet | Edit `.button.quiet` resting fill and border. Compare dialog dismiss, a quiet text command and the independently sized ordinary file tools. |
+| Primary | Edit `.button.primary` resting fill, border and on-accent ink. Change `--primary-button-hover` on this selector for hover only. The held selector maps to the existing accent hover fill. Oath’s active bottom-bar state has its own mappings in oath.css. |
+| Destructive entry | Change `--destructive-entry-foreground` on `.button.destructive-entry`. This local mapping supplies rest, hover and hold for Task and Inbox entry. Compare a form error, Cancel and final Delete. |
+| Destructive confirmation | Edit `.button[data-destructive]`, its enabled hover/active rule and focus-visible rule. The approved pairs are danger/on-danger and danger-hover/on-danger. Compare the nested Task and Inbox confirms. |
+| Momentary, selected, focused or disabled | Change ordinary/quiet hover at `.button:hover:enabled` and the held surface at `--button-press-surface` on `.button`. The held rule owns active ink. Persistent `aria-pressed` paint, generic and filled focus rules, and the opacity/cursor of `button:disabled` have separate selectors. Keyboard Space exposes the held state. |
+| Modal command widths | Edit `.dialog-action-peers` in shared CSS. Its max-content grid and equal fractional columns share the largest intrinsic requirement including footer padding. The group can shrink to the available inline size and wrap labels. Container queries stack three or more controls at 18em and any group at 12em. Use the actual Task, Settings and confirmation windows to check alignment and body scrolling. |
+| A feature group | For the three Quick Add tiles, edit `.capture-editor .capture-destinations` in capture.css. Clear is a leading footer command. Attached files expose the two trailing footer peers. The full-width file command, routes, header actions and Files toolbar each keep their existing layout. |
+| Specialized sizes | Ordinary and compact floors are 36/24 px. Dashboard routes use a 33 px floor, document tools 28 px, dialog dismiss 28×28, tab close 24×24 and rail toggle 26×26. Files tools use 41×36, Quick Add uses 44/66 px file/tile floors. Follow the SPACE and ICON source owners for changes to those dimensions. |
 
-Feature modules import their own CSS. The build checks that every stylesheet under `renderer/` reaches the `app.css` loaded by [index.html](../renderer/index.html), including styles for the lazy document desk. Run `npm run build` from `Itacan/` to check the bundle and `npm run test:desktop` to exercise the screens with disposable libraries.
+Run `npm run design-lab`, choose **Components → Buttons**, and try pointer hold, keyboard Space, focus, selection, deletion and **Inspect action widths**. Change density and text size and narrow the window. Open the production details disclosure to inspect the actual feature groups. Verify both Classic themes after a paint change. [Shared rules](../renderer/ui/shared.css) · [Quick Add](../renderer/capture/capture.css) · [Oath](../renderer/oath/oath.css) · [Rendered trials and captures](phase-4f/implementation-review/README.md)
+
+### Adjust spacing and sizing
+
+The [closure fixture](phase-4c/closure/README.md#repeat-the-focused-review) exercises the panel-inset owner and both active list-row mappings, checks their independent consumers and restores each declaration.
+
+Values below are CSS pixels. Density pairs list Comfortable first. The common edit points live in [shared.css](../renderer/ui/shared.css) unless a different owner is listed.
+
+| To adjust | Edit | What should move |
+|---|---|---|
+| Foundation scale | [foundations.css](../renderer/ui/foundations.css), `--s1` through `--s7` | All consumers of that step. The before-migration [declaration and consumer index](phase-4c/README.md) is historical. Search current references before editing. |
+| Peer actions, label/field, related items, group separation | `--action-gap` (8/6), `--field-label-gap` (8), `--related-gap` (12/8), `--form-group-gap` (16/12) | Peer commands, labels, ordinary field lists or form groups respectively. A command's icon/text gap is independent. |
+| List density | `--list-row-padding` (8/4) | Tasks, history, Plan list entries, Inbox and file rows. Single-line selectable file and Inbox rows preserve their existing target floor. Features own inline padding and metadata. |
+| Controls | `--command-min`, `--command-compact-min`, `.button`, `.compact-command`, `.dialog-actions > .button`, and the native field rule | Inspect actual rendered targets and multiline growth. Content actions use their body-text height and wrapping. The checkbox label has its own `--check-target-min`. |
+| Full panels | `--panel-inset`, `--panel-header-top`, `--panel-header-min`, `--panel-header-clearance` | Equivalent dashboard titles align at the first line. A wrapping header consumes more of its own panel. Files keeps a full-width explorer below the inset header. |
+| Modal | `--dialog-inline-inset`, `--separator-clearance`, `.dialog-actions`, `.divided-body` | Measure both sides from the rendered separator edge. Include parent margin and padding. In a scrolling window use the visible scroll viewport as the adjacent region. |
+| Dashboard header rhythm | `--cover-nav-gap` (12), `--nav-title-gap` (14), `--title-subtitle-gap` (4), `--title-search-gap` (14) | Each adjacent pair has its own owner. These values apply in either density. |
+| Title and search allocation | `--dashboard-title-min` (54), `--dashboard-search-min` (44), `.dashboard-heading`, `.dashboard-context` | Title allocation includes at least one supporting-text line at the current preference. Search shares the row minimum with its input. Contents may wrap. |
+| Search→panel and both panel gaps | `--panel-gap` (12/9) | Change **one value** to move all three distances. Workspace summary rows inherit it. |
+| Entire dashboard panel region | `--top-row` (320), `--bottom-row` (404), `.dashboard-panels` and its 1000/700 px container queries | All three dashboards receive the same outer tracks. [Home](../renderer/home/home.css) and [Workspace](../renderer/workspace/workspace.css) decide which tracks their contents span. |
+| Desk | [desk.css](../renderer/workspace/desk.css) and [splits.js](../renderer/workspace/splits.js) | Rail inset 12, local panel interval, pane minima and saved resize are independent of dashboard changes. |
+
+Use the root Compact mapping for a density decision. A future approved aesthetic theme exception should override the specific semantic relationship on its concrete theme selector, including density when applicable. Record its scope and measurements in the registry. Check the Spacing specimen, the matching production consumer and an unrelated equal-valued interval. [Reversible edits and measured bounds](phase-4c/implementation/README.md)
+
+### Adjust typography
+
+1. For a new family or a primitive size, use [foundations.css](../renderer/ui/foundations.css). This file bundles the offline faces, defines the platform and monospace stacks, and sets the 15/17/19 px preference root. At Standard, `--size-16: calc(16rem / 15)` resolves to 16 px.
+2. For a shared UI role, edit its **font shorthand** in the first root block of [themes.css](../renderer/ui/themes.css). Its three parts are weight, size/unitless leading, and family. For example, edit `--type-panel` to alter dashboard and rail titles. Edit `--type-card` separately for collection and report cards. The Forest selector supplies candidate-specific family and weight aliases. Override a role in a named theme block for a deliberate theme departure. The shared tracking default is `--type-tracking`.
+3. Use the semantic selectors in [shared.css](../renderer/ui/shared.css). A command built by `button` gets control typography. A button opening an item can use `variant:'quiet type-body'`. Its containing feature owns wrapping, alignment and available width. Captions and input values already have separate mappings.
+4. For **documents**, edit `--doc-base` or its derived roles in [document.css](../renderer/document/document.css). For a different prose family set `--prose-family` in the theme. Reading width has its own property. Keep PDF transforms, math and syntax rules local.
+5. Restart the lab, open **Foundations → Typography**, and inspect all three text sizes. Confirm the same role on a real screen. The [review commands and adjustment results](phase-4b/implementation/README.md) cover independent panel/card edits and restoration in both consumers.
+
+### Adjust wrapping and truncation
+
+Use the shared command, navigation and segmented-control rules in [shared.css](../renderer/ui/shared.css). A short standalone count label can use `.label-nowrap`. The segmented group sizes each choice to its label and can scroll horizontally within a narrow parent. Body buttons, picker results and menu items wrap at spaces and may break an overlong unbroken string. For an essential filename displayed with ellipsis, preserve keyboard disclosure of the full value.
+
+For the checkbox and multiline title, edit the shared `.task-row-title` group in [tasks.css](../renderer/tasks/tasks.css) and its [taskRow factory](../renderer/tasks/tasks.js). For fixed Resource labels, edit the track, image and caption constraints together in [home.css](../renderer/home/home.css). Project names use the wrapping caption. Verify with a long task, a single long word and all three text sizes. [Production checks and screenshots](phase-4b/implementation/README.md#final-wrapping-refinement)
+
+### Adjust a theme or accent
+
+From `Itacan/`, run `npm run design-lab`. Choose the theme and **Theme default** first. For the outer canvas, panel or nested card, change `--paper`, `--panel` or `--card` in that identity's block. Fields, floating windows and menus use `--field`, `--floating` and `--menu`. Use `--line` for subtle separators and `--control-line` for required field boundaries.
+
+Change the theme's default action and its hover fill together with `--on-accent`. Set interactive text and indicator colours independently. To change a named override, edit its scheme/accent selector. Keep destructive, feedback, priority, focus, chart and heat colours in the theme. Run `npm run test:design-lab` for the full measured matrix. Check an actual Home and modal as well as the specimens. Record any product-approved value or exception in the [registry](ui-conventions.md#approved-colour-conventions).
+
+### Adjust the progress heatmap
+
+In [themes.css](../renderer/ui/themes.css), edit `--heat-activity` in the named theme block to change all four positive fills. Classic Light uses the initial Classic block. Level 4 uses that value directly. The first `:root` block owns the three shared weights `--heat-opacity-1`, `--heat-opacity-2` and `--heat-opacity-3`. Each intermediate fill mixes its percentage of the activity colour with the theme’s `--panel` in sRGB. Change `--heat-0` in the theme block to adjust empty days independently. The accent override has its own role set.
+
+Restart the lab after a source edit. Under **Foundations → Progress heatmap**, inspect the percentage, effective hex and contrast for each level alongside the populated production calendar. The approved weights are 10%, 30%, 60% and 100%. Verify increasing contrast across the four active fills, a subdued separate zero, visible keyboard focus and exact ratings through day inspection. Panel contrast is descriptive for these fills. Run `npm run test:design-lab` to exercise the same production cells with a temporary base edit, a single weight edit and a zero-surface edit. The test restores and verifies all three. [Measured before, during and after each edit](phase-4a/2026-11-29-final/heat-adjustments.json)
+
+### Try two shared adjustments
+
+Launch `npm run design-lab` from `Itacan/` and open Components. In Electron DevTools, inspect the base `:root` rule from `foundations.css` in the loaded stylesheet. Read each property in Computed on the consumers below. Edit the root declaration, then restore its original value. A source edit at the same owner takes effect after restarting the lab or development app.
+
+| Property | Temporary edit | Consumers and observed effect |
+|---|---|---|
+| `--control-radius` | 6px to 19px, then back to 6px | New folder button and Note title input both changed corner radius. |
+| `--s2` | 8px to 13px, then back to 8px | The button's icon/label gap and the field's label/input gap both changed. |
+
+The [lab check](../test/design-lab.desktop.mjs) edited the loaded rule once per value and read computed values from both consumers before, during and after restoration. The [current laboratory run](phase-4d/implementation-review/lab-delivery.log) records the results.
+
+## Adjust iconography
+
+Edit the four properties in [foundations.css](../renderer/ui/foundations.css) to change a family. Ordinary commands use `--icon-command-size` (16px), compact commands use `--icon-compact-command-size` (14px), object identities use `--icon-object-size` (17px), and custom disclosure uses `--icon-disclosure-size` (14px). Edit `--icon-stroke-width` (2 drawing units) to change shared drawing weight. [Shared CSS](../renderer/ui/shared.css) applies each size to both axes and scales the stroke with the viewport.
+
+In [elements.js](../renderer/ui/elements.js), change one `icons` entry to remap a semantic intent. Its pair contains the drawing key and size role. Edit the corresponding `strokes` entry to change every use of a drawing. Keep path geometry on the 24-unit grid. The command keeps its label and target. File toolbar width, tab-close centering and the year control’s text-sensitive minimum are component rules.
+
+Run `npm run design-lab`, open **Components → Iconography**, and toggle the measurement overlay. Inspect stroke, viewport, path, slot, target and gap. Open the production captures beneath the specimen for composite consumers. Then check the affected live action with keyboard and pointer in a disposable library. [Complete mapping, exceptions and reversible proofs](phase-4e/implementation-review/README.md)
+
+## Adjust boundary geometry
+
+Edit one family and measure its production consumers at 100% zoom. Both Classic schemes and both lab-only Forest candidates inherit the same geometry. Density selects spacing, and text size can increase a control's intrinsic height. [Before, during and after edits](phase-4d/implementation-review/after/dark/adjustments.json)
+
+| Edit | Authoritative source | Check |
+|---|---|---|
+| Controls, dashboard panels, content cards and menu surfaces | [Foundation properties](../renderer/ui/foundations.css) `--control-radius` 6, `--panel-radius` 8, `--card-radius` 8 and `--menu-radius` 8 px. | Change independently. Check field/button, all three full dashboards, gallery/nested cards, popover and results. |
+| Dialog, cover and rail | [Shared CSS](../renderer/ui/shared.css) `.dialog` 12 px and `.dashboard-cover` 10 px. [Desk CSS](../renderer/workspace/desk.css) `.rail-panels` sets `--rail-panel-radius` to 8 px for its framed children. | Window and cover bounds, 12 px rail Task interior, square outer rail, 13 px document/media pane. |
+| Frame and separator widths | [Foundations](../renderer/ui/foundations.css) `--surface-frame-width`, `--control-frame-width`, `--separator-width`, `--floating-frame-width`. Each starts at the stable 1 px `--border-width` unit. Edit the purpose width for a family adjustment. | Surface-frame edits must preserve the protected dashboard 1 px edge in [shared CSS](../renderer/ui/shared.css). A change to that protected edge requires review of both the 14 px interior and the 15 px total. File/Inbox row minimum-height formulas follow their separator. |
+| Resize, interaction and elevation | `--divider-stroke-width` drives the visible edge in [shared CSS](../renderer/ui/shared.css) and the [stacked desk](../renderer/workspace/desk.css). In shared CSS inspect `:focus-visible`, the field override, `[aria-selected=true]`, drop rules and each floating owner's `box-shadow`. [Theme CSS](../renderer/ui/themes.css) owns the paints. | Preserve 5 px resize targets and split shares. Compare window/menu/notice shadows and selected keyboard focus independently. |
+| Local geometry | Shared CSS keeps the generic panel fallback at 13 px, Settings cover and notice at 7 px. [Document](../renderer/document/document.css) owns 13 px paper and 7 px inline images. [Tasks](../renderer/tasks/tasks.css) owns the 7 px location list. | Inspect open Settings covers, the nested picker, an illustrated note and media viewer. Keep heat cells at 1 px, chart circles, browser widgets and glyph geometry local. |
+
+## Feature and interaction edit points
+
+Paths in the following table are relative to `renderer/` except for the application’s `assets/` directory.
+
+| Change | Edit |
+| --- | --- |
+| Input appearance and keyboard focus | Field and text-input rules and `:focus-visible` in `ui/shared.css`. Inspect field-specific focus overrides. |
+| Standard icon size or stroke | `.icon` in shared CSS. The named stroke paths live in `ui/elements.js`. Decorative icons are hidden from assistive technology. |
+| Dialog header, close control, actions or keyboard behavior | `showDialog` in `ui/dialog.js`. The native HTML dialog handles focus trapping and Escape. Use `askName` for a single required name. |
+| Home cover, card layout or order | `home/home.js` for composition, `home/home.css` for sizing, `assets/` for bundled art. |
+| Workspace Files toolbar or rows | `workspace/workspace.js` and `workspace/workspace.css`. |
+| Note width, reading typography or editor toolbar | `document/document.css` for appearance and `document/document.js` for placement and behavior. |
+| Task editor fields, recurrence controls, filters or task rows | `tasks/tasks.js` and `tasks/tasks.css`. Home, workspaces, capture and Plan use the same task editor. |
+| Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
+| Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
+| Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` divides the workspace summary within them. `progress/heatmap.js` and `progress/heatmap.css` own calendar cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and history placement. |
+| Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights, dialog heights and Statistics columns in `progress/progress.css`. Rating descriptions live beside the rating controls. |
+| Tabs, split panes or contextual file tree | `workspace/desk.js` owns tab actions. `workspace/splits.js` places pane hosts around shared dividers. `workspace/desk.css` sets the responsive rail width, Files and Tasks allocation, tab height, pane minima and split overflow. `workspace/tree.js` owns folder navigation. |
+| Sortable cards, folders, steps, Plan entries and presets | `ui/reorder.js` handles insertion and keyboard order. Each feature supplies its own save action. Change the focus, selection and insertion styles in `ui/shared.css`. |
+| File and tab drops | `workspace/file-drag.js` handles folder targets. `workspace/pane-drop.js` determines tab insertion and pane edges. `workspace/desk.css` paints the pane previews and per-tab close controls. |
+| Fields, file destination pickers and confirmation prompts | `ui/field.js` builds the shared labeled native input, select or textarea. `ui/forms.js` owns the library-aware picker. `ui/dialog.js` owns `confirmAction` and its native dialog shell. |
+| Navigation bar or capture footer | `index.html` and the `navigation` function in `app.js`. |
+
+The agenda lives in `home/calendar.js`. Workspace owns the folder tree’s default fraction and pane minima. Double-click either explorer divider to restore its responsive default. For reading width, choose the stored value in Settings. The shared appearance binding sets `data-reading-width` and `document/document.css` maps it to the width of prose children and editor content. Maximized startup and the native View menu live in the application’s `main/app.cjs`.
+
+## Adding a control
+
+Use a native button, give it a visible action label, and append it where the feature needs it. The shared helper applies standard styles, the optional icon and error reporting.
+
+```js
+actions.append(button('New folder', () => create('folder'), { symbol: 'folder' }));
+```
+
+For a dialog, pass a title, an optional description, the feature's form content and its actions to `showDialog`. Set the intended width and, for fixed work areas, height in the feature stylesheet through `--dialog-width` and `--dialog-height`. An action can validate and save before dismissal. Failures appear in the dialog and leave its inputs available. The feature owns the result and decides what to save. A layout adjustment belongs in feature CSS. A shared style change belongs in the common stylesheet.
+
+Run `npm start` and open the sample library to inspect Home, the folder listing and a document. Try Tab, Escape, the Save shortcut, a narrow window and the disabled Save state. Restart the development app after editing source to rebuild the renderer.

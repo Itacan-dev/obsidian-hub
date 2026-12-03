@@ -9,7 +9,7 @@ export function showBoundaries(host,heatmap) {
   const selection=button('Pinned',()=>selection.setAttribute('aria-pressed',String(selection.getAttribute('aria-pressed')!=='true')));
   selection.setAttribute('aria-pressed','true');
   const compact=button('Inspect',()=>input.focus(),{variant:'compact-command'});
-  const icon=button('',()=>input.focus(),{variant:'icon-button',symbol:'note'});
+  const icon=button('',()=>input.focus(),{variant:'quiet icon-button',symbol:'note'});
   icon.setAttribute('aria-label','Focus boundary field');
   const disabled=button('Unavailable',()=>{});disabled.disabled=true;
   const input=field(fields,'Observation','text','Canopy');

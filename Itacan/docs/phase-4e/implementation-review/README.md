@@ -1,10 +1,28 @@
 # Phase 4E · Implemented iconography
 
-**2–3 December 2026 · Implementation complete, final visual review pending.** Standalone uses one local catalogue, 21 semantic intents, four independent viewport sizes and one proportional stroke. The change covers the existing icon-bearing commands, task properties, object pickers, tree, document rail and Quick Add. Product’s implementation decisions supersede the candidates in the [investigation](../README.md).
+**2–3 December 2026 · Implementation complete. Product granted final visual approval on 3 December 2026.** Standalone uses one local catalogue, 21 semantic intents, four independent viewport sizes and one proportional stroke. The change covers the existing icon-bearing commands, task properties, object pickers, tree, document rail and Quick Add. Product’s implementation decisions supersede the candidates in the [investigation](../README.md).
 
 ![Before and after at native scale in Classic Dark and Classic Light](drawing-comparison.png)
 
-Before is the pre-migration standalone renderer. Dark and Light are the implemented Classic themes. The cells show the actual SVG viewport, or the old button when the glyph was a font character. The enabled Create note example comes from Quick Add. Native-scale inspection shows distinct openings in the note-plus, folder-plus, page-and-pen and repeat drawings. The small cross and chevrons retain clear directional or diagonal strokes. All local drawings use the approved weight. Final aesthetic judgment belongs to product review.
+Before is the pre-migration standalone renderer. Dark and Light are the implemented Classic themes. The cells show the actual SVG viewport, or the old button when the glyph was a font character. The enabled Create note example comes from Quick Add. Native-scale inspection shows distinct openings in the note-plus, folder-plus, page-and-pen and repeat drawings. The small cross and chevrons retain clear directional or diagonal strokes. All local drawings use the approved weight. Product accepted the rendered drawings after reviewing the reversible evidence and thirteen review images.
+
+## Final product disposition
+
+Product closed ICON-01 through ICON-06 and the nine action and object decisions below on 3 December 2026. The approval includes the implemented interaction corrections, reversible trials and documented exceptions. The [visual review](#visual-review) indexes all thirteen reviewed images, including the laboratory views and production-detail sheet.
+
+| Decision family | Final disposition |
+| --- | --- |
+| Add and create | Keep the generic plus for task, project and attachment actions, including Quick Add task. Use note-plus and folder-plus for the corresponding object creation. |
+| Append to note | Keep the page-and-pen drawing and existing action label. |
+| Remove, delete, dismiss and close | Keep Cancel, remove and delete textual at their existing sites. Preserve the minus/trash distinction for a future authorized consumer. Dialog dismiss and tab close share the cross at their own roles and targets. |
+| Rail, panel and disclosure | Keep separate show/hide rail outlines and directional disclosure chevrons. Reserve expand/minimize for authorized panel glyphs. Native summary stays platform-owned. |
+| Sort, group and reorder | Keep the opposing sort arrows. Layers remain reserved for an authorized grouping consumer. Plan reorder and music arrows retain their typographic owners. |
+| Open, preview and navigate | Keep the open-item arrow and compact period chevrons. Retain the current preview/search compositions, keyboard behavior and accessible period labels. |
+| Edit, rename, schedule and priority | Retain existing edit/rename labels and shared calendar, flag, description and recurrence mappings where used. |
+| Attach, select, confirm and feedback | Keep existing explicit labels, the attachment action’s plus, native selection and domain feedback. |
+| File and folder identity | Keep folder, note and general file drawings. Disclosure conveys expansion independently. |
+
+[Original decision families](../proposals.md#actions-and-objects) · [Implemented mappings](#drawing-and-mapping-owners) · [Reversible proofs](#reversible-proofs)
 
 ## Drawing and mapping owners
 

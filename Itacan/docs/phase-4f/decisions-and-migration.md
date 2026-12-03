@@ -1,0 +1,43 @@
+# Product decisions and migration after approval
+
+**Status on 3 December 2026: all Phase 4F decisions below are open.** Each decision can be accepted independently. The [Classic specification](classic-buttons.md) defines the candidate and the [paired evidence](paired-measurements.csv) identifies its consumers.
+
+| Decision | Recommendation | What the choice changes |
+| --- | --- | --- |
+| 1. Appearance and purpose | Adopt ordinary, quiet and primary prominence. Allow a destructive entry and a filled destructive confirmation. | One factory and one Classic component stylesheet can serve all five evidenced treatments. Features identify the operation and stage. |
+| 2. Warning text for destructive entry | Approve the existing `--error` foreground on the ordinary button surface and on hover tint for Delete task and Inbox Delete. Keep final commit on the approved danger pair. | Introduces a semantic relationship. Current theme-default foreground ratios on button/tint are 7.18/6.13 in Light and 7.48/7.71 in Dark. These are existing role-pair calculations. The candidate itself awaits a production render after approval. |
+| 3. Momentary press | Use the existing tint and accent-text pair on ordinary/quiet pointer and keyboard press. Keep the existing primary and danger hover colors while held. | Regularizes Space-down ink across input methods. Keep the focus outline visible and separate the selectors for persistent selection. A distinct darker press shade would require a further paint decision. |
+| 4. Footer hierarchy | Keep Save/Create/Send as principal commits, local Apply as ordinary, Cancel as ordinary, and final destructive confirmation as the only filled danger in its group. | Maintains the parent task’s principal Save while a property editor is open. Any change to which feature action is principal requires an explicit feature decision. |
+| 5. Width | Retain intrinsic footer actions and the equal Quick Add destination grid. Preserve existing route and strip allocation. Require an identified group owner before adopting any additional equal-width group. | Hub demonstrates equal Task and confirmation footers. Standalone preserves space for long labels and existing footer alignment. Product can opt into equal widths for a named group separately. |
+| 6. Header paint | Keep Add task/New project and existing file-tool surfaces at their current prominence for the initial migration. | Hub’s quiet strip is a visual reference. Applying quiet paint to standalone file tools or header creation is a separate aesthetic choice with its own comparison. |
+| 7. Header composition | Retain standalone’s labeled Add task/New project and the three individually named file tools. | Converting either creation label to an icon, or collapsing New note/New folder into Hub’s creation menu, requires its own decision. The latter also changes interaction. |
+| 8. Specialized dimensions | Keep existing scoped targets and document the 33 px dashboard routes and 28 px document tools alongside the 36/24 shared floors. | Promoting these to a shared size family or resizing them would reopen approved geometry. The present evidence supports local ownership. |
+
+The Hub task editor’s destructive entry measured 4.936:1 against its ordinary surface. Its final Remove confirmation measured 3.453:1 white on red. The equivalent standalone final Delete measured 7.224:1 in Classic Light and 9.741:1 in Classic Dark. Reuse Hub’s distinction between entry and confirmation and the approved Classic color pairs. [Measured foregrounds and surfaces](verification.json) · [Approved Classic role matrix](../phase-4e/implementation-review/regression/contrast.json)
+
+## Developer laboratory proposal
+
+Extend the existing Components view after product approves a treatment. Import the production button and icon factories, shared CSS and normal preference binding. Mount ordinary labeled Add task, compact year navigation, quiet icon-only dismiss, ordinary icon-only file creation, primary Save, and a production confirmation opened from Delete task. Use actual callbacks for Enter, Space and cancellation. Supply a disabled year and a capture draft that enables Send. The native focus, hover and active states should be observable with keyboard and pointer. [Existing lab](../../test/design-lab/lab.js) · [Production icon specimen](../../test/design-lab/icons.js)
+
+Place the feature-owned Task footer, Quick Add destination grid, selected document modes and rail in an expandable production capture section. Compare Classic Light/Dark at both densities and all text sizes. Keep any specimen layout or explanatory overlays within the lab. Proposed reversible checks:
+
+| Temporary edit in a disposable render | Intended response | Acceptance after restoration |
+| --- | --- | --- |
+| Change only quiet resting paint to another existing semantic surface | App shortcuts and dismiss change together. Ordinary Add task, file sort and primary Save retain their sampled pixels and bounds. | Quiet paint and all before/during/after geometry return to baseline. |
+| Reassign primary hover to its existing resting fill | Hovered Save and Create change. Matching links, selected objects, inactive backgrounds and active Oath retain their own colors. | Restore the source rule and verify focus, pointer hold and keyboard Space. |
+| Change destructive-entry foreground at its approved selector | Task Delete and Inbox Delete change. Plan Remove, Cancel and final Delete retain their independently assigned treatments. | Recheck text and focus contrast on real backgrounds in both Classic themes. |
+| Change only the destination group’s column allocation | Tile widths change in Quick Add. Sibling footer widths, native button paint and glyph viewports stay at baseline. | Restore the three tracks and compare each tile and its neighbor gap. |
+
+Record computed sizes, padding, text metrics, SVG viewport, effective background, state, and target before, during and after each trial. Keep changes in a temporary stylesheet or isolated build, with restoration in a finally block.
+
+## Bounded migration and acceptance
+
+1. **Agree the decisions and register their scope.** Record the accepted BUTTON IDs, role relationships and consumer exceptions. Use this investigation’s accepted examples as the before evidence.
+2. **Update the existing shared owner.** Keep `button(label, action, options)` and the existing call paths. Give the shared selectors an explicit appearance hook if approved. Inventory compound `variant` strings before migrating them. Preserve their size, typography, layout and feature classes. Keep native button type, callback guard and accessible naming.
+3. **Migrate named consumers in small groups.** Start with ordinary/quiet icon controls, then feature footers and confirmed destructive actions. Preserve dialog validation, Enter, safe focus, the pending guard and restoration. Keep native selection, menu and editor behavior with their owners. No saved data or public IPC migration is needed.
+4. **Remove superseded declarations when the last consumer moves.** Split the combined `.quiet, .icon-button` paint rule and retain the icon target and padding separately. Split `:hover:enabled` from `[aria-pressed=true]`, carrying the selected paint unchanged to its existing owner. If confirmation appearance moves to a shared hook, remove the three replaced `.dialog .button[data-destructive]` paint/focus rules. Check actual references before retiring any class, including Inbox’s local marker. Retain the Files width rule, capture grid, task-property grid, footer padding, tab centering and rail geometry.
+5. **Verify the approved slice.** Build the renderer, run foundation and production-backed lab checks, repeat the paired command probes and the deterministic Preset-save regression. Compare effective contrast, layout, icon viewports, keyboard activation, disabled and pending behavior, and narrow modal reachability. Restore all trial edits and confirm the production bundle has no lab imports. Publish the exact decision, controls and restored evidence together. Historical scoped-search results stay with their original phase.
+
+## Deferred ownership
+
+Phase 4H owns the final filled selection and contextual outline under SEL-01. The input phase owns adjoining search/input treatment. Menu and tooltip work owns item anatomy, dismissal rules and tooltip behavior. Structural phases own panel toolbars, navigation, bottom-bar placement, cards, and modal layout. CodeMirror, PDF toolbars, OS pickers, native checkboxes and platform chrome retain their specific owners. Forest candidates stay in the lab. [Registered decisions and exceptions](../ui-conventions.md)

@@ -1,0 +1,20 @@
+node : node:internal/modules/run_main:107
+At line:4 char:1
++ node test/button-lab-review.mjs 2>&1 | Out-File -Encoding utf8 -FileP ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+page.reload: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+  - waiting for navigation until "load"
+
+    at C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\test\button-lab-review.mjs:23:16 {
+  log: [ '  - waiting for navigation until "load"' ],
+  name: 'Error'
+}
+
+Node.js v24.19.0

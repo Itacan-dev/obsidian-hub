@@ -1,0 +1,26 @@
+Baseline output directory: C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\docs\phase-4f\implementation-review
+node : node:internal/modules/run_main:107
+At line:4 char:1
++ node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4f/implem ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+page.evaluate: Error: Missing production rule .button.primary / background-color
+    at eval (eval at evaluate (:370:30), <anonymous>:4:23)
+    at UtilityScript.evaluate (<anonymous>:372:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at trial (C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\test\button-trials.mjs:25:31)
+    at async reviewButtons (C:\Users\jinhao\OneDrive -
+KTH\obsidian-hub\.worktrees\phase-4f\Itacan\test\button-review.mjs:128:7)
+    at async run (C:\Users\jinhao\OneDrive -
+KTH\obsidian-hub\.worktrees\phase-4f\Itacan\docs\baselines\0.4.0-internal.1\capture.mjs:122:7)
+    at async file:///C:/Users/jinhao/OneDrive%20-%20KTH/obsidian-hub/.worktrees/phase-4f/Itacan/docs/baselines/0.4.0-in
+ternal.1/capture.mjs:227:96 {
+  log: []
+}
+
+Node.js v24.19.0

@@ -1,0 +1,26 @@
+Inspected production Home and New project across 10 saved appearance combinations.
+node : node:internal/modules/run_main:107
+At line:4 char:1
++ node test/design-appearance.desktop.mjs docs/phase-4f/implementation- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+'600px' !== '900px'
+
+    at file:///C:/Users/jinhao/OneDrive%20-%20KTH/obsidian-hub/.worktrees/phase-4f/Itacan/test/design-appearance.deskto
+p.mjs:95:12 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: '600px',
+  expected: '900px',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.19.0

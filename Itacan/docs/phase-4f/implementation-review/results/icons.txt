@@ -1,0 +1,3 @@
+Baseline output directory: C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\build\4f-regression\icons
+PASS approved light 28 production observations, 0 reversible CSS checks, 12 preference combinations
+PASS approved dark 28 production observations, 28 reversible CSS checks, 12 preference combinations

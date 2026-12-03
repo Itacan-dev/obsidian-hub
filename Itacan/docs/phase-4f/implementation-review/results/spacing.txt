@@ -1,0 +1,3 @@
+Baseline output directory: C:\Users\jinhao\OneDrive - KTH\obsidian-hub\.worktrees\phase-4f\Itacan\build\4f-regression\spacing
+light 108 dashboard and 36 modal measurements passed
+dark 18 dashboard and 36 modal measurements passed

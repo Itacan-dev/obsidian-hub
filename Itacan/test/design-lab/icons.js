@@ -15,7 +15,7 @@ export function showIcons(host) {
     ['folder','Folder','type-body'],['note','Note','type-body'],['file','Attachment','type-body'],
     ['discloseClosed','','icon-command'],['discloseOpen','','icon-command'],
     ['createNote','Create sample','primary'],['createFolder','Folder creation',''],
-    ['appendToNote','Append sample',''],['showRail','','icon-button'],['hideRail','','icon-button'],
+    ['appendToNote','Append sample',''],['showRail','','quiet icon-button'],['hideRail','','quiet icon-button'],
     ['dismissWindow','Dismiss sample',''],['openItem','Open sample',''],['previousPeriod','','compact-command']
   ];
   for (const [intent,text,variant] of samples) {
