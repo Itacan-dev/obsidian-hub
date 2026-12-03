@@ -2,7 +2,7 @@
 
 ## Phase 4J motion policy
 
-The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Expanded-panel checks await the actual structural compositions and Product review of the Phase 4J implementation is pending.
+The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. D4 acceptance checks await the actual structural compositions.
 
 ## Phase 4I menus and tooltips · 3 December 2026
 

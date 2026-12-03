@@ -197,7 +197,7 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-Product approved decisions A through F for implementation. The review remains subject to final Product approval.
+On 3 December 2026, Product gave final approval after reviewing the implementation report, temporal measurements, verification evidence and both laboratory screenshots. MOTION-01 through MOTION-05 and decisions A through F are closed. MOTION-04 is approved for future expanded panels. Its production realization and D4 acceptance checks remain deferred to structural work.
 
 | Convention and decision | Contract |
 | --- | --- |

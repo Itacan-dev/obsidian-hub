@@ -93,6 +93,10 @@ Product gave MENU-01–07, TIP-01–02 and decisions A–G final visual approval
 
 Shared menu CSS maps the existing foundations and theme roles. The icon catalogue provides the current-sort check. Search results, dialogs, notices, native controls, joined choices and external editor UI retain their own construction and interaction. Supplementary titles remain native. Components → Menus exercises the production builders. [Registry](ui-conventions.md#approved-menus-and-supplementary-information) · [Adjustment guide](ui.md#adjust-menus-and-supplementary-information) · [Production review](phase-4i/implementation-review/README.md)
 
+## Phase 4 completion
+
+Phase 4, Visual conventions, is complete. Product has approved and closed all ten families in phases 4A through 4J: colour, typography, spacing and sizing, boundary geometry, iconography, buttons, inputs, selection controls, menus and tooltips, and motion. The approved D4 expanded-panel specification carries forward to structural implementation and acceptance.
+
 ## Motion ownership
 
 Preferences define System and Reduced, Settings persists the choice, appearance binds it to the root, and foundations resolve both effective reduction paths. Editor rendering remains local. The component owning an optional effect also owns settlement on completion, reversal, preference change and disposal. Ordinary interactions remain immediate. Operation timing belongs to the domain or workflow. The approved D4 host and its panel-local timing await structural implementation. [MOTION-01 through MOTION-05](ui-conventions.md#approved-motion-conventions)

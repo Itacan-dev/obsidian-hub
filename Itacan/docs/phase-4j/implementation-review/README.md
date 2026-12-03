@@ -1,6 +1,8 @@
 # Phase 4J · Motion implementation review
 
-**Ready for Product review.** System follows the live reduced-motion media query. Explicit Reduced applies with either OS signal. All production changes are in [foundations.css](../../../renderer/ui/foundations.css). The stored choices, Settings binding and defaults remain compatible. The Components lab uses the actual binding and production choices/menu. Its disposable CSS and guarded Web Animation probes live in development tooling.
+**Phase 4J is closed.** On 3 December 2026, Product gave final approval after reviewing the implementation report, temporal measurements, verification evidence and both laboratory screenshots. MOTION-01 through MOTION-05 and decisions A through F are closed.
+
+System follows the live reduced-motion media query. Explicit Reduced applies with either OS signal. All production changes are in [foundations.css](../../../renderer/ui/foundations.css). The stored choices, Settings binding and defaults remain compatible. The Components lab uses the actual binding and production choices/menu. Its disposable CSS and guarded Web Animation probes live in development tooling.
 
 ## Product records
 
