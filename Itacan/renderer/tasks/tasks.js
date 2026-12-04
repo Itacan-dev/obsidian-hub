@@ -1,4 +1,5 @@
 import { el, button, icon, report } from '../ui/elements.js';
+import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
@@ -235,11 +236,15 @@ export function replaceTaskRow(ctx,task,previous,active = document.activeElement
 }
 export function taskPanel(ctx,owner,source) {
   const root = el('section','panel work-panel bounded-panel');
-  const header = el('header','section-heading');
-  header.append(el('h2','type-panel','Tasks'),button('Add task',() => {
+  function addTask(){
     const path=typeof source==='function' ? source() : source;
     return taskEditor(ctx,path ? {owner:ctx.workspaces.contextFor(path,owner),location:path} : {owner});
-  },{symbol:'add'}));
+  }
+  // The desk rail is independent of the dashboard and retains its labeled action.
+  const header=source ? el('header','section-heading') : panelHeader('Tasks',{
+    create:panelCreate('Add task',addTask)
+  }).root;
+  if(source) header.append(el('h2','type-panel','Tasks'),button('Add task',addTask,{symbol:'add'}));
   const list = el('div','task-list scroll-body'); root.append(header,list);
   const groups = new Map();
   for (const label of ['Oath','Open','Future','Window ended','Completed']) {

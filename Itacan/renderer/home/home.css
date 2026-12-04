@@ -9,7 +9,8 @@
 
 .home-section.panel {--strip-scroll-clearance:16px;}
 .project-grid, .resource-grid { display:grid; overflow:auto hidden; align-content:start; gap:var(--s4); }
-.home-section > header > .segmented-controls {flex:0 1 auto;}
+.home-section.panel > .section-heading {margin-block-end:var(--s2);}
+.home-section > header > .segmented-controls {flex:0 1 auto; margin-inline-start:auto;}
 .project-grid { grid-auto-flow:column; grid-auto-columns:clamp(10rem,18vw,215px); grid-template-rows:var(--project-card-height); block-size:calc(var(--project-card-height) + var(--strip-scroll-clearance)); }
 .resources-hidden .project-grid {grid-template-rows:repeat(2,var(--project-card-height)); block-size:calc(2 * var(--project-card-height) + var(--s4) + var(--strip-scroll-clearance));}
 .project-grid:has(.empty) {grid-auto-columns:100%;}

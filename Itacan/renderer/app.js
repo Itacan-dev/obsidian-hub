@@ -6,7 +6,7 @@ import { Documents } from './document/buffers.js';
 import { quickAdd, inbox } from './capture/capture.js';
 import { menuTrigger } from './ui/menu.js';
 import { presetMenu } from './workspace/presets.js';
-import { barCommand, button, report } from './ui/elements.js';
+import { quietIconCommand, button, report } from './ui/elements.js';
 import './ui/shared.css';
 import './home/home.css';
 import './workspace/workspace.css';
@@ -116,11 +116,11 @@ function allowed(path) {
   const oath = state?.oath;
   return oath?.status !== 'active' || ctx.workspaces.contextFor(path,oath.owner) === oath.owner;
 }
-tools.append(oathButton.root,barCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
-  barCommand('Inbox','inbox',()=>inbox(ctx)),barCommand('Log progress','logProgress',async()=>{
+tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
+  quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',async()=>{
   await ctx.reloadWork();
   return progressEditor(ctx,localDay(),null,{current:mode==='home'?null:screen?.owner || ctx.layout?.workspace || ctx.workspaces.lastWorkspace()});
-}),barCommand('Settings','settings',()=>settingsDialog(ctx)));
+}),quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
 const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());
 const workspaceButton = button('Workspace', () => {

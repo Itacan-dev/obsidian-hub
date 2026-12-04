@@ -1,4 +1,5 @@
-import { el, button, report, dashboardDate } from '../ui/elements.js';
+import { el, button, icon, report, dashboardDate } from '../ui/elements.js';
+import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import { menu, menuTrigger, onContext } from '../ui/menu.js';
 import { progressPanel } from '../progress/panel.js';
 import { taskPanel } from '../tasks/tasks.js';
@@ -23,9 +24,11 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   root.append(cover,title);
   const work = el('div','workspace-work dashboard-panels');
   const files = el('section','files panel');
-  const heading = el('header','section-heading');
-  heading.append(el('h2','type-panel','Files'));
-  const tools = el('div','actions explorer-tools');
+  let creating=false;
+  const createButton=menuTrigger(panelCreate('Create note or folder',()=>{
+    if(!creating) menu(createButton,creationItems(folder),{name:'Create in folder'});
+  }));
+  const heading=panelHeader('Files',{create:createButton});
   const browser = el('div','folder-browser');
   const content = el('div','folder-contents');
   const location = el('nav','actions folder-crumbs');
@@ -78,13 +81,22 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   divider.ondblclick=()=>{width=null;browser.style.removeProperty('--folder-width');saveView().catch(report);};
   if (width) browser.style.setProperty('--folder-width',width+'px');
   async function create(kind, parent = folder) {
-    const base = kind === 'note' ? 'New note' : 'New folder';
-    const existing = await window.itacan.entries(library.session,parent);
-    const names = new Set(existing.map(item => item.name));
-    let name = base, counter = 1;
-    while (names.has(name+(kind==='note'?'.md':''))) name = base+' ('+(++counter)+')';
-    const path = await window.itacan.create(library.session,parent,name,kind);
-    await go(parent,{rename:path,selected:path,refreshTree:true});
+    if(creating || kind==='note' && parent===owner) return;
+    creating=true;
+    createButton.setAttribute('aria-busy','true');
+    const origin=folder;
+    try {
+      const base = kind === 'note' ? 'New note' : 'New folder';
+      const existing = await window.itacan.entries(library.session,parent);
+      const names = new Set(existing.map(item => item.name));
+      let name = base, counter = 1;
+      while (names.has(name+(kind==='note'?'.md':''))) name = base+' ('+(++counter)+')';
+      const path = await window.itacan.create(library.session,parent,name,kind);
+      if(root.isConnected && folder===origin) await go(parent,{rename:path,selected:path,refreshTree:true});
+    } finally {
+      creating=false;
+      createButton.removeAttribute('aria-busy');
+    }
   }
   function rename(path) {
     const row = [...list.children].find(row=>row.dataset.path===path);
@@ -153,11 +165,16 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       }
     } finally { await go(folder,{refreshTree:true}); }
   }
+  function creationItems(path){
+    return [
+      {label:'New note',disabled:creating || path===owner,run:()=>create('note',path)},
+      {label:'New folder',disabled:creating,run:()=>create('folder',path)}
+    ];
+  }
   function folderMenu(path) {
     const attached = ctx.workspaces.attachments(owner)?.includes(path);
     return [
-      {label:'New note',disabled:path===owner,run:()=>create('note',path)},
-      {label:'New folder',run:()=>create('folder',path)},
+      ...creationItems(path),
       {label:'Paste',disabled:!ctx.fileClipboard?.paths.length,run:()=>paste(path)},
       {label:'Show in system explorer',run:()=>window.itacan.revealItem(library.session,path)},
       ...(attached ? [{label:'Detach from Project',run:async()=>{
@@ -223,7 +240,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       onContext(row,() => {
         if (!selected.has(entry.path)) { selected.clear(); selected.add(entry.path); sync(); }
         return fileOptions(entry);
-      },{name:entry.name+' actions',resolveFocus:()=>list.querySelector('[data-path="'+CSS.escape(entry.path)+'"]'),fallback:()=>sortButton});
+      },{name:entry.name+' actions',resolveFocus:()=>list.querySelector('[data-path="'+CSS.escape(entry.path)+'"]'),fallback:()=>createButton});
       list.append(row);
     }
     sync();
@@ -231,7 +248,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   content.oncontextmenu=e=>{
     if (e.defaultPrevented) return;
-    e.preventDefault(); menu(content,folderMenu(folder),{name:folder+' actions',event:e,fallback:()=>sortButton});
+    e.preventDefault(); menu(content,folderMenu(folder),{name:folder+' actions',event:e,fallback:()=>createButton});
   };
   files.onkeydown=e=>{
     if (e.target.closest('input')) return;
@@ -250,37 +267,44 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     e.preventDefault();
   };
   const columns = el('div','file-columns');
-  const sortChoices = [];
+  columns.setAttribute('role','group');
+  columns.setAttribute('aria-label','Sort files');
+  function updateColumns(){
+    for(const control of columns.children){
+      const active=control.dataset.key===sort;
+      const order=direction===1?'ascending':'descending';
+      const state=active?'Sorted '+order+'. Activate to reverse.':'Sort by '+control.firstChild.textContent+'.';
+      control.title=state;
+      control.setAttribute('aria-description',state);
+      const mark=control.lastElementChild;
+      mark.hidden=!active;
+      mark.replaceChildren();
+      if(active) mark.append(icon(direction===1?'sortAscending':'sortDescending'));
+    }
+  }
   async function applySort(key, order) {
     sort = key;
     direction = order;
     anchor = null;
     render();
+    updateColumns();
     await saveView();
   }
   for (const [key,label] of [['name','Name'],['mtime','Modified'],['ctime','Created']]) {
     const defaultOrder = key === 'name' ? 1 : -1;
-    columns.append(button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {appearance:'quiet'}));
-    const labels = key === 'name' ? ['Ascending','Descending'] : ['Oldest','Newest'];
-    labels.forEach((order,index) => sortChoices.push({
-      get checked() { return sort===key && direction===(index===0 ? 1 : -1); },
-      label:label+' · '+order, run:() => applySort(key,index===0 ? 1 : -1)
-    }));
+    const control=button(label, () => applySort(key, sort === key ? -direction : defaultOrder), {appearance:'quiet'});
+    control.dataset.key=key;
+    const mark=el('span');
+    mark.setAttribute('aria-hidden','true');
+    control.append(mark);
+    columns.append(control);
   }
-  function fileTool(label, symbol, run) {
-    const control = button('',run,{variant:'icon-command',symbol});
-    control.setAttribute('aria-label',label);
-    control.title=label;
-    return control;
-  }
-  const newNote = fileTool('New note','createNote',() => create('note'));
-  const newFolder = fileTool('New folder','createFolder',() => create('folder'));
-  const sortButton = menuTrigger(fileTool('Sort by','sortFiles',() => menu(sortButton,sortChoices,{name:'Files sort order',fallback:()=>newFolder})));
-  tools.append(newNote,newFolder,sortButton);
-  if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>sortButton});
-  tree.root.prepend(tools);
-  content.append(location,columns,list);
-  browser.append(tree.root,divider,content); files.append(heading,browser);
+  updateColumns();
+  if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>createButton});
+  const table=el('div','file-table');
+  table.append(columns,list);
+  content.append(location,table);
+  browser.append(tree.root,divider,content); files.append(heading.root,browser);
   const tasks = taskPanel(ctx,owner);
   const progress=progressPanel(ctx,owner),side=el('div','workspace-summary');
   side.append(tasks.root,progress.root);
@@ -302,10 +326,8 @@ export async function workspaceView(library, folder, ctx, route = {}) {
         return button(index ? name : workspaceName(library,target), () => go(target),{appearance:'quiet'});
       }));
     }
-    newNote.disabled = folder === owner;
-    newNote.title = newNote.disabled ? 'Create notes inside a workspace folder' : 'New note';
-    if (newNote.disabled) newFolder.setAttribute('aria-description',newNote.title);
-    else newFolder.removeAttribute('aria-description');
+    if(folder===owner) createButton.setAttribute('aria-description','Create notes inside a workspace folder');
+    else createButton.removeAttribute('aria-description');
     if (options.refreshTree) {
       const saved=ctx.workspaces.explorer(owner);
       if(saved?.order)order.splice(0,order.length,...saved.order);

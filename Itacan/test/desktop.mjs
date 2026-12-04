@@ -73,6 +73,8 @@ try {
   const dialog = () => page.getByRole('dialog').last();
   const db = name => dialog().getByRole('button',{name,exact:true});
   const item = name => page.getByRole('menuitem',{name,exact:true});
+  const fileMenu=()=>btn('Create note or folder').click();
+  async function createFile(label){await fileMenu();await item(label).click();}
   const row = name => page.getByRole('option').filter({has:page.getByText(name,{exact:true})});
   const rail = name => page.locator('.file-tree').getByRole('button',{name,exact:true});
   const title = name => page.getByRole('heading',{name,exact:true});
@@ -122,7 +124,7 @@ try {
   const calendarBox=await bounds('.calendar-panel');
   await agenda.evaluate(el=>{el.scrollTop=el.scrollHeight;});
   await page.waitForFunction(n=>document.querySelectorAll('.agenda-day').length===n+7,daysShown);
-  await btn('Today').click();
+  await btn('Back to today').click();
   assert.deepEqual(await bounds('.calendar-panel'),calendarBox);
   assert.equal(await page.locator('.dashboard-cover + #navigation').count(),1);
   assert.equal(await page.locator('.home-section.panel .resource-grid').count(),1);
@@ -135,14 +137,14 @@ try {
   await btn('Future (1)').click();
   await context(btn('Experiment'),'Move to Active'); await btn('Active (1)').click();
   const navigationBounds = await bounds('#navigation');
-  await measure('openWorkspace',async()=>{await btn('Experiment').click(); await btn('New folder').waitFor();});
+  await measure('openWorkspace',async()=>{await btn('Experiment').click(); await btn('Create note or folder').waitFor();});
   assert.deepEqual(await bounds('#navigation'),navigationBounds);
   const fileBounds = await bounds('.files');
-  assert.equal(await btn('New note').isDisabled(),true);
+  await fileMenu(); assert.equal(await item('New note').isDisabled(),true); await page.keyboard.press('Escape');
   assert.deepEqual(await page.locator('.workspace-work h2').allTextContents(),['Files','Tasks','Progress']);
-  await btn('New folder').click(); await renameItem('Run one'); await row('Run one').dblclick();
+  await createFile('New folder'); await renameItem('Run one'); await row('Run one').dblclick();
   assert.deepEqual(await bounds('.files'),fileBounds);
-  await btn('New note').click(); await renameItem('Results'); await row('Results.md').dblclick(); await btn('Edit').click();
+  await createFile('New note'); await renameItem('Results'); await row('Results.md').dblclick(); await btn('Edit').click();
   assert.equal((await bounds('.tabs')).y,0);
   assert.equal(await page.locator('.desk-rail #navigation').count(),1);
   await source().fill('# Baseline'); await page.keyboard.press('Control+s');
@@ -358,7 +360,7 @@ try {
   await page.waitForFunction(()=>document.querySelector('.project-grid .collection-card')?.dataset.path==='Projects/Interaction lab');
   await labCard.click();
   const labPath=path.join(fresh,'Projects','Interaction lab');
-  for(const name of ['Papers','Drafts']) {await btn('New folder').click();await renameItem(name);}
+  for(const name of ['Papers','Drafts']) {await createFile('New folder');await renameItem(name);}
   const folderControl=name=>page.locator('.tree-rows').getByRole('button',{name,exact:true});
   await folderControl('Papers').hover();
   await folderControl('Reorder Papers').dragTo(folderControl('Drafts'),{targetPosition:{x:12,y:2}});

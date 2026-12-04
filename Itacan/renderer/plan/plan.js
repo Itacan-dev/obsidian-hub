@@ -1,4 +1,5 @@
 import { el,button,report } from '../ui/elements.js';
+import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
 import { taskRow,taskEditor,replaceTaskRow } from '../tasks/tasks.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
@@ -135,16 +136,28 @@ export function reportPlan(ctx,day) {
 
 export function planPanel(ctx) {
   const root=el('section','panel work-panel bounded-panel plan-panel');
-  const header=el('header','section-heading');
   const body=el('div','scroll-body');
-  const configure=button('Plan',async()=>{
-    await ctx.reloadWork();
-    if(!ctx.plans.current())await ctx.plans.start({});
+  async function openEditor(){
     await editor(ctx);
+    if(root.isConnected && document.activeElement===document.body)
+      (ctx.plans.current()?edit:create).focus({preventScroll:true});
+  }
+  const edit=button('Edit plan',async()=>{
+    const id=ctx.plans.current()?.id;
+    await ctx.reloadWork();
+    if(id && ctx.plans.current()?.id===id) await openEditor();
   });
-  header.append(el('h2','type-panel','Plan'),configure);
+  const create=panelCreate('New plan',async()=>{
+    await ctx.reloadWork();
+    if(ctx.plans.current()) return;
+    await ctx.plans.start({});
+    await openEditor();
+  });
+  const header=panelHeader('Plan',{create});
   const excerpt=el('p','plan-excerpt multiline'), footer=el('footer','actions plan-footer');
-  root.append(header,excerpt,body,footer);
+  const planActions=el('div','actions');
+  footer.append(edit,planActions);
+  root.append(header.root,excerpt,body,footer);
   let historyOpen=false;
   function refresh(changedTask){
     const active=ctx.plans.current(), past=ctx.plans.history();
@@ -159,21 +172,21 @@ export function planPanel(ctx) {
     const preview=past.find(p=>p.id===ctx.plans.finishedPreviewId());
     const expanded = body.querySelector('details[open]')?.dataset.id;
     const top=body.scrollTop;
-    body.replaceChildren(); footer.replaceChildren();
-    configure.textContent=active?'Edit':'Plan';
-    configure.setAttribute('aria-label',active?'Edit plan':'New plan');
+    body.replaceChildren(); planActions.replaceChildren();
+    create.hidden=!!active;
+    edit.hidden=!active;
     const plan=active || preview;
     excerpt.hidden=!plan; excerpt.textContent=plan?'Today · '+(plan.note || ''):'';
     if(plan){
       historyOpen=false;
       body.append(entryList(ctx,plan,{historical:!active}));
-      if(active)footer.append(button('Finish plan',async()=>{
+      if(active)planActions.append(button('Finish plan',async()=>{
         if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish({planId:active.id});
       }));
-      else footer.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({})));
+      else planActions.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({})));
     }else {
       if (!historyOpen) body.append(el('p','empty','No active plan for today.'));
-      if(past.length)footer.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{historyOpen=!historyOpen;refresh();}));
+      if(past.length)planActions.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{historyOpen=!historyOpen;refresh();}));
       if(historyOpen)for(const p of past){
         const details=el('details','plan-history');
         details.name='earlier-plans'; details.dataset.id=p.id; details.open=p.id===expanded;

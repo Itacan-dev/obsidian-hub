@@ -16,12 +16,22 @@ const strokes = {
   folder: 'M3 7V5h7l2 2h9v12H3Z',
   note: 'M6 3h8l4 4v14H6Z M14 3v5h4 M9 12h6 M9 16h6',
   plus: 'M12 5v14 M5 12h14',
+  'calendar-days': 'M5 4h14q2 0 2 2v13q0 2-2 2H5q-2 0-2-2V6q0-2 2-2ZM7 2v4m10-4v4M3 10h18m-14 4h.01M12 14h.01M17 14h.01M7 17h.01M12 17h.01',
+  goal: 'M12 13V2l7 4-7 4 M20 11a8 8 0 1 1-13-5 M16 12a4 4 0 1 1-8 0',
+  'list-todo': 'M3 4h4v4H3z M11 6h10 M2.5 15l2 2 4-5 M11 15h10',
+  'folder-kanban': 'M3 5h6l2 2h9q1 0 1 2v10q0 1-2 1H5q-2 0-2-2z M7 11v4m5-4v6m5-6v2',
+  rocket: 'M12 16l-4-4c2-6 7-10 13-10 0 6-4 11-9 14ZM8 12H3c1-4 4-6 8-6m1 10v5c4-1 6-4 6-8 M6 16q-3 0-3 5 5 0 5-3 M17 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3Z',
+  'folder-tree': 'M3 3v15h6M3 7h6 M10 3h4l2 2h5v5H10z M10 14h4l2 2h5v5H10z',
+  'maximize-2': 'M15 3h6v6m0-6-7 7 M9 21H3v-6m0 6 7-7',
+  'minimize-2': 'M21 3l-7 7m0-6v6h6 M3 21l7-7m0 6v-6H4',
   arrow: 'M5 12h14 M13 6l6 6-6 6',
   chevron: 'm9 5 7 7-7 7',
   close: 'm6 6 12 12 M18 6 6 18',
   down: 'm5 9 7 7 7-7',
   left: 'm15 5-7 7 7 7',
   sortArrows: 'M7 20V4m-4 4 4-4 4 4 M17 4v16m-4-4 4 4 4-4',
+  arrowUp: 'M12 19V5m-6 6 6-6 6 6',
+  arrowDown: 'M12 5v14m-6-6 6 6 6-6',
   pagePen: 'M13 21H4V3h9l4 4v2 M12 3v5h5 M10 19l1-4 8-8 3 3-8 8z',
   panelOpen: 'M3 4h18v16H3z M9 4v16 M13 9l3 3-3 3',
   panelClose: 'M3 4h18v16H3z M9 4v16 M17 9l-3 3 3 3',
@@ -36,10 +46,20 @@ const strokes = {
 const icons = {
   currentSort: ['check', 'command'],
   add: ['plus', 'command'],
+  panelCalendar: ['calendar-days','panel'],
+  panelPlan: ['goal','panel'],
+  panelTasks: ['list-todo','panel'],
+  panelWorkspaces: ['folder-kanban','panel'],
+  panelProgress: ['rocket','panel'],
+  panelFiles: ['folder-tree','panel'],
+  expandPanel: ['maximize-2','command'],
+  collapsePanel: ['minimize-2','command'],
   createNote: ['notePlus', 'command'],
   createFolder: ['folderPlus', 'command'],
   appendToNote: ['pagePen', 'command'],
   sortFiles: ['sortArrows', 'command'],
+  sortAscending: ['arrowUp','compact-command'],
+  sortDescending: ['arrowDown','compact-command'],
   setDate: ['calendar', 'command'],
   importance: ['flag', 'command'],
   description: ['lines', 'command'],
@@ -103,7 +123,7 @@ export function button(label, action, { appearance = '', variant = '', symbol } 
   });
   return control;
 }
-export function barCommand(label,symbol,action) {
+export function quietIconCommand(label,symbol,action) {
   const control = button('',action,{appearance:'quiet',symbol});
   control.setAttribute('aria-label',label);
   control.title = label;

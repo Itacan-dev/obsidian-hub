@@ -1,4 +1,5 @@
 import {choiceGroup} from '../ui/choice.js';
+import {panelHeader} from '../ui/panel-header.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder, reorderRows } from '../ui/reorder.js';
 import { askName, showDialog, confirmAction } from '../ui/dialog.js';
@@ -67,15 +68,17 @@ export function homeView(library, ctx) {
 
   const projects = el('section', 'home-section panel');
   const projectHeader = el('header', 'section-heading');
-  projectHeader.append(el('h2', 'type-panel', 'Projects'), button('New project', async () => {
+  const projectTools=el('div','actions');
+  projectTools.append(el('h3', 'type-section', 'Projects'), button('New project', async () => {
     const name = await askName('New project');
     if (!name) return;
     await window.itacan.create(library.session, 'Projects', name, 'folder');
     library.projects = (await window.itacan.home()).library.projects;
     await ctx.reloadWork();
     renderProjects();
-  }, { symbol: 'add' }));
-  projects.append(projectHeader);
+  }));
+  projectHeader.append(projectTools);
+  projects.append(panelHeader('Workspaces').root,projectHeader);
   const projectGrid = el('div', 'project-grid');
   const statuses = ['Active','Future','Shelved'];
   let status = 'Active';
@@ -120,7 +123,7 @@ export function homeView(library, ctx) {
     }
     if (!matching.length) projectGrid.append(el('p','empty','No '+status.toLowerCase()+' projects.'));
   }
-  renderProjects(); projectHeader.lastElementChild.before(choices.element); projects.append(projectGrid);
+  renderProjects(); projectHeader.append(choices.element); projects.append(projectGrid);
   const resources = el('section', 'home-section');
   const resourceHeading = el('header','section-heading');
   const collection = el('div');
@@ -139,7 +142,7 @@ export function homeView(library, ctx) {
   }
   disclosure.setAttribute('aria-controls',collection.id);
   updateDisclosure();
-  resourceHeading.append(el('h2','type-panel','Resources'),disclosure);
+  resourceHeading.append(el('h3','type-section','Resources'),disclosure);
   resources.append(resourceHeading,collection);
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
@@ -169,7 +172,7 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, dispose:calendar.dispose, refresh(group, action, id) {
     progress.refresh(group);
     if (group === 'oath') tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {

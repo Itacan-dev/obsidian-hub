@@ -1,4 +1,4 @@
-import {barCommand,button,el,report} from '../ui/elements.js';
+import {quietIconCommand,button,el,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import { checkTarget, field } from '../ui/field.js';
 import {taskEditor} from '../tasks/tasks.js';
@@ -127,7 +127,7 @@ async function activeDialog(ctx,oath) {
 }
 
 export function oathControl(ctx) {
-  const root=barCommand('The Oath','oath',async()=>{
+  const root=quietIconCommand('The Oath','oath',async()=>{
     await ctx.reloadWork();
     if(ctx.oaths.current()) await activeDialog(ctx,ctx.oaths.current());
     else await setup(ctx);

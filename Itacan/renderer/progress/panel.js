@@ -1,14 +1,16 @@
 import {choiceGroup} from '../ui/choice.js';
 import {createHeatmap} from './heatmap.js';
 import {el,button} from '../ui/elements.js';
+import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {dailyReport,progressEditor,localDay,eventLabel} from './report.js';
 import {taskEditor} from '../tasks/tasks.js';
 
 export function progressPanel(ctx,owner) {
   const root=el('section','panel bounded-panel progress-panel');
-  const heading=el('header','section-heading');
-  heading.append(el('h2','type-panel','Progress'));
-  if (!owner) heading.append(button('Statistics',async()=>{const {statistics}=await import('./statistics.js');return statistics(ctx);}));
+  const heading=panelHeader('Progress',{create:panelCreate('Create progress report',async()=>{
+    await ctx.reloadWork();
+    return progressEditor(ctx,localDay(),null,{current:owner});
+  })});
   let year=new Date().getFullYear();
   const nav=el('div','actions progress-years'), label=el('strong');
   function changeYear(delta){year+=delta;calendar();if(tab==='Oaths')renderHistory();}
@@ -25,8 +27,11 @@ export function progressPanel(ctx,owner) {
     if(tab===name)return;
     tab=name;historyLimit=50;sessionStorage.setItem(key,name);body.scrollTop=0;renderHistory();
   });
-  history.append(el('h3','type-section','History'),choices.element);
-  root.append(heading,nav,heat.root,history,body);
+  const historyTitle=el('div','actions');
+  historyTitle.append(el('h3','type-section','History'));
+  if (!owner) historyTitle.append(button('Statistics',async()=>{const {statistics}=await import('./statistics.js');return statistics(ctx);}));
+  history.append(historyTitle,choices.element);
+  root.append(heading.root,nav,heat.root,history,body);
   const matches=e=>!owner || e.owner===owner && !e.removedWorkspace;
   function calendar(){
     const now=localDay();

@@ -1,29 +1,38 @@
 import { button, el, isoWeek } from '../ui/elements.js';
+import {panelHeader} from '../ui/panel-header.js';
 import { taskEditor } from '../tasks/tasks.js';
 
 // Home's agenda uses dates already owned by library tasks.
 export function calendarPanel(ctx) {
   const root = el('section', 'calendar-panel panel bounded-panel');
-  const header = el('header', 'section-heading');
   const body = el('div', 'calendar-agenda scroll-body');
+  body.tabIndex=-1;
+  body.setAttribute('role','region');
+  body.setAttribute('aria-label','Calendar agenda');
   const dates = new Intl.DateTimeFormat(undefined, {month:'short', day:'numeric'});
   const weekdays = new Intl.DateTimeFormat(undefined, {weekday:'short', month:'short', day:'numeric'});
   let weeks = 2;
   let renderedDay, nextWeek;
   const schedule = new Map();
-  const todayButton=button('Today',goToToday);
+  const todayButton=button('Back to today',goToToday);
+  const header=panelHeader('Calendar',{center:todayButton});
   const more=button('Next week',()=>appendWeek().scrollIntoView({block:'start',container:'nearest'}));
   more.dataset.key='next-week';
 
+  function defaultPosition(){
+    const today=body.querySelector('[aria-current="date"]');
+    if(!today) return 0;
+    const offset=body.scrollTop+today.getBoundingClientRect().top-body.getBoundingClientRect().top-body.clientTop;
+    return Math.max(0,Math.min(body.scrollHeight-body.clientHeight,offset));
+  }
   function updateToday(){
-    const current=body.querySelector('[aria-current="date"]')?.getBoundingClientRect();
-    const viewport=body.getBoundingClientRect();
-    todayButton.disabled=!current || current.top>=viewport.top && current.bottom<=viewport.bottom;
+    const atDefault=Math.abs(body.scrollTop-defaultPosition())<=1;
+    if(atDefault && document.activeElement===todayButton) body.focus({preventScroll:true});
+    todayButton.hidden=atDefault;
   }
 
   function goToToday() {
-    const today = body.querySelector('[aria-current="date"]');
-    if (today) body.scrollTop += today.getBoundingClientRect().top - body.getBoundingClientRect().top;
+    body.scrollTop=defaultPosition();
     updateToday();
   }
 
@@ -91,8 +100,9 @@ export function calendarPanel(ctx) {
     updateToday();
     if (focusKey) body.querySelector('[data-key="'+CSS.escape(focusKey)+'"]')?.focus({preventScroll:true});
   }
-  header.append(el('h2','type-panel','Calendar'),todayButton);
-  root.append(header,body);
+  const resize=new ResizeObserver(updateToday);
+  resize.observe(body);
+  root.append(header.root,body);
   refresh();
-  return {root,refresh,goToToday};
+  return {root,refresh,goToToday,dispose(){resize.disconnect();header.dispose();}};
 }
