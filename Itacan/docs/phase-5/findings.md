@@ -1,5 +1,28 @@
 # Structural findings and feature gaps
 
+## Post-discussion disposition · 4 December 2026
+
+Use the following dispositions alongside the [updated Product register](decisions.md). Earlier classifications are preserved below with the revision they described.
+
+| Original findings | Current planning consequence |
+| --- | --- |
+| S01–S02 | Shared dashboard and header requirements are now settled. Coordinate row budgets, use the search-only region and the new action matrix. The old question of labeled dashboard creation is closed. |
+| S03 | The common window separator treatment and two sizing behaviors are approved. Preserve native dialog lifecycle and adaptive footer allocation as the coverage grows. |
+| S04, S08 | Statistics still moves to Settings. Five-category History inside Progress is superseded. Preserve actual accessible history and relocate working routes before removing old ones. |
+| S05, S09 | Expansion and Files remain partial/missing. The new target removes header eye/sort and workspace drag splitters. Scope temporary preview preference/overrides and revise D4 for the two Progress grids. |
+| S06 | Close three-mode Calendar and independent workspace Schedule as standalone requirements. Agenda only, external events only, provider deferred. Keep the Hub design as historical evidence. |
+| S07 | Future-dated activation remains a real gap. Replace undated drafts and old Planner modes with assigned start times, safe replacement and immediate-only Oath workflow. |
+| S10, S15 | Workspaces is the panel title. Prototype-style Project and Resource geometry, derived Resource inset, fixed Resource names and partial expanded rows are approved. Reconstruct center-crossing drag, compare actual narrow minima and preserve sorting tiers. |
+| S11–S13 | Preserve evidence-based Reports, semantic separation of selections and per-window scroll/sizing. D3 now explicitly requires one scrollable Report body. D5 resolves the former cross-host Oath conflict for new Regular commitments. |
+| S14 | Resolved. The row beneath identity is entirely search. Defer Schedule/Roadmap and app shortcuts. |
+| S16 | The new [implementation sequence](reconciliation/implementation-plan.md) names first consumers, conditional Home dependencies, and subsequent migrations. |
+| S17–S19 | Existing navigation/search/reorder observations retain their prior qualifications. Revisit reorder only as part of the changed operation. Desk hysteresis remains separately scoped. Task workspace groups should follow intended Home order. Include a discriminating non-alphabetical fixture. |
+
+Additional source findings affect cutover. Library switching and attachment management need accessible replacement routes. Collapsing file columns can hide the intended sort controls. Existing Settings save behavior, category-free Projects, physical Research/Literature paths, owner/day report identity, scheduled/ongoing legacy commitments and the current task-based Calendar each require a concrete transition. [Surfaces and route audit](reconciliation/dashboard-and-objects.md) · [Report/provider audit](reconciliation/calendar-progress.md) · [Persistence and workflows](reconciliation/workflows.md)
+
+## Historical findings at the investigation revision
+
+
 Each row has one primary classification. “Approved” carries the scope of its dated authority. Several Hub decisions describe functionality to reconstruct in a future standalone scope. Their absence is separate from the construction of a shared shell. [Decision register](decisions.md) · [Paired visual evidence](catalogue.md)
 
 | ID | Classification | Concrete finding and affected consumers | Disposition and evidence |

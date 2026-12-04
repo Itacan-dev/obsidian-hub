@@ -1,5 +1,8 @@
 # Screen, panel and expansion inventory
 
+**Baseline inventory at `868ba6b`.** The November header matrix, Schedule, Home calendar modes, Projects switch title and History arrangement below describe the prototype or an earlier target. For the approved standalone reconstruction use the [dashboard/Files/objects crosswalk](reconciliation/dashboard-and-objects.md) and [Calendar/Progress appendix reconciliation](reconciliation/calendar-progress.md). The measured baseline remains relevant.
+
+
 This record traces Families A–C at the Phase 4 closure baseline. The inventories describe **source** unless a measurement or rendered observation is explicitly attributed to retained evidence. Possible construction choices are **inferences for discussion**. Approval of a relationship comes from the Product decision record. The presence of a class, helper or prototype feature establishes its implementation only.
 
 ## A · From application shell to working surface

@@ -1,5 +1,25 @@
 # Phase 5 · Structural investigation and Product design review
 
+## Current review · architecture and implementation strategy
+
+**Product approved the structural architecture and implementation strategy on 4 December 2026.** The [consolidated specification](reconciliation/product-specification.md), including Calendar Appendix A and Progress Appendix B, governs the standalone target. The current implementation authorization covers Phase 5.1. Product approved an equal calibrated adjustment to the two dashboard tracks, with a small number of documented adjustment values and derived relationships. Numerical calibration remains provisional.
+
+**Recommendation.** Establish the shared dashboard allocation and shell on Home, Project and Resource first. Prove the header on two different real panels and the dialog changes on a short and an allocated window. Introduce a dashboard-local expansion owner alongside the first continuous and replacing bodies. Keep the dated Plan scheduler, Regular Oath transitions, report eligibility and external Calendar provider in their own functional scopes. [Architecture and manual adjustment paths](reconciliation/architecture.md) · [Batches, dependencies, verification and approval gates](reconciliation/implementation-plan.md)
+
+| Review record | Use |
+| --- | --- |
+| [Updated decision register](decisions.md) | Disposition of all 23 original IDs with the historical register preserved below. |
+| [Dashboard and object reconciliation](reconciliation/dashboard-and-objects.md) | Actual shell, navigation, headers, Files, Workspaces, task presentations, drag/selection and D4 obligations. |
+| [Calendar and Progress](reconciliation/calendar-progress.md) | Appendix requirements, subsequent resolutions, prototype provider limits, report identity, aggregation and date/scroll behavior. |
+| [Working windows and workflows](reconciliation/workflows.md) | D1–D9, category data, Plan/Oath transitions, destination browsers, staged writes, historical access and compatibility. |
+| [Findings disposition](findings.md) · [Baseline catalogue](catalogue.md) · [Provenance](provenance.md) | Reclassifies old gaps and preserves mounted comparisons, limits, identities and the hash of the supplied document. |
+
+Three implementation constraints affect the sequence. A designer’s change to a card must propagate to neighboring and corresponding dashboard tracks while adding runtime records must not resize them. The Calendar target needs external events unavailable to the current standalone. The new Oath depends on a dated global Plan model and on permissions being enforced beyond the renderer. The plan gives each a distinct acceptance gate.
+
+<details>
+<summary>Original investigation and opening discussion brief, before consolidation</summary>
+
+
 The first design discussion should settle how Home and a full workspace allocate the space between navigation and the first working panel. Both products have a recognizable dashboard anatomy. The desk deliberately uses a different one. Project also has commands that Resource does not need. These differences determine how much room remains for panel identities, contextual actions and expanded content.
 
 The investigation used the approved Phase 4J baseline, mounted both products and traced their owners. Prior Product decisions recover much of the intended Home and expanded-panel design. This package leaves structural conventions, implementation subdivisions and architecture open for Product discussion.
@@ -40,3 +60,5 @@ Discuss **A shell → B compact panels and headers → E repeated content → C 
 | [Working-window and collection inventory](windows-and-collections.md) | Shared lifecycle, actual consumers, row semantics and scoped differences for D–E. |
 | [Classified findings](findings.md) | Structural duplication and differences, approved parity gaps, open decisions and existing limitations. |
 | [Investigation provenance and limits](provenance.md) | Source and running identity, captured states, measurements, reproducibility and qualifications. |
+
+</details>

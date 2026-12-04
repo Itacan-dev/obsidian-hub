@@ -1,5 +1,8 @@
 # Working windows and repeated content
 
+**Baseline inventory at `868ba6b`.** The current [workflow reconciliation](reconciliation/workflows.md) replaces earlier target descriptions for category creation, dated Plans, Oaths, reports, transactional task editing, capture browsers and Settings. The [card and row crosswalk](reconciliation/dashboard-and-objects.md) gives the revised roles. The source observations below are retained as evidence.
+
+
 [Phase 5 investigation](README.md)
 
 The Planner and Inbox show why the placement of an action matters. The Planner’s footer changes the day or the layout while the current Plan stays in view. Inbox filing commands belong to the selected capture, and its footer can close the window. Both windows can keep their headers visible while their contents scroll. Each still needs its own answer to what remains within reach.

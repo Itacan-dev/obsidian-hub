@@ -1,5 +1,8 @@
 # Visual structural catalogue
 
+**Before-reconstruction visual evidence.** Read these images as mounted baseline examples. The [current specification](reconciliation/product-specification.md) records Product's subsequent visual decisions and refers to additional Product screenshots. The old caption questions below do not reopen decisions settled in the [updated register](decisions.md).
+
+
 Each pair below shows an ordinary working view unless it is explicitly labeled constrained or retained. The labels **Hub** and **Itacan** identify the actual rendering host. Full images preserve page position and chrome. The three detail sheets use crops at native pixel size. [Capture conditions and measurements](provenance.md) · [Dated Product decisions](decisions.md)
 
 ## Family A · Shell

@@ -1,5 +1,8 @@
 # Product discussion briefs
 
+**Historical briefs.** Product completed this discussion. A's search row and controls, B's creation buttons, E's card anatomy and C's partial rows now have explicit answers. The narrow Inbox detail choice is still open. Use the [current disposition](decisions.md) and [approval gates](reconciliation/implementation-plan.md#product-decisions-and-when-they-matter) when planning work. The original prompts below are retained with their evidence.
+
+
 Read a pair at its original size before using the crops. Questions below concern how specific interfaces should work at a constraint. The [decision register](decisions.md) records settled matters and flags issues whose scope differs between the two products.
 
 ## A · Shell, identity and commands

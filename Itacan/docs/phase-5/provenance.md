@@ -1,5 +1,8 @@
 # Provenance, observations and limits
 
+**Reconciliation addendum · 4 December 2026.** The [consolidation supplied by Product](reconciliation/product-specification.md) is archived byte-for-byte, including both appendices. Its SHA-256 is `c719d4b001555c7748d8d7c5b9f5ec99005b1110423a53f390266f45e2b1846e`. Local HEAD at review start was `868ba6bfb8cbe36140afe8ff2865d271a7b67227` on `investigation/phase-5-structure`, the ordinary tree was clean, and local main and its existing remote-tracking ref both resolved to `5063120cb5740080d058a9c97479fb35ee144a4f`. The renderer tree remained `bc7749b5e3fd064b06819eb8e4a4942970702e8d`. This review read current sources, scoped records and retained mounted evidence. No new runtime or external provider measurements were taken. The supplied Markdown references additional Product images without embedding them. Appearance decisions are attributed to Product. Timing, storage and event behavior here are sourced separately.
+
+
 ## Source identity
 
 Investigation date **4 December 2026**. The ordinary checkout is the Git repository rooted at `C:\Users\El_Baraka 2025\OneDrive\Obsidian Notes\Work`, with the standalone application in `Itacan` and the Hub dashboards and plugin in the same repository. Local main, its existing origin/main tracking reference and the initial investigation branch all resolved to **5063120cb5740080d058a9c97479fb35ee144a4f**. The approved Git tree for `Itacan/renderer` was **bc7749b5e3fd064b06819eb8e4a4942970702e8d**.

@@ -1,5 +1,8 @@
 # Dependencies, ownership and phase boundaries
 
+**Pre-discussion roadmap.** The current [implementation plan](reconciliation/implementation-plan.md) replaces the sequence below. Workspace Schedule, Project Roadmap and live Calendar provider work no longer gate Phase 5. The updated plan separates Home composition from conditional Plan/Oath domain work, protects access before removing old controls and identifies the first real consumers of each structural owner.
+
+
 ## Order for the Product discussions
 
 | Order | Interface decision | What depends on it |
