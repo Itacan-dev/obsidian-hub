@@ -16,12 +16,12 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 | `renderer/workspace/` | Folder management, contextual tree, tabs, split views and layout controls. The tree reads one expanded directory at a time. Tab switches preserve the other pane's editor. |
 | `renderer/document/` | Markdown source, Live Preview and Read share one text buffer and undo history per open path. Selections and scroll offsets belong to the pane. Local PDF and image tabs use the same desk and store page, zoom or pan in the layout. |
 | `renderer/home/` | Dashboard greeting, offline task agenda, project status selectors, resource cards and panels from Tasks, Plan and Progress. |
-| `renderer/tasks/`, `renderer/capture/`, `renderer/plan/` | Task editor and lists, Quick Add and Inbox destinations, and the ordered daily Plan and history. Each directory owns its window composition and layout. |
+| `renderer/tasks/`, `renderer/capture/`, `renderer/plan/` | Task editor and lists, Quick Add and Inbox destinations, and the ordered daily Plan and history. Each feature owns its window body, scroll regions and commands. |
 | `renderer/progress/panel.js` | Scopes the calendar and paged history to Home or the workspace. Opens reports, live sources and Statistics. |
 | `renderer/progress/heatmap.js`, `heatmap.css` | The production and lab calendar share daily intensity calculation, cell layout, year rendering and keyboard movement. Theme CSS owns all heat colours and opacity weights. |
 | `renderer/progress/report.js`, `statistics.js` | Report editor, daily viewer, evidence, workspace selection and Statistics. Reports use Plan’s existing presentation. Statistics reads current note metadata on opening and applies filters to that snapshot. |
 | `renderer/workspace/desk.js`, `splits.js`, `divider.js`, `presets.js` | Tab placement and transfer, a tree of horizontal/vertical split proportions, keyboard and pointer resizing, and preset commands. The desk snapshots view positions from the document component. |
-| `renderer/ui/` | Buttons, icons, fields, filters, hierarchical destination picker, native dialogs, feedback and shared CSS. |
+| `renderer/ui/` | Buttons, icons, fields, filters, hierarchical destination picker, native dialogs, feedback and shared CSS. `dialog.js` constructs working-window chrome. `shared.css` lists the content-driven and allocated window dimensions. [Adjustment guide](ui.md#adjust-working-windows) |
 | `main/preload.cjs`, `main/app.cjs` | Named IPC operations, session checks, native file picker, OS Trash and app lifecycle. |
 | `main/library.cjs`, `main/files.cjs` | Validated paths, UTF-8 Markdown, atomic saves, ordinary folder operations, move reference updates, staged captures and filing. |
 | `main/tasks.cjs`, `main/plan.cjs` | Task dates, steps and recurrence, and Plan entry validation, ordering and history snapshots. |

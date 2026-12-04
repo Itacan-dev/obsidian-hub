@@ -1,0 +1,585 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "7f4acdeeb0cad8f450c967f44376f60f72def3037a7f557b7c5ceb2a82521ff2",
+    "app.css": "1745df0a14f0c49c0ca4802f7054f5ab2842f1f7c650dbfe337a82653fa6e479",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "windows": {
+    "1440-New project": {
+      "frame": [
+        512.5,
+        384.25,
+        415,
+        231.48
+      ],
+      "header": [
+        529.5,
+        411.25,
+        381,
+        38
+      ],
+      "body": [
+        529.5,
+        465.25,
+        381,
+        64.48
+      ],
+      "footer": [
+        529.5,
+        545.73,
+        381,
+        53
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 381,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 16.000000000000014,
+      "footerBelow": 16,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        892.5,
+        391.25,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        72.88,
+        72.88
+      ],
+      "focus": "Name"
+    },
+    "1440-Inbox": {
+      "frame": [
+        230,
+        150,
+        980,
+        700
+      ],
+      "header": [
+        247,
+        177,
+        946,
+        50.34
+      ],
+      "body": [
+        247,
+        243.34,
+        946,
+        520.66
+      ],
+      "footer": [
+        247,
+        780,
+        946,
+        53
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 946,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 16,
+      "footerBelow": 16,
+      "bodyBorder": "1px",
+      "radius": "12px",
+      "close": [
+        1175,
+        157,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        65.75
+      ],
+      "focus": "Captured text"
+    },
+    "1440-picker": {
+      "frame": [
+        440,
+        223.13,
+        560,
+        553.75
+      ],
+      "header": [
+        457,
+        250.13,
+        526,
+        38
+      ],
+      "body": [
+        457,
+        304.13,
+        526,
+        386.75
+      ],
+      "footer": [
+        457,
+        706.88,
+        526,
+        53
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 526,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 16,
+      "footerBelow": 16,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        965,
+        230.13,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        102.45,
+        102.45
+      ],
+      "focus": "Name",
+      "returnFocus": "\n  \n    \n    \n      HomeWorkspaceLast Fi"
+    },
+    "1440-Statistics": {
+      "frame": [
+        230,
+        105.02,
+        980,
+        789.97
+      ],
+      "header": [
+        247,
+        132.02,
+        946,
+        39
+      ],
+      "body": [
+        247,
+        187.02,
+        946,
+        690.97
+      ],
+      "footer": null,
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 946,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": null,
+      "footerAbove": null,
+      "footerBelow": null,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        1175,
+        112.02,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [],
+      "focus": "Close dialog"
+    },
+    "1440-Quick Add": {
+      "frame": [
+        440,
+        286.5,
+        560,
+        427
+      ],
+      "header": [
+        457,
+        313.5,
+        526,
+        50.34
+      ],
+      "body": [
+        457,
+        379.84,
+        526,
+        247.66
+      ],
+      "footer": [
+        457,
+        643.5,
+        526,
+        53
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 526,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 16.00000000000003,
+      "footerBelow": 16,
+      "bodyBorder": "1px",
+      "radius": "12px",
+      "close": [
+        965,
+        293.5,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        63.98,
+        116.22
+      ],
+      "focus": "Capture text"
+    },
+    "1440-Settings": {
+      "frame": [
+        390,
+        186.38,
+        660,
+        627.23
+      ],
+      "header": [
+        407,
+        213.38,
+        626,
+        38
+      ],
+      "body": [
+        407,
+        267.38,
+        626,
+        460.23
+      ],
+      "footer": [
+        407,
+        743.61,
+        626,
+        53
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 626,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 16,
+      "footerBelow": 16,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        1015,
+        193.38,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        129.13,
+        129.13,
+        129.13
+      ],
+      "focus": "Theme"
+    },
+    "600-New project": {
+      "frame": [
+        92.5,
+        153.59,
+        415,
+        212.8
+      ],
+      "header": [
+        109.5,
+        166.59,
+        381,
+        38
+      ],
+      "body": [
+        109.5,
+        216.59,
+        381,
+        74.75
+      ],
+      "footer": [
+        109.5,
+        303.34,
+        381,
+        50.05
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 381,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 11.999999999999972,
+      "footerBelow": 12,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        472.5,
+        160.59,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        83.22,
+        83.22
+      ],
+      "focus": "Name"
+    },
+    "600-Inbox": {
+      "frame": [
+        20.73,
+        39,
+        558.53,
+        442
+      ],
+      "header": [
+        37.73,
+        52,
+        524.53,
+        62.69
+      ],
+      "body": [
+        37.73,
+        126.69,
+        524.53,
+        279.27
+      ],
+      "footer": [
+        37.73,
+        417.95,
+        524.53,
+        50.05
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 524.53,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 11.990000000000009,
+      "footerBelow": 12,
+      "bodyBorder": "1px",
+      "radius": "12px",
+      "close": [
+        544.27,
+        46,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        74.2
+      ],
+      "focus": "Captured text"
+    },
+    "600-picker": {
+      "frame": [
+        20.73,
+        39,
+        558.53,
+        442
+      ],
+      "header": [
+        37.73,
+        52,
+        524.53,
+        38
+      ],
+      "body": [
+        37.73,
+        102,
+        524.53,
+        303.95
+      ],
+      "footer": [
+        37.73,
+        417.95,
+        524.53,
+        50.05
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 524.53,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 12,
+      "footerBelow": 12,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        544.27,
+        46,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        120.66,
+        120.66
+      ],
+      "focus": "Name",
+      "returnFocus": "\n  \n    \n    \n      HomeWorkspaceLast Fi"
+    },
+    "600-Statistics": {
+      "frame": [
+        20.73,
+        39,
+        558.53,
+        442
+      ],
+      "header": [
+        37.73,
+        52,
+        524.53,
+        138.86
+      ],
+      "body": [
+        37.73,
+        202.86,
+        524.53,
+        265.14
+      ],
+      "footer": null,
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 524.53,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": null,
+      "footerAbove": null,
+      "footerBelow": null,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        544.27,
+        46,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [],
+      "focus": "Close dialog"
+    },
+    "600-Quick Add": {
+      "frame": [
+        20.73,
+        46.5,
+        558.53,
+        427
+      ],
+      "header": [
+        37.73,
+        59.5,
+        524.53,
+        62.69
+      ],
+      "body": [
+        37.73,
+        134.19,
+        524.53,
+        264.27
+      ],
+      "footer": [
+        37.73,
+        410.45,
+        524.53,
+        50.05
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 524.53,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 11.990000000000009,
+      "footerBelow": 12,
+      "bodyBorder": "1px",
+      "radius": "12px",
+      "close": [
+        544.27,
+        53.5,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        71.95,
+        138.11
+      ],
+      "focus": "Capture text"
+    },
+    "600-Settings": {
+      "frame": [
+        20.73,
+        39,
+        558.53,
+        442
+      ],
+      "header": [
+        37.73,
+        52,
+        524.53,
+        38
+      ],
+      "body": [
+        37.73,
+        102,
+        524.53,
+        303.95
+      ],
+      "footer": [
+        37.73,
+        417.95,
+        524.53,
+        50.05
+      ],
+      "footerPresent": true,
+      "alert": null,
+      "contentWidth": 524.53,
+      "rule": null,
+      "headerAbove": null,
+      "headerBelow": null,
+      "footerStroke": 1,
+      "footerAbove": 12,
+      "footerBelow": 12,
+      "bodyBorder": "0px",
+      "radius": "12px",
+      "close": [
+        544.27,
+        46,
+        28,
+        28
+      ],
+      "icon": null,
+      "footerWidths": [
+        154.44,
+        154.44,
+        154.44
+      ],
+      "focus": "Theme"
+    }
+  }
+}

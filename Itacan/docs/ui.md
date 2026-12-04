@@ -35,6 +35,22 @@ All six main headings use the same source. The root values below are CSS pixels 
 
 For example, set `document.documentElement.style.setProperty('--panel-rule-inset','28px')` in DevTools, then use `removeProperty('--panel-rule-inset')` on the same style to restore the baseline. Compare the Files browser, a Task row and an open Task window. The existing lower-track allowance already includes the header. Inspect the measured body position before editing dashboard sizing. [Reversible renderer trials](phase-5/implementation-5-2/results.json)
 
+### Adjust working windows
+
+Start at **Working-window envelopes** in shared CSS. An omitted `--dialog-height` means content-driven. Set a height on the individual body selector when changing filters, tabs or folders should preserve working space. The native form keeps its header and action group visible while the body or a feature pane scrolls. [Shared CSS](../renderer/ui/shared.css) · [Native form and footer allocator](../renderer/ui/dialog.js)
+
+| What to change | Edit and verify |
+| --- | --- |
+| Identity | Choose the semantic `symbol` in the feature. Edit its drawing in the [catalogue](../renderer/ui/elements.js). `--dialog-identity-icon-size` is 32 px, `--dialog-identity-gap` 12 px and `--dialog-subtitle-gap` 4 px. The header uses the window, support and metadata type roles. The close target has its own 28 px minimum. Check a short title, a title with a date and Statistics with its filters. |
+| Line length | `--dialog-inline-inset` is 16 px from the inside of the frame on both sides. The header rule and footer border span that entire width, even with one short action. Try 28 px on the dialog. Both ends move 12 px and its outer width stays put. |
+| Header and footer edges | Each of `--dialog-header-rule-` and `--dialog-footer-rule-` has three suffixes, `thickness`, `above` and `below`. Both start with a 1 px stroke and 16 px Comfortable or 12 px Compact on either side. Edit the one property for the desired edge. Measure header-to-rule, rule-to-body, body/error-to-footer and footer-rule-to-buttons. Panel and row rules have their own owners. |
+| Content-driven dimensions | The ordinary width is 415 px for Name and short confirmations. The wide fallback is 680 px. Named widths include Task 560, Report 720, report workspace chooser 740 and Statistics 980. Omit a height for intrinsic growth. Add report entries and inspect its footer at the cap. Statistics has a scrolling region under its filters and no footer. |
+| Allocated dimensions | Edit the matching `.dialog:has(…)` rule. Inbox starts at 980 × 700, Quick Add at 560 × 427, location picker at 560 × 554 and Settings at 660 × 640. The Task location picker has a 680 px width override. Current daily Plan uses a 554 px height, Plan item picker 680 px. Historical Plan sizing remains content-driven. Resize the selected consumer and change its contents. |
+| Viewport and scrolling | `--dialog-viewport-inline-gap` is 16 px per side and `--dialog-viewport-block-gap` is 24 px per side. The ordinary height cap is the smallest of 900 px, 85% of the viewport and viewport height less both gaps. The Plan family retains its own 680 px cap. Adjust inner pane layout in the feature CSS. Check close, keyboard access, error visibility and the last action at constrained height and enlarged text. |
+| Footer hierarchy | Supply `leadingControl`, `footerControls` or `actions` when they have real operations. Use the existing action appearance and primary flags. A single action stays intrinsic. The peer allocator chooses equal widths, intrinsic widths or wrapped rows as available space changes. [Button adjustment guide](#adjust-buttons) |
+
+For a reversible trial, open Inbox and run `document.documentElement.style.setProperty('--dialog-header-rule-below','22px')` in DevTools. Restore with `document.documentElement.style.removeProperty('--dialog-header-rule-below')`. To try another Inbox height, set `--dialog-height` on the open dialog itself, then remove that property. Compare both edges and an underlying dashboard panel rule before and after. [Real renderer trials and geometry](phase-5/implementation-5-3/README.md#adjustment-trials)
+
 ### Other shared adjustments
 
 Choose the smallest scope that covers the intended consumers. A global edit can affect every screen, a component-family edit follows one kind of control across screens, and a feature edit applies to its own composition. After editing an owner, inspect another consumer and a compact or dark case where relevant. The [Phase 1 captures](baselines/0.4.0-internal.1/README.md#screenshot-inventory) provide comparison points.
@@ -46,7 +62,7 @@ Choose the smallest scope that covers the intended consumers. A global edit can 
 | Command dimensions · SPACE-03 | Edit the ordinary or compact minimum and the matching padding in [shared.css](../renderer/ui/shared.css). Check the short and multiline controls in the lab. | The dialog footer specializes inline padding. |
 | Boundary dimensions · BORDER-01–07 | Adjust the named family at its [authoritative edit point](#adjust-boundary-geometry). | Full-dashboard and rail panels have independent owners. |
 | Dashboard header alignment · SPACE-02 | Use the [panel-header adjustment paths](#adjust-dashboard-panel-headers). | The document rail retains its 12 px inset. |
-| Modal separator spacing · SPACE-02 | Edit the shared separator clearance. The footer and opt-in divided body each own their adjacent edges. | Window width, body overflow and workflows remain feature-owned. |
+| Modal separator spacing · SPACE-02 | Edit the header or footer rule's individual clearance in the [working-window guide](#adjust-working-windows). | Each window has its own size entry. Features own their internal panes and workflows. |
 | Dashboard allocation · SPACE-04/07 | Adjust the common canvas and responsive tracks in [shared.css](../renderer/ui/shared.css). | Home and workspaces own spans within the shared tracks. |
 
 ### Adjust spacing and sizing
@@ -62,7 +78,7 @@ Values below are CSS pixels. Density pairs list Comfortable first. The common ed
 | List density | `--list-row-padding` (8/4) | Tasks, history, Plan list entries, Inbox and file rows. Single-line selectable file and Inbox rows preserve their existing target floor. Features own inline padding and metadata. |
 | Controls | `--command-min`, `--command-compact-min`, `.button`, `.compact-command`, `.dialog-actions > .button`, and the native field rule | Inspect actual rendered targets and multiline growth. Content actions use their body-text height and wrapping. The checkbox label has its own `--check-target-min`. |
 | Full panels | `--panel-inset`, `--panel-header-top`, `--panel-header-min` and the four `--panel-rule-*` values | Equivalent dashboard titles align on the first row. Wrapped controls use body room inside their panel. Files keeps a full-width explorer below the inset rule. |
-| Modal | `--dialog-inline-inset`, `--separator-clearance`, `.dialog-actions`, `.divided-body` | Measure both sides from the rendered separator edge. Include parent margin and padding. In a scrolling window use the visible scroll viewport as the adjacent region. |
+| Modal | `--dialog-inline-inset`, `--dialog-header-rule-*`, `--dialog-footer-rule-*` | Measure both sides from the rendered line. Use the visible body or error region as the adjacent edge. |
 | Dashboard header rhythm | `--cover-nav-gap` (12), `--nav-title-gap` (14), `--title-subtitle-gap` (4), `--title-search-gap` (14) | Each adjacent pair has its own owner. These values apply in either density. |
 | Title and search allocation | `--dashboard-title-min` (54), `--dashboard-search-min` (44), `.dashboard-heading`, `.dashboard-context` | Title allocation includes at least one supporting-text line at the current preference. Search shares the row minimum with its input. Contents may wrap. |
 | Search→panel and both panel gaps | `--panel-gap` (12/9) | Change **one value** to move all three distances. Workspace summary rows inherit it. |
@@ -144,7 +160,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
 | Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` maps the summary panels onto those tracks using subgrid. `progress/heatmap.js` and `progress/heatmap.css` own calendar cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and history placement. |
-| Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights, dialog heights and Statistics columns in `progress/progress.css`. Rating descriptions live beside the rating controls. |
+| Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights and Statistics columns in `progress/progress.css`. Adjust the outer windows in `ui/shared.css`. Rating descriptions live beside the rating controls. |
 | Tabs, split panes or contextual file tree | `workspace/desk.js` owns tab actions. `workspace/splits.js` places pane hosts around shared dividers. `workspace/desk.css` sets the responsive rail width, Files and Tasks allocation, tab height, pane minima and split overflow. `workspace/tree.js` owns folder navigation. |
 | Sortable cards, folders, steps, Plan entries and presets | `ui/reorder.js` handles insertion and keyboard order. Each feature supplies its own save action. Change the focus, selection and insertion styles in `ui/shared.css`. |
 | File and tab drops | `workspace/file-drag.js` handles folder targets. `workspace/pane-drop.js` determines tab insertion and pane edges. `workspace/desk.css` paints the pane previews and per-tab close controls. |
@@ -161,7 +177,7 @@ Use a native button with a meaningful action label. The shared helper applies st
 const header = panelHeader('Tasks', {create: panelCreate('Add task', addTask)});
 ```
 
-For a dialog, pass a title, an optional description, the feature's form content and its actions to `showDialog`. Set the intended width and, for fixed work areas, height in the feature stylesheet through `--dialog-width` and `--dialog-height`. An action can validate and save before dismissal. Failures appear in the dialog and leave its inputs available. The feature owns the result and decides what to save. A layout adjustment belongs in feature CSS. A shared style change belongs in the common stylesheet.
+For a dialog, pass a title, optional semantic symbol, description or contextual content, the feature's form body and its actions to `showDialog`. Set the intended width and any allocated height in the common window dimension map. An action can validate and save before dismissal. Failures appear in the dialog and leave its inputs available. The feature owns its body, result and persistence. [Working-window adjustment paths](#adjust-working-windows)
 
 Run `npm start` and open the sample library to inspect Home, the folder listing and a document. Try Tab, Escape, the Save shortcut, a narrow window and the disabled Save state. Restart the development app after editing source to rebuild the renderer.
 

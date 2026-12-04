@@ -1,10 +1,10 @@
 # Implementation strategy for Product review
 
-**Product approved the architecture, strategy and Phase 5.1. Phase 5.2 is implemented for review.** Retain the current shell composition and bottom bar. The tracks share an equal calibrated adjustment and remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
+**Product approved the architecture, strategy, Phase 5.1 and Phase 5.2. Phase 5.3 is implemented for review.** Retain the approved shell, idle bar, panel headers, icon mappings, separators and reflow. Track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
 
 ## Phase 5 · Establish the shared structure
 
-The [Phase 5.1 review](../implementation-5-1/README.md) records the first implementation. The [Phase 5.2 review](../implementation-5-2/README.md) records the actual slot construction, header cost and working operations. Phase 5.3 and subsequent subdivisions await separate authorization.
+The [Phase 5.1 review](../implementation-5-1/README.md) records the shell. The [Phase 5.2 review](../implementation-5-2/README.md) records the panel header cost and working operations. The [Phase 5.3 review](../implementation-5-3/README.md) records the shared window chrome, layout and lifecycle checks. Phase 5.4 awaits separate authorization.
 
 | Suggested batch | What to deliver and why it belongs here | Verification and exit |
 | --- | --- | --- |

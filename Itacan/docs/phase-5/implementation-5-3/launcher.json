@@ -1,0 +1,28 @@
+{
+  "launcher": "Open Itacan.cmd",
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "freshProfile": true,
+  "library": "Bundled Field Library (disposable copy)",
+  "windows": {
+    "New project": {
+      "identity": "windowName",
+      "headerRule": true,
+      "footer": true
+    },
+    "Inbox": {
+      "identity": "windowInbox",
+      "headerRule": true,
+      "footer": true
+    },
+    "Statistics": {
+      "identity": "windowStatistics",
+      "headerRule": true,
+      "footer": false
+    }
+  },
+  "served": {
+    "app.js": "0a9cf0bb06e6c7d19173741301e9e6e35e151d37a2d768ef4a7ccddc9c1bd492",
+    "app.css": "5b1aa3756667c4c59a4dfa0302fc345a3719a2edb795cceeb2d1ad3268ca3c84",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

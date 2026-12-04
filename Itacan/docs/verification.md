@@ -1,5 +1,11 @@
 # Itacan verification
 
+## Phase 5.3 working-window chrome · 5 December 2026
+
+The production renderer exercised intrinsic Name, allocated Inbox and footerless Statistics in Classic Light, both densities and Standard and Extra large text. At the native Windows minimum (680 × 480), Inbox fit the 664 × 415 client area with its footer visible. Additional renderer stress cases reached 390 × 480. Six independent separator trials restored their original geometry. A live filename collision verified preserved inputs, stationary actions and retry. The nested Inbox focus correction covers the direct detail action, row context menu, destructive cancellation and surviving selection after filing. The ordinary Windows launcher opened all three representative windows and matched the release renderer's served HTML, CSS and JavaScript. All 34 domain and foundation tests, all 120 laboratory appearance combinations, deterministic Preset saving and the existing commitment regression passed. [Eight screenshots and measurements](phase-5/implementation-5-3/README.md) · [Renderer results](phase-5/implementation-5-3/results.json) · [Launcher identity](phase-5/implementation-5-3/launcher.json)
+
+The existing navigation-position, scoped-search, navigation-close and intermittent Project-card reordering qualifications remain open. Native tooltip timing and Narrator spoken wording retain their documented limits. [Previous verification and scope](phase-5/implementation-5-2/README.md#verification-and-limits)
+
 ## Phase 5.2 panel construction · 4 December 2026
 
 The [production review](phase-5/implementation-5-2/README.md) includes seven actual screenshots, matched Phase 5.1 geometry, true-center and fallback measurements, independent rule adjustments against a live Task window, and real creation, retry and sort checks. It records the constrained Files focus correction and passing keyboard checks at 820 and 960 px. The ordinary Windows launcher served the same renderer bytes. All 34 domain and foundation tests and all 120 laboratory appearance combinations passed. The broad desktop run again reached the recorded scoped-search timeout. [Renderer evidence](phase-5/implementation-5-2/results.json) · [Launcher identity](phase-5/implementation-5-2/launcher.json)
