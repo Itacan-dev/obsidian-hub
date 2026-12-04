@@ -1,0 +1,19 @@
+{
+  "launcher": "Open Itacan.cmd",
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "freshProfile": true,
+  "library": "Bundled Field Library (disposable copy)",
+  "home": [
+    "Calendar",
+    "Plan",
+    "Tasks",
+    "Workspaces",
+    "Progress"
+  ],
+  "filesMenu": "root restriction and Escape focus return passed",
+  "served": {
+    "app.js": "7f4acdeeb0cad8f450c967f44376f60f72def3037a7f557b7c5ceb2a82521ff2",
+    "app.css": "1745df0a14f0c49c0ca4802f7054f5ab2842f1f7c650dbfe337a82653fa6e479",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

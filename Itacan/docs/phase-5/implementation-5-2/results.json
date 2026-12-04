@@ -1,0 +1,1107 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "7f4acdeeb0cad8f450c967f44376f60f72def3037a7f557b7c5ceb2a82521ff2",
+    "app.css": "1745df0a14f0c49c0ca4802f7054f5ab2842f1f7c650dbfe337a82653fa6e479",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "screens": {
+    "1440-Home": {
+      "tracks": "376px 460px",
+      "gap": "12px",
+      "panels": {
+        "Calendar": {
+          "box": [
+            32,
+            459.03,
+            445.66,
+            376
+          ],
+          "header": [
+            33,
+            466.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Plan": {
+          "box": [
+            489.66,
+            459.03,
+            445.67,
+            376
+          ],
+          "header": [
+            490.66,
+            466.03,
+            443.67,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            947.33,
+            459.03,
+            445.66,
+            376
+          ],
+          "header": [
+            948.33,
+            466.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Workspaces": {
+          "box": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "header": [
+            33,
+            854.03,
+            901.33,
+            45
+          ],
+          "bodyTop": 96
+        },
+        "Progress": {
+          "box": [
+            947.33,
+            847.03,
+            445.66,
+            460
+          ],
+          "header": [
+            948.33,
+            854.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        1355,
+        1440,
+        45
+      ]
+    },
+    "1440-Project": {
+      "tracks": "376px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            32,
+            459.03,
+            903.33,
+            848
+          ],
+          "header": [
+            33,
+            466.03,
+            901.33,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            947.33,
+            459.03,
+            445.66,
+            376
+          ],
+          "header": [
+            948.33,
+            466.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            947.33,
+            847.03,
+            445.66,
+            460
+          ],
+          "header": [
+            948.33,
+            854.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        1355,
+        1440,
+        45
+      ]
+    },
+    "1440-Resource": {
+      "tracks": "376px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            32,
+            459.03,
+            903.33,
+            848
+          ],
+          "header": [
+            33,
+            466.03,
+            901.33,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            947.33,
+            459.03,
+            445.66,
+            376
+          ],
+          "header": [
+            948.33,
+            466.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            947.33,
+            847.03,
+            445.66,
+            460
+          ],
+          "header": [
+            948.33,
+            854.03,
+            443.66,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        1355,
+        1440,
+        45
+      ]
+    },
+    "960-Home": {
+      "tracks": "376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Calendar": {
+          "box": [
+            24,
+            459.03,
+            442.5,
+            376
+          ],
+          "header": [
+            25,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Plan": {
+          "box": [
+            478.5,
+            459.03,
+            442.5,
+            376
+          ],
+          "header": [
+            479.5,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            24,
+            847.03,
+            442.5,
+            376
+          ],
+          "header": [
+            25,
+            854.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Workspaces": {
+          "box": [
+            24,
+            1235.03,
+            897,
+            460
+          ],
+          "header": [
+            25,
+            1242.03,
+            895,
+            45
+          ],
+          "bodyTop": 96
+        },
+        "Progress": {
+          "box": [
+            24,
+            1707.03,
+            442.5,
+            460
+          ],
+          "header": [
+            25,
+            1714.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        805,
+        960,
+        45
+      ]
+    },
+    "960-Project": {
+      "tracks": "376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            24,
+            459.03,
+            442.5,
+            1708
+          ],
+          "header": [
+            25,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            478.5,
+            459.03,
+            442.5,
+            764
+          ],
+          "header": [
+            479.5,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            478.5,
+            1235.03,
+            442.5,
+            932
+          ],
+          "header": [
+            479.5,
+            1242.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        805,
+        960,
+        45
+      ]
+    },
+    "960-Resource": {
+      "tracks": "376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            24,
+            459.03,
+            442.5,
+            1708
+          ],
+          "header": [
+            25,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            478.5,
+            459.03,
+            442.5,
+            764
+          ],
+          "header": [
+            479.5,
+            466.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            478.5,
+            1235.03,
+            442.5,
+            932
+          ],
+          "header": [
+            479.5,
+            1242.03,
+            440.5,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        805,
+        960,
+        45
+      ]
+    },
+    "560-Home": {
+      "tracks": "376px 376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Calendar": {
+          "box": [
+            16,
+            459.03,
+            513,
+            376
+          ],
+          "header": [
+            17,
+            466.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Plan": {
+          "box": [
+            16,
+            847.03,
+            513,
+            376
+          ],
+          "header": [
+            17,
+            854.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            16,
+            1235.03,
+            513,
+            376
+          ],
+          "header": [
+            17,
+            1242.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Workspaces": {
+          "box": [
+            16,
+            1623.03,
+            513,
+            460
+          ],
+          "header": [
+            17,
+            1630.03,
+            511,
+            45
+          ],
+          "bodyTop": 96
+        },
+        "Progress": {
+          "box": [
+            16,
+            2095.03,
+            513,
+            460
+          ],
+          "header": [
+            17,
+            2102.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        725,
+        560,
+        45
+      ]
+    },
+    "560-Project": {
+      "tracks": "376px 376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            16,
+            459.03,
+            513,
+            764
+          ],
+          "header": [
+            17,
+            466.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            16,
+            1235.03,
+            513,
+            376
+          ],
+          "header": [
+            17,
+            1242.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            16,
+            1623.03,
+            513,
+            932
+          ],
+          "header": [
+            17,
+            1630.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        725,
+        560,
+        45
+      ]
+    },
+    "560-Resource": {
+      "tracks": "376px 376px 376px 460px 460px",
+      "gap": "12px",
+      "panels": {
+        "Files": {
+          "box": [
+            16,
+            459.03,
+            513,
+            764
+          ],
+          "header": [
+            17,
+            466.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Tasks": {
+          "box": [
+            16,
+            1235.03,
+            513,
+            376
+          ],
+          "header": [
+            17,
+            1242.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        },
+        "Progress": {
+          "box": [
+            16,
+            1623.03,
+            513,
+            932
+          ],
+          "header": [
+            17,
+            1630.03,
+            511,
+            45
+          ],
+          "bodyTop": 52
+        }
+      },
+      "bar": [
+        0,
+        725,
+        560,
+        45
+      ]
+    }
+  },
+  "align": {
+    "ordinary": {
+      "row": 415.66,
+      "rowHeight": 36,
+      "identity": 90.36,
+      "center": 106.72,
+      "required": 303.44,
+      "centerError": 0,
+      "leftError": 0,
+      "secondRow": false,
+      "stacked": false
+    },
+    "trials": [
+      {
+        "density": "Comfortable",
+        "size": "Standard",
+        "delta": 3,
+        "row": 306,
+        "rowHeight": 36,
+        "identity": 90.36,
+        "center": 106.72,
+        "required": 303.44,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Comfortable",
+        "size": "Standard",
+        "delta": -3,
+        "row": 300,
+        "rowHeight": 76,
+        "identity": 90.36,
+        "center": 106.72,
+        "required": 303.44,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      },
+      {
+        "density": "Comfortable",
+        "size": "Large",
+        "delta": 3,
+        "row": 335,
+        "rowHeight": 36,
+        "identity": 99.2,
+        "center": 117.47,
+        "required": 331.88,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Comfortable",
+        "size": "Large",
+        "delta": -3,
+        "row": 329,
+        "rowHeight": 76,
+        "identity": 99.2,
+        "center": 117.47,
+        "required": 331.88,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      },
+      {
+        "density": "Comfortable",
+        "size": "Extra large",
+        "delta": 3,
+        "row": 363,
+        "rowHeight": 37.05,
+        "identity": 108.03,
+        "center": 128.2,
+        "required": 360.27,
+        "centerError": -0.01,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Comfortable",
+        "size": "Extra large",
+        "delta": -3,
+        "row": 357,
+        "rowHeight": 77.05,
+        "identity": 108.03,
+        "center": 128.2,
+        "required": 360.27,
+        "centerError": -0.01,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      },
+      {
+        "density": "Compact",
+        "size": "Standard",
+        "delta": 3,
+        "row": 306,
+        "rowHeight": 36,
+        "identity": 90.36,
+        "center": 106.72,
+        "required": 303.44,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Compact",
+        "size": "Standard",
+        "delta": -3,
+        "row": 300,
+        "rowHeight": 76,
+        "identity": 90.36,
+        "center": 106.72,
+        "required": 303.44,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      },
+      {
+        "density": "Compact",
+        "size": "Large",
+        "delta": 3,
+        "row": 335,
+        "rowHeight": 36,
+        "identity": 99.2,
+        "center": 117.47,
+        "required": 331.88,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Compact",
+        "size": "Large",
+        "delta": -3,
+        "row": 329,
+        "rowHeight": 76,
+        "identity": 99.2,
+        "center": 117.47,
+        "required": 331.88,
+        "centerError": 0,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      },
+      {
+        "density": "Compact",
+        "size": "Extra large",
+        "delta": 3,
+        "row": 363,
+        "rowHeight": 37.05,
+        "identity": 108.03,
+        "center": 128.2,
+        "required": 360.27,
+        "centerError": -0.01,
+        "leftError": 0,
+        "secondRow": false,
+        "stacked": false
+      },
+      {
+        "density": "Compact",
+        "size": "Extra large",
+        "delta": -3,
+        "row": 357,
+        "rowHeight": 77.05,
+        "identity": 108.03,
+        "center": 128.2,
+        "required": 360.27,
+        "centerError": -0.01,
+        "leftError": 0,
+        "secondRow": true,
+        "stacked": true
+      }
+    ],
+    "constrained": {
+      "viewport": 1100,
+      "row": 307.33,
+      "rowHeight": 77.05,
+      "identity": 108.03,
+      "center": 128.2,
+      "required": 360.27,
+      "centerError": 0,
+      "leftError": 0,
+      "secondRow": true,
+      "stacked": true,
+      "firstLine": [
+        12.328125,
+        12.328125,
+        12.328125
+      ]
+    },
+    "bothOccupied": [
+      {
+        "width": 400,
+        "left": 90.359375,
+        "center": 106.71875,
+        "right": 36,
+        "error": 0,
+        "stacked": false
+      },
+      {
+        "width": 400,
+        "left": 90.359375,
+        "center": 106.71875,
+        "right": 128,
+        "error": 0,
+        "stacked": false
+      },
+      {
+        "width": 330,
+        "left": 90.359375,
+        "center": 106.71875,
+        "right": 128,
+        "error": 0,
+        "stacked": true
+      }
+    ]
+  },
+  "identities": [
+    {
+      "title": "Calendar",
+      "intent": "panelCalendar",
+      "decoration": "true",
+      "left": 0,
+      "right": null,
+      "hit": null,
+      "action": null,
+      "titleHint": null,
+      "center": true,
+      "layout": "flex",
+      "rules": 1
+    },
+    {
+      "title": "Plan",
+      "intent": "panelPlan",
+      "decoration": "true",
+      "left": 0,
+      "right": 0,
+      "hit": [
+        36,
+        36
+      ],
+      "action": "New plan",
+      "titleHint": "New plan",
+      "center": false,
+      "layout": "flex",
+      "rules": 1
+    },
+    {
+      "title": "Tasks",
+      "intent": "panelTasks",
+      "decoration": "true",
+      "left": 0,
+      "right": 0,
+      "hit": [
+        36,
+        36
+      ],
+      "action": "Add task",
+      "titleHint": "Add task",
+      "center": false,
+      "layout": "flex",
+      "rules": 1
+    },
+    {
+      "title": "Workspaces",
+      "intent": "panelWorkspaces",
+      "decoration": "true",
+      "left": 0,
+      "right": null,
+      "hit": null,
+      "action": null,
+      "titleHint": null,
+      "center": false,
+      "layout": "flex",
+      "rules": 1
+    },
+    {
+      "title": "Progress",
+      "intent": "panelProgress",
+      "decoration": "true",
+      "left": 0,
+      "right": 0,
+      "hit": [
+        36,
+        36
+      ],
+      "action": "Create progress report",
+      "titleHint": "Create progress report",
+      "center": false,
+      "layout": "flex",
+      "rules": 1
+    }
+  ],
+  "collections": {
+    "open": {
+      "height": 460,
+      "scrollHeight": 458,
+      "inner": 458,
+      "projectTop": 96,
+      "projectHeight": 154,
+      "resourceEnd": 428,
+      "resourceHeading": 264.546875
+    },
+    "hidden": {
+      "height": 460,
+      "scrollHeight": 458,
+      "inner": 458,
+      "projectTop": 96,
+      "projectHeight": 308,
+      "resourceEnd": null,
+      "resourceHeading": 418.546875
+    },
+    "narrow": {
+      "visible": {
+        "height": 512,
+        "scrollHeight": 510,
+        "inner": 510,
+        "projectTop": 150.09375,
+        "projectHeight": 154,
+        "resourceEnd": 478.09375,
+        "resourceHeading": 312.125
+      },
+      "tracks": "428px 428px 428px 512px 512px",
+      "hidden": {
+        "height": 512,
+        "scrollHeight": 510,
+        "inner": 510,
+        "projectTop": 150.09375,
+        "projectHeight": 308,
+        "resourceEnd": null,
+        "resourceHeading": 466.125
+      },
+      "editedTracks": "444px 444px 444px 528px 528px"
+    }
+  },
+  "files": {
+    "intent": "panelFiles",
+    "center": false,
+    "layout": "flex",
+    "right": 0,
+    "target": [
+      36,
+      36
+    ],
+    "duplicateSeam": "0px",
+    "failedCreation": "ENOENT: no such file or directory, lstat 'C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-panel-vmtbui\\Field station\\Projects\\Canopy survey\\Review'",
+    "sort": [
+      [
+        "Modified",
+        "descending"
+      ],
+      [
+        "Modified",
+        "ascending"
+      ],
+      [
+        "Created",
+        "descending"
+      ],
+      [
+        "Created",
+        "ascending"
+      ],
+      [
+        "Name",
+        "ascending"
+      ],
+      [
+        "Name",
+        "descending"
+      ]
+    ],
+    "sortViewport": {
+      "width": 219,
+      "content": 280
+    },
+    "revealedAt960": {
+      "left": 399.671875,
+      "right": 465.984375,
+      "start": 190,
+      "end": 465.5,
+      "scroll": 4,
+      "visible": 276,
+      "content": 280
+    },
+    "overlappingCreation": "One folder from menu activation and an overlapping create shortcut."
+  },
+  "separators": {
+    "original": {
+      "rule": [
+        1,
+        14,
+        14,
+        4,
+        4
+      ],
+      "frame": [
+        32,
+        459.03125,
+        903.328125,
+        848
+      ],
+      "tracks": "376px 460px",
+      "bar": [
+        0,
+        1355,
+        1440,
+        45
+      ],
+      "internal": [
+        "1px",
+        "1px",
+        5
+      ],
+      "window": [
+        440,
+        444.84375,
+        560,
+        510.296875
+      ],
+      "footer": [
+        457,
+        885.140625,
+        526,
+        53
+      ],
+      "footerBorder": "1px"
+    },
+    "trials": [
+      {
+        "property": "--panel-rule-thickness",
+        "value": 4,
+        "rule": [
+          4,
+          14,
+          14,
+          4,
+          4
+        ]
+      },
+      {
+        "property": "--panel-rule-inset",
+        "value": 28,
+        "rule": [
+          1,
+          28,
+          28,
+          4,
+          4
+        ]
+      },
+      {
+        "property": "--panel-rule-above",
+        "value": 12,
+        "rule": [
+          1,
+          14,
+          14,
+          12,
+          4
+        ]
+      },
+      {
+        "property": "--panel-rule-below",
+        "value": 15,
+        "rule": [
+          1,
+          14,
+          14,
+          4,
+          15
+        ]
+      }
+    ],
+    "filesOnly": {
+      "below": 13,
+      "taskRow": {
+        "x": 962.328125,
+        "y": 511.03125,
+        "width": 400.65625,
+        "height": 53.296875
+      }
+    }
+  }
+}

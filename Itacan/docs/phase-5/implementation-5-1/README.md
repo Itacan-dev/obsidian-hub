@@ -1,5 +1,7 @@
 # Phase 5.1 · Dashboard allocation and shell
 
+**Subsequent Product decision.** Product approved the Phase 5.1 implementation and retained the shell composition and bottom-bar appearance. Dashboard track dimensions remain provisional through evaluation of the reconstructed panel contents. The original measurements and review below are retained. [Phase 5.2 follow-up](../implementation-5-2/README.md)
+
 **Ready for Product review, 4 December 2026.** Home, full Project and full Resource now take their panel sizes from one CSS grid. Settings → Files & Data switches libraries, and a Project card’s context menu manages its Resource folder attachments. The large-screen calibration is 376 px above 460 px. Pixel values, card artwork fit and the idle bar’s optical balance are provisional. [Approved strategy](../reconciliation/implementation-plan.md) · [Manual adjustment guide](../../ui.md#adjust-the-phase-51-dashboard)
 
 ## Actual renderer screenshots

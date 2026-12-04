@@ -2,6 +2,8 @@
 
 ## Current standalone decisions · 4 December 2026
 
+**Phase 5.1 accepted.** Retain the shell composition and bottom-bar appearance. Product deferred track calibration until the reconstructed panel anatomy and contents can be assessed together and commissioned Phase 5.2 only. The compact B1–B3 implementation is ready for that review. [Phase 5.2 evidence](implementation-5-2/README.md)
+
 **Subsequent implementation approval.** Product approved the proposed architecture and sequence and authorized Phase 5.1. Switch library belongs in Settings → Files & Data. Individual Project attachments belong in the Project card context menu. Category-level Resource folder configuration belongs in the Project category management interface when that workflow is built. Establish functioning replacement routes before removing existing access. Apply the same calibrated design adjustment to both full-dashboard tracks. Keep geometry controls few, documented and separate from user preferences.
 
 Product completed the A → B → E → C → D review after the investigation at `868ba6b`. This table governs the disposition of **all 23 historical IDs** below. The dated rows following it preserve their original meaning for Hub and the investigated build. An approved target still requires implementation authorization. The full [Product specification and appendices](reconciliation/product-specification.md), [owner map](reconciliation/architecture.md) and [implementation sequence](reconciliation/implementation-plan.md) distinguish those states.

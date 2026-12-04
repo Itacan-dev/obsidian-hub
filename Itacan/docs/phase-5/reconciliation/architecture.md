@@ -1,6 +1,6 @@
 # Proposed structural architecture
 
-**Product approval, 4 December 2026.** The strategy and initial equal-change track principle are approved. Phase 5.1 is the authorized implementation slice. The recommendation below records the rationale and provisional calibrations. The [decision register](../decisions.md) records the confirmed access points.
+**Product approval, 4 December 2026.** The strategy, equal-change track principle and Phase 5.1 shell implementation are approved. Phase 5.2 applies the header architecture across the compact panels. The track sizes remain provisional. The reconstruction rationale below retains its historical estimates. [Decision register](../decisions.md) · [Implemented header and measured cost](../implementation-5-2/README.md)
 
 **Recommendation for review.** Keep Electron, the plain JavaScript renderer, CSS custom properties, native controls and the existing per-library command/refresh pipeline. Add shared construction where two actual views need the same structure. A dashboard-local controller is justified for expansion because sibling panels share focus, geometry and cancellation. The settled Product designs do not require a general layout engine, new state store, component framework or a registry of every item type. [Governing architecture](../../design-system.md) · [Current service map](../../architecture.md) · [Complete specification](product-specification.md)
 

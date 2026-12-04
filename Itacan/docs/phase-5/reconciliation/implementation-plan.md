@@ -1,10 +1,10 @@
 # Implementation strategy for Product review
 
-**Product approved the architecture and strategy. Phase 5.1 is authorized.** Review the footprint and route preservation on real screens before authorizing 5.2. The initial sizing rule applies an equal calibrated adjustment to the two dashboard tracks with a small number of documented inputs. [Implementation owners and adjustment paths](architecture.md) · [Approved product specification](product-specification.md)
+**Product approved the architecture, strategy and Phase 5.1. Phase 5.2 is implemented for review.** Retain the current shell composition and bottom bar. The tracks share an equal calibrated adjustment and remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
 
 ## Phase 5 · Establish the shared structure
 
-The [Phase 5.1 review](../implementation-5-1/README.md) records the first implementation and its provisional calibration. Subsequent subdivisions await separate authorization.
+The [Phase 5.1 review](../implementation-5-1/README.md) records the first implementation. The [Phase 5.2 review](../implementation-5-2/README.md) records the actual slot construction, header cost and working operations. Phase 5.3 and subsequent subdivisions await separate authorization.
 
 | Suggested batch | What to deliver and why it belongs here | Verification and exit |
 | --- | --- | --- |

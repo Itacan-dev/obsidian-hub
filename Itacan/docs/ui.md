@@ -14,11 +14,26 @@ The following values are provisional CSS pixels. Edit the card inputs at the roo
 | Resource height | Change `--resource-card-height` from 118 px. | At 130 px, each track gains 12 px. A 90 px square has 20 px on its top, bottom and leading edges. Files gains 24 px in the ordinary two-track layout. |
 | Preferred square | Change `--resource-art-preferred` from 90 px. | The actual square, derived inset and label region update together. The strip gives the complete label its natural width. At the 48 px art minimum the strip can scroll. Dashboard heights stay steady. [Card layout](../renderer/home/home.css) |
 | Shared height and hierarchy | Edit the 204 px chrome allowance in `--bottom-row`, or the 84 px difference in `--top-row`. Within 36 em of dashboard width, `--wrapped-header-room` adds one header minimum plus one spacing step. | Editing the allowance moves both tracks equally. Editing the difference changes the upper track. The 1000/700 px grid rules and [workspace subgrid](../renderer/workspace/workspace.css) allocate their spans from the same pair. |
-| Protected clearances | Use the existing header inset/minimum/clearance, collection and card gaps, and `--panel-gap`. The Home strips reserve `--strip-scroll-clearance` for their own scrollbar. | Filtering an overflowing row to an empty one keeps the next section in place. Check both densities and both Resources states. |
+| Protected clearances | Use the [panel-header controls](#adjust-dashboard-panel-headers), collection and card gaps, and `--panel-gap`. The Home strips reserve `--strip-scroll-clearance` for their own scrollbar. | Filtering an overflowing row to an empty one keeps the next section in place. Check both densities and both Resources states. |
 | Navigation and search | Set `--dashboard-nav-align` to `end`, `center` or `start`. The route group takes its widest label. Edit `.dashboard-context input` for the surface and `--dashboard-search-min` for height. | All full dashboards share alignment. Search and panel edges coincide. The document rail keeps its own arrangement. |
 | Idle bar | Edit `--bar-height`, `--bar-target`, `--bar-glyph` and `--bar-gap` independently. Initial values are 45, 36, 24 and 8 px. For an icon drawing or action mapping use [elements.js](../renderer/ui/elements.js). | Height is a minimum. Targets can wrap onto further rows and the viewport gives the footer its actual height. Try the controls with a keyboard and read their accessible names. |
 
 In DevTools, a temporary root override such as `document.documentElement.style.setProperty('--resource-card-height','130px')` reaches all three full dashboards. Remove that property with `document.documentElement.style.removeProperty('--resource-card-height')` to restore the baseline. Repeat with Resources hidden and resize the desk rail to check the scope. [Before/after measurements](phase-5/implementation-5-1/results.json)
+
+### Adjust dashboard panel headers
+
+All six main headings use the same source. The root values below are CSS pixels at the current calibration. An edit on the root reaches all three dashboards. An override on one mounted panel provides a local trial. [Header styles and root values](../renderer/ui/shared.css) · [Construction](../renderer/ui/panel-header.js)
+
+| What to adjust | Source value or operation | What to measure |
+| --- | --- | --- |
+| Identity and hit area | In `elements.js`, change the semantic `panelCalendar`, `panelPlan`, `panelTasks`, `panelWorkspaces`, `panelProgress` or `panelFiles` mapping. `--panel-identity-icon-size` starts at the 16 px command glyph. A trailing button uses the ordinary 36 px command floor. | Compare the decorated heading, the native button target and its accessible name independently. [Catalogue](../renderer/ui/elements.js) |
+| Alignment and collision | `--panel-inset` is 14 px, `--panel-header-top` is 6 px, `--panel-header-min` is 36 px and `--panel-header-gap` starts at 8 px. The second row uses the existing 4 px spacing step. | Scroll Calendar away from today. Resize its panel or increase text size. The center stays on the header midpoint and drops intact below the first row when needed. Tasks and Files use just the two edges. |
+| Rule thickness | `--panel-rule-thickness`, initially the 1 px separator primitive | Change to `4px`. The rule grows 3 px and the body gives up that space. |
+| Rule length | `--panel-rule-inset`, initially 14 px from the inside of each frame edge | Change to `28px`. Each endpoint moves inward 14 px. Header controls stay on their original edges. |
+| Clearance above and below | `--panel-rule-above` and `--panel-rule-below`, initially 4 px each | Try `12px` above, then restore and try `15px` below. Measure row-to-line and line-to-body separately. |
+| Available operations | Supply a labeled `panelCreate` button and its real callback. For Files, use the existing `menuTrigger` and `menu`. The optional `expand` callback enables the shared expand or collapse action after creation. | Inspect keyboard focus and the actual destination. The current compact consumers withhold unsupported commands. [Command matrix and gates](phase-5/implementation-5-2/README.md) |
+
+For example, set `document.documentElement.style.setProperty('--panel-rule-inset','28px')` in DevTools, then use `removeProperty('--panel-rule-inset')` on the same style to restore the baseline. Compare the Files browser, a Task row and an open Task window. The existing lower-track allowance already includes the header. Inspect the measured body position before editing dashboard sizing. [Reversible renderer trials](phase-5/implementation-5-2/results.json)
 
 ### Other shared adjustments
 
@@ -30,7 +45,7 @@ Choose the smallest scope that covers the intended consumers. A global edit can 
 | Typography and spacing (global) | [Typography edit paths](#adjust-typography) and [spacing edit paths](#adjust-spacing-and-sizing). | Compare both densities and all three text sizes. |
 | Command dimensions · SPACE-03 | Edit the ordinary or compact minimum and the matching padding in [shared.css](../renderer/ui/shared.css). Check the short and multiline controls in the lab. | The dialog footer specializes inline padding. |
 | Boundary dimensions · BORDER-01–07 | Adjust the named family at its [authoritative edit point](#adjust-boundary-geometry). | Full-dashboard and rail panels have independent owners. |
-| Dashboard header alignment · SPACE-02 | Edit the panel inset, header top, minimum and clearance in [shared.css](../renderer/ui/shared.css). | The document rail retains its 12 px inset. |
+| Dashboard header alignment · SPACE-02 | Use the [panel-header adjustment paths](#adjust-dashboard-panel-headers). | The document rail retains its 12 px inset. |
 | Modal separator spacing · SPACE-02 | Edit the shared separator clearance. The footer and opt-in divided body each own their adjacent edges. | Window width, body overflow and workflows remain feature-owned. |
 | Dashboard allocation · SPACE-04/07 | Adjust the common canvas and responsive tracks in [shared.css](../renderer/ui/shared.css). | Home and workspaces own spans within the shared tracks. |
 
@@ -46,7 +61,7 @@ Values below are CSS pixels. Density pairs list Comfortable first. The common ed
 | Peer actions, label/field, related items, group separation | `--action-gap` (8/6), `--field-label-gap` (8), `--related-gap` (12/8), `--form-group-gap` (16/12) | Peer commands, labels, ordinary field lists or form groups respectively. A command's icon/text gap is independent. |
 | List density | `--list-row-padding` (8/4) | Tasks, history, Plan list entries, Inbox and file rows. Single-line selectable file and Inbox rows preserve their existing target floor. Features own inline padding and metadata. |
 | Controls | `--command-min`, `--command-compact-min`, `.button`, `.compact-command`, `.dialog-actions > .button`, and the native field rule | Inspect actual rendered targets and multiline growth. Content actions use their body-text height and wrapping. The checkbox label has its own `--check-target-min`. |
-| Full panels | `--panel-inset`, `--panel-header-top`, `--panel-header-min`, `--panel-header-clearance` | Equivalent dashboard titles align at the first line. A wrapping header consumes more of its own panel. Files keeps a full-width explorer below the inset header. |
+| Full panels | `--panel-inset`, `--panel-header-top`, `--panel-header-min` and the four `--panel-rule-*` values | Equivalent dashboard titles align on the first row. Wrapped controls use body room inside their panel. Files keeps a full-width explorer below the inset rule. |
 | Modal | `--dialog-inline-inset`, `--separator-clearance`, `.dialog-actions`, `.divided-body` | Measure both sides from the rendered separator edge. Include parent margin and padding. In a scrolling window use the visible scroll viewport as the adjacent region. |
 | Dashboard header rhythm | `--cover-nav-gap` (12), `--nav-title-gap` (14), `--title-subtitle-gap` (4), `--title-search-gap` (14) | Each adjacent pair has its own owner. These values apply in either density. |
 | Title and search allocation | `--dashboard-title-min` (54), `--dashboard-search-min` (44), `.dashboard-heading`, `.dashboard-context` | Title allocation includes at least one supporting-text line at the current preference. Search shares the row minimum with its input. Contents may wrap. |
@@ -97,7 +112,7 @@ The [lab check](../test/design-lab.desktop.mjs) edited the loaded rule once per 
 
 Edit the four properties in [foundations.css](../renderer/ui/foundations.css) to change a family. Ordinary commands use `--icon-command-size` (16px), compact commands use `--icon-compact-command-size` (14px), object identities use `--icon-object-size` (17px), and custom disclosure uses `--icon-disclosure-size` (14px). Edit `--icon-stroke-width` (2 drawing units) to change shared drawing weight. [Shared CSS](../renderer/ui/shared.css) applies each size to both axes and scales the stroke with the viewport.
 
-In [elements.js](../renderer/ui/elements.js), change one `icons` entry to remap a semantic intent. Its pair contains the drawing key and size role. Edit the corresponding `strokes` entry to change every use of a drawing. Keep path geometry on the 24-unit grid. The command keeps its label and target. File toolbar width, tab-close centering and the year control’s text-sensitive minimum are component rules.
+In [elements.js](../renderer/ui/elements.js), change one `icons` entry to remap a semantic intent. Its pair contains the drawing key and size role. Edit the corresponding `strokes` entry to change every use of a drawing. Keep path geometry on the 24-unit grid. The command keeps its label and target. Dashboard header hit areas, tab-close centering and the year control’s text-sensitive minimum are component rules.
 
 Run `npm run design-lab`, open **Components → Iconography**, and toggle the measurement overlay. Inspect stroke, viewport, path, slot, target and gap. Open the production captures beneath the specimen for composite consumers. Then check the affected live action with keyboard and pointer in a disposable library. [Complete mapping, exceptions and reversible proofs](phase-4e/implementation-review/README.md)
 
@@ -123,7 +138,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Standard icon size or stroke | `.icon` in shared CSS. The named stroke paths live in `ui/elements.js`. Decorative icons are hidden from assistive technology. |
 | Dialog header, close control, actions or keyboard behavior | `showDialog` in `ui/dialog.js`. The native HTML dialog handles focus trapping and Escape. Use `askName` for a single required name. |
 | Home cover, card layout or order | `home/home.js` for composition, `home/home.css` for sizing, `assets/` for bundled art. |
-| Workspace Files toolbar or rows | `workspace/workspace.js` and `workspace/workspace.css`. |
+| Workspace Files menu, sort headings or rows | `workspace/workspace.js` supplies the actions, `workspace/workspace.css` owns the listing, and `ui/panel-header.js` constructs the header. |
 | Note width, reading typography or editor toolbar | `document/document.css` for appearance and `document/document.js` for placement and behavior. |
 | Task editor fields, recurrence controls, filters or task rows | `tasks/tasks.js` and `tasks/tasks.css`. Home, workspaces, capture and Plan use the same task editor. |
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
@@ -140,10 +155,10 @@ The agenda lives in `home/calendar.js`. Workspace owns the folder tree’s defau
 
 ## Adding a control
 
-Use a native button, give it a visible action label, and append it where the feature needs it. The shared helper applies standard styles, the optional icon and error reporting.
+Use a native button with a meaningful action label. The shared helper applies standard styles, the optional icon and error reporting. For a dashboard creation command, use the common panel construction.
 
 ```js
-actions.append(button('New folder', () => create('folder'), { symbol: 'folder' }));
+const header = panelHeader('Tasks', {create: panelCreate('Add task', addTask)});
 ```
 
 For a dialog, pass a title, an optional description, the feature's form content and its actions to `showDialog`. Set the intended width and, for fixed work areas, height in the feature stylesheet through `--dialog-width` and `--dialog-height`. An action can validate and save before dismissal. Failures appear in the dialog and leave its inputs available. The feature owns the result and decides what to save. A layout adjustment belongs in feature CSS. A shared style change belongs in the common stylesheet.
@@ -156,9 +171,9 @@ Create a repeated command with `button(label, action, {appearance, variant, symb
 
 | Adjustment | Edit point and check |
 | --- | --- |
-| Ordinary rest | In `.button` change the resting surface or boundary. It uses inherited text, the button surface and the decorative line. Framed destructive shares this surface and frame. Check Cancel and New folder. |
+| Ordinary rest | In `.button` change the resting surface or boundary. It uses inherited text, the button surface and the decorative line. Framed destructive shares this surface and frame. Check Cancel and the ordinary command specimen in the lab. |
 | Principal rest | Edit `.button.primary`. Check Save and Create. The active Oath status consumes its own feature rule in `renderer/oath/oath.css`. |
-| Quiet rest | Edit `.button.quiet`. Check the idle bar, dialog close and the document rail. Check framed New folder separately. |
+| Quiet rest | Edit `.button.quiet`. Check the idle bar, dialog close, document rail and the dashboard Files plus. Compare the ordinary framed laboratory specimen. |
 | Framed destructive foreground | Edit `--button-destructive-ink` on `.button.destructive-entry`. Rest, hover and hold share that foreground. Check Delete task, Inbox Delete, Roadmap Delete and Break Oath against button and tint. |
 | Filled destructive confirmation | Edit `.button.destructive-confirmation` and its hover, active or focus-visible selector for the required state. Exercise the final Delete or Remove dialog, including safe initial focus on Cancel. |
 | Hover and momentary press | Edit the appropriate `:hover:enabled` or `:active:enabled` rule. Each has a separate declaration. Active follows hover so a held pointer gets the active treatment. Ordinary and quiet share tint and interactive text. The filled families override both. A selected control uses its `aria-pressed` rule at rest. |
@@ -211,10 +226,10 @@ Document navigation and Markdown mode switches have different source owners in `
 | Entry dimensions | Body wrapping is mapped on the menu's primary buttons. The shared content-row selector supplies 35 px minimum and 7 px block padding, the button supplies 12 px inline padding. For a menu-only change, scope the declaration to the menu. Keep the compact trailing management action’s existing control typography. |
 | Hover, held and keyboard focus | The enabled menu `:hover` and `:active` rules independently map tint and accent text. The menu `:focus-visible` rule maps ring paint. Global focus owns the 2 px outline with −2 px offset. Compare a checked row, an ordinary button, native fields and a pressed mode. |
 | Width, height and clearance | `.action-menu` holds max-content width, the smaller of 30rem and available width, the 75vh cap and overflow. Set `--menu-clearance` **in CSS px** on that selector. CSS subtracts both margins and `menu.js` reads the same value after layout. Reopen or resize after an edit and test all four edges, internal scroll and the repeated command. |
-| Checked sort indicator | Files and Inbox provide checkedness. `elements.js` maps currentSort to the check drawing and existing ordinary icon role. `.action-menu [role=menuitemradio]` sets the 8 px gap. Unchecked marks use visibility so their allocation stays in the layout. Adjust the sort selector for local spacing, or the semantic drawing for the glyph. |
+| Sort indicators | Inbox supplies checkedness to its radio menu. `currentSort` and the 8 px menu gap own its mark and spacing. Dashboard Files reads its saved sort and direction into the Name, Modified and Created buttons. The active heading uses `sortAscending` or `sortDescending` and describes its state. At constrained widths the columns scroll together inside Files. |
 | Compound row | `.menu-row` controls the gap. Its primary can shrink and wrap, its management button has intrinsic inline size. Test both actions on the 380 px long Preset. `workspace/presets.js` owns the labels, availability, restore and saved-layout operations. |
 | Name, context and return focus | Use `menuTrigger()` on explicit menu buttons, `onContext()` on objects and `bindContext()` for an asynchronous feature such as Inbox. Supply the actual context name and live resolver/fallback where rows remount. Keep the command’s result and dialogs in the feature. |
-| Native titles and descriptions | Edit the producer, for example Files tools in `workspace/workspace.js`, progress scores in `progress/report.js` and full paths in the document desk. Keep an icon command’s independent accessible name. The enabled New folder control describes the root-level restriction on creating notes. Native balloon paint and timing belong to the platform. |
+| Native titles and descriptions | Edit the producer, for example Files creation in `workspace/workspace.js`, progress scores in `progress/report.js` and full paths in the document desk. Keep an icon command’s independent accessible name. At a workspace root the Files plus describes where notes can be created. Its menu disables New note and offers New folder. Native balloon paint and timing belong to the platform. |
 
 Review Components → Menus in the developer lab and the [production captures and reversible checks](phase-4i/implementation-review/README.md).
 

@@ -2,11 +2,11 @@
 
 ## Current review · architecture and implementation strategy
 
-**Product approved the structural architecture and implementation strategy on 4 December 2026.** The [consolidated specification](reconciliation/product-specification.md), including Calendar Appendix A and Progress Appendix B, governs the standalone target. The current implementation authorization covers Phase 5.1. Product approved an equal calibrated adjustment to the two dashboard tracks, with a small number of documented adjustment values and derived relationships. Numerical calibration remains provisional.
+**Product approved the structural architecture, implementation strategy and Phase 5.1 shell.** The [consolidated specification](reconciliation/product-specification.md), including Calendar Appendix A and Progress Appendix B, governs the standalone target. The shell composition and bottom-bar appearance are accepted. Product will evaluate the provisional track dimensions with reconstructed panel contents. Phase 5.2 is the current implementation under review.
 
 **Recommendation.** Establish the shared dashboard allocation and shell on Home, Project and Resource first. Prove the header on two different real panels and the dialog changes on a short and an allocated window. Introduce a dashboard-local expansion owner alongside the first continuous and replacing bodies. Keep the dated Plan scheduler, Regular Oath transitions, report eligibility and external Calendar provider in their own functional scopes. [Architecture and manual adjustment paths](reconciliation/architecture.md) · [Batches, dependencies, verification and approval gates](reconciliation/implementation-plan.md)
 
-Phase 5.1 is implemented on the investigation branch for Product review. The [implementation report](implementation-5-1/README.md) contains the actual Home, Project and Resource screenshots, reversible trials, access checks and remaining visual decisions.
+The [Phase 5.1 report](implementation-5-1/README.md) preserves the shell screenshots, reversible trials and access checks. The [Phase 5.2 report](implementation-5-2/README.md) covers the six shared panel identities, real commands, separator adjustments and measured body cost. The next subdivision requires separate authorization.
 
 | Review record | Use |
 | --- | --- |

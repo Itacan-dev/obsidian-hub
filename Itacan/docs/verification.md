@@ -1,8 +1,12 @@
 # Itacan verification
 
+## Phase 5.2 panel construction · 4 December 2026
+
+The [production review](phase-5/implementation-5-2/README.md) includes seven actual screenshots, matched Phase 5.1 geometry, true-center and fallback measurements, independent rule adjustments against a live Task window, and real creation, retry and sort checks. It records the constrained Files focus correction and passing keyboard checks at 820 and 960 px. The ordinary Windows launcher served the same renderer bytes. All 34 domain and foundation tests and all 120 laboratory appearance combinations passed. The broad desktop run again reached the recorded scoped-search timeout. [Renderer evidence](phase-5/implementation-5-2/results.json) · [Launcher identity](phase-5/implementation-5-2/launcher.json)
+
 ## Phase 5.1 dashboard shell · 4 December 2026
 
-The [implementation review](phase-5/implementation-5-1/README.md) records the ordinary production build, baseline comparison, visible and hidden Resource trials, independent desk geometry, screenshots, workflow results and limitations. The [measured cases](phase-5/implementation-5-1/results.json) cover the three dashboard layouts, both densities and enlarged text. Numerical calibration is pending Product review.
+The [implementation review](phase-5/implementation-5-1/README.md) records the ordinary production build, baseline comparison, visible and hidden Resource trials, independent desk geometry, screenshots, workflow results and limitations. Product approved the shell and bottom-bar appearance. Track dimensions await evaluation with reconstructed panel contents. The [measured cases](phase-5/implementation-5-1/results.json) cover the three dashboard layouts, both densities and enlarged text.
 
 ## Phase 4J motion policy
 

@@ -19,6 +19,8 @@ The following inventory records the reconciliation baseline. The [Phase 5.1 revi
 
 ## Header and grid ownership · B1–B3
 
+The following matrix is the approved target. Phase 5.2 implements the common compact construction, scoped operations and header divider. Its report distinguishes working commands, temporary access paths and gated functionality. [Current consumer matrix and captures](../implementation-5-2/README.md)
+
 The shared header needs one live left occupant, one optional true-center control and a trailing action group. The Hub helper actually measures lanes when a center exists, reveals focus and stacks the intact center group below identity/actions on collision. Preserve this local width/content rule with enlarged text and dynamic labels. Layout-only CSS is sufficient for headers without a center. CSS grid with equal side tracks plus a bounded measurement for collision is one candidate for consumers with a center. Panel controls supply their own actions and keep their state when the left identity is exchanged. Map the compact leading icon and its corresponding switch-tab icon to one semantic intent in the existing local icon catalogue. Document the mapping once. The existing `add` drawing can be reused. Add the required `maximize-2`/`minimize-2` drawings within that catalogue. Exact other glyphs and bar role dimensions need visual calibration. [Hub lane and host code](../../../../.obsidian/plugins/hub-project-menu/lib/ui/expanded-panels.js) · [Standalone icon/command owner](../../../renderer/ui/elements.js) · [Icon family](../../phase-4e/implementation-review/README.md)
 
 | Main identity | Center | Right, in order | Associated controls elsewhere |
