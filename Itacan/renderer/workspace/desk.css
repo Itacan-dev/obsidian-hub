@@ -42,10 +42,10 @@
 .rail-heading {display:flex;justify-content:center;align-items:center;min-height:44px;padding-inline:26px;}
 .rail-heading .button {min-width:0;overflow:hidden;text-overflow:ellipsis;}
 .rail-navigation {position:relative;}
+.rail-navigation .rail-library {position:absolute;bottom:calc(100% + 16px);left:0;max-width:23%;padding:3px 4px;overflow:hidden;text-overflow:ellipsis;}
 .rail-navigation #navigation {justify-content:center;min-height:34px;padding:0;border:0;background:transparent;}
 .rail-navigation #routes {margin:0;max-width:100%;gap:6px;}
 .rail-navigation #routes .button {min-width:0;padding:5px 8px;}
-.rail-navigation #library-button {position:absolute;bottom:calc(100% + 16px);left:0;max-width:23%;padding:3px 4px;overflow:hidden;text-overflow:ellipsis;}
 :root[data-density="Compact"] .rail-panels {--rail-panel-gap:9px;}
 .rail-panels {--rail-panel-radius:8px;--rail-panel-gap:12px;display:grid;grid-template-rows:minmax(0,7fr) minmax(0,3fr);gap:var(--rail-panel-gap);flex:1;min-height:0;}
 .rail-panels > .panel {border-radius:var(--rail-panel-radius);}
@@ -54,7 +54,8 @@
 .closed-rail .rail-toggle.button {left:3px;}
 .closed-rail .panes .tabs {padding-left:32px;}
 @container rail (max-width:340px) {
+  .rail-navigation:has(.rail-library) {display:flex;flex-direction:column;align-items:center;gap:2px;}
+  .rail-navigation .rail-library {position:static;max-width:100%;}
   .rail-navigation #routes {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));}
-  .rail-navigation #library-button {position:static;max-width:100%;}
   .rail-navigation #navigation {flex-direction:column;gap:2px;}
 }

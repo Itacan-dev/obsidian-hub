@@ -4,6 +4,8 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Reading and updating an entry
 
+The [Phase 5.1 shell entry](#phase-51-dashboard-shell) records the current dashboard applications of the Phase 4 conventions.
+
 Keep a stable ID when moving or renaming its implementation. Each entry identifies scope, convention, decision status, current owner or ownership gap, applicable exception IDs and verification. A proposed future path cannot serve as evidence that an implementation exists.
 
 | Classification | Meaning |
@@ -15,6 +17,20 @@ Keep a stable ID when moving or renaming its implementation. Each entry identifi
 | **Exception** | A scoped departure with its own ID, rationale, owner, review trigger, check and approval status. Recording an existing departure does not approve extending it. |
 
 For a new entry, use the columns below. For an approval, add the dated product decision or link to it in the status cell. For a replacement, retain the ID or point the retired entry to its successor. When an implementation changes, update its owner and verification link in the same change. Use the dated baseline for comparison and store a later record for an approved change in appearance.
+
+## Phase 5.1 dashboard shell
+
+Product approved A1–A4, the initial equal adjustment to both tracks and the operational destinations on 4 December 2026. **Implemented for review.** Pixel values and the rendered result await Product calibration. The dated Phase 4 entries below retain their original scope and evidence. [Specification](phase-5/reconciliation/product-specification.md) · [Screens, trials and qualifications](phase-5/implementation-5-1/README.md)
+
+| Existing convention | Current full-dashboard application |
+| --- | --- |
+| SPACE-04/07 · A1/A4/E2.2 | Home and both full workspaces consume one pair of card-driven track heights. Files spans the applicable rows. Its summary uses the parent grid. Ordinary updates and Home disclosure preserve the allocation. The desk retains its own rail and pane rules. |
+| INPUT-07 · A1 | A single named native input occupies the search row and uses the panel surface. Home searches the library. Each workspace searches its owner and permitted attached folders. The earlier joined-field recipe remains available for a connected field. |
+| UI-LAYOUT / BUTTON / SEL · A2 | Four right-aligned equal peers take the natural width of the widest. The current dashboard route uses the accent fill and exposes `aria-current="page"`. Unavailable routes are disabled. Presets uses the existing command menu. |
+| BUTTON-01/08 / ICON-01–05 · A3 | The five idle actions have named, borderless icon targets at the left. The footer occupies its actual height including wrapping. Oath reports its existing live state until its functional reconstruction. |
+| TYPO-08 · E2.1 | Resource artwork uses one actual square side to derive equal outer-edge insets. The label stays whole as the square shrinks and the strip scrolls. Physical Resource identities and existing library references keep their established meanings. |
+
+Library switching uses Settings → Files & Data. Individual attachments use the Project card context menu. The existing attached-folder detach command is also available. Category-level folder configuration belongs to the later Project category interface. [Adjustment owners](ui.md#adjust-the-phase-51-dashboard) · [Approved decisions](phase-5/decisions.md)
 
 ## Approved iconography
 
@@ -171,7 +187,7 @@ On 3 December 2026, Product gave final visual approval to INPUT-01 through INPUT
 | INPUT-04 | Ordinary Body fields use 36 px minimum, 8 × 12 padding, 1 px frame, 6 px radius. Ordinary labeled textarea has a 78 px minimum and vertical resize. | Task title 2 × 6 padding, Quick Add 90, Report 60, Plan notes initially 56 with its existing resize range. |
 | INPUT-05 | Chromium owns native select, date, time, number and range affordances. Features own values, dependencies, bounds and persistence. | Keyboard select, both native pickers, disabled time, range overflow, sliders and read-only recorder. |
 | INPUT-06 | The native checkbox stays focusable. A bounded target around its intrinsic glyph receives the 2 px/−2 px keyboard ring. A larger text label remains clickable. | Task, step, Oath and Roadmap. Check accent, real pixels, forced colours and single activation. |
-| INPUT-07 | The workspace select exposes only its outer radius and the input owns the 1 px internal seam. Both constituents retain their own focus and the dashboard's 44 px minimum. | Project and Resource. Compare Home and rail, active descendant and list anchoring. |
+| INPUT-07 | In the approved joined-field treatment the select exposes its outer radius and the input owns the single seam. Both constituents retain their own focus. Phase 5.1 supersedes its use on full dashboards with a single search field. | [Original Project and Resource evidence](phase-4g/implementation-review/README.md) · [Current search surface and keyboard checks](phase-5/implementation-5-1/README.md). |
 | INPUT-08 | Native constraints and the dialog/feature own validation, read-only, disabled, busy and retry. The existing form alert consumes semantic error paint. | Required Name, shortcut collision and Preset persistence failure/retry. |
 | INPUT-09 | Theme and foundation mappings serve both Classic schemes. Shared CSS and feature selectors own their respective geometry. | Production trials, preference matrix, corresponding launcher and developer specimen. |
 

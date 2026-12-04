@@ -1,12 +1,11 @@
 import { el, button, report } from './elements.js';
 import { taskEditor } from '../tasks/tasks.js';
-import { workspaceName } from '../workspace/context.js';
 
-export function contextSearch(ctx, scope, currentFolder) {
-  const region = el('div','context-search');
+export function contextSearch(ctx, scope) {
+  const region = el('div','dashboard-context context-search');
   const input = el('input','text-input');
   const results = el('div','search-results panel');
-  const label = !scope ? 'Search Itacan' : scope.startsWith('Projects/') ? 'Search this project' : 'Search '+workspaceName(ctx.library,scope);
+  const label = !scope ? 'Search Itacan' : scope.startsWith('Projects/') ? 'Search this project' : 'Search this resource';
   input.type = 'search';
   input.placeholder = label+'…';
   input.setAttribute('aria-label',label);
@@ -15,21 +14,6 @@ export function contextSearch(ctx, scope, currentFolder) {
   results.setAttribute('role','listbox');
   input.setAttribute('aria-controls',results.id);
   region.append(input,results);
-  let folderOnly = false;
-  if (currentFolder) {
-    const chooser=el('select','search-scope');
-    chooser.setAttribute('aria-label','Search scope');
-    chooser.add(new Option('Workspace','workspace'));
-    chooser.add(new Option('Current folder','folder'));
-    chooser.onchange=()=>{
-      folderOnly=chooser.value==='folder';
-      const prompt=folderOnly?'Search current folder':label;
-      input.placeholder=prompt+'…';input.setAttribute('aria-label',prompt);
-      input.focus();schedule();
-    };
-    region.classList.add('scoped-search');
-    region.prepend(chooser);
-  }
   let generation = 0, timer, index, token;
   function cancel() {
     if (token) window.itacan.cancelSearch(ctx.library.session,token).catch(()=>{});
@@ -57,7 +41,7 @@ export function contextSearch(ctx, scope, currentFolder) {
     token=key;
     const oath=ctx.oaths.current();
     const allowed=oath?.status==='active' ? [oath.owner,...ctx.workspaces.attachments(oath.owner)] : null;
-    const roots=folderOnly ? [currentFolder()] : scope ? [scope,...ctx.workspaces.attachments(scope)] : allowed;
+    const roots=scope ? [scope,...ctx.workspaces.attachments(scope)] : allowed;
     const inside=(path,folders)=>!folders || folders.some(folder=>path===folder || path?.startsWith(folder+'/'));
     const visible=path=>inside(path,roots) && inside(path,allowed);
     const request=phase=>window.itacan.search(session,{scope,query,token:key,phase,folders:roots,stream:phase==='content'});
@@ -87,7 +71,6 @@ export function contextSearch(ctx, scope, currentFolder) {
     for(const task of ctx.tasks.list()) {
       if(scope && !ctx.tasks.inWorkspace(scope,task)) continue;
       if(allowed && !ctx.tasks.inWorkspace(oath.owner,task)) continue;
-      if(folderOnly && !inside(task.location || task.owner,roots)) continue;
       if([task.title,task.description].some(s=>s?.toLowerCase().includes(query)))
         match('Tasks',task.title,task.owner,()=>taskEditor(ctx,task));
     }

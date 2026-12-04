@@ -3,7 +3,7 @@ import { showDialog } from '../ui/dialog.js';
 import { pickPath } from '../ui/forms.js';
 
 export function musicButton(ctx) {
-  const root=button('Music',open);
+  const root=button('Open music player',open);
   const player=new Audio();
   player.preload='metadata';
   const savedVolume=localStorage.getItem('music-volume');

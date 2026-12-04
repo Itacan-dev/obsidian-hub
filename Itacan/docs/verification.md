@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 5.1 dashboard shell · 4 December 2026
+
+The [implementation review](phase-5/implementation-5-1/README.md) records the ordinary production build, baseline comparison, visible and hidden Resource trials, independent desk geometry, screenshots, workflow results and limitations. The [measured cases](phase-5/implementation-5-1/results.json) cover the three dashboard layouts, both densities and enlarged text. Numerical calibration is pending Product review.
+
 ## Phase 4J motion policy
 
 The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. D4 acceptance checks await the actual structural compositions.

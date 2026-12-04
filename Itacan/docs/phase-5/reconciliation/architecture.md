@@ -6,7 +6,7 @@
 
 ## Requirement-to-owner map
 
-“Available”, “partial” and “missing” describe today's standalone. **Approved** describes the target defined by Product. The implementation and ownership changes below are proposals. Detail records trace each row to the corresponding prototype and standalone consumer.
+“Available”, “partial” and “missing” describe the reconciliation baseline. **Approved** describes the target defined by Product. The [Phase 5.1 implementation record](../implementation-5-1/README.md) supplies the current shell owners, actual allocation and measured limits. The remaining rows describe work at their respective milestones.
 
 | Requirement | Available owner and deficiency | Proposed owning change, dependency and first proof |
 | --- | --- | --- |

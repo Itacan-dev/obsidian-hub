@@ -4,7 +4,6 @@ import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 import { field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
-import { menu, menuTrigger } from '../ui/menu.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
 const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
@@ -69,19 +68,6 @@ export function matchCommand(event, settings) {
   return null;
 }
 
-export function launchShortcuts(ctx) {
-  const control = button('App shortcuts',async()=>{
-    const apps = await window.itacan.listDeviceApps();
-    const sites = ctx.settings.preferences()?.websites || [];
-    menu(control,[
-      ...sites.map(site=>({label:site.label,run:()=>window.itacan.openWebLink(site.url)})),
-      ...apps.map(app=>({label:app.label,run:()=>window.itacan.launchDeviceApp(app.id)})),
-      {label:'Manage shortcuts',run:()=>settingsDialog(ctx,'Shortcuts')}
-    ],{name:'App shortcuts'});
-  },{appearance:'quiet'});
-  return menuTrigger(control);
-}
-
 export async function settingsDialog(ctx,initial='Appearance') {
   await loadDevice();
   const localBindings={...devicePreferences.shortcuts};
@@ -90,9 +76,10 @@ export async function settingsDialog(ctx,initial='Appearance') {
   const sections = el('nav','actions'); sections.setAttribute('aria-label','Settings sections');
   const panel = el('section','settings-fields');
   body.append(sections,panel);
-  const tabs = ['Appearance','Editing','Shortcuts','Music','This device'];
+  const tabs = ['Appearance','Editing','Files & Data','Shortcuts','Music','This device'];
   const controls = new Map();
   let page = initial;
+  let switching = false;
   for (const name of tabs) {
     const control = button(name,()=>show(name),{appearance:'quiet'});
     controls.set(name,control); sections.append(control);
@@ -154,6 +141,8 @@ export async function settingsDialog(ctx,initial='Appearance') {
         const row=el('div','settings-link');
         const label=field(row,'Name','text',site.label), address=field(row,'Address','url',site.url);
         label.oninput=()=>{site.label=label.value;};address.oninput=()=>{site.url=address.value;};
+        const saved=ctx.settings.preferences()?.websites?.find(item=>item.url===site.url);
+        if (saved) row.append(button('Open '+saved.label,()=>window.itacan.openWebLink(saved.url)));
         row.append(button('Remove',()=>{sites.splice(i,1);render();}));list.append(row);
       }
     }
@@ -169,12 +158,26 @@ export async function settingsDialog(ctx,initial='Appearance') {
     } else if (name === 'Editing') {
       for (const key of ['editorMode','saveMode','readingWidth']) preference(key);
       panel.append(el('p','muted','Automatic saving writes after a short pause. If a file changes outside Itacan, recover your draft or save a copy.'));
+    } else if (name === 'Files & Data') {
+      const change = button('Switch library',async()=>{
+        const dialog = body.closest('dialog'), form = body.closest('form');
+        switching = true;
+        form.inert = true;
+        try {
+          if (await ctx.chooseLibrary()) dialog.close();
+        } finally {
+          switching = false;
+          form.inert = false;
+          if (dialog.open) change.focus();
+        }
+      });
+      panel.append(el('p','',ctx.library.name),change);
     } else if (name === 'Shortcuts') {
       bindings(); websites();
     } else if (name === 'Music') {
       const enabled=field(panel,'Local music player','select',values.musicEnabled?'Enabled':'Off',['Off','Enabled']);
       enabled.onchange=()=>{values.musicEnabled=enabled.value==='Enabled';};
-      panel.append(el('p','muted','Enable Music to play local audio from Projects and Resources.'));
+      panel.append(el('p','muted','Enable Music to play local audio from Projects and Resources.'),ctx.musicControl);
     } else {
       bindings(true);
       panel.append(el('h3','type-section','Local applications'),el('p','muted','Application bindings are saved immediately on this device.'));
@@ -184,7 +187,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
         list.replaceChildren();
         for (const app of rows) {
           const row=el('div','section-heading');
-          row.append(el('span','',app.label),button('Remove',async()=>render(await window.itacan.removeDeviceApp(app.id))));list.append(row);
+          row.append(button(app.label,()=>window.itacan.launchDeviceApp(app.id)),button('Remove',async()=>render(await window.itacan.removeDeviceApp(app.id))));list.append(row);
         }
         if (!rows.length) list.append(el('p','empty','No applications configured.'));
       }
@@ -192,7 +195,9 @@ export async function settingsDialog(ctx,initial='Appearance') {
     }
   }
   await show(initial);
-  return showDialog({title:'Settings',content:body,footerControls:[
+  return showDialog({title:'Settings',content:body,beforeClose:()=>{
+    if (switching) throw Error('Finish choosing a library first.');
+  },footerControls:[
     button('Restore defaults',async()=>{
       if (page==='This device') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];

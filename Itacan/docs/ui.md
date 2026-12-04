@@ -4,6 +4,24 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust the Phase 5.1 dashboard
+
+The following values are provisional CSS pixels. Edit the card inputs at the root of [shared.css](../renderer/ui/shared.css). The same file owns the derived rows in `.dashboard-panels`. The real consumers and the checks for undoing each edit are in the [renderer review](phase-5/implementation-5-1/README.md).
+
+| To change | Edit | Expected result |
+| --- | --- | --- |
+| Project height | Set `--project-card-growth` relative to the 138 px reference. Start at `0px`. | A `12px` edit produces 150 px cards. Two rows can use the added height when Resources is hidden. Each dashboard track gains 24 px in either disclosure state. |
+| Resource height | Change `--resource-card-height` from 118 px. | At 130 px, each track gains 12 px. A 90 px square has 20 px on its top, bottom and leading edges. Files gains 24 px in the ordinary two-track layout. |
+| Preferred square | Change `--resource-art-preferred` from 90 px. | The actual square, derived inset and label region update together. The strip gives the complete label its natural width. At the 48 px art minimum the strip can scroll. Dashboard heights stay steady. [Card layout](../renderer/home/home.css) |
+| Shared height and hierarchy | Edit the 204 px chrome allowance in `--bottom-row`, or the 84 px difference in `--top-row`. Within 36 em of dashboard width, `--wrapped-header-room` adds one header minimum plus one spacing step. | Editing the allowance moves both tracks equally. Editing the difference changes the upper track. The 1000/700 px grid rules and [workspace subgrid](../renderer/workspace/workspace.css) allocate their spans from the same pair. |
+| Protected clearances | Use the existing header inset/minimum/clearance, collection and card gaps, and `--panel-gap`. The Home strips reserve `--strip-scroll-clearance` for their own scrollbar. | Filtering an overflowing row to an empty one keeps the next section in place. Check both densities and both Resources states. |
+| Navigation and search | Set `--dashboard-nav-align` to `end`, `center` or `start`. The route group takes its widest label. Edit `.dashboard-context input` for the surface and `--dashboard-search-min` for height. | All full dashboards share alignment. Search and panel edges coincide. The document rail keeps its own arrangement. |
+| Idle bar | Edit `--bar-height`, `--bar-target`, `--bar-glyph` and `--bar-gap` independently. Initial values are 45, 36, 24 and 8 px. For an icon drawing or action mapping use [elements.js](../renderer/ui/elements.js). | Height is a minimum. Targets can wrap onto further rows and the viewport gives the footer its actual height. Try the controls with a keyboard and read their accessible names. |
+
+In DevTools, a temporary root override such as `document.documentElement.style.setProperty('--resource-card-height','130px')` reaches all three full dashboards. Remove that property with `document.documentElement.style.removeProperty('--resource-card-height')` to restore the baseline. Repeat with Resources hidden and resize the desk rail to check the scope. [Before/after measurements](phase-5/implementation-5-1/results.json)
+
+### Other shared adjustments
+
 Choose the smallest scope that covers the intended consumers. A global edit can affect every screen, a component-family edit follows one kind of control across screens, and a feature edit applies to its own composition. After editing an owner, inspect another consumer and a compact or dark case where relevant. The [Phase 1 captures](baselines/0.4.0-internal.1/README.md#screenshot-inventory) provide comparison points.
 
 | Adjustment and scope | Current edit path | Proposed ownership where incomplete |
@@ -33,7 +51,7 @@ Values below are CSS pixels. Density pairs list Comfortable first. The common ed
 | Dashboard header rhythm | `--cover-nav-gap` (12), `--nav-title-gap` (14), `--title-subtitle-gap` (4), `--title-search-gap` (14) | Each adjacent pair has its own owner. These values apply in either density. |
 | Title and search allocation | `--dashboard-title-min` (54), `--dashboard-search-min` (44), `.dashboard-heading`, `.dashboard-context` | Title allocation includes at least one supporting-text line at the current preference. Search shares the row minimum with its input. Contents may wrap. |
 | Search→panel and both panel gaps | `--panel-gap` (12/9) | Change **one value** to move all three distances. Workspace summary rows inherit it. |
-| Entire dashboard panel region | `--top-row` (320), `--bottom-row` (404), `.dashboard-panels` and its 1000/700 px container queries | All three dashboards receive the same outer tracks. [Home](../renderer/home/home.css) and [Workspace](../renderer/workspace/workspace.css) decide which tracks their contents span. |
+| Entire dashboard panel region | The card dimensions feed `--bottom-row` and `--top-row` in `.dashboard-panels`. Use the [Phase 5.1 adjustments](#adjust-the-phase-51-dashboard). | All three dashboards receive the same outer tracks. Home and Workspace assign their contents to those tracks. |
 | Desk | [desk.css](../renderer/workspace/desk.css) and [splits.js](../renderer/workspace/splits.js) | Rail inset 12, local panel interval, pane minima and saved resize are independent of dashboard changes. |
 
 Use the root Compact mapping for a density decision. A future approved aesthetic theme exception should override the specific semantic relationship on its concrete theme selector, including density when applicable. Record its scope and measurements in the registry. Check the Spacing specimen, the matching production consumer and an unrelated equal-valued interval. [Reversible edits and measured bounds](phase-4c/implementation/README.md)
@@ -110,7 +128,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Task editor fields, recurrence controls, filters or task rows | `tasks/tasks.js` and `tasks/tasks.css`. Home, workspaces, capture and Plan use the same task editor. |
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
-| Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` divides the workspace summary within them. `progress/heatmap.js` and `progress/heatmap.css` own calendar cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and history placement. |
+| Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` maps the summary panels onto those tracks using subgrid. `progress/heatmap.js` and `progress/heatmap.css` own calendar cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and history placement. |
 | Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights, dialog heights and Statistics columns in `progress/progress.css`. Rating descriptions live beside the rating controls. |
 | Tabs, split panes or contextual file tree | `workspace/desk.js` owns tab actions. `workspace/splits.js` places pane hosts around shared dividers. `workspace/desk.css` sets the responsive rail width, Files and Tasks allocation, tab height, pane minima and split overflow. `workspace/tree.js` owns folder navigation. |
 | Sortable cards, folders, steps, Plan entries and presets | `ui/reorder.js` handles insertion and keyboard order. Each feature supplies its own save action. Change the focus, selection and insertion styles in `ui/shared.css`. |
@@ -140,7 +158,7 @@ Create a repeated command with `button(label, action, {appearance, variant, symb
 | --- | --- |
 | Ordinary rest | In `.button` change the resting surface or boundary. It uses inherited text, the button surface and the decorative line. Framed destructive shares this surface and frame. Check Cancel and New folder. |
 | Principal rest | Edit `.button.primary`. Check Save and Create. The active Oath status consumes its own feature rule in `renderer/oath/oath.css`. |
-| Quiet rest | Edit `.button.quiet`. Check App shortcuts, dialog close and the document rail. Check framed New folder separately. |
+| Quiet rest | Edit `.button.quiet`. Check the idle bar, dialog close and the document rail. Check framed New folder separately. |
 | Framed destructive foreground | Edit `--button-destructive-ink` on `.button.destructive-entry`. Rest, hover and hold share that foreground. Check Delete task, Inbox Delete, Roadmap Delete and Break Oath against button and tint. |
 | Filled destructive confirmation | Edit `.button.destructive-confirmation` and its hover, active or focus-visible selector for the required state. Exercise the final Delete or Remove dialog, including safe initial focus on Cancel. |
 | Hover and momentary press | Edit the appropriate `:hover:enabled` or `:active:enabled` rule. Each has a separate declaration. Active follows hover so a held pointer gets the active treatment. Ordinary and quiet share tint and interactive text. The filled families override both. A selected control uses its `aria-pressed` rule at rest. |
@@ -162,7 +180,7 @@ Use Components → Fields in the developer lab for ordinary controls. Tab betwee
 | Empty hint and keyboard focus | Edit `::placeholder` for placeholder paint. Edit the existing editable `:focus-visible` selector for the 1 px/−1 px keyboard stroke. | Entered value, caret, helper text, button and checkbox focus. |
 | Multiline sizes | `.field textarea` in shared CSS supplies 78 px and vertical resize. [Capture CSS](../renderer/capture/capture.css) owns Quick Add's fixed 90 px, [Progress CSS](../renderer/progress/progress.css) owns the 60 px reflection, and [Plan CSS](../renderer/plan/plan.css) owns the 56 px notes box and its 48–180 px resize range. | Long text, resize handle where permitted, body scroll, footer and ordinary single-line field. |
 | Native checkbox | The `.check-target > input[type=checkbox]` selector binds native accent. Adjust the target's `:has(> input:focus-visible)` selector to trial focus paint or offset. The glyph stays intrinsic, the focus target stays 24 × 24 and its containing label can be wider. | Keyboard and label-edge activation, completed/available states, all offered accents and forced colours. |
-| Connected search | In `workspace/workspace.css`, adjust the select's inline-end frame and the input's adjoining corners. The input's leading frame supplies the seam, and each control's exposed corners use the existing radius. | Both constituent focuses; Home, rail, dashboard height, narrow scope and the result anchor. |
+| Connected fields and dashboard search | INPUT-07 records the geometry for a select joined to an input. Full dashboards now use one native input styled by `.dashboard-context input` in shared CSS. | Check the panel surface, focus, full row width and results anchor on all three dashboards. The original seam trials remain in the Phase 4G record. |
 | Validation | `.form-error` binds to `--error`. `showDialog()` owns calling native validity, async inertness, announced failures and focus restoration. Features own correction timing and constraints. | Native empty Name, Settings shortcut collision, Preset failure/retry and destructive commands. |
 | Feature allocation | `.daily-plan.roadmap-fields` in Plan CSS supplies intrinsic tracks and start alignment for milestone and phase editing. The Task date pair, working/historical Plan and other dialog allocations belong to their existing feature. | Date height, field order, modal body and footer at ordinary and constrained sizes. |
 

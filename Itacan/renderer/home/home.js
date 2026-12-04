@@ -9,7 +9,7 @@ import { calendarPanel } from './calendar.js';
 import { planPanel } from '../plan/plan.js';
 import { contextSearch } from '../ui/context-search.js';
 import { onContext } from '../ui/menu.js';
-import { launchShortcuts } from '../settings/settings.js';
+import { attachFolder } from '../workspace/shared-folders.js';
 
 const resourceArt = { Knowledge: 'knowledge', Literature: 'research', Explorations: 'explorations', Inspiration: 'inspiration' };
 function libraryGuide() {
@@ -19,15 +19,22 @@ function libraryGuide() {
     el('h3','type-section','Move and recover'),el('p','','Save your documents, close Itacan, then copy the whole library folder. Choose its new location when you reopen. Keep a separate backup and use one writer when the folder is synchronized.'));
   return showDialog({title:'Library guide',content:body,actions:[{label:'Done',primary:true}]});
 }
-function card(entry, image, open) {
+function card(entry, image, open, resource = false) {
   const control = el('button', 'collection-card');
   control.title = entry.name;
   const picture = el('img');
   picture.src = '/assets/' + image + '.jpg';
   picture.alt = ''; picture.draggable=false;
   const caption = el('span', 'card-caption');
-  caption.append(el('span', '', entry.name), icon('openItem'));
-  control.append(picture, caption);
+  caption.append(el('span', '', entry.name));
+  if (resource) {
+    const art = el('span','resource-art');
+    art.append(picture);
+    control.append(art,caption);
+  } else {
+    caption.append(icon('openItem'));
+    control.append(picture,caption);
+  }
   control.onclick = () => open(entry.path);
   return control;
 }
@@ -97,7 +104,11 @@ export function homeView(library, ctx) {
     for (const p of inSavedOrder(matching,ctx.workspaces.projectOrder(status))) {
       const tile = card(p,'project',openFolder);
       tile.draggable=true;tile.dataset.reorder='';tile.dataset.path=p.path;
-      onContext(tile, () => [...cardActions(p),...statuses.filter(s => s !== status).map(s => ({
+      onContext(tile, () => [...cardActions(p),
+        {label:'Attach Resource folder',run:()=>attachFolder(ctx,p.path)},
+        ...ctx.workspaces.attachments(p.path).map(folder=>({
+          label:'Detach '+folder,run:()=>ctx.workspaces.detachFolder({project:p.path,folder})
+        })),...statuses.filter(s => s !== status).map(s => ({
         label:'Move to '+s, run:async () => { await ctx.workspaces.setStatus({path:p.path,status:s}); renderProjects();choices.element.querySelector('[aria-pressed=true]').focus({preventScroll:true}); }
       })),{label:'Rename',run:async()=>{
         const name=await askName('Rename workspace',p.name,'Rename');
@@ -111,20 +122,38 @@ export function homeView(library, ctx) {
   }
   renderProjects(); projectHeader.lastElementChild.before(choices.element); projects.append(projectGrid);
   const resources = el('section', 'home-section');
-  resources.append(el('h2', 'type-panel', 'Resources'));
+  const resourceHeading = el('header','section-heading');
+  const collection = el('div');
+  collection.id='home-resources';
+  const disclosure=button('',()=>{
+    collection.hidden=!collection.hidden;
+    projects.classList.toggle('resources-hidden',collection.hidden);
+    updateDisclosure();
+  },{appearance:'quiet',variant:'compact-command'});
+  function updateDisclosure() {
+    const label=collection.hidden?'Show Resources':'Hide Resources';
+    disclosure.setAttribute('aria-expanded',String(!collection.hidden));
+    disclosure.setAttribute('aria-label',label);
+    disclosure.title=label;
+    disclosure.replaceChildren(icon(collection.hidden?'discloseClosed':'discloseOpen'));
+  }
+  disclosure.setAttribute('aria-controls',collection.id);
+  updateDisclosure();
+  resourceHeading.append(el('h2','type-panel','Resources'),disclosure);
+  resources.append(resourceHeading,collection);
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
-    const tile=card(resource, resourceArt[resource.name] || 'research', openFolder);
+    const tile=card(resource, resourceArt[resource.name] || 'research', openFolder,true);
     onContext(tile,()=>cardActions(resource),{name:resource.name+' actions',fallback:()=>choices.element.querySelector('[aria-pressed=true]')});grid.append(tile);
   }
-  resources.append(grid);
+  collection.append(grid);
   if (library.extraResources?.length) {
     const others = el('details');
     others.append(el('summary','','Other folders in Resources'));
     if (library.extraResources.some(entry=>entry.name==='Research'))
       others.append(el('p','muted','Literature and the older Research folder both exist. Open Research here to review its files.'));
     for (const entry of library.extraResources) others.append(button(entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));
-    resources.append(others);
+    collection.append(others);
   }
   const tasks = taskPanel(ctx);
   const plan = planPanel(ctx);
@@ -133,9 +162,7 @@ export function homeView(library, ctx) {
   projects.append(resources);
   const progress=progressPanel(ctx);
   panels.append(calendar.root,plan.root,tasks.root,projects,progress.root);
-  const commands = el('div','dashboard-context');
-  commands.append(contextSearch(ctx),launchShortcuts(ctx));
-  root.append(commands,panels);
+  root.append(contextSearch(ctx),panels);
   function refreshContext() {
     const today = new Date().toLocaleDateString('sv-SE');
     const count = ctx.tasks.list().filter(t=>!t.done && !(t.start>today) && ctx.workspaces.status(t.owner)==='Active').length;

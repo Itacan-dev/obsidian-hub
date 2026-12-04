@@ -6,6 +6,8 @@
 
 **Recommendation.** Establish the shared dashboard allocation and shell on Home, Project and Resource first. Prove the header on two different real panels and the dialog changes on a short and an allocated window. Introduce a dashboard-local expansion owner alongside the first continuous and replacing bodies. Keep the dated Plan scheduler, Regular Oath transitions, report eligibility and external Calendar provider in their own functional scopes. [Architecture and manual adjustment paths](reconciliation/architecture.md) · [Batches, dependencies, verification and approval gates](reconciliation/implementation-plan.md)
 
+Phase 5.1 is implemented on the investigation branch for Product review. The [implementation report](implementation-5-1/README.md) contains the actual Home, Project and Resource screenshots, reversible trials, access checks and remaining visual decisions.
+
 | Review record | Use |
 | --- | --- |
 | [Updated decision register](decisions.md) | Disposition of all 23 original IDs with the historical register preserved below. |

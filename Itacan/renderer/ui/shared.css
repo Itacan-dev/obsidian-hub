@@ -24,8 +24,16 @@
   --dashboard-title-min: 54px;
   --dashboard-search-min: 44px;
   --panel-gap: 12px;
-  --top-row: 320px;
-  --bottom-row: 404px;
+  /* Full dashboards only. A taller Project must also fit twice with Resources hidden. */
+  --project-card-growth: 0px;
+  --project-card-height: calc(138px + var(--project-card-growth));
+  --resource-card-height: 118px;
+  --resource-art-preferred: 90px;
+  --dashboard-nav-align: end;
+  --bar-height: 45px;
+  --bar-target: 36px;
+  --bar-glyph: 24px;
+  --bar-gap: 8px;
   --cover-height: 275px;
   --gutter: clamp(16px, 2.5vw, 32px);
   color: var(--ink);
@@ -80,7 +88,6 @@ h1, h2, h3, p { margin: 0; }
 .icon[data-icon-role="disclosure"] { --icon-size:var(--icon-disclosure-size); }
 .icon { width:var(--icon-size,var(--icon-command-size)); height:var(--icon-size,var(--icon-command-size)); flex: none; fill: none; stroke: currentColor; stroke-width: var(--icon-stroke-width); stroke-linecap: round; stroke-linejoin: round; }
 .app-bar { z-index:3; display: flex; align-items: center; gap: var(--s5); min-height: 46px; padding: var(--s2) var(--gutter); justify-content: space-between; border-bottom: var(--separator-width) solid var(--line); background: var(--panel); }
-#library-button { max-width: 30%; overflow: hidden; }
 .view-width { display:flex; flex-direction:column; gap:14px; container:dashboard / inline-size; max-width: calc(var(--content-width) + 2 * var(--gutter)); margin: 0 auto; padding: var(--s4) var(--gutter) 14px; }
 #view:focus { outline: none; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); padding: 6px var(--s3); min-height: var(--command-min); border: var(--control-frame-width) solid var(--line); border-radius: var(--control-radius); background: var(--button); font:var(--type-control); max-width:100%; white-space:normal; overflow-wrap:normal; }
@@ -164,12 +171,13 @@ h1, h2, h3, p { margin: 0; }
 
 .multiline { white-space:pre-wrap; overflow-wrap:anywhere; }
 
-#library-button {order:-1;}
 #routes {margin-left:auto;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;}
 #routes .button {min-width:clamp(50px,8vw,96px);}
 .dashboard-date {text-align:right;}
-#capture-bar { inline-size:min(100%,100vw); flex-wrap:wrap; justify-content: flex-end; background:var(--panel); border-top:var(--separator-width) solid var(--line); padding:var(--s1) var(--gutter); }
-#capture-bar > .button { flex:none; }
+#capture-bar { inline-size:100%; min-block-size:var(--bar-height); flex-wrap:wrap; justify-content:flex-start; gap:var(--bar-gap); background:var(--panel); border-top:var(--separator-width) solid var(--line); padding:var(--s1) var(--gutter); }
+#capture-bar > .button { flex:none; min-inline-size:var(--bar-target); min-block-size:var(--bar-target); padding:0; border:0; }
+#capture-bar [data-icon-role="bar-command"] { --icon-size:var(--bar-glyph); }
+#capture-bar .oath-control:has(span:not([hidden])) { padding-inline:var(--s2); }
 #application { height:100dvh; display:grid; grid-template-rows:minmax(0,1fr) auto; }
 .view-width > .app-bar {position:sticky;top:0;min-height:34px;padding:0;gap:var(--s3);}
 .view-width > .app-bar .button {min-height:33px;padding-block:3px;}
@@ -179,8 +187,16 @@ h1, h2, h3, p { margin: 0; }
 .bounded-panel > header { flex:none; }
 .scroll-body { flex:1; min-width:0; min-height:0; overflow:auto; scrollbar-gutter:stable; }
 /* The canvas owns adjacent edges. Each relationship is applied once. */
-.dashboard {gap:0;}
-.dashboard > .app-bar {margin-block-start:var(--cover-nav-gap);}
+.dashboard {gap:0; padding-block-start:0;}
+.dashboard > .app-bar {
+  align-self:var(--dashboard-nav-align); max-inline-size:100%; margin-block-start:var(--cover-nav-gap);
+  border:0; background:transparent;
+}
+.dashboard #routes {margin:0; max-inline-size:100%;}
+.dashboard #routes .button {min-width:0;}
+@container dashboard (max-width:24rem) {
+  .dashboard #routes {grid-auto-flow:row; grid-template-columns:repeat(2,1fr);}
+}
 .dashboard-heading {
   display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
   gap:var(--s3); min-block-size:var(--dashboard-title-min); margin-block-start:var(--nav-title-gap);
@@ -189,14 +205,18 @@ h1, h2, h3, p { margin: 0; }
   display:grid; align-items:start; font:var(--type-support);
   grid-template-rows:auto minmax(1lh,auto); gap:var(--title-subtitle-gap); overflow-wrap:anywhere;
 }
-.dashboard-heading .context-label, .dashboard-context .context-label {margin:0;}
-.dashboard-context {
-  display:flex; align-items:center; flex-wrap:wrap; gap:var(--action-gap);
-  min-block-size:var(--dashboard-search-min); margin-block-start:var(--title-search-gap);
+.dashboard-heading .context-label {margin:0;}
+.dashboard-context {min-inline-size:0; margin-block-start:var(--title-search-gap);}
+.dashboard-context input {
+  min-block-size:var(--dashboard-search-min); background:var(--panel);
+  border:var(--surface-frame-width) solid var(--line); border-radius:var(--panel-radius);
 }
-.dashboard-context .context-search {flex:1 1 min(12rem,100%); min-inline-size:0;}
-.dashboard-context input {min-block-size:var(--dashboard-search-min);}
 .dashboard-panels {
+  /* The 204px covers the collection chrome and the commissioned header allowance.
+     The extra Project increment protects the second row in the collapsed layout. */
+  --wrapped-header-room:0px;
+  --bottom-row:calc(var(--project-card-height) + var(--resource-card-height) + 204px + max(0px,var(--project-card-growth)) + var(--wrapped-header-room));
+  --top-row:calc(var(--bottom-row) - 84px);
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
   grid-template-rows:var(--top-row) var(--bottom-row);
   gap:var(--panel-gap); margin-block-start:var(--panel-gap);
@@ -206,6 +226,9 @@ h1, h2, h3, p { margin: 0; }
 }
 @container dashboard (max-width:700px) {
   .dashboard-panels {grid-template-columns:minmax(0,1fr); grid-template-rows:repeat(3,var(--top-row)) repeat(2,var(--bottom-row));}
+}
+@container dashboard (max-width:36em) {
+  .dashboard-panels {--wrapped-header-room:calc(var(--panel-header-min) + var(--s4));}
 }
 /* SPACE-02: the 1px layout edge and 14px interior share a protected 15px inset. */
 .dashboard-panels :is(.bounded-panel,.home-section.panel,.files) {

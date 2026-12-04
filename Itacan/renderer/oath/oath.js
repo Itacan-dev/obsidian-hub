@@ -1,4 +1,4 @@
-import {button,el,report} from '../ui/elements.js';
+import {barCommand,button,el,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import { checkTarget, field } from '../ui/field.js';
 import {taskEditor} from '../tasks/tasks.js';
@@ -127,16 +127,22 @@ async function activeDialog(ctx,oath) {
 }
 
 export function oathControl(ctx) {
-  const root=button('The Oath',async()=>{
+  const root=barCommand('The Oath','oath',async()=>{
     await ctx.reloadWork();
     if(ctx.oaths.current()) await activeDialog(ctx,ctx.oaths.current());
     else await setup(ctx);
   });
   root.classList.add('oath-control');
+  const status=el('span');
+  root.append(status);
   function refresh() {
     root.hidden=!ctx.library;
     const oath=ctx.oaths.current();
-    root.textContent=oath?'The Oath · '+oath.status:'The Oath';
+    const label=oath?'The Oath · '+oath.status:'The Oath';
+    root.title=label;
+    root.setAttribute('aria-label',label);
+    status.hidden=!oath;
+    status.textContent=oath?.status || '';
     const active = !!oath && oath.status!=='scheduled';
     root.classList.toggle('active',active);
   }

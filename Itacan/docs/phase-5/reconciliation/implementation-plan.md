@@ -4,6 +4,8 @@
 
 ## Phase 5 · Establish the shared structure
 
+The [Phase 5.1 review](../implementation-5-1/README.md) records the first implementation and its provisional calibration. Subsequent subdivisions await separate authorization.
+
 | Suggested batch | What to deliver and why it belongs here | Verification and exit |
 | --- | --- | --- |
 | **5.1 · Coordinates and shell** | Extend the existing full-dashboard layout, keep desk independent, reconcile the duplicate workspace summary ratio. Use real Home and full Project/Resource as consumers. Establish the card-driven reference budget, search-only region and nav/bar composition. Dashboard search keeps its current legitimate results and context while broader coverage is commissioned separately. Establish real routes for switch-library and attachment management before displacing their controls. Preserve onboarding/recovery, desk and user records. Land active Oath status only when its temporal meaning is true. | Compare actual Home, full workspace pair and desk against existing baseline bounds at ordinary and constrained widths. Exercise four nav peers, library switching, scoped attached and unrelated paths, keyboard, capture actions and wrapped bar. Perform the reversible two-card, two-density, large-text geometry trials in the [architecture proposal](architecture.md). Adding/expanding content must leave the design allocations stable. |

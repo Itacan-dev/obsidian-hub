@@ -25,7 +25,12 @@ const strokes = {
   pagePen: 'M13 21H4V3h9l4 4v2 M12 3v5h5 M10 19l1-4 8-8 3 3-8 8z',
   panelOpen: 'M3 4h18v16H3z M9 4v16 M13 9l3 3-3 3',
   panelClose: 'M3 4h18v16H3z M9 4v16 M17 9l-3 3 3 3',
-  file: 'M6 3h8l4 4v14H6Z M14 3v5h4'
+  file: 'M6 3h8l4 4v14H6Z M14 3v5h4',
+  shieldUser: 'M12 2 3.5 5.5V12c0 4.5 4 8.3 8.5 10 4.5-1.7 8.5-5.5 8.5-10V5.5Z M14.5 9.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0 M7.5 16q4.5-5 9 0',
+  bolt: 'm14 2-11 12h8l-1 8 11-13h-8z',
+  inboxTray: 'M3 14 6 5h12l3 9v6H3z M3 14h5l2 3h4l2-3h5',
+  clipboardPen: 'M9 4H5v17h10 M15 4h3v4 M9 2h6v4H9z M11 18l1-4 7-7 3 3-7 7z',
+  gear: 'm10 3 .6-1h2.8l.6 2 2 .9 2-.6 2 2-.8 2.1 1 2 1.8.6v2.8l-2 .6-.9 2 .6 2-2 2-2.1-.8-2 1-.6 1.8h-2.8l-.6-2-2-.9-2 .6-2-2 .8-2.1-1-2-1.8-.6v-2.8l2-.6.9-2-.6-2 2-2 2.1.8 2-1z M15.3 12a3.3 3.3 0 1 1-6.6 0 3.3 3.3 0 0 1 6.6 0'
 };
 // The action owner chooses intent. Each mapping pairs one drawing with one size role.
 const icons = {
@@ -50,7 +55,12 @@ const icons = {
   discloseOpen: ['down', 'disclosure'],
   folder: ['folder', 'object'],
   note: ['note', 'object'],
-  file: ['file', 'object']
+  file: ['file', 'object'],
+  oath: ['shieldUser','bar-command'],
+  quickAdd: ['bolt','bar-command'],
+  inbox: ['inboxTray','bar-command'],
+  logProgress: ['clipboardPen','bar-command'],
+  settings: ['gear','bar-command']
 };
 
 export function icon(name) {
@@ -91,6 +101,12 @@ export function button(label, action, { appearance = '', variant = '', symbol } 
     try { await action(); } catch (error) { report(error); }
     finally { running = false; }
   });
+  return control;
+}
+export function barCommand(label,symbol,action) {
+  const control = button('',action,{appearance:'quiet',symbol});
+  control.setAttribute('aria-label',label);
+  control.title = label;
   return control;
 }
 export function isoWeek(now) {

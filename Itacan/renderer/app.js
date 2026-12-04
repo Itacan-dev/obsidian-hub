@@ -6,7 +6,7 @@ import { Documents } from './document/buffers.js';
 import { quickAdd, inbox } from './capture/capture.js';
 import { menuTrigger } from './ui/menu.js';
 import { presetMenu } from './workspace/presets.js';
-import { button, report } from './ui/elements.js';
+import { barCommand, button, report } from './ui/elements.js';
 import './ui/shared.css';
 import './home/home.css';
 import './workspace/workspace.css';
@@ -26,15 +26,8 @@ import { oathControl, confirmBreak } from './oath/oath.js';
 const api = window.itacan;
 const frame = document.querySelector('#application');
 const view = document.querySelector('#view');
-const libraryButton = document.querySelector('#library-button');
 const bar = document.querySelector('#navigation');
 const tools = document.querySelector('#capture-bar');
-const inboxButton = button('Inbox', () => inbox(ctx), {variant:'label-nowrap'});
-function captureCount() {
-  const count = state?.inbox.length || 0;
-  inboxButton.textContent = count ? 'Inbox (' + count + ')' : 'Inbox';
-  inboxButton.setAttribute('aria-label','Inbox');
-}
 let library, state, documents, layout, screen;
 let navigating = false;
 let recovering = false;
@@ -52,7 +45,7 @@ const ctx = {
     state = next;
     if (group === 'settings' || !group) applyPreferences(state.settings,library.session);
     screen?.refresh?.(group, action, id);
-    captureCount(); oathButton.refresh(); music.refresh();
+    if (mode) navigation(mode);
     if (!wasActive && state.oath?.status === 'active') {
       layout = null;
       setTimeout(()=>ctx.openFolder(state.oath?.owner || state.lastFolder),0);
@@ -79,6 +72,7 @@ const ctx = {
   openNote: (path, editing, anchor = '', placement = 'replace', workspace) => navigate({ kind: 'note', path, editing, anchor, placement, workspace }),
   snapshot: () => screen?.snapshot?.() || ctx.layout,
   chooseLibrary: () => navigate({ kind: 'choose' }),
+  get musicControl() { return music.root; },
   chooseSample: () => navigate({ kind: 'choose', sample:true }),
   refresh: () => navigate({ kind: 'home' }),
   showDesk: () => navigate({ kind: 'desk' }),
@@ -116,20 +110,21 @@ const ctx = {
 };
 const oathButton = oathControl(ctx);
 const music = musicButton(ctx);
-const settingsButton = button('Settings',()=>settingsDialog(ctx));
 api.onNotice(report);
 api.onWorkChanged(id=>{ if (library?.session===id) ctx.reloadWork().catch(report); });
 function allowed(path) {
   const oath = state?.oath;
   return oath?.status !== 'active' || ctx.workspaces.contextFor(path,oath.owner) === oath.owner;
 }
-tools.append(oathButton.root,button('Log progress',async()=>{
+tools.append(oathButton.root,barCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
+  barCommand('Inbox','inbox',()=>inbox(ctx)),barCommand('Log progress','logProgress',async()=>{
   await ctx.reloadWork();
   return progressEditor(ctx,localDay(),null,{current:mode==='home'?null:screen?.owner || ctx.layout?.workspace || ctx.workspaces.lastWorkspace()});
-}),button('Quick Add', () => quickAdd(ctx)), inboxButton,music.root,settingsButton);
+}),barCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
-const homeButton = button('Home', ctx.refresh);
+const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());
 const workspaceButton = button('Workspace', () => {
+  if (mode === 'folder') return;
   const desk = ctx.layout;
   const folder = mode === 'desk' ? desk?.folder : state?.lastFolder;
   return folder ? ctx.openFolder(folder,{workspace:mode==='desk'?desk?.workspace:state.lastWorkspace}) : report('Open a Project or Resource first.');
@@ -139,6 +134,7 @@ function lastDesk() {
   return ctx.layout;
 }
 const fileButton = button('Last File',async ()=>{
+  if (mode === 'desk') return;
   if (mode === 'folder' && lastDesk()) layout=structuredClone(lastDesk());
   await ctx.showDesk();
 });
@@ -147,21 +143,21 @@ bar.querySelector('#routes').append(homeButton, workspaceButton, fileButton, pre
 function navigation(kind) {
   mode = kind;
   const desk = ctx.layout;
+  const dashboard = kind === 'home' || kind === 'folder';
   for (const [control, current, available] of [
-    [homeButton, kind === 'home', true],
-    [workspaceButton, kind === 'folder', library],
+    [homeButton, kind === 'home', state?.oath?.status !== 'active'],
+    [workspaceButton, kind === 'folder', kind === 'desk' ? desk?.folder : state?.lastFolder],
     [fileButton, kind === 'desk', lastDesk()?.panes[lastDesk().active]?.file]
   ]) {
-    control.disabled = current || !available;
+    control.disabled = !available || current && !dashboard;
+    control.classList.toggle('primary',current && dashboard);
     if (current) control.setAttribute('aria-current', 'page');
     else control.removeAttribute('aria-current');
   }
   presets.disabled = !library;
   tools.hidden = !library || recovering;
   if (recovering) { homeButton.disabled=true; workspaceButton.disabled=true; fileButton.disabled=true; presets.disabled=true; }
-  captureCount(); oathButton.refresh(); music.refresh();
-  libraryButton.textContent = library?.name || 'Choose library';
-  libraryButton.title = 'Choose library folder';
+  oathButton.refresh(); music.refresh();
 }
 async function navigate(route) {
   if (navigating) return;
@@ -291,7 +287,6 @@ async function navigate(route) {
   } catch (error) { report(error); return false; }
   finally { navigating = false; frame.inert = false; }
 }
-libraryButton.onclick = ctx.chooseLibrary;
 
 document.addEventListener('keydown',event=>{
   if (navigating || !library || recovering || document.querySelector('dialog[open]')) return;

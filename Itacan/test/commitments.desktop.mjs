@@ -35,10 +35,11 @@ try {
   await writeFile(path.join(papers,'Incoming','Sampling.pdf'),samplePdf());
   await btn('New project').click();
   await dlg().getByLabel('Name').fill('Measurements');await db('Create').click();
-  await btn('Measurements').click();
-  await btn('Attach Resource folder').click();
+  await btn('Measurements').click({button:'right'});
+  await page.getByRole('menuitem',{name:'Attach Resource folder'}).click();
   await dlg().getByLabel('Resource',{exact:true}).selectOption('Literature');
   await db('Papers').click();await db('Attach folder').click();
+  await btn('Measurements').click();
   await btn('Literature / Papers').click();
   await btn('Quick Add').click();
   await dlg().getByLabel('Capture text').fill('Calibrate instrument');
@@ -59,10 +60,12 @@ try {
   await page.locator('.pdf-text-layer').getByText('Sampling methods').waitFor();
   assert.equal((await disk()).tasks[0].owner,'Projects/Measurements');
   await btn('Workspace').click();
-  await btn('Roadmap').click();await db('Add milestone').click();
-  await dlg().getByLabel('Name').fill('Dataset release');
-  await dlg().getByLabel('Milestone date').fill('2026-12-15');await db('Save').click();
-  await db('Dataset release').waitFor();await db('Done').click();
+  // An existing library may contain a roadmap even after its dashboard route retires.
+  await page.evaluate(async()=>{
+    const {library}=await window.itacan.home();
+    await window.itacan.roadmap(library.session,'save',{owner:'Projects/Measurements',kind:'milestone',title:'Dataset release',start:'2026-12-15'});
+  });
+  assert.equal(await btn('Roadmap').count(),0);
 
   async function start(condition) {
     await btn('The Oath').click();
@@ -86,10 +89,16 @@ try {
   await page.getByText('Completed (1)',{exact:true}).click();
   await page.getByLabel('Reopen Calibrate instrument',{exact:true}).uncheck();
   await start('Fixed duration');
+  assert.ok(await btn('Home').isDisabled());
+  await btn('Settings').click();await db('Files & Data').click();await db('Switch library').click();
+  await db('Keep Oath').click();
+  await db('Cancel').click();
+  assert.equal((await disk()).oath.status,'active');
   await btn('The Oath · active').click();await db('Break Oath').click();
   await db('Keep Oath').click();assert.equal((await disk()).oath.status,'active');
   await db('Break Oath').click();await db('Break Oath').click();
   await dlg().getByText('Oath broken',{exact:true}).waitFor();await db('Done').click();
+  assert.ok(await btn('Home').isEnabled());
   await btn('Oaths').click();
   await page.getByText(/^Oath fulfilled ·/).waitFor();
   await page.getByText(/^Oath broken ·/).waitFor();
@@ -99,7 +108,7 @@ try {
   assert.equal(state.roadmaps['Projects/Measurements'][0].title,'Dataset release');
   assert.equal(state.tasks.length,1);
   assert.deepEqual(errors,[]);
-  console.log('Passed shared image/PDF task source, relink, Project roadmap, Oath fulfilment, deliberate Break and history.');
+  console.log('Passed shared image/PDF task source, relink, retained roadmap data, Oath fulfilment, deliberate Break and history.');
 } finally {
   if(desktop) {
     await desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().forEach(win=>win.destroy())).catch(()=>{});

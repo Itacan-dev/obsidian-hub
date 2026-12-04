@@ -18,6 +18,12 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 These rules apply across the standalone renderer. Their implementation references are the registry owners and the current service map. Verify them at change review by tracing an adjustment from its documented owner through representative consumers, and by running the checks for the affected workflow. The [registry](ui-conventions.md) records individual exceptions.
 
+## Phase 5.1 dashboard allocation
+
+The existing CSS grid owns the design allocation for Home, full Project and full Resource. Two card-height inputs feed one lower track. The upper track follows at a fixed difference. A font-relative container query provides room for a wrapped collection header. Home owns card and strip layout. Full workspaces assign Files and the Tasks/Progress subgrid to parent rows. The document desk owns its rail, pane splits and saved sizes. Record counts, status filters and Resources disclosure change what is visible inside these rectangles. [Shared grid](../renderer/ui/shared.css) · [Home collection](../renderer/home/home.css) · [Workspace spans](../renderer/workspace/workspace.css) · [Measured allocation](phase-5/implementation-5-1/README.md)
+
+The router moves one navigation group between the full dashboard and desk. Each dashboard mounts the existing cancellable search with a fixed scope. The application footer owns command order and intrinsic height. Native buttons and the icon catalogue supply targets, names and glyphs. Settings calls the existing navigation guard to switch libraries. The Project card calls the attachment picker and workspace operations previously used by Files. [Routing and footer](../renderer/app.js) · [Search](../renderer/ui/context-search.js) · [Settings](../renderer/settings/settings.js) · [Manual adjustment paths](ui.md#adjust-the-phase-51-dashboard)
+
 ## Source organization and dependency direction
 
 Phase 3 implemented the foundation, theme, appearance and laboratory owners below. Later composition and feature migrations keep their proposal status.

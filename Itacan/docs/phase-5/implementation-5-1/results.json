@@ -1,0 +1,1916 @@
+{
+  "build": "build\\app",
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "21a3fce6dbb50fb4b201780fdc9dc155dd249ea2aa6d37b01512aeb04ce9993e",
+    "app.css": "d636c8e0eb391d5c5ee56495ed8e9de13cd1552a85a75c8fe649ab18f0713f3b",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "sample": "Field Library (2) opened from Welcome. Both JSON records parsed. The sample note and image matched the bundle byte-for-byte; the occupied destination was preserved.",
+  "screens": {
+    "1440-Home": {
+      "tracks": [
+        376,
+        460
+      ],
+      "gap": 12,
+      "cols": 3,
+      "cover": [
+        32,
+        0,
+        1361,
+        275
+      ],
+      "nav": [
+        1006.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        32,
+        335,
+        1361,
+        54.03
+      ],
+      "search": [
+        32,
+        403.03,
+        1361,
+        44
+      ],
+      "grid": [
+        32,
+        459.03,
+        1361,
+        848
+      ],
+      "panels": [
+        [
+          32,
+          459.03,
+          445.66,
+          376
+        ],
+        [
+          489.66,
+          459.03,
+          445.67,
+          376
+        ],
+        [
+          947.33,
+          459.03,
+          445.66,
+          376
+        ],
+        [
+          32,
+          847.03,
+          903.33,
+          460
+        ],
+        [
+          947.33,
+          847.03,
+          445.66,
+          460
+        ]
+      ],
+      "bar": [
+        0,
+        1295,
+        1440,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        1440,
+        1295
+      ]
+    },
+    "1440-Project": {
+      "tracks": [
+        376,
+        460
+      ],
+      "gap": 12,
+      "cols": 3,
+      "cover": [
+        32,
+        0,
+        1361,
+        275
+      ],
+      "nav": [
+        1006.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        32,
+        335,
+        1361,
+        54.03
+      ],
+      "search": [
+        32,
+        403.03,
+        1361,
+        44
+      ],
+      "grid": [
+        32,
+        459.03,
+        1361,
+        848
+      ],
+      "panels": [
+        [
+          32,
+          459.03,
+          903.33,
+          848
+        ],
+        [
+          947.33,
+          459.03,
+          445.66,
+          376
+        ],
+        [
+          947.33,
+          847.03,
+          445.66,
+          460
+        ]
+      ],
+      "bar": [
+        0,
+        1295,
+        1440,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        1440,
+        1295
+      ]
+    },
+    "1440-Resource": {
+      "tracks": [
+        376,
+        460
+      ],
+      "gap": 12,
+      "cols": 3,
+      "cover": [
+        32,
+        0,
+        1361,
+        275
+      ],
+      "nav": [
+        1006.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        32,
+        335,
+        1361,
+        54.03
+      ],
+      "search": [
+        32,
+        403.03,
+        1361,
+        44
+      ],
+      "grid": [
+        32,
+        459.03,
+        1361,
+        848
+      ],
+      "panels": [
+        [
+          32,
+          459.03,
+          903.33,
+          848
+        ],
+        [
+          947.33,
+          459.03,
+          445.66,
+          376
+        ],
+        [
+          947.33,
+          847.03,
+          445.66,
+          460
+        ]
+      ],
+      "bar": [
+        0,
+        1295,
+        1440,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        1440,
+        1295
+      ]
+    },
+    "960-Home": {
+      "tracks": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 2,
+      "cover": [
+        24,
+        0,
+        897,
+        275
+      ],
+      "nav": [
+        534.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        24,
+        335,
+        897,
+        54.03
+      ],
+      "search": [
+        24,
+        403.03,
+        897,
+        44
+      ],
+      "grid": [
+        24,
+        459.03,
+        897,
+        1708
+      ],
+      "panels": [
+        [
+          24,
+          459.03,
+          442.5,
+          376
+        ],
+        [
+          478.5,
+          459.03,
+          442.5,
+          376
+        ],
+        [
+          24,
+          847.03,
+          442.5,
+          376
+        ],
+        [
+          24,
+          1235.03,
+          897,
+          460
+        ],
+        [
+          24,
+          1707.03,
+          442.5,
+          460
+        ]
+      ],
+      "bar": [
+        0,
+        795,
+        960,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        960,
+        795
+      ]
+    },
+    "960-Project": {
+      "tracks": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 2,
+      "cover": [
+        24,
+        0,
+        897,
+        275
+      ],
+      "nav": [
+        534.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        24,
+        335,
+        897,
+        54.03
+      ],
+      "search": [
+        24,
+        403.03,
+        897,
+        44
+      ],
+      "grid": [
+        24,
+        459.03,
+        897,
+        1708
+      ],
+      "panels": [
+        [
+          24,
+          459.03,
+          442.5,
+          1708
+        ],
+        [
+          478.5,
+          459.03,
+          442.5,
+          764
+        ],
+        [
+          478.5,
+          1235.03,
+          442.5,
+          932
+        ]
+      ],
+      "bar": [
+        0,
+        795,
+        960,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        960,
+        795
+      ]
+    },
+    "960-Resource": {
+      "tracks": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 2,
+      "cover": [
+        24,
+        0,
+        897,
+        275
+      ],
+      "nav": [
+        534.13,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        24,
+        335,
+        897,
+        54.03
+      ],
+      "search": [
+        24,
+        403.03,
+        897,
+        44
+      ],
+      "grid": [
+        24,
+        459.03,
+        897,
+        1708
+      ],
+      "panels": [
+        [
+          24,
+          459.03,
+          442.5,
+          1708
+        ],
+        [
+          478.5,
+          459.03,
+          442.5,
+          764
+        ],
+        [
+          478.5,
+          1235.03,
+          442.5,
+          932
+        ]
+      ],
+      "bar": [
+        0,
+        795,
+        960,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        960,
+        795
+      ]
+    },
+    "740-Home": {
+      "tracks": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 1,
+      "cover": [
+        18.5,
+        0,
+        688,
+        275
+      ],
+      "nav": [
+        319.63,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        18.5,
+        335,
+        688,
+        54.03
+      ],
+      "search": [
+        18.5,
+        403.03,
+        688,
+        44
+      ],
+      "grid": [
+        18.5,
+        459.03,
+        688,
+        2096
+      ],
+      "panels": [
+        [
+          18.5,
+          459.03,
+          688,
+          376
+        ],
+        [
+          18.5,
+          847.03,
+          688,
+          376
+        ],
+        [
+          18.5,
+          1235.03,
+          688,
+          376
+        ],
+        [
+          18.5,
+          1623.03,
+          688,
+          460
+        ],
+        [
+          18.5,
+          2095.03,
+          688,
+          460
+        ]
+      ],
+      "bar": [
+        0,
+        695,
+        740,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        740,
+        695
+      ]
+    },
+    "740-Project": {
+      "tracks": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 1,
+      "cover": [
+        18.5,
+        0,
+        688,
+        275
+      ],
+      "nav": [
+        319.63,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        18.5,
+        335,
+        688,
+        54.03
+      ],
+      "search": [
+        18.5,
+        403.03,
+        688,
+        44
+      ],
+      "grid": [
+        18.5,
+        459.03,
+        688,
+        2096
+      ],
+      "panels": [
+        [
+          18.5,
+          459.03,
+          688,
+          764
+        ],
+        [
+          18.5,
+          1235.03,
+          688,
+          376
+        ],
+        [
+          18.5,
+          1623.03,
+          688,
+          932
+        ]
+      ],
+      "bar": [
+        0,
+        695,
+        740,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        740,
+        695
+      ]
+    },
+    "740-Resource": {
+      "tracks": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cols": 1,
+      "cover": [
+        18.5,
+        0,
+        688,
+        275
+      ],
+      "nav": [
+        319.63,
+        287.5,
+        386.88,
+        33
+      ],
+      "heading": [
+        18.5,
+        335,
+        688,
+        54.03
+      ],
+      "search": [
+        18.5,
+        403.03,
+        688,
+        44
+      ],
+      "grid": [
+        18.5,
+        459.03,
+        688,
+        2096
+      ],
+      "panels": [
+        [
+          18.5,
+          459.03,
+          688,
+          764
+        ],
+        [
+          18.5,
+          1235.03,
+          688,
+          376
+        ],
+        [
+          18.5,
+          1623.03,
+          688,
+          932
+        ]
+      ],
+      "bar": [
+        0,
+        695,
+        740,
+        45
+      ],
+      "view": [
+        0,
+        0,
+        740,
+        695
+      ]
+    }
+  },
+  "desk": {
+    "740": {
+      "desk-rail": [
+        0,
+        0,
+        408,
+        695
+      ],
+      "rail-panels": [
+        12,
+        112,
+        384,
+        571
+      ],
+      "panes": [
+        413,
+        0,
+        312,
+        695
+      ]
+    },
+    "960": {
+      "desk-rail": [
+        0,
+        0,
+        429.59,
+        795
+      ],
+      "rail-panels": [
+        12,
+        112,
+        405.59,
+        671
+      ],
+      "panes": [
+        434.59,
+        0,
+        510.41,
+        795
+      ]
+    },
+    "1440": {
+      "desk-rail": [
+        0,
+        0,
+        564,
+        1295
+      ],
+      "rail-panels": [
+        12,
+        112,
+        540,
+        1171
+      ],
+      "panes": [
+        569,
+        0,
+        856,
+        1295
+      ]
+    }
+  },
+  "trials": [
+    {
+      "width": 1920,
+      "density": "Comfortable",
+      "text": "Standard",
+      "base": [
+        376,
+        460
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          90,
+          14
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          90,
+          14
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 77
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 65
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          472
+        ],
+        "files": {
+          "Project": 872,
+          "Resource": 872
+        },
+        "art": 90,
+        "inset": 20
+      },
+      "project": {
+        "tracks": [
+          400,
+          484
+        ],
+        "files": {
+          "Project": 896,
+          "Resource": 896
+        },
+        "art": 90,
+        "inset": 14
+      }
+    },
+    {
+      "width": 960,
+      "density": "Comfortable",
+      "text": "Standard",
+      "base": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          88.94,
+          14.53
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          69.78,
+          24.11
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 77
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 65
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 1756,
+          "Resource": 1756
+        },
+        "art": 76.94,
+        "inset": 26.53
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 1804,
+          "Resource": 1804
+        },
+        "art": 88.94,
+        "inset": 14.53
+      }
+    },
+    {
+      "width": 600,
+      "density": "Comfortable",
+      "text": "Standard",
+      "base": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 77
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 65
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 788,
+          "Resource": 788
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 812,
+          "Resource": 812
+        },
+        "art": 48,
+        "inset": 35
+      }
+    },
+    {
+      "width": 1920,
+      "density": "Comfortable",
+      "text": "Extra large",
+      "base": [
+        376,
+        460
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          90,
+          14
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          90,
+          14
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 74.63
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 62.63
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          472
+        ],
+        "files": {
+          "Project": 872,
+          "Resource": 872
+        },
+        "art": 90,
+        "inset": 20
+      },
+      "project": {
+        "tracks": [
+          400,
+          484
+        ],
+        "files": {
+          "Project": 896,
+          "Resource": 896
+        },
+        "art": 90,
+        "inset": 14
+      }
+    },
+    {
+      "width": 960,
+      "density": "Comfortable",
+      "text": "Extra large",
+      "base": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 74.63
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 62.63
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 1756,
+          "Resource": 1756
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 1804,
+          "Resource": 1804
+        },
+        "art": 48,
+        "inset": 35
+      }
+    },
+    {
+      "width": 600,
+      "density": "Comfortable",
+      "text": "Extra large",
+      "base": [
+        428,
+        428,
+        428,
+        512,
+        512
+      ],
+      "gap": 12,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 90.09,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 73.58
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 90.09,
+        "toProject": 8,
+        "betweenSections": 12,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 15,
+        "resourceScrollbar": null,
+        "bottom": 61.58
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          440,
+          440,
+          440,
+          524,
+          524
+        ],
+        "files": {
+          "Project": 892,
+          "Resource": 892
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          452,
+          452,
+          452,
+          536,
+          536
+        ],
+        "files": {
+          "Project": 916,
+          "Resource": 916
+        },
+        "art": 48,
+        "inset": 35
+      }
+    },
+    {
+      "width": 1920,
+      "density": "Compact",
+      "text": "Standard",
+      "base": [
+        376,
+        460
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          90,
+          14
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          90,
+          14
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 81
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 69
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          472
+        ],
+        "files": {
+          "Project": 869,
+          "Resource": 869
+        },
+        "art": 90,
+        "inset": 20
+      },
+      "project": {
+        "tracks": [
+          400,
+          484
+        ],
+        "files": {
+          "Project": 893,
+          "Resource": 893
+        },
+        "art": 90,
+        "inset": 14
+      }
+    },
+    {
+      "width": 960,
+      "density": "Compact",
+      "text": "Standard",
+      "base": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          88.94,
+          14.53
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          69.78,
+          24.11
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 81
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 69
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 1747,
+          "Resource": 1747
+        },
+        "art": 76.94,
+        "inset": 26.53
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 1795,
+          "Resource": 1795
+        },
+        "art": 88.94,
+        "inset": 14.53
+      }
+    },
+    {
+      "width": 600,
+      "density": "Compact",
+      "text": "Standard",
+      "base": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 81
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 36,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 24,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 69
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 785,
+          "Resource": 785
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 809,
+          "Resource": 809
+        },
+        "art": 48,
+        "inset": 35
+      }
+    },
+    {
+      "width": 1920,
+      "density": "Compact",
+      "text": "Extra large",
+      "base": [
+        376,
+        460
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          90,
+          14
+        ],
+        [
+          "Literature",
+          90,
+          14
+        ],
+        [
+          "Explorations",
+          90,
+          14
+        ],
+        [
+          "Inspiration",
+          90,
+          14
+        ]
+      ],
+      "stripScrolls": false,
+      "visibleChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 0,
+        "bottom": 78.63
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 66.63
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          472
+        ],
+        "files": {
+          "Project": 869,
+          "Resource": 869
+        },
+        "art": 90,
+        "inset": 20
+      },
+      "project": {
+        "tracks": [
+          400,
+          484
+        ],
+        "files": {
+          "Project": 893,
+          "Resource": 893
+        },
+        "art": 90,
+        "inset": 14
+      }
+    },
+    {
+      "width": 960,
+      "density": "Compact",
+      "text": "Extra large",
+      "base": [
+        376,
+        376,
+        460,
+        460
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 78.63
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 37.05,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 0,
+        "resourceScrollbar": null,
+        "bottom": 66.63
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          388,
+          388,
+          472,
+          472
+        ],
+        "files": {
+          "Project": 1747,
+          "Resource": 1747
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          400,
+          400,
+          484,
+          484
+        ],
+        "files": {
+          "Project": 1795,
+          "Resource": 1795
+        },
+        "art": 48,
+        "inset": 35
+      }
+    },
+    {
+      "width": 600,
+      "density": "Compact",
+      "text": "Extra large",
+      "base": [
+        428,
+        428,
+        428,
+        512,
+        512
+      ],
+      "gap": 9,
+      "cards": [
+        [
+          "Knowledge",
+          48,
+          35
+        ],
+        [
+          "Literature",
+          48,
+          35
+        ],
+        [
+          "Explorations",
+          48,
+          35
+        ],
+        [
+          "Inspiration",
+          48,
+          35
+        ]
+      ],
+      "stripScrolls": true,
+      "visibleChrome": {
+        "top": 7,
+        "header": 90.09,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": 8,
+        "projectScrollbar": 15,
+        "resourceScrollbar": 15,
+        "bottom": 77.58
+      },
+      "visiblePanelOverflow": 0,
+      "hiddenChrome": {
+        "top": 7,
+        "header": 90.09,
+        "toProject": 8,
+        "betweenSections": 8,
+        "resourceHeading": 25.33,
+        "headingToStrip": null,
+        "projectScrollbar": 15,
+        "resourceScrollbar": null,
+        "bottom": 65.58
+      },
+      "hiddenPanelOverflow": 0,
+      "hiddenRowGap": 16,
+      "resource": {
+        "tracks": [
+          440,
+          440,
+          440,
+          524,
+          524
+        ],
+        "files": {
+          "Project": 889,
+          "Resource": 889
+        },
+        "art": 48,
+        "inset": 41
+      },
+      "project": {
+        "tracks": [
+          452,
+          452,
+          452,
+          536,
+          536
+        ],
+        "files": {
+          "Project": 913,
+          "Resource": 913
+        },
+        "art": 48,
+        "inset": 35
+      }
+    }
+  ],
+  "artOnly": {
+    "side": 74,
+    "inset": 22,
+    "tracks": [
+      376,
+      460
+    ]
+  },
+  "content": "Empty status, one new Project and opening actual task steps retained all outer rectangles.",
+  "bar": [
+    {
+      "label": "The Oath",
+      "title": "The Oath",
+      "text": "",
+      "width": 36,
+      "height": 36,
+      "glyph": 24,
+      "border": "0px"
+    },
+    {
+      "label": "Quick Add",
+      "title": "Quick Add",
+      "text": "",
+      "width": 36,
+      "height": 36,
+      "glyph": 24,
+      "border": "0px"
+    },
+    {
+      "label": "Inbox",
+      "title": "Inbox",
+      "text": "",
+      "width": 36,
+      "height": 36,
+      "glyph": 24,
+      "border": "0px"
+    },
+    {
+      "label": "Log progress",
+      "title": "Log progress",
+      "text": "",
+      "width": 36,
+      "height": 36,
+      "glyph": 24,
+      "border": "0px"
+    },
+    {
+      "label": "Settings",
+      "title": "Settings",
+      "text": "",
+      "width": 36,
+      "height": 36,
+      "glyph": 24,
+      "border": "0px"
+    }
+  ],
+  "navigation": {
+    "navSizes": [
+      {
+        "width": 91,
+        "natural": 61.75
+      },
+      {
+        "width": 91,
+        "natural": 90.71875
+      },
+      {
+        "width": 91,
+        "natural": 73.25
+      },
+      {
+        "width": 91,
+        "natural": 68.015625
+      }
+    ],
+    "paint": {
+      "bg": "rgb(246, 246, 246)",
+      "panel": "rgb(246, 246, 246)",
+      "outline": "solid",
+      "focused": true
+    }
+  },
+  "wrapped": {
+    "height": 317,
+    "view": 423,
+    "target": 150,
+    "width": 520
+  },
+  "narrowDesk": [
+    [
+      0,
+      0,
+      260,
+      855
+    ],
+    [
+      12,
+      192,
+      236,
+      651
+    ],
+    [
+      265,
+      0,
+      1160,
+      855
+    ]
+  ],
+  "dark": {
+    "field": "rgb(40, 40, 40)",
+    "panel": "rgb(40, 40, 40)",
+    "current": "rgb(130, 84, 232)"
+  },
+  "access": "Five idle commands, global and scoped matches including a dirty buffer, attach/detach, dirty-buffer cancellation, cancelled and successful library switches, read-only recovery and return."
+}

@@ -9,9 +9,6 @@ import { fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
 import { resizeDivider } from './divider.js';
 import { workspaceName } from './context.js';
-import { attachFolder } from './shared-folders.js';
-import { launchShortcuts } from '../settings/settings.js';
-import { roadmapDialog, workspacePlan } from '../plan/project.js';
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
@@ -23,11 +20,6 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const titleBox = el('div');
   titleBox.append(el('h1','',workspaceName(library,owner)),el('p','context-label',isProject ? 'Project' : 'Resource'));
   title.append(titleBox,dashboardDate());
-  const shortcuts = el('div','dashboard-context');
-  if (isProject) shortcuts.append(el('strong','context-label','Work'));
-  shortcuts.append(contextSearch(ctx,owner,()=>folder));
-  if (isProject) shortcuts.append(button('Roadmap', () => roadmapDialog(ctx,owner)),button('Today’s plan', () => workspacePlan(ctx,owner)));
-  shortcuts.append(launchShortcuts(ctx));
   root.append(cover,title);
   const work = el('div','workspace-work dashboard-panels');
   const files = el('section','files panel');
@@ -287,15 +279,12 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   tools.append(newNote,newFolder,sortButton);
   if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>sortButton});
   tree.root.prepend(tools);
-  if (isProject) heading.append(button('Attach Resource folder',async()=>{
-    if (await attachFolder(ctx,owner)) await tree.refresh();
-  },{appearance:'quiet',symbol:'add'}));
   content.append(location,columns,list);
   browser.append(tree.root,divider,content); files.append(heading,browser);
   const tasks = taskPanel(ctx,owner);
   const progress=progressPanel(ctx,owner),side=el('div','workspace-summary');
   side.append(tasks.root,progress.root);
-  work.append(files,side); root.append(shortcuts,work);
+  work.append(files,side); root.append(contextSearch(ctx,owner),work);
   async function openFolder(path, options) {
     const rows = await window.itacan.entries(library.session,path,true);
     if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner) await ctx.workspaces.visit({path,workspace:owner});

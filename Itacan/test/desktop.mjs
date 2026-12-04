@@ -375,7 +375,9 @@ try {
   await assert.rejects(stat(path.join(labPath,'Drafts')),{code:'ENOENT'});
   assert.ok((await stat(path.join(labPath,'Papers','Drafts'))).isDirectory());
   await btn('Home').click();assert.match(await page.locator('.project-grid .collection-card').first().textContent(),/Interaction lab/);
-  await select(page, library, 'Fresh library');
+  await btn('Settings').click();
+  await db('Files & Data').click();
+  await select(page, library, 'Switch library');
   if (process.env.ITACAN_TEST_SCREENSHOT) await page.screenshot({ path: process.env.ITACAN_TEST_SCREENSHOT });
   await btn('Forest survey').click();
   // Read two native document types and restore a PDF page from a mixed preset.
@@ -436,8 +438,8 @@ try {
   assert.equal(await readFile(path.join(library, 'Resources/Research/Papers/Sampling protocol.md'), 'utf8'), 'Quit draft');
   desktop = await _electron.launch(options);
   page = await testWindow();
-  await btn('Field Library').waitFor();
   await btn('Forest survey').waitFor();
+  assert.equal(await page.evaluate(async()=>(await window.itacan.home()).library.name),'Field Library');
   if (testAliases) {
     await btn('Presets').click(); await item('Restore Legacy casing').click();
     const left = page.locator('.pane').first();
@@ -463,8 +465,7 @@ try {
   await dialog().getByLabel('Saving',{exact:true}).selectOption('manual');
   await db('Save settings').click();
   await btn('Forest survey').click();
-  await page.getByLabel('Search scope',{exact:true}).selectOption('folder');
-  await page.getByRole('combobox',{name:'Search current folder'}).fill('Undo after remount');
+  await page.getByRole('combobox',{name:'Search this project'}).fill('Undo after remount');
   await page.getByRole('option',{name:/Session.md.*Undo after remount/}).click();
   const selectedLine=await source().evaluate(()=>window.getSelection()?.toString());
   assert.match(selectedLine,/Undo after remount/);

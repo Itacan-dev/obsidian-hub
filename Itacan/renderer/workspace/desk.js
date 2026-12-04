@@ -9,6 +9,7 @@ import {fileDrag,fileDragType} from './file-drag.js';
 import {paneDrop} from './pane-drop.js';
 import { fileTree } from './tree.js';
 import { taskPanel } from '../tasks/tasks.js';
+import { settingsDialog } from '../settings/settings.js';
 
 export function addTab(layout, file, edit, placement) {
   if (placement === 'split' || placement === 'below') {
@@ -40,6 +41,10 @@ export async function deskView(ctx, anchor) {
   const rail = el('aside','desk-rail');
   const railHeading = el('header','rail-heading');
   const navigationHost = el('div','rail-navigation');
+  const librarySettings = button('Library',()=>settingsDialog(ctx,'Files & Data'),{appearance:'quiet',variant:'rail-library'});
+  librarySettings.setAttribute('aria-label','Library settings');
+  librarySettings.title='Library settings';
+  navigationHost.append(librarySettings);
   const panels = el('div','rail-panels');
   rail.append(railHeading,navigationHost,panels);
   let tree, tasks, explorer, workspace;

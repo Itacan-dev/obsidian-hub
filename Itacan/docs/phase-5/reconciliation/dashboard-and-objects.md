@@ -4,6 +4,8 @@
 
 ## Shell, search and global actions · A1–A4
 
+The following inventory records the reconciliation baseline. The [Phase 5.1 review](../implementation-5-1/README.md) documents the implemented allocation, search, navigation, footer and approved operational destinations.
+
 | Surface | Current source and what carries forward | Standalone target and work |
 | --- | --- | --- |
 | Dashboard | The Home and workspace builders supply the cover, identity, date and working grid. The app moves its existing navigation node into the dashboard or desk. Shared CSS establishes adjacent cover/navigation/title/search/grid spacing, three tracks with 1,000/700 px container fallbacks, panel scroll bodies and a viewport-scrolling main area. Hub offers a useful upper-shell reference, with distinct host chrome. | Use these same outer tracks on Home, Project and Resource. The entire row below identity is one scoped, panel-surfaced native search input. Remove the scope select, Work/Schedule/Roadmap, Today’s plan and app shortcuts from that row. Preserve actual Plan access elsewhere. Reserve no slot for a future command. Isolate input paint to dashboard search. Keep INPUT-07 available for other legitimate connected fields. |
@@ -71,4 +73,4 @@ For D4 retain the local 220 ms translated/clip interval, zero delay, cubic-bezie
 
 ## Questions at the appropriate milestone
 
-The shell/headers, Workspaces label, partial rows, card order, icon-only creation and fixed Resource label policy are settled. Before dismantling current access, settle alternative locations for switch-library and attachment management, and default/session override semantics for Files. Confirm preference scopes and the conservative Research mapping against real legacy-library cases. Bring real reconstructed task rows with/without separators and the new Progress transition to Product at their first consumer review. Calibrate numeric control sizes and narrow artwork geometry with production examples before seeking a visual judgment. Keep the independent desk hysteresis, live calendar provider and the qualified historical regressions in their separately scoped records.
+The shell/headers, Workspaces label, partial rows, card order, icon-only creation, fixed Resource label policy and replacement operational destinations are settled. Files still needs default/session override semantics. Confirm preference scopes and the conservative Research mapping against real legacy-library cases. Bring reconstructed task rows with and without separators and the new Progress transition to Product at their first consumer review. The first shell and artwork calibration is in the Phase 5.1 review. Keep the independent desk hysteresis, live calendar provider and the qualified historical regressions in their separately scoped records.
