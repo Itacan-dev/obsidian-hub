@@ -195,7 +195,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
     }
   }
   await show(initial);
-  return showDialog({title:'Settings',content:body,beforeClose:()=>{
+  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:()=>{
     if (switching) throw Error('Finish choosing a library first.');
   },footerControls:[
     button('Restore defaults',async()=>{

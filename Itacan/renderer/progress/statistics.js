@@ -85,7 +85,7 @@ export async function statistics(ctx) {
   }
   scope.onchange=render;
   grid.append(el('p','muted','Loading Statistics…'));
-  const answer=showDialog({title:'Statistics',wide:true,headerControls:filters,content:body,actions:[]});
+  const answer=showDialog({title:'Statistics',symbol:'windowStatistics',wide:true,headerControls:filters,content:body});
   try {notes=await window.itacan.statisticsNotes(ctx.library.session);render();}
   catch(error){grid.replaceChildren(el('p','form-error',error.message));}
   return answer;

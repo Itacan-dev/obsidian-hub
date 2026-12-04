@@ -6,7 +6,7 @@ import { menu, menuTrigger, bindContext } from '../ui/menu.js';
 import { fileAttachments, fileCapturedText } from './actions.js';
 
 export function inbox(ctx) {
-  const body = el('div','inbox divided-body');
+  const body = el('div','inbox');
   const aside = el('aside','inbox-sidebar');
   const toolbar = el('div','actions');
   const list = el('div','inbox-list');
@@ -26,11 +26,25 @@ export function inbox(ctx) {
   }
   async function act(fn) {
     if (busy) return;
+    const opener=document.activeElement;
+    const detailCommand=detail.contains(opener) && opener.closest('button');
+    const originalSelection=detailCommand && [...selected];
+    const rowId=list.contains(opener) && opener.closest('.inbox-row')?.dataset.id;
     busy = true; body.inert = true;
     try {
       await flush();
       try { await fn(); } finally { render(); }
-    } finally { busy = false; body.inert = false; }
+    } finally {
+      busy = false; body.inert = false;
+      // Processing rebuilds the list and details. Restore the invoker or the surviving selection.
+      const dialog=body.closest('dialog[open]');
+      if ((detailCommand || rowId) && dialog && (document.activeElement===document.body || document.activeElement===dialog)) {
+        const same=detailCommand && originalSelection.length===selected.size && originalSelection.every(id=>selected.has(id));
+        const command=same && [...detail.querySelectorAll('button:enabled')].find(b=>b.textContent===detailCommand.textContent);
+        const row=rowId && list.querySelector('[data-id="'+CSS.escape(rowId)+'"]');
+        (command || row || list.querySelector('[aria-pressed=true]') || filterGroup.element.querySelector('[aria-pressed=true]'))?.focus({preventScroll:true});
+      }
+    }
   }
   const sortButton = menuTrigger(button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({
     checked:sort===label,
@@ -129,7 +143,7 @@ export function inbox(ctx) {
     detail.append(actions,bulk?clear:remove);
   }
   render();
-  return showDialog({title:'Inbox',description:'Saved items awaiting organisation',content:body,wide:true,
+  return showDialog({title:'Inbox',symbol:'windowInbox',description:'Saved items awaiting organisation',content:body,wide:true,
     beforeClose:async()=>{if(busy) throw Error('Finish the current Inbox action first.'); await flush();},
     actions:[{label:'Close',value:true}]});
 }

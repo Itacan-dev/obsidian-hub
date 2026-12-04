@@ -15,7 +15,6 @@
 .task-row-steps label {display:block;}
 .task-title {display:flex;align-items:center;gap:var(--s2);}
 
-.dialog:has(.task-form) {--dialog-width:560px;}
 .task-form {display:grid;gap:8px;align-content:start;}
 .task-title .text-input {padding:2px 6px;}
 .task-preview > .button {justify-self:start;min-height:var(--command-compact-min);padding:2px var(--s2);margin-left:25px;}
@@ -26,8 +25,7 @@
 .task-property-fields {padding:8px 12px;display:flex;flex-wrap:wrap;gap:8px;}
 .task-property-fields > :is(.field,.task-dates) {flex:1 0 100%;}
 
-.dialog:has(.task-location-picker) {--dialog-width:680px;}
-.task-location-picker .picker-list {flex:0 1 272px;min-height:64px;padding:4px;border:var(--surface-frame-width) solid var(--line);border-radius:7px;}
+.task-location-picker .picker-list {min-height:64px;padding:4px;border:var(--surface-frame-width) solid var(--line);border-radius:7px;}
 
 [data-importance="Should do"] { color:var(--priority-should); }
 [data-importance="Must do"] { color:var(--priority-must); }

@@ -40,6 +40,8 @@ const strokes = {
   bolt: 'm14 2-11 12h8l-1 8 11-13h-8z',
   inboxTray: 'M3 14 6 5h12l3 9v6H3z M3 14h5l2 3h4l2-3h5',
   clipboardPen: 'M9 4H5v17h10 M15 4h3v4 M9 2h6v4H9z M11 18l1-4 7-7 3 3-7 7z',
+  chartColumns: 'M5 20V10m7 10V4m7 16v-7',
+  clipboardCheck: 'M9 4H5v17h14V4h-4 M9 2h6v4H9z M8 13l3 3 5-6',
   gear: 'm10 3 .6-1h2.8l.6 2 2 .9 2-.6 2 2-.8 2.1 1 2 1.8.6v2.8l-2 .6-.9 2 .6 2-2 2-2.1-.8-2 1-.6 1.8h-2.8l-.6-2-2-.9-2 .6-2-2 .8-2.1-1-2-1.8-.6v-2.8l2-.6.9-2-.6-2 2-2 2.1.8 2-1z M15.3 12a3.3 3.3 0 1 1-6.6 0 3.3 3.3 0 0 1 6.6 0'
 };
 // The action owner chooses intent. Each mapping pairs one drawing with one size role.
@@ -66,6 +68,13 @@ const icons = {
   recurrence: ['repeat', 'command'],
   openItem: ['arrow', 'command'],
   dismissWindow: ['close', 'command'],
+  windowName: ['pagePen','window'],
+  windowInbox: ['inboxTray','window'],
+  windowStatistics: ['chartColumns','window'],
+  windowQuickAdd: ['bolt','window'],
+  windowLocation: ['folder','window'],
+  windowReport: ['clipboardCheck','window'],
+  windowSettings: ['gear','window'],
   closeDocument: ['close', 'compact-command'],
   showRail: ['panelOpen', 'command'],
   hideRail: ['panelClose', 'command'],

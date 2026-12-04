@@ -55,7 +55,7 @@ async function chooseSource(ctx,task,title) {
 }
 
 export async function taskEditor(ctx, original = {}, captureId) {
-  const body = el('div','task-form divided-body');
+  const body = el('div','task-form');
   const task = structuredClone(original);
   if(!task.id) task.owner ||= ctx.oaths.current()?.owner || ctx.workspaces.lastWorkspace() || ctx.workspaces.lastFolder()?.split('/').slice(0,2).join('/') || [...ctx.library.projects,...ctx.library.resources][0]?.path;
   const card = el('section','task-preview panel content-card');

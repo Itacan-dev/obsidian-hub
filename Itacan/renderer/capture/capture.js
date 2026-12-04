@@ -4,7 +4,7 @@ import { fileCapturedText, fileAttachments } from './actions.js';
 export { inbox } from './inbox.js';
 
 export function quickAdd(ctx) {
-  const body = el('div','capture-form divided-body');
+  const body = el('div','capture-form');
   const editor = el('div','capture-editor');
   const input = el('textarea','text-input'); input.setAttribute('aria-label','Capture text');
   input.value=ctx.capture.text(); editor.append(input);
@@ -77,7 +77,7 @@ export function quickAdd(ctx) {
     run(async () => ctx.install(await window.itacan.stageFiles(ctx.library.session,incoming),'capture')).catch(report);
   };
   editor.append(actions); body.append(editor,files,choose,feedback); sync();
-  return showDialog({title:'Quick Add',description:'Write down a thought, or choose files',content:body,wide:true,actions:[],leadingControl:clear,footerControls:[place,send],
+  return showDialog({title:'Quick Add',symbol:'windowQuickAdd',description:'Write down a thought, or choose files',content:body,wide:true,actions:[],leadingControl:clear,footerControls:[place,send],
     beforeClose:async () => {
       if (busy) throw Error('Finish the current capture action first.');
       await checkpoint();

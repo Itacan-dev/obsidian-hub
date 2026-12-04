@@ -11,7 +11,6 @@
 .inbox-row small {display:block;}
 .inbox-row[aria-pressed=true] {background:var(--tint);color:var(--accent-text);}
 
-.dialog:has(.capture-form) {--dialog-width:560px;--dialog-height:427px;}
 .capture-editor textarea {height:90px;resize:none;}
 .capture-editor .capture-destinations {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));}
 
@@ -22,6 +21,5 @@
 .capture-editor,.capture-files {overflow:auto;}
 .inbox-sidebar,.inbox-detail {min-height:0;}
 
-.dialog:has(.inbox) {--dialog-width:980px;--dialog-height:700px;}
 .inbox-detail {border-left:var(--separator-width) solid var(--line);padding-left:16px;}
 .inbox-sidebar > .actions {justify-content:space-between;}

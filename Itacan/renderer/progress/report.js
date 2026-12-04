@@ -4,6 +4,11 @@ import {showDialog} from '../ui/dialog.js';
 import {reportPlan} from '../plan/plan.js';
 
 export const localDay = (date=new Date()) => date.toLocaleDateString('sv-SE');
+function reportDate(day) {
+  const date=el('time','type-meta',day);
+  date.dateTime=day;
+  return date;
+}
 export const workspaces = ctx => [...ctx.library.projects,...ctx.library.resources];
 // A visit can make a workspace eligible for a report. Only its latest visit in
 // this library session is needed. Visits never become activity or statistics.
@@ -138,7 +143,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       throw Error('Review your entries before saving.');
     }
   }});
-  const result=showDialog({title:'Progress Report',description:day+' · Evaluate the whole day so far.',wide:true,content:body,actions});
+  const result=showDialog({title:'Progress Report',symbol:'windowReport',description:'Evaluate the whole day so far.',metadata:reportDate(day),wide:true,content:body,actions});
   update();return result;
 }
 
@@ -158,6 +163,6 @@ export async function dailyReport(ctx,day,scope=null) {
       reflection,evidence(ctx,day,r.owner,r.evidence));body.append(card);
   }
   body.append(reportPlan(ctx,day));
-  const edit=await showDialog({title:'Progress report',description:day+' · A summary of your work and progress for the day',content:body,wide:true,actions:[{label:'Edit progress',value:true},{label:'Close'}]});
+  const edit=await showDialog({title:'Progress report',symbol:'windowReport',description:'A summary of your work and progress for the day',metadata:reportDate(day),content:body,wide:true,actions:[{label:'Edit progress',value:true},{label:'Close'}]});
   if(edit) return progressEditor(ctx,day,scope);
 }

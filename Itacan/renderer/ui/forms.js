@@ -95,7 +95,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
   };
   await load(folder);
   const answer=showDialog({
-    title, content: body, actions: [{ label: 'Cancel', value: null }, {
+    title, symbol:'windowLocation', content: body, actions: [{ label: 'Cancel', value: null }, {
       label: confirm, primary: true, get value() { return selected || folder; },
       async run() {
         if (!(selected || folder && !fileOnly)) throw Error('Select a destination.');

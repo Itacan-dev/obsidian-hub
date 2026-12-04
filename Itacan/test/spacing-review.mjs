@@ -219,10 +219,10 @@ export async function reviewSpacing({page,theme,out,zoom,settle,size,btn,dlg,clo
           const box=e=>e.getBoundingClientRect(), css=e=>getComputedStyle(e);
           const body=d.querySelector('.dialog-body'),header=d.querySelector('header'),footer=d.querySelector('footer'),control=footer.querySelector('button'),
             input=body.querySelector('input:not([type=checkbox]),select'),close=d.querySelector('.icon-button');
-          const last=body.querySelector('.settings-fields') || body;
+          const rule=d.querySelector('.dialog-header-rule');
           return {height:box(d).height,width:box(d).width,inset:box(body).left-box(d).left-parseFloat(css(d).borderLeftWidth),
-            before:box(footer).top-box(last).bottom,after:box(control).top-box(footer).top-parseFloat(css(footer).borderTopWidth),
-            upper:body.matches('.divided-body')?[box(body).top-box(header.querySelector('.dialog-titles')).bottom,box(body.firstElementChild).top-box(body).top-1]:null,
+            before:box(footer).top-box(body).bottom,after:box(control).top-box(footer).top-parseFloat(css(footer).borderTopWidth),
+            upper:[box(rule).top-box(header).bottom,box(body).top-box(rule).bottom],
             footerInline:parseFloat(css(control).paddingInlineStart),command:box(control).height,input:box(input).height,
             close:[box(close).width,box(close).height],footerFits:box(control).bottom<=innerHeight && box(control).top>=0};
         });

@@ -38,7 +38,7 @@ export function measureBoundaryEdits() {
   add('Task row','.task-row','retained','separator','Bottom');
   add('History row','.progress-row','retained','separator');
   add('Footer','dialog[open]:last-of-type footer','retained','separator');
-  add('Divided body','dialog[open]:last-of-type .divided-body','retained','separator');
+  add('Window header rule','dialog[open]:last-of-type .dialog-header-rule','retained','separator');
   add('Vertical handle','.divider[aria-orientation=vertical]','retained','divider','Left');
   add('Horizontal handle','.split-divider[aria-orientation=horizontal]','retained','divider');
   add('Selected row','.file-row[aria-selected=true]','retained','separator','Bottom');

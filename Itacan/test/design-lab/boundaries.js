@@ -24,7 +24,7 @@ export function showBoundaries(host,heatmap) {
     measureFloat('Action menu',document.querySelector('.action-menu:popover-open'));
   }));
   const windowButton=button('Inspect window',()=>{
-    const body=el('div','divided-body');field(body,'Sample location','text','Western station');
+    const body=el('div');field(body,'Sample location','text','Western station');
     const pending=showDialog({title:'Boundary inspection',content:body,actions:[{label:'Done',value:true,primary:true}]});
     const dialog=document.querySelector('dialog[open]');
     measureFloat('Dialog',dialog);

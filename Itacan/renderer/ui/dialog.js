@@ -35,26 +35,43 @@ function allocateFooter(footer, leading) {
 }
 
 // Native dialog supplies focus trapping, Escape and focus return. Each caller owns its fields.
-export function showDialog({ title, description, content, actions, footerControls = [], leadingControl, headerControls, wide = false, beforeClose }) {
+export function showDialog({ title, symbol, description, metadata, headerControls, content, actions = [], footerControls = [], leadingControl, wide = false, beforeClose }) {
   const dialog = el('dialog', wide ? 'dialog wide' : 'dialog');
   const heading = el('h2', '', title);
   heading.id = 'dialog-' + crypto.randomUUID();
   dialog.setAttribute('aria-labelledby', heading.id);
   const form = el('form');
-  const header = el('header', 'section-heading');
+  const header = el('header', 'dialog-header');
   const close = button('', () => submit({ value: null }), { appearance:'quiet', variant: 'icon-button' });
   close.append(icon('dismissWindow'));
   close.setAttribute('aria-label', 'Close dialog');
   const titles = el('div','dialog-titles');
-  titles.append(heading);
-  if (description) titles.append(el('p', 'dialog-description muted', description));
-  header.append(titles);
-  if (headerControls) header.append(headerControls);
+  if (metadata) {
+    const line = el('div','dialog-title-line');
+    line.append(heading, metadata);
+    titles.append(line);
+  } else titles.append(heading);
+  if (description) {
+    const sub = el('p', 'dialog-description muted', description);
+    sub.id = heading.id + '-description';
+    dialog.setAttribute('aria-describedby',sub.id);
+    titles.append(sub);
+  }
+  const identity = el('div','dialog-identity');
+  if (symbol) identity.append(icon(symbol));
+  identity.append(titles);
+  header.append(identity);
+  if (headerControls) {
+    headerControls.classList.add('dialog-context');
+    header.append(headerControls);
+  }
   header.append(close);
   form.append(header);
   if (content) {
+    const rule = el('hr','dialog-header-rule');
+    rule.setAttribute('aria-hidden','true');
     content.classList.add('dialog-body');
-    form.append(content);
+    form.append(rule,content);
   }
   const footer = el('footer', 'dialog-actions');
   if (leadingControl) {
@@ -62,9 +79,6 @@ export function showDialog({ title, description, content, actions, footerControl
     footer.append(leadingControl);
   }
   footer.append(...footerControls);
-  form.append(footer);
-  dialog.append(form);
-  document.body.append(dialog);
   let resolve;
   const answer = new Promise(done => { resolve = done; });
   let busy = false;
@@ -77,7 +91,7 @@ export function showDialog({ title, description, content, actions, footerControl
   const primary = actions.find(action => action.primary);
   const error = el('p', 'form-error');
   error.setAttribute('role', 'alert');
-  footer.before(error);
+  form.append(error);
   async function submit(action) {
     if (busy || action.primary && !form.reportValidity()) return;
     const trigger = document.activeElement;
@@ -103,6 +117,10 @@ export function showDialog({ title, description, content, actions, footerControl
     if (action.primary) control.dataset.submitAction = '';
     footer.append(control);
   }
+  // A read-only window can use its header close. A bodyless confirmation has only the footer edge.
+  if (footer.childElementCount) form.append(footer);
+  dialog.append(form);
+  document.body.append(dialog);
   form.onsubmit = event => { event.preventDefault(); if (primary) void submit(primary); };
   dialog.addEventListener('cancel', event => { event.preventDefault(); void submit({ value: null }); });
   dialog.addEventListener('close', () => { dialog.remove(); resolve(null); }, { once: true });
@@ -124,7 +142,7 @@ export async function askName(title, initial = '', submitLabel = initial ? 'Save
   const input = field(document.createDocumentFragment(), 'Name', 'text', initial);
   input.required = true;
   input.maxLength = 180;
-  const answer = showDialog({ title, content: input.parentElement, actions: [
+  const answer = showDialog({ title, symbol:'windowName', content: input.parentElement, actions: [
     { label: 'Cancel', value: null },
     { label: submitLabel, value: true, primary: true, run: onSubmit && (() => onSubmit(input.value.trim())) }
   ] });
