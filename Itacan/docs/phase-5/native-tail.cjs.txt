@@ -1,0 +1,53 @@
+    const out=process.env.SPACING_REPORT, result={};
+    async function shot(name,selector){
+        await waitFor('Array.from(document.querySelectorAll('+JSON.stringify(selector)+')).some(e=>e.checkVisibility())');
+        await delay(350);
+        result[name]=await evaluate('(()=>{const e=Array.from(document.querySelectorAll('+JSON.stringify(selector)+')).find(e=>e.checkVisibility());return {viewport:[innerWidth,innerHeight],file:app.workspace.getActiveFile()?.path,body:document.body.className,box:e.getBoundingClientRect().toJSON()}})()');
+        const {data}=await call('Page.captureScreenshot',{format:'png'});
+        fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(data,'base64'));
+    }
+    await evaluate("app.workspace.leftSplit.collapse();app.workspace.rightSplit.collapse();void 0");
+    await waitFor("[...document.querySelectorAll('.home-main-grid')].some(e=>e.checkVisibility() && e.querySelector('.home-project-card') && e.clientWidth>1000)");
+    await delay(700);
+    for(let i=0;i<3 && await evaluate("!!document.querySelector('.modal-container')");i++){
+        await key('Escape','Escape',27);await delay(250);
+    }
+    await shot('home','.home-project-card');
+    await evaluate("[...document.querySelectorAll('.home-project-card')].find(e=>e.checkVisibility()).scrollIntoView({block:'center'});void 0");
+    await shot('home-collections','.home-project-card');
+    try {
+        await evaluate("[...document.querySelectorAll('.home-dashboard button')].find(e=>e.checkVisibility() && e.textContent.trim()==='Planner').click();void 0");
+        await shot('planner','.hub-planner-window');
+    }catch(error){result.plannerLimit=error.message.slice(0,350);}
+    await key('Escape','Escape',27);await delay(400);
+    await evaluate(`(async()=>{const f=app.vault.getAbstractFileByPath('Projects/Canopy survey/Hub.md');await app.vault.modify(f,(await app.vault.read(f))+'\\n'+String.fromCharCode(96).repeat(3)+'dataviewjs\\nawait dv.view("System/Dashboards/Project")\\n'+String.fromCharCode(96).repeat(3)+'\\n');await app.workspace.getLeaf(false).openFile(f,{state:{mode:'preview'}})})()`);
+    await shot('project','.project-main-grid .hub-expansion-trigger');
+    await call('Emulation.setDeviceMetricsOverride',{width:740,height:740,deviceScaleFactor:1,mobile:false});
+    await shot('project-constrained','.project-main-grid .hub-expansion-trigger');
+    await call('Emulation.setDeviceMetricsOverride',{width:1440,height:900,deviceScaleFactor:1,mobile:false});
+    await delay(350);
+    try {
+        await evaluate("[...document.querySelectorAll('[aria-label=\"Expand Files\"]')].find(e=>e.checkVisibility()).click();void 0");
+        await shot('expanded-files','.hub-file-preview:not([hidden])');
+        await evaluate("[...document.querySelectorAll('.hub-expansion-collapse')].find(e=>e.checkVisibility()).click();void 0");await delay(400);
+    }catch(error){result.expansionLimit=error.message.slice(0,350);}
+    try {
+        await evaluate("window.hubOpenProjectNote('Projects/Canopy survey/Folder/Observations.md','replace',document.querySelector('.project-dashboard'))");
+        await shot('desk','.hub-project-rail .project-tasks-body');
+    }catch(error){result.deskLimit=error.message.slice(0,350);}
+    try {
+        await evaluate("(async()=>{await window.hubOpenHome();const types=window.hubGetResourceTypes();const r=types.find(r=>r.name==='Literature') || types[0];await window.hubOpenResourceFull(r.id,document.querySelector('.home-dashboard'))})()");
+        await shot('resource','.resource-dashboard .hub-explorer-body');
+    }catch(error){result.resourceLimit=error.message.slice(0,350);}
+    for (const [view,invoke,selector] of [
+        ['quick-add',"app.plugins.plugins['hub-project-menu'].captureControls.openQuickAdd()",'.hub-quick-add-dialog'],
+        ['inbox',"app.plugins.plugins['hub-project-menu'].captureControls.openInbox()",'.hub-inbox-dialog'],
+    ]) {
+        try {
+            await evaluate(invoke+';void 0');
+            await shot(view,selector);
+        }catch(error){result[view+'Limit']=error.message.slice(0,350);}
+        await key('Escape','Escape',27);await delay(250);
+    }
+    fs.writeFileSync(path.join(out,'observations.json'),JSON.stringify(result,null,2));
+}

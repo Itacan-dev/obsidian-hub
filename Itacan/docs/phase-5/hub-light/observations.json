@@ -1,0 +1,165 @@
+{
+  "home": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Home.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 50,
+      "y": 926.6875,
+      "width": 281.765625,
+      "height": 138,
+      "top": 926.6875,
+      "right": 331.765625,
+      "bottom": 1064.6875,
+      "left": 50
+    }
+  },
+  "home-collections": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Home.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 50,
+      "y": 479.6875,
+      "width": 281.765625,
+      "height": 138,
+      "top": 479.6875,
+      "right": 331.765625,
+      "bottom": 617.6875,
+      "left": 50
+    }
+  },
+  "plannerLimit": "Timed out waiting for Array.from(document.querySelectorAll(\".hub-planner-window\")).some(e=>e.checkVisibility()). State: {\"active\":\"Home.md\",\"home\":[{\"visible\":false,\"width\":0,\"trigger\":true,\"ready\":\"true\",\"type\":\"markdown\"},{\"visible\":true,\"width\":445,\"trigger\":true,\"ready\":\"true\",\"type\":\"markdown\"}]}",
+  "project": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Projects/Canopy survey/Hub.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 893.328125,
+      "y": 293.875,
+      "width": 38,
+      "height": 26,
+      "top": 293.875,
+      "right": 931.328125,
+      "bottom": 319.875,
+      "left": 893.328125
+    }
+  },
+  "project-constrained": {
+    "viewport": [
+      740,
+      740
+    ],
+    "file": "Projects/Canopy survey/Hub.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 652,
+      "y": 293.421875,
+      "width": 38,
+      "height": 26,
+      "top": 293.421875,
+      "right": 690,
+      "bottom": 319.421875,
+      "left": 652
+    }
+  },
+  "expanded-files": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Projects/Canopy survey/Hub.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 927.453125,
+      "y": 338.875,
+      "width": 453.546875,
+      "height": 499,
+      "top": 338.875,
+      "right": 1381,
+      "bottom": 837.875,
+      "left": 927.453125
+    }
+  },
+  "desk": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Projects/Canopy survey/Folder/Observations.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header hub-project-note-mode",
+    "box": {
+      "x": 27,
+      "y": 699.640625,
+      "width": 510,
+      "height": 138.359375,
+      "top": 699.640625,
+      "right": 537,
+      "bottom": 838,
+      "left": 27
+    }
+  },
+  "resource": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Resources/Knowledge/Knowledge.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 47,
+      "y": 308.234375,
+      "width": 875.328125,
+      "height": 527.765625,
+      "top": 308.234375,
+      "right": 922.328125,
+      "bottom": 836,
+      "left": 47
+    }
+  },
+  "quick-add": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Resources/Knowledge/Knowledge.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 440,
+      "y": 228.40625,
+      "width": 560,
+      "height": 443.1875,
+      "top": 228.40625,
+      "right": 1000,
+      "bottom": 671.59375,
+      "left": 440
+    }
+  },
+  "inbox": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "file": "Resources/Knowledge/Knowledge.md",
+    "body": "mod-windows is-frameless is-hidden-frameless obsidian-app styled-scrollbars theme-light show-inline-title is-floating-nav auto-full-screen show-view-header",
+    "box": {
+      "x": 230,
+      "y": 100,
+      "width": 980,
+      "height": 700,
+      "top": 100,
+      "right": 1210,
+      "bottom": 800,
+      "left": 230
+    }
+  }
+}

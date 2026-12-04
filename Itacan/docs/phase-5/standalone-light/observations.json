@@ -1,0 +1,1688 @@
+{
+  "runtime": {
+    "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+    "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+    "profile": "C:\\Users\\EL_BAR~1\\AppData\\Local\\Temp\\itacan-baseline-library-L4pq9b\\light\\profile",
+    "pid": 29436,
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "afa357109238bd18f05bdb884b807d7769f60779d6499ed3dccdaf6b531675cd",
+      "app.css": "f65fc6a351c119d47969747ee1c626429b40119e9ea0401a6f857c254c0922e5",
+      "index.html": "739eaf020205ad41633a01dd1d59a58c0626620590a52a52647e9fc1dfb73cb4"
+    }
+  },
+  "home": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": 16,
+          "width": 1361,
+          "height": 275,
+          "top": 16,
+          "right": 1393,
+          "bottom": 291,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 303,
+          "width": 1361,
+          "height": 34,
+          "top": 303,
+          "right": 1393,
+          "bottom": 337,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 475.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 475.03125,
+          "right": 477.65625,
+          "bottom": 795.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 475.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 475.03125,
+          "right": 935.328125,
+          "bottom": 795.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 475.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 475.03125,
+          "right": 1392.984375,
+          "bottom": 795.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 807.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 807.03125,
+          "right": 935.328125,
+          "bottom": 1211.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 807.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 807.03125,
+          "right": 1392.984375,
+          "bottom": 1211.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  },
+  "home-collections": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": -354,
+          "width": 1361,
+          "height": 275,
+          "top": -354,
+          "right": 1393,
+          "bottom": -79,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 0,
+          "width": 1361,
+          "height": 34,
+          "top": 0,
+          "right": 1393,
+          "bottom": 34,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 477.65625,
+          "bottom": 425.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 105.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 105.03125,
+          "right": 935.328125,
+          "bottom": 425.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 1392.984375,
+          "bottom": 425.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 437.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 437.03125,
+          "right": 935.328125,
+          "bottom": 841.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 437.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 437.03125,
+          "right": 1392.984375,
+          "bottom": 841.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  },
+  "name": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": -354,
+          "width": 1361,
+          "height": 275,
+          "top": -354,
+          "right": 1393,
+          "bottom": -79,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 0,
+          "width": 1361,
+          "height": 34,
+          "top": 0,
+          "right": 1393,
+          "bottom": 34,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 477.65625,
+          "bottom": 425.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 105.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 105.03125,
+          "right": 935.328125,
+          "bottom": 425.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 1392.984375,
+          "bottom": 425.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 437.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 437.03125,
+          "right": 935.328125,
+          "bottom": 841.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 437.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 437.03125,
+          "right": 1392.984375,
+          "bottom": 841.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "dialog",
+        "label": "New project",
+        "box": {
+          "x": 512.5,
+          "y": 334.25,
+          "width": 415,
+          "height": 231.484375,
+          "top": 334.25,
+          "right": 927.5,
+          "bottom": 565.734375,
+          "left": 512.5
+        },
+        "scroll": "hidden"
+      }
+    ],
+    "anatomy": [
+      {
+        "region": "section-heading",
+        "title": "New project",
+        "box": {
+          "x": 529.5,
+          "y": 361.25,
+          "width": 381,
+          "height": 38,
+          "top": 361.25,
+          "right": 910.5,
+          "bottom": 399.25,
+          "left": 529.5
+        },
+        "display": "flex",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 38,
+        "clientHeight": 38
+      },
+      {
+        "region": "field dialog-body",
+        "box": {
+          "x": 529.5,
+          "y": 415.25,
+          "width": 381,
+          "height": 64.484375,
+          "top": 415.25,
+          "right": 910.5,
+          "bottom": 479.734375,
+          "left": 529.5
+        },
+        "display": "grid",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 64,
+        "clientHeight": 64
+      },
+      {
+        "region": "form-error",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 0,
+        "clientHeight": 0
+      },
+      {
+        "region": "dialog-actions",
+        "box": {
+          "x": 529.5,
+          "y": 495.734375,
+          "width": 381,
+          "height": 53,
+          "top": 495.734375,
+          "right": 910.5,
+          "bottom": 548.734375,
+          "left": 529.5
+        },
+        "display": "flex",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 52,
+        "clientHeight": 52
+      }
+    ]
+  },
+  "quick-add": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": -354,
+          "width": 1361,
+          "height": 275,
+          "top": -354,
+          "right": 1393,
+          "bottom": -79,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 0,
+          "width": 1361,
+          "height": 34,
+          "top": 0,
+          "right": 1393,
+          "bottom": 34,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 477.65625,
+          "bottom": 425.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 105.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 105.03125,
+          "right": 935.328125,
+          "bottom": 425.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 1392.984375,
+          "bottom": 425.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 437.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 437.03125,
+          "right": 935.328125,
+          "bottom": 841.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 437.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 437.03125,
+          "right": 1392.984375,
+          "bottom": 841.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "dialog wide",
+        "label": "Quick Add",
+        "box": {
+          "x": 440,
+          "y": 236.5,
+          "width": 560,
+          "height": 427,
+          "top": 236.5,
+          "right": 1000,
+          "bottom": 663.5,
+          "left": 440
+        },
+        "scroll": "hidden"
+      }
+    ],
+    "anatomy": [
+      {
+        "region": "section-heading",
+        "title": "Quick Add",
+        "box": {
+          "x": 457,
+          "y": 263.5,
+          "width": 526,
+          "height": 50.34375,
+          "top": 263.5,
+          "right": 983,
+          "bottom": 313.84375,
+          "left": 457
+        },
+        "display": "flex",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 50,
+        "clientHeight": 50
+      },
+      {
+        "region": "capture-form divided-body dialog-body",
+        "box": {
+          "x": 457,
+          "y": 329.84375,
+          "width": 526,
+          "height": 247.65625,
+          "top": 329.84375,
+          "right": 983,
+          "bottom": 577.5,
+          "left": 457
+        },
+        "display": "grid",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 247,
+        "clientHeight": 247
+      },
+      {
+        "region": "form-error",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 0,
+        "clientHeight": 0
+      },
+      {
+        "region": "dialog-actions",
+        "box": {
+          "x": 457,
+          "y": 593.5,
+          "width": 526,
+          "height": 53,
+          "top": 593.5,
+          "right": 983,
+          "bottom": 646.5,
+          "left": 457
+        },
+        "display": "flex",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 52,
+        "clientHeight": 52
+      }
+    ]
+  },
+  "inbox": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": -354,
+          "width": 1361,
+          "height": 275,
+          "top": -354,
+          "right": 1393,
+          "bottom": -79,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 0,
+          "width": 1361,
+          "height": 34,
+          "top": 0,
+          "right": 1393,
+          "bottom": 34,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 477.65625,
+          "bottom": 425.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 105.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 105.03125,
+          "right": 935.328125,
+          "bottom": 425.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 1392.984375,
+          "bottom": 425.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 437.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 437.03125,
+          "right": 935.328125,
+          "bottom": 841.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 437.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 437.03125,
+          "right": 1392.984375,
+          "bottom": 841.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "dialog wide",
+        "label": "Inbox",
+        "box": {
+          "x": 230,
+          "y": 100,
+          "width": 980,
+          "height": 700,
+          "top": 100,
+          "right": 1210,
+          "bottom": 800,
+          "left": 230
+        },
+        "scroll": "hidden"
+      }
+    ],
+    "anatomy": [
+      {
+        "region": "section-heading",
+        "title": "Inbox",
+        "box": {
+          "x": 247,
+          "y": 127,
+          "width": 946,
+          "height": 50.34375,
+          "top": 127,
+          "right": 1193,
+          "bottom": 177.34375,
+          "left": 247
+        },
+        "display": "flex",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 50,
+        "clientHeight": 50
+      },
+      {
+        "region": "inbox divided-body dialog-body",
+        "box": {
+          "x": 247,
+          "y": 193.34375,
+          "width": 946,
+          "height": 520.65625,
+          "top": 193.34375,
+          "right": 1193,
+          "bottom": 714,
+          "left": 247
+        },
+        "display": "grid",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 520,
+        "clientHeight": 520
+      },
+      {
+        "region": "form-error",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 0,
+        "clientHeight": 0
+      },
+      {
+        "region": "dialog-actions",
+        "box": {
+          "x": 247,
+          "y": 730,
+          "width": 946,
+          "height": 53,
+          "top": 730,
+          "right": 1193,
+          "bottom": 783,
+          "left": 247
+        },
+        "display": "flex",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 52,
+        "clientHeight": 52
+      }
+    ]
+  },
+  "inbox-constrained": {
+    "viewport": {
+      "width": 620,
+      "height": 710
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 16,
+          "y": -354,
+          "width": 573,
+          "height": 275,
+          "top": -354,
+          "right": 589,
+          "bottom": -79,
+          "left": 16
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 16,
+          "y": 0,
+          "width": 573,
+          "height": 34,
+          "top": 0,
+          "right": 589,
+          "bottom": 34,
+          "left": 16
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 16,
+          "y": 105.03125,
+          "width": 573,
+          "height": 320,
+          "top": 105.03125,
+          "right": 589,
+          "bottom": 425.03125,
+          "left": 16
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 16,
+          "y": 437.03125,
+          "width": 573,
+          "height": 320,
+          "top": 437.03125,
+          "right": 589,
+          "bottom": 757.03125,
+          "left": 16
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 16,
+          "y": 769.03125,
+          "width": 573,
+          "height": 320,
+          "top": 769.03125,
+          "right": 589,
+          "bottom": 1089.03125,
+          "left": 16
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 16,
+          "y": 1101.03125,
+          "width": 573,
+          "height": 404,
+          "top": 1101.03125,
+          "right": 589,
+          "bottom": 1505.03125,
+          "left": 16
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 16,
+          "y": 1517.03125,
+          "width": 573,
+          "height": 404,
+          "top": 1517.03125,
+          "right": 589,
+          "bottom": 1921.03125,
+          "left": 16
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 665,
+          "width": 620,
+          "height": 45,
+          "top": 665,
+          "right": 620,
+          "bottom": 710,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "dialog wide",
+        "label": "Inbox",
+        "box": {
+          "x": 17,
+          "y": 53.25,
+          "width": 586,
+          "height": 603.5,
+          "top": 53.25,
+          "right": 603,
+          "bottom": 656.75,
+          "left": 17
+        },
+        "scroll": "hidden"
+      }
+    ]
+  },
+  "settings": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover home-cover",
+        "box": {
+          "x": 32,
+          "y": -354,
+          "width": 1361,
+          "height": 275,
+          "top": -354,
+          "right": 1393,
+          "bottom": -79,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 0,
+          "width": 1361,
+          "height": 34,
+          "top": 0,
+          "right": 1393,
+          "bottom": 34,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "calendar-panel panel bounded-panel",
+        "label": "Calendar",
+        "box": {
+          "x": 32,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 477.65625,
+          "bottom": 425.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel plan-panel",
+        "label": "Plan",
+        "box": {
+          "x": 489.65625,
+          "y": 105.03125,
+          "width": 445.671875,
+          "height": 320,
+          "top": 105.03125,
+          "right": 935.328125,
+          "bottom": 425.03125,
+          "left": 489.65625
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 105.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 105.03125,
+          "right": 1392.984375,
+          "bottom": 425.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "home-section panel",
+        "label": "Projects",
+        "box": {
+          "x": 32,
+          "y": 437.03125,
+          "width": 903.328125,
+          "height": 404,
+          "top": 437.03125,
+          "right": 935.328125,
+          "bottom": 841.03125,
+          "left": 32
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 437.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 437.03125,
+          "right": 1392.984375,
+          "bottom": 841.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "dialog",
+        "label": "Settings",
+        "box": {
+          "x": 390,
+          "y": 136.375,
+          "width": 660,
+          "height": 627.234375,
+          "top": 136.375,
+          "right": 1050,
+          "bottom": 763.609375,
+          "left": 390
+        },
+        "scroll": "hidden"
+      }
+    ],
+    "anatomy": [
+      {
+        "region": "section-heading",
+        "title": "Settings",
+        "box": {
+          "x": 407,
+          "y": 163.375,
+          "width": 626,
+          "height": 38,
+          "top": 163.375,
+          "right": 1033,
+          "bottom": 201.375,
+          "left": 407
+        },
+        "display": "flex",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 38,
+        "clientHeight": 38
+      },
+      {
+        "region": "settings-panel dialog-body",
+        "box": {
+          "x": 407,
+          "y": 217.375,
+          "width": 626,
+          "height": 460.234375,
+          "top": 217.375,
+          "right": 1033,
+          "bottom": 677.609375,
+          "left": 407
+        },
+        "display": "grid",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 460,
+        "clientHeight": 460
+      },
+      {
+        "region": "form-error",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "display": "none",
+        "top": "0px",
+        "bottom": "0px",
+        "scroll": "auto",
+        "scrollHeight": 0,
+        "clientHeight": 0
+      },
+      {
+        "region": "dialog-actions",
+        "box": {
+          "x": 407,
+          "y": 693.609375,
+          "width": 626,
+          "height": 53,
+          "top": 693.609375,
+          "right": 1033,
+          "bottom": 746.609375,
+          "left": 407
+        },
+        "display": "flex",
+        "top": "1px",
+        "bottom": "0px",
+        "scroll": "visible",
+        "scrollHeight": 52,
+        "clientHeight": 52
+      }
+    ]
+  },
+  "project": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover workspace-cover",
+        "box": {
+          "x": 32,
+          "y": 16,
+          "width": 1361,
+          "height": 275,
+          "top": 16,
+          "right": 1393,
+          "bottom": 291,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 303,
+          "width": 1361,
+          "height": 34,
+          "top": 303,
+          "right": 1393,
+          "bottom": 337,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "files panel",
+        "label": "Files",
+        "box": {
+          "x": 32,
+          "y": 475.03125,
+          "width": 903.328125,
+          "height": 736,
+          "top": 475.03125,
+          "right": 935.328125,
+          "bottom": 1211.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "file-tree panel",
+        "box": {
+          "x": 33,
+          "y": 527.03125,
+          "width": 300.4375,
+          "height": 683,
+          "top": 527.03125,
+          "right": 333.4375,
+          "bottom": 1210.03125,
+          "left": 33
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 475.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 475.03125,
+          "right": 1392.984375,
+          "bottom": 795.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 807.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 807.03125,
+          "right": 1392.984375,
+          "bottom": 1211.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  },
+  "project-constrained": {
+    "viewport": {
+      "width": 740,
+      "height": 740
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover workspace-cover",
+        "box": {
+          "x": 18.5,
+          "y": 16,
+          "width": 688,
+          "height": 275,
+          "top": 16,
+          "right": 706.5,
+          "bottom": 291,
+          "left": 18.5
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 18.5,
+          "y": 303,
+          "width": 688,
+          "height": 34,
+          "top": 303,
+          "right": 706.5,
+          "bottom": 337,
+          "left": 18.5
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "files panel",
+        "label": "Files",
+        "box": {
+          "x": 18.5,
+          "y": 475.03125,
+          "width": 688,
+          "height": 652,
+          "top": 475.03125,
+          "right": 706.5,
+          "bottom": 1127.03125,
+          "left": 18.5
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "file-tree panel",
+        "box": {
+          "x": 19.5,
+          "y": 527.03125,
+          "width": 228.65625,
+          "height": 599,
+          "top": 527.03125,
+          "right": 248.15625,
+          "bottom": 1126.03125,
+          "left": 19.5
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 18.5,
+          "y": 1139.03125,
+          "width": 688,
+          "height": 503.859375,
+          "top": 1139.03125,
+          "right": 706.5,
+          "bottom": 1642.890625,
+          "left": 18.5
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 18.5,
+          "y": 1654.890625,
+          "width": 688,
+          "height": 636.140625,
+          "top": 1654.890625,
+          "right": 706.5,
+          "bottom": 2291.03125,
+          "left": 18.5
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 695,
+          "width": 740,
+          "height": 45,
+          "top": 695,
+          "right": 740,
+          "bottom": 740,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  },
+  "desk": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "desk-rail",
+        "label": "Tasks",
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 564,
+          "height": 855,
+          "top": 0,
+          "right": 564,
+          "bottom": 855,
+          "left": 0
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 12,
+          "y": 66,
+          "width": 540,
+          "height": 36,
+          "top": 66,
+          "right": 552,
+          "bottom": 102,
+          "left": 12
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "file-tree panel",
+        "box": {
+          "x": 12,
+          "y": 112,
+          "width": 540,
+          "height": 503.296875,
+          "top": 112,
+          "right": 552,
+          "bottom": 615.296875,
+          "left": 12
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 12,
+          "y": 627.296875,
+          "width": 540,
+          "height": 215.703125,
+          "top": 627.296875,
+          "right": 552,
+          "bottom": 843,
+          "left": 12
+        },
+        "scroll": "hidden"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  },
+  "resource": {
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "regions": [
+      {
+        "region": "dashboard-cover workspace-cover",
+        "box": {
+          "x": 32,
+          "y": 16,
+          "width": 1361,
+          "height": 275,
+          "top": 16,
+          "right": 1393,
+          "bottom": 291,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "app-bar",
+        "box": {
+          "x": 32,
+          "y": 303,
+          "width": 1361,
+          "height": 34,
+          "top": 303,
+          "right": 1393,
+          "bottom": 337,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "files panel",
+        "label": "Files",
+        "box": {
+          "x": 32,
+          "y": 475.03125,
+          "width": 903.328125,
+          "height": 736,
+          "top": 475.03125,
+          "right": 935.328125,
+          "bottom": 1211.03125,
+          "left": 32
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "file-tree panel",
+        "box": {
+          "x": 33,
+          "y": 527.03125,
+          "width": 300.4375,
+          "height": 683,
+          "top": 527.03125,
+          "right": 333.4375,
+          "bottom": 1210.03125,
+          "left": 33
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "panel work-panel bounded-panel",
+        "label": "Tasks",
+        "box": {
+          "x": 947.328125,
+          "y": 475.03125,
+          "width": 445.65625,
+          "height": 320,
+          "top": 475.03125,
+          "right": 1392.984375,
+          "bottom": 795.03125,
+          "left": 947.328125
+        },
+        "scroll": "visible"
+      },
+      {
+        "region": "panel bounded-panel progress-panel",
+        "label": "Progress",
+        "box": {
+          "x": 947.328125,
+          "y": 807.03125,
+          "width": 445.65625,
+          "height": 404,
+          "top": 807.03125,
+          "right": 1392.984375,
+          "bottom": 1211.03125,
+          "left": 947.328125
+        },
+        "scroll": "auto"
+      },
+      {
+        "region": "actions",
+        "box": {
+          "x": 0,
+          "y": 855,
+          "width": 1440,
+          "height": 45,
+          "top": 855,
+          "right": 1440,
+          "bottom": 900,
+          "left": 0
+        },
+        "scroll": "visible"
+      }
+    ]
+  }
+}
