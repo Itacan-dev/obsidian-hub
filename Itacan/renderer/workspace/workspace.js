@@ -303,6 +303,10 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>createButton});
   const table=el('div','file-table');
   table.append(columns,list);
+  columns.addEventListener('focusin',({target})=>{
+    if(target.matches(':focus-visible') && table.scrollWidth>table.clientWidth)
+      target.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});
+  });
   content.append(location,table);
   browser.append(tree.root,divider,content); files.append(heading.root,browser);
   const tasks = taskPanel(ctx,owner);
