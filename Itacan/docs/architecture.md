@@ -1,6 +1,6 @@
 # Product and source map
 
-The Phase 6.1 Home collections use a Project-specific reorder owner and the existing dashboard expansion host. Tasks owns the shared row and the projection of eligible Tasks into groups. Settings supplies session display choices. The [design-system source map](design-system.md#phase-61-collections-and-task-rows) and [Product decision record](phase-6/implementation-6-1/dependencies.md) identify their respective owners.
+Home and the category editor use the same Project card. The Home collections retain their Project-specific reorder owner and dashboard expansion host. Tasks owns the shared row and the projection of eligible Tasks into groups. Library settings supply the sort mode and both task grouping choices. Workspace visits maintain the recent Project list. [Design-system source map](design-system.md#phase-61-collections-and-task-rows) · [Phase 6.1b review](phase-6/implementation-6-1b/README.md)
 
 For shared renderer ownership, consult the [design-system architecture](design-system.md), [convention registry](ui-conventions.md), and [manual adjustment guide](ui.md).
 
@@ -31,6 +31,7 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 | `renderer/work-operations.js`, `contracts/work-commands.d.ts` | Named feature operations and their input contracts. The renderer calls the relevant domain when changing tasks, Plans, Oaths, workspaces, presets, progress or settings. |
 | `main/work.cjs`, `main/work-format.cjs` | Validate persisted records and serialize changes for one library. A task completion, Oath outcome and progress evidence can share one commit. Each replacement checks for intervening changes. |
 | `main/workspaces.cjs`, `main/presets.cjs`, `main/capture-state.cjs` | Workspace context and Resource attachments, mixed layouts and Last File, and the Quick Add and Inbox lifecycle. |
+| `main/project-categories.cjs`, `main/category-artwork.cjs` | Stable category IDs, membership, folder defaults, guarded deletion and journaled Project creation. The library stores imported image bytes by content hash. |
 | `main/oath.cjs`, `main/project-planning.cjs` | Regular Oath scheduling, rest, terminal outcomes, scope and history, plus Project phases and milestones. |
 | `main/recovery.cjs`, `main/library-format.cjs`, `main/drafts.cjs` | Recover interrupted moves and filing, protect old metadata during an upgrade, and store unsaved drafts in the device profile. |
 | `main/search.cjs`, `renderer/ui/context-search.js` | Search filenames and Markdown within the selected scope, stream matching lines from bounded reads, overlay dirty buffers, and cancel superseded queries. |

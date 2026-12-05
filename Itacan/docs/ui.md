@@ -12,13 +12,16 @@ The shared dashboard derives both tracks from the card budget. Edit `--project-c
 | --- | --- |
 | Project artwork | In the Home card CSS, `--project-art-coverage` sets the right-hand image width and derives the text region. `--project-diagonal-cut` sets the top cut as a fraction of that image. `--project-art-crop` changes the photograph's object position. Inspect the narrow card container rule as well as an expanded four-column row. |
 | Project text and gallery | `--project-text-inset` and `--project-text-block` locate title/category text. `--project-column-min` controls when the expanded grid drops a column. `--gallery-clearance` leaves room for focus and the hover face. The gallery gap remains the ordinary spacing step. |
-| Resource artwork | `--resource-art-preferred` is the preferred square side. The Resource card owns `--resource-art-min` and `--resource-art-crop`. Top, bottom and leading insets derive from (outer card height − actual square side) / 2. Inspect all four names with large text before accepting a new minimum. |
+| Resource artwork | `--resource-art-preferred` sets the preferred square side. The strip uses the widest measured name to constrain all four squares together. Home owns `--resource-art-min` and `--resource-art-crop`. Each top, bottom and leading inset is (card height − square side) / 2. Inspect all four names at enlarged text and scroll to the final card at minimum size. |
+| Projects / Resources divider | The nested Resource section in Home CSS draws its top edge with `--separator-width` and uses `--related-gap` beneath it. The Project strip's reserved scrollbar clearance stays above the edge. |
 
 Hover changes the inner face. The focus target and reorder slot retain their measured rectangles. The Project reorder code owns pointer pickup, center crossing, neighboring movement and release. Effective Reduced suppresses optional motion while the drag continues to track the pointer. [Card CSS](../renderer/home/home.css) · [Reorder owner](../renderer/home/project-reorder.js)
 
+The category editor previews the production Project card with the same root coverage, diagonal, inset and height values. Its local `.category-preview` rule sets the preview width. Category names and images are edited in Settings → Workspaces → Project categories. Editing a folder default applies to subsequent Project creations. [Project face](../renderer/home/project-card.js) · [Editor](../renderer/home/categories.js) · [Reversible coverage comparison](phase-6/implementation-6-1b/README.md#geometry-and-title-readability)
+
 ### Adjust the Tasks list
 
-Set `--task-row-separator-width` on a live `.task-list` to `0px` to remove individual row lines, or to a CSS border width to show them. Remove the override to restore the current source value. This control is scoped to adjacent Task rows within a group. Group rules, panel-header dividers, window rules and Files rows have their own owners. `--task-row-inset` and `--task-row-column-gap` control alignment separately. Compare the same open step list in both Classic schemes. [Task CSS](../renderer/tasks/tasks.css) · [Matched review images](phase-6/implementation-6-1/README.md)
+The approved `--task-row-separator-width` default is `0px`. Set it to `1px` on a live `.task-list` to restore individual lines. Remove the override to return to the default. Group rules, panel-header dividers, window rules and Files rows have their own owners. `--task-row-inset` and `--task-row-column-gap` control alignment separately. [Task CSS](../renderer/tasks/tasks.css) · [Matched review images](phase-6/implementation-6-1b/README.md)
 
 ### Adjust the Phase 5.1 dashboard
 

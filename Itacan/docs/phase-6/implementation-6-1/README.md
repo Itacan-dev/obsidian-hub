@@ -1,5 +1,7 @@
 # Phase 6.1 · Workspaces and Tasks reconstruction
 
+**Product disposition, 5 December 2026.** Product accepted this reconstruction direction and its verification subject to the 6.1b refinements and functional dependencies. The original measurements below remain the baseline for comparison. [Phase 6.1b implementation and evidence](../implementation-6-1b/README.md)
+
 **Ready for Product review.** Home uses the reconstructed cards in its compact strip and expanded grid. Home, full workspaces and the document rail share the Task row. The main decisions for this slice are the default Task row separator, the provisional card geometry, durable preference scope and the category-creation cutover. [Product specification, E1–E7](../../phase-5/reconciliation/product-specification.md#e--cards-lists-and-repeated-content) · [Decision details](dependencies.md)
 
 ## Actual production captures

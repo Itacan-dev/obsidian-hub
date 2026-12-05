@@ -1,5 +1,7 @@
 # Workspaces data and dashboard preferences
 
+Product resolved the decision gates in this historical Phase 6.1 record on 5 December 2026. Phase 6.1b implements portable settings and recent order, one grouping for all full workspaces, individual legacy assignment, an empty personal catalogue, required membership for new Projects and the Hub placeholder. The session-only policies and temporary name-only creation below describe the earlier candidate. [Successor implementation and evidence](../implementation-6-1b/README.md)
+
 ## What Settings can control today
 
 | Setting | Scope and first value | Effect |

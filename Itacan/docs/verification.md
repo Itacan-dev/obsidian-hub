@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 6.1b · Project categories, portable preferences and card refinement · 5 December 2026
+
+The release replay measured identical artwork squares on all four Resource cards, equal three-way insets, minimum-size scrolling, the Project coverage comparison, independent Task rules, and retained Project drag and expansion behavior. The category and Settings checks covered first creation, guard behavior, artwork and folder edits, retries, restart and switching libraries. Interrupted writers recovered the intended Project and category artwork on reopen. The production build and 42 domain and foundation tests passed. The everyday launcher served the verified renderer. [Review and screenshots](phase-6/implementation-6-1b/README.md) · [Release measurements](phase-6/implementation-6-1b/results.json) · [Launcher receipt](phase-6/implementation-6-1b/launcher.json)
+
 ## Phase 6.1 Workspaces and Tasks reconstruction · 5 December 2026
 
 The production replay used 25 Projects, four fixed Resources, a separate physical Research folder and 26 Tasks. It verified the card designs in Classic Light and Classic Dark, shared track calibration on all three dashboards, fixed Resource insets, moving grid-to-strip frames, off-center drag and reversal, cancellation, rollback and retry after a failed write, persisted order, Task grouping, steps and Plan/Oath overlap. The matched Tasks captures show both separator treatments. The ordinary Windows launcher served the same three entry assets as the verified production build. [Review and screenshots](phase-6/implementation-6-1/README.md) · [Measured results](phase-6/implementation-6-1/results.json) · [Launcher identity](phase-6/implementation-6-1/launcher.json)
