@@ -52,6 +52,7 @@ interface Preferences {
   projectSort?: 'Custom' | 'Recently accessed' | 'Alphabetical' | 'Category'
   homeTaskGrouping?: 'No grouping' | 'Due date' | 'Workspace'
   workspaceTaskGrouping?: 'No grouping' | 'Due date'
+  filesPreviewOpen?: boolean
   musicEnabled?: boolean
   shortcuts?: Record<string,string>
   covers?: Partial<Record<'Morning' | 'Afternoon' | 'Evening' | 'Night', { art: string, path?: string, position: number }>>

@@ -8,7 +8,7 @@ const themes = {
 const defaults = {
   theme:'Classic Light', accent:'Theme default', textSize:'Standard', density:'Comfortable', motion:'System',
   readingWidth:'Standard', editorMode:'read', saveMode:'auto',
-  projectSort:'Custom', homeTaskGrouping:'No grouping', workspaceTaskGrouping:'No grouping'
+  projectSort:'Custom', homeTaskGrouping:'No grouping', workspaceTaskGrouping:'No grouping', filesPreviewOpen:true
 };
 const choices = {
   theme:Object.keys(themes).filter(name=>!themes[name].candidate), accent:['Theme default','Forest','Blue','Plum','Amber'],

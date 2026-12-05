@@ -1,5 +1,6 @@
 import { el, button, icon, report, dashboardDate } from '../ui/elements.js';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
+import {panelExpansion} from '../ui/panel-expansion.js';
 import { menu, menuTrigger, onContext } from '../ui/menu.js';
 import { progressPanel } from '../progress/panel.js';
 import { taskPanel } from '../tasks/tasks.js';
@@ -8,7 +9,7 @@ import { askName, confirmAction } from '../ui/dialog.js';
 import { contextSearch } from '../ui/context-search.js';
 import { fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
-import { resizeDivider } from './divider.js';
+import { filePreview } from './file-preview.js';
 import { workspaceName } from './context.js';
 import {addToCurrentPlan} from '../plan/plan-actions.js';
 
@@ -32,19 +33,35 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const heading=panelHeader('Files',{create:createButton});
   const browser = el('div','folder-browser');
   const content = el('div','folder-contents');
-  const location = el('nav','actions folder-crumbs');
+  const location = el('nav','folder-crumbs');
+  location.setAttribute('aria-label','Folder location');
 
   const list = el('div','file-list');
   list.setAttribute('role','listbox'); list.setAttribute('aria-label','Folder contents'); list.setAttribute('aria-multiselectable','true');
+  list.tabIndex=0;
   const selected = new Set();
   let anchor = null;
 
-  let entries = [];
+  let entries = [],changingFolder=false;
+  const belongs=path=>[owner,...ctx.workspaces.attachments(owner)].some(base=>path===base || path.startsWith(base+'/'));
+  const permitted=path=>belongs(path) && ctx.allowsPath(path);
+  const chosenFile=()=>!changingFolder && selected.size===1 ? entries.find(entry=>selected.has(entry.path) && entry.kind!=='folder')?.path : undefined;
+  const preview=filePreview(ctx,library.session,owner,chosenFile,permitted,layoutPanes);
+  function layoutPanes(){
+    const style=getComputedStyle(browser), em=parseFloat(style.fontSize);
+    if(!browser.clientWidth || !em)return;
+    const min=part=>parseFloat(style.getPropertyValue('--files-'+part+'-min-em'))*em;
+    const pair=min('tree')+min('list');
+    browser.dataset.layout=browser.clientWidth<pair?'stacked':
+      !preview.pane.hidden && browser.clientWidth<pair+min('preview')?'preview-below':'columns';
+  }
+  const regionSize=new ResizeObserver(layoutPanes);
+  regionSize.observe(browser);
   const stored = ctx.workspaces.explorer(owner) || {};
   const order=[...(stored.order || [])];
   const expanded = [...(stored.expanded || [])];
-  let sort = stored.sort || 'name', direction = stored.direction || 1, width = stored.width;
-  const saveView = () => ctx.workspaces.saveExplorer({path:owner, expanded,sort,direction,width,folder,order});
+  let sort = stored.sort || 'name', direction = stored.direction || 1;
+  const saveView = () => ctx.workspaces.saveExplorer({path:owner,expanded,sort,direction,width:stored.width,folder,order});
   const drag=fileDrag(async (paths,parent)=>{
     let next=folder;
     if(paths.length>1) {
@@ -66,21 +83,6 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   },parent=>parent!==owner);
   drag.target(list,()=>folder);
   const tree = fileTree(ctx,owner,{foldersOnly:true,expanded,selected:folder,select:go,changed:saveView,folderMenu,fileDrag:drag,folderOrder:order,reorderFolders:saveView});
-  const divider = resizeDivider('Folder navigation width',() => tree.root.getBoundingClientRect().width,
-    next => {
-      const available=browser.clientWidth;
-      width=Math.round(Math.max(Math.min(160,available*.4), Math.min(available-165,next)));
-      browser.style.setProperty('--folder-width',width+'px');
-    },saveView,{rememberSize:()=>{
-      const previous=width;
-      return ()=>{
-        width=previous;
-        if(width)browser.style.setProperty('--folder-width',width+'px');
-        else browser.style.removeProperty('--folder-width');
-      };
-    }});
-  divider.ondblclick=()=>{width=null;browser.style.removeProperty('--folder-width');saveView().catch(report);};
-  if (width) browser.style.setProperty('--folder-width',width+'px');
   async function create(kind, parent = folder) {
     if(creating || kind==='note' && parent===owner) return;
     creating=true;
@@ -129,7 +131,16 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     };
     input.onblur=()=>void finish(false);
   }
+  function canDelete(paths){
+    const oath=ctx.oaths.current();
+    if(!oath)return true;
+    const contains=value=>paths.some(path=>value===path || value?.startsWith(path+'/'));
+    if(oath.model!=='plan-time')return !contains(oath.owner);
+    return !oath.focusEntries.some(entry=>!entry.missing && (contains(entry.owner) ||
+      (entry.kind==='task' ? contains(ctx.tasks.list().find(task=>task.id===entry.ref)?.location) : contains(entry.ref))));
+  }
   async function manage(action, paths) {
+    if(action==='Delete' && !canDelete(paths))return;
     const first = paths[0], parent = first.split('/').slice(0,-1).join('/');
     const destination = action === 'Move' ? await pickPath(ctx,'Move to folder','folder') : parent;
     if (!destination) return;
@@ -150,7 +161,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     }
   }
   const manageOptions = paths => ['Rename','Move','Delete'].filter(a => a !== 'Rename' || paths.length === 1)
-    .filter(a => a !== 'Move' || paths[0] !== owner).map(label => ({label,run:() => manage(label,paths)}));
+    .filter(a => a !== 'Move' || paths[0] !== owner).map(label => ({
+      label,disabled:label==='Delete' && !canDelete(paths),run:() => manage(label,paths)
+    }));
   function clip(paths,cut) {
     ctx.fileClipboard = {paths:[...paths],cut};
   }
@@ -186,10 +199,11 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   function fileOptions(entry) {
     const paths=[...selected];
-    const files=entries.filter(e=>selected.has(e.path) && (e.kind==='note' || e.openable));
     const active=ctx.plans.current();
-    const items = [{label:'Add selected files to plan',disabled:!files.length,
-      run:()=>addToCurrentPlan(ctx,files.map(e=>({kind:e.kind,ref:e.path})),active)}];
+    const eligible=entries.filter(e=>selected.has(e.path) && permitted(e.path) && (e.kind==='note' || e.openable) &&
+      !active?.entries.some(member=>!member.missing && member.kind===e.kind && member.ref===e.path));
+    const items = [preview.command(chosenFile()),{label:'Add selected files to plan',disabled:!eligible.length,
+      run:()=>addToCurrentPlan(ctx,eligible.map(e=>({kind:e.kind,ref:e.path})),active)}];
     if (paths.length===1) {
       if (entry.kind==='note' || entry.openable) items.push(...placements(ctx,entry,owner));
       else items.push({label:'Open',run:()=>open(entry),disabled:entry.kind==='file' && !entry.openable});
@@ -202,7 +216,10 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   const open = entry => entry.kind === 'folder' ? go(entry.path) :
     (entry.kind === 'note' || entry.openable) && ctx.openNote(entry.path,undefined,'','replace',owner);
-  function sync() { for (const row of list.children) row.setAttribute('aria-selected',String(selected.has(row.dataset.path))); }
+  function sync() {
+    for (const row of list.querySelectorAll('.file-row')) row.setAttribute('aria-selected',String(selected.has(row.dataset.path)));
+    preview.refresh();
+  }
   function render() {
     list.replaceChildren();
     entries.sort((a,b) => Number(b.kind==='folder')-Number(a.kind==='folder') || direction * (sort==='name' ?
@@ -210,7 +227,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     for (const [index,entry] of entries.entries()) {
       const row = el('button','file-row');
       row.setAttribute('role','option'); row.dataset.path = entry.path;
-      row.append(el('span','file-name',entry.name));
+      const name=el('span','file-name');
+      name.append(icon(entry.kind),el('span','',entry.name));
+      name.title=entry.name;row.append(name);
       for (const key of ['mtime','ctime']) row.append(el('small','muted',entry[key] ? new Date(entry[key]).toLocaleDateString() : '—'));
       drag.source(row,()=>{
         if(!selected.has(entry.path)){selected.clear();selected.add(entry.path);anchor=index;sync();}
@@ -247,19 +266,18 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     sync();
     if (!entries.length) list.append(el('p','empty','This folder is empty.'));
   }
-  content.oncontextmenu=e=>{
-    if (e.defaultPrevented) return;
-    e.preventDefault(); menu(content,folderMenu(folder),{name:folder+' actions',event:e,fallback:()=>createButton});
-  };
+  onContext(content,()=>[preview.command(),...folderMenu(folder)],{
+    name:'Folder contents actions',fallback:()=>list
+  });
   files.onkeydown=e=>{
-    if (e.target.closest('input')) return;
+    if (e.target.closest('input') || !(tree.root.contains(e.target) || content.contains(e.target))) return;
     const mod=e.ctrlKey || e.metaKey, key=e.key.toLowerCase();
     if (mod && key==='a') { for(const entry of entries) selected.add(entry.path); sync(); }
     else if (mod && (key==='x' || key==='c') && selected.size) clip(selected,key==='x');
     else if (mod && key==='v') paste(folder).catch(report);
     else if (mod && e.shiftKey && key==='n') create('folder').catch(report);
     else if (key==='f2' && selected.size===1) rename([...selected][0]);
-    else if (key==='escape') { selected.clear(); sync(); }
+    else if (key==='escape' && selected.size && list.contains(e.target)) { selected.clear(); sync(); }
     else if (['ArrowUp','ArrowDown','Home','End'].includes(e.key) && e.target.closest('.file-row')) {
       const rows=[...list.children], index=rows.indexOf(e.target.closest('.file-row'));
       const to=e.key==='Home'?0:e.key==='End'?rows.length-1:Math.max(0,Math.min(rows.length-1,index+(e.key==='ArrowDown'?1:-1)));
@@ -309,17 +327,42 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       target.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});
   });
   content.append(location,table);
-  browser.append(tree.root,divider,content); files.append(heading.root,browser);
+  browser.append(tree.root,content,preview.pane); files.append(heading.root,browser);
   const tasks = taskPanel(ctx,owner);
-  const progress=progressPanel(ctx,owner),side=el('div','workspace-summary');
-  side.append(tasks.root,progress.root);
-  work.append(files,side); root.append(contextSearch(ctx,owner),work);
+  const progress=progressPanel(ctx,owner);
+  work.append(files,tasks.root,progress.root); root.append(contextSearch(ctx,owner),work);
+  const expansion=panelExpansion(work,[
+    {name:'Files',root:files,header:heading,setExpanded:preview.setExpanded},
+    {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
+    {name:'Progress',root:progress.root,header:progress.header,replacement:progress.replacement,setExpanded:progress.setExpanded}
+  ]);
+  let folderRequest=0;
+  let associations=JSON.stringify(ctx.workspaces.attachments(owner));
+  function scopeKey(){
+    const oath=ctx.oaths.current();
+    return oath?.status==='active' ? JSON.stringify([oath.id,ctx.oathRoots(),oath.files]) : '';
+  }
+  let scope=scopeKey();
   async function openFolder(path, options) {
-    const rows = await window.itacan.entries(library.session,path,true);
-    if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner ||
-        isProject && ctx.workspaces.recentProjects()[0] !== owner) {
-      await ctx.workspaces.visit({path,workspace:owner,dashboard:true});
+    const ticket=++folderRequest;
+    if(!permitted(path))throw Error('This folder is unavailable in the current workspace.');
+    changingFolder=path!==folder;
+    if(changingFolder){preview.invalidate();preview.refresh();}
+    let rows;
+    try {
+      rows=await window.itacan.entries(library.session,path,true);
+      if(ticket!==folderRequest || !permitted(path) || library.session!==ctx.library?.session)return;
+      if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner ||
+          isProject && ctx.workspaces.recentProjects()[0] !== owner) {
+        await ctx.workspaces.visit({path,workspace:owner,dashboard:true});
+      }
+    }catch(error){
+      if(ticket===folderRequest){changingFolder=false;preview.refresh();}
+      throw error;
     }
+    if(ticket!==folderRequest || !permitted(path) || library.session!==ctx.library?.session)return;
+    changingFolder=false;
+    const prior=entries.find(entry=>entry.path===chosenFile());
     const changed = path !== folder;
     folder = path;
     entries = rows;
@@ -328,11 +371,29 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     if (options.selected) selected.add(options.selected);
     anchor = null;
     if (changed || !location.childElementCount) {
-      const parts = folder.split('/');
-      location.replaceChildren(...parts.slice(1).map((name,index) => {
-        const target = parts.slice(0,index+2).join('/');
-        return button(index ? name : workspaceName(library,target), () => go(target),{appearance:'quiet'});
-      }));
+      const home=button('',()=>go(owner),{appearance:'quiet',symbol:'folder'});
+      home.title='Return to '+workspaceName(library,owner);
+      home.setAttribute('aria-label',home.title);
+      location.replaceChildren();
+      if(folder===owner)location.append(el('span','type-card','Contents'));
+      else {
+        location.append(home);
+        const shared=ctx.workspaces.attachments(owner).filter(base=>folder===base || folder.startsWith(base+'/'))
+          .sort((a,b)=>b.length-a.length)[0];
+        const crumb=(label,target)=>{
+          const item=button(label,()=>go(target),{appearance:'quiet'});
+          if(target===folder)item.setAttribute('aria-current','location');
+          location.append(icon('discloseClosed'),item);
+        };
+        let parent=shared || owner;
+        if(shared){
+          const parts=shared.split('/');
+          crumb([workspaceName(library,parts.slice(0,2).join('/')),...parts.slice(2)].join(' / '),shared);
+        }
+        for(const name of folder.slice(parent.length+1).split('/').filter(Boolean)){
+          parent+='/'+name;crumb(name,parent);
+        }
+      }
     }
     if(folder===owner) createButton.setAttribute('aria-description','Create notes inside a workspace folder');
     else createButton.removeAttribute('aria-description');
@@ -345,15 +406,35 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     tree.setSelected(folder);
     const top=list.scrollTop;
     render();
+    if(prior && chosenFile()===prior.path && prior.mtime!==entries.find(entry=>entry.path===prior.path)?.mtime)preview.refresh(true);
     list.scrollTop=changed?0:top;
   }
   await openFolder(folder,route);
   return {root,owner,openFolder,refresh(group, action, id) {
+    if(group==='settings')layoutPanes();
+    const nextAssociations=JSON.stringify(ctx.workspaces.attachments(owner)),nextScope=scopeKey();
+    const associationChanged=associations!==nextAssociations,scopeChanged=scope!==nextScope;
+    associations=nextAssociations;scope=nextScope;
+    if(!permitted(folder)){
+      ++folderRequest;entries=[];selected.clear();list.replaceChildren();location.replaceChildren();
+      tree.root.querySelector('.tree-rows').replaceChildren();
+      preview.refresh(true);
+      if(ctx.allowsPath(owner) && folder!==owner){
+        folder=owner;
+        void go(owner,{refreshTree:true}).catch(report);
+      }
+    }else{
+      preview.refresh(scopeChanged || associationChanged || group==='files' && !!id && id===chosenFile());
+      if(associationChanged){
+        tree.root.querySelector('.tree-rows').replaceChildren();
+        void tree.refresh().catch(report);
+      }
+    }
     progress.refresh(group);
     if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'settings' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
-  },dispose(){tasks.dispose();progress.dispose();},mounted(options, lostFocus) {
+  },dispose(){++folderRequest;expansion.dispose();preview.dispose();regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();},mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
-    else if (lostFocus) location.lastElementChild.focus({preventScroll:true});
+    else if (lostFocus) (location.querySelector('[aria-current]') || tree.header).focus({preventScroll:true});
   }};
 }

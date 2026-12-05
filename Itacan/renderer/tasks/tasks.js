@@ -46,7 +46,7 @@ function propertyControl(parent, label, symbol, render, display) {
 }
 
 async function chooseSource(ctx,task,title) {
-  const currentOwner=[...ctx.library.projects,...ctx.library.resources].some(w=>w.path===task.owner)?task.owner:'';
+  const currentOwner=[...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].some(w=>w.path===task.owner)?task.owner:'';
   let source;
   const path=await pickPath(ctx,title,'location',currentOwner,{commit(path,workspace) {
     const candidate=workspace?.startsWith('Projects/') ? workspace : currentOwner;
@@ -130,7 +130,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
   syncRepeat();
   body.append(card,props);
   const actions = [{label:'Cancel',value:false}];
-  if (task.id) actions.unshift({label:'Delete task',value:true,appearance:'destructive-entry',run:async () => {
+  if (task.id && !ctx.oaths.current()?.taskIds?.includes(task.id)) actions.unshift({label:'Delete task',value:true,appearance:'destructive-entry',run:async () => {
     if (!await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) return false;
     await ctx.tasks.remove({id:task.id});
   }});
@@ -232,11 +232,15 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
   if(metadata.childElementCount) row.append(metadata);
   onContext(row,()=>{
     const active=ctx.plans.current();
+    const member=active?.entries.some(entry=>entry.kind==='task' && entry.ref===task.id && !entry.missing);
+    const permitted=ctx.allowsTask(task);
     return [
-    {label:'Add to plan',disabled:task.done,run:()=>addToCurrentPlan(ctx,{kind:'task',ref:task.id},active)},
-    {label:'Relink source',run:relink},
-    {label:'Edit',run:async()=>{await taskEditor(ctx,task);afterChange();}},
-    {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
+    {label:member?'Already in Plan':'Add to plan',disabled:member || task.done || !task.owner || task.missingOwner || !permitted,
+      run:()=>addToCurrentPlan(ctx,{kind:'task',ref:task.id},active)},
+    {label:'Relink source',disabled:!permitted,run:relink},
+    {label:'Edit',disabled:!permitted,run:async()=>{await taskEditor(ctx,task);afterChange();}},
+    {label:'Delete',disabled:!permitted || ctx.oaths.current()?.taskIds?.includes(task.id),
+      run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
     ];
   },{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
   if (!compactPlan && task.description) {

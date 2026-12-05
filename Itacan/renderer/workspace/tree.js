@@ -15,6 +15,12 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
   filter.type = 'search'; filter.placeholder = 'Search files…'; filter.setAttribute('aria-label','Search workspace files');
   const tree = el('div','tree-rows');
   const header = button(workspaceName(ctx.library,workspace), () => ctx.openFolder(workspace,{workspace}), {variant:'type-body',symbol:'folder'});
+  function labelDashboardFolder(control,name){
+    if(!foldersOnly)return;
+    control.lastChild.replaceWith(el('span','',name));
+    control.title=name;
+  }
+  labelDashboardFolder(header,workspaceName(ctx.library,workspace));
   header.dataset.folder = workspace;
   fileDrag?.target(header,workspace);
   rail.append(header);
@@ -69,11 +75,14 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
           const index = expanded.indexOf(entry.path);
           if (index >= 0) expanded.splice(index,1); else expanded.push(entry.path);
           await changed(); await render();
-        },{variant:'icon-command',symbol:open ? 'discloseOpen' : 'discloseClosed'});
+        },{appearance:foldersOnly?'quiet':'',variant:'icon-command',symbol:open ? 'discloseOpen' : 'discloseClosed'});
         toggle.setAttribute('aria-label',(open ? 'Collapse ' : 'Expand ')+entry.name);
         toggle.dataset.toggle = entry.path;
         toggle.setAttribute('aria-expanded',String(open));
-        const folder = button(entry.name,() => select ? select(entry.path) : toggle.click(),{variant:'type-body',symbol:'folder'});
+        const folder = button(entry.name,() => select ? select(entry.path) : toggle.click(),{
+          appearance:foldersOnly?'quiet':'',variant:'type-body',symbol:'folder'
+        });
+        labelDashboardFolder(folder,entry.name);
         bindFolder(folder,entry.path); fileDrag?.target(folder,entry.path);
         if (!entry.shared) fileDrag?.source(folder,()=>[entry.path]);
         folder.dataset.folder = entry.path;

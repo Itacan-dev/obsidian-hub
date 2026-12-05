@@ -11,7 +11,7 @@ export function progressPanel(ctx,owner) {
   const next=button('',()=>changeYear(1),{variant:'compact-command',symbol:'nextPeriod'});
   prev.setAttribute('aria-label','Previous year');next.setAttribute('aria-label','Next year');
   nav.append(prev,label,next);
-  const header=panelHeader('Progress',{center:owner?undefined:nav,create:panelCreate('Create progress report',async()=>{
+  const header=panelHeader('Progress',{center:nav,create:panelCreate('Create progress report',async()=>{
     await ctx.reloadWork();
     return progressEditor(ctx,localDay(),null,{current:owner,chooseDay:true});
   })});
@@ -21,9 +21,6 @@ export function progressPanel(ctx,owner) {
   const heat=createHeatmap(day=>dailyReport(ctx,day,owner));
   plot.append(heat.root);
   root.append(header.root);
-  // Workspace adoption comes later. Keep its annual map, year navigation and
-  // report access while Settings provides the formerly embedded history tools.
-  if(owner){root.classList.add('workspace-progress');root.append(nav);}
   body.append(plot,summary,list);root.append(body);
   let currentYear=new Date().getFullYear(),year=currentYear,expanded=false;
   let annualScroll=0,annualLeft=0,annualDay,rollingDay,limit=50;
@@ -62,7 +59,7 @@ export function progressPanel(ctx,owner) {
   }
   function refresh(group,preferredDay){
     if(group && group!=='progress')return;
-    const today=localDay(),nowYear=Number(today.slice(0,4)),rolling=!owner && !expanded;
+    const today=localDay(),nowYear=Number(today.slice(0,4)),rolling=!expanded;
     if(year===currentYear || year>nowYear) year=nowYear;
     currentYear=nowYear;
     const projection=projectReports(ctx.progress.reports(),owner);
@@ -77,7 +74,7 @@ export function progressPanel(ctx,owner) {
       const earliest=projection.reports.at(-1)?.day.slice(0,4) || 1900;
       prev.disabled=year<=Math.min(1900,Number(earliest));
       next.disabled=year>=nowYear;
-      const records=owner?projection.reports:projection.reports.filter(r=>r.day.startsWith(year+'-'));
+      const records=projection.reports.filter(r=>r.day.startsWith(year+'-'));
       reportList(records);
     }
   }

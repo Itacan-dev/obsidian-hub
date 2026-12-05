@@ -95,6 +95,7 @@ const icons = {
   windowStatistics: ['chartColumns','window'],
   windowQuickAdd: ['bolt','window'],
   windowLocation: ['folder','window'],
+  windowFilePreview: ['file','window'],
   windowReport: ['clipboardCheck','window'],
   windowSettings: ['gear','window'],
   closeDocument: ['close', 'compact-command'],

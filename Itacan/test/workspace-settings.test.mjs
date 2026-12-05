@@ -7,6 +7,8 @@ import libraryModule from '../main/library.cjs';
 import workModule from '../main/work.cjs';
 import files from '../main/files.cjs';
 import preferences from '../contracts/preferences.cjs';
+import preview from '../main/file-preview.cjs';
+import oathScope from '../contracts/oath-scope.cjs';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(),'itacan-preferences-'));
@@ -71,6 +73,64 @@ test('attachment survives managed move, detaching preserves files, Settings reje
   assert.equal(state.settings.shortcuts.quickAdd,'Mod+Alt+I');
   assert.deepEqual(state.sharedFolders[project],[]);
   assert.equal((await fresh.library.readNote(note.replace(folder,renamed))).text,'shared bytes');
+});
+
+test('expanded Files preview preference defaults on and travels with only the selected library',async t=>{
+  const {root,work}=await fixture(t);
+  const defaultPreview=state=>state.settings?.filesPreviewOpen ?? preferences.defaults.filesPreviewOpen;
+  assert.equal(defaultPreview(await work.transaction()),true);
+  await work.command('settings','save',{filesPreviewOpen:false});
+  await work.command('settings','save',{theme:'Classic Dark'});
+  const next=new workModule.LibraryWork(await libraryModule.openLibrary(root));
+  assert.equal(defaultPreview(await next.transaction()),false);
+  await assert.rejects(next.command('settings','save',{filesPreviewOpen:'false'}),/Invalid Files preview/);
+  assert.equal(defaultPreview(await next.transaction()),false);
+  const separate=await fixture(t);
+  assert.equal(defaultPreview(await separate.work.transaction()),true);
+});
+
+test('Files preview bounds disk reads and distinguishes inert UTF-8, images and unavailable files',async t=>{
+  const {root,library}=await fixture(t);
+  const folder='Resources/Knowledge';
+  const put=(name,data)=>fs.writeFile(path.join(root,folder,name),data);
+  const read=name=>preview.readFilePreview(library,folder+'/'+name,()=>true);
+  const text='# Reading\n![[other]] <button>source</button>';
+  await put('Reading.Md','\ufeff'+text);
+  assert.deepEqual(await read('Reading.Md'),{status:'text',text});
+  await put('Reading.txt',Buffer.from([0xff,0xff]));
+  assert.deepEqual(await read('Reading.txt'),{status:'unreadable'});
+  assert.deepEqual(await read('Missing.md'),{status:'missing'});
+  await put('Paper.pdf','%PDF');
+  assert.deepEqual(await read('Paper.pdf'),{status:'unsupported'});
+  const image=Uint8Array.of(66,77,0,1);
+  await put('Image.bmp',image);
+  assert.deepEqual(await read('Image.bmp'),{status:'image',type:'image/bmp',bytes:image});
+  await put('Bound.txt',Buffer.alloc(512*1024,65));
+  assert.equal((await read('Bound.txt')).text.length,512*1024);
+  await fs.appendFile(path.join(root,folder,'Bound.txt'),'x');
+  assert.deepEqual(await read('Bound.txt'),{status:'oversized'});
+  await put('Large.png','');
+  await fs.truncate(path.join(root,folder,'Large.png'),24*1024*1024+1);
+  assert.deepEqual(await read('Large.png'),{status:'oversized'});
+});
+
+test('Files preview checks attached path eligibility and drops bytes after a scope change',async t=>{
+  const {library}=await fixture(t);
+  const project=await library.create('Projects','Fieldwork','folder');
+  const attached=await library.create('Resources/Knowledge','Samples','folder');
+  const note=await library.create(attached,'Observation','note','permitted text');
+  const other=await library.create('Resources/Knowledge','Other','note','different scope');
+  const state={oath:{status:'active',model:'plan-time',owners:[project],files:[],fulfilledAt:new Date().toISOString()},sharedFolders:{[project]:[attached]}};
+  const read=file=>preview.readFilePreview(library,file,()=>oathScope.oathAllows(state,file));
+  assert.deepEqual(await read(other),{status:'restricted'});
+  assert.deepEqual(await read(note),{status:'text',text:'permitted text'});
+  const resolve=library.resolve.bind(library);
+  t.mock.method(library,'resolve',async (...args)=>{
+    const file=await resolve(...args);
+    state.sharedFolders[project]=[];
+    return file;
+  });
+  assert.deepEqual(await read(note),{status:'restricted'});
 });
 
 test('portable dashboard choices and Project visits follow managed renames and deletion independently of Custom order',async t=>{

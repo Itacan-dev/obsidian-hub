@@ -5,6 +5,7 @@ const { openLibrary, atomicReplace, imageTypes } = require('./library.cjs');
 const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const { LibrarySearch } = require('./search.cjs');
+const { readFilePreview } = require('./file-preview.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
 const { oathAllows, oathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
 const { allowsLayout } = require('../contracts/oath-layout.cjs');
@@ -151,12 +152,13 @@ async function start() {
   const drafts = new DeviceDrafts(app.getPath('userData'));
   let recoverySession;
   let deadlineTimer, lastScope, oathFullscreen = false, beforeFullscreen = false;
+  let scopeGeneration = 0;
   function refreshClock(state) {
     clearTimeout(deadlineTimer);
     const oath = state.oath;
     const active = oath?.status === 'active';
     const scope = JSON.stringify(active ? [oath.id,oathOwners(oath),oath.files,state.sharedFolders] : null);
-    if (scope !== lastScope) { search.clear(); lastScope = scope; }
+    if (scope !== lastScope) { search.clear(); scopeGeneration++; lastScope = scope; }
     if (win && !win.isDestroyed() && active !== oathFullscreen) {
       if (active) beforeFullscreen = win.isFullScreen();
       oathFullscreen = active;
@@ -248,6 +250,11 @@ async function start() {
     } : undefined);
   });
   handle('cancel-search', (id,token)=>{current(id);search.cancel(token);});
+  handle('file-preview',(id,file)=>{
+    const selected = current(id), generation = scopeGeneration;
+    return readFilePreview(selected,file,()=>library === selected && generation === scopeGeneration &&
+      !!work?.latest && oathAllows(work.latest,file));
+  });
   handle('get-draft',(id,file)=>drafts.get(checked(id,file),file));
   handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft));
   handle('document-path',async (id,file)=>{

@@ -29,6 +29,10 @@ async function setPreferences(state, values, library) {
     next[key] = values[key];
   }
   if (values.shortcuts) next.shortcuts = validateBindings(values.shortcuts);
+  if ('filesPreviewOpen' in values) {
+    if (typeof values.filesPreviewOpen !== 'boolean') throw Error('Invalid Files preview setting.');
+    next.filesPreviewOpen = values.filesPreviewOpen;
+  }
   if ('musicEnabled' in values) {
     if (typeof values.musicEnabled !== 'boolean') throw Error('Invalid Music setting.');
     next.musicEnabled = values.musicEnabled;

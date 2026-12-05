@@ -219,11 +219,11 @@ try {
   assert.equal(await page.locator('.file-row[aria-selected=true]').count(),2);
   await screenshot('workspace');
   await row('Results copy.md').click(); await row('Results copy.md').press('Control+c');
-  await page.locator('.folder-crumbs').getByText('Experiment').click();
+  await page.locator('.files [data-folder="Projects/Experiment"]').first().click();
   await row('Run one').press('Control+v'); await row('Results copy.md').waitFor();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Results copy.md'),'utf8'),'Local draft');
   await row('Run one').dblclick(); await btn('Modified').click();
-  await page.getByRole('separator',{name:'Folder navigation width'}).press('ArrowRight');
+  assert.equal(await page.getByRole('separator',{name:'Folder navigation width'}).count(),0);
   await btn('Add task').click(); await page.getByLabel('Title',{exact:true}).fill('Review results');
   await db('Projects/Experiment').click(); assert.equal(await dialog().getByLabel('Workspace',{exact:true}).inputValue(),'Projects/Experiment'); await db('Run one').click();
   await db('Results.md').click(); await db('Choose').click();

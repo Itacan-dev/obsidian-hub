@@ -7,14 +7,19 @@ import {workspaceName} from '../workspace/context.js';
 export async function pickPath(ctx, title, kind, start = '', { fields, onSelect, confirm = 'Choose', commit } = {}) {
   const body = el('div', kind === 'location' ? 'path-picker task-location-picker' : 'path-picker');
   const fileOnly = ['note','document','audio','image'].includes(kind);
-  let folder = start, selected = null, generation = 0;
+  const session=ctx.library.session;
+  let folder = start, folderOwner, selected = null, generation = 0;
   const header = el('div', 'actions');
-  const workspaces = [...ctx.library.projects,...ctx.library.resources];
+  const allowed=path=>ctx.library?.session===session && ctx.allowsPath(path);
+  const workspaces=()=>[...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].filter(w=>allowed(w.path));
+  const scope=()=>JSON.stringify([ctx.library?.session,ctx.oaths.current()?.id,ctx.oaths.current()?.status,ctx.oathRoots(),ctx.oaths.current()?.files]);
+  let priorScope=scope();
+  if(folder && !allowed(folder)) folder='';
   let workspace;
   if (kind === 'location') {
-    workspace = field(body, 'Workspace', 'select', '', workspaces.map(w=>w.path));
+    workspace = field(body, 'Workspace', 'select', '', workspaces().map(w=>w.path));
     workspace.onchange = () => load(workspace.value,workspace.value).catch(report);
-    folder ||= workspaces[0]?.path || '';
+    folder ||= workspaces()[0]?.path || '';
   }
   const search = field(body, 'Filter', 'search');
   const list = el('div', 'picker-list');
@@ -42,30 +47,31 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
       }
     }
   }
-  async function load(path, candidate = workspace?.value) {
+  async function load(path, candidate = workspace?.value || folderOwner) {
     const ticket = ++generation;
     const submit = body.closest('dialog')?.querySelector('footer [data-submit-action]');
     const keepFocus = list.contains(document.activeElement) || header.contains(document.activeElement);
     if (submit) submit.disabled = true;
     list.inert = true;
     try {
-      const options = path ? await window.itacan.entries(ctx.library.session, path) : workspaces;
-      if (ticket !== generation) return;
+      const options = path ? await window.itacan.entries(session, path) : workspaces();
+      if (ticket !== generation || path && !allowed(path)) return;
       folder = path; selected = null; search.value = '';
-      const owner = workspace && ctx.workspaces.contextFor(path,candidate);
-      const attached = workspace ? ctx.workspaces.attachments(owner) : [];
-      if (workspace && path===owner) {
+      const owner = ctx.workspaces.contextFor(path,candidate);
+      folderOwner=owner;
+      const attached = ctx.workspaces.attachments(owner).filter(allowed);
+      if (path && path===owner && (workspace || ctx.oaths.current()?.status==='active')) {
         for (const target of attached) {
           const parts=target.split('/');
           options.push({kind:'folder',path:target,name:workspaceName(ctx.library,parts.slice(0,2).join('/'))+' / '+parts.slice(2).join('/')});
         }
       }
-      rows = options; render(); list.scrollTop = 0;
+      rows = options.filter(item=>allowed(item.path)); render(); list.scrollTop = 0;
       header.replaceChildren();
       if (workspace) {
         workspace.value = owner;
         const shared=attached.find(root=>path===root || path.startsWith(root+'/'));
-        const parents=[owner];
+        const parents=owner && allowed(owner)?[owner]:[];
         if (shared) parents.push(shared);
         const root=shared || owner;
         for (const part of path.slice(root.length).split('/').filter(Boolean)) parents.push(parents.at(-1)+'/'+part);
@@ -76,9 +82,14 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
         }
       } else {
         header.append(el('strong', '', path || 'Workspaces'));
-        if (path && path !== start) header.append(button('Back', () => load(path.split('/').length === 2 ? '' : path.split('/').slice(0, -1).join('/'))));
+        if (path && path !== start) {
+          const parent=attached.includes(path)?owner:path.split('/').slice(0,-1).join('/');
+          header.append(button('Back',()=>load(parent.includes('/') && allowed(parent)?parent:'')));
+        }
       }
       await onSelect?.(null);
+    } catch (error) {
+      if (ticket===generation && (!path || allowed(path))) throw error;
     } finally {
       if (ticket === generation) {
         list.inert = false;
@@ -99,9 +110,30 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
       label: confirm, primary: true, get value() { return selected || folder; },
       async run() {
         if (!(selected || folder && !fileOnly)) throw Error('Select a destination.');
+        if (!allowed(selected || folder)) throw Error('This destination is outside the active Oath.');
         await commit?.(selected || folder,workspace?.value);
       }
     }]
   });
-  syncConfirm();return answer;
+  // A handoff can change scope while this window is open, including after fulfillment.
+  function scopeChanged(){
+    const next=scope();
+    if(next===priorScope)return;
+    priorScope=next;
+    const choices=workspaces();
+    if(workspace) workspace.replaceChildren(...choices.map(w=>new Option(w.path,w.path)));
+    selected=null;rows=[];render();header.replaceChildren();
+    const path=folder && allowed(folder)?folder:workspace?choices[0]?.path:'';
+    const logical=folderOwner && allowed(folderOwner) && ctx.workspaces.contextFor(path,folderOwner)===folderOwner
+      ? folderOwner : choices.find(w=>path && ctx.workspaces.contextFor(path,w.path)===w.path)?.path;
+    folder='';
+    load(path || '',logical).catch(report);
+  }
+  document.addEventListener('itacan-work-updated',scopeChanged);
+  scopeChanged();
+  syncConfirm();
+  try {return await answer;} finally {
+    generation++;
+    document.removeEventListener('itacan-work-updated',scopeChanged);
+  }
 }

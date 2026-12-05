@@ -220,6 +220,15 @@ export async function settingsDialog(ctx,initial='Appearance') {
       displayChoice('workspaceTaskGrouping','Workspace task grouping');
       panel.append(el('p','muted','All Project and Resource dashboards share this setting. Both choices save immediately in this library.'));
     } else if (name === 'Files & Data') {
+      const preview = field(panel,'Show preview in expanded Files','checkbox');
+      const saved = () => ctx.settings.preferences().filesPreviewOpen ?? defaults.filesPreviewOpen;
+      preview.checked = saved();
+      preview.onchange = async () => {
+        try { await saveDisplay({filesPreviewOpen:preview.checked}); }
+        catch(error) { preview.checked=saved(); report(error); }
+        if (preview.isConnected && !body.closest('form').inert) preview.focus({preventScroll:true});
+      };
+      panel.append(el('p','muted','Saved immediately for this library. A choice in the Files menu applies to that workspace for this session.'));
       const change = button('Switch library',async()=>{
         const dialog = body.closest('dialog'), form = body.closest('form');
         switching = true;
@@ -262,6 +271,8 @@ export async function settingsDialog(ctx,initial='Appearance') {
         await saveDisplay({projectSort:defaults.projectSort});
       } else if (page==='Tasks') {
         await saveDisplay({homeTaskGrouping:defaults.homeTaskGrouping,workspaceTaskGrouping:defaults.workspaceTaskGrouping});
+      } else if (page==='Files & Data') {
+        await saveDisplay({filesPreviewOpen:defaults.filesPreviewOpen});
       } else if (page==='Device overrides') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];
       } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
@@ -281,7 +292,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
     }
     // Dashboard controls commit individually. A later form submission must retain their current values.
     const otherPreferences={...values};
-    for (const key of ['projectSort','homeTaskGrouping','workspaceTaskGrouping']) delete otherPreferences[key];
+    for (const key of ['projectSort','homeTaskGrouping','workspaceTaskGrouping','filesPreviewOpen']) delete otherPreferences[key];
     await ctx.settings.save(otherPreferences);
     if (JSON.stringify(localBindings)!==JSON.stringify(devicePreferences.shortcuts || {}))
       devicePreferences=await window.itacan.saveDevicePreferences({shortcuts:localBindings});

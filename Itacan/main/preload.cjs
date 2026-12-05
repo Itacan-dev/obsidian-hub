@@ -46,6 +46,7 @@ contextBridge.exposeInMainWorld('itacan', {
   entries: (id, folder, times) => call('entries', id, folder, times),
   create: (id, parent, name, kind, text) => call('create', id, parent, name, kind, text),
   readNote: (id, file) => call('read-note', id, file),
+  filePreview: (id, file) => call('file-preview', id, file),
   resolveLayout: (id, layout) => call('resolve-layout', id, layout),
   openAttachment: (id, file) => call('open-attachment', id, file),
   saveNote: (id, file, text, revision) => call('save-note', id, file, text, revision),

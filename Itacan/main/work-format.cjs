@@ -66,6 +66,7 @@ function validateStoredWork(state) {
     if (state.settings?.[key] !== undefined && !choices[key].includes(state.settings[key])) invalid(key);
   }
   if (state.lastLayout != null && !validLayout(state.lastLayout)) invalid('last layout');
+  if (state.settings?.filesPreviewOpen !== undefined && typeof state.settings.filesPreviewOpen !== 'boolean') invalid('Files preview preference');
   if (state.plan != null && !plan(state.plan)) invalid('Plan');
   if (state.version === 2) {
     if (!Array.isArray(state.scheduledPlans) || state.scheduledPlans.some((p,i)=>!scheduledPlan(p) ||
