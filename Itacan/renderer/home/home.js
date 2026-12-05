@@ -1,9 +1,11 @@
 import {choiceGroup} from '../ui/choice.js';
-import {panelHeader} from '../ui/panel-header.js';
+import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {panelExpansion} from '../ui/panel-expansion.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder } from '../ui/reorder.js';
 import {projectReorder} from './project-reorder.js';
+import {projectCard} from './project-card.js';
+import {createProjectDialog,changeProjectCategory} from './categories.js';
 import { askName, showDialog, confirmAction } from '../ui/dialog.js';
 
 import { taskPanel } from '../tasks/tasks.js';
@@ -44,14 +46,6 @@ function artwork(image,className=''){
   picture.alt = ''; picture.draggable=false;
   return picture;
 }
-// Both layouts use the same face. A future category preview can use it without
-// installing any navigation, menu, drag behavior or temporary Project record.
-function projectFace(name){
-  const face=el('span','card-face'),caption=el('span','card-caption');
-  caption.append(el('span','card-title',name),el('small','project-category muted','No category'));
-  face.append(artwork('project','project-image'),caption);
-  return face;
-}
 function resourceFace(name){
   const face=el('span','card-face'),art=el('span','resource-art'),caption=el('span','card-caption');
   art.append(artwork(resourceArt[name]));
@@ -59,11 +53,14 @@ function resourceFace(name){
   face.append(art,caption);
   return face;
 }
-function card(entry,open,resource=false) {
-  const control=el('button','collection-card '+(resource?'resource-card':'project-card'));
-  control.setAttribute('aria-label',entry.name);
-  control.title=entry.name;control.dataset.path=entry.path;
-  control.append(resource?resourceFace(entry.name):projectFace(entry.name));
+function card(entry,open,project) {
+  const control=project || el('button','collection-card resource-card');
+  if (!project) {
+    control.setAttribute('aria-label',entry.name);
+    control.title=entry.name;
+    control.append(resourceFace(entry.name));
+  }
+  control.dataset.path=entry.path;
   control.onclick = () => open(entry.path).catch(report);
   return control;
 }
@@ -71,7 +68,8 @@ function card(entry,open,resource=false) {
 function cardState(tile,tier,oath){
   tile.dataset.planTier=String(tier);
   const face=tile.firstElementChild,description=[];
-  if(tile.classList.contains('project-card'))description.push('No category');
+  const category=face.querySelector('.project-category');
+  if(category)description.push(category.textContent);
   face.querySelector('.card-plan-marker')?.remove();
   face.querySelector('.card-oath-state')?.remove();
   if(tier<2){
@@ -117,17 +115,14 @@ export function homeView(library, ctx) {
 
   const projects = el('section', 'home-section panel');
   const projectHeader = el('header', 'section-heading');
-  const projectTools=el('div','actions');
-  projectTools.append(el('h3', 'type-section', 'Projects'), button('New project', async () => {
-    const name = await askName('New project');
-    if (!name) return;
-    await window.itacan.create(library.session, 'Projects', name, 'folder');
-    library.projects = (await window.itacan.home()).library.projects;
-    await ctx.reloadWork();
+  projectHeader.append(el('h3','type-section','Projects'));
+  const workspacesHeader=panelHeader('Workspaces',{create:panelCreate('New project',async()=>{
+    if (!await createProjectDialog(ctx)) return;
+    const updated=(await window.itacan.home()).library;
+    if (updated?.session!==library.session) return;
+    library.projects=updated.projects;
     renderProjects();
-  }));
-  projectHeader.append(projectTools);
-  const workspacesHeader=panelHeader('Workspaces');
+  })});
   projects.append(workspacesHeader.root,projectHeader);
   const projectGrid = el('div', 'project-grid');
   const collectionScroll=new Map();
@@ -144,9 +139,13 @@ export function homeView(library, ctx) {
   const tier=path=>tiers.get(path) ?? 2;
   function sortedProjects(value){
     let items=inSavedOrder(library.projects.filter(p=>ctx.workspaces.status(p.path)===value),ctx.workspaces.projectOrder(value));
-    const mode=ctx.dashboardDisplay.projectSort;
-    if(mode==='Recently accessed')items=inSavedOrder(items,ctx.dashboardDisplay.recentProjects);
+    const mode=ctx.settings.projectSort();
+    if(mode==='Recently accessed')items=inSavedOrder(items,ctx.workspaces.recentProjects());
     else if(mode==='Alphabetical')items.sort((a,b)=>byName.compare(a.name,b.name));
+    else if(mode==='Category')items.sort((a,b)=>{
+      const first=ctx.categories.forProject(a.path)?.name || '',second=ctx.categories.forProject(b.path)?.name || '';
+      return Number(!first)-Number(!second) || byName.compare(first,second) || byName.compare(a.name,b.name);
+    });
     return items.sort((a,b)=>tier(a.path)-tier(b.path));
   }
   const reorder=projectReorder(projectGrid,async(tile,rows)=>{
@@ -171,11 +170,15 @@ export function homeView(library, ctx) {
     choices.update(statuses.map(id => ({id, label: id+' ('+matches(id).length+')'})), status);
     const matching = sortedProjects(status);
     for (const p of matching) {
-      const tile = card(p,openFolder);
+      const tile=card(p,openFolder,projectCard(p.name,ctx.categories.forProject(p.path),library.session));
       cardState(tile,tier(p.path),ctx.oaths.current());
       tile.dataset.status=status;
-      if(ctx.dashboardDisplay.projectSort==='Custom')tile.dataset.reorder='';
+      if(ctx.settings.projectSort()==='Custom')tile.dataset.reorder='';
       onContext(tile, () => [...cardActions(p),
+        {label:'Change category',run:async()=>{
+          if (await changeProjectCategory(ctx,p))
+            projectGrid.querySelector('[data-path="'+CSS.escape(p.path)+'"]')?.focus({preventScroll:true});
+        }},
         {label:'Attach Resource folder',run:()=>attachFolder(ctx,p.path)},
         ...ctx.workspaces.attachments(p.path).map(folder=>({
           label:'Detach '+folder,run:()=>ctx.workspaces.detachFolder({project:p.path,folder})
@@ -215,11 +218,19 @@ export function homeView(library, ctx) {
   resources.append(resourceHeading,collection);
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
-    const tile=card(resource,openFolder,true);
+    const tile=card(resource,openFolder);
     cardState(tile,tier(resource.path),ctx.oaths.current());
     onContext(tile,()=>cardActions(resource),{name:resource.name+' actions',fallback:()=>choices.element.querySelector('[aria-pressed=true]')});grid.append(tile);
   }
   collection.append(grid);
+  // Give every art lane the space left by the widest actual label, including
+  // after font loading or a text-size change. CSS owns the square and insets.
+  const resourceLabels=[...grid.querySelectorAll('.card-title')];
+  const labelObserver=new ResizeObserver(()=>{
+    const widest=Math.max(0,...resourceLabels.map(label=>label.getBoundingClientRect().width));
+    if(widest)grid.style.setProperty('--resource-label-width',widest+'px');
+  });
+  for(const label of resourceLabels)labelObserver.observe(label);
   if (library.extraResources?.length) {
     const others = el('details');
     others.append(el('summary','','Other folders in Resources'));
@@ -276,14 +287,14 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, dispose(){reorder.dispose();expansion.dispose();calendar.dispose();tasks.dispose();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();tasks.dispose();}, refresh(group, action, id) {
     progress.refresh(group);
-    if (!group || ['task','oath','plan','dashboard-display'].includes(group) || group==='workspace' && action==='status'){
+    if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
       tiers=planTiers(ctx);
       renderProjects();
       for(const tile of grid.children)cardState(tile,tier(tile.dataset.path),ctx.oaths.current());
     }
-    if (['oath','plan','dashboard-display'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
+    if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
       tasks.refresh(id); calendar.refresh(); refreshContext();
     }

@@ -207,13 +207,12 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
   return { state:await work.transaction(), saved };
 }
 async function createItem(work,parent,name,kind,text) {
-  const project=parent==='Projects' && kind==='folder';
-  if (kind !== 'note' && !project) return work.library.create(parent,name,kind,text);
+  if (typeof parent === 'string' && parent.toLowerCase() === 'projects') throw Error('Choose a category in Create project.');
+  if (kind !== 'note') return work.library.create(parent,name,kind,text);
   let created;
   await work.transaction(async state => {
     created = await work.library.create(parent,name,kind,text);
-    recordActivity(state,project?'project-created':'created',created);
-    if(project)return ()=>fs.rmdir(path.join(work.library.root,created));
+    recordActivity(state,'created',created);
     return async () => {
       if ((await work.library.readNote(created)).text === (text || '')) await fs.unlink(await work.library.notePath(created));
     };

@@ -1,4 +1,5 @@
 import scope from '../contracts/workspace.cjs';
+import preferences from '../contracts/preferences.cjs';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
 /** @template Result
@@ -33,6 +34,7 @@ export function workOperations(dispatch,getState) {
       lastWorkspace: () => getState()?.lastWorkspace,
       status: owner => getState()?.projectStatus?.[owner] || 'Active',
       projectOrder: status => getState()?.projectOrder?.[status] || [],
+      recentProjects: () => getState()?.recentProjects || [],
       visit: operation('workspace','visit'),
       saveExplorer: operation('workspace','explorer'),
       setStatus: operation('workspace','status'),
@@ -40,6 +42,19 @@ export function workOperations(dispatch,getState) {
       attachFolder: operation('workspace','attach'),
       detachFolder: operation('workspace','detach'),
       relinkDocument: operation('workspace','relink-document')
+    },
+    categories: {
+      list: () => getState()?.projectCategories || [],
+      usage: id => Object.values(getState()?.projectCategoriesByPath || {}).filter(value => value === id).length,
+      forProject: path => {
+        const state = getState();
+        const id = state?.projectCategoriesByPath?.[path];
+        return state?.projectCategories?.find(category => category.id === id);
+      },
+      save: operation('category','save'),
+      remove: operation('category','delete'),
+      assign: operation('category','assign'),
+      createProject: operation('category','create-project')
     },
     presets: {
       list: () => getState()?.presets || [],
@@ -90,6 +105,11 @@ export function workOperations(dispatch,getState) {
     },
     settings: {
       preferences: () => getState()?.settings || {},
+      projectSort: () => getState()?.settings?.projectSort ?? preferences.defaults.projectSort,
+      taskGrouping: owner => {
+        const key = owner ? 'workspaceTaskGrouping' : 'homeTaskGrouping';
+        return getState()?.settings?.[key] ?? preferences.defaults[key];
+      },
       save: operation('settings','save')
     },
     capture: {

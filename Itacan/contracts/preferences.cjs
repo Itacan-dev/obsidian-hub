@@ -7,13 +7,16 @@ const themes = {
 };
 const defaults = {
   theme:'Classic Light', accent:'Theme default', textSize:'Standard', density:'Comfortable', motion:'System',
-  readingWidth:'Standard', editorMode:'read', saveMode:'auto'
+  readingWidth:'Standard', editorMode:'read', saveMode:'auto',
+  projectSort:'Custom', homeTaskGrouping:'No grouping', workspaceTaskGrouping:'No grouping'
 };
 const choices = {
   theme:Object.keys(themes).filter(name=>!themes[name].candidate), accent:['Theme default','Forest','Blue','Plum','Amber'],
   textSize:['Standard','Large','Extra large'], density:['Comfortable','Compact'],
   motion:['System','Reduced'], readingWidth:['Standard','Wide','Narrow'],
-  editorMode:['live','source','read'], saveMode:['auto','manual']
+  editorMode:['live','source','read'], saveMode:['auto','manual'],
+  projectSort:['Custom','Recently accessed','Alphabetical','Category'],
+  homeTaskGrouping:['No grouping','Due date','Workspace'], workspaceTaskGrouping:['No grouping','Due date']
 };
 const shortcuts = {
   quickAdd:['Quick Add','Mod+Shift+Space'], save:['Save document','Mod+S'],

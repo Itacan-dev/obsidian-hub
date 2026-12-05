@@ -6,6 +6,7 @@ import os from 'node:os';
 import libraryModule from '../main/library.cjs';
 import workModule from '../main/work.cjs';
 import files from '../main/files.cjs';
+import preferences from '../contracts/preferences.cjs';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(),'itacan-preferences-'));
@@ -70,6 +71,70 @@ test('attachment survives managed move, detaching preserves files, Settings reje
   assert.equal(state.settings.shortcuts.quickAdd,'Mod+Alt+I');
   assert.deepEqual(state.sharedFolders[project],[]);
   assert.equal((await fresh.library.readNote(note.replace(folder,renamed))).text,'shared bytes');
+});
+
+test('portable dashboard choices and Project visits follow managed renames and deletion independently of Custom order',async t=>{
+  const {root,library,work}=await fixture(t);
+  const first=await library.create('Projects','First','folder'),second=await library.create('Projects','Second','folder');
+  const resource='Resources/Research';
+  await work.command('workspace','project-order',{path:first,status:'Active',order:[second,first]});
+  await work.command('workspace','project-order',{path:first,status:'Shelved',order:['Projects/Archive']});
+  const chosen={projectSort:'Recently accessed',homeTaskGrouping:'Workspace',workspaceTaskGrouping:'Due date'};
+  await work.command('settings','save',chosen);
+  const visit=(path,dashboard=true)=>work.command('workspace','visit',{path,workspace:path,dashboard});
+  await visit(second,false); // Opening a document desk can update the last workspace.
+  assert.equal((await work.transaction()).recentProjects,undefined);
+  await visit(first); await visit(second); await visit(resource);
+  await visit(first);
+  assert.deepEqual((await work.transaction()).recentProjects,[first,second]);
+  const before=await work.transaction();
+  await visit(first);
+  assert.equal((await work.transaction()).revision,before.revision);
+  await assert.rejects(visit('Projects/Missing'),/ENOENT|not find/i);
+  assert.deepEqual((await work.transaction()).recentProjects,[first,second]);
+  await work.command('settings','save',{projectSort:'Category'});
+  const reopened=new workModule.LibraryWork(await libraryModule.openLibrary(root));
+  const saved=await reopened.transaction();
+  assert.equal(saved.settings.projectSort,'Category');
+  assert.equal(saved.settings.homeTaskGrouping,'Workspace');
+  assert.equal(saved.settings.workspaceTaskGrouping,'Due date');
+  assert.deepEqual(saved.recentProjects,[first,second]);
+  assert.deepEqual(saved.projectOrder,{Active:[second,first],Shelved:['Projects/Archive']});
+  const renamed=await library.create('Projects','Renamed','folder');
+  await reopened.command('workspace','visit',{path:renamed,dashboard:true});
+  await fs.rmdir(path.join(root,renamed)); // stale destination visit after removal outside Itacan
+  await files.moveItem(reopened,first,'Projects','Renamed',false);
+  assert.deepEqual((await reopened.transaction()).recentProjects,[renamed,second]);
+  await files.moveItem(reopened,second,'Projects','Second',true);
+  const after=await reopened.transaction();
+  assert.deepEqual(after.recentProjects,[renamed]);
+  assert.deepEqual(after.projectOrder,{Active:[renamed],Shelved:['Projects/Archive']});
+  await assert.rejects(reopened.command('settings','save',{workspaceTaskGrouping:'Workspace'}),/Unsupported preference/);
+  const other=await fixture(t);
+  const initial=await other.work.transaction();
+  const defaults={...preferences.defaults,...initial.settings};
+  assert.deepEqual([defaults.projectSort,defaults.homeTaskGrouping,defaults.workspaceTaskGrouping],['Custom','No grouping','No grouping']);
+  assert.deepEqual(initial.recentProjects ?? [],[]);
+});
+
+test('a failed dashboard preference or Project visit write preserves previous library bytes and can be retried',async t=>{
+  const {work,library}=await fixture(t);
+  const project=await library.create('Projects','Legacy project','folder');
+  await work.command('settings','save',{homeTaskGrouping:'No grouping'});
+  const original=await fs.readFile(work.file,'utf8');
+  const rename=fs.rename;
+  const failure=t.mock.method(fs,'rename',async(from,to)=>{
+    if (to===work.file) throw Error('Fixture write failure');
+    return rename(from,to);
+  });
+  await assert.rejects(work.command('settings','save',{projectSort:'Recently accessed',homeTaskGrouping:'Due date'}),/Fixture write failure/);
+  await assert.rejects(work.command('workspace','visit',{path:project,workspace:project,dashboard:true}),/Fixture write failure/);
+  assert.equal(await fs.readFile(work.file,'utf8'),original);
+  failure.mock.restore();
+  await work.command('workspace','visit',{path:project,workspace:project,dashboard:true});
+  const saved=await work.command('settings','save',{projectSort:'Recently accessed',homeTaskGrouping:'Due date'});
+  assert.deepEqual(saved.recentProjects,[project]);
+  assert.equal(saved.settings.homeTaskGrouping,'Due date');
 });
 
 test('existing appearance migrates once in the library transaction and retains every saved accent',async t=>{

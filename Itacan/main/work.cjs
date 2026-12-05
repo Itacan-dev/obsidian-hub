@@ -16,6 +16,7 @@ const { migrateAppearance } = require('../contracts/preferences.cjs');
 const { setPreferences } = require('./settings.cjs');
 const { workspaceAction, relinkDestination, rewriteWorkspaceRefs } = require('./workspaces.cjs');
 const { updateLayout } = require('./presets.cjs');
+const { categoryAction, rewriteCategoryRefs } = require('./project-categories.cjs');
 const { captureAction, inboxAction, fileCapturesAsTasks } = require('./capture-state.cjs');
 
 function empty() {
@@ -31,6 +32,7 @@ function rewriteRefs(state, from, to) {
   moveOath(state,from,to);
   moveRoadmaps(state,from,to);
   rewriteWorkspaceRefs(state,from,to);
+  rewriteCategoryRefs(state,from,to);
   for (const cover of Object.values(state.settings?.covers || {})) {
     if (cover.path) cover.path = rewrite(cover.path);
   }
@@ -141,9 +143,9 @@ class LibraryWork {
       if (state.revision === Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
       if (rollover) finish(state);
       await protectFormat(this.library,raw,atomicReplace);
-      let rollback;
+      let effects;
       try {
-        rollback = await change?.(state,raw);
+        effects = await change?.(state,raw);
         let next = serialize(state);
         if (next !== (raw ?? JSON.stringify(empty(), null, 2) + '\n')) {
           state.revision = (state.revision || 0) + 1;
@@ -153,7 +155,12 @@ class LibraryWork {
             if (raw !== current) throw Error('Library data changed on disk. Reopen this view and retry.');
           });
         }
-      } catch (error) { if (typeof rollback === 'function') await rollback(); throw error; }
+      } catch (error) {
+        const rollback = typeof effects === 'function' ? effects : effects?.rollback;
+        if (rollback) await rollback();
+        throw error;
+      }
+      await effects?.afterCommit?.();
       this.firstRead = false;
       this.latest = state;
       return state;
@@ -164,8 +171,9 @@ class LibraryWork {
   }
   command(group, action, data = {}) {
     if (!data || typeof data !== 'object' || Array.isArray(data)) throw Error('Invalid operation arguments.');
-    return this.transaction(async state => {
+    return this.transaction(async (state,raw) => {
       switch (group) {
+        case 'category': return categoryAction(state,raw,action,data,this.library);
         case 'workspace':
           if (action === 'relink-document') {
             const destination = await relinkDestination(this.library, data);

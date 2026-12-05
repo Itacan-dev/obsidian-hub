@@ -5,6 +5,7 @@ import path from 'node:path';
 import {test} from 'node:test';
 import electron from 'electron';
 import {_electron} from 'playwright-core';
+import {createTestProject} from './project-fixture.mjs';
 
 test('new preset stays modal through persistence and renderer installation, including retry', {timeout:60000}, async t => {
   const tmp = await mkdtemp(path.join(tmpdir(), 'itacan-preset-save-'));
@@ -34,10 +35,7 @@ test('new preset stays modal through persistence and renderer installation, incl
   const dialog = page.getByRole('dialog',{name:'Save preset'});
   const name = dialog.getByLabel('Name',{exact:true});
   await button('Choose a folder').click();
-  await button('New project').click();
-  const project = page.getByRole('dialog');
-  await project.getByLabel('Name',{exact:true}).fill('Forest survey');
-  await project.getByRole('button',{name:'Create',exact:true}).click();
+  await createTestProject(page,'Forest survey');
   await button('Forest survey').waitFor();
   await writeFile(path.join(library,'Projects/Forest survey/Field notes.md'),'A field observation.');
   await button('Forest survey').click();

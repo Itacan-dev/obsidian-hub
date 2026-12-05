@@ -6,6 +6,7 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import {samplePdf} from './sample-pdf.mjs';
+import {createTestProject} from './project-fixture.mjs';
 
 const require = createRequire(import.meta.url);
 const tmp = await mkdtemp(path.join(tmpdir(), 'itacan-desktop-'));
@@ -128,7 +129,7 @@ try {
   assert.deepEqual(await bounds('.calendar-panel'),calendarBox);
   assert.equal(await page.locator('.dashboard-cover + #navigation').count(),1);
   assert.equal(await page.locator('.home-section.panel .resource-grid').count(),1);
-  await btn('New project').click(); await nameDialog('Experiment','Create');
+  await createTestProject(page,'Experiment');
   await screenshot('home');
   await btn('Experiment').scrollIntoViewIfNeeded();
   const resourceBounds = await bounds('.resource-grid');
@@ -354,7 +355,7 @@ try {
   assert.match(await readFile(moved,'utf8'),/^Opening line\n\nEdited abstract/);
   await btn('Home').click(); await btn('Research').click(); await context(row('Abstract.md'),'Delete');
   await db('Delete').click(); await row('Abstract.md').waitFor({state:'hidden'}); await assert.rejects(readFile(moved),{code:'ENOENT'});
-  await btn('Home').click();await btn('New project').click();await nameDialog('Interaction lab','Create');
+  await btn('Home').click();await createTestProject(page,'Interaction lab');
   const labCard=btn('Interaction lab');await labCard.waitFor();
   await labCard.dragTo(btn('Experiment'),{targetPosition:{x:3,y:24}});
   await page.waitForFunction(()=>document.querySelector('.project-grid .collection-card')?.dataset.path==='Projects/Interaction lab');

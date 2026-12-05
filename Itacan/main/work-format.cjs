@@ -1,3 +1,5 @@
+const {choices} = require('../contracts/preferences.cjs');
+const {managedArtwork} = require('./category-artwork.cjs');
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const text = value => typeof value === 'string';
 const strings = value => Array.isArray(value) && value.every(text);
@@ -36,7 +38,22 @@ function oath(value) {
 function validateStoredWork(state) {
   if (!record(state) || state.version !== 1 || !Array.isArray(state.tasks) || !Array.isArray(state.inbox)) throw Error('Unknown library work format.');
   function invalid(field) { throw Error('Invalid library ' + field + '. Preserve the work file for recovery.'); }
+  const categories = state.projectCategories === undefined ? [] : state.projectCategories;
+  if (!Array.isArray(categories) || categories.some(category => !record(category) || !text(category.id) || !category.id ||
+      !text(category.name) || !category.name.trim() || !(category.artwork === '' || managedArtwork.test(category.artwork)) ||
+      !strings(category.folders) || category.folders.some(folder => !/^Resources\/[^/]+\/[^/]+/.test(folder))) ||
+      new Set(categories.map(category => category.id)).size !== categories.length ||
+      new Set(categories.map(category => category.name.normalize('NFC').toLowerCase())).size !== categories.length) invalid('Project categories');
+  if (state.projectCategoriesByPath !== undefined && (!record(state.projectCategoriesByPath) ||
+      Object.entries(state.projectCategoriesByPath).some(([project,id]) => !/^Projects\/[^/]+$/.test(project) || !text(id) || !id)))
+    invalid('Project category membership');
   if (state.revision !== undefined && (!Number.isSafeInteger(state.revision) || state.revision < 0)) invalid('revision');
+  if (state.recentProjects !== undefined && (!strings(state.recentProjects) ||
+      state.recentProjects.some(project=>!/^Projects\/[^/]+$/.test(project)) ||
+      new Set(state.recentProjects).size !== state.recentProjects.length)) invalid('recent Projects');
+  for (const key of ['projectSort','homeTaskGrouping','workspaceTaskGrouping']) {
+    if (state.settings?.[key] !== undefined && !choices[key].includes(state.settings[key])) invalid(key);
+  }
   if (state.lastLayout != null && !validLayout(state.lastLayout)) invalid('last layout');
   if (state.plan != null && !plan(state.plan)) invalid('Plan');
   if (state.oath != null && (!oath(state.oath) || !['scheduled','active','rest'].includes(state.oath.status) ||

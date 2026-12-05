@@ -315,7 +315,10 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   work.append(files,side); root.append(contextSearch(ctx,owner),work);
   async function openFolder(path, options) {
     const rows = await window.itacan.entries(library.session,path,true);
-    if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner) await ctx.workspaces.visit({path,workspace:owner});
+    if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner ||
+        isProject && ctx.workspaces.recentProjects()[0] !== owner) {
+      await ctx.workspaces.visit({path,workspace:owner,dashboard:true});
+    }
     const changed = path !== folder;
     folder = path;
     entries = rows;
@@ -346,7 +349,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   await openFolder(folder,route);
   return {root,owner,openFolder,refresh(group, action, id) {
     progress.refresh(group);
-    if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'dashboard-display' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
+    if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'settings' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
   },dispose:tasks.dispose,mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();

@@ -12,7 +12,7 @@ function droppedFiles(files) {
 contextBridge.exposeInMainWorld('itacan', {
   statisticsNotes: id => call('statistics-notes',id),
   work: id => call('work-read', id),
-  ...Object.fromEntries(['task','workspace','oath','roadmap','music','settings','progress','layout','plan','capture','inbox'].map(
+  ...Object.fromEntries(['task','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox'].map(
     group=>[group,(id,action,data)=>call(group+'-operation',id,action,data)])),
   search:(id,request)=>call('search',id,request),
   onSearchMatches:(id,token,handler)=>{

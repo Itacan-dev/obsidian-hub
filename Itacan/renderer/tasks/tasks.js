@@ -321,7 +321,7 @@ export function taskPanel(ctx,owner,source,projectOrder) {
   }
   function refresh(changedId,prior=collection) {
     const now=new Date(),priorities=taskPriorities(ctx);
-    const mode=!source && ctx.dashboardDisplay?.taskGrouping.get(owner || '');
+    const mode=!source && ctx.settings.taskGrouping(owner);
     const {groups,nextChange}=panelTaskGroups(ctx,owner,mode,projectOrder,now,priorities);
     clearTimeout(timer);
     timer=setTimeout(()=>{if(root.isConnected) refresh();},Math.max(1,nextChange-now));

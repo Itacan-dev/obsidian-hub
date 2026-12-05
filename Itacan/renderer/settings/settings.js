@@ -3,9 +3,9 @@ import preferences from '../../contracts/preferences.cjs';
 import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 import { field } from '../ui/field.js';
+import { projectCategorySettings } from '../home/categories.js';
 import { pickPath } from '../ui/forms.js';
 import { hasTaskWorkspaceGroups } from '../tasks/task-presentation.js';
-import { workspaceName } from '../workspace/context.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
 const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
@@ -82,6 +82,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   const controls = new Map();
   let page = initial;
   let switching = false;
+  let displayWrite;
   for (const name of tabs) {
     const control = button(name,()=>show(name),{appearance:'quiet'});
     controls.set(name,control); sections.append(control);
@@ -89,6 +90,30 @@ export async function settingsDialog(ctx,initial='Appearance') {
   function preference(key) {
     const input = field(panel,appearance[key],'select',values[key],choices[key]);
     input.onchange = () => { values[key] = input.value; };
+  }
+  async function saveDisplay(changes) {
+    if (displayWrite) await displayWrite;
+    body.inert = true;
+    try {
+      displayWrite = ctx.settings.save(changes);
+      await displayWrite;
+      const error = body.closest('form')?.querySelector('.form-error');
+      if (error) error.textContent = '';
+    } finally {
+      displayWrite = null;
+      body.inert = false;
+    }
+  }
+  function displayChoice(key,label,options=choices[key]) {
+    const saved=()=>ctx.settings.preferences()[key] ?? defaults[key];
+    const selected=()=>options.includes(saved()) ? saved() : defaults[key];
+    const input=field(panel,label,'select',selected(),options);
+    input.onchange=async()=>{
+      try { await saveDisplay({[key]:input.value}); }
+      catch(error){ input.value=selected(); report(error); }
+      if (input.isConnected && !body.closest('form').inert) input.focus({preventScroll:true});
+    };
+    return input;
   }
   function covers() {
     const host = el('details');
@@ -161,25 +186,20 @@ export async function settingsDialog(ctx,initial='Appearance') {
       for (const key of ['editorMode','saveMode','readingWidth']) preference(key);
       panel.append(el('p','muted','Automatic saving writes after a short pause. If a file changes outside Itacan, recover your draft or save a copy.'));
     } else if (name === 'Workspaces') {
-      const display=ctx.dashboardDisplay;
-      const sort=field(panel,'Project sorting','select',display.projectSort,['Custom','Recently accessed','Alphabetical']);
-      panel.append(el('p','muted','Applies immediately to Home for this library session. Custom keeps your saved Project order.'));
-      sort.onchange=()=>{
-        display.projectSort=sort.value;
-        ctx.refreshDashboardDisplay();
-      };
+      displayChoice('projectSort','Project sorting');
+      panel.append(el('p','muted','Saved immediately in this library. Custom keeps your order within each Project status.'));
+      panel.append(projectCategorySettings(ctx));
     } else if (name === 'Tasks') {
-      const owner=ctx.dashboardOwner;
-      const modes=['No grouping','Due date'];
-      if (!owner && hasTaskWorkspaceGroups(ctx)) modes.push('Workspace');
-      const saved=ctx.dashboardDisplay.taskGrouping.get(owner);
-      const grouping=field(panel,'Group tasks','select',modes.includes(saved)?saved:'No grouping',modes);
-      const scope=owner?workspaceName(ctx.library,owner):'Home';
-      panel.append(el('p','muted','Applies immediately to the '+scope+' dashboard for this library session.'));
-      grouping.onchange=()=>{
-        ctx.dashboardDisplay.taskGrouping.set(owner,grouping.value);
-        ctx.refreshDashboardDisplay();
-      };
+      const eligible=hasTaskWorkspaceGroups(ctx);
+      const savedWorkspace=ctx.settings.taskGrouping() === 'Workspace';
+      const homeModes=eligible || savedWorkspace ? choices.homeTaskGrouping : choices.workspaceTaskGrouping;
+      const homeGrouping=displayChoice('homeTaskGrouping','Home task grouping',homeModes);
+      if (!eligible) {
+        if (savedWorkspace) homeGrouping.querySelector('option[value="Workspace"]').disabled=true;
+        panel.append(el('p','muted','Workspace grouping applies when Home has open tasks in multiple workspaces.'));
+      }
+      displayChoice('workspaceTaskGrouping','Workspace task grouping');
+      panel.append(el('p','muted','All Project and Resource dashboards share this setting. Both choices save immediately in this library.'));
     } else if (name === 'Files & Data') {
       const change = button('Switch library',async()=>{
         const dialog = body.closest('dialog'), form = body.closest('form');
@@ -217,16 +237,15 @@ export async function settingsDialog(ctx,initial='Appearance') {
     }
   }
   await show(initial);
-  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:()=>{
+  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:async()=>{
     if (switching) throw Error('Finish choosing a library first.');
+    await displayWrite;
   },footerControls:[
     button('Restore defaults',async()=>{
       if (page==='Workspaces') {
-        ctx.dashboardDisplay.projectSort='Custom';
-        ctx.refreshDashboardDisplay();
+        await saveDisplay({projectSort:defaults.projectSort});
       } else if (page==='Tasks') {
-        ctx.dashboardDisplay.taskGrouping.delete(ctx.dashboardOwner);
-        ctx.refreshDashboardDisplay();
+        await saveDisplay({homeTaskGrouping:defaults.homeTaskGrouping,workspaceTaskGrouping:defaults.workspaceTaskGrouping});
       } else if (page==='This device') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];
       } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
@@ -240,7 +259,10 @@ export async function settingsDialog(ctx,initial='Appearance') {
       if(used.has(normalized))throw Error('Shortcut already assigned: '+binding+'. Review library and device shortcuts.');
       used.add(normalized);
     }
-    await ctx.settings.save(values);
+    // Dashboard controls commit individually. A later form submission must retain their current values.
+    const otherPreferences={...values};
+    for (const key of ['projectSort','homeTaskGrouping','workspaceTaskGrouping']) delete otherPreferences[key];
+    await ctx.settings.save(otherPreferences);
     if (JSON.stringify(localBindings)!==JSON.stringify(devicePreferences.shortcuts || {}))
       devicePreferences=await window.itacan.saveDevicePreferences({shortcuts:localBindings});
     applyPreferences(ctx.settings.preferences(),ctx.library.session);

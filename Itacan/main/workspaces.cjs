@@ -1,6 +1,20 @@
 const fs = require('node:fs/promises');
 const {validName} = require('./library.cjs');
 
+async function resourceFolder(library, folder, existing) {
+  if (typeof folder !== 'string' || !/^Resources\/[^/]+\/[^/]+/.test(folder)) throw Error('Choose a folder inside a Resource.');
+  let directory;
+  try { directory = await fs.realpath(await library.resolve(folder,3)); }
+  catch (error) {
+    if (error.code === 'ENOENT') throw Error('Resource folder is unavailable: ' + folder);
+    throw error;
+  }
+  if (!(await fs.stat(directory)).isDirectory()) throw Error('Choose a Resource folder.');
+  const resolved = library.relativePath(directory);
+  if (existing.some(path => within(path,resolved) || within(resolved,path))) throw Error('This folder overlaps an existing attachment.');
+  return resolved;
+}
+
 async function setAttachment(state, action, { project, folder }, library) {
   if (typeof project !== 'string' || !/^Projects\/[^/]+$/.test(project) ||
       !(await fs.stat(await library.resolve(project))).isDirectory()) throw Error('Choose a Project.');
@@ -22,9 +36,7 @@ async function setAttachment(state, action, { project, folder }, library) {
     return;
   }
   if (action !== 'attach') throw Error('Unknown Resource folder action.');
-  if (!(await fs.stat(await library.resolve(folder,3))).isDirectory()) throw Error('Choose a Resource folder.');
-  if (links.some(path => within(path, folder) || within(folder, path))) throw Error('This folder overlaps an existing attachment.');
-  links.push(folder);
+  links.push(await resourceFolder(library,folder,links));
 }
 
 function within(path, root) {
@@ -34,6 +46,10 @@ function within(path, root) {
 function rewriteWorkspaceRefs(state, from, to) {
   const moved = path => !within(path, from) ? path : to ? to + path.slice(from.length) : '';
   if (state.lastWorkspace) state.lastWorkspace = moved(state.lastWorkspace);
+  if (state.recentProjects && /^Projects\/[^/]+$/.test(from)) {
+    // A destination can already have a stale visit from an externally removed Project.
+    state.recentProjects = [...new Set(state.recentProjects.map(moved).filter(Boolean))];
+  }
   if (state.sharedFolders) {
     const next = {};
     for (const [workspace, folders] of Object.entries(state.sharedFolders)) {
@@ -67,6 +83,9 @@ async function workspaceAction(state, action, data, library) {
     }
     state.lastFolder=data.path;
     state.lastWorkspace=owner;
+    if (data.dashboard === true && /^Projects\/[^/]+$/.test(owner) && state.recentProjects?.[0] !== owner) {
+      state.recentProjects = [owner,...(state.recentProjects || []).filter(project=>project!==owner)];
+    }
     const views=state.explorers ||= {};
     (views[owner] ||= {expanded:[]}).folder=data.path;
     return;
@@ -90,4 +109,4 @@ async function workspaceAction(state, action, data, library) {
   }
   throw Error('Unknown workspace action.');
 }
-module.exports = { setAttachment, rewriteWorkspaceRefs, relinkDestination, workspaceAction };
+module.exports = { resourceFolder, setAttachment, rewriteWorkspaceRefs, relinkDestination, workspaceAction };

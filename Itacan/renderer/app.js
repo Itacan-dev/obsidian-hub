@@ -37,8 +37,6 @@ const ctx = {
   get library() { return library; },
   get documents() { return documents; },
   get layout() { return layout || state?.lastLayout; },
-  get dashboardOwner() { return mode === 'folder' ? screen.owner : ''; },
-  refreshDashboardDisplay() { screen?.refresh?.('dashboard-display'); },
   report,
   observeWorkspace: path=>observeWorkspace(ctx,ctx.workspaces.contextFor(path,screen?.owner || ctx.layout?.workspace)),
   noteBreadcrumb: () => navigation('desk'),
@@ -104,19 +102,6 @@ const ctx = {
     await Promise.all(affected.map(b => b.pending));
     if (trash && !await documents.allowClose(affected)) return false;
     state = await api.moveItem(library.session, from, parent, name, trash);
-    if (/^Projects\/[^/]+$/.test(from) && (trash || from!==parent+'/'+name)) {
-      const {recentProjects,taskGrouping}=ctx.dashboardDisplay;
-      const target=parent+'/'+name;
-      const index=recentProjects.indexOf(from);
-      if (index>=0) {
-        if (trash) recentProjects.splice(index,1);
-        else recentProjects[index]=target;
-      }
-      if (taskGrouping.has(from)) {
-        if (!trash) taskGrouping.set(target,taskGrouping.get(from));
-        taskGrouping.delete(from);
-      }
-    }
     documents.relocate(from, trash ? '' : parent + '/' + name);
     if (screen?.syncDesk) {screen.dispose();screen=null;}
     if (state.lastLayout) layout = null;
@@ -205,7 +190,6 @@ async function navigate(route) {
       }
       const changed = selected?.session !== library?.session;
       library = selected;
-      if (changed) ctx.dashboardDisplay={projectSort:'Custom',taskGrouping:new Map(),recentProjects:[]};
       if (library) {
         try {
           state = await api.work(library.session);
@@ -300,10 +284,6 @@ async function navigate(route) {
     if (sameScreen && previousFocus?.isConnected) previousFocus.focus({preventScroll:true});
     else view.focus({preventScroll:true});
     next.mounted?.(route, sameScreen && !previousFocus?.isConnected);
-    if (route.kind==='folder' && route.workspace.startsWith('Projects/')) {
-      const recent=ctx.dashboardDisplay.recentProjects;
-      ctx.dashboardDisplay.recentProjects=[route.workspace,...recent.filter(path=>path!==route.workspace)];
-    }
     return true;
   } catch (error) { report(error); return false; }
   finally { navigating = false; frame.inert = false; }

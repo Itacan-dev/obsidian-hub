@@ -11,13 +11,16 @@
   --strip-scroll-clearance:16px;
   --gallery-clearance:3px;
   --project-column-min:14.5rem;
+  --resource-art-min:48px;
+  --resource-art-crop:50% 50%;
+}
+/* Shared by the gallery and the live preview in the category editor. */
+:root {
   --project-art-coverage:56%;
   --project-diagonal-cut:30%;
   --project-art-crop:50% 50%;
   --project-text-inset:16px;
   --project-text-block:11px;
-  --resource-art-min:48px;
-  --resource-art-crop:50% 50%;
 }
 .project-grid, .resource-grid { display:grid; overflow:auto hidden; align-content:start; gap:var(--s4); padding:var(--gallery-clearance); }
 .home-section.panel > .section-heading {margin-block-end:var(--s2);}
@@ -40,6 +43,8 @@
 .resource-grid {
   margin-top:var(--s2); grid-template-columns:repeat(4,minmax(min-content,1fr));
   grid-auto-rows:var(--resource-card-height); block-size:calc(var(--resource-card-height) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance));
+  container-type:inline-size;
+  --resource-caption-min:calc(var(--resource-label-width,0px) + 2 * var(--s2));
 }
 .collection-card {
   position:relative;display:grid;min-inline-size:0;padding:0;border:0;border-radius:var(--card-radius);
@@ -52,10 +57,10 @@
 }
 .collection-card:is(:hover,:focus-visible) {z-index:1;}
 .collection-card:focus-visible {outline:2px solid var(--focus-ring);outline-offset:1px;}
-.collection-card:hover > .card-face {border-color:var(--accent-indicator);}
+button.collection-card:hover > .card-face {border-color:var(--accent-indicator);}
 .project-card {container:project-card / inline-size;}
 .project-card[data-reorder] {cursor:grab;user-select:none;}
-.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 18px var(--notice-shadow);}
+button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 18px var(--notice-shadow);}
 .project-card .card-face {--art-width:var(--project-art-coverage);}
 .project-image {
   position:absolute;inset:0 0 0 auto;inline-size:var(--art-width);block-size:100%;
@@ -74,7 +79,7 @@
   display:-webkit-box;-webkit-box-orient:vertical;
   -webkit-line-clamp:max(1,round(down,calc(var(--title-room) / 1lh),1));
 }
-.project-category {flex:none;line-height:1.25;}
+.project-category {flex:none;max-inline-size:100%;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 @container project-card (max-width:15rem) {
   .project-card .card-face {--art-width:calc(var(--project-art-coverage) * .6);}
 }
@@ -89,6 +94,15 @@
 .project-card.invalid-drop {opacity:.35;}
 .project-drag-proxy {position:fixed;z-index:8;pointer-events:none;opacity:.96;box-shadow:0 12px 30px var(--dialog-shadow);}
 .project-drag-proxy .card-face {border-color:var(--accent-indicator);}
+.category-preview {inline-size:min(100%,19rem);block-size:var(--project-card-height);cursor:default;}
+.category-form > button, .category-editor > button, .category-folders > button {justify-self:start;}
+.category-settings, .category-folders {display:grid;min-inline-size:0;gap:var(--related-gap);}
+.category-settings {margin-block-start:var(--related-gap);}
+.category-setting-row {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--action-gap);padding-block:var(--list-row-padding);}
+.category-setting-row + .category-setting-row {border-block-start:var(--separator-width) solid var(--line);}
+.category-setting-info {display:grid;flex:1;min-inline-size:min(12rem,100%);gap:var(--s1);overflow-wrap:anywhere;}
+.category-folder-path {min-inline-size:0;overflow-wrap:anywhere;}
+.category-folder-list {list-style:none;padding:0;margin:0;}
 .resource-card {min-inline-size:min-content;}
 .resource-card .card-face {display:flex;min-inline-size:min-content;}
 .resource-card:hover .card-face {transform:translateY(-2px);}
@@ -96,21 +110,31 @@
 @media (prefers-reduced-motion:reduce) {
   :root[data-motion="System"] .collection-card:hover .card-face {transform:none;}
 }
-/* The lane includes the left inset plus the square. For card height H, border b
-   and lane width L, the actual square side is 2(L + b) - H. */
+/* Use the strip's content width so fractional grid-track rounding cannot give
+   the last card a different square. The lane holds (height - side)/2 + side. */
 .resource-art {
-  --art-side:min(var(--resource-art-preferred),calc(var(--resource-card-height) - 2 * var(--surface-frame-width)));
-  flex:0 1 calc((var(--resource-card-height) + var(--art-side)) / 2 - var(--surface-frame-width));
-  min-inline-size:calc((var(--resource-card-height) + min(var(--resource-art-min),var(--art-side))) / 2 - var(--surface-frame-width));
-  position:relative; container-type:inline-size;
+  --tile-width:calc((100cqi - 3 * var(--s4)) / 4);
+  --art-cap:min(max(var(--resource-art-min),var(--resource-art-preferred)),calc(var(--resource-card-height) - 2 * var(--surface-frame-width)));
+  --fitting-side:calc(2 * (var(--tile-width) - var(--resource-caption-min) - var(--surface-frame-width)) - var(--resource-card-height));
+  --art-side:clamp(min(var(--resource-art-min),var(--art-cap)),var(--fitting-side),var(--art-cap));
+  flex:none;inline-size:calc((var(--resource-card-height) + var(--art-side)) / 2 - var(--surface-frame-width));
+  position:relative;
 }
 .resource-art img {
   position:absolute; inset-inline-end:0; inset-block-start:50%; transform:translateY(-50%);
-  inline-size:calc(200cqi + 2 * var(--surface-frame-width) - var(--resource-card-height)); block-size:auto; aspect-ratio:1;
+  inline-size:var(--art-side);block-size:var(--art-side);
   object-fit:cover;object-position:var(--resource-art-crop);border-radius:var(--control-radius);
 }
-.resource-grid .card-caption {display:grid;place-items:center;flex:1 0 max-content;padding-inline:var(--s2);white-space:nowrap;}
-.home-section > .home-section {margin-top:var(--related-gap);}
+.resource-grid .card-caption {
+  display:grid;place-items:center;flex:1 0 auto;
+  min-inline-size:var(--resource-caption-min);
+  padding-inline:var(--s2);white-space:nowrap;
+}
+.resource-grid .card-title {inline-size:max-content;}
+.home-section > .home-section {
+  border-block-start:var(--separator-width) solid var(--line);
+  padding-block-start:var(--related-gap);
+}
 
 
 

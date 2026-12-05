@@ -6,6 +6,7 @@ import path from 'node:path';
 import {createRequire} from 'node:module';
 import {_electron} from 'playwright-core';
 import {samplePdf} from './sample-pdf.mjs';
+import {createTestProject} from './project-fixture.mjs';
 
 const require=createRequire(import.meta.url);
 const directory=await mkdtemp(path.join(tmpdir(),'itacan-commitment-desktop-'));
@@ -33,8 +34,7 @@ try {
   await mkdir(path.join(papers,'Incoming'),{recursive:true});
   await copyFile('examples/Field Library/Projects/Forest survey/canopy.jpg',path.join(papers,'Incoming','Canopy.jpg'));
   await writeFile(path.join(papers,'Incoming','Sampling.pdf'),samplePdf());
-  await btn('New project').click();
-  await dlg().getByLabel('Name').fill('Measurements');await db('Create').click();
+  await createTestProject(page,'Measurements');
   await btn('Measurements').click({button:'right'});
   await page.getByRole('menuitem',{name:'Attach Resource folder'}).click();
   await dlg().getByLabel('Resource',{exact:true}).selectOption('Research');

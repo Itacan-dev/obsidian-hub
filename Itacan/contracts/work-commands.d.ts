@@ -47,6 +47,9 @@ interface Preferences {
   readingWidth?: 'Standard' | 'Narrow' | 'Wide'
   editorMode?: 'read' | 'source' | 'live'
   saveMode?: 'auto' | 'manual'
+  projectSort?: 'Custom' | 'Recently accessed' | 'Alphabetical' | 'Category'
+  homeTaskGrouping?: 'No grouping' | 'Due date' | 'Workspace'
+  workspaceTaskGrouping?: 'No grouping' | 'Due date'
   musicEnabled?: boolean
   shortcuts?: Record<string,string>
   covers?: Partial<Record<'Morning' | 'Afternoon' | 'Evening' | 'Night', { art: string, path?: string, position: number }>>
@@ -54,6 +57,12 @@ interface Preferences {
 }
 
 export interface OperationInputs {
+  category: {
+    save: { id?: string, name: string, folders: string[], artwork?: null | {name: string, bytes: Uint8Array} }
+    delete: Id
+    assign: { project: string, categoryId: string }
+    'create-project': { name: string, categoryId: string }
+  }
   task: {
     save: TaskInput
     complete: Id & { done: boolean }
@@ -63,7 +72,7 @@ export interface OperationInputs {
     captures: { ids: string[], path: string, owner?: string }
   }
   workspace: {
-    visit: { path: string, workspace?: string }
+    visit: { path: string, workspace?: string, dashboard?: boolean }
     explorer: { path: string, folder?: string, expanded: string[], sort?: string, direction?: number, width?: number, order?: string[] }
     status: { path: string, status: ProjectStatus }
     'project-order': { path: string, status: ProjectStatus, order: string[] }

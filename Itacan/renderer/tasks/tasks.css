@@ -1,7 +1,7 @@
 .task-steps {display:grid;gap:var(--related-gap)}
 .task-dates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--related-gap)}
 :root {
-  --task-row-separator-width:var(--separator-width);
+  --task-row-separator-width:0px;
   --task-row-inset:var(--s3);
   --task-row-column-gap:var(--s2);
 }

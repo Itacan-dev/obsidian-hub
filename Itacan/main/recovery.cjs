@@ -3,6 +3,7 @@ const path = require('node:path');
 const { createHash } = require('node:crypto');
 const { atomicReplace, validName } = require('./library.cjs');
 const { validateStoredWork } = require('./work-format.cjs');
+const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const digest = value => value === null ? null : createHash('sha256').update(value).digest('hex');
 const serialize = value => JSON.stringify(value, null, 2) + '\n';
@@ -24,9 +25,9 @@ async function identity(library, relative) {
   const name = validName(parts.pop());
   const parent = parts.join('/');
   let directory;
-  if (parent === 'Trash') {
+  if (parent === 'Trash' || parent === '.itacan-staging' && name === 'Project') {
     directory = path.join(library.root, parent);
-    if (!(await fs.lstat(directory)).isDirectory()) throw Error('Invalid library Trash.');
+    if (!(await fs.lstat(directory)).isDirectory()) throw Error('Invalid library transaction directory.');
   } else directory = await library.resolve(parent, 1);
   try {
     const entry = await fs.lstat(path.join(directory, name), { bigint: true });
@@ -51,7 +52,7 @@ async function prepareMove(library, raw, next, source, target) {
 
 async function fileDigest(library,relative) {
   try {
-    const file = await library.resolve(relative,3);
+    const file = managedArtwork.test(relative) ? await artworkPath(library,relative) : await library.resolve(relative,3);
     if (!(await fs.lstat(file)).isFile()) throw Error('Expected a regular destination file.');
     return digest(await fs.readFile(file));
   } catch (error) { if (error.code === 'ENOENT') return null; throw error; }

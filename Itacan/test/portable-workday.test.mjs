@@ -33,7 +33,9 @@ test('the entire workday reopens together after a managed note move and a librar
   await mkdir(original);
   const library = await openLibrary(original, true);
   const store = new LibraryWork(library);
-  const project = await createItem(store, 'Projects', 'Canopy survey', 'folder');
+  const {projectCategories:[category]} = await store.command('category','save',{name:'Survey',folders:[]});
+  await store.command('category','create-project',{name:'Canopy survey',categoryId:category.id});
+  const project = 'Projects/Canopy survey';
   const literature = 'Resources/Research';
   const shared = await createItem(store, literature, 'Methods', 'folder');
   const working = await createItem(store, shared, 'Working', 'folder');
@@ -76,8 +78,10 @@ test('the entire workday reopens together after a managed note move and a librar
   };
   await store.command('layout', 'preset', {name:'Field desk', layout});
   await store.command('layout', 'remember', {layout});
-  const settings = {theme:'Classic Dark', accent:'Theme default', saveMode:'manual', editorMode:'source'};
+  const settings = {theme:'Classic Dark', accent:'Theme default', saveMode:'manual', editorMode:'source',
+    projectSort:'Recently accessed',homeTaskGrouping:'Workspace',workspaceTaskGrouping:'Due date'};
   await store.command('settings', 'save', settings);
+  await store.command('workspace','visit',{path:working,workspace:project,dashboard:true});
 
   const startOath = (condition, task) => store.command('oath', 'start', {
     mode:'regular', owner:project, condition, minutes:10, taskIds:[task.id]
@@ -103,6 +107,7 @@ test('the entire workday reopens together after a managed note move and a librar
   assert.notEqual(reopened.session, library.session);
   assert.deepEqual(state.sharedFolders[project], [shared]);
   assert.deepEqual(state.settings, settings);
+  assert.deepEqual(state.recentProjects,[project]);
   assert.deepEqual(state.inbox, []);
   assert.deepEqual(state.tasks, [{...afterStep.tasks[0], location:moved, done:true}, should]);
   assert.deepEqual(state.tasks.map(task => [task.owner, task.importance]), [[project, 'Must do'], [project, 'Should do']]);

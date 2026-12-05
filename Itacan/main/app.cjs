@@ -2,6 +2,7 @@ const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, nativeTheme, proto
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { openLibrary, atomicReplace, imageTypes } = require('./library.cjs');
+const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const { LibrarySearch } = require('./search.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
@@ -21,7 +22,7 @@ const settingsFile = path.join(app.getPath('userData'), 'settings.json');
 const fromSource = !app.isPackaged && app.commandLine.hasSwitch('itacan-dev');
 const publicDir = fromSource ? path.join(app.getAppPath(), 'build/app/public') : path.join(__dirname, '../public');
 const types = { ...imageTypes, '.js': 'text/javascript', '.mjs':'text/javascript', '.bcmap':'application/octet-stream', '.pfb':'application/octet-stream', '.wasm':'application/wasm', '.bin':'application/octet-stream', '.icc':'application/octet-stream', '.otf':'font/otf', '.css': 'text/css', '.html': 'text/html', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf' };
-const csp = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' itacan://image itacan://media; media-src 'self' itacan://audio; worker-src 'self'; font-src 'self' blob:; connect-src 'self' itacan://media; base-uri 'none'; form-action 'none'; frame-src 'none'";
+const csp = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: itacan://image itacan://media; media-src 'self' itacan://audio; worker-src 'self'; font-src 'self' blob:; connect-src 'self' itacan://media; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const { statisticsNotes } = require('./progress.cjs');
 const { LibraryWork } = require('./work.cjs');
 const { createItem, saveDocument, copyItem, moveItem, importFiles, captureFiles, resolveAttachment, fileText } = require('./files.cjs');
@@ -60,9 +61,18 @@ async function serve(request) {
     if (url.hostname === 'image' || media) {
       type = imageTypes[path.extname(relative).toLowerCase()];
       if (!type && media && /\.pdf$/i.test(relative)) type = 'application/pdf';
-      if (library && !oathAllows(work?.latest || {},relative)) return new Response(null,{status:403});
       if (!type || !library || url.searchParams.get('library') !== library.session) return new Response(null, { status: 404 });
-      file = await library.attachmentPath(relative);
+      if (url.hostname === 'image' && managedArtwork.test(relative)) {
+        const state = work?.latest;
+        const activeOwner = state?.oath?.status === 'active' ? state.oath.owner : '';
+        const allowed = state?.projectCategories?.some(category => category.artwork === relative &&
+          (!activeOwner || state.projectCategoriesByPath?.[activeOwner] === category.id));
+        if (!allowed) return new Response(null,{status:403});
+        file = await artworkPath(library,relative);
+      } else {
+        if (!oathAllows(work?.latest || {},relative)) return new Response(null,{status:403});
+        file = await library.attachmentPath(relative);
+      }
     } else {
       if (url.hostname !== 'app' || relative.split('/').some(part => !part || !/^[a-z0-9_.-]+$/i.test(part) || part.startsWith('.'))) {
         return new Response(null, { status: 404 });
@@ -168,7 +178,7 @@ async function start() {
   });
   handle('statistics-notes',id=>statisticsNotes(current(id)));
   handle('work-read', id => currentWork(id).transaction());
-  for (const group of ['task','workspace','oath','roadmap','music','settings','progress','layout','plan','capture','inbox']) {
+  for (const group of ['task','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox']) {
     handle(group+'-operation',(id,action,data)=>currentWork(id).command(group,action,data));
   }
   handle('move-item', async (id, from, parent, name, trash) => {

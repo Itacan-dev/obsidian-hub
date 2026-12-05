@@ -2,15 +2,19 @@ import { el, button, report } from '../ui/elements.js';
 import { field } from '../ui/field.js';
 import { showDialog } from '../ui/dialog.js';
 
-export async function attachFolder(ctx, project) {
-  const resources = ctx.library.resources;
+export async function pickResourceFolder(ctx, {title, confirm, commit}) {
+  const resources = [...ctx.library.resources,...(ctx.library.extraResources || [])];
   const body = el('div', 'path-picker');
-  const resource = field(body, 'Resource', 'select', resources[0].name, resources.map(item => item.name));
+  const resource = field(body, 'Resource', 'select', '', []);
+  for (const item of resources) {
+    const duplicate=resources.filter(candidate=>candidate.name===item.name).length>1;
+    resource.add(new Option(duplicate?item.name+' ('+item.path+')':item.name,item.path));
+  }
   const trail = el('nav', 'actions');
   const list = el('div', 'picker-list');
   body.append(trail, list);
   let path, request = 0;
-  const source = () => resources.find(item => item.name === resource.value);
+  const source = () => resources.find(item => item.path === resource.value);
   async function enter(folder) {
     const ticket = ++request;
     path = null;
@@ -33,11 +37,16 @@ export async function attachFolder(ctx, project) {
   }
   resource.onchange = () => enter(source().path).catch(report);
   await enter(source().path);
-  return showDialog({ title:'Attach Resource folder', content:body, actions:[
+  return showDialog({ title, symbol:'windowLocation', content:body, actions:[
     {label:'Cancel', value:false},
-    {label:'Attach folder', primary:true, value:true, run:async () => {
+    {label:confirm, primary:true, value:true, run:async () => {
       if (!path || path === source().path) throw Error('Choose a folder inside the Resource.');
-      await ctx.workspaces.attachFolder({project,folder:path});
+      await commit(path);
     }}
   ]});
+}
+
+export function attachFolder(ctx, project) {
+  return pickResourceFolder(ctx,{title:'Attach Resource folder',confirm:'Attach folder',
+    commit:folder=>ctx.workspaces.attachFolder({project,folder})});
 }
