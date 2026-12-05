@@ -1,6 +1,6 @@
 # Working windows and workflow contracts
 
-The 4 December specification governs the standalone target. The original D01–D08 record remains a source for chronology and retained behaviors. This is a source reconciliation and proposed division of work. The original mounted window comparisons remain evidence of the pre-reconstruction build. [Historical register](../decisions.md) · [Window inventory and captures](../windows-and-collections.md) · [Phase 4 registry](../../ui-conventions.md)
+The 4 December specification and subsequent Product approvals govern the standalone target. The original D01–D08 record and mounted comparisons describe the pre-reconstruction build. The current Phase 7 audit identifies what shipped and which callers still need adoption. [Historical register](../decisions.md) · [Window inventory](../windows-and-collections.md) · [Phase 4 registry](../../ui-conventions.md) · [Current consumer audit](../../phase-7/consumer-audit.md)
 
 ## Window construction · D1
 
@@ -82,4 +82,4 @@ Propose portable per-library Project sort and task grouping defaults. Keep exist
 
 ## Sequencing dependency
 
-Phase 5 can prove the dialog edge/sizing and operation-specific task or workspace identity presentation with existing real consumers. It can document the on-disk contract, guards and migrations. Phase 6 should commission a genuine minimal category/Project creation transaction if the reconstructed Home Workspaces plus is released. The Plan plus, Oath status and report plus likewise require working destinations. Keep any interim existing access honest and label remaining parity. Phase 7 owns the coordinated scheduler and Regular Oath migration, Planner/Settings/History and broader working-window reconstruction unless an enabling slice is explicitly brought forward for Home. Scope one release slice from main-state transition through a real entry point, including retry and recovery. Final cross-workflow acceptance checks real screens after the owning functions exist. An attractive empty surface cannot demonstrate scheduling, filing, evidence, historical access or enforcement.
+Phase 5 supplied the shared dialog and expansion structures. Phase 6 delivered working Project/category creation, Planner, immediate Regular Oath, dashboard preferences and access to History and Statistics. The report plus remains operational. Phase 7 covers report eligibility and window reconstruction along with the remaining workspace, desk, capture, task and Settings consumers. The dated scheduler and Regular Oath migration have already passed their release boundary. [Phase 6 closure](../../phase-6/README.md) · [Revised Phase 7 sequence](../../phase-7/README.md)

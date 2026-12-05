@@ -1,10 +1,10 @@
 # Phase 5 · Structural investigation and Product design review
 
-## Current review · architecture and implementation strategy
+## Approved architecture and implementation record
 
-**Product approved the completed structural architecture and Phases 5.1–5.4.** Dashboard track dimensions and the identified individual window calibrations remain provisional. Phase 5.4 gives Home a local expansion owner with real Workspaces and Tasks destinations. [Consolidated specification and appendices](reconciliation/product-specification.md)
+**Product approved Phases 5.1–5.4 and the completed Phase 6 Home reconstruction.** The shared dashboard reference tracks are 376 / 460 px. Individual window sizes retain their recorded calibration status. [Consolidated specification and appendices](reconciliation/product-specification.md) · [Phase 6 evidence](../phase-6/README.md)
 
-**Recommendation.** Establish the shared dashboard allocation and shell on Home, Project and Resource first. Prove the header on two different real panels and the dialog changes on a short and an allocated window. Introduce a dashboard-local expansion owner alongside the first continuous and replacing bodies. Keep the dated Plan scheduler, Regular Oath transitions, report eligibility and external Calendar provider in their own functional scopes. [Architecture and manual adjustment paths](reconciliation/architecture.md) · [Batches, dependencies, verification and approval gates](reconciliation/implementation-plan.md)
+The earlier investigation below records how the structural owners were chosen. The current review covers the remaining full-workspace, desk and working-window consumers. [Architecture and adjustment paths](reconciliation/architecture.md) · [Phase 7 scope and implementation sequence](../phase-7/README.md)
 
 The [shell review](implementation-5-1/README.md) records allocation and access. The [panel review](implementation-5-2/README.md) records the six identities, commands and measured body cost. The [working-window review](implementation-5-3/README.md) covers native dialogs. The [expansion review](implementation-5-4/README.md) covers continuous Workspaces and replacing Tasks, interruption and Reduced motion. Product authorized Phase 6.1 Workspaces and Tasks reconstruction after closure. [Final scope and outstanding proofs](implementation-5-4/README.md#phase-5-closure)
 

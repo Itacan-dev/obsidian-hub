@@ -1,6 +1,6 @@
 # Dependencies, ownership and phase boundaries
 
-**Pre-discussion roadmap.** The current [implementation plan](reconciliation/implementation-plan.md) replaces the sequence below. Workspace Schedule, Project Roadmap and live Calendar provider work no longer gate Phase 5. The updated plan separates Home composition from conditional Plan/Oath domain work, protects access before removing old controls and identifies the first real consumers of each structural owner.
+**Historical roadmap.** Phases 5 and 6 are closed. Phase 6 delivered category-aware Projects, durable dashboard preferences, the dated Plan lifecycle, immediate Regular Oath and Settings access to History and Statistics. The sequence below records the earlier design discussion. [Phase 6 approval and evidence](../phase-6/README.md) · [Current Phase 7 roadmap and decisions](../phase-7/README.md) · [Standalone and prototype consumer audit](../phase-7/consumer-audit.md)
 
 
 ## Order for the Product discussions
