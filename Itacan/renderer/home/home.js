@@ -1,5 +1,6 @@
 import {choiceGroup} from '../ui/choice.js';
 import {panelHeader} from '../ui/panel-header.js';
+import {panelExpansion} from '../ui/panel-expansion.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder, reorderRows } from '../ui/reorder.js';
 import { askName, showDialog, confirmAction } from '../ui/dialog.js';
@@ -78,14 +79,17 @@ export function homeView(library, ctx) {
     renderProjects();
   }));
   projectHeader.append(projectTools);
-  projects.append(panelHeader('Workspaces').root,projectHeader);
+  const workspacesHeader=panelHeader('Workspaces');
+  projects.append(workspacesHeader.root,projectHeader);
   const projectGrid = el('div', 'project-grid');
+  const collectionScroll=new Map();
   const statuses = ['Active','Future','Shelved'];
   let status = 'Active';
   const choices = choiceGroup('Project status', value => {
     if (status === value) return;
     status = value;
-    projectGrid.scrollLeft = 0;
+    for(const position of collectionScroll.values()) position.projects=0;
+    projectGrid.scrollTo({left:0,top:0,behavior:'instant'});
     renderProjects();
   });
   reorderRows(projectGrid,'.collection-card',async (tile,index,rows)=>{
@@ -166,13 +170,46 @@ export function homeView(library, ctx) {
   const progress=progressPanel(ctx);
   panels.append(calendar.root,plan.root,tasks.root,projects,progress.root);
   root.append(contextSearch(ctx),panels);
+  function workspacesExpanded(expanded){
+    const previous=expanded?'compact':'expanded',next=expanded?'expanded':'compact';
+    const bounds=projectGrid.getBoundingClientRect();
+    let anchor;
+    if(bounds.width){
+      collectionScroll.set(previous,{projects:expanded?projectGrid.scrollLeft:projectGrid.scrollTop,resources:grid.scrollLeft,panel:projects.scrollTop});
+      if(!collectionScroll.has(next) && (projectGrid.scrollLeft || projectGrid.scrollTop)){
+        anchor=[...projectGrid.children].find(card=>{
+          const box=card.getBoundingClientRect();
+          return expanded ? box.right>bounds.left : box.bottom>bounds.top;
+        });
+      }
+    }
+    // The host briefly measures the compact endpoint before animating a continuous close.
+    // Restore the outgoing expanded scrollers after that measurement and before paint.
+    return (outgoing=false)=>{
+      const mode=outgoing?previous:next;
+      const saved=collectionScroll.get(mode);
+      const position=saved?.projects ?? 0;
+      projectGrid.scrollTo({left:mode==='compact'?position:0,top:mode==='expanded'?position:0,behavior:'instant'});
+      if(anchor && !outgoing){
+        const box=anchor.getBoundingClientRect(),area=projectGrid.getBoundingClientRect();
+        if(expanded) projectGrid.scrollTop+=box.top-area.top;
+        else projectGrid.scrollLeft+=box.left-area.left;
+      }
+      grid.scrollLeft=saved?.resources ?? 0;
+      projects.scrollTop=saved?.panel ?? 0;
+    };
+  }
+  const expansion=panelExpansion(panels,[
+    {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
+    {name:'Workspaces',root:projects,header:workspacesHeader,pinnedEnd:resources,setExpanded:workspacesExpanded}
+  ]);
   function refreshContext() {
     const today = new Date().toLocaleDateString('sv-SE');
     const count = ctx.tasks.list().filter(t=>!t.done && !(t.start>today) && ctx.workspaces.status(t.owner)==='Active').length;
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, dispose:calendar.dispose, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, dispose(){expansion.dispose();calendar.dispose();}, refresh(group, action, id) {
     progress.refresh(group);
     if (group === 'oath') tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {

@@ -8,8 +8,9 @@ export function panelCreate(label,run){
 export function panelHeader(panel,{title=panel,identity,center,create,expand,expanded=false}={}) {
   const root=el('header','panel-header');
   const row=el('div','panel-header-row');
-  const left=identity || el('h2','type-panel');
-  if(!identity) left.append(icon('panel'+panel),document.createTextNode(title));
+  const compactIdentity=identity || el('h2','type-panel');
+  if(!identity) compactIdentity.append(icon('panel'+panel),document.createTextNode(title));
+  let left=compactIdentity;
   left.classList.add('panel-identity');
   row.append(left);
   if(center){
@@ -18,7 +19,6 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
   }
   const actions=el('div','panel-actions');
   if(create) actions.append(create);
-  if(expand) actions.append(quietIconCommand((expanded?'Collapse ':'Expand ')+title,expanded?'collapsePanel':'expandPanel',expand));
   if(actions.childElementCount) row.append(actions);
   const rule=el('hr','panel-header-rule');
   rule.setAttribute('aria-hidden','true');
@@ -34,5 +34,30 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
     });
     for(const node of [row,left,center,actions]) if(row.contains(node)) resize.observe(node);
   }
-  return {root,dispose:()=>resize?.disconnect()};
+  let toggle,request;
+  function setExpansion({identity:strip,expanded=false,toggle:callback}){
+    const next=strip || compactIdentity;
+    if(left!==next){
+      resize?.unobserve(left);
+      next.classList.add('panel-identity');
+      left.replaceWith(next);left=next;
+      resize?.observe(left);
+    }
+    request=callback;
+    if(!toggle){
+      toggle=quietIconCommand('Expand '+title,'expandPanel',()=>request());
+      actions.append(toggle);
+      if(!actions.parentElement){row.append(actions);resize?.observe(actions);}
+    }
+    const label=(expanded?'Collapse ':'Expand ')+title;
+    if(toggle.title!==label){
+      toggle.replaceChildren(icon(expanded?'collapsePanel':'expandPanel'));
+      toggle.setAttribute('aria-label',label);
+      toggle.title=label;
+    }
+    toggle.setAttribute('aria-expanded',String(expanded));
+    return toggle;
+  }
+  if(expand) setExpansion({identity,expanded,toggle:expand});
+  return {root,setExpansion,dispose:()=>resize?.disconnect()};
 }

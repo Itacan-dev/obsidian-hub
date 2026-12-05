@@ -7,14 +7,25 @@
   .home-panels > .home-section {grid-column:auto;}
 }
 
-.home-section.panel {--strip-scroll-clearance:16px;}
+.home-section.panel {--strip-scroll-clearance:16px;--project-column-min:10rem;}
 .project-grid, .resource-grid { display:grid; overflow:auto hidden; align-content:start; gap:var(--s4); }
 .home-section.panel > .section-heading {margin-block-end:var(--s2);}
 .home-section > header > .segmented-controls {flex:0 1 auto; margin-inline-start:auto;}
-.project-grid { grid-auto-flow:column; grid-auto-columns:clamp(10rem,18vw,215px); grid-template-rows:var(--project-card-height); block-size:calc(var(--project-card-height) + var(--strip-scroll-clearance)); }
+.project-grid { grid-auto-flow:column; grid-auto-columns:clamp(var(--project-column-min),18vw,215px); grid-template-rows:var(--project-card-height); block-size:calc(var(--project-card-height) + var(--strip-scroll-clearance)); }
 .resources-hidden .project-grid {grid-template-rows:repeat(2,var(--project-card-height)); block-size:calc(2 * var(--project-card-height) + var(--s4) + var(--strip-scroll-clearance));}
 .project-grid:has(.empty) {grid-auto-columns:100%;}
 .project-grid .empty {grid-row:1 / -1; border:var(--surface-frame-width) dashed var(--line); border-radius:var(--card-radius);}
+/* Keep the same cards live. Only the Project grid takes the spare vertical space. */
+.home-panels > .home-section:is([data-expanded],[data-continuous-closing]) {display:flex;flex-direction:column;overflow:clip;}
+.home-section:is([data-expanded],[data-continuous-closing]) > :is(.section-heading,.home-section) {flex:none;}
+/* Legacy libraries can have many additional Resource folders beneath their fixed strip. */
+.home-section:is([data-expanded],[data-continuous-closing]) > .home-section:has(details[open]) {max-block-size:50%;overflow:auto;}
+.home-section:is([data-expanded],[data-continuous-closing]) > .project-grid {
+  flex:1;min-block-size:0;block-size:auto;overflow:hidden auto;scrollbar-gutter:stable;
+  grid-auto-flow:row;grid-auto-columns:auto;grid-template-rows:none;grid-auto-rows:var(--project-card-height);
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,max(var(--project-column-min),calc((100% - 3 * var(--s4)) / 4))),1fr));
+}
+.home-section:is([data-expanded],[data-continuous-closing]) .project-grid .empty {grid-column:1 / -1;}
 .resource-grid {
   margin-top:var(--s2); grid-template-columns:repeat(4,minmax(min-content,1fr));
   grid-auto-rows:var(--resource-card-height); block-size:calc(var(--resource-card-height) + var(--strip-scroll-clearance));

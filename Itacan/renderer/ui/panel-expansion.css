@@ -1,0 +1,39 @@
+.dashboard-panels.panel-expansion {
+  position:relative;
+  --panel-motion-ms:220;
+  --panel-motion-curve:cubic-bezier(.2,.75,.25,1);
+}
+.panel-expansion[data-expanded-panel] {
+  block-size:calc(var(--top-row) + var(--panel-gap) + var(--bottom-row));
+  overflow:clip;
+}
+.panel-expansion[data-expanded-panel] > :not([data-expanded]) {visibility:hidden;}
+.dashboard-panels.panel-expansion > :is([data-expanded],[data-continuous-closing]) {
+  position:absolute; inset:0; z-index:1;
+  /* Disregard a compact grid-column placement on the absolute item. */
+  grid-area:auto;
+}
+.panel-expansion > [data-continuous-closing] {
+  inline-size:var(--motion-frame-width); block-size:var(--motion-frame-height);
+}
+.panel-expansion[data-panel-moving] {overflow:clip;overflow-anchor:none;}
+.dashboard-panels.panel-expansion > [data-panel-moving] {
+  z-index:2; overflow:clip; isolation:isolate;
+  inline-size:var(--motion-frame-width);block-size:var(--motion-frame-height);
+}
+.panel-expansion > [data-panel-moving] > .panel-motion-sized {
+  inline-size:var(--motion-content-width);block-size:var(--motion-content-height);flex:none;
+}
+.panel-expansion > [data-panel-moving]:not([data-expanded],[data-continuous-closing]) {position:relative;align-self:start;justify-self:start;}
+.panel-expansion > .panel-motion-slot {visibility:hidden;}
+.panel-expansion .panel-motion-copy {
+  position:absolute !important; margin:0 !important; pointer-events:none; z-index:1;
+}
+.panel-switcher {display:flex; align-items:center; max-inline-size:100%; min-inline-size:0; overflow-x:auto;}
+.panel-switcher .button {
+  display:inline-grid; grid-auto-flow:column; grid-template-columns:calc(var(--command-min) - 2 * var(--control-frame-width));
+  align-items:center; justify-items:center; gap:0; flex:none; padding-inline:0; min-inline-size:var(--command-min);
+}
+.panel-switcher .button > span {margin-inline-end:var(--s2);}
+.panel-switcher .button:not([aria-current]) {color:var(--muted);}
+.panel-switcher .button[aria-current] {font:var(--type-panel);color:var(--ink);}

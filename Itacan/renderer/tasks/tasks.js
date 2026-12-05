@@ -241,23 +241,52 @@ export function taskPanel(ctx,owner,source) {
     return taskEditor(ctx,path ? {owner:ctx.workspaces.contextFor(path,owner),location:path} : {owner});
   }
   // The desk rail is independent of the dashboard and retains its labeled action.
-  const header=source ? el('header','section-heading') : panelHeader('Tasks',{
-    create:panelCreate('Add task',addTask)
-  }).root;
-  if(source) header.append(el('h2','type-panel','Tasks'),button('Add task',addTask,{symbol:'add'}));
-  const list = el('div','task-list scroll-body'); root.append(header,list);
+  const header=source ? null : panelHeader('Tasks',{create:panelCreate('Add task',addTask)});
+  const heading=header?.root || el('header','section-heading');
+  if(source) heading.append(el('h2','type-panel','Tasks'),button('Add task',addTask,{symbol:'add'}));
+  const list = el('div','task-list scroll-body'); root.append(heading,list);
   const groups = new Map();
-  for (const label of ['Oath','Open','Future','Window ended','Completed']) {
-    const section = el(['Open','Oath'].includes(label) ? 'div' : 'details');
-    if (label === 'Oath') section.append(el('strong','',label));
-    else if (label !== 'Open') section.append(el('summary','label-nowrap'));
-    const rows = el('div');
-    section.append(rows); list.append(section);
-    groups.set(label,{section,rows});
-  }
   const empty = el('p','empty','No tasks to do.');
-  list.append(empty);
-  function refresh(changedId) {
+  function mountCollection(presentation){
+    const body=el('div','task-collection');
+    body.dataset.presentation=presentation;
+    for (const label of ['Oath','Open','Future','Window ended','Completed']) {
+      const section = el(['Open','Oath'].includes(label) ? 'div' : 'details');
+      if (label === 'Oath') section.append(el('strong','',label));
+      else if (label !== 'Open') {
+        section.append(el('summary','label-nowrap'));
+        section.open=groups.get(label)?.section.open ?? false;
+      }
+      const rows = el('div');
+      section.append(rows); body.append(section);
+      groups.set(label,{section,rows});
+    }
+    body.append(empty);
+    list.replaceChildren(body);
+    return body;
+  }
+  let collection=mountCollection('compact');
+  const scrollPositions=new Map();
+  function setExpanded(expanded){
+    const next=expanded?'expanded':'compact',previous=collection;
+    if(previous.dataset.presentation===next) return;
+    let anchor,offset;
+    if(list.getClientRects().length){
+      scrollPositions.set(previous.dataset.presentation,list.scrollTop);
+      if(!scrollPositions.has(next) && list.scrollTop){
+        const top=list.getBoundingClientRect().top;
+        anchor=[...previous.querySelectorAll('.task-row')].find(row=>row.getBoundingClientRect().bottom>top);
+        if(anchor) offset=anchor.getBoundingClientRect().top-top;
+      }
+    }
+    collection=mountCollection(next);
+    refresh(undefined,previous);
+    return ()=>{
+      list.scrollTop=scrollPositions.get(next) ?? 0;
+      if(anchor?.isConnected) list.scrollTop+=anchor.getBoundingClientRect().top-list.getBoundingClientRect().top-offset;
+    };
+  }
+  function refresh(changedId,prior=collection) {
     const now = new Date();
     const clock = now.toLocaleDateString('sv-SE')+' '+now.toTimeString().slice(0,5);
     const oath = ctx.oaths.current();
@@ -276,7 +305,7 @@ export function taskPanel(ctx,owner,source) {
       if (t.until && t.until+' '+(t.untilTime || '23:59') < clock) return 'Window ended';
       return 'Open';
     }
-    const existing = new Map([...list.querySelectorAll('.task-row')].map(row => [row.dataset.id,row]));
+    const existing = new Map([...prior.querySelectorAll('.task-row')].map(row => [row.dataset.id,row]));
     empty.hidden = !!all.length;
     const active = document.activeElement;
     let nextFocus;
@@ -290,7 +319,8 @@ export function taskPanel(ctx,owner,source) {
         const previous = existing.get(task.id);
         existing.delete(task.id);
         let row = previous;
-        if (!row || !changedId || changedId === task.id) {
+        // A mode change replaces the list presentation, preserving live row controls and disclosures.
+        if (!row || prior===collection && (!changedId || changedId === task.id)) {
           const replacement = replaceTaskRow(ctx,task,previous,active);
           row = replacement.row;
           if (replacement.focus) nextFocus = summary && !section.open ? summary : replacement.focus;
@@ -301,5 +331,5 @@ export function taskPanel(ctx,owner,source) {
     for (const row of existing.values()) row.remove();
     nextFocus?.focus({preventScroll:true});
   }
-  refresh(); return {root,refresh};
+  refresh(); return {root,header,list,setExpanded,refresh};
 }
