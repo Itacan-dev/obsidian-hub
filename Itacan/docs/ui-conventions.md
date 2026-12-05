@@ -30,7 +30,7 @@ For a new entry, use the columns below. For an approval, add the dated product d
 | BUTTON-01/08 / ICON-01–05 · A3 | The five idle actions have named, borderless icon targets at the left. The footer occupies its actual height including wrapping. Oath reports its existing live state until its functional reconstruction. |
 | TYPO-08 · E2.1 | Resource artwork uses one actual square side to derive equal outer-edge insets. The label stays whole as the square shrinks and the strip scrolls. Physical Resource identities and existing library references keep their established meanings. |
 
-Library switching uses Settings → Files & Data. Individual attachments use the Project card context menu. The existing attached-folder detach command is also available. Category-level folder configuration belongs to the later Project category interface. [Adjustment owners](ui.md#adjust-the-phase-51-dashboard) · [Approved decisions](phase-5/decisions.md)
+Library switching uses Settings → Files & Data. Individual attachments use the Project card context menu. The existing attached-folder detach command is also available. The category editor in Settings → Workspaces configures folder defaults for subsequent Project creation. [Adjustment owners](ui.md#adjust-the-phase-51-dashboard) · [Approved decisions](phase-5/decisions.md)
 
 ## Phase 5.2 dashboard panel headers
 
@@ -87,7 +87,7 @@ Product approved the reviewed visual treatment, dimensions and expansion behavio
 
 ## Phase 6.3 Planner, Home Plan and immediate Regular Oath
 
-Product approved the 6.3b implementation and verification of dated Plans, Planner, immediate Regular Oath, persistence, recovery and permissions. R1–R5 continue to govern these operations. Product approved Phase 6.3c implementation and verification subject to final compact Plan and side-entry refinements. The dashboard reference defaults are 376 / 460 px. Planner, Add to Plan, Oath windows, complete center cards and column proportions retain approval. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Functional approval](phase-6/implementation-6-3b/README.md) · [Visual review and measurements](phase-6/implementation-6-3c/README.md)
+Product approved the 6.3b implementation and verification of dated Plans, Planner, immediate Regular Oath, persistence, recovery and permissions. R1–R5 continue to govern these operations. Product approved Phase 6.3c including the final compact Plan and side-entry refinements, and formally closed the commissioned Phase 6 reconstruction. [Phase 6 closure](phase-6/README.md) The dashboard reference defaults are 376 / 460 px. Planner, Add to Plan, Oath windows, complete center cards and column proportions retain approval. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Functional approval](phase-6/implementation-6-3b/README.md) · [Visual review and measurements](phase-6/implementation-6-3c/README.md)
 
 | Existing convention | Application |
 | --- | --- |

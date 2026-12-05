@@ -1,5 +1,7 @@
 # Itacan verification
 
+**Phase 6 is formally closed.** Product accepted the final presentation revision `e2843fea5e85050982c206a4c0ec7e9b652834ee`. The closure record indexes the batch-specific production checks, screenshots and normal-launcher comparisons and distinguishes the controlled Agenda proof from everyday functionality. [Phase 6 evidence, source correspondence and qualifications](phase-6/README.md)
+
 ## Phase 6.3c Home Plan and visual refinement
 
 The final presentation check exercises compact task completion and Oath state, ordinary Tasks, Planner and Make, keyboard browsing of dated occurrences, editable and read-only times, guarded deletion and constrained independent scrolling. Both Classic themes use the approved reference tracks. [Focused review and screenshots](phase-6/implementation-6-3c/final-presentation/README.md)

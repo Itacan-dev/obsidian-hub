@@ -1,5 +1,7 @@
 # Phase 6.3c final presentation review
 
+**Final Product approval, 5 December 2026.** Product approved the refinements and their verification at `e2843fea5e85050982c206a4c0ec7e9b652834ee` and closed Phase 6 within its commissioned scope. [Phase 6 closure and consolidated evidence](../../README.md)
+
 Product approved the 376 / 460 px dashboard tracks as the reference defaults and retained the shared card-driven adjustment paths. The changes submitted here concern compact Plan tasks and the Earlier and Later entries. The original implementation review retains the full lifecycle, permission, recovery, motion and launcher evidence, including the historical 400 / 484 px trial. [Previous verification and qualifications](../README.md) · [Manual adjustment guide](../../../ui.md#adjust-planner-and-the-regular-oath)
 
 | Production renderer capture | Classic Light | Classic Dark |
@@ -18,4 +20,4 @@ The focused Electron run used separate disposable libraries, a controlled date a
 
 The ordinary Windows launcher opened the bundled sample from this checkout and served the same JavaScript, CSS and HTML as the focused renderer. [Launcher receipt](launcher.json)
 
-Run `npm.cmd run build` and `node docs/phase-6/implementation-6-3c/review.mjs --presentation` from the ordinary checkout. Physical screen-reader wording retains its earlier qualification. These captures and results are submitted for final Product review.
+Run `npm.cmd run build` and `node docs/phase-6/implementation-6-3c/review.mjs --presentation` from the ordinary checkout. Physical screen-reader wording retains its earlier qualification. These captures and results constitute the final approved presentation evidence.
