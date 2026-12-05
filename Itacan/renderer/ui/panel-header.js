@@ -29,7 +29,9 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
     const width=node=>node.getBoundingClientRect().width;
     resize=new ResizeObserver(()=>{
       const gap=parseFloat(getComputedStyle(row).columnGap);
-      const required=width(center)+2*(Math.max(width(left),width(actions))+gap);
+      // The expanded switch strip can already be clipped by its grid track.
+      // Measure its full content before deciding whether the center fits.
+      const required=width(center)+2*(Math.max(width(left),left.scrollWidth,width(actions))+gap);
       row.classList.toggle('stacked',!!width(center) && width(row)<required);
     });
     for(const node of [row,left,center,actions]) if(row.contains(node)) resize.observe(node);

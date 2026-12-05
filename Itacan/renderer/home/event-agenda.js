@@ -94,6 +94,9 @@ export function eventAgenda(source) {
   }
   function goToToday(){
     if(motionPosition)motionPosition={follow:true};
+    // Supersede Chromium's in-flight keyboard scroll. An instant jump alone
+    // leaves its compositor animation running and can move away from Today.
+    body.scrollTo({top:body.scrollTop,behavior:'smooth'});
     layout(true);
   }
   function setExpanded(){
