@@ -72,16 +72,18 @@ Product approved the complete Phase 6.1 implementation on 5 December 2026. Prese
 | B2 / D9 | Each library owns its Project sort, recent Project order, Home grouping and one grouping for all full workspaces. Custom order remains per status. The document desk retains its independent presentation. [Settings](../renderer/settings/settings.js) · [Portable choices](../contracts/preferences.cjs) |
 | D2 / E1–E4 | The quiet Workspaces header plus opens Create project. A new Project requires a category. Existing Projects can keep No category or be assigned individually. Creation and Settings share one category editor. Settings alone edits and deletes categories. The library guards deletion across statuses. [Editor and access points](../renderer/home/categories.js) · [Transactions](../main/project-categories.cjs) |
 
-## Phase 6.2 Calendar and Progress · pending Product review
+## Phase 6.2 Calendar and Progress · approved
+
+Product approved the reviewed visual treatment, dimensions and expansion behavior on 5 December 2026. Preserve the existing dimensions. All-day and spanning events count once at their start. Today's all-day events are underway. Future timed starts retain their actual priority and precede date-only starts on the same day. Google Calendar integration and production cutover remain deferred.
 
 | Convention | Implemented scope |
 | --- | --- |
 | B2 / C5 / MOTION-04 | With external occurrences, Calendar uses one scrollable Agenda and one contextual centered Back to today control. Calendar stays continuous. Its feature owns local-day grouping, default placement, browsing anchors and clock changes. The everyday app retains the task Calendar pending cutover. |
-| B2 / C6 / COL-10 | Home Progress shows 30 days in six five-day columns. Its alternate body contains the selected year and that year's reports. Both use the same report projection, semantic fills and accessible cell controls. The today indicator uses the accent independently. The proposed count includes each saved workspace/day once. |
+| B2 / C6 / COL-10 | Home Progress shows 30 days in six five-day columns. Its alternate body contains the selected year and that year's reports. Both use the same report projection, semantic fills and accessible cell controls. The today indicator uses the accent independently. Count each eligible saved workspace/day report once, including explicit zero ratings and reflection-only reports. |
 | C0 / MOTION-04 | Only available destinations appear. Progress uses the established 220 ms travel and 110 ms header/body halves. Outgoing inert visuals preserve nested scroll offsets. The dashboard retains its provisional 376 / 460 px tracks. |
 | D9 / SEL | Settings hosts historical Tasks, Plans, Oaths and Activity, plus the existing Statistics command. Library appearance and device overrides have separate labels. |
 
-[Phase 6.2 review, outstanding decisions and screenshots](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
+[Phase 6.2 approval, screenshots and verification qualifications](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
 
 ## Approved iconography
 
