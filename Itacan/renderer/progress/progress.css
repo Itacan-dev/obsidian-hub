@@ -1,5 +1,12 @@
-.progress-panel {overflow:auto;}
-.progress-panel > :nth-child(n+3) {margin-block-start:var(--s2);}
+.progress-panel {overflow:hidden;}
+.progress-body {min-inline-size:0;min-block-size:0;flex:1;display:grid;gap:var(--progress-summary-clearance);}
+.progress-body[data-presentation="rolling"] {grid-template-rows:minmax(0,1fr) auto;}
+.progress-body[data-presentation="annual"] {grid-template-rows:auto minmax(0,1fr);gap:var(--related-gap);}
+.progress-plot {min-inline-size:0;min-block-size:0;}
+.progress-body[data-presentation="rolling"] .progress-plot {container-type:size;display:grid;place-items:var(--progress-grid-align);}
+.progress-summary {text-align:center;}
+.progress-reports {overflow:auto;min-block-size:0;scrollbar-gutter:stable;}
+.workspace-progress .progress-years {margin-block-end:var(--s2);}
 .progress-years {justify-content:center;}
 .progress-row {display:grid;gap:2px;border-top:var(--separator-width) solid var(--line);padding:var(--list-row-padding) 0;overflow-wrap:anywhere;}
 .progress-row .button {white-space:normal;text-align:left;justify-content:start;}

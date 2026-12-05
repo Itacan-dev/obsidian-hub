@@ -35,6 +35,9 @@ let recovering = false;
 
 const ctx = {
   get library() { return library; },
+  get dashboardWorkspace() { return mode==='folder' ? screen?.owner : undefined; },
+  // The desktop runtime has no external Calendar source until integration is commissioned.
+  get calendarSource() { return window.itacanCalendar; },
   get documents() { return documents; },
   get layout() { return layout || state?.lastLayout; },
   report,
@@ -120,7 +123,7 @@ function allowed(path) {
 tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
   quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',async()=>{
   await ctx.reloadWork();
-  return progressEditor(ctx,localDay(),null,{current:mode==='home'?null:screen?.owner || ctx.layout?.workspace || ctx.workspaces.lastWorkspace()});
+  return progressEditor(ctx,localDay(),null,{chooseDay:true,current:mode==='home'?null:screen?.owner || ctx.layout?.workspace || ctx.workspaces.lastWorkspace()});
 }),quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
 const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());

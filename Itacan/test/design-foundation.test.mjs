@@ -17,7 +17,8 @@ test('production and laboratory import the same UI and the lab has no applicatio
     assert.ok(lab.includes('renderer/ui/'+source),source+' used by lab');
   }
   assert.ok(app.every(source=>!source.startsWith('test/')));
-  const sharedFeatureFiles = ['renderer/progress/heatmap.js','renderer/progress/heatmap.css','renderer/tasks/tasks.css'];
+  const sharedFeatureFiles = ['renderer/progress/heatmap.js','renderer/progress/heatmap.css',
+    'renderer/progress/report-projection.js','renderer/tasks/tasks.css'];
   assert.deepEqual(lab.filter(source=>source.startsWith('main/') || source.startsWith('renderer/') && !source.startsWith('renderer/ui/')).sort(),sharedFeatureFiles.sort());
   for (const file of sharedFeatureFiles) assert.ok(app.includes(file));
   for (const source of lab.filter(source=>source.startsWith('renderer/')))

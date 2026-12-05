@@ -278,8 +278,10 @@ export function homeView(library, ctx) {
     };
   }
   const expansion=panelExpansion(panels,[
+    ...(calendar.header ? [{name:'Calendar',root:calendar.root,header:calendar.header,setExpanded:calendar.setExpanded}] : []),
     {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
-    {name:'Workspaces',root:projects,header:workspacesHeader,pinnedEnd:resources,setExpanded:workspacesExpanded}
+    {name:'Workspaces',root:projects,header:workspacesHeader,pinnedEnd:resources,setExpanded:workspacesExpanded},
+    {name:'Progress',root:progress.root,header:progress.header,replacement:progress.replacement,setExpanded:progress.setExpanded}
   ]);
   function refreshContext() {
     const today = new Date().toLocaleDateString('sv-SE');
@@ -287,7 +289,7 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();tasks.dispose();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();}, refresh(group, action, id) {
     progress.refresh(group);
     if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
       tiers=planTiers(ctx);

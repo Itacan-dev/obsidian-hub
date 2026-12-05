@@ -23,7 +23,12 @@ function snapshot(node, origin) {
     left:rect.x-origin.x+'px',top:rect.y-origin.y+'px',
     width:rect.width+'px',height:rect.height+'px',opacity
   });
-  return {copy,left:node.scrollLeft,top:node.scrollTop,opacity};
+  // cloneNode copies markup but drops the list and annual map's scroll positions.
+  const selector='.scroll-body, .panel-switcher, [data-panel-scroll]';
+  const originals=node.querySelectorAll(selector),nested=copy.querySelectorAll(selector);
+  const offsets=[node,...originals].map((source,i)=>({node:i?nested[i-1]:copy,left:source.scrollLeft,top:source.scrollTop}))
+    .filter(offset=>offset.left || offset.top);
+  return {copy,offsets,opacity};
 }
 
 export function panelExpansion(grid,entries) {
@@ -197,7 +202,7 @@ export function panelExpansion(grid,entries) {
     }
     for (const item of copies) {
       panel.append(item.copy);
-      item.copy.scrollTo(item.left,item.top);
+      for(const {node,left,top} of item.offsets)node.scrollTo(left,top);
       fade(item.copy,item.opacity,0,0,'panel-out');
     }
     for (const node of [target.header.root,target.replacement].filter(Boolean)) fade(node,0,1,half,'panel-in');

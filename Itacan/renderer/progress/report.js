@@ -1,6 +1,6 @@
 import {el,button} from '../ui/elements.js';
 import { field } from '../ui/field.js';
-import {showDialog} from '../ui/dialog.js';
+import {showDialog,confirmAction} from '../ui/dialog.js';
 import {reportPlan} from '../plan/plan.js';
 
 export const localDay = (date=new Date()) => date.toLocaleDateString('sv-SE');
@@ -143,12 +143,29 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       throw Error('Review your entries before saving.');
     }
   }});
-  const result=showDialog({title:'Progress Report',symbol:'windowReport',description:'Evaluate the whole day so far.',metadata:reportDate(day),wide:true,content:body,actions});
-  update();return result;
+  let nextDay,metadata=reportDate(day);
+  if(options.chooseDay){
+    const change=button('',async()=>{
+      const chooser=el('div','settings-fields');
+      const date=field(chooser,'Report date','date',day);date.required=true;date.max=localDay();
+      const use=await showDialog({title:'Choose report date',symbol:'windowReport',content:chooser,
+        actions:[{label:'Cancel',value:false},{label:'Use date',value:true,primary:true}]});
+      if(!use || date.value===day)return;
+      if([...rows.values()].some(changed) && !await confirmAction('Discard report edits?',
+        'The unsaved changes for '+day+' will be discarded.','Discard edits',{destructive:true}))return;
+      nextDay=date.value;body.closest('dialog').close();
+    },{appearance:'quiet',variant:'compact-command',symbol:'setDate'});
+    change.setAttribute('aria-label','Choose report date');change.setAttribute('aria-description',day);
+    change.title='Choose report date';change.append(metadata);metadata=change;
+  }
+  const result=showDialog({title:'Progress Report',symbol:'windowReport',description:'Evaluate the whole day so far.',metadata,wide:true,content:body,actions});
+  update();
+  const saved=await result;
+  return nextDay?progressEditor(ctx,nextDay,scope,options):saved;
 }
 
-export async function dailyReport(ctx,day,scope=null) {
-  const reports=ctx.progress.reports().filter(r=>r.day===day && (!scope || r.owner===scope && !r.removed));
+export async function dailyReport(ctx,day,scope=null,archivedRecord=null) {
+  const reports=archivedRecord?[archivedRecord]:ctx.progress.reports().filter(r=>r.day===day && (!scope || r.owner===scope && !r.removed));
   if (!reports.length) return progressEditor(ctx,day,scope);
   const body=el('div','report-body');
   const {renderPreview}=await import('../document/preview.js');
@@ -163,6 +180,7 @@ export async function dailyReport(ctx,day,scope=null) {
       reflection,evidence(ctx,day,r.owner,r.evidence));body.append(card);
   }
   body.append(reportPlan(ctx,day));
-  const edit=await showDialog({title:'Progress report',symbol:'windowReport',description:'A summary of your work and progress for the day',metadata:reportDate(day),content:body,wide:true,actions:[{label:'Edit progress',value:true},{label:'Close'}]});
+  const actions=reports.some(r=>!r.removed)?[{label:'Edit progress',value:true},{label:'Close'}]:[{label:'Close'}];
+  const edit=await showDialog({title:'Progress report',symbol:'windowReport',description:'A summary of your work and progress for the day',metadata:reportDate(day),content:body,wide:true,actions});
   if(edit) return progressEditor(ctx,day,scope);
 }

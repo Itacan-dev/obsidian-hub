@@ -1,9 +1,15 @@
 import { button, el, isoWeek } from '../ui/elements.js';
 import {panelHeader} from '../ui/panel-header.js';
 import { taskEditor } from '../tasks/tasks.js';
+import {eventAgenda} from './event-agenda.js';
 
-// Home's agenda uses dates already owned by library tasks.
 export function calendarPanel(ctx) {
+  if(ctx.calendarSource)return eventAgenda(ctx.calendarSource);
+  // Temporary ordinary-library access until an external Calendar cutover is approved.
+  return taskCalendar(ctx);
+}
+
+function taskCalendar(ctx) {
   const root = el('section', 'calendar-panel panel bounded-panel');
   const body = el('div', 'calendar-agenda scroll-body');
   body.tabIndex=-1;

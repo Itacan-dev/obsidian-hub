@@ -6,6 +6,7 @@ import {showIcons} from './icons.js';
 import {showChoices} from './choices.js';
 import {showBoundaries} from './boundaries.js';
 import {createHeatmap} from '../../renderer/progress/heatmap.js';
+import {projectReports} from '../../renderer/progress/report-projection.js';
 import {measureContrast} from './contrast.mjs';
 import preferences from '../../contracts/preferences.cjs';
 import {bindAppearance} from '../../renderer/ui/appearance.js';
@@ -101,7 +102,10 @@ for (let i=0;i<365;i++) {
   const score=Number(distribution[i%7]);
   if (score) reports.push({day:new Date(Date.UTC(2025,0,1+i)).toISOString().slice(0,10),score,owner:'Field station'});
 }
-heatmap.refresh(2025,'2025-12-31',reports);
+heatmap.refresh(2025,'2025-12-31',projectReports(reports));
+heatmap.root.addEventListener('focusin',event=>{
+  if(event.target.matches('.heat-day[aria-disabled=true]'))selectedDay.textContent=event.target.title;
+});
 preview.append(el('strong','','Field station · 2025'),heatmap.root,selectedDay);
 data.append(activityColor,table,preview);
 updateRatios();

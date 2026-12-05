@@ -90,7 +90,12 @@ try {
   await page.getByLabel('Reopen Calibrate instrument',{exact:true}).uncheck();
   await start('Fixed duration');
   assert.ok(await btn('Home').isDisabled());
-  await btn('Settings').click();await db('Files & Data').click();await db('Switch library').click();
+  await btn('Settings').click();await db('History').click();
+  assert.equal(await dlg().getByLabel('History workspace').inputValue(),'Projects/Measurements');
+  assert.ok(await dlg().getByLabel('History workspace').isDisabled());
+  assert.equal(await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Plans'}).count(),0);
+  assert.equal(await db('Statistics').count(),0);
+  await db('Files & Data').click();await db('Switch library').click();
   await db('Keep Oath').click();
   await db('Cancel').click();
   assert.equal((await disk()).oath.status,'active');
@@ -99,9 +104,11 @@ try {
   await db('Break Oath').click();await db('Break Oath').click();
   await dlg().getByText('Oath broken',{exact:true}).waitFor();await db('Done').click();
   assert.ok(await btn('Home').isEnabled());
-  await btn('Oaths').click();
+  await btn('Settings').click();await db('History').click();
+  await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Oaths'}).click();
   await page.getByText(/^Oath fulfilled ·/).waitFor();
   await page.getByText(/^Oath broken ·/).waitFor();
+  await db('Cancel').click();
   const state=await disk();
   assert.equal(state.oath,null);
   assert.deepEqual(state.oathHistory.map(o=>o.status),['broken','fulfilled']);

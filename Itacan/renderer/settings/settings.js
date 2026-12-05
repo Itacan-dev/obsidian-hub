@@ -1,11 +1,12 @@
 import { bindAppearance } from '../ui/appearance.js';
 import preferences from '../../contracts/preferences.cjs';
 import { el, button, report } from '../ui/elements.js';
-import { showDialog } from '../ui/dialog.js';
+import { showDialog,confirmAction } from '../ui/dialog.js';
 import { field } from '../ui/field.js';
 import { projectCategorySettings } from '../home/categories.js';
 import { pickPath } from '../ui/forms.js';
 import { hasTaskWorkspaceGroups } from '../tasks/task-presentation.js';
+import { historyPage } from './history.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
 const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
@@ -78,7 +79,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   const sections = el('nav','actions'); sections.setAttribute('aria-label','Settings sections');
   const panel = el('section','settings-fields');
   body.append(sections,panel);
-  const tabs = ['Appearance','Editing','Workspaces','Tasks','Files & Data','Shortcuts','Music','This device'];
+  const tabs = ['Appearance','Editing','Workspaces','Tasks','Files & Data','Shortcuts','Music','Device overrides','History'];
   const controls = new Map();
   let page = initial;
   let switching = false;
@@ -86,6 +87,21 @@ export async function settingsDialog(ctx,initial='Appearance') {
   for (const name of tabs) {
     const control = button(name,()=>show(name),{appearance:'quiet'});
     controls.set(name,control); sections.append(control);
+  }
+  const stats=button('Statistics',async()=>{
+    if(ctx.oaths.current()?.status==='active')throw Error('Library-wide Statistics are unavailable during an active Oath.');
+    const {statistics}=await import('../progress/statistics.js');
+    return statistics(ctx);
+  },{appearance:'quiet'});
+  stats.hidden=ctx.oaths.current()?.status==='active';
+  sections.append(stats);
+  const draft=()=>JSON.stringify([values,localBindings]);
+  const initialDraft=draft();
+  async function leaveForSource(open) {
+    if (draft()!==initialDraft && !await confirmAction('Discard unsaved Settings edits?','Opening this history source closes Settings.','Discard and open',{destructive:true})) return false;
+    const opened=await open();
+    if (opened) body.closest('dialog')?.close();
+    return opened;
   }
   function preference(key) {
     const input = field(panel,appearance[key],'select',values[key],choices[key]);
@@ -119,22 +135,23 @@ export async function settingsDialog(ctx,initial='Appearance') {
     const host = el('details');
     host.append(el('summary','','Home covers'));
     for (const period of periods) {
-      const cover = (values.covers ||= {})[period] ||= {art:'horizon',path:'',position:47};
+      const cover = values.covers?.[period] || {art:'horizon',path:'',position:47};
+      const edit=changes=>{(values.covers ||= {})[period]=Object.assign(cover,changes);};
       const group = el('fieldset','settings-cover');
       group.append(el('legend','',period));
       const art = field(group,'Bundled image','select',cover.art,coverArt);
-      art.onchange = () => { cover.art=art.value; };
+      art.onchange = () => edit({art:art.value});
       const file = el('span','muted',cover.path || 'Using bundled image');
       const choose = button('Choose library image',async()=>{
         const path = await pickPath(ctx,'Choose library image','image','');
         if (!path) return;
         if (!/\.(png|jpe?g|webp|gif|avif)$/i.test(path)) throw Error('Choose a PNG, JPEG, WebP, GIF or AVIF image.');
-        cover.path=path;file.textContent=path;
+        edit({path});file.textContent=path;
       });
-      group.append(file,choose,button('Use bundled image',()=>{cover.path='';file.textContent='Using bundled image';}));
+      group.append(file,choose,button('Use bundled image',()=>{edit({path:''});file.textContent='Using bundled image';}));
       const position = field(group,'Vertical position (%)','number',cover.position);
       position.min='0'; position.max='100';
-      position.oninput = () => {cover.position=Number(position.value);};
+      position.oninput = () => edit({position:Number(position.value)});
       host.append(group);
     }
     panel.append(host);
@@ -158,10 +175,10 @@ export async function settingsDialog(ctx,initial='Appearance') {
     }
   }
   function websites() {
-    const sites = values.websites ||= [];
+    const sites = values.websites || [];
     panel.append(el('h3','type-section','Website shortcuts'));
     const list = el('div','settings-fields');
-    panel.append(list,button('Add website',()=>{sites.push({label:'',url:''});render();list.lastElementChild.querySelector('input').focus();}));
+    panel.append(list,button('Add website',()=>{values.websites=sites;sites.push({label:'',url:''});render();list.lastElementChild.querySelector('input').focus();}));
     function render() {
       list.replaceChildren();
       for (const [i,site] of sites.entries()) {
@@ -177,9 +194,11 @@ export async function settingsDialog(ctx,initial='Appearance') {
   }
   async function show(name) {
     page = name;
+    restore.hidden=name==='History';
     for (const [key,control] of controls) control.setAttribute('aria-pressed',String(key===page));
     panel.replaceChildren();
     if (name === 'Appearance') {
+      panel.append(el('h3','type-section','Library appearance'));
       for (const key of ['theme','accent','textSize','density','motion']) preference(key);
       covers();
     } else if (name === 'Editing') {
@@ -220,7 +239,9 @@ export async function settingsDialog(ctx,initial='Appearance') {
       const enabled=field(panel,'Local music player','select',values.musicEnabled?'Enabled':'Off',['Off','Enabled']);
       enabled.onchange=()=>{values.musicEnabled=enabled.value==='Enabled';};
       panel.append(el('p','muted','Enable Music to play local audio from Projects and Resources.'),ctx.musicControl);
-    } else {
+    } else if (name === 'History') {
+      historyPage(panel,ctx,leaveForSource);
+    } else if (name === 'Device overrides') {
       bindings(true);
       panel.append(el('h3','type-section','Local applications'),el('p','muted','Application bindings are saved immediately on this device.'));
       const list = el('div','settings-fields');
@@ -236,22 +257,21 @@ export async function settingsDialog(ctx,initial='Appearance') {
       render(await window.itacan.listDeviceApps());
     }
   }
-  await show(initial);
-  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:async()=>{
-    if (switching) throw Error('Finish choosing a library first.');
-    await displayWrite;
-  },footerControls:[
-    button('Restore defaults',async()=>{
+  const restore=button('Restore defaults',async()=>{
       if (page==='Workspaces') {
         await saveDisplay({projectSort:defaults.projectSort});
       } else if (page==='Tasks') {
         await saveDisplay({homeTaskGrouping:defaults.homeTaskGrouping,workspaceTaskGrouping:defaults.workspaceTaskGrouping});
-      } else if (page==='This device') {
+      } else if (page==='Device overrides') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];
       } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
       await show(page);
-    },{appearance:'quiet'})
-  ],actions:[{label:'Cancel',value:null},{label:'Save settings',primary:true,run:async()=>{
+    },{appearance:'quiet'});
+  await show(initial);
+  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:async()=>{
+    if (switching) throw Error('Finish choosing a library first.');
+    await displayWrite;
+  },footerControls:[restore],actions:[{label:'Cancel',value:null},{label:'Save settings',primary:true,run:async()=>{
     const used=new Set();
     for(const [name,[,standard]] of Object.entries(shortcuts)){
       const binding=localBindings[name] || values.shortcuts?.[name] || standard;

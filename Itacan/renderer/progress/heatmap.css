@@ -1,12 +1,50 @@
-.heatmap {--heat-row:8px;display:grid;grid-template-columns:auto minmax(300px,1fr);column-gap:4px;overflow-x:auto;flex:none;}
-.heat-months {grid-column:2;display:grid;gap:1px;color:var(--muted);}
-.heat-weekdays,.heat-days {display:grid;grid-template-rows:repeat(7,var(--heat-row));gap:1px;padding-block:2px;}
-.heat-weekdays {grid-column:1;color:var(--muted);align-items:center;}
+/* Home's tracks allocate the panel. These controls affect only the visualization. */
+:root {
+  --progress-square-max:68px;
+  --progress-square-gap:var(--s2);
+  --progress-square-radius:var(--control-radius);
+  --progress-grid-align:center;
+  --progress-summary-clearance:var(--s3);
+  --progress-today-stroke:2px;
+  --annual-square-min:9px;
+  --annual-square-max:20px;
+  --annual-square-gap:2px;
+}
+.heatmap {min-inline-size:0;}
+.heat-days {display:grid;grid-auto-flow:column;}
+.heatmap[data-period="rolling"] {
+  /* The enclosing plot has the remaining height after the centered summary. */
+  --square-side:max(1px,min(var(--progress-square-max),calc((100cqi - 5 * var(--progress-square-gap)) / 6),
+    calc((100cqb - 4 * var(--progress-square-gap)) / 5)));
+}
+.heatmap[data-period="rolling"] .heat-days {
+  grid-template-rows:repeat(5,var(--square-side));grid-template-columns:repeat(6,var(--square-side));
+  gap:var(--progress-square-gap);
+}
+.heatmap[data-period="annual"] {
+  --weekday-width:3ch;
+  --label-gap:var(--s2);
+  container-type:inline-size;display:grid;grid-template-columns:var(--weekday-width) max-content;
+  gap:var(--s1) var(--label-gap);overflow-x:auto;overflow-y:hidden;padding-block:var(--s1);
+}
+.heatmap[data-period="annual"] > * {
+  --square-side:clamp(var(--annual-square-min),
+    calc((100cqi - var(--weekday-width) - var(--label-gap) - (var(--heat-columns) - 1) * var(--annual-square-gap)) / var(--heat-columns)),
+    var(--annual-square-max));
+}
+.heat-months,.heatmap[data-period="annual"] .heat-days {grid-template-columns:repeat(var(--heat-columns),var(--square-side));column-gap:var(--annual-square-gap);}
+.heat-months {grid-column:2;display:grid;color:var(--muted);}
+.heat-months small {line-height:1;}
+.heat-weekdays,.heatmap[data-period="annual"] .heat-days {grid-template-rows:repeat(7,var(--square-side));row-gap:var(--annual-square-gap);}
+.heat-weekdays {display:grid;grid-column:1;color:var(--muted);align-items:center;}
 .heat-weekdays small {line-height:1;}
-.heat-days {grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);}
-.heat-day {border:0;padding:0;border-radius:1px;--heat-fill:var(--heat-0);background:var(--heat-fill);}
+.heat-day {min-width:0;min-height:0;border:0;padding:0;--heat-fill:var(--heat-0);background:var(--heat-fill);border-radius:1px;}
+.heatmap[data-period="rolling"] .heat-day {border-radius:var(--progress-square-radius);}
 .heat-day[data-level="1"] {--heat-fill:var(--heat-1);}
 .heat-day[data-level="2"] {--heat-fill:var(--heat-2);}
 .heat-day[data-level="3"] {--heat-fill:var(--heat-3);}
 .heat-day[data-level="4"] {--heat-fill:var(--heat-4);}
+.heat-day[aria-current="date"] {box-shadow:inset 0 0 0 var(--progress-today-stroke) var(--accent-indicator);}
+.heat-day[aria-disabled="false"]:hover {outline:1px solid var(--accent-indicator);outline-offset:-1px;cursor:pointer;}
+.heat-day:focus-visible {outline:2px solid var(--focus-ring);outline-offset:-3px;}
 .heat-day:disabled {opacity:1;background:color-mix(in srgb,var(--heat-fill) 40%,var(--panel));}

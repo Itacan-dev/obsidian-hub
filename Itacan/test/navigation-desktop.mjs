@@ -77,7 +77,7 @@ try {
   await dialog().getByRole('textbox',{name:'Quick Add',exact:true}).press('Control+Alt+I');
   await choose('Music').click();
   await dialog().getByLabel('Local music player').selectOption('Enabled');
-  await choose('This device').click();
+  await choose('Device overrides').click();
   await dialog().getByLabel('Open settings override').press('Control+Alt+J');
   await choose('Save settings').click();
   await page.getByRole('dialog',{name:'Settings',exact:true}).waitFor({state:'hidden'});
