@@ -78,10 +78,12 @@ Edit the `.folder-browser` inputs in `renderer/workspace/workspace.css`. The wor
 
 | Adjustment | Where it takes effect |
 | --- | --- |
-| `--files-tree-share`, `--files-preview-share` | Ordinary three-pane proportions. The file list takes the balance. Toggle preview to compare the same tree width and the expanded list. |
-| `--files-tree-min-em`, `--files-list-min-em`, `--files-preview-min-em` | Unitless multiples of the explorer font size. The mounted browser compares its actual width with the sum of the active minima. It can put preview below the pair, then stack all regions. Change the width slightly when inspecting a live DevTools override of the minima. |
+| `--files-tree-share`, `--files-preview-share` | Product retained 25% tree and 32% preview. The file list takes the balance. Toggle preview to compare the same tree width and the expanded list. |
+| `--files-tree-min-em`, `--files-list-min-em`, `--files-preview-min-em` | Product retained 12 / 19 / 13 multiples of the explorer font size. The mounted browser compares its actual width with the sum of the active minima. It can put preview below the pair, then stack all regions. Change the width slightly when inspecting a live DevTools override of the minima. |
 | `--files-pane-inset`, `--separator-width` | Local row/header clearance and the existing shared visual separator role. Apply a local override on the explorer when adjusting only Files. Remove the override to restore its inherited value. |
 | Preview size and motion | `main/file-preview.cjs` bounds text and images separately. The preview fade derives from half of `--panel-motion-ms` at the local expansion host. Test a visible and a hidden preview on reversal, then enable Reduced motion. |
+
+Change heading content in `renderer/workspace/file-preview.js`. The shared row inset and minimum align the filename with the folder heading and breadcrumb. The preview’s local grid column can shrink, and its heading span owns the ellipsis. Use a long filename to check a change at all three arrangements. [Renderer evidence](phase-7/implementation-7-1/refinements/README.md)
 
 ### Adjust working windows
 

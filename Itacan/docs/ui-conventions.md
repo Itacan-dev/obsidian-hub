@@ -4,13 +4,15 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.1 · Project, Resource and Files
 
-Product approved the six-batch Phase 7 roadmap and the library-default/session-override policy. The Phase 7.1 workspace implementation is submitted for visual review. [Roadmap](phase-7/README.md) · [Measurements and screenshots](phase-7/implementation-7-1/README.md)
+Product approved the Phase 7.1 implementation and verification subject to the filename heading and canonical Research refinements. Product retained the Files pane shares, minima and manual adjustment paths. The two refinements are submitted for final review. [Roadmap](phase-7/README.md) · [Original measurements](phase-7/implementation-7-1/README.md) · [Refinements and screenshots](phase-7/implementation-7-1/refinements/README.md)
 
 | Convention | Production application |
 | --- | --- |
 | A1/A4, B1/B2, C0 | Files spans the 376 / 460 px reference tracks in the ordinary arrangement. The workspace strip uses Files, Tasks, Progress in fixed order. The shared header owns the separator and creation/expansion controls. |
 | C1, MENU, SEL | The folder/title heading opens the logical workspace root. Relative crumbs preserve physical attached targets. Name, Modified and Created headings own sorting. Selection previews the eligible file in an open pane. Keyboard or double-click Open routes to the desk. The context menu owns compact explicit preview and expanded show/hide, including on the empty list. |
 | C1, D9 | Files & Data saves the expanded preview default immediately for the library. Each logical workspace may override it until library switch or restart. Pane proportions, minima and visual separators belong to the dashboard. The independent desk uses its own draggable divider. |
+| C1 / TYPO-08 | The selected filename occupies the preview's heading row, including when its content type has no preview. Empty selection shows **Preview**. At a narrow width, the visible name ellipsizes and the full heading remains accessible. |
+| E1–E4 / Resource identity | The Research card, artwork, headings, selectors and live record routes use the physical Research workspace. A separate legacy folder retains its literal name and identity. History can display an original pledge or captured Plan route while filtering and opening through current workspace paths. |
 | C3, C6, MOTION-04 | Workspace Tasks retains disclosure and replaces its presentation. Workspace Progress uses the scoped rolling month or year-filtered annual list. Files preserves its live tree and list throughout the 220 ms frame and applies the 110 ms treatment only to a visible preview. |
 
 ## Reading and updating an entry

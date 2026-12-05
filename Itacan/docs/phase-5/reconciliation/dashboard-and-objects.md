@@ -1,5 +1,7 @@
 # Dashboard, expanded panels and shared objects
 
+The Phase 7.1 Product decision supersedes the physical Resource alias described in the Phase 5 investigation below. The card now targets canonical Research and an eligible legacy-only library migrates on opening. [Current storage policy and evidence](../../phase-7/implementation-7-1/refinements/README.md)
+
 **December 4 standalone target.** The 27 November Hub control matrix and the [original Phase 5 inventories](../screens-and-panels.md) explain the reference application. The approved target changes placements, some interactions and several feature boundaries. The observations below come from the ordinary source tree and [retained mounted captures](../catalogue.md). The earlier Hub synthetic Project has sparse artwork. Source geometry and timings below are authored values, not measurements taken from Product screenshots.
 
 ## Shell, search and global actions · A1–A4

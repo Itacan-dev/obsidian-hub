@@ -26,6 +26,8 @@ The router moves one navigation group between the full dashboard and desk. Each 
 
 ## Phase 7.1 workspace panels and Files
 
+The preview shares the explorer heading row with the tree and breadcrumb. Its single heading uses the selected filename or **Preview** for an empty selection. The complete filename supplies the accessible heading and native title while the visible text can ellipsize. The compact preview window puts the filename in its shared window title. Product retained the pane proportions and minima. [Heading owner](../renderer/workspace/file-preview.js) · [Measured layouts](phase-7/implementation-7-1/refinements/README.md)
+
 Project and Resource reuse the dashboard expansion controller and panel headers in Files, Tasks, Progress order. Files keeps a live explorer throughout the spatial transition. A local preview reads the selected file through the current library session and Oath scope. Text stays inert and image URLs belong to the displaying reader. The library stores the preview default. The open session owns temporary overrides keyed by logical workspace. Workspace Tasks and Progress use the Home components with a workspace argument. [Workspace composition](../renderer/workspace/workspace.js) · [Preview reader](../main/file-preview.cjs) · [Manual adjustment](ui.md#adjust-dashboard-files) · [Renderer review](phase-7/implementation-7-1/README.md)
 
 ## Phase 5.2 panel construction
@@ -56,7 +58,7 @@ Workspaces owns its card nodes, status, disclosure and scroll positions. Its exp
 
 ## Phase 6.1 collections and task rows
 
-Home supplies live Project and Resource cards to the existing expansion host. It calculates Project order within each Plan tier from the current status, saved Custom order and selected sort. The Project drag owner moves the real slot for preview and commits through the workspace service on accepted release. The library resolves logical Research to a physical directory for the card catalogue. Navigation and work records still use real paths. [Home](../renderer/home/home.js) · [Pointer and keyboard reorder](../renderer/home/project-reorder.js) · [Resource resolution](../main/library.cjs)
+Home supplies live Project and Resource cards to the existing expansion host. It calculates Project order within each Plan tier from the current status, saved Custom order and selected sort. The Project drag owner moves the real slot for preview and commits through the workspace service on accepted release. The Research card opens `Resources/Research`. Additional physical Resource folders keep their own names, routes and records. [Home](../renderer/home/home.js) · [Pointer and keyboard reorder](../renderer/home/project-reorder.js) · [Resource resolution](../main/library.cjs)
 
 The Tasks feature derives eligible groups, civil-date labels, Plan/Oath relevance and context-relative routes. The row owns its controls and disclosure. Compact and expanded collections use the same live rows through the Phase 5 host. The stored Task and Oath operations supply mutations. Home and full workspaces read their respective grouping choices from portable settings. Successful full Project visits update a library-local list through the existing workspace visit operation. Custom orders remain independent of that list. [Task presentation](../renderer/tasks/task-presentation.js) · [Row controls](../renderer/tasks/tasks.js) · [Workspace operations](../main/workspaces.cjs)
 

@@ -4,6 +4,8 @@
 
 ## Phase 7.1 Project, Resource and Files
 
+The final refinement record includes the built-renderer heading measurements, Resource identity across production consumers, an actual process interruption during migration and collision/retry checks. It also distinguishes current navigable paths from captured evidence. [Migration report and six screenshots](phase-7/implementation-7-1/refinements/README.md)
+
 The Phase 7.1 record covers the ordinary production renderer, disposable Project and Resource libraries, workspace authorization, preview reads, dashboard dimensions and transition behavior. [Review, gallery and qualifications](phase-7/implementation-7-1/README.md)
 
 ## Phase 6.3c Home Plan and visual refinement

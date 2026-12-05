@@ -1,0 +1,235 @@
+{
+  "screens": [
+    "preview-filename.png",
+    "preview-empty.png",
+    "preview-below.png",
+    "preview-stacked.png",
+    "history-pledge.png",
+    "collision-folders.png"
+  ],
+  "geometry": [
+    {
+      "condition": "ordinary filename",
+      "layout": "columns",
+      "viewport": 1440,
+      "outerOverflow": 0,
+      "regions": [
+        {
+          "x": 33,
+          "y": 511.03125,
+          "width": 339.75,
+          "height": 795
+        },
+        {
+          "x": 372.75,
+          "y": 511.03125,
+          "width": 584.375,
+          "height": 795
+        },
+        {
+          "x": 957.125,
+          "y": 511.03125,
+          "width": 434.875,
+          "height": 795
+        }
+      ],
+      "heads": [
+        {
+          "x": 33,
+          "y": 511.03125,
+          "width": 339.75,
+          "height": 44
+        },
+        {
+          "x": 373.75,
+          "y": 511.03125,
+          "width": 583.375,
+          "height": 44
+        },
+        {
+          "x": 958.125,
+          "y": 511.03125,
+          "width": 433.875,
+          "height": 44
+        }
+      ],
+      "label": "Sampling protocol.md",
+      "fullTitle": "Sampling protocol.md",
+      "ellipsized": false,
+      "headingCount": 1
+    },
+    {
+      "condition": "empty selection",
+      "layout": "columns",
+      "viewport": 1440,
+      "outerOverflow": 0,
+      "regions": [
+        {
+          "x": 33,
+          "y": 511.03125,
+          "width": 339.75,
+          "height": 795
+        },
+        {
+          "x": 372.75,
+          "y": 511.03125,
+          "width": 584.375,
+          "height": 795
+        },
+        {
+          "x": 957.125,
+          "y": 511.03125,
+          "width": 434.875,
+          "height": 795
+        }
+      ],
+      "heads": [
+        {
+          "x": 33,
+          "y": 511.03125,
+          "width": 339.75,
+          "height": 44
+        },
+        {
+          "x": 373.75,
+          "y": 511.03125,
+          "width": 583.375,
+          "height": 44
+        },
+        {
+          "x": 958.125,
+          "y": 511.03125,
+          "width": 433.875,
+          "height": 44
+        }
+      ],
+      "label": "Preview",
+      "fullTitle": "Preview",
+      "ellipsized": false,
+      "headingCount": 1
+    },
+    {
+      "condition": "constrained filename",
+      "layout": "preview-below",
+      "viewport": 620,
+      "outerOverflow": 0,
+      "regions": [
+        {
+          "x": 17,
+          "y": 260.03125,
+          "width": 168,
+          "height": 472.390625
+        },
+        {
+          "x": 185,
+          "y": 260.03125,
+          "width": 403,
+          "height": 472.390625
+        },
+        {
+          "x": 17,
+          "y": 732.421875,
+          "width": 571,
+          "height": 322.609375
+        }
+      ],
+      "heads": [
+        {
+          "x": 17,
+          "y": 260.03125,
+          "width": 168,
+          "height": 44
+        },
+        {
+          "x": 186,
+          "y": 260.03125,
+          "width": 402,
+          "height": 44
+        },
+        {
+          "x": 17,
+          "y": 733.421875,
+          "width": 571,
+          "height": 36
+        }
+      ],
+      "label": "Winter monitoring — downstream sediment sampling and instrument calibration observations.md",
+      "fullTitle": "Winter monitoring — downstream sediment sampling and instrument calibration observations.md",
+      "ellipsized": true,
+      "headingCount": 1
+    },
+    {
+      "condition": "constrained filename",
+      "layout": "stacked",
+      "viewport": 460,
+      "outerOverflow": 0,
+      "regions": [
+        {
+          "x": 17,
+          "y": 209.03125,
+          "width": 411,
+          "height": 209.546875
+        },
+        {
+          "x": 17,
+          "y": 418.578125,
+          "width": 411,
+          "height": 392.109375
+        },
+        {
+          "x": 17,
+          "y": 810.6875,
+          "width": 411,
+          "height": 297.34375
+        }
+      ],
+      "heads": [
+        {
+          "x": 17,
+          "y": 209.03125,
+          "width": 411,
+          "height": 36
+        },
+        {
+          "x": 17,
+          "y": 419.578125,
+          "width": 411,
+          "height": 44
+        },
+        {
+          "x": 17,
+          "y": 811.6875,
+          "width": 411,
+          "height": 36
+        }
+      ],
+      "label": "Winter monitoring — downstream sediment sampling and instrument calibration observations.md",
+      "fullTitle": "Winter monitoring — downstream sediment sampling and instrument calibration observations.md",
+      "ellipsized": true,
+      "headingCount": 1
+    }
+  ],
+  "checks": [
+    "new library via native picker, four physical Resources and bundled Research artwork",
+    "relative attached breadcrumb, aligned heading row, one accessible filename, empty fallback, compact dialog focus return and responsive long filename",
+    "Research card, workspace title, task location picker, active Plan, Oath selection, report editor, scoped History and Statistics",
+    "unchanged legacy Markdown link and embedded image resolve in the production document desk",
+    "normal reconnect on full Electron restart retains the exact migrated metadata bytes",
+    "collision notice and separate routes display distinct same-name documents",
+    "in a dual-root Oath the pledged physical document opens and the other same-name document and link are denied"
+  ],
+  "errors": [],
+  "bundledExample": {
+    "researchTabs": [
+      "Resources/Research/Papers/Hello.md",
+      "Resources/Research/Papers/Sampling protocol.md"
+    ],
+    "migrationNeeded": false
+  },
+  "served": {
+    "app.js": "3842df65d2414b3db9efe4c277035d70063547c92a6438b9517a6cecf93bb81c",
+    "app.css": "d4bc7e4a4b5caaec18d6c3e6109556556cec2b028eb4d76a1a686bff946d7c20",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "electron": "45.4.1"
+}

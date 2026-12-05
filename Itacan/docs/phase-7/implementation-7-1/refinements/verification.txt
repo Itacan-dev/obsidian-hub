@@ -1,0 +1,32 @@
+npm.cmd run build
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+Exit 0.
+
+npm.cmd test (selected lines from the full run, Windows canonical Temp)
+✔ one Resource move preserves identity, document bytes, authored text and captured evidence (420.8731ms)
+✔ dual physical directories retain two identities, independent records and same-name files (213.57ms)
+✔ a Plan boundary elapsed before reopening captures its original route and activates the scheduled identity (182.5137ms)
+✔ an outstanding and a fulfilled-but-continuing Oath keep their exact access until exit and reopen (185.4594ms)
+✔ recovery drafts defer the rename and another device recovers its draft at the migrated document (150.7999ms)
+✔ a saved destination layout defers the rename without coalescing either workspace (110.29ms)
+✔ a marker-only legacy library can migrate its files with no pre-existing work record (26.8688ms)
+✔ a version one scheduled Oath retains its owner and the exact pre-upgrade evidence survives migration (41.5579ms)
+✔ a refused folder rename leaves original records and files available for a clean retry (123.3311ms)
+✔ a process terminated after the physical rename rolls forward exactly once and preserves divergent metadata (318.4508ms)
+ℹ tests 77
+ℹ suites 0
+ℹ pass 77
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1997.8779
+
+node docs/phase-7/implementation-7-1/review.mjs preview oath
+Checking preview
+Checking oath
+Passed preview, oath
+
+node test/recovery.desktop.mjs
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 873, filename: 213, repeatBody: 830, repeatFilename: 215 }

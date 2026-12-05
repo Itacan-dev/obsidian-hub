@@ -5,13 +5,12 @@ import {openLibrary} from '../../../main/library.cjs';
 import {LibraryWork} from '../../../main/work.cjs';
 import {samplePdf} from '../../../test/sample-pdf.mjs';
 
-export const project='Projects/River transects', resource='Resources/Literature';
+export const project='Projects/River transects', resource='Resources/Research';
 export const nested='Field records', attached=resource+'/'+nested, local=project+'/'+nested;
 export const now=+new Date(2026,11,5,10);
 export async function makeFixture(dir){
   await fs.mkdir(dir);
   const library=await openLibrary(dir,true);
-  await fs.mkdir(path.join(dir,resource));
   const store=new LibraryWork(library,false,{now:()=>now});
   const category=await store.command('category','save',{name:'Field studies',folders:[]});
   await store.command('category','create-project',{name:'River transects',categoryId:category.projectCategories[0].id});

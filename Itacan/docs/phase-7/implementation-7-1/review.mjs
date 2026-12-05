@@ -96,7 +96,7 @@ async function captureReview(){
   assert.ok(await page.locator('.file-row[aria-selected=true]').count()>=3);await row(fixture.note).click();
   await folder(attached);await row(attached+'/Reference table.md').waitFor();
   assert.equal(await page.locator('.dashboard-heading h1').innerText(),'River transects');
-  const crumbs=await page.locator('.folder-crumbs').innerText();assert.ok(!crumbs.includes('River transects')&&!crumbs.includes('Resources/Literature'));
+  const crumbs=await page.locator('.folder-crumbs').innerText();assert.ok(!crumbs.includes('River transects')&&!crumbs.includes(resource));
   await tree(project).press('Enter');await row(project+'/Survey brief.md').waitFor();
   await folder(local);await row(fixture.note).click();assert.equal(await page.locator('.desk').count(),0);
   await row(fixture.note).press('Enter');await page.locator('.desk').waitFor();
@@ -116,7 +116,7 @@ async function checkContent(){
   await row(local+'/Damaged text.txt').click();await previewText('Could not read this file.');
   await row(local+'/Sampling site.jpg').click();await preview().locator('img').waitFor();
   await page.waitForFunction(()=>document.querySelector('.file-preview-pane img')?.naturalWidth>0);
-  await fs.unlink(path.join(library,local,'Unavailable.txt'));await row(local+'/Unavailable.txt').click();await preview().getByText(/unavailable|missing/i).first().waitFor();
+  await fs.unlink(path.join(library,local,'Unavailable.txt'));await row(local+'/Unavailable.txt').click();await preview().locator('[data-status=missing]').waitFor();
   await app.evaluate(()=>{globalThis.holdPreview='Station 09.md';});await row(local+'/Station 09.md').click();
   for(let n=0;!(await app.evaluate(()=>!!globalThis.releaseRead));n++){if(n>100)throw Error('Delayed preview read was not reached');await new Promise(r=>setTimeout(r,15));}
   await row(fixture.note).click();await previewText('upstream gauge is stable');

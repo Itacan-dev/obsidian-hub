@@ -53,6 +53,16 @@ Within a theme, CSS owns aesthetic values. A theme selector can override foundat
 
 ## Storage decisions
 
+### Research workspace identity
+
+`Resources/Research` is the canonical physical root. The library enumerates fixed cards by their real directory names and exposes every other Resource directory separately. The renderer derives workspace labels from physical paths. The bundled art key is `research` and the asset is `assets/research.jpg`. Report pickers and Statistics enumerate both fixed and additional Resources, as do the other destination selectors. [Library catalogue](../main/library.cjs) · [Card art](../renderer/workspace/artwork.js)
+
+On the first validated work read, the library queue recovers pending operations and reconciles elapsed Plan and Oath boundaries. For a safe legacy-only library, it applies the existing path rewrite to the next work state, validates it and journals the directory identity, original work digest and proposed metadata. One directory rename and the usual move recovery commit the new routes and the portable `researchFolderMigrated` receipt. An interrupted or divergent operation uses the same recovery checks as other managed moves. An outstanding Oath, unresolved device draft or conflicting destination record keeps its physical routes until a safe reopen. [Migration](../main/research-resource.cjs) · [Work transaction](../main/work.cjs) · [Journal](../main/recovery.cjs)
+
+Plan history keeps captured labels and routes alongside the current navigable reference. Report evidence and immutable Oath terms keep their recorded values. Timed Oath history can store `workspaceRoutes` for current filtering and permission checks separately from the original pledged workspaces. A migrated library can resolve a former-root link or inline image in authored Markdown and recover a device draft under its previous key. A physical legacy directory takes precedence over that link compatibility. [Domain checks and collision policy](phase-7/implementation-7-1/refinements/README.md)
+
+### Document and work records
+
 Documents keep their file identity. Structured records use library-relative paths for file and workspace references, and UUIDs for tasks, captures and Plan entries. A managed move updates these references together. An active Plan looks up the current task when displayed. Manual finish snapshots titles, routes and completion state. A day-end snapshot records the Plan’s original midnight and leaves an unobserved task outcome unknown. Managed moves update the live navigation target while preserving the captured route. Recurrence advances a civil date by a daily or weekly interval when a task is completed. Each occurrence can create one successor.
 
 Project display order is saved per status in `projectOrder`. Each workspace can save its top-level folder order in `explorers[path].order`. Both use library-relative paths and share the existing managed move updates. The file listing keeps its own sort order.
