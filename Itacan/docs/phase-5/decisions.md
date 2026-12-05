@@ -2,6 +2,8 @@
 
 ## Current standalone decisions · 5 December 2026
 
+**Phase 5.3 accepted.** Retain the shared working-window architecture, the 32 px icon and 12 px gap, and existing separator clearances. The identified individual window calibrations remain provisional. Product authorized Phase 5.4 using Home Workspaces and Tasks to prove the two motion treatments. [Window review](implementation-5-3/README.md) · [Inherited Inbox timestamp clipping](implementation-5-4/inbox.md)
+
 **Phase 5.2 accepted.** Product approved the existing panel-header appearance, semantic mappings, separator dimensions and responsive behavior. Dashboard track dimensions remain provisional. Product authorized Phase 5.3 working-window chrome. Its measured window dimensions, identity treatment and responsive examples are submitted for review. [Panel evidence](implementation-5-2/README.md) · [Window evidence](implementation-5-3/README.md)
 
 **Phase 5.1 accepted, 4 December 2026.** Product retained the shell composition and bottom-bar appearance, deferred track calibration until review with reconstructed panel contents, and commissioned the compact B1–B3 implementation. [Phase 5.2 evidence](implementation-5-2/README.md)

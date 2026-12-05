@@ -1,0 +1,40 @@
+[
+  {
+    "phase": "5-2",
+    "revision": "ea1e83d4944d3ac80606df48c97c31a70cc9479f",
+    "served": {
+      "app.js": "7f4acdeeb0cad8f450c967f44376f60f72def3037a7f557b7c5ceb2a82521ff2",
+      "app.css": "1745df0a14f0c49c0ca4802f7054f5ab2842f1f7c650dbfe337a82653fa6e479",
+      "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+    },
+    "geometry": {
+      "rowHeight": 37.296875,
+      "rowWidth": 422.09375,
+      "stampTop": 28.296875,
+      "stampHeight": 16.796875,
+      "glyphBottom": 44.296875,
+      "clipAt": 36.296875,
+      "overflow": "hidden",
+      "listHeight": 456
+    }
+  },
+  {
+    "phase": "5-3",
+    "revision": "ce26118f9d8ee7a04d2f1d80324fe936a83e65d2",
+    "served": {
+      "app.js": "0a9cf0bb06e6c7d19173741301e9e6e35e151d37a2d768ef4a7ccddc9c1bd492",
+      "app.css": "5b1aa3756667c4c59a4dfa0302fc345a3719a2edb795cceeb2d1ad3268ca3c84",
+      "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+    },
+    "geometry": {
+      "rowHeight": 37.296875,
+      "rowWidth": 422.09375,
+      "stampTop": 28.296875,
+      "stampHeight": 16.796875,
+      "glyphBottom": 44.296875,
+      "clipAt": 36.296875,
+      "overflow": "hidden",
+      "listHeight": 456
+    }
+  }
+]

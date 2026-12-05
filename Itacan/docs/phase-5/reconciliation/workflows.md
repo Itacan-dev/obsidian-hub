@@ -53,6 +53,8 @@ Commission Regular migration together with a real Plan scheduler and the permiss
 
 ## Capture, location and Inbox · D6–D7
 
+**D7 reconstruction item.** Provide enough row height to show both the title and timestamp. Under a populated list the 5.2 and 5.3 renderers both clipped the last 8 px of the timestamp text range. Recheck a full row, a partially visible viewport-edge row and enlarged text when reconstructing Inbox. [Matched captures and measurements](../implementation-5-4/inbox.md)
+
 | Contract | Current assets and differences | Proposed owner and consumer check |
 | --- | --- | --- |
 | Quick Add | Standalone already has a 90 px editor, three destination actions, staged/text modes, draft checkpoints, Choose files/more, Clear/Send and per-item removal. Staged metadata currently records ID/name/time and the renderer draws text/remove. Hub has richer attachment presentation and keeps generated note titles out of the location UI. Standalone currently inserts a read-only Name field for the single Quick Add note. | Keep capture transaction, native file selection and actual task editor. Remove the redundant Quick Add title field while still computing a name. Show attachment name, size and appropriate thumbnail/fallback using authorized staged-file data. Verify two captures at the same clock minute, failed writes and removal of only the staged copy. |

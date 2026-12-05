@@ -1,5 +1,7 @@
 # Phase 5.3 · Working-window chrome
 
+**Product approved the implementation on 5 December 2026**, including the architecture, 32 px identity icons, 12 px icon gap and both separator clearances. The previously provisional window dimensions retain that status. The clipped timestamp in the ordinary Inbox capture also appears in the preceding approved renderer. [Paired measurement and disposition](../implementation-5-4/inbox.md)
+
 **Ready for Product review, 5 December 2026.** Name sizes to its fields, Inbox keeps a working area as items and selection change, and Statistics retains its header filters with no action footer. All three use the existing native dialog. Product's Phase 5.2 approval covers its panel appearance, semantic mappings, separator dimensions and responsive behavior. Dashboard track dimensions remain provisional. [D1 specification](../reconciliation/product-specification.md#d1-common-anatomy-and-sizing) · [Adjustment guide](../../ui.md#adjust-working-windows)
 
 The production commit is `2dfbcf3348aaaf2a61c72d73df28166bfe77fbf5` on `investigation/phase-5-structure`. Its renderer tree is `2a1c4fa5ee77ba0de1b969553faf4817bc75adb1`. The before run matched the three served assets from the approved Phase 5.2 package at `ea1e83d4944d3ac80606df48c97c31a70cc9479f`. Both runs used the ordinary checkout, Electron 45.4.1 on Windows, Classic Light, 100% zoom and disposable standalone data. [Before](before.json) · [After](results.json) · [Windows launcher](launcher.json)
