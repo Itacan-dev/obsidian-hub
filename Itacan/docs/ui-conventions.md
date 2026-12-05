@@ -60,6 +60,15 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 
 The host owns expansion, switch, reversal, return focus and cleanup. The header uses complementary half-duration fades. Workspaces keeps its cards live and clips the moving frame. Tasks replaces its presentation and uses the same two fades for the body. Features own scroll and disclosure. The window rules, compact panel rule, dashboard tracks and expansion timing have separate adjustment paths. [Host](../renderer/ui/panel-expansion.js) · [Manual adjustment](ui.md#adjust-dashboard-expansion) · [Measurements and captures](phase-5/implementation-5-4/README.md)
 
+## Phase 6.1 Workspaces and Tasks reconstruction
+
+| Convention | Production application submitted for review |
+| --- | --- |
+| E1–E4 / TYPO-08 / SPACE-07 | Compact and expanded Workspaces use the same mounted cards. The Project face has a right diagonal with wrapped title, category status and real Plan relevance. Each Resource keeps its whole fixed label and one derived square-art inset. Design-height changes propagate to the three full dashboards. [Card owner](../renderer/home/home.js) · [Layout](../renderer/home/home.css) |
+| E3 / MOTION-01–05 | Project hover, drag feedback and neighbor interpolation are a scoped exception. Custom sorting allows center-crossing reorder within the current status and Plan tier. A drop commits through the workspace service. Cancellation restores the previous order. Effective Reduced keeps direct manipulation available. [Project reorder](../renderer/home/project-reorder.js) |
+| E5–E7 / C3 / BORDER | Task rows use a first-line checkbox, title, right-aligned date and context-sensitive location. Disclosed steps belong to the parent row. Adjacent row strokes can be removed independently. The final separator default awaits Product comparison. [Tasks](../renderer/tasks/tasks.js) · [Matched screenshots and measurements](phase-6/implementation-6-1/README.md) |
+| B2 / D9 | Settings owns the working Project sort and Task grouping selectors. Phase 6.1 keeps both in the current library session. Durable preference scope and the category-creation cutover have explicit decision gates. [Dependency and Product decision record](phase-6/implementation-6-1/dependencies.md) |
+
 ## Approved iconography
 
 On 3 December 2026, product confirmed final visual approval after reviewing all thirteen screenshots. ICON-01 through ICON-06 and all nine associated product decisions are closed. [Implementation evidence and scoped exceptions](phase-4e/implementation-review/README.md) · [Manual edits](ui.md#adjust-iconography) · [Investigation baseline](phase-4e/README.md)

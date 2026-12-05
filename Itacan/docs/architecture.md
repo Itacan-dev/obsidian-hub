@@ -1,5 +1,7 @@
 # Product and source map
 
+The Phase 6.1 Home collections use a Project-specific reorder owner and the existing dashboard expansion host. Tasks owns the shared row and the projection of eligible Tasks into groups. Settings supplies session display choices. The [design-system source map](design-system.md#phase-61-collections-and-task-rows) and [Product decision record](phase-6/implementation-6-1/dependencies.md) identify their respective owners.
+
 For shared renderer ownership, consult the [design-system architecture](design-system.md), [convention registry](ui-conventions.md), and [manual adjustment guide](ui.md).
 
 Phase 4B routes UI text through the active theme’s nine typography roles. The document renderer owns the separate prose, heading and source mappings. [Typography ownership and review](phase-4b/implementation/README.md)

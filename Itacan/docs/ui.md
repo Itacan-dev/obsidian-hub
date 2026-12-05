@@ -4,6 +4,22 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust Project and Resource cards
+
+The shared dashboard derives both tracks from the card budget. Edit `--project-card-growth` or `--resource-card-height` at the layout owner when changing a design height. Inspect Home, a full Project and a full Resource with the same viewport and density. Check both compact rows with Resources closed. [Dashboard geometry](../renderer/ui/shared.css) · [Measured adjustments](phase-6/implementation-6-1/README.md)
+
+| What to adjust | Local edit point |
+| --- | --- |
+| Project artwork | In the Home card CSS, `--project-art-coverage` sets the right-hand image width and derives the text region. `--project-diagonal-cut` sets the top cut as a fraction of that image. `--project-art-crop` changes the photograph's object position. Inspect the narrow card container rule as well as an expanded four-column row. |
+| Project text and gallery | `--project-text-inset` and `--project-text-block` locate title/category text. `--project-column-min` controls when the expanded grid drops a column. `--gallery-clearance` leaves room for focus and the hover face. The gallery gap remains the ordinary spacing step. |
+| Resource artwork | `--resource-art-preferred` is the preferred square side. The Resource card owns `--resource-art-min` and `--resource-art-crop`. Top, bottom and leading insets derive from (outer card height − actual square side) / 2. Inspect all four names with large text before accepting a new minimum. |
+
+Hover changes the inner face. The focus target and reorder slot retain their measured rectangles. The Project reorder code owns pointer pickup, center crossing, neighboring movement and release. Effective Reduced suppresses optional motion while the drag continues to track the pointer. [Card CSS](../renderer/home/home.css) · [Reorder owner](../renderer/home/project-reorder.js)
+
+### Adjust the Tasks list
+
+Set `--task-row-separator-width` on a live `.task-list` to `0px` to remove individual row lines, or to a CSS border width to show them. Remove the override to restore the current source value. This control is scoped to adjacent Task rows within a group. Group rules, panel-header dividers, window rules and Files rows have their own owners. `--task-row-inset` and `--task-row-column-gap` control alignment separately. Compare the same open step list in both Classic schemes. [Task CSS](../renderer/tasks/tasks.css) · [Matched review images](phase-6/implementation-6-1/README.md)
+
 ### Adjust the Phase 5.1 dashboard
 
 The following values are provisional CSS pixels. Edit the card inputs at the root of [shared.css](../renderer/ui/shared.css). The same file owns the derived rows in `.dashboard-panels`. The real consumers and the checks for undoing each edit are in the [renderer review](phase-5/implementation-5-1/README.md).

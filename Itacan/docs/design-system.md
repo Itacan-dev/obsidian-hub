@@ -50,6 +50,12 @@ The host owns the requested destination, spatial effects, keyboard return and th
 
 Workspaces owns its card nodes, status, disclosure and scroll positions. Its expanded Project grid uses the available height above Resources. Tasks owns its eligibility rules, rows, disclosures and scroll position. It replaces the list presentation using the same real controls. The host gives the task body its replacement fades. Filing, task completion and editing keep their normal operation owners. [Collection CSS](../renderer/home/home.css) · [Tasks projection](../renderer/tasks/tasks.js) · [Verified and pending families](phase-5/implementation-5-4/README.md)
 
+## Phase 6.1 collections and task rows
+
+Home supplies live Project and Resource cards to the existing expansion host. It calculates Project order within each Plan tier from the current status, saved Custom order and selected sort. The Project drag owner moves the real slot for preview and commits through the workspace service on accepted release. The library resolves logical Research to a physical directory for the card catalogue. Navigation and work records still use real paths. [Home](../renderer/home/home.js) · [Pointer and keyboard reorder](../renderer/home/project-reorder.js) · [Resource resolution](../main/library.cjs)
+
+The Tasks feature derives eligible groups, civil-date labels, Plan/Oath relevance and context-relative routes. The row owns its controls and disclosure. Both compact and expanded collections use the same live rows through the Phase 5 host. The stored Task and Oath operations supply mutations. Session display choices live beside the library session and route, outside the persisted work settings. [Task presentation](../renderer/tasks/task-presentation.js) · [Row controls](../renderer/tasks/tasks.js) · [Session decisions](phase-6/implementation-6-1/dependencies.md)
+
 ## Source organization and dependency direction
 
 Phase 3 implemented the foundation, theme, appearance and laboratory owners below. Later composition and feature migrations keep their proposal status.

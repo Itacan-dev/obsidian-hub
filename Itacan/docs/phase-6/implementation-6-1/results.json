@@ -1,0 +1,1453 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "2f9ef870b1a540ced99b316be514bbfd82996a06e72fb7d222d82ac416a3d126",
+    "app.css": "847494039ca8db7c93127a52d8a8cd417275f94373fc366ec1f37c160ff71ec8",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "fixture": {
+    "projects": 25,
+    "tasks": 26
+  },
+  "cards": {
+    "base": {
+      "tracks": [
+        376,
+        460
+      ],
+      "height": 848,
+      "project": {
+        "width": 273.44,
+        "height": 138,
+        "art": 152,
+        "clip": "polygon(30% 0px, 100% 0px, 100% 100%, 0px 100%)",
+        "crop": "50% 50%",
+        "textLeft": 17,
+        "textOverlap": -4.02,
+        "lineHeight": 20.8,
+        "visibleTextHeight": 83.19,
+        "title": "Northern canopy observation and seasonal habitat survey",
+        "category": "No category",
+        "accessibleName": "Northern canopy observation and seasonal habitat survey"
+      },
+      "columns": 24,
+      "resource": [
+        {
+          "name": "Knowledge",
+          "side": 81.59,
+          "height": 81.59,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Research",
+          "side": 90,
+          "height": 90,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            14,
+            14,
+            14
+          ],
+          "fits": true,
+          "centerError": -0.51,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Explorations",
+          "side": 62.44,
+          "height": 62.44,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            27.78,
+            27.78,
+            27.78
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Inspiration",
+          "side": 87.25,
+          "height": 87.25,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            15.38,
+            15.38,
+            15.38
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        }
+      ]
+    },
+    "art": {
+      "tracks": [
+        376,
+        460
+      ],
+      "height": 848,
+      "project": {
+        "width": 273.44,
+        "height": 138,
+        "art": 173.72,
+        "clip": "polygon(45% 0px, 100% 0px, 100% 100%, 0px 100%)",
+        "crop": "30% 65%",
+        "textLeft": 22,
+        "textOverlap": -4.02,
+        "lineHeight": 20.8,
+        "visibleTextHeight": 83.19,
+        "title": "Northern canopy observation and seasonal habitat survey",
+        "category": "No category",
+        "accessibleName": "Northern canopy observation and seasonal habitat survey"
+      },
+      "columns": 24,
+      "resource": [
+        {
+          "name": "Knowledge",
+          "side": 81.59,
+          "height": 81.59,
+          "cardHeight": 118,
+          "crop": "25% 35%",
+          "insets": [
+            18.2,
+            18.2,
+            18.2
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Research",
+          "side": 90,
+          "height": 90,
+          "cardHeight": 118,
+          "crop": "25% 35%",
+          "insets": [
+            14,
+            14,
+            14
+          ],
+          "fits": true,
+          "centerError": -0.51,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Explorations",
+          "side": 62.44,
+          "height": 62.44,
+          "cardHeight": 118,
+          "crop": "25% 35%",
+          "insets": [
+            27.78,
+            27.78,
+            27.78
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Inspiration",
+          "side": 87.25,
+          "height": 87.25,
+          "cardHeight": 118,
+          "crop": "25% 35%",
+          "insets": [
+            15.38,
+            15.38,
+            15.38
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        }
+      ]
+    },
+    "smaller": {
+      "tracks": [
+        376,
+        460
+      ],
+      "height": 848,
+      "project": {
+        "width": 273.44,
+        "height": 138,
+        "art": 152,
+        "clip": "polygon(30% 0px, 100% 0px, 100% 100%, 0px 100%)",
+        "crop": "50% 50%",
+        "textLeft": 17,
+        "textOverlap": -4.02,
+        "lineHeight": 20.8,
+        "visibleTextHeight": 83.19,
+        "title": "Northern canopy observation and seasonal habitat survey",
+        "category": "No category",
+        "accessibleName": "Northern canopy observation and seasonal habitat survey"
+      },
+      "columns": 24,
+      "resource": [
+        {
+          "name": "Knowledge",
+          "side": 72,
+          "height": 72,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            23,
+            23,
+            23
+          ],
+          "fits": true,
+          "centerError": -0.51,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Research",
+          "side": 72,
+          "height": 72,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            23,
+            23,
+            23
+          ],
+          "fits": true,
+          "centerError": -0.51,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Explorations",
+          "side": 62.44,
+          "height": 62.44,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            27.78,
+            27.78,
+            27.78
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Inspiration",
+          "side": 72,
+          "height": 72,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            23,
+            23,
+            23
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        }
+      ]
+    },
+    "adjusted": {
+      "tracks": [
+        404,
+        488
+      ],
+      "height": 904,
+      "project": {
+        "width": 273.44,
+        "height": 148,
+        "art": 152,
+        "clip": "polygon(30% 0px, 100% 0px, 100% 100%, 0px 100%)",
+        "crop": "50% 50%",
+        "textLeft": 17,
+        "textOverlap": -4.02,
+        "lineHeight": 20.8,
+        "visibleTextHeight": 103.98,
+        "title": "Northern canopy observation and seasonal habitat survey",
+        "category": "No category",
+        "accessibleName": "Northern canopy observation and seasonal habitat survey"
+      },
+      "columns": 24,
+      "resource": [
+        {
+          "name": "Knowledge",
+          "side": 73.59,
+          "height": 73.59,
+          "cardHeight": 126,
+          "crop": "50% 50%",
+          "insets": [
+            26.2,
+            26.2,
+            26.2
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Research",
+          "side": 90,
+          "height": 90,
+          "cardHeight": 126,
+          "crop": "50% 50%",
+          "insets": [
+            18,
+            18,
+            18
+          ],
+          "fits": true,
+          "centerError": -0.51,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Explorations",
+          "side": 54.44,
+          "height": 54.44,
+          "cardHeight": 126,
+          "crop": "50% 50%",
+          "insets": [
+            35.78,
+            35.78,
+            35.78
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Inspiration",
+          "side": 79.25,
+          "height": 79.25,
+          "cardHeight": 126,
+          "crop": "50% 50%",
+          "insets": [
+            23.38,
+            23.38,
+            23.38
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        }
+      ]
+    },
+    "hiddenTracks": [
+      404,
+      488
+    ],
+    "paired": [
+      [
+        18,
+        515
+      ],
+      [
+        18,
+        679
+      ],
+      [
+        312,
+        515
+      ]
+    ],
+    "perRoute": {
+      "Northern canopy observation and seasonal habitat survey": [
+        404,
+        488
+      ],
+      "Research": [
+        404,
+        488
+      ]
+    },
+    "narrow": {
+      "tracks": [
+        376,
+        376,
+        376,
+        460,
+        460
+      ],
+      "height": 845,
+      "project": {
+        "width": 291.5,
+        "height": 138,
+        "art": 162.11,
+        "clip": "polygon(30% 0px, 100% 0px, 100% 100%, 0px 100%)",
+        "crop": "50% 50%",
+        "textLeft": 17,
+        "textOverlap": -4.02,
+        "lineHeight": 26.3467,
+        "visibleTextHeight": 79.03,
+        "title": "Northern canopy observation and seasonal habitat survey",
+        "category": "No category",
+        "accessibleName": "Northern canopy observation and seasonal habitat survey"
+      },
+      "columns": 2,
+      "resource": [
+        {
+          "name": "Knowledge",
+          "side": 48,
+          "height": 48,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            35,
+            35,
+            35
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Research",
+          "side": 48,
+          "height": 48,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            35,
+            35,
+            35
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Explorations",
+          "side": 48,
+          "height": 48,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            35,
+            35,
+            35
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        },
+        {
+          "name": "Inspiration",
+          "side": 48,
+          "height": 48,
+          "cardHeight": 118,
+          "crop": "50% 50%",
+          "insets": [
+            35,
+            35,
+            35
+          ],
+          "fits": true,
+          "centerError": -0.5,
+          "wrap": "nowrap"
+        }
+      ]
+    },
+    "tiers": [
+      [
+        "Projects/Northern canopy observation and seasonal habitat survey",
+        "0"
+      ],
+      [
+        "Projects/River transects",
+        "1"
+      ],
+      [
+        "Projects/Pond archive",
+        "2"
+      ],
+      [
+        "Projects/Heather field",
+        "2"
+      ],
+      [
+        "Projects/Lichen census",
+        "2"
+      ],
+      [
+        "Projects/Woodland birds",
+        "2"
+      ],
+      [
+        "Projects/Wetland acoustics",
+        "2"
+      ],
+      [
+        "Projects/Soil chemistry",
+        "2"
+      ],
+      [
+        "Projects/Meadow flowers",
+        "2"
+      ],
+      [
+        "Projects/Coastal erosion",
+        "2"
+      ],
+      [
+        "Projects/Fallen timber",
+        "2"
+      ],
+      [
+        "Projects/Field instruments",
+        "2"
+      ],
+      [
+        "Projects/Alder quadrats",
+        "2"
+      ],
+      [
+        "Projects/Alder stations",
+        "2"
+      ],
+      [
+        "Projects/Alder measurements",
+        "2"
+      ],
+      [
+        "Projects/Ash quadrats",
+        "2"
+      ],
+      [
+        "Projects/Ash stations",
+        "2"
+      ],
+      [
+        "Projects/Ash measurements",
+        "2"
+      ],
+      [
+        "Projects/Birch quadrats",
+        "2"
+      ],
+      [
+        "Projects/Birch stations",
+        "2"
+      ],
+      [
+        "Projects/Birch measurements",
+        "2"
+      ],
+      [
+        "Projects/Cedar quadrats",
+        "2"
+      ],
+      [
+        "Projects/Cedar stations",
+        "2"
+      ],
+      [
+        "Projects/Cedar measurements",
+        "2"
+      ]
+    ],
+    "motion": {
+      "Expand Workspaces": {
+        "states": [
+          {
+            "ms": 0,
+            "cards": [
+              {
+                "visible": 6,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  847.03,
+                  903.33,
+                  460
+                ],
+                "strip": [
+                  47,
+                  943.03,
+                  873.33,
+                  160
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  847.03,
+                  903.33,
+                  460
+                ],
+                "strip": [
+                  47,
+                  1147.03,
+                  873.33,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 55,
+            "cards": [
+              {
+                "visible": 12,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  566.9,
+                  1233.76,
+                  740.13
+                ],
+                "strip": [
+                  47,
+                  662.9,
+                  1203.77,
+                  429.09
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  566.9,
+                  1233.76,
+                  740.13
+                ],
+                "strip": [
+                  47,
+                  1135.99,
+                  1203.77,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 165,
+            "cards": [
+              {
+                "visible": 16,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  463.76,
+                  1355.42,
+                  843.27
+                ],
+                "strip": [
+                  47,
+                  559.76,
+                  1325.42,
+                  528.17
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  463.76,
+                  1355.42,
+                  843.27
+                ],
+                "strip": [
+                  47,
+                  1131.94,
+                  1325.42,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 216,
+            "cards": [
+              {
+                "visible": 16,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  459.05,
+                  1360.98,
+                  847.98
+                ],
+                "strip": [
+                  47,
+                  555.05,
+                  1330.98,
+                  532.69
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  459.05,
+                  1360.98,
+                  847.98
+                ],
+                "strip": [
+                  47,
+                  1131.74,
+                  1330.98,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          }
+        ],
+        "destination": [
+          {
+            "visible": 16,
+            "first": "Northern canopy observation and seasonal habitat survey",
+            "offset": [
+              0,
+              0
+            ],
+            "surface": [
+              32,
+              459.03,
+              1361,
+              848
+            ],
+            "strip": [
+              47,
+              555.03,
+              1331,
+              532.7
+            ]
+          },
+          {
+            "visible": 4,
+            "first": "Knowledge",
+            "offset": [
+              0,
+              0
+            ],
+            "surface": [
+              32,
+              459.03,
+              1361,
+              848
+            ],
+            "strip": [
+              47,
+              1131.73,
+              1331,
+              140
+            ]
+          }
+        ]
+      },
+      "Collapse Workspaces": {
+        "states": [
+          {
+            "ms": 0,
+            "cards": [
+              {
+                "visible": 16,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  459.03,
+                  1361,
+                  848
+                ],
+                "strip": [
+                  47,
+                  555.03,
+                  1331,
+                  532.7
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  459.03,
+                  1361,
+                  848
+                ],
+                "strip": [
+                  47,
+                  1131.73,
+                  1331,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 55,
+            "cards": [
+              {
+                "visible": 8,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  739.16,
+                  1030.56,
+                  567.87
+                ],
+                "strip": [
+                  47,
+                  835.16,
+                  1000.58,
+                  263.63
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  739.16,
+                  1030.56,
+                  567.87
+                ],
+                "strip": [
+                  47,
+                  1142.79,
+                  1000.58,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 165,
+            "cards": [
+              {
+                "visible": 6,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  842.3,
+                  908.91,
+                  464.73
+                ],
+                "strip": [
+                  47,
+                  938.3,
+                  878.92,
+                  164.55
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  842.3,
+                  908.91,
+                  464.73
+                ],
+                "strip": [
+                  47,
+                  1146.85,
+                  878.92,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          },
+          {
+            "ms": 216,
+            "cards": [
+              {
+                "visible": 6,
+                "first": "Northern canopy observation and seasonal habitat survey",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  847.01,
+                  903.35,
+                  460.02
+                ],
+                "strip": [
+                  47,
+                  943.01,
+                  873.36,
+                  160.03
+                ]
+              },
+              {
+                "visible": 4,
+                "first": "Knowledge",
+                "offset": [
+                  0,
+                  0
+                ],
+                "surface": [
+                  32,
+                  847.01,
+                  903.35,
+                  460.02
+                ],
+                "strip": [
+                  47,
+                  1147.04,
+                  873.36,
+                  140
+                ]
+              }
+            ],
+            "duration": 220
+          }
+        ],
+        "destination": [
+          {
+            "visible": 3,
+            "first": "Northern canopy observation and seasonal habitat survey",
+            "offset": [
+              0,
+              0
+            ],
+            "surface": [
+              32,
+              847.03,
+              903.33,
+              460
+            ],
+            "strip": [
+              47,
+              943.03,
+              858.33,
+              160
+            ]
+          },
+          {
+            "visible": 4,
+            "first": "Knowledge",
+            "offset": [
+              0,
+              0
+            ],
+            "surface": [
+              32,
+              847.03,
+              903.33,
+              460
+            ],
+            "strip": [
+              47,
+              1147.03,
+              858.33,
+              140
+            ]
+          }
+        ]
+      }
+    },
+    "hover": {
+      "projectHover": {
+        "transform": "matrix(1.015, 0, 0, 1.015, 0, 0)",
+        "shadow": "rgba(21, 21, 21, 0.133) 0px 6px 18px 0px",
+        "transition": "0.14s, 0.14s, 0.14s"
+      },
+      "resourceHover": {
+        "transform": "matrix(1, 0, 0, 1, 0, -2)",
+        "shadow": "none",
+        "transition": "0.14s, 0.14s, 0.14s"
+      },
+      "reducedProject": {
+        "transform": "none",
+        "shadow": "rgba(21, 21, 21, 0.133) 0px 6px 18px 0px",
+        "transition": "0s"
+      },
+      "reducedResource": {
+        "transform": "none",
+        "shadow": "none",
+        "transition": "0s"
+      }
+    },
+    "paths": {
+      "fixed": "Resources/Literature/Original reference.md",
+      "extra": "Resources/Research/Other reference.md"
+    }
+  },
+  "drag": {
+    "hover": {
+      "projectHover": {
+        "scale": 1.015,
+        "y": 0,
+        "transition": "0.14s, 0.14s, 0.14s"
+      },
+      "resourceHover": {
+        "scale": 1,
+        "y": -2,
+        "transition": "0.14s, 0.14s, 0.14s"
+      },
+      "quietProject": {
+        "scale": 1,
+        "y": 0,
+        "transition": "0s"
+      },
+      "quietResource": {
+        "scale": 1,
+        "y": 0,
+        "transition": "0s"
+      }
+    },
+    "threshold": {
+      "offsetFromCardCenter": -23,
+      "centers": [
+        {
+          "x": 331.59375,
+          "y": 1015.03125,
+          "path": "Projects/Pond archive"
+        },
+        {
+          "x": 621.03125,
+          "y": 1015.03125,
+          "path": "Projects/Heather field"
+        }
+      ],
+      "scroll": [
+        434,
+        0
+      ],
+      "minus2": "Original order",
+      "plus2": "Swapped before release",
+      "plus3": "Stable",
+      "reverseMinus2": "Original order",
+      "escape": "Restored without write",
+      "neighbor": [
+        [
+          "project-neighbor",
+          180
+        ]
+      ]
+    },
+    "noop": "Released before the crossed center, zero writes",
+    "edge": {
+      "start": 434,
+      "held": 602,
+      "resizeCancelled": true,
+      "remainingEffects": 0
+    },
+    "accepted": {
+      "writes": 1,
+      "saved": [
+        "Projects/Northern canopy observation and seasonal habitat survey",
+        "Projects/River transects",
+        "Projects/Heather field",
+        "Projects/Pond archive",
+        "Projects/Lichen census",
+        "Projects/Woodland birds",
+        "Projects/Wetland acoustics",
+        "Projects/Soil chemistry",
+        "Projects/Meadow flowers",
+        "Projects/Coastal erosion",
+        "Projects/Fallen timber",
+        "Projects/Field instruments",
+        "Projects/Quiet season",
+        "Projects/Alder quadrats",
+        "Projects/Alder stations",
+        "Projects/Alder measurements",
+        "Projects/Ash quadrats",
+        "Projects/Ash stations",
+        "Projects/Ash measurements",
+        "Projects/Birch quadrats",
+        "Projects/Birch stations",
+        "Projects/Birch measurements",
+        "Projects/Cedar quadrats",
+        "Projects/Cedar stations",
+        "Projects/Cedar measurements",
+        "Projects/Previously unavailable"
+      ],
+      "focus": "Projects/Pond archive",
+      "hiddenIdRetained": true,
+      "release": [
+        [
+          "project-release",
+          150
+        ]
+      ]
+    },
+    "failure": {
+      "point": "Atomic replacement of disposable itacan-work.json",
+      "failedWrites": 0,
+      "rolledBack": true,
+      "focus": "Projects/Pond archive",
+      "retryWrites": 1
+    },
+    "protectedTier": "Invalid destination restored without write",
+    "wrapped": {
+      "columns": 4,
+      "from": {
+        "x": 1202.25,
+        "y": 744.03125,
+        "path": "Projects/Field instruments"
+      },
+      "to": {
+        "x": 207.75,
+        "y": 898.03125,
+        "path": "Projects/Alder quadrats"
+      },
+      "scroll": [
+        0,
+        191
+      ],
+      "cancelled": true
+    },
+    "hiddenResources": {
+      "from": {
+        "x": 476.03125,
+        "y": 1015.03125,
+        "path": "Projects/Wetland acoustics"
+      },
+      "to": {
+        "x": 476.03125,
+        "y": 1169.03125,
+        "path": "Projects/Soil chemistry"
+      },
+      "scroll": [
+        579,
+        0
+      ],
+      "liveReduced": true,
+      "neighborAndReleaseEffects": [],
+      "savedOnce": true
+    },
+    "keyboard": {
+      "command": "Alt+ArrowLeft",
+      "focus": "Projects/Wetland acoustics",
+      "writes": 1
+    }
+  },
+  "preferences": {
+    "sorts": [
+      "Custom",
+      "Recently accessed",
+      "Alphabetical"
+    ],
+    "workspaceGroupsInCardOrder": [
+      "Projects/Northern canopy observation and seasonal habitat survey",
+      "Projects/River transects",
+      "Projects/Heather field",
+      "Projects/Lichen census",
+      "Projects/Pond archive"
+    ],
+    "recentAfterRevisit": [
+      "Projects/Pond archive",
+      "Projects/Heather field"
+    ],
+    "projectGroupOptions": [
+      "No grouping",
+      "Due date"
+    ],
+    "homeGroupOptions": [
+      "No grouping",
+      "Due date",
+      "Workspace"
+    ],
+    "isolatedWorkspaceChoices": true,
+    "noWriteOnDisplayChange": true,
+    "failedAndCancelledSwitchRetainedSession": true,
+    "newLibrary": {
+      "sort": "Custom",
+      "group": {
+        "value": "No grouping",
+        "options": [
+          "No grouping",
+          "Due date"
+        ]
+      }
+    },
+    "reopenedLibrary": {
+      "sort": "Custom",
+      "group": "No grouping",
+      "customOrderUnchanged": true
+    }
+  },
+  "tasks": {
+    "partitions": [
+      [
+        "In Plan",
+        1
+      ],
+      [
+        "Open",
+        21
+      ],
+      [
+        "Future",
+        1
+      ],
+      [
+        "Window ended",
+        1
+      ],
+      [
+        "Completed",
+        1
+      ]
+    ],
+    "firstOrdinary": [
+      "Identify the willow specimen",
+      "Map the sample sites",
+      "Review the calibration log"
+    ],
+    "dateGroups": [
+      "Due date/Today",
+      "Due date/Tomorrow",
+      "Due date/Later",
+      "Due date/No due date"
+    ],
+    "separators": {
+      "light": {
+        "withRule": {
+          "entryWidth": 1316,
+          "listWidth": 1316,
+          "dateRight": 1363,
+          "rowRight": 1363,
+          "dateLeft": 1249.984375,
+          "lineRight": 290.40625,
+          "checkCenter": 557.921875,
+          "firstLineCenter": 557.265625,
+          "dateY": 545.921875,
+          "lineY": 547.765625,
+          "locationY": 569.921875,
+          "rowStroke": "1px",
+          "rowPadding": "8px",
+          "panelRuleHeight": 1,
+          "groupStroke": "1px",
+          "panelHeight": 848,
+          "viewportHeight": 781,
+          "overflow": 0,
+          "maxLines": 1
+        },
+        "without": {
+          "entryWidth": 1316,
+          "listWidth": 1316,
+          "dateRight": 1363,
+          "rowRight": 1363,
+          "dateLeft": 1249.984375,
+          "lineRight": 290.40625,
+          "checkCenter": 557.921875,
+          "firstLineCenter": 557.265625,
+          "dateY": 545.921875,
+          "lineY": 547.765625,
+          "locationY": 569.921875,
+          "rowStroke": "0px",
+          "rowPadding": "8px",
+          "panelRuleHeight": 1,
+          "groupStroke": "1px",
+          "panelHeight": 848,
+          "viewportHeight": 781,
+          "overflow": 0,
+          "maxLines": 1
+        }
+      },
+      "dark": {
+        "withRule": {
+          "entryWidth": 1316,
+          "listWidth": 1316,
+          "dateRight": 1363,
+          "rowRight": 1363,
+          "dateLeft": 1249.984375,
+          "lineRight": 290.40625,
+          "checkCenter": 557.921875,
+          "firstLineCenter": 557.265625,
+          "dateY": 545.921875,
+          "lineY": 547.765625,
+          "locationY": 569.921875,
+          "rowStroke": "1px",
+          "rowPadding": "8px",
+          "panelRuleHeight": 1,
+          "groupStroke": "1px",
+          "panelHeight": 848,
+          "viewportHeight": 781,
+          "overflow": 0,
+          "maxLines": 1
+        },
+        "without": {
+          "entryWidth": 1316,
+          "listWidth": 1316,
+          "dateRight": 1363,
+          "rowRight": 1363,
+          "dateLeft": 1249.984375,
+          "lineRight": 290.40625,
+          "checkCenter": 557.921875,
+          "firstLineCenter": 557.265625,
+          "dateY": 545.921875,
+          "lineY": 547.765625,
+          "locationY": 569.921875,
+          "rowStroke": "0px",
+          "rowPadding": "8px",
+          "panelRuleHeight": 1,
+          "groupStroke": "1px",
+          "panelHeight": 848,
+          "viewportHeight": 781,
+          "overflow": 0,
+          "maxLines": 1
+        }
+      }
+    },
+    "compact": {
+      "entryWidth": 400.65625,
+      "listWidth": 401,
+      "dateRight": 1362.984375,
+      "rowRight": 1362.984375,
+      "dateLeft": 1249.96875,
+      "lineRight": 1205.734375,
+      "checkCenter": 557.921875,
+      "firstLineCenter": 557.265625,
+      "dateY": 545.921875,
+      "lineY": 547.765625,
+      "locationY": 569.921875,
+      "rowStroke": "1px",
+      "rowPadding": "8px",
+      "panelRuleHeight": 1,
+      "groupStroke": "1px",
+      "panelHeight": 376,
+      "viewportHeight": 309,
+      "overflow": 0,
+      "maxLines": 2
+    },
+    "constrained": {
+      "entryWidth": 441.75,
+      "listWidth": 442,
+      "dateRight": 483,
+      "rowRight": 483,
+      "dateLeft": 339.84375,
+      "lineRight": 289.515625,
+      "checkCenter": 954.328125,
+      "firstLineCenter": 955.828125,
+      "dateY": 942.328125,
+      "lineY": 944.328125,
+      "locationY": 995.734375,
+      "rowStroke": "1px",
+      "rowPadding": "4px",
+      "panelRuleHeight": 1,
+      "groupStroke": "1px",
+      "panelHeight": 376,
+      "viewportHeight": 309,
+      "overflow": 0,
+      "maxLines": 2
+    },
+    "interactions": {
+      "step": "1 of 2 steps retained through both mode changes",
+      "openingAndDismissingEditor": true,
+      "descriptionRead": true,
+      "fullHomeRoute": "River transects / Field notes / Wetlands / North marsh / Winter / Readings.md",
+      "scopedRoute": "Field notes / … / Winter / Readings.md",
+      "workspaceRootRouteOmitted": true,
+      "taskCompletedAndReopened": true,
+      "planAndOathOverlap": "one row, Oath fulfilled, Completed, then In Plan again"
+    }
+  },
+  "restart": {
+    "customOrder": [
+      "Projects/Heather field",
+      "Projects/Pond archive",
+      "Projects/Lichen census",
+      "Projects/Woodland birds",
+      "Projects/Wetland acoustics",
+      "Projects/Soil chemistry",
+      "Projects/Meadow flowers",
+      "Projects/Coastal erosion",
+      "Projects/Fallen timber",
+      "Projects/Field instruments",
+      "Projects/Alder quadrats",
+      "Projects/Alder stations",
+      "Projects/Alder measurements",
+      "Projects/Ash quadrats",
+      "Projects/Ash stations",
+      "Projects/Ash measurements",
+      "Projects/Birch quadrats",
+      "Projects/Birch stations",
+      "Projects/Birch measurements",
+      "Projects/Cedar quadrats",
+      "Projects/Cedar stations",
+      "Projects/Cedar measurements"
+    ],
+    "projectSorting": "Custom",
+    "groupTasks": "No grouping"
+  },
+  "rendererErrors": []
+}

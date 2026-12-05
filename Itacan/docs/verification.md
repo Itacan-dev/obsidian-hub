@@ -1,5 +1,11 @@
 # Itacan verification
 
+## Phase 6.1 Workspaces and Tasks reconstruction · 5 December 2026
+
+The production replay used 25 Projects, four fixed Resources, a separate physical Research folder and 26 Tasks. It verified the card designs in Classic Light and Classic Dark, shared track calibration on all three dashboards, fixed Resource insets, moving grid-to-strip frames, off-center drag and reversal, cancellation, rollback and retry after a failed write, persisted order, Task grouping, steps and Plan/Oath overlap. The matched Tasks captures show both separator treatments. The ordinary Windows launcher served the same three entry assets as the verified production build. [Review and screenshots](phase-6/implementation-6-1/README.md) · [Measured results](phase-6/implementation-6-1/results.json) · [Launcher identity](phase-6/implementation-6-1/launcher.json)
+
+The build, 34 domain and foundation tests, 120 laboratory appearance combinations, Preset and commitments checks passed. The wider desktop workflow reached the previously recorded scoped-search timeout after its reorder checks. The review identifies the remaining preference, category and visual decisions. [Scope and limitations](phase-6/implementation-6-1/README.md#verification-and-provenance)
+
 ## Phase 5.4 dashboard expansion · 5 December 2026
 
 Product accepted the implementation and retained its verification qualifications at formal Phase 5 closure. [Source correspondence and outstanding transition proofs](phase-5/implementation-5-4/README.md#phase-5-closure)

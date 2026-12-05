@@ -10,6 +10,7 @@ The [shell review](implementation-5-1/README.md) records allocation and access. 
 
 | Review record | Use |
 | --- | --- |
+| [Phase 6.1 production review](../phase-6/implementation-6-1/README.md) | First reconstruction using the approved structural architecture, with actual Workspaces and Tasks, reversible measurements and outstanding category decisions. |
 | [Updated decision register](decisions.md) | Disposition of all 23 original IDs with the historical register preserved below. |
 | [Dashboard and object reconciliation](reconciliation/dashboard-and-objects.md) | Actual shell, navigation, headers, Files, Workspaces, task presentations, drag/selection and D4 obligations. |
 | [Calendar and Progress](reconciliation/calendar-progress.md) | Appendix requirements, subsequent resolutions, prototype provider limits, report identity, aggregation and date/scroll behavior. |

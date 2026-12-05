@@ -9,7 +9,8 @@ import {fileURLToPath} from 'node:url';
 import {setTimeout as delay} from 'node:timers/promises';
 import {chromium} from 'playwright-core';
 
-const out=path.dirname(fileURLToPath(import.meta.url));
+// A later panel review can compare its own results and retain its launcher receipt there.
+const out=process.argv[2]?path.resolve(process.argv[2]):path.dirname(fileURLToPath(import.meta.url));
 const verified=JSON.parse(await fs.readFile(path.join(out,'results.json'),'utf8'));
 const root=await fs.realpath(await fs.mkdtemp(path.join(os.tmpdir(),'itacan-panels-launcher-')));
 const profile=path.join(root,'profile'),library=path.join(root,'Field Library');
