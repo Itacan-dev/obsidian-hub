@@ -5,6 +5,12 @@ function oathOwners(oath) {
   return oath.model === 'plan-time' ? oath.owners : [oath.owner];
 }
 
+// History filters use today's routes. Pledged entries still describe the terms at signing.
+function historicalOathOwners(record) {
+  if (!record.pledgedEntries) return [record.owner];
+  return record.workspaceRoutes ?? [...new Set(record.pledgedEntries.map(entry=>entry.owner))];
+}
+
 function oathAllows(state, path) {
   const oath = state?.oath;
   return oath?.status !== 'active' || oathOwners(oath).some(owner => workspaceIncludes(state, owner, path)) ||
@@ -29,4 +35,4 @@ function oathReview(state,plan,entryIds) {
   return {items,workspaces};
 }
 
-module.exports = {oathOwners, oathAllows, oathAllowsTask, oathReview};
+module.exports = {oathOwners, historicalOathOwners, oathAllows, oathAllowsTask, oathReview};

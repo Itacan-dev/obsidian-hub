@@ -232,12 +232,18 @@ export function homeView(library, ctx) {
     if(widest)grid.style.setProperty('--resource-label-width',widest+'px');
   });
   for(const label of resourceLabels)labelObserver.observe(label);
+  if (library.resourceNotice) collection.append(el('p','muted',library.resourceNotice));
+  const extraButtons=[];
   if (library.extraResources?.length) {
     const others = el('details');
     others.append(el('summary','','Other folders in Resources'));
-    if (library.extraResources.some(entry=>entry.name==='Research'))
-      others.append(el('p','muted','The Research card opens Resources/Literature. The separate Resources/Research folder is available here.'));
-    for (const entry of library.extraResources) others.append(button(entry.name==='Research'?entry.path:entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));
+    for (const entry of library.extraResources) {
+      const control=button(entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'});
+      control.dataset.path=entry.path;
+      control.disabled=!ctx.allowsPath(entry.path);
+      extraButtons.push(control);
+      others.append(control);
+    }
     collection.append(others);
   }
   const tasks = taskPanel(ctx,undefined,undefined,()=>statuses.flatMap(s=>sortedProjects(s).map(p=>p.path)));
@@ -297,6 +303,7 @@ export function homeView(library, ctx) {
       tiers=planTiers(ctx);
       renderProjects();
       for(const tile of grid.children)cardState(tile,tier(tile.dataset.path),ctx);
+      for(const control of extraButtons)control.disabled=!ctx.allowsPath(control.dataset.path);
     }
     if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {

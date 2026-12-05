@@ -63,7 +63,7 @@ export async function pickPath(ctx, title, kind, start = '', { fields, onSelect,
       if (path && path===owner && (workspace || ctx.oaths.current()?.status==='active')) {
         for (const target of attached) {
           const parts=target.split('/');
-          options.push({kind:'folder',path:target,name:workspaceName(ctx.library,parts.slice(0,2).join('/'))+' / '+parts.slice(2).join('/')});
+          options.push({kind:'folder',path:target,name:workspaceName(parts.slice(0,2).join('/'))+' / '+parts.slice(2).join('/')});
         }
       }
       rows = options.filter(item=>allowed(item.path)); render(); list.scrollTop = 0;

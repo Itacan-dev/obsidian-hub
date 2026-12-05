@@ -7,7 +7,7 @@ const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 const { LibrarySearch } = require('./search.cjs');
 const { readFilePreview } = require('./file-preview.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
-const { oathAllows, oathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
+const { oathAllows, oathOwners, historicalOathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
 const { allowsLayout } = require('../contracts/oath-layout.cjs');
 const { nextPlanBoundary } = require('./plan.cjs');
 const { audioPath, audioTypes } = require('./music.cjs');
@@ -65,6 +65,11 @@ async function serve(request) {
       type = imageTypes[path.extname(relative).toLowerCase()];
       if (!type && media && /\.pdf$/i.test(relative)) type = 'application/pdf';
       if (!type || !library || !work?.latest || url.searchParams.get('library') !== library.session) return new Response(null, { status: 404 });
+      if (url.hostname === 'image') {
+        const selected=library;
+        relative=await selected.researchLinkPath(relative);
+        if (selected!==library) return new Response(null,{status:404});
+      }
       if (url.hostname === 'image' && managedArtwork.test(relative)) {
         const state = work?.latest;
         const owners = state.oath?.status === 'active' ? oathOwners(state.oath) : null;
@@ -107,7 +112,7 @@ function visibleWork(state) {
     reports:state.reports?.filter(allowedRecord),activity:state.activity?.filter(allowedRecord),
     presets:state.presets?.filter(p=>allowsLayout(state,p.layout)),
     history:[],oathHistory:state.oathHistory?.filter(record=>
-      record.model==='plan-time' ? record.pledgedEntries.every(item=>oathAllows(state,item.owner)) : allowedRecord(record))};
+      historicalOathOwners(record).every(owner=>owner && oathAllows(state,owner)))};
 }
 
 function handle(channel, action) {
@@ -228,12 +233,12 @@ async function start() {
     work = null;
     await currentWork(next.session).transaction().catch(()=>{});
     startupMessage = '';
-    return overview;
+    return overview.refreshAfterWorkRead ? next.home() : overview;
   });
   function currentWork(id) {
     const selected = current(id);
     if (work?.library !== selected) work = new LibraryWork(selected, () => nativeTheme.shouldUseDarkColors, {
-      onState: state => { if (work?.library === selected) refreshClock(state); }
+      drafts, onState: state => { if (work?.library === selected) refreshClock(state); }
     });
     return work;
   }
@@ -256,6 +261,11 @@ async function start() {
       !!work?.latest && oathAllows(work.latest,file));
   });
   handle('get-draft',(id,file)=>drafts.get(checked(id,file),file));
+  handle('document-link',async(id,file)=>{
+    const target=await current(id).researchLinkPath(file);
+    checked(id,target);
+    return target;
+  });
   handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft));
   handle('document-path',async (id,file)=>{
     const selected = checked(id,file);

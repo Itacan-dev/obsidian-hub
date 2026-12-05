@@ -243,7 +243,7 @@ selection.id='selection-specimen';showChoices(selection);
 const fields=specimen(components,'Fields');
 field(fields,'Note title','text','North transect observations');
 field(fields,'Author','text');
-field(fields,'Destination','select','Field notes',['Field notes','Literature','Archive']);
+field(fields,'Destination','select','Field notes',['Field notes','Research','Archive']);
 field(fields,'Reflection','textarea','Paired readings are ready for review.');
 const locked=field(fields,'Archived identifier','text','FS-012');locked.disabled=true;
 

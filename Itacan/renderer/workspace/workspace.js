@@ -21,7 +21,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const cover = el('div','dashboard-cover workspace-cover');
   const title = el('header','dashboard-heading');
   const titleBox = el('div');
-  titleBox.append(el('h1','',workspaceName(library,owner)),el('p','context-label',isProject ? 'Project' : 'Resource'));
+  titleBox.append(el('h1','',workspaceName(owner)),el('p','context-label',isProject ? 'Project' : 'Resource'));
   title.append(titleBox,dashboardDate());
   root.append(cover,title);
   const work = el('div','workspace-work dashboard-panels');
@@ -319,7 +319,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     columns.append(control);
   }
   updateColumns();
-  if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(library,owner)+' actions',fallback:()=>createButton});
+  if (isProject) onContext(titleBox,()=>manageOptions([owner]),{name:workspaceName(owner)+' actions',fallback:()=>createButton});
   const table=el('div','file-table');
   table.append(columns,list);
   columns.addEventListener('focusin',({target})=>{
@@ -372,7 +372,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     anchor = null;
     if (changed || !location.childElementCount) {
       const home=button('',()=>go(owner),{appearance:'quiet',symbol:'folder'});
-      home.title='Return to '+workspaceName(library,owner);
+      home.title='Return to '+workspaceName(owner);
       home.setAttribute('aria-label',home.title);
       location.replaceChildren();
       if(folder===owner)location.append(el('span','type-card','Contents'));
@@ -388,7 +388,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
         let parent=shared || owner;
         if(shared){
           const parts=shared.split('/');
-          crumb([workspaceName(library,parts.slice(0,2).join('/')),...parts.slice(2)].join(' / '),shared);
+          crumb([workspaceName(parts.slice(0,2).join('/')),...parts.slice(2)].join(' / '),shared);
         }
         for(const name of folder.slice(parent.length+1).split('/').filter(Boolean)){
           parent+='/'+name;crumb(name,parent);

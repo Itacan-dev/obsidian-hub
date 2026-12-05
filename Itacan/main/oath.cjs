@@ -3,7 +3,7 @@ const { randomUUID } = require('node:crypto');
 const {isDeepStrictEqual} = require('node:util');
 
 const {includesPath,workspaceIncludes,taskInWorkspace} = require('../contracts/workspace.cjs');
-const {oathOwners,oathAllows,oathAllowsTask,oathReview} = require('../contracts/oath-scope.cjs');
+const {oathOwners,historicalOathOwners,oathAllows,oathAllowsTask,oathReview} = require('../contracts/oath-scope.cjs');
 function localDay(stamp, timeZone) {
   return new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit',timeZone}).format(stamp);
 }
@@ -36,6 +36,9 @@ function validateTimeOath(oath,historical=false) {
       (oath.fulfilledAt != null && oath.fulfilledAt !== oath.endsAt) || !text(oath.timeZone) ||
       !/^\d{4}-\d{2}-\d{2}$/.test(oath.day) || oath.originalOwner !== oath.pledgedEntries[0].owner) return false;
   const scope = focusScopes(oath.focusEntries);
+  if (oath.workspaceRoutes !== undefined && (!historical || !Array.isArray(oath.workspaceRoutes) ||
+      oath.workspaceRoutes.length !== new Set(oath.pledgedEntries.map(entry=>entry.owner)).size ||
+      !oath.workspaceRoutes.every(route=>route==='' || workspace(route)))) return false;
   if (scope.owner !== oath.owner || ['owners','taskIds','files'].some(k =>
     !Array.isArray(oath[k]) || oath[k].length !== scope[k].length || scope[k].some((item,i)=>item!==oath[k][i]))) return false;
   if (!historical) return oath.status === 'active' && !oath.endedAt;
@@ -274,7 +277,12 @@ function moveOath(state, from, to) {
     oath.owner = owner;
   }
   for (const record of state.oathHistory || []) {
-    if (record.model === 'plan-time') continue;
+    if (record.removedWorkspace) continue;
+    if (record.model === 'plan-time') {
+      const routes=historicalOathOwners(record);
+      if (routes.includes(from)) record.workspaceRoutes=routes.map(owner=>owner===from ? to : owner);
+      continue;
+    }
     if (record.owner === from) {
       record.originalOwner ||= from;
       record.owner = to || '';

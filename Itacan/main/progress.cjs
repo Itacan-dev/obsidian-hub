@@ -88,7 +88,7 @@ async function statisticsNotes(library) {
       else if (entry.kind==='note') notes.push({path:entry.path,owner,day:today(new Date(entry.ctime))});
     }
   }
-  for (const space of [...home.projects,...home.resources]) await visit(space.path,space.path);
+  for (const space of [...home.projects,...home.resources,...home.extraResources]) await visit(space.path,space.path);
   return notes;
 }
 module.exports = {statisticsNotes,recordActivity,recordTaskChanges,saveReports,moveProgress};

@@ -14,13 +14,13 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
   const filter = el('input','text-input');
   filter.type = 'search'; filter.placeholder = 'Search files…'; filter.setAttribute('aria-label','Search workspace files');
   const tree = el('div','tree-rows');
-  const header = button(workspaceName(ctx.library,workspace), () => ctx.openFolder(workspace,{workspace}), {variant:'type-body',symbol:'folder'});
+  const header = button(workspaceName(workspace), () => ctx.openFolder(workspace,{workspace}), {variant:'type-body',symbol:'folder'});
   function labelDashboardFolder(control,name){
     if(!foldersOnly)return;
     control.lastChild.replaceWith(el('span','',name));
     control.title=name;
   }
-  labelDashboardFolder(header,workspaceName(ctx.library,workspace));
+  labelDashboardFolder(header,workspaceName(workspace));
   header.dataset.folder = workspace;
   fileDrag?.target(header,workspace);
   rail.append(header);
@@ -60,7 +60,7 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
     const entries = await window.itacan.entries(ctx.library.session,path);
     if (path === workspace) {
       for (const target of ctx.workspaces.attachments(workspace)) {
-        const resource = workspaceName(ctx.library,target.split('/').slice(0,2).join('/'));
+        const resource = workspaceName(target.split('/').slice(0,2).join('/'));
         entries.push({name:resource+' / '+target.split('/').slice(2).join('/'), path:target, kind:'folder', shared:true});
       }
     }

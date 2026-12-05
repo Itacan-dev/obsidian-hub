@@ -208,7 +208,7 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     return relink();
   }
   const metadata=el('div','task-row-meta');
-  const route=taskRoute(ctx.library,task,owner);
+  const route=taskRoute(task,owner);
   if(route.segments.length){
     const source=task.location?button('',openLocation,{appearance:'quiet',variant:'type-meta'}):el('small','muted');
     for(const [index,name] of route.segments.entries()){

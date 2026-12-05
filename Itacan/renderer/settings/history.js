@@ -4,6 +4,7 @@ import {field} from '../ui/field.js';
 import {eventLabel} from '../progress/report.js';
 import {taskEditor} from '../tasks/tasks.js';
 import {openPlan} from '../plan/plan.js';
+import oathScope from '../../contracts/oath-scope.cjs';
 
 const empty={Tasks:'No task progress recorded.',Plans:'No historical plans.',Oaths:'No Oaths recorded for this year.',Activity:'No recent activity.'};
 
@@ -11,7 +12,9 @@ function oathDetails(record) {
   const details=el('details');
   const pledged = record.pledgedEntries;
   const owners = pledged ? [...new Set(pledged.map(e=>e.owner))].join(' · ') : record.originalOwner || record.owner;
-  details.append(el('summary','','Oath '+record.status+' · '+record.day),el('p','muted',owners),
+  const routes=oathScope.historicalOathOwners(record).filter(Boolean).join(' · ');
+  details.append(el('summary','','Oath '+record.status+' · '+record.day),
+    el('p','muted',owners && routes!==owners?'Pledged in '+owners:owners),
     el('p','',record.condition==='duration'?'Fixed duration':record.condition==='manual'?'Until ended':'Until selected tasks are complete'),
     el('p','',pledged ? pledged.map(e=>e.label).join(' · ') : (record.selected || []).map(task=>task.title).join(' · ')),
     el('small','muted',record.activeMs==null?'Active time unknown':Math.round(record.activeMs/60000)+' min committed'));
@@ -50,7 +53,7 @@ export function historyPage(panel,ctx,leaveForSource) {
     year.parentElement.hidden=category!=='Oaths';
     const fragment=document.createDocumentFragment();
     const matches=r=>scope.value===all || !r.removedWorkspace && (r.pledgedEntries ?
-      r.pledgedEntries.some(entry=>entry.owner===scope.value) : r.owner===scope.value);
+      oathScope.historicalOathOwners(r).includes(scope.value) : r.owner===scope.value);
     let rows;
     if (category==='Plans') rows=ctx.plans.history();
     else if (category==='Oaths') rows=ctx.oaths.history().filter(r=>r.day?.startsWith(year.value+'-') && matches(r));

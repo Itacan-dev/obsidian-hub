@@ -12,6 +12,7 @@ const { validateStoredWork } = require('./work-format.cjs');
 const { workspaceContext } = require('../contracts/workspace.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
 const { recoverMove, serialize } = require('./recovery.cjs');
+const {migrateResearchFolder} = require('./research-resource.cjs');
 const { oathAction, advanceOath, refreshOathSources, moveOath } = require('./oath.cjs');
 const { roadmapAction, moveRoadmaps } = require('./project-planning.cjs');
 const { migrateAppearance } = require('../contracts/preferences.cjs');
@@ -25,6 +26,7 @@ function empty() {
   return { version: 2, tasks: [], inbox: [], plan: null, scheduledPlans: [], history: [], presets: [], lastLayout: null };
 }
 function rewriteRefs(state, from, to) {
+  const renamedWorkspace=!!to && from.split('/').length===2 && to.split('/').length===2;
   function rewrite(value) {
     if (value !== from && !value?.startsWith(from + '/')) return value;
     return to ? to + value.slice(from.length) : '';
@@ -47,7 +49,7 @@ function rewriteRefs(state, from, to) {
     for (const [path,view] of Object.entries(state.explorers)) {
       if (rewrite(path)) {
         views[rewrite(path)] = {...view,folder:rewrite(view.folder),expanded:view.expanded.map(rewrite).filter(Boolean)};
-        if(view.order) views[rewrite(path)].order=view.order.map(rewrite).filter(p=>p && p.slice(0,p.lastIndexOf('/'))===rewrite(path));
+        if(view.order) views[rewrite(path)].order=view.order.map(rewrite).filter(p=>p && (renamedWorkspace || p.slice(0,p.lastIndexOf('/'))===rewrite(path)));
       }
     }
     state.explorers = views;
@@ -64,7 +66,7 @@ function rewriteRefs(state, from, to) {
     if (task.location && rewrite(task.location) !== task.location) {
       if (!rewrite(task.location)) task.missingLocation = task.location;
       task.location = rewrite(task.location);
-      if (task.location) task.owner = workspaceContext(state,task.location,task.owner);
+      if (task.location && !renamedWorkspace) task.owner = workspaceContext(state,task.location,task.owner);
     }
   }
   for (const plan of [state.plan,...state.scheduledPlans || []].filter(Boolean)) {
@@ -75,7 +77,11 @@ function rewriteRefs(state, from, to) {
       if (ref===entry.ref) continue;
       changed=true;
       if (!ref) entry.missing = true;
-      else { entry.ref = ref; entry.label = ref.split('/').at(-1); }
+      else {
+        const name=ref.split('/').at(-1);
+        if (name!==entry.ref.split('/').at(-1)) entry.label=name;
+        entry.ref=ref;
+      }
     }
     if (changed && state.version===2) plan.revision=(plan.revision || 0)+1;
   }
@@ -98,11 +104,13 @@ function rewriteRefs(state, from, to) {
     for (const pane of layout.panes) {
       if (pane.views) pane.views=Object.fromEntries(Object.entries(pane.views).filter(([file])=>rewrite(file)).map(([file,prefs])=>[rewrite(file),prefs]));
       pane.tabs = pane.tabs.map(rewrite).filter(Boolean);
-      pane.file = rewrite(pane.file) || pane.tabs[0] || '';
+      if (pane.file) pane.file = rewrite(pane.file) || pane.tabs[0] || '';
     }
-    layout.panes = layout.panes.filter(p => p.file);
-    if (!layout.panes.length) layout.panes.push({ file: '', tabs: [], edit: false });
-    layout.active = Math.min(layout.active, layout.panes.length - 1);
+    if (!to) {
+      layout.panes = layout.panes.filter(p => p.file);
+      if (!layout.panes.length) layout.panes.push({ file: '', tabs: [], edit: false });
+      layout.active = Math.min(layout.active, layout.panes.length - 1);
+    }
   }
 }
 
@@ -120,7 +128,7 @@ async function applyTaskChange(state, action, data, library,now) {
 }
 
 class LibraryWork {
-  constructor(library, systemIsDark, {now=()=>Date.now(),onState}={}) {
+  constructor(library, systemIsDark, {now=()=>Date.now(),onState,drafts}={}) {
     this.systemIsDark = systemIsDark;
     this.library = library;
     this.file = path.join(library.root, 'itacan-work.json');
@@ -129,6 +137,7 @@ class LibraryWork {
     this.seenWorkFile = false;
     this.now=now;
     this.onState=onState;
+    this.drafts=drafts;
   }
   async load() {
     if (await fs.realpath(this.library.root) !== this.library.root) throw Error('The library moved. Choose its folder again.');
@@ -210,6 +219,13 @@ class LibraryWork {
         if (change && !flushed) this.publish(structuredClone(state));
       }
       if (flushError) throw flushError;
+      // Capture any elapsed Plan interval under the name it actually held at the boundary.
+      if (this.library.checkResearchFolder) {
+        raw=await migrateResearchFolder(this.library,raw,state,this.drafts,rewriteRefs);
+        this.seenWorkFile ||= raw!==null;
+        this.library.checkResearchFolder=false;
+      }
+      this.library.researchFolderMigrated=state.researchFolderMigrated===true;
       if (!change || flushed) {this.publish(state);return state;}
       if (state.revision===Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
       this.firstRead=false;

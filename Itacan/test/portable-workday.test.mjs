@@ -37,8 +37,8 @@ test('the entire workday reopens together after a managed note move and a librar
   const {projectCategories:[category]} = await store.command('category','save',{name:'Survey',folders:[]});
   await store.command('category','create-project',{name:'Canopy survey',categoryId:category.id});
   const project = 'Projects/Canopy survey';
-  const literature = 'Resources/Research';
-  const shared = await createItem(store, literature, 'Methods', 'folder');
+  const research = 'Resources/Research';
+  const shared = await createItem(store, research, 'Methods', 'folder');
   const working = await createItem(store, shared, 'Working', 'folder');
   const filed = await createItem(store, shared, 'Filed', 'folder');
   await store.command('workspace', 'attach', {project, folder:shared});

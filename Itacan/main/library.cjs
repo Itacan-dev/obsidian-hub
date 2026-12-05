@@ -4,10 +4,8 @@ const { createHash, randomUUID } = require('node:crypto');
 
 const collections = ['Projects', 'Resources'];
 const resourceNames = ['Knowledge', 'Research', 'Explorations', 'Inspiration'];
-// Libraries with both physical folders keep their established fixed destination.
-function resourceDirectory(name, existing) {
-  return name === 'Research' && existing.includes('Literature') ? 'Literature' : name;
-}
+const researchRoot = 'Resources/Research';
+const formerResearchRoot = 'Resources/Literature';
 const marker = 'itacan-library.json';
 const imageTypes = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.avif': 'image/avif' };
 const canOpenAttachment = name => !!imageTypes[path.extname(name).toLowerCase()] || /\.pdf$/i.test(name);
@@ -70,12 +68,16 @@ async function openLibrary(directory, initialize = false) {
     if (!(await fs.lstat(file)).isDirectory()) throw Error('Expected a local directory at ' + relative);
   }
   for (const collection of collections) await ensureDirectory(collection);
-  const existing = await fs.readdir(path.join(root, 'Resources'));
-  for (const name of resourceNames) {
-    await ensureDirectory('Resources/' + resourceDirectory(name,existing));
-  }
   const library = new Library(root);
   library.formatVersion = info.version;
+  const existing = await fs.readdir(path.join(root,'Resources'),{withFileTypes:true});
+  library.checkResearchFolder = existing.some(entry=>entry.isDirectory() && entry.name===path.posix.basename(formerResearchRoot));
+  for (const name of resourceNames) {
+    // Let the work transaction examine the old folder before creating a destination.
+    if (name === 'Research' && (library.checkResearchFolder || !existing.some(entry=>entry.name===name) &&
+        await require('./recovery.cjs').pendingResearchMove(library))) continue;
+    await ensureDirectory('Resources/' + name);
+  }
   return library;
 }
 
@@ -124,15 +126,27 @@ class Library {
   async home() {
     const [projects, resources] = await Promise.all(collections.map(name => this.entries(name, 1)));
     const folders = resources.filter(entry => entry.kind === 'folder');
-    const names = folders.map(entry => entry.name);
-    const fixed = resourceNames.map(name => {
-      const source = folders.find(entry => entry.name === resourceDirectory(name,names));
-      return source && { ...source, name };
-    }).filter(Boolean);
+    const fixed = resourceNames.map(name => folders.find(entry => entry.name === name)).filter(Boolean);
     const fixedPaths = new Set(fixed.map(entry => entry.path));
+    const hasFormer = folders.some(entry => entry.path === formerResearchRoot);
+    const both = fixedPaths.has(researchRoot) && hasFormer;
     return { name: path.basename(this.root), session: this.session,
       projects: projects.filter(e => e.kind === 'folder'), resources: fixed,
+      refreshAfterWorkRead: this.checkResearchFolder,
+      resourceNotice: both ? 'Resources/Research and Resources/Literature are separate folders. The Research card opens Resources/Research. Open Literature under Other folders in Resources.' : hasFormer ? this.researchNotice : undefined,
       extraResources: folders.filter(entry => !fixedPaths.has(entry.path)) };
+  }
+
+  // Only authored document links and recovery drafts consult this migration receipt.
+  // A reintroduced physical folder always owns its entire namespace, including missing files.
+  async researchLinkPath(relative) {
+    if (!this.researchFolderMigrated || typeof relative !== 'string') return relative;
+    const former=process.platform==='win32' ? relative.toLowerCase().startsWith(formerResearchRoot.toLowerCase()+'/') :
+      relative.startsWith(formerResearchRoot+'/');
+    if (!former) return relative;
+    try { await fs.lstat(path.join(this.root,formerResearchRoot)); return relative; }
+    catch (error) { if (error.code !== 'ENOENT') throw error; }
+    return researchRoot + relative.slice(formerResearchRoot.length);
   }
 
   async create(parent, name, kind, text = '') {
@@ -223,4 +237,4 @@ class Library {
   }
 }
 
-module.exports = { openLibrary, atomicReplace, imageTypes, validName };
+module.exports = { openLibrary, atomicReplace, imageTypes, validName, researchRoot, formerResearchRoot };

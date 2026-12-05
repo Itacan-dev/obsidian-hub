@@ -216,6 +216,7 @@ async function navigate(route) {
       if (library) {
         try {
           state = await api.work(library.session);
+          if (library.refreshAfterWorkRead) library=(await api.home()).library;
           recovering = false;
         } catch(error) {
           recovering = true;

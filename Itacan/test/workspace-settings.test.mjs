@@ -17,36 +17,13 @@ async function fixture(t) {
   return {root,library,work:new workModule.LibraryWork(library)};
 }
 
-test('Research uses its real directory on new, legacy and dual-folder libraries',async t=>{
+test('new libraries initialize the four fixed Resources at their physical names',async t=>{
   const {library,root} = await fixture(t);
-  const first=await library.home();
-  assert.deepEqual(first.resources.map(r=>r.name),['Knowledge','Research','Explorations','Inspiration']);
-  assert.equal(first.resources[1].path,'Resources/Research');
-  await library.create('Resources/Research','Source','note','existing library content');
-  await fs.rename(path.join(root,'Resources/Research'),path.join(root,'Resources/Literature'));
-  const reopened = await libraryModule.openLibrary(root);
-  const home = await reopened.home();
-  assert.equal(home.resources[1].name,'Research');
-  assert.equal(home.resources[1].path,'Resources/Literature');
+  const home=await library.home();
+  assert.deepEqual(home.resources.map(r=>r.name),['Knowledge','Research','Explorations','Inspiration']);
+  assert.deepEqual(home.resources.map(r=>r.path),home.resources.map(r=>'Resources/'+r.name));
+  assert.deepEqual((await fs.readdir(path.join(root,'Resources'))).sort(),home.resources.map(r=>r.name).sort());
   assert.deepEqual(home.extraResources,[]);
-  const project=await reopened.create('Projects','Fieldwork','folder');
-  const folder=await reopened.create(home.resources[1].path,'Papers','folder');
-  const note=await reopened.create(folder,'Reading','note','Attached reading');
-  const work=new workModule.LibraryWork(reopened);
-  await work.command('workspace','attach',{project,folder});
-  await work.command('task','save',{owner:project,location:note,title:'Read the original'});
-  const previous=await work.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items:[{kind:'note',ref:note}]});
-  await fs.mkdir(path.join(root,'Resources/Research'));
-  await reopened.create('Resources/Research','Source','note','independent second folder');
-  const both = await reopened.home();
-  assert.equal(both.resources[1].path,'Resources/Literature');
-  assert.deepEqual(both.extraResources.map(r=>r.path),['Resources/Research']);
-  assert.equal((await reopened.readNote(both.resources[1].path+'/Source.md')).text,'existing library content');
-  assert.equal((await reopened.readNote(both.extraResources[0].path+'/Source.md')).text,'independent second folder');
-  const restored=await new workModule.LibraryWork(await libraryModule.openLibrary(root)).transaction();
-  assert.deepEqual(restored.sharedFolders,previous.sharedFolders);
-  assert.equal(restored.tasks[0].location,note);
-  assert.equal(restored.plan.entries[0].ref,note);
 });
 
 test('attachment survives managed move, detaching preserves files, Settings reject conflicting bindings',async t=>{

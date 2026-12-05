@@ -77,12 +77,12 @@ export function planItem(ctx,entry,{historical=false}={}) {
     marker=el('span','plan-task-state',done?'✓':'');
     marker.setAttribute('aria-hidden','true');
     const state=done==null?'Completion unknown':done?'Completed':'Open';
-    const route=task && taskRoute(ctx.library,task).full;
+    const route=task && taskRoute(task).full;
     const dates=task && taskDates(task,new Date()).dateLines.join(' · ');
     detail=[state,route || detail,dates].filter(Boolean).join(' · ');
   } else if(entry.kind==='workspace') {
     const project=entry.ref.startsWith('Projects/');
-    const name=workspaceName(ctx.library,entry.ref);
+    const name=workspaceName(entry.ref);
     label=historical?label:name;
     marker=project ? projectImage(ctx.categories?.forProject(entry.ref),ctx.library.session) : resourceImage(name);
     detail=project?'Project':'Resource';

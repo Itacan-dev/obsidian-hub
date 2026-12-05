@@ -2,6 +2,7 @@ import {choiceGroup} from '../ui/choice.js';
 import {el} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import {localDay,workspaces} from './report.js';
+import oathScope from '../../contracts/oath-scope.cjs';
 
 function startDate(range,days,end) {
   if(range==='All time')return days.reduce((a,b)=>a<b?a:b,localDay(end));
@@ -69,7 +70,7 @@ export async function statistics(ctx) {
     chart(noteCard,created.map(n=>({day:n.day,series:0})),start,end,['Notes created']);
     noteCard.append(el('p','',inventory.length+' notes currently in library scope · '+edited.size+' edited in period'));
     const oathCard=card('Oaths'),sessions=oaths.filter(r=>period(r) && (scope.value===all ||
-      (r.pledgedEntries ? r.pledgedEntries.some(entry=>entry.owner===scope.value) : r.owner===scope.value && !r.removedWorkspace)));
+      (!r.removedWorkspace && oathScope.historicalOathOwners(r).includes(scope.value))));
     const totalTime=sessions.reduce((ms,o)=>ms+(o.activeMs || 0),0);
     oathCard.append(el('p','',sessions.filter(o=>o.startedAt).length+' started · '+Math.round(totalTime/60000)+' min committed'),
       el('p','', ['fulfilled','broken','interrupted','missed','cancelled'].map(s=>sessions.filter(o=>o.status===s).length+' '+s).join(' · ')));

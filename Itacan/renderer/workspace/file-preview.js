@@ -48,7 +48,7 @@ function previewBody(ctx,session,permitted) {
     }
     const name=path.split('/').at(-1);
     body.dataset.status=result.status;
-    body.replaceChildren(el('h3','type-card',name));
+    body.replaceChildren();
     if(result.status==='text')body.append(el('pre','file-preview-text',result.text));
     else {
       const image=el('img');
@@ -70,7 +70,10 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
   const pane=el('aside','file-preview-pane');
   pane.setAttribute('aria-label','File preview');
   const inline=previewBody(ctx,session,permitted);
-  pane.append(el('h3','file-preview-heading type-card','Preview'),inline.body);
+  const heading=el('h3','file-preview-heading type-card');
+  const filename=el('span','','Preview');
+  heading.append(filename);
+  pane.append(heading,inline.body);
   pane.hidden=true;
   let expanded=false,modal;
   function refresh(force=false){
@@ -79,7 +82,11 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
       pane.hidden=!visible;
       layout();
     }
-    if(visible)void inline.render(selection(),force);
+    const path=visible && selection();
+    const title=path && permitted(path) ? path.split('/').at(-1) : 'Preview';
+    filename.textContent=title;
+    filename.title=title;
+    if(visible)void inline.render(path,force);
     else inline.clear();
     if(modal)void modal.reader.render(modal.path,force);
   }
@@ -87,7 +94,7 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
     const reader=previewBody(ctx,session,permitted);
     modal={reader,path};
     try {
-      const answer=showDialog({title:'File preview',symbol:'windowFilePreview',content:reader.body,wide:true,
+      const answer=showDialog({title:path.split('/').at(-1),symbol:'windowFilePreview',content:reader.body,wide:true,
         actions:[{label:'Close'}]});
       void reader.render(path);
       await answer;

@@ -41,14 +41,14 @@ export function taskDates(task,now) {
   return {dateLines,full:full.join(' · '),overdue};
 }
 
-export function taskRoute(library,task,context) {
+export function taskRoute(task,context) {
   const owner=task.owner || task.missingOwner;
   const location=task.location || task.missingLocation;
   const physical=location?.split('/').slice(0,2).join('/');
   const route=location?.split('/').slice(2) || [];
   // An attached Resource source keeps its physical Resource name inside its Project.
-  if(physical && physical!==owner) route.unshift(workspaceName(library,physical));
-  const parts=owner?[workspaceName(library,owner),...route]:route;
+  if(physical && physical!==owner) route.unshift(workspaceName(physical));
+  const parts=owner?[workspaceName(owner),...route]:route;
   const missing=task.missingOwner || task.missingLocation;
   const visible=missing?['Location unavailable']:owner && context===owner?route:parts;
   const compact=visible.length>3?[visible[0],'…',...visible.slice(-2)]:visible;
@@ -135,7 +135,7 @@ export function panelTaskGroups(ctx,owner,mode,projectOrder,now,priorities) {
     const keys=byWorkspace?new Set([...(projectOrder?.() || []),...ctx.library.resources.map(r=>r.path),...subgroups.keys()]):dueSections;
     for(const key of keys){
       if(subgroups.has(key)){
-        const label=byWorkspace?(key?workspaceName(ctx.library,key):'Location unavailable'):key;
+        const label=byWorkspace?(key?workspaceName(key):'Location unavailable'):key;
         groups.push({key:mode+'/'+key,label,tasks:subgroups.get(key)});
       }
     }

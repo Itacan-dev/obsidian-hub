@@ -22,6 +22,7 @@ contextBridge.exposeInMainWorld('itacan', {
   },
   cancelSearch:(id,token)=>call('cancel-search',id,token),
   documentPath:(id,file)=>call('document-path',id,file),
+  documentLink:(id,file)=>call('document-link',id,file),
   getDraft:(id,file)=>call('get-draft',id,file),
   putDraft:(id,file,draft)=>call('put-draft',id,file,draft),
   readDevicePreferences:()=>call('read-device-preferences'),

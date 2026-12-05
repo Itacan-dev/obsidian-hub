@@ -59,6 +59,7 @@ function validateStoredWork(state) {
       Object.entries(state.projectCategoriesByPath).some(([project,id]) => !/^Projects\/[^/]+$/.test(project) || !text(id) || !id)))
     invalid('Project category membership');
   if (state.revision !== undefined && (!Number.isSafeInteger(state.revision) || state.revision < 0)) invalid('revision');
+  if (state.researchFolderMigrated !== undefined && state.researchFolderMigrated !== true) invalid('Research migration receipt');
   if (state.recentProjects !== undefined && (!strings(state.recentProjects) ||
       state.recentProjects.some(project=>!/^Projects\/[^/]+$/.test(project)) ||
       new Set(state.recentProjects).size !== state.recentProjects.length)) invalid('recent Projects');

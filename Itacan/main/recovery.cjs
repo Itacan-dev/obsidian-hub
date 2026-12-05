@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
-const { atomicReplace, validName } = require('./library.cjs');
+const { atomicReplace, validName, researchRoot, formerResearchRoot } = require('./library.cjs');
 const { validateStoredWork } = require('./work-format.cjs');
 const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
@@ -16,6 +16,18 @@ async function regularText(file) {
   } catch (error) {
     if (error.code === 'ENOENT') return null;
     throw error;
+  }
+}
+
+// Initialization must preserve a missing endpoint for move recovery to inspect.
+async function pendingResearchMove(library) {
+  try {
+    const raw=await regularText(path.join(library.root,journalName));
+    if (raw===null) return false;
+    const pending=JSON.parse(raw);
+    return pending.source===formerResearchRoot && pending.target===researchRoot;
+  } catch {
+    return true; // The work reader will report the unreadable journal.
   }
 }
 
@@ -113,4 +125,4 @@ async function recoverMove(library,expectWorkFile=false) {
   await fs.unlink(file);
 }
 
-module.exports = { prepareMove, prepareFiling, digest, identity, recoverMove, regularText, serialize };
+module.exports = { prepareMove, prepareFiling, digest, identity, recoverMove, regularText, serialize, pendingResearchMove };
