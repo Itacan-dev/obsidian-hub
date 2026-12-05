@@ -62,7 +62,9 @@ The host owns expansion, switch, reversal, return focus and cleanup. The header 
 
 ## Phase 6.1 Workspaces and Tasks reconstruction
 
-| Convention | Production application submitted for review |
+Product approved the complete Phase 6.1 implementation on 5 December 2026. Preserve current card dimensions, the 56% Project artwork coverage, 30% diagonal cut and their adjustment paths. The prototype placeholder's public redistribution rights remain unresolved. [Approval and verification qualifications](phase-6/implementation-6-1b/README.md)
+
+| Convention | Approved production application |
 | --- | --- |
 | E1–E4 / TYPO-08 / SPACE-07 | Compact and expanded Workspaces share mounted cards. The Project card and category preview use one face. The four Resource squares share the size available beside the widest rendered name, with equal top, bottom and leading insets. At the protected minimum the strip scrolls. A horizontal rule separates Projects and Resources. Dashboard track calibration remains provisional through Calendar, Progress and Plan. [Card face](../renderer/home/project-card.js) · [Layout](../renderer/home/home.css) |
 | E3 / MOTION-01–05 | Project hover, drag feedback and neighbor interpolation are a scoped exception. Custom sorting allows center-crossing reorder within the current status and Plan tier. A drop commits through the workspace service. Cancellation restores the previous order. Effective Reduced keeps direct manipulation available. [Project reorder](../renderer/home/project-reorder.js) |

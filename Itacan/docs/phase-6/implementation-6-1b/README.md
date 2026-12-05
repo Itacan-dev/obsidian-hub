@@ -1,6 +1,6 @@
 # Phase 6.1b · Project categories, durable preferences and visual refinement
 
-Ready for Product review on `implementation/phase-6-1-workspaces-tasks`. Product accepted the preceding Phase 6.1 direction and verification and specified these refinements. Production commit `c79e5633b34b99ce2742cdd0f9cedd55409bba1b` has renderer tree `88b47fb6203ae57a605cb34e44c3a1cd0bb599dc`. This review covers the D2 creation and management slice, the dashboard preferences and the refined collections. [Earlier review](../implementation-6-1/README.md) · [Approved D2](../../phase-5/reconciliation/product-specification.md#d2-project-creation-and-category-management)
+Product approved Phase 6.1 on 5 December 2026, including Project categories, portable preferences and the visual refinements reviewed at `0d954fd9fdfc90efeda0fbeb33a020bb4d7cd00d`. Retain the 56% Project artwork coverage, 30% diagonal cut, existing card dimensions and manual adjustment paths. The verification qualifications below continue to apply, including unresolved public redistribution rights for the prototype placeholder. Production commit `c79e5633b34b99ce2742cdd0f9cedd55409bba1b` has renderer tree `88b47fb6203ae57a605cb34e44c3a1cd0bb599dc`. [Earlier review](../implementation-6-1/README.md) · [Approved D2](../../phase-5/reconciliation/product-specification.md#d2-project-creation-and-category-management)
 
 ## Production screenshots
 
@@ -29,7 +29,7 @@ At 1440 × 1400, **Explorations** was the widest label at 93.86 px. One measurem
 | Reversible 54 px preference | 54 px | 32 px | Dashboard tracks stay at 376 / 460 px |
 | 700 × 820, Compact density, Extra large text | 48 px | 35 px | 929 px of content scrolls within 620 px. The last card and its whole name are reachable. |
 
-The current 56% Project artwork coverage gives the long first title 101.63 px of width in a 278.44 px card. It uses four visible lines and clips the remainder. At an illustrative 40%, the title gets 145.86 px and fits in four lines. Both use a 30% diagonal cut and the same dashboard tracks. The renderer restored the source settings after the trial. **Product can compare these two captures before choosing final coverage.** The current dashboard allocation remains provisional through Calendar, Progress and Plan. [Current coverage](project-coverage-current.png) · [Reduced coverage](project-coverage-reduced.png) · [Manual adjustment paths](../../ui.md#adjust-project-and-resource-cards)
+The approved 56% Project artwork coverage gives the long first title 101.63 px of width in a 278.44 px card. It uses four visible lines and clips the remainder. At an illustrative 40%, the title gets 145.86 px and fits in four lines. Both use a 30% diagonal cut and the same dashboard tracks. The renderer restored the source settings after the trial. The current dashboard allocation remains provisional through Calendar, Progress and Plan. [Current coverage](project-coverage-current.png) · [Reduced coverage](project-coverage-reduced.png) · [Manual adjustment paths](../../ui.md#adjust-project-and-resource-cards)
 
 Adjacent Tasks now default to a 0 px row stroke. A live 2 px override restored the row line while the group and panel rules stayed at 1 px. The same test restored 0 px in both Classic schemes. [Task stroke owner](../../../renderer/tasks/tasks.css) · [Measurements](results.json)
 
