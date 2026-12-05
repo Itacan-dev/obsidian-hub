@@ -1,6 +1,6 @@
 # Phase 7 · Consumer audit at Phase 6 closure
 
-The comparison uses the ordinary standalone checkout at `a4f53907057ea71ae1ca867b89420b412d076c06`, the actual Hub modules linked below, the consolidated specification and subsequent approvals. “Verified” refers to the linked retained implementation evidence. Remaining discrepancies are source findings. Proposed remedies and their acceptance checks await Product review. [Phase 6 evidence index](../phase-6/README.md) · [Approved structural owners](../design-system.md) · [Phase 4 conventions](../ui-conventions.md) · [Proposed sequence](README.md)
+The comparison uses the ordinary standalone checkout at `a4f53907057ea71ae1ca867b89420b412d076c06`, the actual Hub modules linked below, the consolidated specification and subsequent approvals. “Verified” refers to the linked retained implementation evidence. Remaining discrepancies are source findings. Product approved the six-batch roadmap and the Files preview preference policy. This audit preserves the pre-7.1 findings. [Phase 6 evidence index](../phase-6/README.md) · [Approved structural owners](../design-system.md) · [Phase 4 conventions](../ui-conventions.md) · [Proposed sequence](README.md)
 
 ## Project, Resource and Files
 

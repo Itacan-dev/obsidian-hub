@@ -2,6 +2,17 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Phase 7.1 · Project, Resource and Files
+
+Product approved the six-batch Phase 7 roadmap and the library-default/session-override policy. The Phase 7.1 workspace implementation is submitted for visual review. [Roadmap](phase-7/README.md) · [Measurements and screenshots](phase-7/implementation-7-1/README.md)
+
+| Convention | Production application |
+| --- | --- |
+| A1/A4, B1/B2, C0 | Files spans the 376 / 460 px reference tracks in the ordinary arrangement. The workspace strip uses Files, Tasks, Progress in fixed order. The shared header owns the separator and creation/expansion controls. |
+| C1, MENU, SEL | The folder/title heading opens the logical workspace root. Relative crumbs preserve physical attached targets. Name, Modified and Created headings own sorting. Selection previews the eligible file in an open pane. Keyboard or double-click Open routes to the desk. The context menu owns compact explicit preview and expanded show/hide, including on the empty list. |
+| C1, D9 | Files & Data saves the expanded preview default immediately for the library. Each logical workspace may override it until library switch or restart. Pane proportions, minima and visual separators belong to the dashboard. The independent desk uses its own draggable divider. |
+| C3, C6, MOTION-04 | Workspace Tasks retains disclosure and replaces its presentation. Workspace Progress uses the scoped rolling month or year-filtered annual list. Files preserves its live tree and list throughout the 220 ms frame and applies the 110 ms treatment only to a visible preview. |
+
 ## Reading and updating an entry
 
 The [shell](#phase-51-dashboard-shell), [panel headers](#phase-52-dashboard-panel-headers) and [working windows](#phase-53-working-windows) record the Phase 5 applications of these conventions.
@@ -24,7 +35,7 @@ For a new entry, use the columns below. For an approval, add the dated product d
 
 | Existing convention | Current full-dashboard application |
 | --- | --- |
-| SPACE-04/07 · A1/A4/E2.2 | Home and both full workspaces consume one pair of card-driven track heights. Files spans the applicable rows. Its summary uses the parent grid. Ordinary updates and Home disclosure preserve the allocation. The desk retains its own rail and pane rules. |
+| SPACE-04/07 · A1/A4/E2.2 | Home and both full workspaces consume one pair of card-driven track heights. Files spans the applicable rows. Tasks and Progress occupy the parent grid directly. Ordinary updates and Home disclosure preserve the allocation. The desk retains its own rail and pane rules. |
 | INPUT-07 · A1 | A single named native input occupies the search row and uses the panel surface. Home searches the library. Each workspace searches its owner and permitted attached folders. The earlier joined-field recipe remains available for a connected field. |
 | UI-LAYOUT / BUTTON / SEL · A2 | Four right-aligned equal peers take the natural width of the widest. The current dashboard route uses the accent fill and exposes `aria-current="page"`. Unavailable routes are disabled. Presets uses the existing command menu. |
 | BUTTON-01/08 / ICON-01–05 · A3 | The five idle actions have named, borderless icon targets at the left. The footer occupies its actual height including wrapping. Oath reports its existing live state until its functional reconstruction. |
@@ -281,14 +292,14 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 5.4 established Workspaces and Tasks. Phase 6.2 exercised the controlled external-event Agenda and the two Progress grids. Phase 6.3c exercises Plan's replacement, interruption and live reduction. The Files transition awaits its expanded consumer. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md) · [Phase 6.2 evidence](phase-6/implementation-6-2/README.md) · [Plan transition evidence](phase-6/implementation-6-3c/README.md#motion-and-launcher)
+On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 5.4 established Workspaces and Tasks. Phase 6.2 exercised the controlled external-event Agenda and the two Progress grids. Phase 6.3c exercises Plan's replacement, interruption and live reduction. Phase 7.1 applies the continuous explorer and local preview treatment on Project and Resource. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md) · [Phase 6.2 evidence](phase-6/implementation-6-2/README.md) · [Plan transition evidence](phase-6/implementation-6-3c/README.md#motion-and-launcher)
 
 | Convention and decision | Contract |
 | --- | --- |
 | MOTION-01 / A | System follows the live OS media signal. Reduced always suppresses optional CSS animation, transition duration and delay, and smooth CSS scrolling. Settings stores the choice. Foundations own the effective policy. |
 | MOTION-02 / B | Ordinary control paint, focus, selection, overlays, navigation and responsive layout use immediate state, zero delay and zero duration. |
 | MOTION-03 / C | Pointer tracking and local keyboard reveal remain direct. Preserve capture, cancellation, commit, scroll ownership and functional measurement frames. |
-| MOTION-04 / D | Use a panel-local 220 ms translation and clip, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Home Workspaces keeps its cards live. Home Tasks replaces its body. The Files preview entrance is a separate 110 ms ease-out after layout when that consumer is reconstructed. |
+| MOTION-04 / D | Use a panel-local 220 ms translation and clip, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Home Workspaces keeps its cards live. Home Tasks replaces its body. The Files preview entrance is a separate 110 ms ease-out on the expanded workspace explorer. |
 | MOTION-05 / E | Commit each accepted operation once with zero decorative delay. The operation owner controls pending, retry and persistence. A canceled gesture has no unintended commit. |
 | Scope / F | Use foundations and the existing developer lab. No recurring standalone timed effect calls for a shared JS service or token family. |
 

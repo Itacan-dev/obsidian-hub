@@ -1,0 +1,3658 @@
+{
+  "served": {
+    "app.js": "112d878e2cd376e8563a99e243df9ace5869b486f9aba8d97cf88dd73a68e93f",
+    "app.css": "93caca9093212b9b0a8c271aef08d4a845be1174c8b63314dcaf59d8eda342e0",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "screens": [
+    "project-tasks-light.png",
+    "project-progress-light.png",
+    "project-compact-light.png",
+    "project-expanded-light.png",
+    "files-preview-hidden-light.png",
+    "resource-compact-light.png",
+    "resource-expanded-light.png",
+    "resource-progress-light.png",
+    "files-constrained-light.png",
+    "project-compact-dark.png",
+    "project-expanded-dark.png",
+    "files-preview-hidden-dark.png",
+    "resource-compact-dark.png",
+    "resource-expanded-dark.png",
+    "resource-progress-dark.png",
+    "files-constrained-dark.png",
+    "files-interrupted.png",
+    "files-preference-light.png"
+  ],
+  "checks": {
+    "files": {
+      "sorts": [
+        "Name descending",
+        "Name ascending",
+        "Modified descending",
+        "Modified ascending",
+        "Created descending",
+        "Created ascending"
+      ],
+      "logicalOwner": "Projects/River transects",
+      "physicalAttachment": "Resources/Literature/Field records",
+      "relativeBreadcrumb": "Research / Field records",
+      "deskRail": [
+        564,
+        282
+      ],
+      "opening": [
+        "keyboard note",
+        "double-click PDF"
+      ]
+    },
+    "preview": [
+      "text",
+      "Markdown source",
+      "image",
+      "unsupported",
+      "oversized",
+      "missing",
+      "unreadable",
+      "delayed older selection discarded",
+      "browser text select/copy, file clipboard retained, Escape collapse"
+    ],
+    "scopedProgress": {
+      "project": [
+        [
+          "Projects/River transects",
+          "2026-12-05",
+          "No reflectionProjects/River transects · 2026-12-05 · 0/4"
+        ],
+        [
+          "Projects/River transects",
+          "2026-11-29",
+          "Compared the river bankProjects/River transects · 2026-11-29 · 3/4"
+        ]
+      ],
+      "priorYear": [
+        [
+          "Projects/River transects",
+          "2025-12-01",
+          "Last winter surveyProjects/River transects · 2025-12-01 · 2/4"
+        ]
+      ],
+      "resource": [
+        [
+          "Resources/Literature",
+          "2026-12-04",
+          "Catalogued the reference tableResources/Literature · 2026-12-04 · 1/4"
+        ]
+      ]
+    },
+    "resourceTaskWidths": [
+      1316,
+      1361,
+      1361
+    ],
+    "geometry": {
+      "light": {
+        "compact": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            903.33,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            225.33,
+            795
+          ],
+          "list": [
+            258.33,
+            511.03,
+            676,
+            795
+          ],
+          "preview": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            0
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                267.33,
+                555.03,
+                324.48,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                595.81,
+                555.03,
+                155.75,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                755.56,
+                555.03,
+                155.75,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "open": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            339.75,
+            795
+          ],
+          "list": [
+            372.75,
+            511.03,
+            584.38,
+            795
+          ],
+          "preview": [
+            957.13,
+            511.03,
+            434.88,
+            795
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            511.03
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                381.75,
+                555.03,
+                277.73,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                663.48,
+                555.03,
+                133.31,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                800.8,
+                555.03,
+                133.31,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "hidden": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            339.75,
+            795
+          ],
+          "list": [
+            372.75,
+            511.03,
+            1019.25,
+            795
+          ],
+          "preview": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            0
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                381.75,
+                555.03,
+                499.61,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                885.36,
+                555.03,
+                239.81,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                1129.17,
+                555.03,
+                239.81,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "trialShare": "30%",
+        "adjustedTree": [
+          33,
+          511.03,
+          407.69,
+          795
+        ],
+        "restoredTree": [
+          33,
+          511.03,
+          339.75,
+          795
+        ],
+        "mediumCompact": {
+          "files": [
+            23,
+            469,
+            416,
+            1699
+          ],
+          "tasks": [
+            447,
+            469,
+            416,
+            761
+          ],
+          "progress": [
+            447,
+            1239,
+            416,
+            929
+          ],
+          "overflow": 0
+        },
+        "narrowCompact": {
+          "files": [
+            16,
+            469,
+            573,
+            865
+          ],
+          "tasks": [
+            16,
+            1343,
+            573,
+            428
+          ],
+          "progress": [
+            16,
+            1780,
+            573,
+            1033
+          ],
+          "overflow": 0
+        },
+        "intermediate": {
+          "viewport": [
+            900,
+            900
+          ],
+          "tracks": "376px 376px 460px 460px",
+          "grid": [
+            22.5,
+            402.36,
+            840,
+            845
+          ],
+          "files": [
+            22.5,
+            402.36,
+            840,
+            845
+          ],
+          "tree": [
+            23.5,
+            457.69,
+            212.8,
+            788.67
+          ],
+          "list": [
+            236.3,
+            457.69,
+            357.05,
+            788.67
+          ],
+          "preview": [
+            593.34,
+            457.69,
+            268.16,
+            788.67
+          ],
+          "layout": "columns",
+          "headingY": [
+            457.69,
+            457.69,
+            457.69
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                245.3,
+                502.73,
+                121.98,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                371.28,
+                502.73,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                472.81,
+                502.73,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "narrow": {
+          "viewport": [
+            620,
+            840
+          ],
+          "tracks": "428px 428px 428px 512px 512px",
+          "grid": [
+            16,
+            402.36,
+            573,
+            949
+          ],
+          "files": [
+            16,
+            402.36,
+            573,
+            949
+          ],
+          "tree": [
+            17,
+            457.69,
+            212.8,
+            537.42
+          ],
+          "list": [
+            229.8,
+            457.69,
+            358.2,
+            537.42
+          ],
+          "preview": [
+            17,
+            995.11,
+            571,
+            355.25
+          ],
+          "layout": "preview-below",
+          "headingY": [
+            457.69,
+            457.69,
+            996.11
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                238.8,
+                517.73,
+                123.14,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                365.94,
+                517.73,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                467.47,
+                517.73,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "stacked": {
+          "viewport": [
+            460,
+            850
+          ],
+          "tracks": "428px 428px 428px 512px 512px",
+          "grid": [
+            16,
+            546.88,
+            413,
+            949
+          ],
+          "files": [
+            16,
+            546.88,
+            413,
+            949
+          ],
+          "tree": [
+            17,
+            602.2,
+            411,
+            204.58
+          ],
+          "list": [
+            17,
+            806.78,
+            411,
+            398.22
+          ],
+          "preview": [
+            17,
+            1205,
+            411,
+            289.88
+          ],
+          "layout": "stacked",
+          "headingY": [
+            602.2,
+            807.78,
+            1206
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                25,
+                867.83,
+                176.94,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                205.94,
+                867.83,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                307.47,
+                867.83,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        }
+      },
+      "dark": {
+        "compact": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            903.33,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            225.33,
+            795
+          ],
+          "list": [
+            258.33,
+            511.03,
+            676,
+            795
+          ],
+          "preview": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            0
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                267.33,
+                555.03,
+                324.48,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                595.81,
+                555.03,
+                155.75,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                755.56,
+                555.03,
+                155.75,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "open": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            339.75,
+            795
+          ],
+          "list": [
+            372.75,
+            511.03,
+            584.38,
+            795
+          ],
+          "preview": [
+            957.13,
+            511.03,
+            434.88,
+            795
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            511.03
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                381.75,
+                555.03,
+                277.73,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                663.48,
+                555.03,
+                133.31,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                800.8,
+                555.03,
+                133.31,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "hidden": {
+          "viewport": [
+            1440,
+            1360
+          ],
+          "tracks": "376px 460px",
+          "grid": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "files": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "tree": [
+            33,
+            511.03,
+            339.75,
+            795
+          ],
+          "list": [
+            372.75,
+            511.03,
+            1019.25,
+            795
+          ],
+          "preview": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "layout": "columns",
+          "headingY": [
+            511.03,
+            511.03,
+            0
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                381.75,
+                555.03,
+                499.61,
+                36
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                885.36,
+                555.03,
+                239.81,
+                36
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                1129.17,
+                555.03,
+                239.81,
+                36
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 35,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "trialShare": "30%",
+        "adjustedTree": [
+          33,
+          511.03,
+          407.69,
+          795
+        ],
+        "restoredTree": [
+          33,
+          511.03,
+          339.75,
+          795
+        ],
+        "mediumCompact": {
+          "files": [
+            23,
+            469,
+            416,
+            1699
+          ],
+          "tasks": [
+            447,
+            469,
+            416,
+            761
+          ],
+          "progress": [
+            447,
+            1239,
+            416,
+            929
+          ],
+          "overflow": 0
+        },
+        "narrowCompact": {
+          "files": [
+            16,
+            469,
+            573,
+            865
+          ],
+          "tasks": [
+            16,
+            1343,
+            573,
+            428
+          ],
+          "progress": [
+            16,
+            1780,
+            573,
+            1033
+          ],
+          "overflow": 0
+        },
+        "intermediate": {
+          "viewport": [
+            900,
+            900
+          ],
+          "tracks": "376px 376px 460px 460px",
+          "grid": [
+            22.5,
+            402.36,
+            840,
+            845
+          ],
+          "files": [
+            22.5,
+            402.36,
+            840,
+            845
+          ],
+          "tree": [
+            23.5,
+            457.69,
+            212.8,
+            788.67
+          ],
+          "list": [
+            236.3,
+            457.69,
+            357.05,
+            788.67
+          ],
+          "preview": [
+            593.34,
+            457.69,
+            268.16,
+            788.67
+          ],
+          "layout": "columns",
+          "headingY": [
+            457.69,
+            457.69,
+            457.69
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                245.3,
+                502.73,
+                121.98,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                371.28,
+                502.73,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                472.81,
+                502.73,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "narrow": {
+          "viewport": [
+            620,
+            840
+          ],
+          "tracks": "428px 428px 428px 512px 512px",
+          "grid": [
+            16,
+            402.36,
+            573,
+            949
+          ],
+          "files": [
+            16,
+            402.36,
+            573,
+            949
+          ],
+          "tree": [
+            17,
+            457.69,
+            212.8,
+            537.42
+          ],
+          "list": [
+            229.8,
+            457.69,
+            358.2,
+            537.42
+          ],
+          "preview": [
+            17,
+            995.11,
+            571,
+            355.25
+          ],
+          "layout": "preview-below",
+          "headingY": [
+            457.69,
+            457.69,
+            996.11
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                238.8,
+                517.73,
+                123.14,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                365.94,
+                517.73,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                467.47,
+                517.73,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        },
+        "stacked": {
+          "viewport": [
+            460,
+            850
+          ],
+          "tracks": "428px 428px 428px 512px 512px",
+          "grid": [
+            16,
+            546.88,
+            413,
+            949
+          ],
+          "files": [
+            16,
+            546.88,
+            413,
+            949
+          ],
+          "tree": [
+            17,
+            602.2,
+            411,
+            204.58
+          ],
+          "list": [
+            17,
+            806.78,
+            411,
+            398.22
+          ],
+          "preview": [
+            17,
+            1205,
+            411,
+            289.88
+          ],
+          "layout": "stacked",
+          "headingY": [
+            602.2,
+            807.78,
+            1206
+          ],
+          "sort": [
+            {
+              "label": "Name",
+              "box": [
+                25,
+                867.83,
+                176.94,
+                37.05
+              ]
+            },
+            {
+              "label": "Modified",
+              "box": [
+                205.94,
+                867.83,
+                97.53,
+                37.05
+              ]
+            },
+            {
+              "label": "Created",
+              "box": [
+                307.47,
+                867.83,
+                97.53,
+                37.05
+              ]
+            }
+          ],
+          "treeLabelWhiteSpace": "nowrap",
+          "treeLabelHeight": 39.7,
+          "outerOverflow": 0,
+          "dividerCount": 0
+        }
+      }
+    },
+    "motion": {
+      "expand": [
+        {
+          "ms": 17,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 37,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 53,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 65,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 78,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 93,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 108,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 130,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 149,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 158,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 176,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 189,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 205,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 225,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 238,
+          "active": "Files",
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 253,
+          "active": "Files",
+          "moving": false,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-in",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "none"
+        }
+      ],
+      "collapse": [
+        {
+          "ms": 10,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 25,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 39,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 54,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 72,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 87,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 101,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 122,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 135,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 151,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 165,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 184,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 198,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 214,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 233,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "files-preview-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 246,
+          "active": null,
+          "moving": false,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "none"
+        }
+      ],
+      "hiddenCollapse": [
+        {
+          "ms": 5,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 14,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 32,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 46,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 63,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 84,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 95,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 110,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 125,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 144,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 159,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 174,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 193,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 206,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 222,
+          "active": null,
+          "moving": true,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "ease": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "ease": "linear"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "ease": "linear"
+            }
+          ],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "matrix(1, 0, 0, 1, 0, 0)"
+        },
+        {
+          "ms": 238,
+          "active": null,
+          "moving": false,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [],
+          "shell": [
+            [
+              335,
+              54,
+              1361
+            ],
+            [
+              403,
+              44,
+              1361
+            ],
+            [
+              1315,
+              45,
+              1440
+            ]
+          ],
+          "transform": "none"
+        }
+      ],
+      "reduced": [
+        {
+          "ms": 13,
+          "active": null,
+          "moving": false,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [],
+          "shell": [
+            [
+              335,
+              54,
+              1078
+            ],
+            [
+              403,
+              44,
+              1078
+            ],
+            [
+              845,
+              45,
+              1150
+            ]
+          ],
+          "transform": "none"
+        },
+        {
+          "ms": 31,
+          "active": null,
+          "moving": false,
+          "sameNodes": true,
+          "selected": [
+            "Projects/River transects/Field records/Transect journal.md"
+          ],
+          "offset": 62,
+          "effects": [],
+          "shell": [
+            [
+              335,
+              54,
+              1078
+            ],
+            [
+              403,
+              44,
+              1078
+            ],
+            [
+              845,
+              45,
+              1150
+            ]
+          ],
+          "transform": "none"
+        }
+      ],
+      "other": [
+        "paused 85 ms then reversed and captured at 50 ms",
+        "rapid switch and repeated request",
+        "resize settled",
+        "navigation disposed",
+        "live media reduction during transition"
+      ]
+    },
+    "preferences": [
+      "durable library write",
+      "immediate effect in unoverridden workspace",
+      "per-owner override survives navigation",
+      "switch away and back resets override",
+      "full restart resets override"
+    ],
+    "oath": {
+      "active": [
+        "text",
+        "restricted"
+      ],
+      "fulfilledButContinuing": [
+        "text",
+        "restricted"
+      ],
+      "restrictedSurfaceRemoved": true,
+      "picker": {
+        "owners": [
+          "Projects/River transects"
+        ],
+        "logical": "Projects/River transects",
+        "physical": "Resources/Literature/Field records/Reference table.md"
+      }
+    }
+  },
+  "errors": [],
+  "electron": "45.4.1"
+}

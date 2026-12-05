@@ -1,0 +1,15 @@
+node test/desktop.mjs
+Exit code 0
+
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 774,
+  openWorkspace: 60,
+  switchTab: 44,
+  openQuickAdd: 23,
+  openPlan: 79,
+  completeTask: 50,
+  restoreTwoPanes: 121,
+  openProgress: 38,
+  openStatistics: 72,
+  openDocument: 95
+}
