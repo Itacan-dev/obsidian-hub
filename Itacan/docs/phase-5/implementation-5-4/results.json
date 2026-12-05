@@ -1,0 +1,3644 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "c6b8222a4f05a720055922e278de1393222bdf78649c486bdd8a78a6955b2f39",
+    "app.css": "6b778efc31c3d6d4ffd2ae1daf4517aa9b37d0f933bd5d772e2f176a462d4bbd",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "fixture": {
+    "projects": 32,
+    "tasks": 48
+  },
+  "motion": {
+    "workspacesOpen": {
+      "elapsed": 247,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "home-section panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        }
+      ],
+      "stableShell": [
+        [
+          32,
+          0,
+          1361,
+          275
+        ],
+        [
+          32,
+          335,
+          1361,
+          54.03
+        ],
+        [
+          32,
+          403.03,
+          1361,
+          44
+        ],
+        [
+          1006.13,
+          287.5,
+          386.88,
+          33
+        ],
+        [
+          0,
+          1355,
+          1440,
+          45
+        ],
+        [
+          32,
+          459.03,
+          1361,
+          848
+        ]
+      ],
+      "outerScroll": [
+        1425,
+        1355,
+        0
+      ],
+      "fonts": [
+        "16px",
+        "14px"
+      ],
+      "frameOverflow": [
+        "clip",
+        "clip"
+      ],
+      "samples": [
+        {
+          "elapsed": 7,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, 0, 388)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 23,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            801.66,
+            956.84,
+            505.37
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              7,
+              1,
+              "matrix(1, 0, 0, 1, 0, 342.631)"
+            ],
+            [
+              "panel-out",
+              7,
+              0.937682,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 39,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            712.84,
+            1061.62,
+            594.19
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              21,
+              1,
+              "matrix(1, 0, 0, 1, 0, 253.806)"
+            ],
+            [
+              "panel-out",
+              21,
+              0.810409,
+              "none"
+            ],
+            [
+              "panel-in",
+              21,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 53,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            627.1,
+            1162.75,
+            679.93
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              38,
+              1,
+              "matrix(1, 0, 0, 1, 0, 168.067)"
+            ],
+            [
+              "panel-out",
+              38,
+              0.6589,
+              "none"
+            ],
+            [
+              "panel-in",
+              38,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 71,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            569.12,
+            1231.14,
+            737.91
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              54,
+              1,
+              "matrix(1, 0, 0, 1, 0, 110.091)"
+            ],
+            [
+              "panel-out",
+              54,
+              0.507391,
+              "none"
+            ],
+            [
+              "panel-in",
+              54,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 87,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            522.62,
+            1285.99,
+            784.41
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              76,
+              1,
+              "matrix(1, 0, 0, 1, 0, 63.5918)"
+            ],
+            [
+              "panel-out",
+              76,
+              0.305864,
+              "none"
+            ],
+            [
+              "panel-in",
+              76,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 103,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            504.2,
+            1307.73,
+            802.84
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              90,
+              1,
+              "matrix(1, 0, 0, 1, 0, 45.1644)"
+            ],
+            [
+              "panel-out",
+              90,
+              0.1795,
+              "none"
+            ],
+            [
+              "panel-in",
+              90,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 119,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            490.79,
+            1323.54,
+            816.24
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              104,
+              1,
+              "matrix(1, 0, 0, 1, 0, 31.7571)"
+            ],
+            [
+              "panel-out",
+              104,
+              0.0522273,
+              "none"
+            ],
+            [
+              "panel-in",
+              104,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 135,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            477.22,
+            1339.54,
+            829.81
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              125,
+              1,
+              "matrix(1, 0, 0, 1, 0, 18.1903)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              125,
+              0.136864,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 150,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            471.08,
+            1346.79,
+            835.95
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              139,
+              1,
+              "matrix(1, 0, 0, 1, 0, 12.0463)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              139,
+              0.263227,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 166,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            466.61,
+            1352.07,
+            840.43
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              153,
+              1,
+              "matrix(1, 0, 0, 1, 0, 7.57378)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              153,
+              0.389591,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 184,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            462.23,
+            1357.22,
+            844.8
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              174,
+              1,
+              "matrix(1, 0, 0, 1, 0, 3.20208)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              174,
+              0.578682,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 197,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            460.49,
+            1359.28,
+            846.54
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              188,
+              1,
+              "matrix(1, 0, 0, 1, 0, 1.45865)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              188,
+              0.705045,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 215,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            459.48,
+            1360.47,
+            847.55
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              201,
+              1,
+              "matrix(1, 0, 0, 1, 0, 0.449957)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              201,
+              0.8305,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 230,
+          "active": "Workspaces",
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            459.06,
+            1360.97,
+            847.97
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              215,
+              1,
+              "matrix(1, 0, 0, 1, 0, 0.0261639)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              215,
+              0.957773,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 247,
+          "active": "Workspaces",
+          "moving": false,
+          "copies": 0,
+          "visible": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "effects": []
+        }
+      ]
+    },
+    "workspacesClose": {
+      "elapsed": 235,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "home-section panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        }
+      ],
+      "stableShell": [
+        [
+          32,
+          0,
+          1361,
+          275
+        ],
+        [
+          32,
+          335,
+          1361,
+          54.03
+        ],
+        [
+          32,
+          403.03,
+          1361,
+          44
+        ],
+        [
+          1006.13,
+          287.5,
+          386.88,
+          33
+        ],
+        [
+          0,
+          1355,
+          1440,
+          45
+        ],
+        [
+          32,
+          459.03,
+          1361,
+          848
+        ]
+      ],
+      "outerScroll": [
+        1425,
+        1355,
+        0
+      ],
+      "fonts": [
+        "16px",
+        "14px"
+      ],
+      "frameOverflow": [
+        "clip",
+        "clip"
+      ],
+      "samples": [
+        {
+          "elapsed": 7,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, 0, 0)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 10,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, 0, 0)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 27,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            549.78,
+            1253.96,
+            757.25
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              14,
+              1,
+              "matrix(1, 0, 0, 1, 0, 90.7466)"
+            ],
+            [
+              "panel-out",
+              14,
+              0.874309,
+              "none"
+            ],
+            [
+              "panel-in",
+              14,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 43,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            666.59,
+            1116.17,
+            640.44
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              35,
+              1,
+              "matrix(1, 0, 0, 1, 0, 207.558)"
+            ],
+            [
+              "panel-out",
+              35,
+              0.684309,
+              "none"
+            ],
+            [
+              "panel-in",
+              35,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 58,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            720.35,
+            1052.75,
+            586.68
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              49,
+              1,
+              "matrix(1, 0, 0, 1, 0, 261.322)"
+            ],
+            [
+              "panel-out",
+              49,
+              0.557945,
+              "none"
+            ],
+            [
+              "panel-in",
+              49,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 74,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            757.63,
+            1008.79,
+            549.41
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              63,
+              1,
+              "matrix(1, 0, 0, 1, 0, 298.595)"
+            ],
+            [
+              "panel-out",
+              63,
+              0.431582,
+              "none"
+            ],
+            [
+              "panel-in",
+              63,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 90,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            783.39,
+            978.39,
+            523.64
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              76,
+              1,
+              "matrix(1, 0, 0, 1, 0, 324.363)"
+            ],
+            [
+              "panel-out",
+              76,
+              0.306127,
+              "none"
+            ],
+            [
+              "panel-in",
+              76,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 105,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            808.98,
+            948.21,
+            498.05
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              97,
+              1,
+              "matrix(1, 0, 0, 1, 0, 349.949)"
+            ],
+            [
+              "panel-out",
+              97,
+              0.117036,
+              "none"
+            ],
+            [
+              "panel-in",
+              97,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 122,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            820.46,
+            934.67,
+            486.57
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              111,
+              1,
+              "matrix(1, 0, 0, 1, 0, 361.43)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              111,
+              0.0102364,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 138,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            828.83,
+            924.8,
+            478.21
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              125,
+              1,
+              "matrix(1, 0, 0, 1, 0, 369.795)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              125,
+              0.1366,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 154,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            837.38,
+            914.71,
+            469.65
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              146,
+              1,
+              "matrix(1, 0, 0, 1, 0, 378.347)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              146,
+              0.325691,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 170,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            841.17,
+            910.24,
+            465.86
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              160,
+              1,
+              "matrix(1, 0, 0, 1, 0, 382.142)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              160,
+              0.452055,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 186,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            843.82,
+            907.11,
+            463.21
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              174,
+              1,
+              "matrix(1, 0, 0, 1, 0, 384.793)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              174,
+              0.578418,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 203,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            846.16,
+            904.35,
+            460.87
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              195,
+              1,
+              "matrix(1, 0, 0, 1, 0, 387.132)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              195,
+              0.768418,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 218,
+          "active": null,
+          "moving": true,
+          "copies": 1,
+          "visible": [
+            32,
+            846.86,
+            903.53,
+            460.17
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              208,
+              1,
+              "matrix(1, 0, 0, 1, 0, 387.829)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              208,
+              0.893873,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 235,
+          "active": null,
+          "moving": false,
+          "copies": 0,
+          "visible": null,
+          "effects": []
+        }
+      ]
+    },
+    "tasksOpen": {
+      "elapsed": 239,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        }
+      ],
+      "stableShell": [
+        [
+          32,
+          0,
+          1361,
+          275
+        ],
+        [
+          32,
+          335,
+          1361,
+          54.03
+        ],
+        [
+          32,
+          403.03,
+          1361,
+          44
+        ],
+        [
+          1006.13,
+          287.5,
+          386.88,
+          33
+        ],
+        [
+          0,
+          1355,
+          1440,
+          45
+        ],
+        [
+          32,
+          459.03,
+          1361,
+          848
+        ]
+      ],
+      "outerScroll": [
+        1425,
+        1355,
+        0
+      ],
+      "fonts": [
+        "16px",
+        "14px"
+      ],
+      "frameOverflow": [
+        "clip",
+        "clip"
+      ],
+      "samples": [
+        {
+          "elapsed": 9,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            947.33,
+            459.03,
+            445.66,
+            376
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, 915.328, 0)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 14,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            947.33,
+            459.03,
+            445.66,
+            376
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, 915.328, 0)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 30,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            838.62,
+            459.03,
+            554.37,
+            432.06
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              7,
+              1,
+              "matrix(1, 0, 0, 1, 806.617, 0)"
+            ],
+            [
+              "panel-out",
+              7,
+              0.9367,
+              "none"
+            ],
+            [
+              "panel-out",
+              7,
+              0.9367,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 46,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            592.64,
+            459.03,
+            800.35,
+            558.9
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              24,
+              1,
+              "matrix(1, 0, 0, 1, 560.64, 0)"
+            ],
+            [
+              "panel-out",
+              24,
+              0.785191,
+              "none"
+            ],
+            [
+              "panel-out",
+              24,
+              0.785191,
+              "none"
+            ],
+            [
+              "panel-in",
+              24,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              24,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 62,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            388.75,
+            459.03,
+            1004.24,
+            664.04
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              42,
+              1,
+              "matrix(1, 0, 0, 1, 356.752, 0)"
+            ],
+            [
+              "panel-out",
+              42,
+              0.621245,
+              "none"
+            ],
+            [
+              "panel-out",
+              42,
+              0.621245,
+              "none"
+            ],
+            [
+              "panel-in",
+              42,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              42,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 77,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            266.13,
+            459.03,
+            1126.87,
+            727.27
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              58,
+              1,
+              "matrix(1, 0, 0, 1, 234.128, 0)"
+            ],
+            [
+              "panel-out",
+              58,
+              0.469736,
+              "none"
+            ],
+            [
+              "panel-out",
+              58,
+              0.469736,
+              "none"
+            ],
+            [
+              "panel-in",
+              58,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              58,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 95,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            158.3,
+            459.03,
+            1234.7,
+            782.87
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              83,
+              1,
+              "matrix(1, 0, 0, 1, 126.301, 0)"
+            ],
+            [
+              "panel-out",
+              83,
+              0.242155,
+              "none"
+            ],
+            [
+              "panel-out",
+              83,
+              0.242155,
+              "none"
+            ],
+            [
+              "panel-in",
+              83,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              83,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 110,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            121.68,
+            459.03,
+            1271.32,
+            801.75
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              97,
+              1,
+              "matrix(1, 0, 0, 1, 89.6832, 0)"
+            ],
+            [
+              "panel-out",
+              97,
+              0.1167,
+              "none"
+            ],
+            [
+              "panel-out",
+              97,
+              0.1167,
+              "none"
+            ],
+            [
+              "panel-in",
+              97,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              97,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 126,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            83.94,
+            459.03,
+            1309.06,
+            821.22
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              118,
+              1,
+              "matrix(1, 0, 0, 1, 51.9375, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              118,
+              0.0742091,
+              "none"
+            ],
+            [
+              "panel-in",
+              118,
+              0.0742091,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 142,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            64.26,
+            459.03,
+            1328.74,
+            831.36
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              135,
+              1,
+              "matrix(1, 0, 0, 1, 32.2603, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              135,
+              0.225718,
+              "none"
+            ],
+            [
+              "panel-in",
+              135,
+              0.225718,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 159,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            60.41,
+            459.03,
+            1332.59,
+            833.35
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              139,
+              1,
+              "matrix(1, 0, 0, 1, 28.4113, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              139,
+              0.2633,
+              "none"
+            ],
+            [
+              "panel-in",
+              139,
+              0.2633,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 173,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            48.15,
+            459.03,
+            1344.85,
+            839.67
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              156,
+              1,
+              "matrix(1, 0, 0, 1, 16.1495, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              156,
+              0.414809,
+              "none"
+            ],
+            [
+              "panel-in",
+              156,
+              0.414809,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 190,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            42.36,
+            459.03,
+            1350.64,
+            842.66
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              167,
+              1,
+              "matrix(1, 0, 0, 1, 10.3554, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              167,
+              0.516027,
+              "none"
+            ],
+            [
+              "panel-in",
+              167,
+              0.516027,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 205,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            34.06,
+            459.03,
+            1358.94,
+            846.94
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              194,
+              1,
+              "matrix(1, 0, 0, 1, 2.05918, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              194,
+              0.767845,
+              "none"
+            ],
+            [
+              "panel-in",
+              194,
+              0.767845,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 222,
+          "active": "Tasks",
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            32.4,
+            459.03,
+            1360.6,
+            847.79
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              208,
+              1,
+              "matrix(1, 0, 0, 1, 0.400033, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              208,
+              0.894209,
+              "none"
+            ],
+            [
+              "panel-in",
+              208,
+              0.894209,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 239,
+          "active": "Tasks",
+          "moving": false,
+          "copies": 0,
+          "visible": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "effects": []
+        }
+      ]
+    },
+    "tasksClose": {
+      "elapsed": 242,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear"
+        }
+      ],
+      "stableShell": [
+        [
+          32,
+          0,
+          1361,
+          275
+        ],
+        [
+          32,
+          335,
+          1361,
+          54.03
+        ],
+        [
+          32,
+          403.03,
+          1361,
+          44
+        ],
+        [
+          1006.13,
+          287.5,
+          386.88,
+          33
+        ],
+        [
+          0,
+          1355,
+          1440,
+          45
+        ],
+        [
+          32,
+          459.03,
+          1361,
+          848
+        ]
+      ],
+      "outerScroll": [
+        1425,
+        1355,
+        0
+      ],
+      "fonts": [
+        "16px",
+        "14px"
+      ],
+      "frameOverflow": [
+        "clip",
+        "clip"
+      ],
+      "samples": [
+        {
+          "elapsed": 8,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              0,
+              1,
+              "matrix(1, 0, 0, 1, -915.328, 0)"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-out",
+              0,
+              1,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              0,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 19,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            141.1,
+            459.03,
+            1251.9,
+            791.74
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              7,
+              1,
+              "matrix(1, 0, 0, 1, -806.228, 0)"
+            ],
+            [
+              "panel-out",
+              7,
+              0.936473,
+              "none"
+            ],
+            [
+              "panel-out",
+              7,
+              0.936473,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 34,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            141.1,
+            459.03,
+            1251.9,
+            791.74
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              7,
+              1,
+              "matrix(1, 0, 0, 1, -806.228, 0)"
+            ],
+            [
+              "panel-out",
+              7,
+              0.936473,
+              "none"
+            ],
+            [
+              "panel-out",
+              7,
+              0.936473,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              7,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 51,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            387.02,
+            459.03,
+            1005.97,
+            664.93
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              24,
+              1,
+              "matrix(1, 0, 0, 1, -560.304, 0)"
+            ],
+            [
+              "panel-out",
+              24,
+              0.784964,
+              "none"
+            ],
+            [
+              "panel-out",
+              24,
+              0.784964,
+              "none"
+            ],
+            [
+              "panel-in",
+              24,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              24,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 66,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            590.8,
+            459.03,
+            802.19,
+            559.85
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              42,
+              1,
+              "matrix(1, 0, 0, 1, -356.525, 0)"
+            ],
+            [
+              "panel-out",
+              42,
+              0.621018,
+              "none"
+            ],
+            [
+              "panel-out",
+              42,
+              0.621018,
+              "none"
+            ],
+            [
+              "panel-in",
+              42,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              42,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 82,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            713.35,
+            459.03,
+            679.64,
+            496.66
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              58,
+              1,
+              "matrix(1, 0, 0, 1, -233.982, 0)"
+            ],
+            [
+              "panel-out",
+              58,
+              0.469509,
+              "none"
+            ],
+            [
+              "panel-out",
+              58,
+              0.469509,
+              "none"
+            ],
+            [
+              "panel-in",
+              58,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              58,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 99,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            821.1,
+            459.03,
+            571.88,
+            441.09
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              83,
+              1,
+              "matrix(1, 0, 0, 1, -126.224, 0)"
+            ],
+            [
+              "panel-out",
+              83,
+              0.241927,
+              "none"
+            ],
+            [
+              "panel-out",
+              83,
+              0.241927,
+              "none"
+            ],
+            [
+              "panel-in",
+              83,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              83,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 113,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            857.93,
+            459.03,
+            535.06,
+            422.1
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              97,
+              1,
+              "matrix(1, 0, 0, 1, -89.4019, 0)"
+            ],
+            [
+              "panel-out",
+              97,
+              0.115564,
+              "none"
+            ],
+            [
+              "panel-out",
+              97,
+              0.115564,
+              "none"
+            ],
+            [
+              "panel-in",
+              97,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              97,
+              0,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 130,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            895.28,
+            459.03,
+            497.7,
+            402.84
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              118,
+              1,
+              "matrix(1, 0, 0, 1, -52.0435, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              118,
+              0.0735273,
+              "none"
+            ],
+            [
+              "panel-in",
+              118,
+              0.0735273,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 146,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            914.99,
+            459.03,
+            477.99,
+            392.67
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              135,
+              1,
+              "matrix(1, 0, 0, 1, -32.3335, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              135,
+              0.225036,
+              "none"
+            ],
+            [
+              "panel-in",
+              135,
+              0.225036,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 162,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            918.94,
+            459.03,
+            474.05,
+            390.64
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              139,
+              1,
+              "matrix(1, 0, 0, 1, -28.3891, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              139,
+              0.263527,
+              "none"
+            ],
+            [
+              "panel-in",
+              139,
+              0.263527,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 178,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            931.19,
+            459.03,
+            461.79,
+            384.32
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              156,
+              1,
+              "matrix(1, 0, 0, 1, -16.1345, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              156,
+              0.415036,
+              "none"
+            ],
+            [
+              "panel-in",
+              156,
+              0.415036,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 194,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            939.79,
+            459.03,
+            453.2,
+            379.89
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              174,
+              1,
+              "matrix(1, 0, 0, 1, -7.54189, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              174,
+              0.578982,
+              "none"
+            ],
+            [
+              "panel-in",
+              174,
+              0.578982,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 210,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            945.27,
+            459.03,
+            447.71,
+            377.06
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              194,
+              1,
+              "matrix(1, 0, 0, 1, -2.0549, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              194,
+              0.768073,
+              "none"
+            ],
+            [
+              "panel-in",
+              194,
+              0.768073,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 226,
+          "active": null,
+          "moving": true,
+          "copies": 2,
+          "visible": [
+            946.93,
+            459.03,
+            446.05,
+            376.21
+          ],
+          "effects": [
+            [
+              "panel-frame",
+              208,
+              1,
+              "matrix(1, 0, 0, 1, -0.39827, 0)"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-out",
+              110,
+              0,
+              "none"
+            ],
+            [
+              "panel-in",
+              208,
+              0.894436,
+              "none"
+            ],
+            [
+              "panel-in",
+              208,
+              0.894436,
+              "none"
+            ]
+          ]
+        },
+        {
+          "elapsed": 242,
+          "active": null,
+          "moving": false,
+          "copies": 0,
+          "visible": null,
+          "effects": []
+        }
+      ]
+    }
+  },
+  "continuity": {
+    "cardGeometry": {
+      "columns": 4,
+      "height": 138,
+      "bodyHeight": 559,
+      "scrollHeight": 1216,
+      "partial": true
+    },
+    "taskContent": {
+      "rowWidth": 1316,
+      "listClientWidth": 1316,
+      "panelWidth": 1361
+    },
+    "compactLeft": 196,
+    "expandedScroll": 111,
+    "compactTop": 140,
+    "expandedTaskScroll": 193,
+    "firstSlot": 57,
+    "resources": {
+      "x": 47,
+      "y": 1158.03125,
+      "width": 1331,
+      "height": 134
+    },
+    "sameProjectCard": true,
+    "taskStepsRetained": true,
+    "completedDisclosureRetained": true
+  },
+  "taskFrames": [
+    {
+      "active": "Tasks",
+      "frame": [
+        286.47,
+        459.03,
+        1361,
+        848
+      ],
+      "clip": "inset(0px 254.472px 131.219px 0px round 8px)",
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+          "t": 55,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 254.467, 0)",
+          "clip": "inset(0px 254.472px 131.219px 0px round 8px)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 55,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 55,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 55,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 55,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        }
+      ]
+    },
+    {
+      "active": "Tasks",
+      "frame": [
+        43.16,
+        459.03,
+        1361,
+        848
+      ],
+      "clip": "inset(0px 11.1635px 5.75652px 0px round 8px)",
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+          "t": 165,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 11.1634, 0)",
+          "clip": "inset(0px 11.1635px 5.75652px 0px round 8px)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 165,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 165,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 165,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 165,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        }
+      ]
+    }
+  ],
+  "cardFrames": {
+    "workspaces-expansion": {
+      "0": [
+        {
+          "visible": 8,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            943.03,
+            873.33,
+            154
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            1141.03,
+            873.33,
+            134
+          ]
+        }
+      ],
+      "55": [
+        {
+          "visible": 16,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            566.9,
+            1233.76,
+            740.13
+          ],
+          "strip": [
+            47,
+            662.9,
+            1203.77,
+            446.42
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            566.9,
+            1233.76,
+            740.13
+          ],
+          "strip": [
+            47,
+            1153.32,
+            1203.77,
+            134
+          ]
+        }
+      ],
+      "165": [
+        {
+          "visible": 20,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            463.76,
+            1355.42,
+            843.27
+          ],
+          "strip": [
+            47,
+            559.76,
+            1325.42,
+            554.06
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            463.76,
+            1355.42,
+            843.27
+          ],
+          "strip": [
+            47,
+            1157.83,
+            1325.42,
+            134
+          ]
+        }
+      ],
+      "216": [
+        {
+          "visible": 20,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            459.05,
+            1360.98,
+            847.98
+          ],
+          "strip": [
+            47,
+            555.05,
+            1330.98,
+            558.98
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            459.05,
+            1360.98,
+            847.98
+          ],
+          "strip": [
+            47,
+            1158.03,
+            1330.98,
+            134
+          ]
+        }
+      ],
+      "before": [
+        {
+          "visible": 5,
+          "first": "Canopy archive",
+          "offset": [
+            196,
+            0
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            943.03,
+            873.33,
+            154
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            1141.03,
+            873.33,
+            134
+          ]
+        }
+      ],
+      "after": [
+        {
+          "visible": 20,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            555.03,
+            1331,
+            559
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            1158.03,
+            1331,
+            134
+          ]
+        }
+      ]
+    },
+    "workspaces-collapse": {
+      "0": [
+        {
+          "visible": 20,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            555.03,
+            1331,
+            559
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            1158.03,
+            1331,
+            134
+          ]
+        }
+      ],
+      "55": [
+        {
+          "visible": 12,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            739.16,
+            1030.56,
+            567.87
+          ],
+          "strip": [
+            47,
+            835.16,
+            1000.58,
+            266.59
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            739.16,
+            1030.56,
+            567.87
+          ],
+          "strip": [
+            47,
+            1145.76,
+            1000.58,
+            134
+          ]
+        }
+      ],
+      "165": [
+        {
+          "visible": 8,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            842.3,
+            908.91,
+            464.73
+          ],
+          "strip": [
+            47,
+            938.3,
+            878.92,
+            158.95
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            842.3,
+            908.91,
+            464.73
+          ],
+          "strip": [
+            47,
+            1141.25,
+            878.92,
+            134
+          ]
+        }
+      ],
+      "216": [
+        {
+          "visible": 8,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            847.01,
+            903.35,
+            460.02
+          ],
+          "strip": [
+            47,
+            943.01,
+            873.36,
+            154.03
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            847.01,
+            903.35,
+            460.02
+          ],
+          "strip": [
+            47,
+            1141.04,
+            873.36,
+            134
+          ]
+        }
+      ],
+      "before": [
+        {
+          "visible": 20,
+          "first": "Canopy archive",
+          "offset": [
+            0,
+            111
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            555.03,
+            1331,
+            559
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            459.03,
+            1361,
+            848
+          ],
+          "strip": [
+            47,
+            1158.03,
+            1331,
+            134
+          ]
+        }
+      ],
+      "after": [
+        {
+          "visible": 5,
+          "first": "Canopy archive",
+          "offset": [
+            196,
+            0
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            943.03,
+            873.33,
+            154
+          ]
+        },
+        {
+          "visible": 4,
+          "first": "Knowledge",
+          "offset": [
+            0,
+            0
+          ],
+          "surface": [
+            32,
+            847.03,
+            903.33,
+            460
+          ],
+          "strip": [
+            47,
+            1141.03,
+            873.33,
+            134
+          ]
+        }
+      ]
+    }
+  },
+  "reversals": [
+    {
+      "requestedAt": 50,
+      "before": [
+        320.63,
+        459.03,
+        1072.37,
+        699.17
+      ],
+      "after": [
+        320.63,
+        459.03,
+        1072.36,
+        699.16
+      ],
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+          "t": 0,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -626.701, 0)",
+          "clip": "inset(0px round 8px)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0.545455,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0.545455,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        }
+      ]
+    },
+    {
+      "requestedAt": 165,
+      "before": [
+        43.16,
+        459.03,
+        1349.84,
+        842.24
+      ],
+      "after": [
+        43.16,
+        459.03,
+        1349.83,
+        842.23
+      ],
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "panel work-panel bounded-panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+          "t": 0,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, -904.165, 0)",
+          "clip": "inset(0px round 8px)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-out",
+          "target": "task-list scroll-body panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0.5,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "task-list scroll-body panel-motion-sized",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        }
+      ]
+    },
+    {
+      "requestedAt": 65,
+      "before": [
+        32,
+        762.94,
+        1002.52,
+        544.09
+      ],
+      "after": [
+        32,
+        762.94,
+        1002.52,
+        544.09
+      ],
+      "effects": [
+        {
+          "id": "panel-frame",
+          "target": "home-section panel",
+          "ms": 220,
+          "delay": 0,
+          "easing": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+          "t": 0,
+          "opacity": 1,
+          "transform": "matrix(1, 0, 0, 1, 0, 303.909)",
+          "clip": "inset(0px 358.48px 303.909px 0px round 8px)"
+        },
+        {
+          "id": "panel-out",
+          "target": "panel-header panel-motion-copy",
+          "ms": 110,
+          "delay": 0,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0.409091,
+          "transform": "none",
+          "clip": "none"
+        },
+        {
+          "id": "panel-in",
+          "target": "panel-header",
+          "ms": 110,
+          "delay": 110,
+          "easing": "linear",
+          "t": 0,
+          "opacity": 0,
+          "transform": "none",
+          "clip": "none"
+        }
+      ]
+    }
+  ],
+  "redirect": {
+    "from": [
+      230.38,
+      459.03,
+      1162.62,
+      745.7
+    ],
+    "to": [
+      230.38,
+      459.03,
+      1162.62,
+      745.7
+    ],
+    "accepted": "Workspaces"
+  },
+  "nativeCancellation": {
+    "elapsed": 78,
+    "cancelled": "panel-frame"
+  },
+  "repeated": {
+    "count": 5,
+    "same": true
+  },
+  "interruption": {
+    "resize": {
+      "viewport": [
+        980,
+        850
+      ],
+      "panel": [
+        24.5,
+        459.03,
+        916,
+        848
+      ]
+    },
+    "navigate": "Home → Project → Home, returning to compact",
+    "narrow": {
+      "viewport": [
+        640,
+        700
+      ],
+      "density": "Compact",
+      "textSize": "Extra large",
+      "scrolledOrigin": 1478,
+      "narrowStrip": {
+        "x": 31,
+        "y": 34.390625,
+        "width": 201.375,
+        "height": 39.328125
+      },
+      "restoredTrigger": {
+        "x": 558,
+        "y": 34.390625,
+        "width": 36,
+        "height": 36
+      },
+      "restoredScroll": 1316
+    }
+  },
+  "reversibleTiming": [
+    {
+      "id": "panel-frame",
+      "ms": 300,
+      "delay": 0
+    },
+    {
+      "id": "panel-out",
+      "ms": 150,
+      "delay": 0
+    },
+    {
+      "id": "panel-out",
+      "ms": 150,
+      "delay": 0
+    },
+    {
+      "id": "panel-in",
+      "ms": 150,
+      "delay": 150
+    },
+    {
+      "id": "panel-in",
+      "ms": 150,
+      "delay": 150
+    }
+  ],
+  "reduced": {
+    "os": "Changed live at 60 ms, next collapse immediate",
+    "stored": "Changed live at 154 ms, direct switch immediate",
+    "effectsAfterReturn": 0,
+    "sparse": "Empty Future with collapsed Resources survived return"
+  }
+}

@@ -15,7 +15,7 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 | `renderer/app.js` and `index.html` | Library session, navigation, document desk, app bar and quit guard. After a task or capture write, only the current feature panels refresh. |
 | `renderer/workspace/` | Folder management, contextual tree, tabs, split views and layout controls. The tree reads one expanded directory at a time. Tab switches preserve the other pane's editor. |
 | `renderer/document/` | Markdown source, Live Preview and Read share one text buffer and undo history per open path. Selections and scroll offsets belong to the pane. Local PDF and image tabs use the same desk and store page, zoom or pan in the layout. |
-| `renderer/home/` | Dashboard greeting, offline task agenda, project status selectors, resource cards and panels from Tasks, Plan and Progress. |
+| `renderer/home/` | Dashboard greeting, offline task agenda, Project and Resource cards, and panels from Tasks, Plan and Progress. Home registers real expanded presentations with the [dashboard-local host](../renderer/ui/panel-expansion.js) and disposes it on navigation. |
 | `renderer/tasks/`, `renderer/capture/`, `renderer/plan/` | Task editor and lists, Quick Add and Inbox destinations, and the ordered daily Plan and history. Each feature owns its window body, scroll regions and commands. |
 | `renderer/progress/panel.js` | Scopes the calendar and paged history to Home or the workspace. Opens reports, live sources and Statistics. |
 | `renderer/progress/heatmap.js`, `heatmap.css` | The production and lab calendar share daily intensity calculation, cell layout, year rendering and keyboard movement. Theme CSS owns all heat colours and opacity weights. |

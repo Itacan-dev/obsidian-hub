@@ -257,4 +257,14 @@ An optional JavaScript effect must check effective reduction at entry, take the 
 
 In Components / Motion policy, change Motion, constrain the existing selection group, move focus with Tab, and enter and return from the destination menu. Run the labeled disposable probe and compare the stored, OS and effective states. Its timings belong only to the lab.
 
-Future expanded panels own their total and easing locally. Derive each content half from total/2. Keep Files preview entrance local and preserve its visibility choice. Geometry, logical focus and the latest accepted state must settle on interruption. Complete writes and domain work through their operation owners so a canceled visual effect cannot discard or repeat a commit. [Future panel requirements](phase-4j/implementation-review/README.md)
+### Adjust dashboard expansion
+
+| Adjustment | Edit point and effect |
+| --- | --- |
+| Duration and travel | On `.dashboard-panels.panel-expansion`, `--panel-motion-ms` is a number of milliseconds (220). `--panel-motion-curve` sets the spatial easing, initially `cubic-bezier(.2,.75,.25,1)`. Header and replacing-body fades use half of the total and remain linear. Change the total in DevTools, exercise the next request, then remove the override. [Scoped CSS](../renderer/ui/panel-expansion.css) · [Effect owner](../renderer/ui/panel-expansion.js) |
+| Expanded footprint | The working surface consumes the shared upper track, inter-panel gap and lower track. Use the existing card-driven dashboard values to adjust that budget. A stacked compact dashboard returns to its normal rows on collapse. [Dashboard adjustment guide](#adjust-the-phase-51-dashboard) |
+| Header and switching | Registration order in `home.js` determines destination order. Supply a working panel with a live header and real operations. The active switch adds its text beside the icon. Keep the first glyph anchored and the native accessible names intact. Panel separator, inset and action target sizes retain their Phase 5.2 owners. [Home](../renderer/home/home.js) · [Shared header](../renderer/ui/panel-header.js) |
+| Workspaces | `--project-column-min` sets the Project column floor. The expanded grid fits up to four across. `--project-card-height` continues to supply the row height. Available space above Resources sets the scroll viewport and may expose part of the last row. [Home CSS](../renderer/home/home.css) |
+| Tasks | The Task feature builds the full-width collection from existing rows and retains disclosure and scroll. Its registered replacement body opts into the two half-fades. A continuous consumer such as Workspaces supplies its mounted collection and keeps it visible. [Task feature](../renderer/tasks/tasks.js) |
+
+Use the real Home controls to compare expand, reverse, switch and collapse. Inspect the active switch and compact return focus, then change effective motion to Reduced during travel. The individual window dimensions and both window edges still use the [working-window guide](#adjust-working-windows). [Production captures and motion samples](phase-5/implementation-5-4/README.md)

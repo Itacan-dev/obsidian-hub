@@ -1,5 +1,13 @@
 # Itacan verification
 
+## Phase 5.4 dashboard expansion · 5 December 2026
+
+The Home release replay covers continuous Workspaces and the replacing Tasks body. It verifies the 220 ms travel, both 110 ms header halves, Task body fades, stable shell, early and late reversal, in-flight switches and repeated requests, resize, native cancellation, navigation, focus and scroll restoration, retained disclosures and live Reduced. The corrected Resource row remained visible at all sampled positions in both directions. The review includes ordinary, enlarged and interrupted renderer captures. [Phase 5.4 review](phase-5/implementation-5-4/README.md) · [Measured frames](phase-5/implementation-5-4/results.json)
+
+The ordinary Windows launcher served the same entry assets as the verified production build and completed the Workspaces → Tasks → compact keyboard sequence. All 34 domain and foundation tests, 120 laboratory appearance combinations, deterministic Preset saving and the commitments replay passed. [Launcher identity](phase-5/implementation-5-4/launcher.json)
+
+The matched Phase 5.2 and 5.3 Inbox releases each clipped the timestamp by 8 px. The reconstruction record assigns this inherited row sizing issue to D7. [Bounded Inbox comparison](phase-5/implementation-5-4/inbox.md)
+
 ## Phase 5.3 working-window chrome · 5 December 2026
 
 The production renderer exercised intrinsic Name, allocated Inbox and footerless Statistics in Classic Light, both densities and Standard and Extra large text. At the native Windows minimum (680 × 480), Inbox fit the 664 × 415 client area with its footer visible. Additional renderer stress cases reached 390 × 480. Six independent separator trials restored their original geometry. A live filename collision verified preserved inputs, stationary actions and retry. The nested Inbox focus correction covers the direct detail action, row context menu, destructive cancellation and surviving selection after filing. The ordinary Windows launcher opened all three representative windows and matched the release renderer's served HTML, CSS and JavaScript. All 34 domain and foundation tests, all 120 laboratory appearance combinations, deterministic Preset saving and the existing commitment regression passed. [Eight screenshots and measurements](phase-5/implementation-5-3/README.md) · [Renderer results](phase-5/implementation-5-3/results.json) · [Launcher identity](phase-5/implementation-5-3/launcher.json)
@@ -16,7 +24,7 @@ The [implementation review](phase-5/implementation-5-1/README.md) records the or
 
 ## Phase 4J motion policy
 
-The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. D4 acceptance checks await the actual structural compositions.
+The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. Phase 5.4 supplies the first two D4 acceptance cases. Files, Calendar, Plan and Progress require their real consumers.
 
 ## Phase 4I menus and tooltips · 3 December 2026
 

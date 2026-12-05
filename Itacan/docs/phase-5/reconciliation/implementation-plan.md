@@ -1,10 +1,10 @@
 # Implementation strategy for Product review
 
-**Product approved the architecture, strategy, Phase 5.1 and Phase 5.2. Phase 5.3 is implemented for review.** Retain the approved shell, idle bar, panel headers, icon mappings, separators and reflow. Track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
+**Product approved the architecture, strategy and Phases 5.1–5.3.** The Phase 5.4 review covers the expansion owner and two Home registrations. Track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
 
 ## Phase 5 · Establish the shared structure
 
-The [Phase 5.1 review](../implementation-5-1/README.md) records the shell. The [Phase 5.2 review](../implementation-5-2/README.md) records the panel header cost and working operations. The [Phase 5.3 review](../implementation-5-3/README.md) records the shared window chrome, layout and lifecycle checks. Phase 5.4 awaits separate authorization.
+The reviews cover [the shell](../implementation-5-1/README.md), [panel construction](../implementation-5-2/README.md), [working windows](../implementation-5-3/README.md) and [the expansion host and its first consumers](../implementation-5-4/README.md). Workspaces uses the card grid at expanded width. Tasks replaces its compact presentation with a full-width list using the task feature's own rows. Subsequent body and workflow reconstruction remains in the batches below.
 
 | Suggested batch | What to deliver and why it belongs here | Verification and exit |
 | --- | --- | --- |

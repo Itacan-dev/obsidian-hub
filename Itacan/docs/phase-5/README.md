@@ -2,11 +2,11 @@
 
 ## Current review · architecture and implementation strategy
 
-**Product approved the architecture, implementation strategy, Phase 5.1 shell and Phase 5.2 panel construction.** The shell, bottom bar, panel-header appearance, semantic icon mappings, separator dimensions and responsive behavior are accepted. Dashboard track dimensions remain provisional until review with reconstructed panel contents. Phase 5.3 working-window chrome is ready for Product review. [Consolidated specification and appendices](reconciliation/product-specification.md)
+**Product approved the architecture, implementation strategy and Phases 5.1–5.3.** Dashboard track dimensions and the identified individual window calibrations remain provisional. Phase 5.4 gives Home a local expansion owner with real Workspaces and Tasks destinations. [Consolidated specification and appendices](reconciliation/product-specification.md)
 
 **Recommendation.** Establish the shared dashboard allocation and shell on Home, Project and Resource first. Prove the header on two different real panels and the dialog changes on a short and an allocated window. Introduce a dashboard-local expansion owner alongside the first continuous and replacing bodies. Keep the dated Plan scheduler, Regular Oath transitions, report eligibility and external Calendar provider in their own functional scopes. [Architecture and manual adjustment paths](reconciliation/architecture.md) · [Batches, dependencies, verification and approval gates](reconciliation/implementation-plan.md)
 
-The [shell review](implementation-5-1/README.md) records allocation and access. The [panel review](implementation-5-2/README.md) records the six identities, commands and measured body cost. The [working-window review](implementation-5-3/README.md) records actual Name, Inbox and footerless Statistics windows, reversible adjustments, nested focus, retry and launcher verification. Phase 5.4 awaits separate authorization.
+The [shell review](implementation-5-1/README.md) records allocation and access. The [panel review](implementation-5-2/README.md) records the six identities, commands and measured body cost. The [working-window review](implementation-5-3/README.md) covers native dialogs. The [expansion review](implementation-5-4/README.md) covers continuous Workspaces and replacing Tasks, interruption and Reduced motion. General Phase 6 reconstruction awaits separate authorization.
 
 | Review record | Use |
 | --- | --- |

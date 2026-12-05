@@ -54,6 +54,12 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 | UI-LAYOUT | A short prompt grows with its contents. An allocated window keeps its chosen dimensions across normal content changes. Both respect viewport limits. The body or its designated panes scroll between the header and any footer. [Dimension map](../renderer/ui/shared.css) · [Measured windows](phase-5/implementation-5-3/results.json) |
 | BUTTON-01–08 / INPUT | The existing allocator sizes visible peers. Independent leading and single actions retain their intrinsic widths. Destructive confirmations open on Cancel. Native validity, pending saves and retry use the existing form lifecycle. [Keyboard, filing and Preset verification](phase-5/implementation-5-3/README.md#interaction-and-verification) |
 
+## Phase 5.4 dashboard expansion
+
+**C0, C2, C3 and MOTION-04.** The Home implementation is submitted for review. Only Tasks and Workspaces currently register expanded destinations. The first switch icon stays anchored while the active switch gains its title. Creation, when available, precedes collapse. Tasks retains Add task. Workspaces keeps the existing New project command in the Projects subheader until the approved category-aware form exists. [Shared header](../renderer/ui/panel-header.js) · [Home registrations](../renderer/home/home.js)
+
+The host owns expansion, switch, reversal, return focus and cleanup. The header uses complementary half-duration fades. Workspaces keeps its cards live and clips the moving frame. Tasks replaces its presentation and uses the same two fades for the body. Features own scroll and disclosure. The window rules, compact panel rule, dashboard tracks and expansion timing have separate adjustment paths. [Host](../renderer/ui/panel-expansion.js) · [Manual adjustment](ui.md#adjust-dashboard-expansion) · [Measurements and captures](phase-5/implementation-5-4/README.md)
+
 ## Approved iconography
 
 On 3 December 2026, product confirmed final visual approval after reviewing all thirteen screenshots. ICON-01 through ICON-06 and all nine associated product decisions are closed. [Implementation evidence and scoped exceptions](phase-4e/implementation-review/README.md) · [Manual edits](ui.md#adjust-iconography) · [Investigation baseline](phase-4e/README.md)
@@ -235,14 +241,14 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-On 3 December 2026, Product gave final approval after reviewing the implementation report, temporal measurements, verification evidence and both laboratory screenshots. MOTION-01 through MOTION-05 and decisions A through F are closed. MOTION-04 is approved for future expanded panels. Its production realization and D4 acceptance checks remain deferred to structural work.
+On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 4J established the D4 contract. Phase 5.4 implements its Home Workspaces and Tasks families for Product review. Files, Calendar, Plan and Progress require their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md)
 
 | Convention and decision | Contract |
 | --- | --- |
 | MOTION-01 / A | System follows the live OS media signal. Reduced always suppresses optional CSS animation, transition duration and delay, and smooth CSS scrolling. Settings stores the choice. Foundations own the effective policy. |
 | MOTION-02 / B | Ordinary control paint, focus, selection, overlays, navigation and responsive layout use immediate state, zero delay and zero duration. |
 | MOTION-03 / C | Pointer tracking and local keyboard reveal remain direct. Preserve capture, cancellation, commit, scroll ownership and functional measurement frames. |
-| MOTION-04 / D | Approved for future structural implementation. Use a panel-local 220 ms translated/clipped transform, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Files has a local 110 ms ease-out preview entrance after layout. |
+| MOTION-04 / D | Use a panel-local 220 ms translation and clip, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Home Workspaces keeps its cards live. Home Tasks replaces its body. The Files preview entrance is a separate 110 ms ease-out after layout when that consumer is reconstructed. |
 | MOTION-05 / E | Commit each accepted operation once with zero decorative delay. The operation owner controls pending, retry and persistence. A canceled gesture has no unintended commit. |
 | Scope / F | Use foundations and the existing developer lab. No recurring standalone timed effect calls for a shared JS service or token family. |
 
