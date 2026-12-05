@@ -2,6 +2,8 @@
 
 ## Current standalone decisions · 5 December 2026
 
+**Phase 5 formally closed, 5 December 2026.** Product approved the shared architecture and the Phase 5.4 Home Workspaces and Tasks implementation. Phase 6.1 owns the first reconstruction. The remaining Files, Calendar, Plan and Progress transition proofs stay with their real consumers. Dashboard track heights and the previously identified window dimensions remain provisional. [Closure and qualifications](implementation-5-4/README.md#phase-5-closure)
+
 **Phase 5.3 accepted.** Retain the shared working-window architecture, the 32 px icon and 12 px gap, and existing separator clearances. The identified individual window calibrations remain provisional. Product authorized Phase 5.4 using Home Workspaces and Tasks to prove the two motion treatments. [Window review](implementation-5-3/README.md) · [Inherited Inbox timestamp clipping](implementation-5-4/inbox.md)
 
 **Phase 5.2 accepted.** Product approved the existing panel-header appearance, semantic mappings, separator dimensions and responsive behavior. Dashboard track dimensions remain provisional. Product authorized Phase 5.3 working-window chrome. Its measured window dimensions, identity treatment and responsive examples are submitted for review. [Panel evidence](implementation-5-2/README.md) · [Window evidence](implementation-5-3/README.md)

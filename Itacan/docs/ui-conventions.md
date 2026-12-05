@@ -56,7 +56,7 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 
 ## Phase 5.4 dashboard expansion
 
-**C0, C2, C3 and MOTION-04.** The Home implementation is submitted for review. Only Tasks and Workspaces currently register expanded destinations. The first switch icon stays anchored while the active switch gains its title. Creation, when available, precedes collapse. Tasks retains Add task. Workspaces keeps the existing New project command in the Projects subheader until the approved category-aware form exists. [Shared header](../renderer/ui/panel-header.js) · [Home registrations](../renderer/home/home.js)
+**C0, C2, C3 and MOTION-04.** Product approved the Home implementation and formally closed Phase 5 on 5 December 2026. Only Tasks and Workspaces currently register expanded destinations. The first switch icon stays anchored while the active switch gains its title. Creation, when available, precedes collapse. Tasks retains Add task. Workspaces keeps the existing New project command in the Projects subheader until the approved category-aware form exists. [Shared header](../renderer/ui/panel-header.js) · [Home registrations](../renderer/home/home.js)
 
 The host owns expansion, switch, reversal, return focus and cleanup. The header uses complementary half-duration fades. Workspaces keeps its cards live and clips the moving frame. Tasks replaces its presentation and uses the same two fades for the body. Features own scroll and disclosure. The window rules, compact panel rule, dashboard tracks and expansion timing have separate adjustment paths. [Host](../renderer/ui/panel-expansion.js) · [Manual adjustment](ui.md#adjust-dashboard-expansion) · [Measurements and captures](phase-5/implementation-5-4/README.md)
 
@@ -241,7 +241,7 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 4J established the D4 contract. Phase 5.4 implements its Home Workspaces and Tasks families for Product review. Files, Calendar, Plan and Progress require their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md)
+On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 4J established the D4 contract. Phase 5.4 has Product approval for its Home Workspaces and Tasks families. Files, Calendar, Plan and Progress require their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md)
 
 | Convention and decision | Contract |
 | --- | --- |

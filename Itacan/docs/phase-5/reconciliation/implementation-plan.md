@@ -1,6 +1,6 @@
 # Implementation strategy for Product review
 
-**Product approved the architecture, strategy and Phases 5.1–5.3.** The Phase 5.4 review covers the expansion owner and two Home registrations. Track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
+**Product closed Phase 5 and approved Phases 5.1–5.4.** The approved Phase 5.4 evidence covers the expansion owner and two Home registrations. Track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. [Implementation owners](architecture.md) · [Approved product specification](product-specification.md)
 
 ## Phase 5 · Establish the shared structure
 

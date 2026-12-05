@@ -1,6 +1,12 @@
 # Phase 5.4 · Dashboard expansion
 
-**Home Workspaces and Tasks are ready for Product review.** Expand either panel below search, switch using the two icons at the left of the header, then use Collapse or Escape to return. The active panel owns its ordinary commands. Tasks opens its existing editor through Add task. New project remains in the Projects subheader until the approved category-aware form exists. [Product specification, C0–C3](../reconciliation/product-specification.md#c--expanded-panels) · [Adjustment guide](../../ui.md#adjust-dashboard-expansion)
+**Product approved Home Workspaces and Tasks and closed Phase 5.** Expand either panel below search, switch using the two icons at the left of the header, then use Collapse or Escape to return. The active panel owns its ordinary commands. Tasks opens its existing editor through Add task. New project remains in the Projects subheader until the approved category-aware form exists. [Product specification, C0–C3](../reconciliation/product-specification.md#c--expanded-panels) · [Adjustment guide](../../ui.md#adjust-dashboard-expansion)
+
+## Phase 5 closure
+
+On 5 December 2026 Product approved 5.1 dashboard allocation, 5.2 shared panel headers, 5.3 working-window chrome and 5.4 expansion. The approved production commit is `3060f575c4d96f8f048c73209c6ce3e097c14fc9`, the verified review candidate is `ce7b5b6e0e62c7cdcc75748bc2fa2d6da4d82386` and the renderer tree is `b9b0e4523d90710cd2876df1f7024f5ac8275103`. Closure preserves all production files, dependencies and build configuration. The recorded implementation checks supply verification for the documentation-only fast-forward.
+
+The [family table](#coverage-and-limits) carries the remaining Files preview, Calendar Agenda, Plan columns and Progress heatmap proofs into their reconstruction scopes. The independent panel and window adjustments retain their approved owners. Dashboard track sizes and the identified individual window calibrations remain provisional. The inherited Inbox timestamp, navigation-position, scoped-search, navigation-close, intermittent Project-card reordering, native tooltip and assistive-technology qualifications retain their existing dispositions. Phase 6.1 will exercise card reordering and the Workspaces grid-to-strip transition with their reconstructed contents.
 
 ## Renderer captures
 
