@@ -146,7 +146,7 @@ export async function reviewTypography({page,theme,out,settle,size,btn,dlg,close
     const setting=dlg().getByLabel('Theme',{exact:true});
     await setting.focus();await setting.press('Tab');await page.keyboard.press('Shift+Tab');
     assert.ok(await setting.evaluate(e=>e.matches(':focus-visible')));
-    await close();await btn('Literature').click();
+    await close();await btn('Research').click();
     await measure('Resource',{'.dashboard-heading h1':'page','.file-name':'body','.file-row small':'meta'});
     await btn('Home').click();await btn('Canopy survey').click();
     await measure('Project',{'.dashboard-heading h1':'page','.files h2':'panel','.file-name':'body','.file-row small':'meta'});

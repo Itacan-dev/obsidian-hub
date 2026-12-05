@@ -17,7 +17,7 @@ async function fixture(t) {
 
 test('valid older Plans and layouts open, damaged nested records remain byte-for-byte intact', async t => {
   const {store,library} = await fixture(t);
-  const entry = {id:'entry',kind:'workspace',ref:'Resources/Literature',label:'Literature'};
+  const entry = {id:'entry',kind:'workspace',ref:'Resources/Research',label:'Research'};
   const plan = {id:'plan',day:new Date().toLocaleDateString('sv-SE'),note:'Morning',entries:[entry]};
   const layout = {active:0,panes:[{file:'',tabs:[],edit:false}]};
   const old = {version:1,tasks:[],inbox:[],lastLayout:layout,plan,history:[{...plan,id:'older',finished:new Date().toISOString()}]};
@@ -65,7 +65,7 @@ test('a captured Project task retains its owner through changes inside its attac
   const {store,library}=await fixture(t);
   const owner=await library.create('Projects','Survey','folder');
   const other=await library.create('Projects','Other','folder');
-  const resource='Resources/Literature';
+  const resource='Resources/Research';
   const folder=await library.create(resource,'Shared papers','folder');
   const note=await library.create(folder,'Methods','note');
   for (const project of [owner,other]) await store.command('workspace','attach',{project,folder});
@@ -110,7 +110,7 @@ test('recurring capture task has one successor and finished Plan labels survive 
   const { store, library } = await fixture(t);
   const capture = (await store.command('inbox', 'add', { text: 'Survey' })).inbox[0];
   const data = {
-    captureId: capture.id, title: capture.text, owner: 'Resources/Literature', due: '2026-03-29',
+    captureId: capture.id, title: capture.text, owner: 'Resources/Research', due: '2026-03-29',
     interval: 2, repeat: 'weekly', steps: [{ text: 'Read', done: true }]
   };
   const state = await store.command('task', 'save', data);
@@ -130,7 +130,7 @@ test('recurring capture task has one successor and finished Plan labels survive 
 
 test('folder moves repair nested task, Plan and named layout references', async t => {
   const { library, store } = await fixture(t);
-  const owner = 'Resources/Literature';
+  const owner = 'Resources/Research';
   const folder = await library.create(owner, 'Papers', 'folder');
   const file = await library.create(folder, 'Methods', 'note');
   await store.command('task', 'save', { title: 'Review', owner, location: file });
@@ -154,7 +154,7 @@ test('folder moves repair nested task, Plan and named layout references', async 
 
 test('filing collisions retain Inbox originals, successful filing persists', async t => {
   const { library, store, root } = await fixture(t);
-  const owner = 'Resources/Literature';
+  const owner = 'Resources/Research';
   const note = await library.create(owner, 'Reading', 'note', 'first');
   const { revision } = await library.readNote(note);
   const capture = (await store.command('inbox', 'add', { text: 'second' })).inbox[0];
@@ -188,8 +188,8 @@ test('a failed first write removes only the partially created note', async t => 
     }
     return handle;
   });
-  await assert.rejects(library.create('Resources/Literature', 'Partial', 'note', 'draft'), /interrupted/);
-  assert.deepEqual(await library.entries('Resources/Literature'), []);
+  await assert.rejects(library.create('Resources/Research', 'Partial', 'note', 'draft'), /interrupted/);
+  assert.deepEqual(await library.entries('Resources/Research'), []);
 });
 
 
@@ -208,7 +208,7 @@ test('a plan open at midnight can save its notes before the next day opens', asy
 
 test('daily ratings, reflections and report evidence survive later task and file changes', async t => {
   const { store, library } = await fixture(t);
-  const owner='Resources/Literature', day=new Date().toLocaleDateString('sv-SE');
+  const owner='Resources/Research', day=new Date().toLocaleDateString('sv-SE');
   const file=await files.createItem(store,owner,'Evidence','note','First');
   let {revision}=await library.readNote(file);
   revision=await files.saveDocument(store,file,'Second',revision);
@@ -247,7 +247,7 @@ test('daily ratings, reflections and report evidence survive later task and file
 
 test('previous days can be reported independently and a failed multi-workspace save is atomic', async t => {
   const {store}=await fixture(t);
-  const entry={owner:'Resources/Literature',score:2,summary:'Field observations',expected:null};
+  const entry={owner:'Resources/Research',score:2,summary:'Field observations',expected:null};
   const save=entries=>store.command('progress','save',{day:'2020-02-29',entries});
   await assert.rejects(save([entry,{...entry,owner:'Resources/Missing'}]));
   assert.equal((await store.transaction()).reports,undefined);
@@ -260,7 +260,7 @@ test('previous days can be reported independently and a failed multi-workspace s
 
 test('dropped files preserve colliding originals and roll back an incomplete import', async t=>{
   const {root,store}=await fixture(t);
-  const parent='Resources/Literature', folder=path.join(root,parent);
+  const parent='Resources/Research', folder=path.join(root,parent);
   const copy={name:'Observation.md',bytes:Buffer.from('external')};
   await fs.writeFile(path.join(folder,copy.name),'original');
   const state=await files.importFiles(store,parent,[copy]);

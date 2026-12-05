@@ -346,8 +346,8 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   await openFolder(folder,route);
   return {root,owner,openFolder,refresh(group, action, id) {
     progress.refresh(group);
-    if (!group || group === 'task' || group === 'oath' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(id);
-  },mounted(options, lostFocus) {
+    if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'dashboard-display' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
+  },dispose:tasks.dispose,mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
     else if (lostFocus) location.lastElementChild.focus({preventScroll:true});

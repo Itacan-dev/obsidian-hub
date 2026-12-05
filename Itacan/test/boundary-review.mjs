@@ -94,7 +94,7 @@ export async function reviewBoundaries({page,app,fs,path,out,theme,btn,db,close,
       await page.locator('html').evaluate(e=>Object.assign(e.dataset,{density:'Comfortable',textSize:'Standard'}));
       await size(1440,900);
     }
-    await btn('Literature').click();await record('Resource',workspace);
+    await btn('Research').click();await record('Resource',workspace);
     await btn('Home').click();await btn('Canopy survey').click();await record('Project',workspace);
     if(verify){
       await btn('Roadmap').click();await db('Add milestone').click();

@@ -29,7 +29,7 @@ try {
   await desktop.evaluate(({dialog},selected)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[selected]});},library);
   await btn('Choose a folder').click();
   await btn('New project').waitFor();
-  const papers=path.join(library,'Resources','Literature','Papers');
+  const papers=path.join(library,'Resources','Research','Papers');
   await mkdir(path.join(papers,'Incoming'),{recursive:true});
   await copyFile('examples/Field Library/Projects/Forest survey/canopy.jpg',path.join(papers,'Incoming','Canopy.jpg'));
   await writeFile(path.join(papers,'Incoming','Sampling.pdf'),samplePdf());
@@ -37,14 +37,14 @@ try {
   await dlg().getByLabel('Name').fill('Measurements');await db('Create').click();
   await btn('Measurements').click({button:'right'});
   await page.getByRole('menuitem',{name:'Attach Resource folder'}).click();
-  await dlg().getByLabel('Resource',{exact:true}).selectOption('Literature');
+  await dlg().getByLabel('Resource',{exact:true}).selectOption('Research');
   await db('Papers').click();await db('Attach folder').click();
   await btn('Measurements').click();
-  await btn('Literature / Papers').click();
+  await btn('Research / Papers').click();
   await btn('Quick Add').click();
   await dlg().getByLabel('Capture text').fill('Calibrate instrument');
   await db('Create task…').click();await db('Projects/Measurements').click();
-  for(const name of ['Literature / Papers','Incoming','Canopy.jpg','Choose']) await db(name).click();
+  for(const name of ['Research / Papers','Incoming','Canopy.jpg','Choose']) await db(name).click();
   await db('Add task').click();await db('Close dialog').click();
   await btn('Location').click();
   await page.waitForFunction(()=>document.querySelector('.media-image')?.naturalWidth>0);
@@ -54,7 +54,7 @@ try {
   await rename(path.join(papers,'Incoming'),path.join(papers,'Relocated'));
   await btn('Location').click();
   await dlg().getByRole('heading',{name:'Relink task source'}).waitFor();
-  for(const name of ['Literature / Papers','Relocated','Sampling.pdf','Choose']) await db(name).click();
+  for(const name of ['Research / Papers','Relocated','Sampling.pdf','Choose']) await db(name).click();
   await page.waitForFunction(()=>!document.querySelector('dialog[open]'));
   await btn('Location').click();
   await page.locator('.pdf-text-layer').getByText('Sampling methods').waitFor();

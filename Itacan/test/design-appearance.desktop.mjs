@@ -70,7 +70,7 @@ try {
   await button('Save settings').click();
   await page.getByRole('dialog').waitFor({state:'detached'});
   await closeApp();
-  await writeFile(path.join(library,'Resources/Literature/Field log.md'),'# Field log\n\nTwo readings recorded.');
+  await writeFile(path.join(library,'Resources/Research/Field log.md'),'# Field log\n\nTwo readings recorded.');
   await openLibrary('fresh-profile');
   for (const colorScheme of ['dark','light']) {
     await page.emulateMedia({colorScheme});
@@ -80,7 +80,7 @@ try {
   const saved = await page.locator('html').evaluate(root=>({...root.dataset}));
   for (const [key,value] of Object.entries({accent:'Amber',density:'Compact',textSize:'Standard',motion:'Reduced',readingWidth:'Narrow'}))
     assert.equal(saved[key],value);
-  await button('Literature').click();
+  await button('Research').click();
   await page.getByRole('option').filter({hasText:'Field log.md'}).dblclick();
   const title = page.locator('.reading-title');
   await title.waitFor();

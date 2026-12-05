@@ -5,6 +5,7 @@ import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
 import { checkTarget, field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
+import {panelTaskGroups,taskDates,taskPriorities,taskRoute} from './task-presentation.js';
 
 function propertyControl(parent, label, symbol, render, display) {
   const group = el('div','task-property');
@@ -140,9 +141,10 @@ export async function taskEditor(ctx, original = {}, captureId) {
   return showDialog({title:task.id ? 'Edit task' : 'Add task',wide:true,content:body,actions});
 }
 
-export function taskRow(ctx,task,afterChange = () => {}) {
+export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group}={}) {
   const row = el('div','task-row');
   row.dataset.id = task.id;
+  row.classList.toggle('is-completed',!!task.done);
   const check = el('input'); check.type = 'checkbox'; check.checked = task.done;
   check.setAttribute('aria-label',(task.done ? 'Reopen ' : 'Complete ')+task.title);
   let toggling = false;
@@ -152,28 +154,39 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     try { await ctx.tasks.setCompleted({id:task.id,done:check.checked}); afterChange(); }
     catch (e) { check.checked = task.done; report(e); } finally { toggling = false; }
   };
-  const entry=el('div','task-row-title');
+  const entry=el('div','task-row-title'), titleGroup=el('div','task-heading-text');
+  const title=button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{appearance:'quiet',variant:'type-body'});
+  titleGroup.append(title);
+  entry.append(checkTarget(check),titleGroup);
   row.append(entry);
-  entry.append(checkTarget(check),button(task.title,async () => { await taskEditor(ctx,task); afterChange(); },{appearance:'quiet', variant:'type-body'}));
-  const schedule = [['start','From'],['until','Until'],['planned','Planned'],['due','Due']]
-    .filter(([key])=>task[key]).map(([key,label])=>[label,task[key],task[key+'Time']].filter(Boolean).join(' '));
-  const metadata = el('small','muted');
-  const owner = task.owner?.split('/').at(-1);
-  if (owner) metadata.append(owner);
   if (task.importance) {
-    const importance = el('span','',task.importance);
+    const importance=el('span','task-necessity');
     importance.dataset.importance = task.importance;
-    metadata.append(owner ? ' · ' : '',importance);
+    importance.setAttribute('role','img');
+    importance.setAttribute('aria-label',task.importance);
+    importance.title=task.importance;
+    row.prepend(importance);
   }
-  if (schedule.length) metadata.append(metadata.hasChildNodes() ? ' · ' : '',schedule.join(' · '));
-  row.append(metadata);
+  const dates=taskDates(task,now);
+  if(dates.dateLines.length){
+    const date=el('small','task-row-date muted');
+    date.title=dates.full;
+    for(const [index,line] of dates.dateLines.entries()){
+      const value=el('span','',line);
+      if(!index && dates.overdue) value.classList.add('is-overdue');
+      date.append(value);
+    }
+    // Keep absolute dates available to a screen reader when the visible label is relative.
+    date.setAttribute('role','note');date.setAttribute('aria-label',dates.full);
+    entry.append(date);
+  }
   async function relink() {
     const source=await chooseSource(ctx,task,'Relink task source');
     if(!source)return;
     await ctx.tasks.attach({id:task.id,...source});
     afterChange();
   }
-  if (task.location) row.append(button('Location',async() => {
+  async function openLocation() {
     const path=task.location;
     const workspace=ctx.workspaces.contextFor(path,task.owner?.startsWith('Projects/') ? task.owner : ctx.workspaces.lastWorkspace());
     let source;
@@ -192,10 +205,29 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     if(source.kind==='folder') return ctx.openFolder(path,{workspace});
     if(source.kind==='note' || source.openable) return ctx.openNote(path,undefined,'','replace',workspace);
     return relink();
-  }));
-  if (task.missingLocation || task.missingOwner) {
-    row.append(el('small','muted','Missing source · '+(task.missingLocation || task.missingOwner)),button('Relink',relink));
   }
+  const metadata=el('div','task-row-meta');
+  const route=taskRoute(ctx.library,task,owner);
+  if(route.segments.length){
+    const source=task.location?button('',openLocation,{appearance:'quiet',variant:'type-meta'}):el('small','muted');
+    for(const [index,name] of route.segments.entries()){
+      if(index) source.append(icon('discloseClosed'));
+      source.append(el('span','task-route-part',name));
+    }
+    if(task.location) source.setAttribute('aria-label','Location');
+    else {source.setAttribute('role','note');source.setAttribute('aria-label',route.full);}
+    source.setAttribute('aria-description',route.full);source.title=route.full;
+    source.classList.add('task-row-location');metadata.append(source);
+  }
+  if (task.missingLocation || task.missingOwner) metadata.append(button('Relink',relink,{appearance:'quiet',variant:'type-meta'}));
+  const inPlan=!task.done && priorities.plan.has(task.id),bound=!task.done && priorities.selected.has(task.id);
+  if(bound || (inPlan && group!=='In Plan')){
+    const label=[bound?'Oath':'',inPlan && group!=='In Plan'?'In Plan':''].filter(Boolean).join(' · ');
+    const mark=el('small','task-relevance',label);
+    mark.title=[bound?'Selected for this Oath':'',inPlan?'Included in the active Plan':''].filter(Boolean).join(' · ');
+    metadata.append(mark);
+  }
+  if(metadata.childElementCount) row.append(metadata);
   onContext(row,()=>[
     {label:'Add to plan',run:()=>ctx.plans.add({kind:'task',ref:task.id})},
     {label:'Relink source',run:relink},
@@ -203,11 +235,21 @@ export function taskRow(ctx,task,afterChange = () => {}) {
     {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
   ],{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
   if (task.description) {
-    const description=el('details'); description.append(el('summary','','Description'),el('p','multiline',task.description)); row.append(description);
+    const description=el('p','task-description multiline',task.description);
+    description.hidden=true;
+    const toggle=button('',()=>{
+      description.hidden=!description.hidden;
+      toggle.setAttribute('aria-expanded',String(!description.hidden));
+    },{appearance:'quiet',variant:'task-description-toggle',symbol:'taskDescription'});
+    toggle.title='Read task description';toggle.setAttribute('aria-label',toggle.title);
+    toggle.setAttribute('aria-expanded','false');
+    titleGroup.append(toggle);row.append(description);
   }
   if (task.steps?.length) {
     const steps = el('details','task-row-steps');
-    steps.append(el('summary','label-nowrap','Steps · '+task.steps.filter(s=>s.done).length+'/'+task.steps.length));
+    const count=task.steps.length;
+    steps.append(el('summary','',task.steps.filter(s=>s.done).length+' of '+count+(count===1?' step':' steps')));
+    const list=el('div','task-step-list');
     task.steps.forEach((step,index) => {
       const label = el('label');
       const box = el('input'); box.type='checkbox'; box.checked=step.done;
@@ -215,26 +257,27 @@ export function taskRow(ctx,task,afterChange = () => {}) {
         try { await ctx.tasks.setStepCompleted({id:task.id,index,stepId:step.id,done:box.checked}); afterChange(); }
         catch(error){ box.checked=step.done; report(error); }
       };
-      label.append(checkTarget(box,'span'),step.text); steps.append(label);
+      label.append(checkTarget(box,'span'),el('span','task-step-text',step.text)); list.append(label);
     });
-    row.append(steps);
+    steps.append(list);row.append(steps);
   }
   return row;
 }
 // Retain the open details and keyboard control when a task is edited in either panel.
-export function replaceTaskRow(ctx,task,previous,active = document.activeElement) {
-  const row = taskRow(ctx,task);
+export function replaceTaskRow(ctx,task,previous,active = document.activeElement,options) {
+  const row = taskRow(ctx,task,undefined,options);
   if (!previous) return {row};
   for (const open of previous.querySelectorAll('details[open]')) {
     const matching = [...row.querySelectorAll('details')].find(d => d.className === open.className);
     if (matching) matching.open = true;
   }
+  if(previous.querySelector('.task-description-toggle[aria-expanded=true]')) row.querySelector('.task-description-toggle')?.click();
   const controls = 'input, button, summary';
   const index = [...previous.querySelectorAll(controls)].indexOf(active);
   previous.replaceWith(row);
   return {row, focus:row.querySelectorAll(controls)[index]};
 }
-export function taskPanel(ctx,owner,source) {
+export function taskPanel(ctx,owner,source,projectOrder) {
   const root = el('section','panel work-panel bounded-panel');
   function addTask(){
     const path=typeof source==='function' ? source() : source;
@@ -245,27 +288,16 @@ export function taskPanel(ctx,owner,source) {
   const heading=header?.root || el('header','section-heading');
   if(source) heading.append(el('h2','type-panel','Tasks'),button('Add task',addTask,{symbol:'add'}));
   const list = el('div','task-list scroll-body'); root.append(heading,list);
-  const groups = new Map();
+  const disclosures = new Map();
   const empty = el('p','empty','No tasks to do.');
   function mountCollection(presentation){
     const body=el('div','task-collection');
     body.dataset.presentation=presentation;
-    for (const label of ['Oath','Open','Future','Window ended','Completed']) {
-      const section = el(['Open','Oath'].includes(label) ? 'div' : 'details');
-      if (label === 'Oath') section.append(el('strong','',label));
-      else if (label !== 'Open') {
-        section.append(el('summary','label-nowrap'));
-        section.open=groups.get(label)?.section.open ?? false;
-      }
-      const rows = el('div');
-      section.append(rows); body.append(section);
-      groups.set(label,{section,rows});
-    }
     body.append(empty);
     list.replaceChildren(body);
     return body;
   }
-  let collection=mountCollection('compact');
+  let collection=mountCollection('compact'),timer;
   const scrollPositions=new Map();
   function setExpanded(expanded){
     const next=expanded?'expanded':'compact',previous=collection;
@@ -279,6 +311,7 @@ export function taskPanel(ctx,owner,source) {
         if(anchor) offset=anchor.getBoundingClientRect().top-top;
       }
     }
+    for(const section of previous.querySelectorAll('details[data-task-group]')) disclosures.set(section.dataset.taskGroup,section.open);
     collection=mountCollection(next);
     refresh(undefined,previous);
     return ()=>{
@@ -287,41 +320,40 @@ export function taskPanel(ctx,owner,source) {
     };
   }
   function refresh(changedId,prior=collection) {
-    const now = new Date();
-    const clock = now.toLocaleDateString('sv-SE')+' '+now.toTimeString().slice(0,5);
-    const oath = ctx.oaths.current();
-    const pinned = new Set(oath && oath.status!=='scheduled' ? oath.taskIds : []);
-    const inScope=(t,scope) => ctx.tasks.inWorkspace(scope,t);
-    const due=t => (t.due || '9999')+' '+(t.dueTime || '23:59');
-    const rank={'Must do':0,'Should do':1,'':2};
-    const all = ctx.tasks.list().filter(t => (!owner || inScope(t,owner)) &&
-        (oath?.status!=='active' || inScope(t,oath.owner)) &&
-        (owner || pinned.has(t.id) || ctx.workspaces.status(t.owner)==='Active'))
-      .sort((a,b) => due(a).localeCompare(due(b)) || (rank[a.importance] ?? 2)-(rank[b.importance] ?? 2));
-    function group(t) {
-      if (pinned.has(t.id)) return 'Oath';
-      if (t.done) return 'Completed';
-      if (t.start && t.start+' '+(t.startTime || '00:00') > clock) return 'Future';
-      if (t.until && t.until+' '+(t.untilTime || '23:59') < clock) return 'Window ended';
-      return 'Open';
-    }
+    const now=new Date(),priorities=taskPriorities(ctx);
+    const mode=!source && ctx.dashboardDisplay?.taskGrouping.get(owner || '');
+    const {groups,nextChange}=panelTaskGroups(ctx,owner,mode,projectOrder,now,priorities);
+    clearTimeout(timer);
+    timer=setTimeout(()=>{if(root.isConnected) refresh();},Math.max(1,nextChange-now));
     const existing = new Map([...prior.querySelectorAll('.task-row')].map(row => [row.dataset.id,row]));
-    empty.hidden = !!all.length;
+    const sections=new Map([...collection.querySelectorAll(':scope > [data-task-group]')].map(n=>[n.dataset.taskGroup,n]));
+    empty.hidden = !!groups.length;
     const active = document.activeElement;
     let nextFocus;
-    for (const [label,{section,rows}] of groups) {
-      const tasks = all.filter(t => group(t) === label);
-      if (label==='Oath') section.firstElementChild.textContent=oath?.condition==='tasks'?'Required for this Oath':'Pinned for this Oath';
+    for (const [i,{key,label,tasks,disclosure}] of groups.entries()) {
+      let section=sections.get(key);
+      if(!section){
+        section=el(disclosure?'details':'section','task-partition');
+        section.dataset.taskGroup=key;
+        if(disclosure){
+          section.append(el('summary'));
+          section.open=disclosures.get(key) || false;
+        }else if(label!=='Open') section.append(el('h3','type-section',label));
+        section.append(el('div','task-group-rows'));
+      }
+      if(section!==collection.children[i]) collection.insertBefore(section,collection.children[i] || empty);
+      sections.delete(key);
+      if (key==='Oath') section.firstElementChild.textContent=priorities.oath?.condition==='tasks'?'Required for this Oath':'Pinned for this Oath';
       const summary = section.querySelector(':scope > summary');
       if (summary) summary.textContent = label+' ('+tasks.length+')';
-      section.hidden = !tasks.length;
+      const rows=section.lastElementChild;
       for (const [index,task] of tasks.entries()) {
         const previous = existing.get(task.id);
         existing.delete(task.id);
         let row = previous;
         // A mode change replaces the list presentation, preserving live row controls and disclosures.
         if (!row || prior===collection && (!changedId || changedId === task.id)) {
-          const replacement = replaceTaskRow(ctx,task,previous,active);
+          const replacement = replaceTaskRow(ctx,task,previous,active,{owner,priorities,now,group:key});
           row = replacement.row;
           if (replacement.focus) nextFocus = summary && !section.open ? summary : replacement.focus;
         }
@@ -329,7 +361,11 @@ export function taskPanel(ctx,owner,source) {
       }
     }
     for (const row of existing.values()) row.remove();
+    for(const [key,section] of sections){
+      if(section.tagName==='DETAILS') disclosures.set(key,section.open);
+      section.remove();
+    }
     nextFocus?.focus({preventScroll:true});
   }
-  refresh(); return {root,header,list,setExpanded,refresh};
+  refresh(); return {root,header,list,setExpanded,refresh,dispose:()=>clearTimeout(timer)};
 }

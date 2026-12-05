@@ -57,7 +57,7 @@ export async function verifyAdjustments({page,out,btn,settle,size}){
   await size(1440,1000);
   const results=[];
   for(const view of ['Home','Resource','Project','Desk']){
-    if(view==='Resource')await btn('Literature').click();
+    if(view==='Resource')await btn('Research').click();
     if(view==='Project'){await btn('Home').click();await btn('Canopy survey').click();}
     if(view==='Desk'){
       await page.getByRole('option').filter({hasText:'Observations.md'}).dblclick();

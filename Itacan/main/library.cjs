@@ -3,7 +3,11 @@ const path = require('node:path');
 const { createHash, randomUUID } = require('node:crypto');
 
 const collections = ['Projects', 'Resources'];
-const resourceNames = ['Knowledge', 'Literature', 'Explorations', 'Inspiration'];
+const resourceNames = ['Knowledge', 'Research', 'Explorations', 'Inspiration'];
+// Libraries with both physical folders keep their established fixed destination.
+function resourceDirectory(name, existing) {
+  return name === 'Research' && existing.includes('Literature') ? 'Literature' : name;
+}
 const marker = 'itacan-library.json';
 const imageTypes = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.avif': 'image/avif' };
 const canOpenAttachment = name => !!imageTypes[path.extname(name).toLowerCase()] || /\.pdf$/i.test(name);
@@ -68,8 +72,7 @@ async function openLibrary(directory, initialize = false) {
   for (const collection of collections) await ensureDirectory(collection);
   const existing = await fs.readdir(path.join(root, 'Resources'));
   for (const name of resourceNames) {
-    const useLegacy = name === 'Literature' && existing.includes('Research') && !existing.includes('Literature');
-    await ensureDirectory('Resources/' + (useLegacy ? 'Research' : name));
+    await ensureDirectory('Resources/' + resourceDirectory(name,existing));
   }
   const library = new Library(root);
   library.formatVersion = info.version;
@@ -121,9 +124,9 @@ class Library {
   async home() {
     const [projects, resources] = await Promise.all(collections.map(name => this.entries(name, 1)));
     const folders = resources.filter(entry => entry.kind === 'folder');
+    const names = folders.map(entry => entry.name);
     const fixed = resourceNames.map(name => {
-      const source = folders.find(entry => entry.name === name) ||
-        (name === 'Literature' && folders.find(entry => entry.name === 'Research'));
+      const source = folders.find(entry => entry.name === resourceDirectory(name,names));
       return source && { ...source, name };
     }).filter(Boolean);
     const fixedPaths = new Set(fixed.map(entry => entry.path));

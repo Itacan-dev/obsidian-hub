@@ -108,13 +108,13 @@ export async function reviewSpacing({page,theme,out,zoom,settle,size,btn,dlg,clo
   await size(1920,1280);
   await openLibrary('Choose a folder',empty);
   stability.push({state:'Empty Home',g:await measure()});
-  await btn('Literature').click();
+  await btn('Research').click();
   stability.push({state:'Empty Resource',g:await measure()});await btn('Home').click();
   await openLibrary('Empty library',populated);
   await btn('Soil archive').click();stability.push({state:'Empty Project',g:await measure()});await btn('Home').click();
   for(const view of ['Home','Project','Resource']){
     if(view!=='Home'){
-      await btn(view==='Project'?'Canopy survey':'Literature').click();
+      await btn(view==='Project'?'Canopy survey':'Research').click();
       await page.locator('.workspace-work').waitFor();
       assert.equal(await page.locator('#view').evaluate(e=>e.scrollTop),0,view+' route opens at the top');
     }

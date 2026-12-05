@@ -34,7 +34,7 @@ test('the entire workday reopens together after a managed note move and a librar
   const library = await openLibrary(original, true);
   const store = new LibraryWork(library);
   const project = await createItem(store, 'Projects', 'Canopy survey', 'folder');
-  const literature = 'Resources/Literature';
+  const literature = 'Resources/Research';
   const shared = await createItem(store, literature, 'Methods', 'folder');
   const working = await createItem(store, shared, 'Working', 'folder');
   const filed = await createItem(store, shared, 'Filed', 'folder');

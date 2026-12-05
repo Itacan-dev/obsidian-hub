@@ -2,7 +2,8 @@ import {choiceGroup} from '../ui/choice.js';
 import {panelHeader} from '../ui/panel-header.js';
 import {panelExpansion} from '../ui/panel-expansion.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
-import { inSavedOrder, reorderRows } from '../ui/reorder.js';
+import { inSavedOrder } from '../ui/reorder.js';
+import {projectReorder} from './project-reorder.js';
 import { askName, showDialog, confirmAction } from '../ui/dialog.js';
 
 import { taskPanel } from '../tasks/tasks.js';
@@ -13,7 +14,23 @@ import { contextSearch } from '../ui/context-search.js';
 import { onContext } from '../ui/menu.js';
 import { attachFolder } from '../workspace/shared-folders.js';
 
-const resourceArt = { Knowledge: 'knowledge', Literature: 'research', Explorations: 'explorations', Inspiration: 'inspiration' };
+const resourceArt = { Knowledge: 'knowledge', Research: 'research', Explorations: 'explorations', Inspiration: 'inspiration' };
+const byName=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
+
+function planTiers(ctx){
+  const tiers=new Map();
+  for(const entry of ctx.plans.current()?.entries || []){
+    if(entry.missing)continue;
+    if(entry.kind==='workspace'){tiers.set(entry.ref,0);continue;}
+    let owner;
+    if(entry.kind==='task'){
+      const task=ctx.tasks.find(entry.ref);
+      if(task && !task.done)owner=task.owner;
+    }else owner=entry.ref.split('/').slice(0,2).join('/');
+    if(owner && !tiers.has(owner))tiers.set(owner,1);
+  }
+  return tiers;
+}
 function libraryGuide() {
   const body = el('section','settings-fields');
   body.append(el('h3','type-section','Open or create'),el('p','','Choose an empty folder to start, or choose the folder containing itacan-library.json to open existing work. Projects hold your own work. Resources hold material you can reuse in Projects.'),
@@ -21,24 +38,55 @@ function libraryGuide() {
     el('h3','type-section','Move and recover'),el('p','','Save your documents, close Itacan, then copy the whole library folder. Choose its new location when you reopen. Keep a separate backup and use one writer when the folder is synchronized.'));
   return showDialog({title:'Library guide',content:body,actions:[{label:'Done',primary:true}]});
 }
-function card(entry, image, open, resource = false) {
-  const control = el('button', 'collection-card');
-  control.title = entry.name;
-  const picture = el('img');
+function artwork(image,className=''){
+  const picture=el('img',className);
   picture.src = '/assets/' + image + '.jpg';
   picture.alt = ''; picture.draggable=false;
-  const caption = el('span', 'card-caption');
-  caption.append(el('span', '', entry.name));
-  if (resource) {
-    const art = el('span','resource-art');
-    art.append(picture);
-    control.append(art,caption);
-  } else {
-    caption.append(icon('openItem'));
-    control.append(picture,caption);
-  }
-  control.onclick = () => open(entry.path);
+  return picture;
+}
+// Both layouts use the same face. A future category preview can use it without
+// installing any navigation, menu, drag behavior or temporary Project record.
+function projectFace(name){
+  const face=el('span','card-face'),caption=el('span','card-caption');
+  caption.append(el('span','card-title',name),el('small','project-category muted','No category'));
+  face.append(artwork('project','project-image'),caption);
+  return face;
+}
+function resourceFace(name){
+  const face=el('span','card-face'),art=el('span','resource-art'),caption=el('span','card-caption');
+  art.append(artwork(resourceArt[name]));
+  caption.append(el('span','card-title',name));
+  face.append(art,caption);
+  return face;
+}
+function card(entry,open,resource=false) {
+  const control=el('button','collection-card '+(resource?'resource-card':'project-card'));
+  control.setAttribute('aria-label',entry.name);
+  control.title=entry.name;control.dataset.path=entry.path;
+  control.append(resource?resourceFace(entry.name):projectFace(entry.name));
+  control.onclick = () => open(entry.path).catch(report);
   return control;
+}
+
+function cardState(tile,tier,oath){
+  tile.dataset.planTier=String(tier);
+  const face=tile.firstElementChild,description=[];
+  if(tile.classList.contains('project-card'))description.push('No category');
+  face.querySelector('.card-plan-marker')?.remove();
+  face.querySelector('.card-oath-state')?.remove();
+  if(tier<2){
+    const text=tier===0?'Explicitly included in the active Plan':'Contains work included in the active Plan';
+    const marker=el('span','card-plan-marker');
+    marker.title=text;marker.setAttribute('aria-hidden','true');
+    if(tier===0)marker.append(icon('panelPlan'));
+    face.append(marker);description.push(text);
+  }
+  if(oath?.owner===tile.dataset.path && ['active','rest'].includes(oath.status)){
+    const text=oath.status==='rest'?'Oath rest':'Oathbound';
+    face.append(el('small','card-oath-state',text));description.push(text);
+  }
+  if(description.length)tile.setAttribute('aria-description',description.join('. '));
+  else tile.removeAttribute('aria-description');
 }
 
 export function homeView(library, ctx) {
@@ -92,25 +140,41 @@ export function homeView(library, ctx) {
     projectGrid.scrollTo({left:0,top:0,behavior:'instant'});
     renderProjects();
   });
-  reorderRows(projectGrid,'.collection-card',async (tile,index,rows)=>{
-    const order=rows.map(row=>row.dataset.path);
-    order.splice(index,0,order.splice(rows.indexOf(tile),1)[0]);
+  let tiers=planTiers(ctx);
+  const tier=path=>tiers.get(path) ?? 2;
+  function sortedProjects(value){
+    let items=inSavedOrder(library.projects.filter(p=>ctx.workspaces.status(p.path)===value),ctx.workspaces.projectOrder(value));
+    const mode=ctx.dashboardDisplay.projectSort;
+    if(mode==='Recently accessed')items=inSavedOrder(items,ctx.dashboardDisplay.recentProjects);
+    else if(mode==='Alphabetical')items.sort((a,b)=>byName.compare(a.name,b.name));
+    return items.sort((a,b)=>tier(a.path)-tier(b.path));
+  }
+  const reorder=projectReorder(projectGrid,async(tile,rows)=>{
+    const moved=rows.filter(row=>row.dataset.planTier===tile.dataset.planTier).map(row=>row.dataset.path);
+    const members=new Set(moved);
+    // Preserve hidden IDs and the relative Custom order of all other Plan tiers.
+    const previous=ctx.workspaces.projectOrder(status);
+    const saved=[...new Set([...previous,...inSavedOrder(library.projects.filter(p=>ctx.workspaces.status(p.path)===status),previous).map(p=>p.path)])];
+    let i=0;
+    const order=saved.map(path=>members.has(path)?moved[i++]:path);
     await ctx.workspaces.orderProjects({path:tile.dataset.path,status,order});
-    renderProjects();
-    projectGrid.querySelector('[data-path="'+CSS.escape(tile.dataset.path)+'"]')?.focus({preventScroll:true});
-  },true);
+  });
   const cardActions = entry => [
     {label:'Open',run:()=>openFolder(entry.path)},
     {label:'Add to plan',run:()=>ctx.plans.add({kind:'workspace',ref:entry.path})}
   ];
   function renderProjects() {
+    reorder.cancel();
+    const focused=projectGrid.contains(document.activeElement)?document.activeElement.dataset.path:null;
     projectGrid.replaceChildren();
     const matches = value => library.projects.filter(p => ctx.workspaces.status(p.path) === value);
     choices.update(statuses.map(id => ({id, label: id+' ('+matches(id).length+')'})), status);
-    const matching = matches(status);
-    for (const p of inSavedOrder(matching,ctx.workspaces.projectOrder(status))) {
-      const tile = card(p,'project',openFolder);
-      tile.draggable=true;tile.dataset.reorder='';tile.dataset.path=p.path;
+    const matching = sortedProjects(status);
+    for (const p of matching) {
+      const tile = card(p,openFolder);
+      cardState(tile,tier(p.path),ctx.oaths.current());
+      tile.dataset.status=status;
+      if(ctx.dashboardDisplay.projectSort==='Custom')tile.dataset.reorder='';
       onContext(tile, () => [...cardActions(p),
         {label:'Attach Resource folder',run:()=>attachFolder(ctx,p.path)},
         ...ctx.workspaces.attachments(p.path).map(folder=>({
@@ -126,6 +190,7 @@ export function homeView(library, ctx) {
       projectGrid.append(tile);
     }
     if (!matching.length) projectGrid.append(el('p','empty','No '+status.toLowerCase()+' projects.'));
+    if(focused)projectGrid.querySelector('[data-path="'+CSS.escape(focused)+'"]')?.focus({preventScroll:true});
   }
   renderProjects(); projectHeader.append(choices.element); projects.append(projectGrid);
   const resources = el('section', 'home-section');
@@ -150,7 +215,8 @@ export function homeView(library, ctx) {
   resources.append(resourceHeading,collection);
   const grid = el('div', 'resource-grid');
   for (const resource of library.resources) {
-    const tile=card(resource, resourceArt[resource.name] || 'research', openFolder,true);
+    const tile=card(resource,openFolder,true);
+    cardState(tile,tier(resource.path),ctx.oaths.current());
     onContext(tile,()=>cardActions(resource),{name:resource.name+' actions',fallback:()=>choices.element.querySelector('[aria-pressed=true]')});grid.append(tile);
   }
   collection.append(grid);
@@ -158,11 +224,11 @@ export function homeView(library, ctx) {
     const others = el('details');
     others.append(el('summary','','Other folders in Resources'));
     if (library.extraResources.some(entry=>entry.name==='Research'))
-      others.append(el('p','muted','Literature and the older Research folder both exist. Open Research here to review its files.'));
-    for (const entry of library.extraResources) others.append(button(entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));
+      others.append(el('p','muted','The Research card opens Resources/Literature. The separate Resources/Research folder is available here.'));
+    for (const entry of library.extraResources) others.append(button(entry.name==='Research'?entry.path:entry.name,()=>openFolder(entry.path),{variant:'type-body',symbol:'folder'}));
     collection.append(others);
   }
-  const tasks = taskPanel(ctx);
+  const tasks = taskPanel(ctx,undefined,undefined,()=>statuses.flatMap(s=>sortedProjects(s).map(p=>p.path)));
   const plan = planPanel(ctx);
   const calendar=calendarPanel(ctx);
   const panels=el('div','home-panels dashboard-panels');
@@ -171,6 +237,7 @@ export function homeView(library, ctx) {
   panels.append(calendar.root,plan.root,tasks.root,projects,progress.root);
   root.append(contextSearch(ctx),panels);
   function workspacesExpanded(expanded){
+    reorder.cancel();
     const previous=expanded?'compact':'expanded',next=expanded?'expanded':'compact';
     const bounds=projectGrid.getBoundingClientRect();
     let anchor;
@@ -209,9 +276,14 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, dispose(){expansion.dispose();calendar.dispose();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, dispose(){reorder.dispose();expansion.dispose();calendar.dispose();tasks.dispose();}, refresh(group, action, id) {
     progress.refresh(group);
-    if (group === 'oath') tasks.refresh();
+    if (!group || ['task','oath','plan','dashboard-display'].includes(group) || group==='workspace' && action==='status'){
+      tiers=planTiers(ctx);
+      renderProjects();
+      for(const tile of grid.children)cardState(tile,tier(tile.dataset.path),ctx.oaths.current());
+    }
+    if (['oath','plan','dashboard-display'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
       tasks.refresh(id); calendar.refresh(); refreshContext();
     }

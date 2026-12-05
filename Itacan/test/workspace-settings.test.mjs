@@ -14,25 +14,42 @@ async function fixture(t) {
   return {root,library,work:new workModule.LibraryWork(library)};
 }
 
-test('Literature on new, legacy and ambiguous libraries',async t=>{
+test('Research uses its real directory on new, legacy and dual-folder libraries',async t=>{
   const {library,root} = await fixture(t);
-  assert.deepEqual((await library.home()).resources.map(r=>r.name),['Knowledge','Literature','Explorations','Inspiration']);
-  await fs.rename(path.join(root,'Resources/Literature'),path.join(root,'Resources/Research'));
+  const first=await library.home();
+  assert.deepEqual(first.resources.map(r=>r.name),['Knowledge','Research','Explorations','Inspiration']);
+  assert.equal(first.resources[1].path,'Resources/Research');
+  await library.create('Resources/Research','Source','note','existing library content');
+  await fs.rename(path.join(root,'Resources/Research'),path.join(root,'Resources/Literature'));
   const reopened = await libraryModule.openLibrary(root);
   const home = await reopened.home();
-  assert.equal(home.resources[1].name,'Literature');
-  assert.equal(home.resources[1].path,'Resources/Research');
+  assert.equal(home.resources[1].name,'Research');
+  assert.equal(home.resources[1].path,'Resources/Literature');
   assert.deepEqual(home.extraResources,[]);
-  await fs.mkdir(path.join(root,'Resources/Literature'));
+  const project=await reopened.create('Projects','Fieldwork','folder');
+  const folder=await reopened.create(home.resources[1].path,'Papers','folder');
+  const note=await reopened.create(folder,'Reading','note','Attached reading');
+  const work=new workModule.LibraryWork(reopened);
+  await work.command('workspace','attach',{project,folder});
+  await work.command('task','save',{owner:project,location:note,title:'Read the original'});
+  const previous=await work.command('plan','add',{kind:'note',ref:note});
+  await fs.mkdir(path.join(root,'Resources/Research'));
+  await reopened.create('Resources/Research','Source','note','independent second folder');
   const both = await reopened.home();
   assert.equal(both.resources[1].path,'Resources/Literature');
   assert.deepEqual(both.extraResources.map(r=>r.path),['Resources/Research']);
+  assert.equal((await reopened.readNote(both.resources[1].path+'/Source.md')).text,'existing library content');
+  assert.equal((await reopened.readNote(both.extraResources[0].path+'/Source.md')).text,'independent second folder');
+  const restored=await new workModule.LibraryWork(await libraryModule.openLibrary(root)).transaction();
+  assert.deepEqual(restored.sharedFolders,previous.sharedFolders);
+  assert.equal(restored.tasks[0].location,note);
+  assert.equal(restored.plan.entries[0].ref,note);
 });
 
 test('attachment survives managed move, detaching preserves files, Settings reject conflicting bindings',async t=>{
   const {library,work,root}=await fixture(t);
   const project=await library.create('Projects','Project','folder');
-  const folder=await library.create('Resources/Literature','Papers','folder');
+  const folder=await library.create('Resources/Research','Papers','folder');
   const sub=await library.create(folder,'Methods','folder');
   const note=await library.create(folder,'Observations','note','shared bytes');
   const cover=folder+'/Field.jpg';
@@ -40,8 +57,8 @@ test('attachment survives managed move, detaching preserves files, Settings reje
   await work.command('settings','save',{covers:{Morning:{art:'horizon',path:cover,position:50}}});
   await work.command('workspace','attach',{project,folder});
   await assert.rejects(work.command('workspace','attach',{project,folder:sub}),/overlaps/);
-  await files.moveItem(work,folder,'Resources/Literature','Articles',false);
-  const renamed='Resources/Literature/Articles';
+  await files.moveItem(work,folder,'Resources/Research','Articles',false);
+  const renamed='Resources/Research/Articles';
   assert.deepEqual((await work.transaction()).sharedFolders[project],[renamed]);
   await work.command('settings','save',{theme:'Classic Dark',shortcuts:{quickAdd:'Mod+Alt+I'}});
   await assert.rejects(work.command('settings','save',{theme:'Classic Light',shortcuts:{quickAdd:'Mod+S'}}),/already assigned/);

@@ -83,6 +83,7 @@ export async function deskView(ctx, anchor) {
       explorer=fileTree(ctx,folder,{expanded:layout.expanded,fileDrag:railDrag,folderOrder:order,reorderFolders,
         activeFile:()=>current().file,changed:remember});
       tree = explorer.root;
+      tasks?.dispose();
       tasks = taskPanel(ctx,folder,()=>current().file);
       railHeading.replaceChildren(explorer.header);
       panels.replaceChildren(tree,tasks.root);
@@ -328,8 +329,8 @@ export async function deskView(ctx, anchor) {
       activate(pane,pane.tabs[(pane.tabs.indexOf(pane.file)+step+count)%count]);
       await remember();await ctx.showDesk();
     },
-    refresh(group,action,id) {if (!group || group === 'task' || group === 'oath') tasks?.refresh(id);}, save: () => documents.open.get(current().file)?.save().catch(report),
+    refresh(group,action,id) {if (!group || group === 'task' || group === 'plan' || group === 'oath') tasks?.refresh(group==='task'?id:undefined);}, save: () => documents.open.get(current().file)?.save().catch(report),
     mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },
-    dispose: () => { for (const part of hosts.values()) part.view?.dispose(); }
+    dispose: () => { tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
   };
 }

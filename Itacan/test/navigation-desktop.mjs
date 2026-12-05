@@ -10,7 +10,7 @@ import workModule from '../main/work.cjs';
 const require = createRequire(import.meta.url);
 const temporary = await fs.mkdtemp(path.join(tmpdir(),'itacan-navigation-'));
 const initial = path.join(temporary,'Research library'), moved = path.join(temporary,'Moved library');
-const project='Projects/Fieldwork', papers='Resources/Literature/Papers';
+const project='Projects/Fieldwork', papers='Resources/Research/Papers';
 const archived=papers+'/Archive/Methods.md';
 const env={...process.env};delete env.ELECTRON_RUN_AS_NODE;
 let app,page;
@@ -34,7 +34,7 @@ async function launch(profile,library,sample=false) {
     assert.equal(await page.evaluate(()=>document.activeElement.textContent),'Library guide');
   }
   await button(sample?'Try Field Library':'Choose a folder').click();
-  await button('Literature').waitFor();
+  await button('Research').waitFor();
 }
 async function quit() {
   await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].close());
@@ -47,14 +47,14 @@ try {
   await fs.mkdir(initial);
   const library=await libraryModule.openLibrary(initial,true);
   await library.create('Projects','Fieldwork','folder');
-  await library.create('Resources/Literature','Papers','folder');
+  await library.create('Resources/Research','Papers','folder');
   await library.create(papers,'Archive','folder');
   await library.create(papers,'Methods','note','# Measuring canopy\n\nA unique observation.');
   const other=await library.create('Projects','Workshop','folder');
   const seed=new workModule.LibraryWork(library);
   await seed.command('workspace','attach',{project:other,folder:papers});
   await seed.command('task','save',{owner:other,location:papers+'/Methods.md',title:'Scope check private workshop'});
-  await seed.command('task','save',{owner:'Resources/Literature',location:papers+'/Methods.md',title:'Scope check shared source'});
+  await seed.command('task','save',{owner:'Resources/Research',location:papers+'/Methods.md',title:'Scope check shared source'});
   const samples=8000*40;
   const wav=Buffer.alloc(44+samples,128);
   wav.write('RIFF',0);wav.writeUInt32LE(wav.length-8,4);wav.write('WAVEfmt ',8);
@@ -71,7 +71,7 @@ try {
   const period=hour<5?'Night':hour<12?'Morning':hour<18?'Afternoon':hour<22?'Evening':'Night';
   const cover=dialog().getByRole('group',{name:period,exact:true});
   await cover.getByRole('button',{name:'Choose library image'}).click();
-  for(const name of ['Literature','Papers','Canopy.jpg','Choose'])await choose(name).click();
+  for(const name of ['Research','Papers','Canopy.jpg','Choose'])await choose(name).click();
   await cover.getByLabel('Vertical position (%)').fill('68');
   await choose('Shortcuts').click();
   await dialog().getByRole('textbox',{name:'Quick Add',exact:true}).press('Control+Alt+I');
@@ -88,7 +88,7 @@ try {
   await dialog().getByLabel('Capture text').waitFor();
   await choose('Close dialog').click();
   await button('Settings').click();await choose('Music').click();await choose('Open music player').click();await choose('Add local track').click();
-  for(const name of ['Literature','Papers','Frogs.wav','Add track'])await choose(name).click();
+  for(const name of ['Research','Papers','Frogs.wav','Add track'])await choose(name).click();
   await choose('Frogs.wav').click();await choose('Pause').waitFor();
   await dialog().getByLabel('Volume',{exact:true}).focus();
   await page.keyboard.press('Home');await page.keyboard.press('ArrowRight');
@@ -97,7 +97,7 @@ try {
   await choose('Cancel').click();
   await button('Fieldwork').click({button:'right'});
   await item('Attach Resource folder').click();
-  await dialog().getByLabel('Resource',{exact:true}).selectOption('Literature');
+  await dialog().getByLabel('Resource',{exact:true}).selectOption('Research');
   await choose('Papers').click();await choose('Attach folder').click();
   await button('Fieldwork').click();
   await page.getByRole('combobox',{name:'Search this project'}).fill('Scope check');
@@ -106,16 +106,16 @@ try {
   assert.equal(await results.getByRole('option',{name:/Scope check private workshop/}).count(),0);
   assert.equal(await page.getByLabel('Search scope').count(),0);
   await page.getByRole('combobox',{name:'Search this project'}).press('Escape');
-  await button('Literature / Papers').click();
+  await button('Research / Papers').click();
   await row('Methods.md').click({button:'right'});
   await item('Move').click();
-  for (const name of ['Literature','Papers','Archive','Choose']) await choose(name).click();
+  for (const name of ['Research','Papers','Archive','Choose']) await choose(name).click();
   await row('Archive').dblclick();
   await row('Methods.md').dblclick();
   await page.locator('.rail-heading').getByRole('button',{name:'Fieldwork',exact:true}).waitFor();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await button('Presets').click();await item('Save as new preset').click();
-  await dialog().getByLabel('Name',{exact:true}).fill('Literature desk');await choose('Save').click();
+  await dialog().getByLabel('Name',{exact:true}).fill('Research desk');await choose('Save').click();
   const normal=await app.evaluate(async({BrowserWindow,screen})=>{
     const win=BrowserWindow.getAllWindows()[0];
     if(win.isMaximized())await new Promise(resolve=>{win.once('unmaximize',resolve);win.unmaximize();});
@@ -138,21 +138,21 @@ try {
     const style=getComputedStyle(el);
     return {image:style.backgroundImage,position:style.backgroundPosition};
   });
-  assert.match(css.image,/itacan:\/\/image\/Resources\/Literature\/Papers\/Canopy.jpg/);
+  assert.match(css.image,/itacan:\/\/image\/Resources\/Research\/Papers\/Canopy.jpg/);
   assert.match(css.position,/68%/);
   await page.keyboard.press('Control+Alt+J');
   assert.equal(await dialog().count(),0);
   await button('Fieldwork').click();await button('Last File').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await page.locator('.rail-heading').getByRole('button',{name:'Fieldwork',exact:true}).waitFor();
-  await button('Home').click();await button('Presets').click();await item('Restore Literature desk').click();
+  await button('Home').click();await button('Presets').click();await item('Restore Research desk').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await quit();
   await fs.rename(path.join(moved,archived),path.join(moved,papers,'Recovered.md'));
   await launch('repair-profile',moved);
-  await button('Presets').click();await item('Restore Literature desk').click();
+  await button('Presets').click();await item('Restore Research desk').click();
   await button('Relink document').click();
-  for (const name of ['Literature','Papers','Recovered.md','Choose']) await choose(name).click();
+  for (const name of ['Research','Papers','Recovered.md','Choose']) await choose(name).click();
   await page.getByRole('heading',{name:'Recovered',exact:true}).waitFor();
   assert.match(await fs.readFile(path.join(moved,papers,'Recovered.md'),'utf8'),/unique observation/);
   await quit();

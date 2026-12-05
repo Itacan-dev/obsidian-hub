@@ -1,18 +1,53 @@
 .task-steps {display:grid;gap:var(--related-gap)}
 .task-dates {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--related-gap)}
-.task-row {display:flex;align-items:center;flex-wrap:wrap;gap:var(--s2);padding:var(--list-row-padding) 0;border-bottom:var(--separator-width) solid var(--line)}
-.task-row-title {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:baseline;gap:var(--s2);min-width:0;max-width:100%;}
-.task-row-title .type-body {min-width:0;justify-content:flex-start;}
-.task-row small {margin-left:auto}
+:root {
+  --task-row-separator-width:var(--separator-width);
+  --task-row-inset:var(--s3);
+  --task-row-column-gap:var(--s2);
+}
+.task-row {
+  position:relative;min-inline-size:0;padding:var(--list-row-padding) 0 var(--list-row-padding) var(--task-row-inset);
+  --task-content-inset:calc(var(--check-target-min) + var(--task-row-column-gap));
+}
+.task-row + .task-row {border-block-start:var(--task-row-separator-width) solid var(--line);}
+.task-partition + .task-partition {border-block-start:var(--separator-width) solid var(--line);padding-block-start:var(--s2);}
+.task-partition > h3 {margin:var(--s1) 0;}
+.task-necessity {
+  position:absolute;inset-inline-start:0;inset-block-start:var(--list-row-padding);inline-size:3px;
+  block-size:32px;max-block-size:calc(100% - 2 * var(--list-row-padding));border-radius:2px;background:currentColor;
+}
+.task-row-title {display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:var(--task-row-column-gap);min-inline-size:0;}
+.task-row-title:has(.task-row-date) {grid-template-columns:auto minmax(0,1fr) fit-content(45%);}
+.task-heading-text {display:flex;align-items:flex-start;gap:var(--s1);min-inline-size:0;}
+.task-row-title .button.type-body {
+  justify-content:flex-start;min-inline-size:0;min-block-size:var(--check-target-min);
+  padding:0;border-color:transparent;text-align:start;
+}
+.task-row .task-description-toggle {
+  flex:none;min-inline-size:var(--check-target-min);min-block-size:var(--check-target-min);padding:0;
+  color:var(--muted);
+}
+.task-row-date {min-inline-size:0;padding-block-start:2px;text-align:end;font-variant-numeric:tabular-nums;}
+.task-row-date > span {display:block;}
+.task-row-date .is-overdue {color:var(--priority-must);}
+.task-row.is-completed .task-row-title .type-body,.task-step-list label:has(input:checked) .task-step-text {color:var(--muted);text-decoration:line-through;}
+.task-row-meta,.task-description,.task-row-steps {margin-inline-start:var(--task-content-inset);}
+.task-row-meta {display:flex;align-items:center;flex-wrap:wrap;gap:0 var(--s2);}
+.task-row-location,.task-row-meta .button {min-inline-size:0;max-inline-size:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.task-row-location .icon {vertical-align:middle;inline-size:.8em;block-size:.8em;margin-inline:.25em;}
+.task-row-meta .button {display:block;padding:0;min-block-size:var(--check-target-min);color:var(--muted);}
+.task-relevance {color:var(--accent-text);}
+.task-description {margin-block:var(--s1);overflow-wrap:anywhere;}
+.task-row-steps > summary {width:fit-content;max-width:100%;cursor:pointer;color:var(--muted);font:var(--type-meta);padding:var(--s1) 0;}
+.task-step-list {margin-inline-start:calc(var(--check-target-min) / 2);border-inline-start:var(--separator-width) solid var(--line);padding-inline-start:var(--s2);}
+.task-step-list label {display:flex;align-items:flex-start;gap:var(--s2);min-inline-size:0;}
+.task-step-list .check-target {flex:none;}
+.task-step-text {padding-block:2px;overflow-wrap:anywhere;}
 .work-panel > .field {max-width:12rem;margin-block:var(--s3)}
 .task-steps input:not([type=checkbox]) {flex:1}
 .task-preview {display:grid;padding:8px 15px;gap:0;}
 .task-properties {display:grid;gap:0;}
-.task-row small {overflow-wrap:anywhere;}
-.task-checklist summary,.task-list summary {cursor:pointer;padding:var(--s2);}
-
-.task-row-steps {flex-basis:100%;}
-.task-row-steps label {display:block;}
+.task-checklist summary,.task-partition > summary {cursor:pointer;padding:var(--s2);}
 .task-title {display:flex;align-items:center;gap:var(--s2);}
 
 .task-form {display:grid;gap:8px;align-content:start;}

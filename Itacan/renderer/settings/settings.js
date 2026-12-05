@@ -4,6 +4,8 @@ import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 import { field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
+import { hasTaskWorkspaceGroups } from '../tasks/task-presentation.js';
+import { workspaceName } from '../workspace/context.js';
 
 const {defaults,choices,shortcuts,periods,coverArt} = preferences;
 const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
@@ -76,7 +78,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   const sections = el('nav','actions'); sections.setAttribute('aria-label','Settings sections');
   const panel = el('section','settings-fields');
   body.append(sections,panel);
-  const tabs = ['Appearance','Editing','Files & Data','Shortcuts','Music','This device'];
+  const tabs = ['Appearance','Editing','Workspaces','Tasks','Files & Data','Shortcuts','Music','This device'];
   const controls = new Map();
   let page = initial;
   let switching = false;
@@ -158,6 +160,26 @@ export async function settingsDialog(ctx,initial='Appearance') {
     } else if (name === 'Editing') {
       for (const key of ['editorMode','saveMode','readingWidth']) preference(key);
       panel.append(el('p','muted','Automatic saving writes after a short pause. If a file changes outside Itacan, recover your draft or save a copy.'));
+    } else if (name === 'Workspaces') {
+      const display=ctx.dashboardDisplay;
+      const sort=field(panel,'Project sorting','select',display.projectSort,['Custom','Recently accessed','Alphabetical']);
+      panel.append(el('p','muted','Applies immediately to Home for this library session. Custom keeps your saved Project order.'));
+      sort.onchange=()=>{
+        display.projectSort=sort.value;
+        ctx.refreshDashboardDisplay();
+      };
+    } else if (name === 'Tasks') {
+      const owner=ctx.dashboardOwner;
+      const modes=['No grouping','Due date'];
+      if (!owner && hasTaskWorkspaceGroups(ctx)) modes.push('Workspace');
+      const saved=ctx.dashboardDisplay.taskGrouping.get(owner);
+      const grouping=field(panel,'Group tasks','select',modes.includes(saved)?saved:'No grouping',modes);
+      const scope=owner?workspaceName(ctx.library,owner):'Home';
+      panel.append(el('p','muted','Applies immediately to the '+scope+' dashboard for this library session.'));
+      grouping.onchange=()=>{
+        ctx.dashboardDisplay.taskGrouping.set(owner,grouping.value);
+        ctx.refreshDashboardDisplay();
+      };
     } else if (name === 'Files & Data') {
       const change = button('Switch library',async()=>{
         const dialog = body.closest('dialog'), form = body.closest('form');
@@ -199,7 +221,13 @@ export async function settingsDialog(ctx,initial='Appearance') {
     if (switching) throw Error('Finish choosing a library first.');
   },footerControls:[
     button('Restore defaults',async()=>{
-      if (page==='This device') {
+      if (page==='Workspaces') {
+        ctx.dashboardDisplay.projectSort='Custom';
+        ctx.refreshDashboardDisplay();
+      } else if (page==='Tasks') {
+        ctx.dashboardDisplay.taskGrouping.delete(ctx.dashboardOwner);
+        ctx.refreshDashboardDisplay();
+      } else if (page==='This device') {
         for (const key of Object.keys(localBindings)) delete localBindings[key];
       } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
       await show(page);
