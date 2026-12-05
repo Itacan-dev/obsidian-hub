@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 6.2 · Calendar and Progress · 5 December 2026
+
+The same built renderer opened the everyday task Calendar and the controlled external-event Agenda. The latter preserved a browsed date through synchronization, leap-day midnight and expansion. Genuine saved reports exercised the rolling count, zero-intensity access, two workspace scopes, historical backfill and annual navigation. Both Classic themes, working Settings destinations, live motion reduction, interrupted panel switches, provisional tracks and independent adjustment trials are recorded in the [Phase 6.2 review](phase-6/implementation-6-2/README.md). [Renderer measurements](phase-6/implementation-6-2/results.json) · [Everyday launcher](phase-6/implementation-6-2/launcher.json)
+
 ## Phase 6.1b · Project categories, portable preferences and card refinement · 5 December 2026
 
 The release replay measured identical artwork squares on all four Resource cards, equal three-way insets, minimum-size scrolling, the Project coverage comparison, independent Task rules, and retained Project drag and expansion behavior. The category and Settings checks covered first creation, guard behavior, artwork and folder edits, retries, restart and switching libraries. Interrupted writers recovered the intended Project and category artwork on reopen. The production build and 42 domain and foundation tests passed. The everyday launcher served the verified renderer. [Review and screenshots](phase-6/implementation-6-1b/README.md) · [Release measurements](phase-6/implementation-6-1b/results.json) · [Launcher receipt](phase-6/implementation-6-1b/launcher.json)
@@ -36,7 +40,7 @@ The [implementation review](phase-5/implementation-5-1/README.md) records the or
 
 ## Phase 4J motion policy
 
-The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. Phase 5.4 supplies the first two D4 acceptance cases. Files, Calendar, Plan and Progress require their real consumers.
+The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. Phase 5.4 supplied the first two D4 acceptance cases. Phase 6.2 adds Calendar and Progress. Files and Plan await their real consumers.
 
 ## Phase 4I menus and tooltips · 3 December 2026
 

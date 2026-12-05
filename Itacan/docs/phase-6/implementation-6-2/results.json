@@ -1,0 +1,420 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "7f9f2a87bf30bcf069fc23c7d8917a9a98ca552aac5b27b7124fd88b7f659ff7",
+    "app.css": "6173d265b3d57d34cf3b7c74d6cea11a3c5885d2b0b37b1d679227bfe1d25449",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "compatibility": {
+    "openedExistingTask": true,
+    "ordinaryDestinations": [
+      "Tasks",
+      "Workspaces",
+      "Progress"
+    ]
+  },
+  "calendar": {
+    "compact": {
+      "scrollTop": 773,
+      "height": 309,
+      "todayStart": 638.53125,
+      "sticky": [
+        0,
+        42.89
+      ],
+      "first": [
+        236.09,
+        272.39
+      ],
+      "second": [
+        272.39,
+        308.69
+      ]
+    },
+    "expanded": {
+      "scrollTop": 639,
+      "height": 781,
+      "todayStart": 638.53125,
+      "sticky": [
+        0.53,
+        43.42
+      ],
+      "first": [
+        370.09,
+        406.39
+      ],
+      "second": [
+        406.39,
+        442.69
+      ]
+    },
+    "continuity": {
+      "historicalAnchor": -54.921875,
+      "sync": true,
+      "deletedAnchorPreserved": true,
+      "expandCollapse": true,
+      "keyboardFullTitle": true,
+      "oneRow": {
+        "scrollTop": 883,
+        "height": 79,
+        "todayStart": 583.953125,
+        "sticky": [
+          0,
+          39.94
+        ],
+        "first": [
+          45.22,
+          78.92
+        ],
+        "second": [
+          78.92,
+          112.63
+        ]
+      },
+      "onlyOne": {
+        "top": 45.5625,
+        "bottom": 79.265625,
+        "headerBottom": 39.9375,
+        "height": 79
+      },
+      "enlarged": {
+        "scrollTop": 687,
+        "height": 309,
+        "todayStart": 583.953125,
+        "sticky": [
+          0,
+          39.94
+        ],
+        "first": [
+          241.22,
+          274.92
+        ],
+        "second": [
+          274.92,
+          308.63
+        ]
+      }
+    },
+    "clock": {
+      "midnight": "2028-02-29",
+      "elapsed": true,
+      "exclusiveEnd": true,
+      "browsingPreserved": true
+    },
+    "states": [
+      "historical only",
+      "complete empty",
+      "disconnected",
+      "unavailable",
+      "loading",
+      "partial empty",
+      "cached error"
+    ]
+  },
+  "progress": {
+    "countPolicy": "Each eligible saved workspace/day record",
+    "rolling": {
+      "records": 12,
+      "populatedDates": 10,
+      "range": [
+        "2026-11-06",
+        "2026-12-05"
+      ]
+    },
+    "themes": {
+      "light": {
+        "before": {
+          "square": 62.609375,
+          "gap": 8,
+          "radius": "6px",
+          "fill": "rgb(232, 232, 232)",
+          "todayEdge": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+          "accent": "#7850cb",
+          "tracks": "376px 460px",
+          "panelHeight": 460,
+          "summaryY": 816
+        },
+        "adjusted": {
+          "square": 31,
+          "gap": 3,
+          "radius": "9px",
+          "fill": "rgb(232, 232, 232)",
+          "todayEdge": "rgb(120, 80, 203) 0px 0px 0px 4px inset",
+          "accent": "#7850cb",
+          "tracks": "376px 460px",
+          "panelHeight": 460,
+          "summaryY": 816
+        },
+        "annualListEntries": 50,
+        "listScrollAfterDayClick": 180
+      },
+      "dark": {
+        "before": {
+          "square": 62.609375,
+          "gap": 8,
+          "radius": "6px",
+          "fill": "rgb(52, 52, 52)",
+          "todayEdge": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+          "accent": "#ad88ff",
+          "tracks": "376px 460px",
+          "panelHeight": 460,
+          "summaryY": 816
+        },
+        "adjusted": {
+          "square": 31,
+          "gap": 3,
+          "radius": "9px",
+          "fill": "rgb(52, 52, 52)",
+          "todayEdge": "rgb(173, 136, 255) 0px 0px 0px 4px inset",
+          "accent": "#ad88ff",
+          "tracks": "376px 460px",
+          "panelHeight": 460,
+          "summaryY": 816
+        },
+        "annualListEntries": 50,
+        "listScrollAfterDayClick": 180
+      }
+    },
+    "multiWorkspaceDay": {
+      "day": "2026-12-05",
+      "owners": [
+        "Projects/Forest survey",
+        "Resources/Research"
+      ],
+      "count": 2,
+      "level": 0
+    },
+    "pagination": {
+      "firstPage": 50,
+      "all": 59,
+      "focusedIndex": 50
+    },
+    "archivedOwner": {
+      "day": "2026-01-03",
+      "owner": "Projects/Wetland acoustics",
+      "archivedReadOnly": true,
+      "reusedPathEditable": true
+    },
+    "backfill": {
+      "day": "2026-12-02",
+      "checked": [
+        "draft retained on cancel",
+        "reflection-only creation",
+        "list edit and focus return",
+        "clearing record"
+      ]
+    },
+    "scoped": {
+      "Project": {
+        "owner": "Projects/Forest survey",
+        "countOnMultiWorkspaceDay": 1
+      },
+      "Resource": {
+        "owner": "Resources/Research",
+        "countOnMultiWorkspaceDay": 1
+      }
+    },
+    "calendarBoundaries": {
+      "leapDate": "2024-02-29",
+      "nextDayShift": 1,
+      "newYearStart": "2026-12-03",
+      "emptyDates": 30
+    },
+    "constrained": {
+      "client": 463,
+      "scroll": 618,
+      "side": 9,
+      "annualLeft": 80,
+      "listTop": 180,
+      "header": {
+        "stacked": true,
+        "stripWidth": 258,
+        "stripContent": 258,
+        "secondRow": true
+      }
+    }
+  },
+  "history": {
+    "light": {
+      "categories": [
+        "Tasks",
+        "Plans",
+        "Oaths",
+        "Activity"
+      ],
+      "statisticsCards": [
+        "Work distribution",
+        "Activity over time",
+        "Tasks & steps completed",
+        "Notes",
+        "Oaths",
+        "Projects",
+        "Projects vs Resources"
+      ],
+      "scopedActivityRows": 2,
+      "range": "30 days",
+      "workspace": "Projects/Forest survey",
+      "openedExistingTask": true,
+      "openedArchivedPlan": true,
+      "oathYear": "2026",
+      "statisticsFooter": false
+    },
+    "dark": {
+      "categories": [
+        "Tasks",
+        "Plans",
+        "Oaths",
+        "Activity"
+      ],
+      "statisticsCards": [
+        "Work distribution",
+        "Activity over time",
+        "Tasks & steps completed",
+        "Notes",
+        "Oaths",
+        "Projects",
+        "Projects vs Resources"
+      ],
+      "scopedActivityRows": 2,
+      "range": "30 days",
+      "workspace": "Projects/Forest survey",
+      "openedExistingTask": true,
+      "openedArchivedPlan": true,
+      "oathYear": "2026",
+      "statisticsFooter": false
+    },
+    "workspaceInitialScope": "Projects/Forest survey",
+    "sourceOpened": true,
+    "unsavedSettingsRetained": true
+  },
+  "motion": {
+    "tracks": "376px 460px",
+    "switches": [
+      "Calendar",
+      "Tasks",
+      "Workspaces",
+      "Progress"
+    ],
+    "continuous": {
+      "active": "Calendar",
+      "visible": [
+        32,
+        459.03,
+        1296.44,
+        814.71
+      ],
+      "liveSwitchers": 1,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "ms": 220,
+          "delay": 0,
+          "opacity": 1
+        },
+        {
+          "id": "panel-out",
+          "ms": 110,
+          "delay": 0,
+          "opacity": 0
+        },
+        {
+          "id": "panel-in",
+          "ms": 110,
+          "delay": 110,
+          "opacity": 0
+        }
+      ]
+    },
+    "replacing": {
+      "active": null,
+      "visible": [
+        692.86,
+        739.16,
+        700.13,
+        567.87
+      ],
+      "liveSwitchers": 0,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "ms": 220,
+          "delay": 0,
+          "opacity": 1
+        },
+        {
+          "id": "panel-out",
+          "ms": 110,
+          "delay": 0,
+          "opacity": 0.5
+        },
+        {
+          "id": "panel-out",
+          "ms": 110,
+          "delay": 0,
+          "opacity": 0.5
+        },
+        {
+          "id": "panel-in",
+          "ms": 110,
+          "delay": 110,
+          "opacity": 0
+        },
+        {
+          "id": "panel-in",
+          "ms": 110,
+          "delay": 110,
+          "opacity": 0
+        }
+      ]
+    },
+    "interrupted": {
+      "active": "Calendar",
+      "visible": [
+        158.61,
+        512.7,
+        1234.39,
+        794.33
+      ],
+      "liveSwitchers": 1,
+      "effects": [
+        {
+          "id": "panel-frame",
+          "ms": 220,
+          "delay": 0,
+          "opacity": 1
+        },
+        {
+          "id": "panel-out",
+          "ms": 110,
+          "delay": 0,
+          "opacity": 0.181818
+        },
+        {
+          "id": "panel-out",
+          "ms": 110,
+          "delay": 0,
+          "opacity": 0.181818
+        },
+        {
+          "id": "panel-in",
+          "ms": 110,
+          "delay": 110,
+          "opacity": 0
+        }
+      ]
+    },
+    "repeatedKeptEffect": true,
+    "outgoingScroll": 117,
+    "returnedAnnualScroll": 117,
+    "resize": "Calendar",
+    "liveReduction": true,
+    "navigateDuringTravel": true,
+    "remountedAtDefault": 773,
+    "taskDisclosure": true,
+    "sameProjectCard": true,
+    "focusAfterEscape": "Expand Tasks",
+    "calendarFocusAfterReducedCollapse": "Expand Calendar"
+  },
+  "rendererErrors": []
+}

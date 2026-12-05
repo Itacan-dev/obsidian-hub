@@ -44,6 +44,13 @@ try {
   await button('Collapse Workspaces').waitFor();
   await settle();
   const strip=grid.getByRole('navigation',{name:'Expanded panels'});
+  const sequence=['Expand Workspaces with Enter'];
+  if(await strip.getByRole('button',{name:'Progress',exact:true}).count()){
+    await page.keyboard.press('ArrowRight');
+    assert.ok(await strip.getByRole('button',{name:'Progress',exact:true}).evaluate(b=>b===document.activeElement));
+    await page.keyboard.press('Space');await grid.locator('.progress-panel[data-expanded] .heatmap[data-period="annual"]').waitFor();
+    sequence.push('ArrowRight to Progress','Select annual Progress with Space');
+  }
   await page.keyboard.press('ArrowRight');
   assert.ok(await strip.getByRole('button',{name:'Tasks',exact:true}).evaluate(b=>b===document.activeElement));
   await page.keyboard.press('Space');
@@ -61,7 +68,7 @@ try {
   }
   assert.deepEqual(served,verified.served);
   await fs.writeFile(path.join(out,'launcher.json'),JSON.stringify({launcher:'Open Itacan.cmd',source,
-    freshProfile:true,library:'Bundled Field Library (disposable copy)',sequence:['Expand Workspaces with Enter','ArrowRight to Tasks','Select Tasks with Space','Collapse Tasks with Enter'],focus:'Expand Tasks',served},null,2)+'\n');
+    freshProfile:true,library:'Bundled Field Library (disposable copy)',sequence:[...sequence,'ArrowRight to Tasks','Select Tasks with Space','Collapse Tasks with Enter'],focus:'Expand Tasks',served},null,2)+'\n');
   console.log('The ordinary Windows launcher expanded Workspaces, switched to Tasks and restored the compact focus and served the verified HTML, CSS and JavaScript.');
 } finally {
   if(browser){

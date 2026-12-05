@@ -56,7 +56,7 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 
 ## Phase 5.4 dashboard expansion
 
-**C0, C2, C3 and MOTION-04.** Product approved the Home implementation and formally closed Phase 5 on 5 December 2026. Only Tasks and Workspaces currently register expanded destinations. The first switch icon stays anchored while the active switch gains its title. Creation, when available, precedes collapse. Tasks retains Add task. Workspaces keeps the existing New project command in the Projects subheader until the approved category-aware form exists. [Shared header](../renderer/ui/panel-header.js) · [Home registrations](../renderer/home/home.js)
+**C0, C2, C3 and MOTION-04.** Product approved the Home architecture and formally closed Phase 5 on 5 December 2026. Tasks and Workspaces supplied the first two destinations. The first switch icon stays anchored while the active switch gains its title. Creation precedes collapse where available. Tasks retains Add task. The Workspaces header opens the category-aware Project form. [Shared header](../renderer/ui/panel-header.js) · [Home registrations](../renderer/home/home.js)
 
 The host owns expansion, switch, reversal, return focus and cleanup. The header uses complementary half-duration fades. Workspaces keeps its cards live and clips the moving frame. Tasks replaces its presentation and uses the same two fades for the body. Features own scroll and disclosure. The window rules, compact panel rule, dashboard tracks and expansion timing have separate adjustment paths. [Host](../renderer/ui/panel-expansion.js) · [Manual adjustment](ui.md#adjust-dashboard-expansion) · [Measurements and captures](phase-5/implementation-5-4/README.md)
 
@@ -71,6 +71,17 @@ Product approved the complete Phase 6.1 implementation on 5 December 2026. Prese
 | E5–E7 / C3 / BORDER | Task rows use a first-line checkbox, title, right-aligned date and context-sensitive location. Product selected a 0 px default for individual row strokes. Group and panel-header rules retain their own thickness. [Task CSS](../renderer/tasks/tasks.css) · [Phase 6.1b review](phase-6/implementation-6-1b/README.md) |
 | B2 / D9 | Each library owns its Project sort, recent Project order, Home grouping and one grouping for all full workspaces. Custom order remains per status. The document desk retains its independent presentation. [Settings](../renderer/settings/settings.js) · [Portable choices](../contracts/preferences.cjs) |
 | D2 / E1–E4 | The quiet Workspaces header plus opens Create project. A new Project requires a category. Existing Projects can keep No category or be assigned individually. Creation and Settings share one category editor. Settings alone edits and deletes categories. The library guards deletion across statuses. [Editor and access points](../renderer/home/categories.js) · [Transactions](../main/project-categories.cjs) |
+
+## Phase 6.2 Calendar and Progress · pending Product review
+
+| Convention | Implemented scope |
+| --- | --- |
+| B2 / C5 / MOTION-04 | With external occurrences, Calendar uses one scrollable Agenda and one contextual centered Back to today control. Calendar stays continuous. Its feature owns local-day grouping, default placement, browsing anchors and clock changes. The everyday app retains the task Calendar pending cutover. |
+| B2 / C6 / COL-10 | Home Progress shows 30 days in six five-day columns. Its alternate body contains the selected year and that year's reports. Both use the same report projection, semantic fills and accessible cell controls. The today indicator uses the accent independently. The proposed count includes each saved workspace/day once. |
+| C0 / MOTION-04 | Only available destinations appear. Progress uses the established 220 ms travel and 110 ms header/body halves. Outgoing inert visuals preserve nested scroll offsets. The dashboard retains its provisional 376 / 460 px tracks. |
+| D9 / SEL | Settings hosts historical Tasks, Plans, Oaths and Activity, plus the existing Statistics command. Library appearance and device overrides have separate labels. |
+
+[Phase 6.2 review, outstanding decisions and screenshots](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
 
 ## Approved iconography
 
@@ -253,7 +264,7 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 4J established the D4 contract. Phase 5.4 has Product approval for its Home Workspaces and Tasks families. Files, Calendar, Plan and Progress require their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md)
+On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 5.4 has Product approval for Home Workspaces and Tasks. Phase 6.2 exercises the external-event Agenda and the two Progress grids. Files and Plan await their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md) · [Phase 6.2 evidence](phase-6/implementation-6-2/README.md)
 
 | Convention and decision | Contract |
 | --- | --- |

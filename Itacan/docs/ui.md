@@ -126,6 +126,17 @@ From `Itacan/`, run `npm run design-lab`. Choose the theme and **Theme default**
 
 Change the theme's default action and its hover fill together with `--on-accent`. Set interactive text and indicator colours independently. To change a named override, edit its scheme/accent selector. Keep destructive, feedback, priority, focus, chart and heat colours in the theme. Run `npm run test:design-lab` for the full measured matrix. Check an actual Home and modal as well as the specimens. Record any product-approved value or exception in the [registry](ui-conventions.md#approved-colour-conventions).
 
+### Adjust Calendar and Progress
+
+| Adjustment | Owner and check |
+| --- | --- |
+| Agenda time lane and day rhythm | Set `--agenda-time-width` (5ch), `--agenda-column-gap`, `--agenda-row-padding` or `--agenda-day-clearance` in [event-agenda.css](../renderer/home/event-agenda.css). Compare a clipped title, an elapsed row and a sticky heading in both sizes. The time column and the semantic chronological projection are independent. |
+| Rolling square grid | In [heatmap.css](../renderer/progress/heatmap.css), set `--progress-square-max` (68 px), gap (8 px), radius (6 px), `--progress-grid-align` (center), `--progress-summary-clearance` or `--progress-today-stroke` (2 px). The actual square fits the available width and height in [the plot](../renderer/progress/progress.css). Keep the 5 × 6 mapping intact. For a reversible trial, use a 31 px maximum, 3 px gap and 9 px radius and restore them together. |
+| Year grid and report list | `--annual-square-min`, `--annual-square-max` and `--annual-square-gap` govern the year plot. It uses seven weekday rows with horizontal overflow at its minimum. The list below it owns vertical scroll. Keep year controls in the shared header and check a leap year and a long list. |
+| Dashboard height, accent and intensity | Keep the provisional dashboard tracks at their shared owner. The today stroke takes `--accent-indicator` and overlays the semantic cell fill. For heat levels change the applicable Classic theme base and weights as described below. |
+
+[Renderer measurements, captures and adjustment trial](phase-6/implementation-6-2/README.md)
+
 ### Adjust the progress heatmap
 
 In [themes.css](../renderer/ui/themes.css), edit `--heat-activity` in the named theme block to change all four positive fills. Classic Light uses the initial Classic block. Level 4 uses that value directly. The first `:root` block owns the three shared weights `--heat-opacity-1`, `--heat-opacity-2` and `--heat-opacity-3`. Each intermediate fill mixes its percentage of the activity colour with the theme’s `--panel` in sRGB. Change `--heat-0` in the theme block to adjust empty days independently. The accent override has its own role set.
@@ -178,7 +189,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Task editor fields, recurrence controls, filters or task rows | `tasks/tasks.js` and `tasks/tasks.css`. Home, workspaces, capture and Plan use the same task editor. |
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
-| Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` maps the summary panels onto those tracks using subgrid. `progress/heatmap.js` and `progress/heatmap.css` own calendar cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and history placement. |
+| Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` maps the summary panels onto those tracks using subgrid. `progress/heatmap.js` and `progress/heatmap.css` own cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and report-list placement. |
 | Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights and Statistics columns in `progress/progress.css`. Adjust the outer windows in `ui/shared.css`. Rating descriptions live beside the rating controls. |
 | Tabs, split panes or contextual file tree | `workspace/desk.js` owns tab actions. `workspace/splits.js` places pane hosts around shared dividers. `workspace/desk.css` sets the responsive rail width, Files and Tasks allocation, tab height, pane minima and split overflow. `workspace/tree.js` owns folder navigation. |
 | Sortable cards, folders, steps, Plan entries and presets | `ui/reorder.js` handles insertion and keyboard order. Each feature supplies its own save action. Change the focus, selection and insertion styles in `ui/shared.css`. |
@@ -248,7 +259,7 @@ Run `npm run design-lab`, open **Components → Selection** and change the theme
 | Selected row stripe | Adjust the shared inset shadow on selected file rows, result options and pressed Inbox rows in `renderer/ui/shared.css`. Their feature styles own their surfaces. | Check a Ctrl-selected pair, the focused Inbox row and a result with input focus. |
 | Framed pending pick | In `renderer/plan/plan.css`, adjust the inset on an enabled pressed Plan option. Scope supporting ink to the item. The picker supplies New, In plan and the accessible description. | Check a wrapped title, its owner and status, a disabled member and an independently focused target. |
 | Connected seam and corners | In `renderer/ui/shared.css`, the preceding face removes its inline-end edge and compensates with padding. The following face owns inline-start. The active border and selected predecessor rule use `--accent-indicator`. | Measure both touching edges with first, middle and last active. Compare the independent connected-search seam. |
-| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics and History use their Progress layouts, Plan its picker row and Inbox its sidebar toolbar. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
+| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics uses its window header, History its Settings page, Plan its picker row and Inbox its sidebar toolbar. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
 
 Document navigation and Markdown mode switches have different source owners in `renderer/workspace/desk.js` and `renderer/document/document.js`. Settings navigation, score controls, music tracks, completion, commitments and native checked inputs retain their scoped rules. See the [migration inventory and rendered trials](phase-4h/implementation-review/README.md).
 

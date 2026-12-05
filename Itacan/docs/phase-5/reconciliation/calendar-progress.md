@@ -4,6 +4,8 @@ The 4 December standalone targets are **one event Agenda** and **a report-only P
 
 ## What changed since the investigation
 
+Phase 6.2 implements the controlled external-event Agenda, Home report views, and replacement History and Statistics destinations. The ordinary task Calendar stays available pending cutover. The Phase 6.2 review records the measured placement, proposed count policy and remaining integration boundaries. This reconciliation remains the historical source analysis. [Implementation evidence](../../phase-6/implementation-6-2/README.md)
+
 | Earlier record | December disposition | What survives |
 | --- | --- | --- |
 | B05 and the 27 November Hub header matrix | Replace the three Calendar modes, period navigation and footer return command with Agenda only and contextual **Back to today** in the header center. Exclude independent workspace Schedule from current standalone scope. | External Google events only, past and future browsing, compact/expanded capability parity, stable shell and keyboard access. Hub keeps its own implementation and data. |
