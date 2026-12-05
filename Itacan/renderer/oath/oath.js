@@ -1,4 +1,4 @@
-import {quietIconCommand,button,el,report} from '../ui/elements.js';
+import {quietIconCommand,button,el,icon,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import { checkTarget, field } from '../ui/field.js';
 import {choiceGroup} from '../ui/choice.js';
@@ -71,21 +71,28 @@ async function setup(ctx) {
     if (!await make) return;
     const review = el('div','oath-form oath-review');
     const selectedPlan = {...plan,entries:plan.entries.filter(e=>selected.has(e.id))};
-    const estimate=el('small','muted');
-    review.append(selectablePlanCard(ctx,selectedPlan,{selected,readonly:true}),
-      el('h3','type-section','Duration'),
-      el('p','',length()+' minutes, beginning when you take the Oath.'),estimate,
-      el('h3','type-section','During the Oath'),
-      el('p','','Itacan stays fullscreen and limits access to the selected work and its associated workspaces.'),
-      el('h3','type-section','Ending the Oath'),
-      el('p','','You may break a Regular Oath early. Once the commitment time is fulfilled, you may continue Oathbound or end the Oath.'),
-      el('p','oath-pledge','I solemnly swear that I will do the work, the whole work, and nothing but the work.'));
     const reviewed=ctx.oaths.review(plan,[...selected]);
-    const places=el('ul');
+    const estimate=el('small','muted'),places=el('ul','oath-places');
     for (const {owner,folders} of reviewed.workspaces) {
-      places.append(el('li','',folders.length ? owner+' · '+folders.join(', ') : owner));
+      const place=el('li','',owner);
+      if(folders.length)place.append(el('small','muted','Attached: '+folders.join(', ')));
+      places.append(place);
     }
-    review.querySelector('.oath-pledge').before(places);
+    function section(title,symbol,...contents) {
+      const region=el('section','oath-terms'),heading=el('h3','type-section');
+      heading.append(icon(symbol),title);region.append(heading,...contents);review.append(region);
+    }
+    section('Selected work','panelPlan',selectablePlanCard(ctx,selectedPlan,{selected,readonly:true}));
+    section('Duration','oathDuration',el('p','',length()+(length()===1?' minute':' minutes')+' from the moment you take the Oath.'),estimate);
+    section('During the Oath','oathConditions',
+      el('p','','Itacan stays fullscreen. Your work is limited to these workspaces and their attached folders.'),places,
+      el('p','type-support muted','External shortcuts and links from Itacan are paused. A Regular Oath leaves websites in your browser and system notifications unrestricted.'));
+    section('Ending the Oath','oathEnding',
+      el('p','','Time fulfills the Oath. You can then keep working Oathbound or choose End Oath to leave. Leaving early requires a confirmed Break.'));
+    const pledge=el('blockquote','oath-pledge'),seal=el('span','oath-seal');
+    seal.append(icon('oathDeclaration'));
+    pledge.append(seal,el('p','','“I solemnly swear that I will do the work, the whole work, and nothing but the work.”'));
+    review.append(pledge);
     const terms = {planId:plan.id,expectedRevision:plan.revision || 0,entryIds:[...selected],review:reviewed,minutes:length(),nextStart,operationId:crypto.randomUUID()};
     const updateEnd=()=>{estimate.textContent='If taken now, ends at '+new Date(Date.now()+terms.minutes*60000).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})+'.';};
     updateEnd();
@@ -121,8 +128,8 @@ export async function confirmBreak(ctx,{closing=false}={}) {
     }
   }
   const answer=await showDialog({title:'Break your Oath?',description:'Ending this commitment early records a broken Oath in your history.',actions:[
-    {label:'Keep Oath',value:false,primary:true},
-    {label:'Break Oath',value:true,appearance:'destructive-entry',run:breakNow}
+    {label:'Break Oath',value:true,appearance:'destructive-entry',run:breakNow},
+    {label:'Keep Oath',value:false,primary:true}
   ]});
   if (answer && elapsed && !closing) return confirmBreak(ctx);
   return answer;
@@ -205,10 +212,12 @@ function dueChoices(ctx) {
     if (key===displayed) return;
     displayed=key;
     const fragment=document.createDocumentFragment();
+    if(due.length)fragment.append(el('h3','type-section',due.length===1?'A scheduled Plan is ready':'Scheduled Plans are ready'),
+      el('p','type-support','Your Oath time is fulfilled. Update to work within the scheduled Plan’s scope, or continue with your current Plan.'));
     for (const plan of due) {
       const line=el('div','oath-due-row');
       const name=plan.note?.trim() || 'Scheduled Plan';
-      line.append(el('strong','',name+' · '+new Date(plan.assignedAt).toLocaleTimeString()));
+      line.append(el('strong','',name+' · '+new Date(plan.assignedAt).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})));
       for (const [label,operation] of [['Update Plan',ctx.oaths.update],['Continue current Plan',ctx.oaths.continue]]) {
         const request={id:oath.id,planId:plan.id,expectedRevision:plan.revision || 0,operationId:crypto.randomUUID()};
         line.append(button(label,async()=>{await operation(request);refresh();}));

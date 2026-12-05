@@ -1,0 +1,1071 @@
+{
+  "screens": [
+    "home-light.png",
+    "home-laptop-light.png",
+    "expanded-plan-light.png",
+    "expanded-constrained-light.png",
+    "expanded-narrow-columns-light.png",
+    "height-trial-light.png",
+    "plan-motion-55-light.png",
+    "plan-motion-165-light.png",
+    "plan-reversal-light.png",
+    "planner-details-light.png",
+    "planner-light.png",
+    "add-to-plan-light.png",
+    "planner-constrained-light.png",
+    "make-oath-light.png",
+    "review-oath-light.png",
+    "review-constrained-light.png",
+    "break-oath-light.png",
+    "fulfilled-handoff-light.png",
+    "home-dark.png",
+    "home-laptop-dark.png",
+    "expanded-plan-dark.png",
+    "expanded-constrained-dark.png",
+    "expanded-narrow-columns-dark.png",
+    "planner-details-dark.png",
+    "planner-dark.png",
+    "add-to-plan-dark.png",
+    "planner-constrained-dark.png",
+    "make-oath-dark.png",
+    "review-oath-dark.png",
+    "review-constrained-dark.png",
+    "break-oath-dark.png",
+    "fulfilled-handoff-dark.png"
+  ],
+  "themes": {
+    "light": {
+      "dashboard": {
+        "ordinary": {
+          "viewport": [
+            1440,
+            1400
+          ],
+          "tracks": "376px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            276,
+            138
+          ],
+          "projectCoverage": 56.09,
+          "resources": [
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 62.61,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            1425,
+            1425
+          ]
+        },
+        "laptop": {
+          "viewport": [
+            1280,
+            850
+          ],
+          "tracks": "376px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            241,
+            138
+          ],
+          "projectCoverage": 55.96,
+          "resources": [
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 53.72,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            1265,
+            1265
+          ]
+        },
+        "constrained": {
+          "viewport": [
+            700,
+            650
+          ],
+          "tracks": "376px 376px 376px 460px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            216,
+            138
+          ],
+          "projectCoverage": 33.52,
+          "resources": [
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 66.44,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            685,
+            685
+          ]
+        },
+        "columns": {
+          "widths": [
+            303.953125,
+            699.078125,
+            303.953125
+          ],
+          "tops": [
+            51,
+            51,
+            51
+          ],
+          "gap": 12,
+          "listExtents": [
+            [
+              736,
+              1180
+            ],
+            [
+              736,
+              836
+            ],
+            [
+              736,
+              1133
+            ]
+          ]
+        },
+        "trial": [
+          358.078125,
+          590.828125,
+          358.078125
+        ],
+        "narrow": {
+          "widths": [
+            304,
+            620,
+            304
+          ],
+          "tops": [
+            574,
+            52,
+            574
+          ],
+          "gap": 12,
+          "listExtents": [
+            [
+              208,
+              1229
+            ],
+            [
+              463,
+              882
+            ],
+            [
+              208,
+              1357
+            ]
+          ]
+        },
+        "sidePositions": [
+          28,
+          56,
+          84
+        ],
+        "Project": "376px 460px",
+        "Resource": "376px 460px",
+        "growthTrial": "400px 484px",
+        "workspaceTrial": {
+          "Project": "400px 484px",
+          "Resource": "400px 484px"
+        },
+        "desk": [
+          1425,
+          1355,
+          "564px 5px 856px"
+        ]
+      },
+      "motion": {
+        "five": [
+          "Calendar",
+          "Plan",
+          "Tasks",
+          "Workspaces",
+          "Progress"
+        ],
+        "naturalMs": 239,
+        "naturalSamples": 16,
+        "frames": [
+          {
+            "active": "Plan",
+            "visible": [
+              489.66,
+              459.03,
+              445.67,
+              376
+            ],
+            "liveStrip": 1,
+            "effects": [
+              {
+                "id": "panel-frame",
+                "ms": 220,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "matrix(1, 0, 0, 1, 457.656, 0)"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "none"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              }
+            ]
+          },
+          {
+            "active": "Plan",
+            "visible": [
+              159.23,
+              459.03,
+              1106.53,
+              716.78
+            ],
+            "liveStrip": 1,
+            "effects": [
+              {
+                "id": "panel-frame",
+                "ms": 220,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "matrix(1, 0, 0, 1, 127.231, 0)"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0.5,
+                "transform": "none"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0.5,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              }
+            ]
+          },
+          {
+            "active": "Plan",
+            "visible": [
+              64.28,
+              459.03,
+              1296.44,
+              814.71
+            ],
+            "liveStrip": 1,
+            "effects": [
+              {
+                "id": "panel-frame",
+                "ms": 220,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "matrix(1, 0, 0, 1, 32.2802, 0)"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0,
+                "transform": "none"
+              }
+            ]
+          },
+          {
+            "active": "Plan",
+            "visible": [
+              37.58,
+              459.03,
+              1349.84,
+              842.24
+            ],
+            "liveStrip": 1,
+            "effects": [
+              {
+                "id": "panel-frame",
+                "ms": 220,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "matrix(1, 0, 0, 1, 5.58158, 0)"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0.5,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0.5,
+                "transform": "none"
+              }
+            ]
+          },
+          {
+            "active": "Plan",
+            "visible": [
+              32,
+              459.03,
+              1361,
+              848
+            ],
+            "liveStrip": 1,
+            "effects": [
+              {
+                "id": "panel-frame",
+                "ms": 220,
+                "delay": 0,
+                "opacity": 1,
+                "transform": "matrix(1, 0, 0, 1, 0.00140705, 0)"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-out",
+                "ms": 110,
+                "delay": 0,
+                "opacity": 0,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0.990909,
+                "transform": "none"
+              },
+              {
+                "id": "panel-in",
+                "ms": 110,
+                "delay": 110,
+                "opacity": 0.990909,
+                "transform": "none"
+              }
+            ]
+          }
+        ],
+        "close": {
+          "active": null,
+          "visible": [
+            390.47,
+            459.03,
+            644.05,
+            478.3
+          ],
+          "liveStrip": 0,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, -99.1881, 0)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "opacity": 0.409091,
+              "transform": "none"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "opacity": 0.409091,
+              "transform": "none"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "opacity": 0,
+              "transform": "none"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "opacity": 0,
+              "transform": "none"
+            }
+          ]
+        },
+        "reversal": {
+          "active": "Plan",
+          "visible": [
+            219.79,
+            459.03,
+            985.42,
+            654.33
+          ],
+          "liveStrip": 1,
+          "effects": [
+            {
+              "id": "panel-frame",
+              "ms": 220,
+              "delay": 0,
+              "opacity": 1,
+              "transform": "matrix(1, 0, 0, 1, 187.786, 0)"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "opacity": 0.297521,
+              "transform": "none"
+            },
+            {
+              "id": "panel-out",
+              "ms": 110,
+              "delay": 0,
+              "opacity": 0.297521,
+              "transform": "none"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "opacity": 0,
+              "transform": "none"
+            },
+            {
+              "id": "panel-in",
+              "ms": 110,
+              "delay": 110,
+              "opacity": 0,
+              "transform": "none"
+            }
+          ]
+        },
+        "sameRequest": true,
+        "retainedOutgoingScroll": 90,
+        "resizeSettled": true,
+        "liveReduction": true,
+        "navigationCleanup": true
+      },
+      "workflows": {
+        "note": {
+          "min": "78px",
+          "resize": "vertical"
+        },
+        "noteResizeRetained": true,
+        "anatomy": {
+          "rail": [
+            "3px",
+            "5px",
+            "3px"
+          ],
+          "titleWeight": "700",
+          "trailingInset": 0,
+          "addWidth": 685,
+          "bodyWidth": 685,
+          "finishWidth": 86.84375,
+          "rowHeight": 47.09375,
+          "removeTarget": 28
+        },
+        "keyboardAndPointerReorder": true,
+        "selectionAcrossModes": 3,
+        "committedCancellation": true,
+        "reviewedItems": 3,
+        "minutes": 1,
+        "earlyFocus": "Keep Oath",
+        "fulfilledAt": "2026-12-05T09:01:00.000Z",
+        "observedAt": "2026-12-05T09:25:00.000Z",
+        "continued": true,
+        "cancelledAndConfirmedReplacement": true,
+        "cancelledAndConfirmedHomeDeletion": true
+      }
+    },
+    "dark": {
+      "dashboard": {
+        "ordinary": {
+          "viewport": [
+            1440,
+            1400
+          ],
+          "tracks": "376px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            276,
+            138
+          ],
+          "projectCoverage": 56.09,
+          "resources": [
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            },
+            {
+              "image": [
+                69.94,
+                69.94
+              ],
+              "insets": [
+                24.03,
+                24.03,
+                24.03
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 62.61,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            1425,
+            1425
+          ]
+        },
+        "laptop": {
+          "viewport": [
+            1280,
+            850
+          ],
+          "tracks": "376px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            241,
+            138
+          ],
+          "projectCoverage": 55.96,
+          "resources": [
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 53.72,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            1265,
+            1265
+          ]
+        },
+        "constrained": {
+          "viewport": [
+            700,
+            650
+          ],
+          "tracks": "376px 376px 376px 460px 460px",
+          "panelHeights": [
+            376,
+            376,
+            376,
+            460,
+            460
+          ],
+          "planBody": [
+            268,
+            268
+          ],
+          "projectCard": [
+            216,
+            138
+          ],
+          "projectCoverage": 33.52,
+          "resources": [
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            },
+            {
+              "image": [
+                48,
+                48
+              ],
+              "insets": [
+                35,
+                35,
+                35
+              ]
+            }
+          ],
+          "calendarBody": 309,
+          "heatSquare": 66.44,
+          "heatCells": 30,
+          "heatFits": true,
+          "shellWidths": [
+            685,
+            685
+          ]
+        },
+        "columns": {
+          "widths": [
+            303.953125,
+            699.078125,
+            303.953125
+          ],
+          "tops": [
+            51,
+            51,
+            51
+          ],
+          "gap": 12,
+          "listExtents": [
+            [
+              736,
+              1180
+            ],
+            [
+              736,
+              836
+            ],
+            [
+              736,
+              1133
+            ]
+          ]
+        },
+        "trial": [
+          358.078125,
+          590.828125,
+          358.078125
+        ],
+        "narrow": {
+          "widths": [
+            304,
+            620,
+            304
+          ],
+          "tops": [
+            574,
+            52,
+            574
+          ],
+          "gap": 12,
+          "listExtents": [
+            [
+              208,
+              1229
+            ],
+            [
+              463,
+              882
+            ],
+            [
+              208,
+              1357
+            ]
+          ]
+        },
+        "sidePositions": [
+          28,
+          56,
+          84
+        ]
+      },
+      "workflows": {
+        "note": {
+          "min": "78px",
+          "resize": "vertical"
+        },
+        "noteResizeRetained": true,
+        "anatomy": {
+          "rail": [
+            "3px",
+            "5px",
+            "3px"
+          ],
+          "titleWeight": "700",
+          "trailingInset": 0,
+          "addWidth": 685,
+          "bodyWidth": 685,
+          "finishWidth": 86.84375,
+          "rowHeight": 47.09375,
+          "removeTarget": 28
+        },
+        "keyboardAndPointerReorder": true,
+        "selectionAcrossModes": 3,
+        "committedCancellation": true,
+        "reviewedItems": 3,
+        "minutes": 1,
+        "earlyFocus": "Keep Oath",
+        "fulfilledAt": "2026-12-05T09:01:00.000Z",
+        "observedAt": "2026-12-05T09:25:00.000Z",
+        "continued": true,
+        "cancelledAndConfirmedReplacement": true,
+        "cancelledAndConfirmedHomeDeletion": true
+      }
+    }
+  },
+  "errors": [],
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+  "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-6-3c-SsYhEF\\light-profile",
+  "pid": 33896,
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "716c595575fcbece71208c765a8733eb63ae4da5595abf5e3685cb452415450b",
+    "app.css": "84fc0cbd41bc48f90ba0ffb8e850c3f37f5cd749df8a9c92c7e910f2cda74297",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

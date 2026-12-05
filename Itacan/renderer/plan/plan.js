@@ -5,7 +5,9 @@ import { taskRow,taskEditor,replaceTaskRow } from '../tasks/tasks.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { planPicker } from './picker.js';
 import {openPlanner} from './planner.js';
-import {planTarget} from './plan-actions.js';
+import {confirmPlanDeletion,planTarget} from './plan-actions.js';
+import {planCard,planInterval,planItem,planKey,planTime} from './plan-card.js';
+import {planBrowser} from './plan-browser.js';
 export {addToCurrentPlan} from './plan-actions.js';
 export {openPlanner} from './planner.js';
 
@@ -20,8 +22,8 @@ async function openEntry(ctx,entry){
   return ctx.openNote(entry.ref);
 }
 
-function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=async()=>{},leave=()=>{}}={}) {
-  const list=el('ol','plan-list');
+function entryList(ctx,plan,{edit=false,historical=false,card=false,execute=!historical,refresh=()=>{},before=async()=>{},leave=()=>{}}={}) {
+  const list=el('ol',card?'plan-card-items plan-execution-items':'plan-list');
 
   const contents = new Map();
   const change=async(operation,data)=>{await before();await operation({planId:plan.id,...data});refresh();};
@@ -31,9 +33,9 @@ function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=a
     row.dataset.entry = entry.id;
     const task=entry.kind==='task' && ctx.tasks.find(entry.ref);
     const permitted=task ? ctx.allowsTask?.(task)!==false : ctx.allowsPath?.(entry.ref)!==false;
-    if(task && !historical && permitted) row.append(taskRow(ctx,task,refresh));
+    if(task && execute && permitted) row.append(taskRow(ctx,task,refresh));
     else {
-      const open=button(entry.label,async()=>{
+      const open=button(card?'':entry.label,async()=>{
         await before();
         if(await openEntry(ctx,entry)) leave();
       },{appearance:'quiet', variant:'type-body'});
@@ -41,7 +43,10 @@ function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=a
       const status = entry.kind === 'task' ? entry.done == null ? 'State at day end unknown' : entry.done ? 'Completed' : 'Open' : '';
       const route = entry.kind === 'workspace' ? entry.ref.startsWith('Projects/')?'Project':'Resource' : entry.ref.split('/').slice(0,-1).join(' / ');
       const detail = historical ? [status,entry.route || route].filter(Boolean).join(' · ') : route;
-      row.append(open,el('small','muted',entry.missing?'Source unavailable':detail));
+      if(card) {
+        open.setAttribute('aria-label',entry.label);
+        open.append(planItem(ctx,entry,{historical}));row.append(open);
+      }else row.append(open,el('small','muted',entry.missing?'Source unavailable':detail));
     }
     if(edit){
       if(['note','file'].includes(entry.kind)){
@@ -142,80 +147,154 @@ export function reportPlan(ctx,day) {
 
 export function planPanel(ctx) {
   const root=el('section','panel work-panel bounded-panel plan-panel');
-  const body=el('div','scroll-body');
-  async function openEditor(){
-    if(ctx.plans.dated())await openPlanner(ctx,{selected:ctx.plans.current()});
-    else await editor(ctx);
-    if(root.isConnected && document.activeElement===document.body)
-      (ctx.plans.current()?edit:create).focus({preventScroll:true});
-  }
-  const edit=button('Edit plan',async()=>{
-    const id=ctx.plans.current()?.id;
-    await ctx.reloadWork();
-    if(id && ctx.plans.current()?.id===id) await openEditor();
-  });
+  const body=el('div','plan-panel-body'),compact=el('div','plan-compact');
+  const compactList=el('div','plan-compact-list scroll-body'),footer=el('footer','plan-footer');
+  compact.append(compactList,footer);body.append(compact);
+  let expanded=false,historyOpen=false,initialKey,compactScroll=0,expandedScroll;
+  const compactRecord=()=>ctx.plans.current() || ctx.plans.history().find(p=>p.id===ctx.plans.finishedPreviewId());
+  const browser=planBrowser(ctx,dashboardCard,refresh);
+  const planner=button('Planner',()=>openPlanner(ctx,expanded?browser.selection():{}));
   const create=panelCreate('New plan',async()=>{
     await ctx.reloadWork();
     if(ctx.plans.dated())return openPlanner(ctx,{create:true});
-    if(ctx.plans.current()) return;
-    await ctx.plans.start({expectEmpty:true});
-    await openEditor();
+    if(!ctx.plans.current()){
+      await ctx.plans.start({expectEmpty:true});
+      await editor(ctx);
+    }
   });
-  const planner=button('Planner',()=>openPlanner(ctx));
-  const header=panelHeader('Plan',{create,center:planner});
-  const excerpt=el('p','plan-excerpt multiline'), footer=el('footer','actions plan-footer');
-  const planActions=el('div','actions');
-  footer.append(edit,planActions);
-  root.append(header.root,excerpt,body,footer);
-  let historyOpen=false;
-  function refresh(changedTask){
-    const active=ctx.plans.current(), past=ctx.plans.history();
-    if (changedTask) {
-      const previous = [...body.querySelectorAll('.task-row')].find(row => row.dataset.id === changedTask);
-      const task = ctx.tasks.find(changedTask);
-      if (previous && task) {
-        replaceTaskRow(ctx,task,previous).focus?.focus({preventScroll:true});
-        return;
-      }
+  const header=panelHeader('Plan',{center:planner,create});
+  root.append(header.root,body);
+  const taskDisclosures=new Map();
+  function rememberTasks(){
+    for(const row of body.querySelectorAll('.task-row')){
+      taskDisclosures.set(row.dataset.id,{steps:!!row.querySelector('.task-row-steps[open]'),
+        description:!!row.querySelector('.task-description-toggle[aria-expanded=true]')});
     }
-    const preview=past.find(p=>p.id===ctx.plans.finishedPreviewId());
-    const expanded = body.querySelector('details[open]')?.dataset.id;
-    const top=body.scrollTop;
-    body.replaceChildren(); planActions.replaceChildren();
-    planner.hidden=!ctx.plans.dated();
-    create.hidden=!!active && !ctx.plans.dated();
-    edit.hidden=!active;
-    const plan=active || preview;
-    excerpt.hidden=!plan; excerpt.textContent=plan?'Today · '+(plan.note || ''):'';
-    if(plan){
-      historyOpen=false;
-      body.append(entryList(ctx,plan,{historical:!active}));
-      if(active){
-        const finish=button('Finish plan',async()=>{
-          const target=planTarget(active);
-          if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish(target);
-        });
-        finish.disabled=ctx.plans.dated() && !!ctx.oaths.current();
-        planActions.append(finish);
-      }
-      else planActions.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({planId:plan.id})));
-    }else {
-      if (!historyOpen) body.append(el('p','empty','No active plan for today.'));
-      if(past.length)planActions.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{historyOpen=!historyOpen;refresh();}));
-      if(historyOpen)for(const p of past){
-        const details=el('details','plan-history');
-        details.name='earlier-plans'; details.dataset.id=p.id; details.open=p.id===expanded;
-        const time=stamp=>new Date(stamp).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit',timeZone:p.timeZone});
-        const label=el('summary','',[p.day,p.started && time(p.started)+'–'+time(p.finished),p.reason].filter(Boolean).join(' · '));
-        label.title=[p.reason,p.timeZone].filter(Boolean).join(' · ');
-        label.append(el('span','plan-history-note',p.note || 'No note'),el('small','muted',p.entries.length+' planned items'));
-        const entries=el('div');
-        details.append(label,entries);
-        details.ontoggle=()=>entries.replaceChildren(...(details.open?[entryList(ctx,p,{historical:true})]:[]));
-        body.append(details);
-      }
-    }
-    body.scrollTop=top;
   }
-  refresh();return {root,refresh,dispose:header.dispose};
+  function restoreTasks(){
+    for(const row of body.querySelectorAll('.task-row')){
+      const saved=taskDisclosures.get(row.dataset.id);
+      if(saved?.steps && row.querySelector('.task-row-steps'))row.querySelector('.task-row-steps').open=true;
+      if(saved?.description)row.querySelector('.task-description-toggle[aria-expanded=false]')?.click();
+    }
+  }
+
+  function dashboardCard(plan,{summary=false,compactView=false}={}) {
+    const active=!plan.finished && ctx.plans.current()?.id===plan.id;
+    const dated=ctx.plans.dated(),bound=active && !!ctx.oaths.current();
+    const editable=dated && !plan.finished && !bound;
+    const deletion=active?'Delete Plan':'Cancel scheduled Plan';
+    const deletionTarget=editable && planTarget(plan);
+    const openEditor=async(editTime=false)=>{
+      await ctx.reloadWork();
+      const live=[ctx.plans.current(),...ctx.plans.scheduled()].find(p=>p?.id===plan.id);
+      if(!live)throw Error('This Plan has ended. Open its historical interval in Planner.');
+      if(dated)await openPlanner(ctx,{selected:live,editTime});
+      else await editor(ctx);
+      // Saving while Planner is open can replace the original native focus target.
+      if(root.isConnected && document.activeElement===document.body && !document.querySelector('dialog[open]')){
+        const owner=body.querySelector('[data-plan-key="'+CSS.escape(planKey(plan))+'"]');
+        const command=owner?.querySelector(editTime?'[data-control=time]':'[aria-label="Edit plan"]');
+        (command || planner).focus({preventScroll:true});
+      }
+    };
+    const card=planCard(plan,{onTime:editable?()=>openEditor(true):undefined,
+      onEdit:!summary && !plan.finished?()=>openEditor():undefined,
+      deleteLabel:deletion,onDelete:editable?async()=>{
+        if(await confirmPlanDeletion(plan,!active))await ctx.plans.delete(deletionTarget);
+      }:undefined});
+    if(summary)return card;
+    if(compactView)card.root.classList.add('plan-compact-card');
+    if(plan.finished)card.body.append(el('small','muted',planInterval(plan)));
+    if(plan.note)card.body.append(el('p','plan-card-note multiline',plan.note));
+    card.body.append(entryList(ctx,plan,{card:true,historical:!!plan.finished,execute:active}));
+    if(active) {
+      const target=planTarget(plan);
+      const finish=button('Finish plan',async()=>{
+        if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish(target);
+      },{appearance:'quiet',variant:'plan-finish'});
+      finish.disabled=dated && bound;
+      (compactView?footer:card.body).append(finish);
+    }
+    return card;
+  }
+  function drawCompact(){
+    const plan=compactRecord(),past=ctx.plans.history();
+    footer.replaceChildren();
+    if(plan) {
+      historyOpen=false;
+      compactList.replaceChildren(dashboardCard(plan,{compactView:true}).root);
+      if(plan.finished)footer.append(button('Hide',()=>ctx.plans.hidePreview({planId:plan.id}),{appearance:'quiet'}));
+    }else{
+      const open=new Set([...compactList.querySelectorAll('.plan-history[open]')].map(node=>node.dataset.key));
+      compactList.replaceChildren();
+      if(!historyOpen || !past.length)compactList.append(el('p','empty','No active plan for today.'));
+      if(past.length)footer.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{
+        historyOpen=!historyOpen;refresh();
+      },{appearance:'quiet'}));
+      if(historyOpen)for(const p of past){
+        const details=el('details','plan-history'),list=el('div');
+        details.dataset.key=planKey(p);details.open=open.has(details.dataset.key);
+        const summary=el('summary','',[p.day,planTime(p),p.reason].filter(Boolean).join(' · '));
+        summary.title=[p.reason,p.timeZone].filter(Boolean).join(' · ');
+        summary.append(el('span','plan-history-note',p.note || 'No note'),
+          el('small','muted',p.entries.length+(p.entries.length===1?' planned item':' planned items')));
+        details.append(summary,list);
+        const items=()=>list.replaceChildren(...(details.open?[el('small','muted',planInterval(p)),entryList(ctx,p,{card:true,historical:true})]:[]));
+        details.ontoggle=items;items();compactList.append(details);
+      }
+    }
+    footer.hidden=!footer.childElementCount;
+  }
+  function refresh(changedTask) {
+    planner.hidden=!ctx.plans.dated();
+    create.hidden=!ctx.plans.dated() && !!ctx.plans.current();
+    // Row replacement retains open steps and the actual keyboard target of a live task.
+    if(changedTask && !expanded){
+      const previous=[...compactList.querySelectorAll('.task-row')].find(row=>row.dataset.id===changedTask);
+      const task=ctx.tasks.find(changedTask);
+      if(previous && task){replaceTaskRow(ctx,task,previous).focus?.focus({preventScroll:true});return;}
+    }
+    const focus=document.activeElement,within=body.contains(focus);
+    const focusedKey=focus?.closest('[data-plan-key]')?.dataset.planKey;
+    const label=focus?.getAttribute('aria-label') || focus?.textContent;
+    const positions=[...body.querySelectorAll('.scroll-body,[data-panel-scroll]')].map(n=>n.scrollTop);
+    rememberTasks();
+    if(expanded)browser.refresh(compactRecord());else drawCompact();
+    restoreTasks();
+    body.querySelectorAll('.scroll-body,[data-panel-scroll]').forEach((n,i)=>{n.scrollTop=positions[i] || 0;});
+    if(within && !focus.isConnected && !document.querySelector('dialog[open]')){
+      const card=focusedKey && body.querySelector('[data-plan-key="'+CSS.escape(focusedKey)+'"]');
+      const control=[...(card || body).querySelectorAll('button,input,summary')].find(n=>(n.getAttribute('aria-label') || n.textContent)===label);
+      (control || header.root.querySelector('.panel-actions button:not([hidden])'))?.focus({preventScroll:true});
+    }
+  }
+  function setExpanded(value,{fromCompact=false}={}){
+    rememberTasks();
+    const scrollers=()=>[...browser.root.querySelectorAll('[data-panel-scroll]')];
+    const record=compactRecord(),key=record && planKey(record);
+    if(value){
+      compactScroll=compactList.scrollTop;
+      const browsed=browser.selection().selected;
+      if(!expandedScroll || key!==initialKey || fromCompact && key && (!browsed || planKey(browsed)!==key)){
+        browser.reset(record);expandedScroll=null;
+      }
+      initialKey=key;
+      browser.refresh(record);body.replaceChildren(browser.root);
+    }else{
+      expandedScroll=scrollers().map(n=>n.scrollTop);
+      drawCompact();body.replaceChildren(compact);
+    }
+    expanded=value;
+    restoreTasks();
+    return ()=>{
+      if(!value){compactList.scrollTop=compactScroll;return;}
+      if(expandedScroll)scrollers().forEach((n,i)=>{n.scrollTop=expandedScroll[i];});
+      else if(key){
+        const target=browser.center.querySelector('[data-plan-key="'+CSS.escape(key)+'"]');
+        if(target)browser.center.scrollTop+=target.getBoundingClientRect().top-browser.center.getBoundingClientRect().top;
+      }
+    };
+  }
+  refresh();return {root,header,replacement:body,setExpanded,refresh,dispose:header.dispose};
 }

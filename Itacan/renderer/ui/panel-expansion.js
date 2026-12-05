@@ -98,6 +98,7 @@ export function panelExpansion(grid,entries) {
     const next=entries.find(entry=>entry.name===name) || null;
     if(disposed || (name && !next) || active===next) return;
     const previous=active, target=next || previous, panel=target.root;
+    const fromCompact=!previous && !motion;
     const outgoing=motion?.panel || previous?.root || panel;
     const from=visibleBox(outgoing);
     const surface=outgoing.getBoundingClientRect();
@@ -148,7 +149,7 @@ export function panelExpansion(grid,entries) {
       }
     }
     if(next){
-      restore.push(next.setExpanded?.(true));
+      restore.push(next.setExpanded?.(true,{fromCompact}));
       next.root.dataset.expanded='';
       grid.dataset.expandedPanel=next.name;
       updateStrip(next);

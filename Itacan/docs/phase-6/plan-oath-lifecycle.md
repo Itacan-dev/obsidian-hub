@@ -31,6 +31,8 @@ These rules apply within the open library across all workspaces. Product approve
 
 <a id="decisions-for-product"></a>
 
+Product subsequently approved Phase 6.3b's functional implementation and verification against these rules. Phase 6.3c reuses the same commands and occurrence identities for the compact and expanded Home presentations. [Functional approval](implementation-6-3b/README.md) · [Home integration review](implementation-6-3c/README.md)
+
 ## Product decisions approved for Phase 6.3b
 
 Product approved R1–R4 as written and approved R5 with a distinction between an ordinary exit and an interruption. Before fulfillment, closing the window or quitting opens **Break your Oath**. Keep Oath cancels the close. A confirmed Break must reach disk before exit. On unexpected termination, restore the same bound Plan, Oath and permissions. If its deadline passed, record fulfillment at that deadline and retain fulfilled Oathbound mode until the user explicitly ends it. Preserve a safe way to recover or exit if a source disappears. The operating system retains its emergency controls. A Plan interval and elapsed commitment time describe the lifecycle only. Productive work requires independently recorded evidence.

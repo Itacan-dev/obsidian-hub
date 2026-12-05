@@ -1,0 +1,92 @@
+{
+  "commands": [
+    {
+      "command": "npm.cmd run build",
+      "exitCode": 0
+    },
+    {
+      "command": "npm.cmd test",
+      "exitCode": 0
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node docs/phase-6/implementation-6-2/review.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "exitCode": 0
+    }
+  ],
+  "domainAndFoundation": {
+    "passed": 64,
+    "failed": 0,
+    "skipped": 0
+  },
+  "lifecycle": {
+    "events": [
+      "An unreadable work file during use retained the last known Oath access rules",
+      "Unexpected interruption before deadline retained Oath and permissions",
+      "Recovered fifteen seconds after deadline with original fulfillment instant, retained Continue across restart, updated to note-only successor",
+      "Edited active start in Planner, retained prior interval, observed automatic timed activation of the same ID",
+      "An observed missing sole source returned its mounted workspace to Home with safe exit available",
+      "Confirmed Break persisted before requested exit"
+    ],
+    "errors": [],
+    "electron": "45.4.1",
+    "zoom": 1,
+    "served": {
+      "app.js": "716c595575fcbece71208c765a8733eb63ae4da5595abf5e3685cb452415450b",
+      "app.css": "84fc0cbd41bc48f90ba0ffb8e850c3f37f5cd749df8a9c92c7e910f2cda74297",
+      "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+    },
+    "permissions": {
+      "shared": "Water level observations.",
+      "secondScope": true,
+      "outside": true,
+      "preset": true,
+      "search": 0
+    },
+    "recovery": {
+      "oathId": "33aa4821-ecd1-466e-8550-2ce5e6dc5010",
+      "started": "2026-12-05T09:00:00.000Z",
+      "deadline": "2026-12-05T09:01:00.000Z",
+      "fulfilled": "2026-12-05T09:01:00.000Z",
+      "observed": "2026-12-05T09:01:15.000Z",
+      "pledgedPlan": "062da662-d3b1-402b-bb6d-a996468af572",
+      "currentPlan": "b670d39f-b605-4886-a8d6-fed371df244b",
+      "originalItems": [
+        "Read the gauge",
+        "Knowledge"
+      ],
+      "currentScopes": [],
+      "history": [
+        {
+          "reason": "Never activated",
+          "assigned": "2026-12-05T09:01:00.000Z",
+          "actual": null,
+          "ended": "2026-12-05T09:01:00.000Z",
+          "recorded": "2026-12-05T09:02:00.000Z"
+        },
+        {
+          "reason": "Time ran out",
+          "assigned": "2026-12-05T09:00:00.000Z",
+          "actual": "2026-12-05T09:00:00.000Z",
+          "ended": "2026-12-05T09:02:00.000Z",
+          "recorded": "2026-12-05T09:02:00.000Z"
+        }
+      ]
+    }
+  }
+}

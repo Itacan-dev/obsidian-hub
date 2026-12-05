@@ -25,35 +25,53 @@
 .plan-picker .picker-list {flex:1;max-height:none;min-height:70px;}
 .plan-picker .actions {flex-wrap:nowrap;overflow-x:auto;}
 
-.plan-excerpt {flex:none;max-height:3em;overflow:auto;color:var(--muted);}
-.plan-footer {flex:none;justify-content:flex-end;}
+.plan-footer {display:flex;flex:none;justify-content:center;border-block-start:var(--separator-width) solid var(--line);padding-block-start:var(--s1);}
 .historical-plan {display:flex;flex-direction:column;overflow:auto;}
 
 .plan-history summary:focus-visible .plan-history-note, .plan-history[open] .plan-history-note {white-space:normal;overflow-wrap:anywhere;}
 .plan-history-note {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
-.plan-picker > .actions:empty {display:none;}
+.plan-picker-path {display:flex;align-items:center;gap:var(--s1);overflow-x:auto;}
+.plan-picker-path:empty {display:none;}
+.plan-picker-path .button {flex:none;min-height:var(--check-target-min);padding:2px var(--s2);font:var(--type-support);}
+.plan-picker-path .button[aria-current] {background:var(--tint);color:var(--accent-text);}
 
 /* The window owns its outer scroll. Each disclosed Plan stays in that same flow. */
-.planner-body,.oath-plan-card {--plan-card-inset:var(--s4);--plan-card-gap:var(--related-gap);}
-.planner-body {display:flex;flex-direction:column;gap:var(--plan-card-gap);scrollbar-gutter:stable;}
-.plan-card {flex:none;min-width:0;padding:var(--plan-card-inset);border:var(--surface-frame-width) solid var(--line);border-radius:var(--control-radius);}
-.plan-card > summary {cursor:pointer;overflow-wrap:anywhere;}
-.plan-card-heading {display:inline-flex;align-items:baseline;gap:var(--s3);flex-wrap:wrap;}
+.plan-card {
+  --plan-card-inset:var(--s3);
+  --plan-card-gap:var(--s2);
+  --plan-item-rail:3px;
+  --plan-item-inset:var(--s2);
+  flex:none;min-width:0;padding:var(--plan-card-inset);border:var(--surface-frame-width) solid var(--line);
+  border-radius:var(--card-radius);background:var(--card);
+}
+.planner-body {display:flex;flex-direction:column;gap:var(--related-gap);scrollbar-gutter:stable;}
+.plan-card-heading {display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:0 var(--s1);}
+.plan-card-heading h3 {min-inline-size:0;overflow-wrap:anywhere;}
+.plan-card-tools {display:flex;align-items:center;justify-content:flex-end;margin-inline-start:auto;gap:var(--s1);}
+.button.plan-card-toggle {font:inherit;text-align:start;padding:2px 4px;justify-content:start;}
+.plan-stamp {font:var(--type-meta);font-variant-numeric:tabular-nums;white-space:nowrap;}
+.button.plan-stamp {padding:2px var(--s1);min-block-size:var(--check-target-min);font:var(--type-meta);color:var(--muted);}
+.plan-card-tools .button:not(.plan-stamp),.plan-editor-item .actions .quiet {min-height:max(28px,var(--command-compact-min));min-width:max(28px,var(--command-compact-min));padding:var(--s1);color:var(--muted);}
 .plan-card-summary {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.plan-card[open] > summary .plan-card-summary {display:none;}
-.plan-card-body,.oath-plan-card {display:grid;align-content:start;gap:var(--plan-card-gap);}
-.plan-card-body {margin-block-start:var(--plan-card-gap);}
-.plan-card-items {display:grid;gap:var(--s1);padding:0;margin:0;list-style:none;}
-.plan-editor-item {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:var(--s2);padding-block:var(--s2);border-block-end:var(--separator-width) solid var(--line);}
+.plan-card-body {display:grid;min-width:0;align-content:start;gap:var(--plan-card-gap);margin-block-start:var(--plan-card-gap);}
+.plan-card-note {overflow-wrap:anywhere;}
+.plan-card-items {display:grid;gap:0;padding:0;margin:0;list-style:none;align-content:start;}
+.plan-card-items:not(:empty) {border-inline-start:var(--plan-item-rail,3px) solid var(--accent-indicator);padding-inline-start:var(--plan-item-inset,var(--s2));}
+.plan-editor-item {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--s1);padding-block:2px;}
+.plan-editor-item + .plan-editor-item {border-block-start:var(--separator-width) solid var(--line);}
+.plan-editor-item > .button,.plan-execution-items > li > .button {min-inline-size:0;justify-content:start;padding:2px var(--s1);}
+.plan-editor-item > .actions {gap:0;}
 .plan-item-identity {display:flex;align-items:center;gap:var(--s2);min-width:0;}
-.plan-item-identity > img {width:2em;height:2em;object-fit:cover;border-radius:var(--control-radius);}
+.plan-item-identity > img {width:1.75em;height:1.75em;object-fit:cover;border-radius:var(--control-radius);}
 .plan-item-caption {display:grid;overflow-wrap:anywhere;text-align:start;}
 .plan-task-state {flex:none;align-self:start;display:grid;place-items:center;box-sizing:border-box;width:1em;height:1em;margin-block-start:.2em;border:1px solid currentColor;border-radius:2px;line-height:1;}
 .oath-plan-card .plan-pick-row,.plan-picker .picker-list .plan-pick-row.button {display:flex;align-items:center;justify-content:space-between;gap:var(--s3);width:100%;padding:var(--s2);text-align:start;font:var(--type-body);}
 .plan-pick-row:enabled[aria-pressed=true] {background:var(--tint);color:var(--accent-text);box-shadow:inset 0 0 0 1px var(--accent-indicator);}
-.planner-actions,.plan-editor-item > .actions,.planner-start {display:flex;flex-wrap:wrap;gap:var(--action-gap);align-items:end;}
+.planner-actions,.planner-start {display:flex;flex-wrap:wrap;gap:var(--action-gap);align-items:end;}
 .planner-start .field {flex:0 1 auto;min-width:0;}
+.plan-add {width:100%;margin-block-start:var(--s1);}
+.button.plan-finish {justify-self:center;align-self:center;color:var(--muted);font:var(--type-support);}
 .planner-footer {flex:1;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:var(--action-gap);min-width:0;container-type:inline-size;}
 .planner-date {grid-column:2;display:flex;align-items:center;gap:var(--s1);max-width:100%;}
 .planner-date input {min-width:0;}
@@ -61,4 +79,30 @@
 @container (max-width:30em) {
   .planner-footer > .planner-date {grid-column:1 / -1;justify-self:center;}
   .planner-footer > .button {grid-column:1 / -1;}
+}
+
+/* The expansion host replaces this one body. The columns and their scroll positions belong to Plan. */
+.plan-panel-body,.plan-compact {display:flex;flex-direction:column;flex:1;min-inline-size:0;min-block-size:0;overflow:hidden;}
+.plan-panel-body {container:plan-panel / inline-size;}
+.plan-compact-list {scrollbar-gutter:auto;}
+.plan-compact-card {padding:0;border:0;border-radius:0;background:transparent;}
+.plan-compact-card .plan-card-note {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.plan-execution-items .plan-entry {display:block;}
+.plan-history .plan-execution-items {margin-block:var(--s2);}
+.plan-columns {
+  --plan-side-share:1fr;--plan-center-share:2.3fr;
+  --plan-side-min:145px;--plan-center-min:270px;--plan-column-gap:var(--s3);
+  display:grid;flex:1;min-inline-size:0;min-block-size:0;gap:var(--plan-column-gap);
+  grid-template-columns:minmax(var(--plan-side-min),var(--plan-side-share)) minmax(var(--plan-center-min),var(--plan-center-share)) minmax(var(--plan-side-min),var(--plan-side-share));
+  grid-template-rows:minmax(0,1fr);
+}
+.plan-column {min-width:0;min-height:0;display:flex;flex-direction:column;gap:var(--s2);padding:var(--s2);border:var(--surface-frame-width) solid var(--line);border-radius:var(--card-radius);}
+.plan-column > h3 {margin-inline:var(--s1);overflow-wrap:anywhere;}
+.plan-column-list {display:flex;flex-direction:column;gap:var(--s2);overflow:auto;overscroll-behavior:contain;min-height:0;flex:1;}
+.plan-day-label {margin:var(--s1) 0 0;color:var(--muted);}
+.plan-column:not(:nth-child(2)) .plan-card {padding:var(--s2);}
+.plan-browse.button {font:var(--type-body);text-align:start;justify-content:start;overflow-wrap:anywhere;padding:var(--s1);min-inline-size:0;}
+@container plan-panel (max-width:41rem) {
+  .plan-columns {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,2fr) minmax(0,1fr);}
+  .plan-column:nth-child(2) {grid-area:1 / 1 / 2 / 3;}
 }

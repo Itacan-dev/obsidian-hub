@@ -1,20 +1,65 @@
-import {el,button,icon} from '../ui/elements.js';
+import {el,button,icon,quietIconCommand} from '../ui/elements.js';
 import {taskDates,taskRoute} from '../tasks/task-presentation.js';
 import {projectImage,resourceImage} from '../workspace/artwork.js';
 import {workspaceName} from '../workspace/context.js';
 
 export function planTime(plan) {
   const at=plan.assignedAt || plan.started;
-  if(!at) return 'Start unknown';
+  if(!at) return plan.proposed?(plan.localTime || 'Set start time'):'Start unknown';
   const options={hour:'2-digit',minute:'2-digit',timeZone:plan.timeZone};
   if(plan.timeZone && plan.timeZone!==Intl.DateTimeFormat().resolvedOptions().timeZone) options.timeZoneName='short';
   return new Intl.DateTimeFormat(undefined,options).format(new Date(at));
 }
 
-export function planHeading(plan,title) {
-  const heading=el('span','plan-card-heading');
-  heading.append(el('strong','type-section',title),el('span','muted plan-stamp',planTime(plan)));
-  return heading;
+export function planInterval(plan) {
+  const when=stamp=>new Date(stamp).toLocaleString();
+  return [plan.day,plan.started && 'Activated '+when(plan.started),plan.finished && 'Ended '+when(plan.finished)].filter(Boolean).join(' · ');
+}
+
+// A rescheduled Plan can have a live assignment and several independent interval cards.
+export const planKey=p=>p.occurrenceId || (p.finished?p.id+'@'+p.finished:p.id);
+export const planDays=p=>[...new Set([p.visitDay || p.day,p.finished && p.activeDay].filter(Boolean))];
+export function plansOnDay(records,day) {
+  const start=p=>(p.finished && p.activeDay===day && p.day!==day ? p.started : p.assignedAt) || p.started || '';
+  return records.filter(p=>planDays(p).includes(day)).sort((a,b)=>
+    start(a).localeCompare(start(b)) || planKey(a).localeCompare(planKey(b)));
+}
+export function planTitle(p) {
+  if(p.proposed)return 'New Plan';
+  if(p.finished)return p.reason || 'Historical Plan';
+  return p.started || !p.assignedAt?'Active Plan':'Scheduled Plan';
+}
+
+// Disclosure, time and management are separate keyboard targets. Each consumer
+// supplies only the actions it supports and fills the same content region.
+export function planCard(plan,{title=planTitle(plan),expanded=true,onToggle,onTime,onDelete,deleteLabel='Delete Plan',onEdit}={}) {
+  const root=el('article','plan-card');
+  root.dataset.planKey=planKey(plan);
+  const head=el('header','plan-card-heading'),heading=el('h3','type-card');
+  const body=el('div','plan-card-body');
+  if(onToggle) {
+    body.id='plan-body-'+crypto.randomUUID();
+    const toggle=button(title,onToggle,{appearance:'quiet',variant:'plan-card-toggle',symbol:expanded?'discloseOpen':'discloseClosed'});
+    toggle.setAttribute('aria-controls',body.id);
+    toggle.setAttribute('aria-expanded',String(expanded));
+    toggle.dataset.control='disclosure';
+    heading.append(toggle);
+  }else heading.textContent=title;
+  const tools=el('div','plan-card-tools'),stamp=planTime(plan);
+  if(onTime) {
+    const time=button(stamp,onTime,{appearance:'quiet',variant:'plan-stamp',symbol:'setDate'});
+    time.title='Change starting time';
+    time.setAttribute('aria-label','Change starting time, '+stamp);
+    time.dataset.control='time';
+    tools.append(time);
+  }else tools.append(el('span','muted plan-stamp',stamp));
+  if(onEdit)tools.append(quietIconCommand('Edit plan','editPlan',onEdit));
+  if(onDelete)tools.append(quietIconCommand(deleteLabel,'deletePlan',onDelete));
+  head.append(heading,tools);root.append(head);
+  body.hidden=!expanded;
+  if(!expanded && plan.note) root.append(el('p','plan-card-summary muted',plan.note));
+  root.append(body);
+  return {root,body};
 }
 
 // The same noninteractive identity sits inside a select button or a read-only item.
@@ -46,9 +91,9 @@ export function planItem(ctx,entry,{historical=false}={}) {
 }
 
 export function selectablePlanCard(ctx,plan,{selected,eligible=()=>true,onSelect,readonly=false}) {
-  const card=el('article','plan-card oath-plan-card');
-  card.append(planHeading(plan,'Active Plan'));
-  if(plan.note) card.append(el('p','multiline plan-card-note',plan.note));
+  const card=planCard(plan,{title:'Active Plan'});
+  card.root.classList.add('oath-plan-card');
+  if(plan.note) card.body.append(el('p','multiline plan-card-note',plan.note));
   const list=el('ol','plan-card-items');
   for(const entry of plan.entries) {
     const row=el('li');
@@ -66,6 +111,6 @@ export function selectablePlanCard(ctx,plan,{selected,eligible=()=>true,onSelect
     }
     list.append(row);
   }
-  card.append(list);
-  return card;
+  card.body.append(list);
+  return card.root;
 }

@@ -13,7 +13,7 @@ const require=createRequire(import.meta.url);
 const temporary=await mkdtemp(path.join(tmpdir(),'itacan-plan-oath-'));
 const profile=path.join(temporary,'profile'),library=path.join(temporary,'Library');
 const build=path.resolve('build/app');
-const evidence=process.argv.includes('--evidence') && path.resolve('docs/phase-6/implementation-6-3b');
+const evidence=process.argv.includes('--evidence') && await mkdtemp(path.join(tmpdir(),'itacan-plan-oath-evidence-'));
 const results={screens:[],events:[],errors:[]};
 const base=+new Date(2026,11,5,10,0);
 const at=minutes=>base+minutes*60000;
@@ -111,24 +111,24 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   for(const [minute,note] of [[1,'Review the field readings'],[2,'Write up findings']]){
     await click('New Plan');
     // The local card is the only one with a Schedule command.
-    const card=dlg().locator('details.plan-card').filter({has:page.getByRole('button',{name:'Schedule',exact:true})});
+    const card=dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Schedule',exact:true})});
     await card.getByLabel('Plan note').fill(note);
-    await card.getByLabel('Starting time').fill('10:0'+minute);
+    await card.getByLabel('Starting time',{exact:true}).fill('10:0'+minute);
     await click('Schedule',card);
     await until(async()=>(await disk()).scheduledPlans?.length===minute,'scheduled card');
   }
   await dlg().locator('.planner-body').evaluate(el=>el.scrollTop=0);await shot('planner-light');
-  const openCount=await dlg().locator('details[open]').count();assert.ok(openCount>=2);
+  const openCount=await dlg().locator('.plan-card-toggle[aria-expanded=true]').count();assert.ok(openCount>=2);
   const activeId=plan.id;
-  await click('New Plan');await dlg().locator('details.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}).getByLabel('Plan note').fill('Uncommitted replacement');
+  await click('New Plan');await dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}).getByLabel('Plan note').fill('Uncommitted replacement');
   await click('Start now');await click('Cancel');
   assert.equal((await disk()).plan.id,activeId);
   await click('Next day');await click('Previous day');
-  assert.equal(await dlg().locator('details.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}).getByLabel('Plan note').inputValue(),'Uncommitted replacement');
-  await click('Cancel',dlg().locator('details.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}));
+  assert.equal(await dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}).getByLabel('Plan note').inputValue(),'Uncommitted replacement');
+  await click('Cancel',dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}));
   await dlg().press('Escape');await chooseTheme();
   await page.setViewportSize({width:710,height:565});await click('Planner',page);
-  await dlg().locator('details.plan-card:not([open]) summary').first().press('Enter');await shot('planner-constrained-dark');
+  await dlg().locator('.plan-card-toggle[aria-expanded=false]').first().press('Enter');await shot('planner-constrained-dark');
   const bounds=await dlg().evaluate(el=>({width:el.clientWidth,scrollWidth:el.scrollWidth,height:el.clientHeight,
     footerBottom:el.querySelector('footer').getBoundingClientRect().bottom,viewport:innerHeight}));
   assert.ok(bounds.scrollWidth<=bounds.width+1 && bounds.footerBottom<=bounds.viewport);results.plannerGeometry=bounds;
@@ -192,17 +192,17 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   await click('Cancel');
   // A second enrollment exercises deliberate window close all the way to process exit.
   await click('Planner',page);
-  const activeCard=dlg().locator('details.plan-card').filter({hasText:'Active Plan'});
-  if(!await activeCard.evaluate(el=>el.open))await activeCard.locator('summary').click();
+  const activeCard=dlg().locator('article.plan-card').filter({hasText:'Active Plan'});
+  if(await activeCard.locator('.plan-card-toggle').getAttribute('aria-expanded')==='false')await activeCard.locator('.plan-card-toggle').click();
   await click('Add to Plan');await click('Workspaces');await click('Fieldwork');await click('Add selected (1)');
   await until(async()=>(await disk()).plan.entries.length===1,'new item saved');
   const rescheduled=(await disk()).plan.id;
-  await click('Change starting time',activeCard);
-  await activeCard.getByLabel('Starting time').fill('10:03');await click('Save starting time',activeCard);await click('Reschedule');
+  await activeCard.getByRole('button',{name:/^Change starting time,/}).click();
+  await activeCard.getByLabel('Starting time',{exact:true}).fill('10:03');await click('Save starting time',activeCard);await click('Reschedule');
   await until(async()=>(await disk()).plan===null,'empty active slot');
   await click('Previous day');assert.ok(await btn('New Plan',dlg()).isDisabled());
   await click('Next day');await click('Next day');await click('New Plan');
-  const tomorrow=dlg().locator('details.plan-card').filter({has:page.getByRole('button',{name:'Schedule',exact:true})});
+  const tomorrow=dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Schedule',exact:true})});
   assert.equal(await tomorrow.getByLabel('Starting date').inputValue(),'2026-12-06');await click('Cancel',tomorrow);
   await dlg().press('Escape');
   await advance(2.99,true);
@@ -236,6 +236,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   results.events.push('Confirmed Break persisted before requested exit');
   assert.deepEqual(results.errors,[]);
   if(evidence)await writeFile(path.join(evidence,'results.json'),JSON.stringify(results,null,2)+'\n');
+  if(evidence)console.log('Replay evidence',evidence);
   console.log(JSON.stringify(results));
 }catch(error){
   console.error(error.message);

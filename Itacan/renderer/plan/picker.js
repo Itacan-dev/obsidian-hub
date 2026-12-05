@@ -1,5 +1,5 @@
 import {choiceGroup} from '../ui/choice.js';
-import { el, button, report } from '../ui/elements.js';
+import { el, button, icon, quietIconCommand, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
 import {planItem} from './plan-card.js';
 import {planTarget} from './plan-actions.js';
@@ -21,7 +21,8 @@ export async function planPicker(ctx, plan, relink, addLocal) {
   for(const name of [all,...fileRoots]) scope.add(new Option(name,name));
   body.append(search,scope);
   search.placeholder = 'Search';
-  const trail = el('div', 'actions');
+  const trail = el('nav','plan-picker-path');
+  trail.setAttribute('aria-label','Folder path');
   const list = el('div', 'picker-list');
   const review = el('details', 'plan-review');
   body.prepend(tabs.element);
@@ -66,8 +67,7 @@ export async function planPicker(ctx, plan, relink, addLocal) {
       review.append(el('strong', '', group));
       for (const [key, item] of selected) {
         const row = el('div', 'section-heading');
-        const remove = button('Remove', () => { selection.delete(key); return render(); });
-        remove.setAttribute('aria-label', 'Remove ' + item.label);
+        const remove = quietIconCommand('Remove '+item.label,'removePlanItem',() => { selection.delete(key); return render(); });
         row.append(el('span', '', item.label), remove);
         review.append(row);
       }
@@ -108,6 +108,10 @@ export async function planPicker(ctx, plan, relink, addLocal) {
     const ticket = ++generation;
     const query = search.value.trim().toLowerCase();
     const matches = text => text.toLowerCase().includes(query);
+    const fromList=list.contains(document.activeElement);
+    // Retire the previous folder/query before awaiting disk. Keyboard activation
+    // must target a result from the list that matches the visible filter.
+    list.replaceChildren();trail.replaceChildren();
     let entries;
     if (category === 'Files' && query) {
       entries = await matchingFiles(scope.value === all ? fileRoots : [scope.value],query,ticket);
@@ -117,8 +121,6 @@ export async function planPicker(ctx, plan, relink, addLocal) {
       entries = await window.itacan.entries(ctx.library.session, folder);
       if (ticket !== generation) return;
     }
-    list.replaceChildren();
-    trail.replaceChildren();
     refreshSelection();
     tabs.update(types, category);
     scope.hidden = category === 'Workspaces';
@@ -141,7 +143,13 @@ export async function planPicker(ctx, plan, relink, addLocal) {
       const parts = folder.split('/');
       for (let depth = scope.value.split('/').length; depth <= parts.length; depth++) {
         const path = parts.slice(0, depth).join('/');
-        trail.append(button(parts[depth - 1], () => { folder = path; return render(); }, {appearance:'quiet'}));
+        if(trail.childElementCount)trail.append(icon('pathSeparator'));
+        const crumb=button(parts[depth-1],async()=>{
+          folder=path;await render();
+          trail.querySelector('[aria-current]')?.focus({preventScroll:true});
+        },{appearance:'quiet'});
+        if(path===folder)crumb.setAttribute('aria-current','location');
+        trail.append(crumb);
       }
 
       for (const entry of entries.filter(e => matches(e.name))) {
@@ -154,6 +162,8 @@ export async function planPicker(ctx, plan, relink, addLocal) {
       }
     }
     if (!list.children.length) list.append(el('p', 'empty', 'No available items.'));
+    if(fromList && (!document.activeElement || document.activeElement===document.body))
+      (list.querySelector('button:enabled') || trail.querySelector('[aria-current]') || search).focus({preventScroll:true});
   }
 
   function changeCategory(name) {
@@ -178,7 +188,7 @@ export async function planPicker(ctx, plan, relink, addLocal) {
   };
 
   const answer = showDialog({
-    title:relink ? 'Relink file' : 'Add to plan', description:'Choose what to include in your plan.',
+    title:relink ? 'Relink file' : 'Add to Plan', symbol:'windowPlanPicker', description:'Choose what to include in your plan.',
     wide:true, content:body, actions:[
       {label:'Cancel', value:false}, {label:'Add selected', value:true, primary:true, run:async () => {
         const items = [...selection.values()];

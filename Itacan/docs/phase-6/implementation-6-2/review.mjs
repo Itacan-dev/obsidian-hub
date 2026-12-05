@@ -92,7 +92,7 @@ try{
   await dlg().getByRole('button',{name:'Cancel',exact:true}).click();
   await command('Expand Progress');
   const ordinaryDestinations=await page.getByRole('navigation',{name:'Expanded panels'}).getByRole('button').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('aria-label')));
-  assert.deepEqual(ordinaryDestinations,['Tasks','Workspaces','Progress']);await command('Collapse Progress');
+  assert.deepEqual(ordinaryDestinations,['Plan','Tasks','Workspaces','Progress']);await command('Collapse Progress');
   results.compatibility={openedExistingTask:true,ordinaryDestinations};
   await page.locator('#view').evaluate(n=>n.scrollTop=0);await shot('home-ordinary');
   await theme('Classic Dark');await page.locator('#view').evaluate(n=>n.scrollTop=0);await shot('home-ordinary-dark');

@@ -280,6 +280,7 @@ export function homeView(library, ctx) {
   }
   const expansion=panelExpansion(panels,[
     ...(calendar.header ? [{name:'Calendar',root:calendar.root,header:calendar.header,setExpanded:calendar.setExpanded}] : []),
+    {name:'Plan',root:plan.root,header:plan.header,replacement:plan.replacement,setExpanded:plan.setExpanded},
     {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
     {name:'Workspaces',root:projects,header:workspacesHeader,pinnedEnd:resources,setExpanded:workspacesExpanded},
     {name:'Progress',root:progress.root,header:progress.header,replacement:progress.replacement,setExpanded:progress.setExpanded}
@@ -301,6 +302,6 @@ export function homeView(library, ctx) {
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
       tasks.refresh(id); calendar.refresh(); refreshContext();
     }
-    if (!group || group === 'plan' || group === 'oath' || group === 'task' && ctx.plans.current()?.entries.some(e => e.kind === 'task' && (!id || e.ref === id))) plan.refresh(group === 'task' ? id : undefined);
+    if (!group || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
   } };
 }

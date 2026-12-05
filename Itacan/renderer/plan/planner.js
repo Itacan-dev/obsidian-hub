@@ -3,15 +3,14 @@ import {el,button,quietIconCommand,report} from '../ui/elements.js';
 import {field} from '../ui/field.js';
 import {showDialog,confirmAction} from '../ui/dialog.js';
 import {reorderRows,reorderHandle} from '../ui/reorder.js';
-import {planHeading,planItem,planTime} from './plan-card.js';
-import {planTarget} from './plan-actions.js';
+import {planCard,planItem,planTime,planInterval,planKey,planDays,plansOnDay} from './plan-card.js';
+import {confirmPlanDeletion,planTarget} from './plan-actions.js';
 import {planPicker} from './picker.js';
 import {taskEditor} from '../tasks/tasks.js';
 
 const zone=()=>Intl.DateTimeFormat().resolvedOptions().timeZone;
 const today=()=>clock.civilDay(Date.now(),zone());
 const hourAt=(at,timeZone)=>new Intl.DateTimeFormat('sv-SE',{timeZone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(at));
-const keyOf=p=>p.occurrenceId || (p.finished?p.id+'@'+p.finished:p.id);
 const revision=p=>p.revision ?? 0;
 const isPopulated=p=>p.note.trim() || p.entries.length;
 const identity=p=>['Plan',p.day,planTime(p),p.note?.trim().split('\n')[0]].filter(Boolean).join(' · ');
@@ -22,17 +21,18 @@ function dayStep(day,delta) {
 }
 
 // One open visit owns all provisional input and each expanded card. Only successful commands change the library.
-export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
+export async function openPlanner(ctx,{day,selected,create=false,editTime=false}={}) {
   const body=el('div','planner-body');
   body.setAttribute('role','region'); body.setAttribute('aria-label','Plans for selected date');
   const visit=new Set(),drafts=new Map(),notes=new Map(),starts=new Map(),expanded=new Set(),scroll=new Map();
-  const receipts=new Map();
+  const receipts=new Map(),noteHeights=new Map();
   const current=()=>ctx.plans.current();
   const scheduled=()=>ctx.plans.scheduled();
   const find=id=>[current(),...scheduled()].find(p=>p?.id===id);
   const isBound=p=>!!ctx.oaths.current() && current()?.id===p.id;
   const isScheduled=p=>scheduled().some(x=>x.id===p.id);
-  if(selected) {day=(selected.finished && selected.activeDay) || selected.day;expanded.add(keyOf(selected));}
+  day ||= (selected?.finished && selected.activeDay) || selected?.day || today();
+  if(selected && planDays(selected).includes(day))expanded.add(planKey(selected));
   else if(current()?.day===day) expanded.add(current().id);
   const footer=el('div','planner-footer');
   const nav=el('div','planner-date');
@@ -44,7 +44,7 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
   date.onchange=()=>{if(date.value)go(date.value);else date.value=day;};
   nav.append(previous,date,next);footer.append(nav,newPlan);
 
-  let busy=false,lastSignature='',focusRequested;
+  let busy=false,lastSignature='',focusRequested,focusControl='note';
   function go(other) {
     scroll.set(day,body.scrollTop);day=other; draw();
     body.scrollTop=scroll.get(day) || 0;
@@ -111,6 +111,7 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
   function timeFields(parent,p,values) {
     const lane=el('div','planner-start'),d=field(lane,'Starting date','date',values.day);
     const t=field(lane,'Starting time','time',values.localTime);
+    t.dataset.control='start-input';
     const fold=field(lane,'Clock offset','select','',[]);
     function options() {
       const instants=values.day && values.localTime?clock.localInstants(values.day,values.localTime,values.timeZone):[];
@@ -177,7 +178,7 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     const at=p.assignedAt || p.started;
     const timeZone=p.timeZone || zone();
     starts.set(p.id,{base:revision(p),day:p.day,timeZone,assignedAt:at || '',localTime:at?hourAt(at,timeZone):''});
-    draw();
+    expanded.add(p.id);focusRequested=p.id;focusControl='start-input';
   }
   async function moveStart(p,v) {
     const when=assignment(v);
@@ -187,8 +188,7 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     starts.delete(p.id);showOn(when.day,p.id);
   }
   async function removePlan(p) {
-    const label=isScheduled(p)?'Cancel scheduled Plan':'Delete Plan';
-    if(!await confirmAction(label+'?',identity(p),label,{destructive:true})) return;
+    if(!await confirmPlanDeletion(p,isScheduled(p))) return;
     await issue('delete',{planId:p.id,expectedRevision:revision(p)},p.id+'-delete');
     clearTimeout(notes.get(p.id)?.timer);notes.delete(p.id);starts.delete(p.id);
   }
@@ -239,7 +239,8 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
             }
           }
         }
-        actions.append(reorderHandle('Reorder '+entry.label,''),button('Remove',()=>run(()=>change('remove',{id:entry.id})),{appearance:'quiet'}));
+        actions.append(reorderHandle('Reorder '+entry.label),quietIconCommand('Remove '+entry.label,'removePlanItem',
+          ()=>run(()=>change('remove',{id:entry.id}))));
         row.append(actions);
       }
       list.append(row);
@@ -256,27 +257,32 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     }:undefined);
   }
   function card(p) {
-    const id=keyOf(p),historical=!!p.finished;
+    const id=planKey(p),historical=!!p.finished;
     const active=current()?.id===p.id && !historical;
-    const title=p.proposed?'New Plan':historical?p.reason || 'Historical Plan':active?'Active Plan':'Scheduled Plan';
-    const node=el('details','plan-card');node.dataset.planKey=id;node.open=expanded.has(id);
-    const head=el('summary');head.append(planHeading(p,title));
-    if(p.note)head.append(el('span','plan-card-summary muted',p.note));
-    node.append(head);
-    const wasOpen=node.open;
-    node.ontoggle=()=>{
-      if(!node.isConnected || wasOpen===node.open)return;
-      if(node.open)expanded.add(id);else expanded.delete(id);
-      draw();
-    };
-    if(!wasOpen)return node;
-    const content=el('div','plan-card-body');node.append(content);
+    const open=expanded.has(id),mutable=!historical && !p.proposed && !isBound(p);
+    function revealStart(){
+      if(p.proposed || starts.has(id)) {expanded.add(id);focusRequested=id;focusControl='start-input';draw();return;}
+      return run(async()=>{
+        await saveNote(id);
+        const live=find(id);
+        if(!live || isBound(live))throw Error('This Plan can no longer be rescheduled.');
+        editStart(live);
+      });
+    }
+    const {root:node,body:content}=planCard(p,{expanded:open,
+      onToggle:()=>{if(open)expanded.delete(id);else expanded.add(id);draw();},
+      onTime:p.proposed || mutable?revealStart:undefined,
+      onDelete:mutable?()=>run(()=>removePlan(p)):undefined,
+      deleteLabel:isScheduled(p)?'Cancel scheduled Plan':'Delete Plan'
+    });
+    if(!open)return node;
     if(historical){
-      content.append(el('small','muted',[p.day,p.started && 'Activated '+new Date(p.started).toLocaleString(),p.finished && 'Ended '+new Date(p.finished).toLocaleString()].filter(Boolean).join(' · ')));
+      content.append(el('small','muted',planInterval(p)));
       if(p.note)content.append(el('p','multiline',p.note));
     }else{
       const note=field(content,'Plan note','textarea',notes.get(id)?.value ?? p.note);
       note.dataset.control='note';note.oninput=()=>noteChange(p,note.value);
+      if(noteHeights.has(id))note.style.height=noteHeights.get(id);
       if(notes.has(id)) {
         const edit=notes.get(id);
         const discard=button('Discard unsaved note',()=>{clearTimeout(edit.timer);notes.delete(id);draw();},{appearance:'quiet'});
@@ -294,7 +300,7 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     if(historical)return node;
     const actions=el('div','actions planner-actions');
     const add=button('Add to Plan',()=>run(()=>addItems(p)),{symbol:'add'});
-    add.dataset.control='add';actions.append(add);
+    add.dataset.control='add';add.classList.add('plan-add');content.append(add);
     if(p.proposed){
       timeFields(content,p,p);
       actions.append(button('Schedule',()=>run(()=>commitDraft(p,false)),{appearance:'primary'}));
@@ -307,18 +313,17 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
         timeFields(content,p,v);
         actions.append(button('Save starting time',()=>run(()=>moveStart(p,v)),{appearance:'primary'}),
           button('Cancel time change',()=>{starts.delete(id);draw();},{appearance:'quiet'}));
-      }else if(!isBound(p)) actions.append(button('Change starting time',()=>editStart(p)));
+      }
       if(!isBound(p)){
-        if(active)actions.append(button('Finish Plan',()=>run(async()=>{
+        if(active)content.append(button('Finish Plan',()=>run(async()=>{
           await saveNote(id);
           const target=find(id);
           if(!target || !await confirmAction('Finish this Plan?',identity(target),'Finish Plan'))return;
           await issue('finish',{planId:id,expectedRevision:revision(target)},id+'-finish');
-        })));
-        actions.append(button(isScheduled(p)?'Cancel scheduled Plan':'Delete Plan',()=>run(()=>removePlan(p)),{appearance:'destructive-entry'}));
+        }),{appearance:'quiet',variant:'plan-finish'}));
       }
     }
-    content.append(actions);
+    if(actions.childElementCount)content.append(actions);
     return node;
   }
   function records() {return [current(),...scheduled(),...ctx.plans.history(),...drafts.values()].filter(Boolean);}
@@ -328,10 +333,10 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     const offset=focus?.tagName==='TEXTAREA'?[focus.selectionStart,focus.selectionEnd]:null;
     const anchor=body.scrollTop;
     date.value=day;newPlan.disabled=day<today();
-    const items=records().filter(p=>(p.visitDay || p.day)===day || p.finished && p.activeDay===day).sort((a,b)=>{
-      const stamp=p=>(p.finished && p.activeDay===day && p.day!==day ? p.started : p.assignedAt) || p.started || '';
-      return stamp(a).localeCompare(stamp(b)) || keyOf(a).localeCompare(keyOf(b));
-    });
+    for(const input of body.querySelectorAll('textarea[data-control=note]')) {
+      if(input.style.height)noteHeights.set(input.closest('.plan-card').dataset.planKey,input.style.height);
+    }
+    const items=plansOnDay(records(),day);
     body.replaceChildren(...items.map(card));
     if(!items.length)body.append(el('p','empty','No Plans for this date.'));
     for(const [id,edit] of notes) if(!find(id)) {
@@ -341,12 +346,12 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
         button('Discard note',()=>{notes.delete(id);draw();},{appearance:'quiet'}));body.append(retained);
     }
     body.scrollTop=anchor;
-    const requested=focusRequested;focusRequested=undefined;
+    const requested=focusRequested,requestedControl=focusControl;focusRequested=undefined;focusControl='note';
     const focusKey=requested || (within?key:null);
     if(focusKey){
       const target=body.querySelector('[data-plan-key="'+CSS.escape(focusKey)+'"]');
-      const control=target?.querySelector('[data-control="'+CSS.escape(requested?'note':selector || '')+'"]') ||
-        (label && target?.querySelector('[aria-label="'+CSS.escape(label)+'"]')) || target?.querySelector('summary');
+      const control=target?.querySelector('[data-control="'+CSS.escape(requested?requestedControl:selector || '')+'"]') ||
+        (label && target?.querySelector('[aria-label="'+CSS.escape(label)+'"]')) || target?.querySelector('.plan-card-toggle');
       control?.focus({preventScroll:!requested});if(offset && control?.tagName==='TEXTAREA')control.setSelectionRange(...offset);
     }
     lastSignature=signature();
@@ -374,9 +379,11 @@ export async function openPlanner(ctx,{day=today(),selected,create=false}={}) {
     }
     return true;
   }
+  if(editTime && selected && !selected.finished && find(selected.id) && !isBound(selected))editStart(find(selected.id));
   draw();
   const answer=showDialog({title:'Planner',symbol:'windowPlanner',wide:true,content:body,footerControls:[footer],beforeClose:close});
-  if(!create && !body.querySelector('details[open]')) (newPlan.disabled?date:newPlan).focus({preventScroll:true});
+  if(editTime)body.querySelector('[data-control=start-input]')?.focus();
+  else if(!create && !body.querySelector('.plan-card-toggle[aria-expanded=true]')) (newPlan.disabled?date:newPlan).focus({preventScroll:true});
   document.addEventListener('itacan-work-updated',changed);
   try{
     if(create)await run(createForDay).catch(report);

@@ -39,7 +39,7 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 | Convention | Current application |
 | --- | --- |
 | B1 · UI-PANEL / ICON / TYPO | A decorated panel heading occupies the leading edge. An optional control is centered on the entire row. At actual collision it moves intact to its own centered row. The same DOM nodes retain focus and the first line retains its minimum height. An absent center takes no track. |
-| B2 · BUTTON / MENU | Quiet, named creation precedes expansion when the corresponding operations exist. Tasks and Progress open their real editors. Plan offers creation when it can start a current-day plan. Files opens the shared command menu with folder-specific permissions. |
+| B2 · BUTTON / MENU | Quiet, named creation precedes expansion when the corresponding operations exist. Tasks and Progress open their real editors. The Plan plus enters Planner's creation flow for today, including when a Plan already occupies the active slot. Files opens the shared command menu with folder-specific permissions. |
 | B2.1 · SPACE / BORDER | Every compact main header owns one rule. Thickness, inset, clearance above and clearance below have independent owners. The outer dashboard frame, desk, window and list separators keep their own rules. [Manual controls](ui.md#adjust-dashboard-panel-headers) |
 | B3 · UI-CHOICE | Workspaces is the main identity. Projects and Resources use text section headings. Project status choices and the Resource disclosure align to their respective trailing edges. The existing named Project creation operation remains accessible until the category-aware replacement exists. |
 
@@ -85,15 +85,18 @@ Product approved the reviewed visual treatment, dimensions and expansion behavio
 
 [Phase 6.2 approval, screenshots and verification qualifications](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
 
-## Phase 6.3b Planner and immediate Regular Oath · implemented for review
+## Phase 6.3 Planner, Home Plan and immediate Regular Oath
 
-Product approved D4/D5 and lifecycle decisions R1–R5, including the distinction between an ordinary close request and an unexpected interruption. The reconstructed interfaces await Product review. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Phase 6.3b verification](phase-6/implementation-6-3b/README.md)
+Product approved the 6.3b implementation and verification of dated Plans, Planner, immediate Regular Oath, persistence, recovery and permissions. R1–R5 continue to govern these operations. The 6.3c card, picker, Oath presentation and complete Home composition are ready for visual review. Dashboard heights remain provisional. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Functional approval](phase-6/implementation-6-3b/README.md) · [Visual review and measurements](phase-6/implementation-6-3c/README.md)
 
 | Existing convention | Application |
 | --- | --- |
 | D4 / D1 / INPUT | Planner uses the shared allocated dialog with independently expandable dated cards, one scrolling collection, centered native date navigation and right-aligned New Plan. A provisional replacement stays local until a deliberate commit. |
 | D4.4 / D5 / SEL | Add to Plan and Make an Oath use the same item identity and a native row button with pressed state. The task mark describes completion. A workspace retains its artwork and a file retains its glyph. Existing membership is distinct from a pending pick. |
 | D5 / BUTTON / ICON | Make and Review are separate. The active bottom bar shows the Oath icon and time remaining, then Fulfilled until the user ends the Oath. Keep Oath is the safe initial choice for an early exit. Confirmed Break uses the existing destructive treatment. |
+| C4 / D4 / D5 | One Plan card puts its title at the leading edge and its time and permitted commands at the trailing edge. In Planner the disclosure controls only its own body. Editable times open rescheduling. Trash identifies the exact active or scheduled record for confirmation. In an editable body the item rail precedes the ordered rows, Add spans the content width and Finish stands separately. Make selects pledged work. Review displays the selected entries in Plan order. |
+| C4 / MOTION-04 | Home registers Plan as a replacing body. Its three scroll regions show earlier dates, all records on the selected date and later dates. The selected date gets 2.3 shares to either side's one. At constrained widths the date occupies the upper row above equal side regions. The ordinary switching order is Plan, Tasks, Workspaces, Progress. Supplying an external-event source adds Calendar first. |
+| D4.4 / D5 / ICON / BUTTON | Add to Plan uses its semantic window glyph and a folder path with chevrons. Review your Oath explains the permitted scope and external limitations, then shows the original declaration with its scroll emblem and internal rule. The early-exit footer puts framed Break on the left and principal Keep on the right. A fulfilled due choice states what Update and Continue will do. |
 
 [Planner and Plan-card adjustment paths](ui.md#adjust-planner-and-the-regular-oath) · [Plan and Oath ownership](design-system.md#phase-63b-planner-and-regular-oath)
 
@@ -249,7 +252,7 @@ On 3 December 2026, Product gave final visual approval to INPUT-01 through INPUT
 | INPUT-01 | `ui/field.js` constructs recurring labeled native fields. `askName()` delegates construction and owns requiredness, 180-character limit, selection, trimming and submission. | New Project and Preset create/rename, Cancel, Enter and retry. |
 | INPUT-02 | `.field` supplies Control label and 8 px gap. The feature arranges groups and supplies options, existing help and names. The Settings recorder references its visible key instructions. | Native label/AX name and focused read-only state. |
 | INPUT-03 | Shared editable surfaces use field/ink/control-line, placeholders muted, keyboard focus 1 px inset at −1 px. | Real field, select and segmented input with matched surface and focus measurements. |
-| INPUT-04 | Ordinary Body fields use 36 px minimum, 8 × 12 padding, 1 px frame, 6 px radius. Ordinary labeled textarea has a 78 px minimum and vertical resize. | Task title 2 × 6 padding, Quick Add 90, Report 60, Plan notes initially 56 with its existing resize range. |
+| INPUT-04 | Ordinary Body fields use 36 px minimum, 8 × 12 padding, 1 px frame, 6 px radius. Ordinary labeled textarea has a 78 px minimum and vertical resize. | Task title 2 × 6 padding, Quick Add 90, Report 60. Dated Planner uses the ordinary labeled textarea and retains its manual height through redraws. The legacy daily Plan note starts at 56 px with its existing resize range. |
 | INPUT-05 | Chromium owns native select, date, time, number and range affordances. Features own values, dependencies, bounds and persistence. | Keyboard select, both native pickers, disabled time, range overflow, sliders and read-only recorder. |
 | INPUT-06 | The native checkbox stays focusable. A bounded target around its intrinsic glyph receives the 2 px/−2 px keyboard ring. A larger text label remains clickable. | Task, step, Oath and Roadmap. Check accent, real pixels, forced colours and single activation. |
 | INPUT-07 | In the approved joined-field treatment the select exposes its outer radius and the input owns the single seam. Both constituents retain their own focus. Phase 5.1 supersedes its use on full dashboards with a single search field. | [Original Project and Resource evidence](phase-4g/implementation-review/README.md) · [Current search surface and keyboard checks](phase-5/implementation-5-1/README.md). |
@@ -278,7 +281,7 @@ Decisions A–G approve the Classic command appearance, committed sort indicator
 
 ## Approved motion conventions
 
-On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 5.4 has Product approval for Home Workspaces and Tasks. Phase 6.2 exercises the external-event Agenda and the two Progress grids. Files and Plan await their real expanded consumers. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md) · [Phase 6.2 evidence](phase-6/implementation-6-2/README.md)
+On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A through F. Phase 5.4 established Workspaces and Tasks. Phase 6.2 exercised the controlled external-event Agenda and the two Progress grids. Phase 6.3c exercises Plan's replacement, interruption and live reduction. The Files transition awaits its expanded consumer. [Phase 4J decision](phase-4j/implementation-review/README.md) · [Phase 5.4 measurements](phase-5/implementation-5-4/README.md) · [Phase 6.2 evidence](phase-6/implementation-6-2/README.md) · [Plan transition evidence](phase-6/implementation-6-3c/README.md#motion-and-launcher)
 
 | Convention and decision | Contract |
 | --- | --- |

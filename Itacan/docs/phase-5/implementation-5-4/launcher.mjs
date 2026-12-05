@@ -45,6 +45,7 @@ try {
   await settle();
   const strip=grid.getByRole('navigation',{name:'Expanded panels'});
   const sequence=['Expand Workspaces with Enter'];
+  const destinations=await strip.getByRole('button').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('aria-label')));
   if(await strip.getByRole('button',{name:'Progress',exact:true}).count()){
     await page.keyboard.press('ArrowRight');
     assert.ok(await strip.getByRole('button',{name:'Progress',exact:true}).evaluate(b=>b===document.activeElement));
@@ -52,6 +53,26 @@ try {
     sequence.push('ArrowRight to Progress','Select annual Progress with Space');
   }
   await page.keyboard.press('ArrowRight');
+  if(await strip.getByRole('button',{name:'Plan',exact:true}).count()){
+    assert.ok(await strip.getByRole('button',{name:'Plan',exact:true}).evaluate(b=>b===document.activeElement));
+    await page.keyboard.press('Space');await grid.locator('.plan-panel[data-expanded] .plan-columns').waitFor();
+    sequence.push('ArrowRight to Plan','Select three-column Plan with Space');
+    assert.deepEqual(destinations,['Plan','Tasks','Workspaces','Progress']);
+    await settle();await page.emulateMedia({reducedMotion:'no-preference'});
+    const reversed=await grid.evaluate(async grid=>{
+      const toggle=grid.querySelector('.plan-panel .panel-actions [aria-label="Collapse Plan"]');
+      toggle.click();await new Promise(requestAnimationFrame);
+      const moving=grid.hasAttribute('data-panel-moving');
+      if(toggle.getAttribute('aria-label')==='Expand Plan')toggle.click();
+      return moving && grid.dataset.expandedPanel==='Plan';
+    });
+    assert.ok(reversed);await settle();
+    await button('Collapse Plan').press('Enter');await settle();
+    assert.ok(await button('Expand Plan').evaluate(n=>n===document.activeElement));
+    await button('Expand Plan').press('Enter');await settle();
+    sequence.push('Reverse a running Plan collapse','Collapse Plan to its focused compact control','Expand Plan with Enter');
+    await page.keyboard.press('ArrowRight');
+  }
   assert.ok(await strip.getByRole('button',{name:'Tasks',exact:true}).evaluate(b=>b===document.activeElement));
   await page.keyboard.press('Space');
   await button('Collapse Tasks').waitFor();
@@ -68,7 +89,7 @@ try {
   }
   assert.deepEqual(served,verified.served);
   await fs.writeFile(path.join(out,'launcher.json'),JSON.stringify({launcher:'Open Itacan.cmd',source,
-    freshProfile:true,library:'Bundled Field Library (disposable copy)',sequence:[...sequence,'ArrowRight to Tasks','Select Tasks with Space','Collapse Tasks with Enter'],focus:'Expand Tasks',served},null,2)+'\n');
+    freshProfile:true,library:'Bundled Field Library (disposable copy)',destinations,sequence:[...sequence,'ArrowRight to Tasks','Select Tasks with Space','Collapse Tasks with Enter'],focus:'Expand Tasks',served},null,2)+'\n');
   console.log('The ordinary Windows launcher expanded Workspaces, switched to Tasks and restored the compact focus and served the verified HTML, CSS and JavaScript.');
 } finally {
   if(browser){

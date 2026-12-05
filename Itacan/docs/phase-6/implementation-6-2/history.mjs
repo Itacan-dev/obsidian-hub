@@ -28,7 +28,7 @@ export async function historyChecks({page,btn,dlg,theme,shot,results,disk}) {
     await select('Plans');await settings.getByRole('button',{name:plan.note || 'Plan · '+plan.day,exact:true}).first().click();
     const snapshot=page.getByRole('dialog',{name:'Planner',exact:true});
     assert.equal(await snapshot.getByLabel('Planner date').inputValue(),plan.activeDay || plan.day);
-    const interval=snapshot.locator('details[open][data-plan-key="'+plan.occurrenceId+'"]');
+    const interval=snapshot.locator('.plan-card[data-plan-key="'+plan.occurrenceId+'"]:has(.plan-card-toggle[aria-expanded=true])');
     await interval.getByText(plan.reason,{exact:true}).waitFor();
     await interval.getByRole('button',{name:plan.entries[0].label,exact:true}).waitFor();
     assert.equal(await interval.locator('textarea').count(),0);

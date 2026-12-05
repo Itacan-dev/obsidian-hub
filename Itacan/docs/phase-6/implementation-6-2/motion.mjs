@@ -28,7 +28,7 @@ export async function motionChecks({page,btn,shot,paints,command,settle,results}
   await shot('calendar-motion-110',grid);await resume();
   const strip=grid.getByRole('navigation',{name:'Expanded panels'});
   const switches=await strip.getByRole('button').evaluateAll(ns=>ns.map(n=>n.getAttribute('aria-label')));
-  assert.deepEqual(switches,['Calendar','Tasks','Workspaces','Progress']);
+  assert.deepEqual(switches,['Calendar','Plan','Tasks','Workspaces','Progress']);
   await strip.getByRole('button',{name:'Progress'}).press('Enter');
   assert.equal(await grid.getAttribute('data-expanded-panel'),'Progress');
   assert.equal(await grid.locator('.panel-motion-copy').count(),0);

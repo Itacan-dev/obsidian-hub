@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 6.3c Home Plan and visual refinement
+
+Classic Light and Classic Dark captures cover the compact Home, expanded date browser, Planner, cross-mode picker, Make, Review, early exit, fulfilled handoff and narrow layouts. Matched renderer trials measure the provisional tracks, card anatomy, column proportions and 220 / 110 ms transition. The release-renderer lifecycle replay checks permissions, recovery, failed-save retry and both due choices. The ordinary Windows launcher opens the bundled sample and exercises the four functional destinations. The controlled external-event run exercises all five. [Implementation review and captures](phase-6/implementation-6-3c/README.md) · [Measurements](phase-6/implementation-6-3c/results.json) · [Launcher and asset hashes](phase-6/implementation-6-3c/launcher.json)
+
 ## Phase 6.3b dated Plans, Planner and Regular Oath
 
 The [implementation and verification record](phase-6/implementation-6-3b/README.md) includes eight production renderer captures, deterministic timing and persistence checks, forced-process recovery, normal early quit with a failed save and retry, scoped file access and launcher asset correspondence. The [measured transitions](phase-6/implementation-6-3b/results.json) distinguish the original pledge from the effective Plan after a handoff. The [Windows launcher receipt](phase-6/implementation-6-3b/launcher.json) lists the three served asset hashes for independent comparison.
@@ -44,7 +48,7 @@ The [implementation review](phase-5/implementation-5-1/README.md) records the or
 
 ## Phase 4J motion policy
 
-The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. Phase 5.4 supplied the first two D4 acceptance cases. Phase 6.2 adds Calendar and Progress. Files and Plan await their real consumers.
+The production preference matrix, live effect settlement, direct manipulation, Preset persistence, fixed-clock outcomes and ordinary Windows launcher evidence are in the [implementation review](phase-4j/implementation-review/README.md). CodeMirror owns its caret effects. The OS signal was emulated live in Chromium. Product gave final approval on 3 December 2026. Phase 5.4 supplied the first two D4 acceptance cases. Phase 6.2 added controlled Calendar and Progress. Phase 6.3c exercises Plan. Files awaits its expanded consumer. [Plan transition evidence](phase-6/implementation-6-3c/README.md#motion-and-launcher)
 
 ## Phase 4I menus and tooltips · 3 December 2026
 
