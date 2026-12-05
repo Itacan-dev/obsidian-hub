@@ -9,7 +9,7 @@ function reportDate(day) {
   date.dateTime=day;
   return date;
 }
-export const workspaces = ctx => [...ctx.library.projects,...ctx.library.resources];
+export const workspaces = ctx => [...ctx.library.projects,...ctx.library.resources].filter(w=>!ctx.allowsPath || ctx.allowsPath(w.path));
 // A visit can make a workspace eligible for a report. Only its latest visit in
 // this library session is needed. Visits never become activity or statistics.
 const visits=new WeakMap();

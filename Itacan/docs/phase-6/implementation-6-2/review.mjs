@@ -1,21 +1,24 @@
-// Run from Itacan after npm run build. All writes go to disposable profiles and libraries.
+// Run from Itacan after npm run build. ITACAN_REVIEW_OUTPUT can select the replay evidence directory.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import {fileURLToPath} from 'node:url';
+import {randomUUID} from 'node:crypto';
 import {_electron} from 'playwright-core';
 import electron from 'electron';
 import {openLibrary} from '../../../main/library.cjs';
 import {LibraryWork} from '../../../main/work.cjs';
 import {createItem} from '../../../main/files.cjs';
+import {oathReview} from '../../../contracts/oath-scope.cjs';
 import {identity} from '../../phase-4h/implementation-review/measure.mjs';
 import {populatedCalendar,calendarChecks} from './calendar.mjs';
 import {seedProgress,progressChecks} from './progress.mjs';
 import {historyChecks} from './history.mjs';
 import {motionChecks} from './motion.mjs';
 
-const out=path.dirname(fileURLToPath(import.meta.url));
+// A replay keeps the approved Phase 6.2 captures intact, even without an explicit destination.
+const out=process.env.ITACAN_REVIEW_OUTPUT ? path.resolve(process.env.ITACAN_REVIEW_OUTPUT) :
+  await fs.mkdtemp(path.join(os.tmpdir(),'itacan-6-2-evidence-'));
 const temp=await fs.mkdtemp(path.join(os.tmpdir(),'itacan-calendar-progress-'));
 const profile=path.join(temp,'profile'),library=path.join(temp,'Field station');
 const disk=async()=>JSON.parse(await fs.readFile(path.join(library,'itacan-work.json'),'utf8'));
@@ -24,18 +27,24 @@ const results={},errors=[];
 let app,page;
 async function seed(){
   await fs.mkdir(library);
-  const lib=await openLibrary(library,true),store=new LibraryWork(lib);
+  let now=+fixed;
+  const lib=await openLibrary(library,true),store=new LibraryWork(lib,false,{now:()=>now});
   const {projectCategories:[category]}=await store.command('category','save',{name:'Field studies',folders:[]});
   for(const name of ['Forest survey','Coastal survey','Wetland acoustics','Bird census'])
     await store.command('category','create-project',{name,categoryId:category.id});
   const owner='Projects/Forest survey';
   const note=await createItem(store,owner,'Field notes','note','# Field notes\n\nRecord canopy cover along the northern transect.\n');
   const state=await store.command('task','save',{owner,title:'Check the upstream gauge',due:'2026-12-05',location:note,steps:[{text:'Read the gauge'}]});
-  await store.command('oath','start',{owner,condition:'tasks',taskIds:[state.tasks[0].id]});
+  const created=await store.command('plan','start',{newId:randomUUID(),operationId:randomUUID(),
+    items:[{kind:'note',ref:note}],note:'Compare the field observations with the sampling plan.'});
+  const plan=created.plan,entryIds=[plan.entries[0].id];
+  const {oath}=await store.command('oath','start',{planId:plan.id,expectedRevision:plan.revision,
+    operationId:randomUUID(),minutes:1,nextStart:null,entryIds,review:oathReview(created,plan,entryIds)});
   await store.command('task','complete',{id:state.tasks[0].id,done:true});
-  await store.command('plan','add',{kind:'note',ref:note});
-  await store.command('plan','note',{note:'Compare the field observations with the sampling plan.'});
-  await store.command('plan','finish',{});await store.command('plan','hide',{});
+  now+=60000;
+  await store.command('oath','end',{id:oath.id,operationId:randomUUID()});
+  await store.command('plan','finish',{planId:plan.id,expectedRevision:plan.revision,operationId:randomUUID()});
+  await store.command('plan','hide',{planId:plan.id});
   for(const [name,title,day] of [['Forest survey','Compare the transect readings','2026-12-05'],['Coastal survey','Identify the shoreline samples','2026-12-06'],['Bird census','Review the winter count','2026-12-08']])
     await store.command('task','save',{owner:'Projects/'+name,title,due:day,importance:'Should do',steps:[{text:'Check the field notes'}]});
   await store.command('settings','save',{theme:'Classic Light',density:'Comfortable',textSize:'Standard',motion:'System'});
@@ -63,6 +72,8 @@ const resetClock=async()=>{
   await page.evaluate(()=>window.dispatchEvent(new Event('focus')));await paints();
 };
 try{
+  await fs.mkdir(out,{recursive:true});
+  console.log('Phase 6.2 replay output',out);
   await seed();
   const env={...process.env};delete env.ELECTRON_RUN_AS_NODE;
   app=await _electron.launch({executablePath:electron,env,args:['--lang=en-US','--force-device-scale-factor=1','--user-data-dir='+profile,path.resolve('build/app')]});

@@ -67,55 +67,51 @@ try {
   });
   assert.equal(await btn('Roadmap').count(),0);
 
-  async function start(condition) {
-    await btn('The Oath').click();
-    assert.equal(await dlg().getByLabel('Workspace',{exact:true}).inputValue(),'Projects/Measurements');
-    await dlg().getByLabel('Fulfilment').selectOption(condition);
-    await dlg().getByRole('checkbox',{name:'Calibrate instrument'}).check();
-    await db('Take Oath').click();await btn('The Oath · active').waitFor();
-  }
-  await start('Until selected tasks are complete');
+  await btn('Home').click();
+  await btn('New plan').click();
+  await db('Add to Plan').click();
+  await db('Calibrate instrument').click();
+  await db('Add selected (1)').click();
+  await db('Close dialog').click();
+  await btn('The Oath').click();
+  await dlg().getByRole('button',{name:/Calibrate instrument/}).click();
+  await db('Review your Oath').click();
+  await db('Take the Oath').click();
+  const active=page.getByRole('button',{name:/^The Oath · \d+m$/});
+  await active.waitFor();
+  const {oath,tasks}=await disk();
+  assert.equal(tasks[0].done,false);
+  assert.deepEqual(oath.taskIds,[tasks[0].id]);
+
   const refused=await page.evaluate(async()=>{
     const {library}=await window.itacan.home();
     try { await window.itacan.entries(library.session,'Resources/Explorations'); return false; }
     catch {return true;}
   });
   assert.equal(refused,true);
-  await btn('The Oath · active').click();
-  await dlg().getByRole('checkbox',{name:'Calibrate instrument'}).check();
-  await dlg().getByText('Oath fulfilled',{exact:true}).waitFor();await db('Done').click();
-  assert.equal((await disk()).oathHistory[0].status,'fulfilled');
-
-  await page.getByText('Completed (1)',{exact:true}).click();
-  await page.getByLabel('Reopen Calibrate instrument',{exact:true}).uncheck();
-  await start('Fixed duration');
-  assert.ok(await btn('Home').isDisabled());
   await btn('Settings').click();await db('History').click();
   assert.equal(await dlg().getByLabel('History workspace').inputValue(),'Projects/Measurements');
   assert.ok(await dlg().getByLabel('History workspace').isDisabled());
   assert.equal(await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Plans'}).count(),0);
   assert.equal(await db('Statistics').count(),0);
-  await db('Files & Data').click();await db('Switch library').click();
-  await db('Keep Oath').click();
+  await db('Files & Data').click();await db('Switch library').click();await db('Keep Oath').click();
   await db('Cancel').click();
-  assert.equal((await disk()).oath.status,'active');
-  await btn('The Oath · active').click();await db('Break Oath').click();
-  await db('Keep Oath').click();assert.equal((await disk()).oath.status,'active');
+  assert.equal((await disk()).oath.id,oath.id);
+  await active.click();await db('Break Oath').click();
+  await db('Keep Oath').click();assert.equal((await disk()).oath.id,oath.id);
   await db('Break Oath').click();await db('Break Oath').click();
   await dlg().getByText('Oath broken',{exact:true}).waitFor();await db('Done').click();
-  assert.ok(await btn('Home').isEnabled());
   await btn('Settings').click();await db('History').click();
   await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Oaths'}).click();
-  await page.getByText(/^Oath fulfilled ·/).waitFor();
-  await page.getByText(/^Oath broken ·/).waitFor();
+  await dlg().getByText(/^Oath broken ·/).waitFor();
   await db('Cancel').click();
   const state=await disk();
   assert.equal(state.oath,null);
-  assert.deepEqual(state.oathHistory.map(o=>o.status),['broken','fulfilled']);
+  assert.deepEqual(state.oathHistory.map(o=>o.status),['broken']);
   assert.equal(state.roadmaps['Projects/Measurements'][0].title,'Dataset release');
   assert.equal(state.tasks.length,1);
   assert.deepEqual(errors,[]);
-  console.log('Passed shared image/PDF task source, relink, retained roadmap data, Oath fulfilment, deliberate Break and history.');
+  console.log('Passed shared image/PDF task source, relink, retained roadmap data, immediate Regular Oath, scoped History and deliberate Break.');
 } finally {
   if(desktop) {
     await desktop.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().forEach(win=>win.destroy())).catch(()=>{});

@@ -85,6 +85,18 @@ Product approved the reviewed visual treatment, dimensions and expansion behavio
 
 [Phase 6.2 approval, screenshots and verification qualifications](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
 
+## Phase 6.3b Planner and immediate Regular Oath · implemented for review
+
+Product approved D4/D5 and lifecycle decisions R1–R5, including the distinction between an ordinary close request and an unexpected interruption. The reconstructed interfaces await Product review. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Phase 6.3b verification](phase-6/implementation-6-3b/README.md)
+
+| Existing convention | Application |
+| --- | --- |
+| D4 / D1 / INPUT | Planner uses the shared allocated dialog with independently expandable dated cards, one scrolling collection, centered native date navigation and right-aligned New Plan. A provisional replacement stays local until a deliberate commit. |
+| D4.4 / D5 / SEL | Add to Plan and Make an Oath use the same item identity and a native row button with pressed state. The task mark describes completion. A workspace retains its artwork and a file retains its glyph. Existing membership is distinct from a pending pick. |
+| D5 / BUTTON / ICON | Make and Review are separate. The active bottom bar shows the Oath icon and time remaining, then Fulfilled until the user ends the Oath. Keep Oath is the safe initial choice for an early exit. Confirmed Break uses the existing destructive treatment. |
+
+[Planner and Plan-card adjustment paths](ui.md#adjust-planner-and-the-regular-oath) · [Plan and Oath ownership](design-system.md#phase-63b-planner-and-regular-oath)
+
 ## Approved iconography
 
 On 3 December 2026, product confirmed final visual approval after reviewing all thirteen screenshots. ICON-01 through ICON-06 and all nine associated product decisions are closed. [Implementation evidence and scoped exceptions](phase-4e/implementation-review/README.md) · [Manual edits](ui.md#adjust-iconography) · [Investigation baseline](phase-4e/README.md)

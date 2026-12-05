@@ -1,5 +1,6 @@
 import { el, button, icon, report } from '../ui/elements.js';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
+import {addToCurrentPlan} from '../plan/plan-actions.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
@@ -228,12 +229,15 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     metadata.append(mark);
   }
   if(metadata.childElementCount) row.append(metadata);
-  onContext(row,()=>[
-    {label:'Add to plan',run:()=>ctx.plans.add({kind:'task',ref:task.id})},
+  onContext(row,()=>{
+    const active=ctx.plans.current();
+    return [
+    {label:'Add to plan',disabled:task.done,run:()=>addToCurrentPlan(ctx,{kind:'task',ref:task.id},active)},
     {label:'Relink source',run:relink},
     {label:'Edit',run:async()=>{await taskEditor(ctx,task);afterChange();}},
     {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
-  ],{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
+    ];
+  },{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
   if (task.description) {
     const description=el('p','task-description multiline',task.description);
     description.hidden=true;

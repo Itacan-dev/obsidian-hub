@@ -1,16 +1,18 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const {createHash} = require('node:crypto');
 const { atomicReplace } = require('./library.cjs');
 const { taskAction } = require('./tasks.cjs');
 const { saveReports, recordTaskChanges, moveProgress } = require('./progress.cjs');
-const { today, expired, finish, planAction } = require('./plan.cjs');
+const { today, expired, finish, planAction, reconcilePlans, nextPlanBoundary } = require('./plan.cjs');
 
 const { setPlaylist, rewriteMusicRefs } = require('./music.cjs');
-const { protectFormat } = require('./library-format.cjs');
+const { protectFormat, protectWorkFormat } = require('./library-format.cjs');
 const { validateStoredWork } = require('./work-format.cjs');
 const { workspaceContext } = require('../contracts/workspace.cjs');
+const { oathAllows } = require('../contracts/oath-scope.cjs');
 const { recoverMove, serialize } = require('./recovery.cjs');
-const { oathAction, advanceOath, moveOath } = require('./oath.cjs');
+const { oathAction, advanceOath, refreshOathSources, moveOath } = require('./oath.cjs');
 const { roadmapAction, moveRoadmaps } = require('./project-planning.cjs');
 const { migrateAppearance } = require('../contracts/preferences.cjs');
 const { setPreferences } = require('./settings.cjs');
@@ -20,7 +22,7 @@ const { categoryAction, rewriteCategoryRefs } = require('./project-categories.cj
 const { captureAction, inboxAction, fileCapturesAsTasks } = require('./capture-state.cjs');
 
 function empty() {
-  return { version: 1, tasks: [], inbox: [], plan: null, history: [], presets: [], lastLayout: null };
+  return { version: 2, tasks: [], inbox: [], plan: null, scheduledPlans: [], history: [], presets: [], lastLayout: null };
 }
 function rewriteRefs(state, from, to) {
   function rewrite(value) {
@@ -65,16 +67,23 @@ function rewriteRefs(state, from, to) {
       if (task.location) task.owner = workspaceContext(state,task.location,task.owner);
     }
   }
-  for (const entry of state.plan?.entries || []) {
-    if (entry.kind === 'task' || entry.missing) continue;
-    const ref = rewrite(entry.ref);
-    if (!ref) entry.missing = true;
-    else { entry.ref = ref; entry.label = ref.split('/').at(-1); }
+  for (const plan of [state.plan,...state.scheduledPlans || []].filter(Boolean)) {
+    let changed=false;
+    for (const entry of plan.entries) {
+      if (entry.kind === 'task' || entry.missing) continue;
+      const ref = rewrite(entry.ref);
+      if (ref===entry.ref) continue;
+      changed=true;
+      if (!ref) entry.missing = true;
+      else { entry.ref = ref; entry.label = ref.split('/').at(-1); }
+    }
+    if (changed && state.version===2) plan.revision=(plan.revision || 0)+1;
   }
   for (const plan of state.history) for (const entry of plan.entries) {
     if (entry.kind === 'task' || entry.missing) continue;
-    entry.route ||= entry.ref;
     const ref = rewrite(entry.ref);
+    if (ref===entry.ref) continue;
+    entry.route ||= entry.ref;
     if (ref) entry.ref = ref; else entry.missing = true;
   }
   for (const layout of new Set([state.lastLayout, ...Object.values(state.workspaceLayouts || {}), ...state.presets.map(p => p.layout)].filter(Boolean))) {
@@ -98,71 +107,142 @@ function rewriteRefs(state, from, to) {
 }
 
 // Coordinated task changes share one commit with dependent progress, Oath and capture records.
-async function applyTaskChange(state, action, data, library) {
+async function applyTaskChange(state, action, data, library,now) {
   const capture = action === 'save' && data.captureId;
   if (capture && !state.inbox.some(item => item.id === capture && item.text)) throw Error('Capture already resolved.');
   const before = structuredClone(state.tasks.find(task => task.id === data.id));
   const saved = await taskAction(state, action, data, library);
   const after = action === 'save' ? saved : state.tasks.find(task => task.id === data.id);
   recordTaskChanges(state, before, after);
-  advanceOath(state);
+  advanceOath(state,{now});
   if (data.quick) state.quickText = '';
   if (capture) state.inbox = state.inbox.filter(item => item.id !== capture);
 }
 
 class LibraryWork {
-  constructor(library, systemIsDark) {
+  constructor(library, systemIsDark, {now=()=>Date.now(),onState}={}) {
     this.systemIsDark = systemIsDark;
     this.library = library;
     this.file = path.join(library.root, 'itacan-work.json');
     this.queue = Promise.resolve();
     this.firstRead = true;
+    this.seenWorkFile = false;
+    this.now=now;
+    this.onState=onState;
   }
   async load() {
     if (await fs.realpath(this.library.root) !== this.library.root) throw Error('The library moved. Choose its folder again.');
     try {
       if (!(await fs.lstat(this.file)).isFile()) throw Error('Invalid library work file.');
+      this.seenWorkFile = true;
       const raw = await fs.readFile(this.file, 'utf8');
       const state = JSON.parse(raw);
       validateStoredWork(state);
       state.history ??= [];
       state.presets ??= [];
       return { raw, state };
-    } catch (error) { if (error.code === 'ENOENT') return { raw: null, state: empty() }; throw error; }
+    } catch (error) {
+      if (error.code !== 'ENOENT') throw error;
+      if (this.seenWorkFile) throw Error('The library work file is missing. Restore it or wait for synchronization, then retry.');
+      return {raw:null,state:empty()};
+    }
   }
-  transaction(change) {
+  publish(state) {
+    this.firstRead=false;
+    this.latest=state;
+    // Notification is downstream of persistence. A window being destroyed
+    // during publication cannot turn a durable commit into a failed write.
+    try { this.onState?.(state); }
+    catch (error) { console.error('Unable to notify the window about library work.',error); }
+  }
+  async persist(state,raw) {
+    if (state.revision===Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
+    await protectFormat(this.library,raw,atomicReplace);
+    if (state.version===2) await protectWorkFormat(this.library,raw,atomicReplace);
+    validateStoredWork(state);
+    state.revision=(state.revision || 0)+1;
+    const next=serialize(state);
+    try {
+      await atomicReplace(this.file,next,undefined,async()=>{
+        const current=await fs.readFile(this.file,'utf8').catch(error=>{if(error.code!=='ENOENT')throw error;return null;});
+        if (current!==null) this.seenWorkFile=true;
+        if (current!==raw) throw Error('Library data changed on disk. Reopen this view and retry.');
+      });
+    } catch (error) {
+      // The first rename may have succeeded before a lost acknowledgement.
+      if (!this.seenWorkFile) {
+        this.seenWorkFile=await fs.lstat(this.file).then(entry=>entry.isFile(),()=>false);
+      }
+      throw error;
+    }
+    this.seenWorkFile=true;
+    return next;
+  }
+  transaction(change,pendingNote) {
     const run = async () => {
-      await recoverMove(this.library);
-      const { state, raw } = await this.load();
-      const appearanceChanged = migrateAppearance(state.settings, this.systemIsDark);
-      const oathChanged = advanceOath(state,{recover:this.firstRead});
-      const expiredPreview = state.finishedPreview && state.history.find(p=>p.id===state.finishedPreview)?.day !== today();
-      const rollover = !change && expired(state.plan);
-      if (expiredPreview) state.finishedPreview=null;
-      if (!change && !rollover && !expiredPreview && !oathChanged && !appearanceChanged) { this.firstRead = false; this.latest = state; return state; }
-      if (state.revision === Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
-      if (rollover) finish(state);
+      await recoverMove(this.library,this.seenWorkFile);
+      let {state,raw}=await this.load();
+      const now=this.now();
+      const appearanceChanged=migrateAppearance(state.settings,this.systemIsDark);
+      const oathChanged=advanceOath(state,{recover:this.firstRead,now});
+      const scopeChanged=state.oath?.model==='plan-time' &&
+        await refreshOathSources(state,this.library);
+      enableDatedPlans(state);
+      const previewExpired=state.finishedPreview && state.history.find(p=>p.id===state.finishedPreview)?.day!==today(new Date(now));
+      if (previewExpired) state.finishedPreview=null;
+      // Flush only an edit to the exact revision about to be archived. A
+      // closed/changed target can never write a buffered note to its successor.
+      let flushed=false, flushError;
+      if (pendingNote && state.version===2 && state.plan?.id===pendingNote.planId &&
+          pendingNote.expectedRevision===(state.plan.revision || 0) && !state.oath &&
+          nextPlanBoundary(state,now)<=now) {
+        try {
+          await change(state,raw,now);
+          flushed=true;
+        } catch (error) { flushError=error; }
+      }
+      let planChanged=reconcilePlans(state,now,{recover:this.firstRead});
+      if (state.version===1 && !change && expired(state.plan,now)) {finish(state,false,now);planChanged=true;}
+      // Persist clock boundaries before running a fallible user command. Its
+      // failure cannot discard a legitimate deadline or repeat first-open recovery.
+      if (appearanceChanged || oathChanged || scopeChanged || planChanged || previewExpired || flushed) {
+        raw=await this.persist(state,raw);
+        if (change && !flushed) this.publish(structuredClone(state));
+      }
+      if (flushError) throw flushError;
+      if (!change || flushed) {this.publish(state);return state;}
+      if (state.revision===Number.MAX_SAFE_INTEGER) throw Error('Library revision exhausted. Preserve the work file for recovery.');
+      this.firstRead=false;
+      const before=serialize(state), bound=state.oath?.model==='plan-time';
+      // File commands may journal the next work state before touching a
+      // document. Protect original metadata before those external effects.
       await protectFormat(this.library,raw,atomicReplace);
+      if (state.version===2) await protectWorkFormat(this.library,raw,atomicReplace);
       let effects;
+      let advanced=false;
       try {
-        effects = await change?.(state,raw);
-        let next = serialize(state);
-        if (next !== (raw ?? JSON.stringify(empty(), null, 2) + '\n')) {
-          state.revision = (state.revision || 0) + 1;
-          next = serialize(state);
-          await atomicReplace(this.file, next, undefined, async () => {
-            const current = await fs.readFile(this.file, 'utf8').catch(e => { if (e.code !== 'ENOENT') throw e; return null; });
-            if (raw !== current) throw Error('Library data changed on disk. Reopen this view and retry.');
-          });
+        effects=await change(state,raw,now);
+        enableDatedPlans(state);
+        if (bound && !state.oath) reconcilePlans(state,now,{released:true});
+        if (serialize(state)!==before) {
+          advanced=true;
+          await this.persist(state,raw);
         }
       } catch (error) {
         const rollback = typeof effects === 'function' ? effects : effects?.rollback;
-        if (rollback) await rollback();
-        throw error;
+        // A filesystem can report an error after its rename succeeded. The
+        // matching metadata and the prepared file operation must stay together.
+        const applied=rollback && advanced && await fs.readFile(this.file,'utf8').catch(readError=>{
+          if (readError.code!=='ENOENT') throw readError;
+          return null;
+        })===serialize(state);
+        if (!applied) {
+          if (rollback) await rollback();
+          throw error;
+        }
       }
+      this.publish(state);
       await effects?.afterCommit?.();
-      this.firstRead = false;
-      this.latest = state;
       return state;
     };
     const result = this.queue.then(run);
@@ -171,11 +251,12 @@ class LibraryWork {
   }
   command(group, action, data = {}) {
     if (!data || typeof data !== 'object' || Array.isArray(data)) throw Error('Invalid operation arguments.');
-    return this.transaction(async (state,raw) => {
+    return this.transaction(async (state,raw,now) => {
       switch (group) {
         case 'category': return categoryAction(state,raw,action,data,this.library);
         case 'workspace':
           if (action === 'relink-document') {
+            if (!oathAllows(state,data.from) || !oathAllows(state,data.to)) throw Error('This document is outside the Oath.');
             const destination = await relinkDestination(this.library, data);
             rewriteRefs(state, data.from, destination);
           } else await workspaceAction(state, action, data, this.library);
@@ -183,8 +264,13 @@ class LibraryWork {
         case 'layout': return updateLayout(state, action, data);
         case 'capture': return captureAction(state, action, data);
         case 'inbox': return inboxAction(state, action, data);
-        case 'plan': return planAction(state, action, data, this.library);
-        case 'oath': return oathAction(state, action, data, this.library);
+        case 'plan':
+        case 'oath': {
+          if (state.version===1 && group==='oath' && action==='start') throw Error('Finish the existing Oath before taking another.');
+          const execute=()=>group==='plan' ? planAction(state,action,data,this.library,now) : oathAction(state,action,data,this.library,now);
+          if (state.version!==2 || group==='plan' && action==='hide') return execute();
+          return runOnce(state,group,action,data,execute);
+        }
         case 'roadmap': return roadmapAction(state, action, data, this.library);
         case 'music':
           if (action === 'setPlaylist') return setPlaylist(state,data,this.library);
@@ -197,10 +283,41 @@ class LibraryWork {
           break;
         case 'task':
           if (action === 'captures') return fileCapturesAsTasks(state, data, this.library);
-          return applyTaskChange(state, action, data, this.library);
+          return applyTaskChange(state, action, data, this.library,now);
       }
       throw Error('Unknown library operation.');
-    });
+    },group==='plan' && action==='note' ? data : null);
   }
+}
+function enableDatedPlans(state) {
+  if (state.version!==1 || state.oath) return;
+  state.version=2;
+  state.scheduledPlans=[];
+  if (state.plan) {
+    state.plan.revision=0;
+    if (state.plan.started) state.plan.assignedAt=state.plan.started;
+  }
+}
+async function runOnce(state,group,action,data,execute) {
+  const id=data.operationId || data.opId;
+  if (typeof id!=='string' || !id || id.length>160) throw Error('Reopen this operation and retry with its operation ID.');
+  const terms=JSON.stringify([group,action,data],(_key,value)=>value && typeof value==='object' && !Array.isArray(value)
+    ? Object.fromEntries(Object.keys(value).sort().map(key=>[key,value[key]])) : value);
+  const digest=createHash('sha256').update(terms).digest('hex');
+  const receipts=state.lifecycleReceipts || [];
+  const previous=receipts.find(r=>r.id===id);
+  if (previous) {
+    if (previous.digest!==digest) throw Error('This operation ID was used for different terms.');
+    return;
+  }
+  await execute();
+  // Durable receipts for transitions, and one last edit receipt per object.
+  // Older edits remain guarded by their original revision.
+  const editing=group==='plan' && ['note','add','addMany','remove','relink','move','down','up'].includes(action);
+  const prior=editing ? receipts.findIndex(r=>r.edit===data.planId) : -1;
+  if (prior>=0) receipts.splice(prior,1);
+  const creating=group==='plan' && ['start','schedule','replace'].includes(action);
+  receipts.push({id,digest,...(editing?{edit:data.planId}:{}),...(creating?{createdPlan:data.newId}:{})});
+  state.lifecycleReceipts=receipts;
 }
 module.exports = { LibraryWork, rewriteRefs };

@@ -6,6 +6,7 @@ import {tmpdir} from 'node:os';
 import {openLibrary} from '../main/library.cjs';
 import {LibraryWork} from '../main/work.cjs';
 import {createItem, importFiles, moveItem} from '../main/files.cjs';
+import {oathReview} from '../contracts/oath-scope.cjs';
 
 function onePagePdf() {
   const objects = [
@@ -66,8 +67,8 @@ test('the entire workday reopens together after a managed note move and a librar
     {kind:'task', ref:must.id}, {kind:'task', ref:should.id}, {kind:'note', ref:note},
     {kind:'file', ref:pdf}, {kind:'file', ref:image}, {kind:'workspace', ref:project}
   ];
-  const {plan} = await store.command('plan', 'addMany', {items:entries});
-  await store.command('plan', 'note', {planId:plan.id, note:'Compare the method with the field photograph.'});
+  const {plan} = await store.command('plan', 'start', {newId:crypto.randomUUID(),operationId:crypto.randomUUID(),
+    items:entries,note:'Compare the method with the field photograph.'});
   const layout = {
     workspace:project, active:0,
     panes:[
@@ -83,18 +84,22 @@ test('the entire workday reopens together after a managed note move and a librar
   await store.command('settings', 'save', settings);
   await store.command('workspace','visit',{path:working,workspace:project,dashboard:true});
 
-  const startOath = (condition, task) => store.command('oath', 'start', {
-    mode:'regular', owner:project, condition, minutes:10, taskIds:[task.id]
-  });
-  const {oath:committed} = await startOath('tasks', must);
+  const startOath = (task,minutes) => {
+    const entryIds=[plan.entries.find(e=>e.ref===task.id).id];
+    return store.command('oath','start',{planId:plan.id,expectedRevision:plan.revision,entryIds,
+      review:oathReview(store.latest,plan,entryIds),minutes,nextStart:null,operationId:crypto.randomUUID()});
+  };
+  const {oath:committed} = await startOath(must,1);
   const afterStep=await store.command('task','step',{id:must.id,stepId:must.steps[0].id,done:true});
   assert.equal(afterStep.oath.id,committed.id);
   t.mock.timers.tick(60_000);
-  await store.command('task', 'complete', {id:must.id, done:true});
-  const {oath:abandoned} = await startOath('duration', should);
+  const afterDeadline=await store.command('task', 'complete', {id:must.id, done:true});
+  assert.equal(afterDeadline.oath.fulfilledAt,committed.endsAt);
+  await store.command('oath','end',{id:committed.id,operationId:crypto.randomUUID()});
+  const {oath:abandoned} = await startOath(should,10);
   t.mock.timers.tick(30_000);
-  const {oathHistory} = await store.command('oath', 'break', {id:abandoned.id});
-  const {history:[finished]} = await store.command('plan', 'finish', {planId:plan.id});
+  const {oathHistory} = await store.command('oath', 'break', {id:abandoned.id,operationId:crypto.randomUUID()});
+  const {history:[finished]} = await store.command('plan', 'finish', {planId:plan.id,expectedRevision:plan.revision,operationId:crypto.randomUUID()});
   const reflection = {owner:project, score:0, summary:'The sample needs another reading before it can be used.', expected:null};
   const {reports:[report]} = await store.command('progress', 'save', {day:plan.day, entries:[reflection]});
 

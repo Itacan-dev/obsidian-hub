@@ -71,6 +71,8 @@ const icons = {
   openItem: ['arrow', 'command'],
   dismissWindow: ['close', 'command'],
   windowName: ['pagePen','window'],
+  windowOath: ['shieldUser','window'],
+  windowPlanner: ['goal','window'],
   windowProject: ['folderPlus','window'],
   windowProjectCategory: ['folder-kanban','window'],
   windowInbox: ['inboxTray','window'],

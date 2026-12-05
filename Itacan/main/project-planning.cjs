@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const {randomUUID} = require('node:crypto');
+const {oathAllows} = require('../contracts/oath-scope.cjs');
 
 function day(value) {
   if (typeof value !== 'string' || !/^\d{4}-\d\d-\d\d$/.test(value)) throw Error('Choose a date.');
@@ -10,6 +11,7 @@ function day(value) {
 
 async function roadmapAction(state,action,data,library) {
   const {owner,id}=data;
+  if (!oathAllows(state,owner)) throw Error('This Project is outside the active Oath.');
   if(typeof owner!=='string' || !/^Projects\/[^/]+$/.test(owner) || !(await fs.stat(await library.resolve(owner))).isDirectory()) {
     throw Error('Choose an existing Project.');
   }

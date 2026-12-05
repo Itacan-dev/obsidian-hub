@@ -4,6 +4,10 @@ import { showDialog, confirmAction } from '../ui/dialog.js';
 import { taskRow,taskEditor,replaceTaskRow } from '../tasks/tasks.js';
 import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { planPicker } from './picker.js';
+import {openPlanner} from './planner.js';
+import {planTarget} from './plan-actions.js';
+export {addToCurrentPlan} from './plan-actions.js';
+export {openPlanner} from './planner.js';
 
 async function openEntry(ctx,entry){
   if(entry.kind==='task'){
@@ -26,13 +30,14 @@ function entryList(ctx,plan,{edit=false,historical=false,refresh=()=>{},before=a
     const row=el('li','plan-entry');
     row.dataset.entry = entry.id;
     const task=entry.kind==='task' && ctx.tasks.find(entry.ref);
-    if(task && !historical) row.append(taskRow(ctx,task,refresh));
+    const permitted=task ? ctx.allowsTask?.(task)!==false : ctx.allowsPath?.(entry.ref)!==false;
+    if(task && !historical && permitted) row.append(taskRow(ctx,task,refresh));
     else {
       const open=button(entry.label,async()=>{
         await before();
         if(await openEntry(ctx,entry)) leave();
       },{appearance:'quiet', variant:'type-body'});
-      open.disabled=!!entry.missing || entry.kind==='task' && !task;
+      open.disabled=!permitted || !!entry.missing || entry.kind==='task' && !task;
       const status = entry.kind === 'task' ? entry.done == null ? 'State at day end unknown' : entry.done ? 'Completed' : 'Open' : '';
       const route = entry.kind === 'workspace' ? entry.ref.startsWith('Projects/')?'Project':'Resource' : entry.ref.split('/').slice(0,-1).join(' / ');
       const detail = historical ? [status,entry.route || route].filter(Boolean).join(' · ') : route;
@@ -111,6 +116,7 @@ async function editor(ctx) {
   try { return await answer; } finally { stop(); }
 }
 export async function openPlan(ctx,plan) {
+  if(ctx.plans.dated())return openPlanner(ctx,{selected:plan});
   if (ctx.plans.current()?.id === plan.id) return editor(ctx);
   const body=el('div','daily-plan historical-plan');
   body.append(el('p','multiline',plan.note || 'No note'),entryList(ctx,plan,{historical:true,leave:()=>body.closest('dialog')?.close()}));
@@ -138,7 +144,8 @@ export function planPanel(ctx) {
   const root=el('section','panel work-panel bounded-panel plan-panel');
   const body=el('div','scroll-body');
   async function openEditor(){
-    await editor(ctx);
+    if(ctx.plans.dated())await openPlanner(ctx,{selected:ctx.plans.current()});
+    else await editor(ctx);
     if(root.isConnected && document.activeElement===document.body)
       (ctx.plans.current()?edit:create).focus({preventScroll:true});
   }
@@ -149,11 +156,13 @@ export function planPanel(ctx) {
   });
   const create=panelCreate('New plan',async()=>{
     await ctx.reloadWork();
+    if(ctx.plans.dated())return openPlanner(ctx,{create:true});
     if(ctx.plans.current()) return;
-    await ctx.plans.start({});
+    await ctx.plans.start({expectEmpty:true});
     await openEditor();
   });
-  const header=panelHeader('Plan',{create});
+  const planner=button('Planner',()=>openPlanner(ctx));
+  const header=panelHeader('Plan',{create,center:planner});
   const excerpt=el('p','plan-excerpt multiline'), footer=el('footer','actions plan-footer');
   const planActions=el('div','actions');
   footer.append(edit,planActions);
@@ -173,17 +182,23 @@ export function planPanel(ctx) {
     const expanded = body.querySelector('details[open]')?.dataset.id;
     const top=body.scrollTop;
     body.replaceChildren(); planActions.replaceChildren();
-    create.hidden=!!active;
+    planner.hidden=!ctx.plans.dated();
+    create.hidden=!!active && !ctx.plans.dated();
     edit.hidden=!active;
     const plan=active || preview;
     excerpt.hidden=!plan; excerpt.textContent=plan?'Today · '+(plan.note || ''):'';
     if(plan){
       historyOpen=false;
       body.append(entryList(ctx,plan,{historical:!active}));
-      if(active)planActions.append(button('Finish plan',async()=>{
-        if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish({planId:active.id});
-      }));
-      else planActions.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({})));
+      if(active){
+        const finish=button('Finish plan',async()=>{
+          const target=planTarget(active);
+          if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish(target);
+        });
+        finish.disabled=ctx.plans.dated() && !!ctx.oaths.current();
+        planActions.append(finish);
+      }
+      else planActions.append(el('small','muted','Finished '+new Date(plan.finished).toLocaleTimeString()),button('Hide',()=>ctx.plans.hidePreview({planId:plan.id})));
     }else {
       if (!historyOpen) body.append(el('p','empty','No active plan for today.'));
       if(past.length)planActions.append(button(historyOpen?'Hide earlier plans':'Show earlier plans',()=>{historyOpen=!historyOpen;refresh();}));
@@ -202,5 +217,5 @@ export function planPanel(ctx) {
     }
     body.scrollTop=top;
   }
-  refresh();return {root,refresh};
+  refresh();return {root,refresh,dispose:header.dispose};
 }

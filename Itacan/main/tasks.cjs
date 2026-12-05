@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const { randomUUID } = require('node:crypto');
 const {workspaceIncludes,taskInWorkspace} = require('../contracts/workspace.cjs');
+const {oathOwners,oathAllowsTask} = require('../contracts/oath-scope.cjs');
 
 function date(value) {
   if (!value) return '';
@@ -35,7 +36,8 @@ async function saveTask(state, values, library) {
     !Number.isInteger(interval) || interval < 1 || interval > 366)) throw Error('Repeating tasks need a date, a whole interval from 1 to 366, and no time.');
   if (!['', 'Should do', 'Must do'].includes(values.importance || '')) throw Error('Unknown importance.');
   const old = values.id ? findTask(state, values.id) : null;
-  if (old && state.oath?.taskIds.includes(old.id) && !taskInWorkspace(state,state.oath.owner,{owner,location})) {
+  if (old && state.oath?.taskIds.includes(old.id) &&
+      !oathOwners(state.oath).some(scope => taskInWorkspace(state,scope,{owner,location}))) {
     throw Error('Keep this task in the Oath workspace until the commitment ends.');
   }
   const task = {
@@ -87,8 +89,8 @@ async function taskAction(state, action, data, library) {
   const current = data.id && findTask(state,data.id);
   const oath = state.oath;
   if (oath?.status==='active') {
-    if (current && !taskInWorkspace(state,oath.owner,current) ||
-        ['attach','save'].includes(action) && !taskInWorkspace(state,oath.owner,data)) {
+    if (current && !oathAllowsTask(state,current) ||
+        ['attach','save'].includes(action) && !oathAllowsTask(state,data)) {
       throw Error('Choose a task in the active Oath workspace.');
     }
   }
@@ -112,10 +114,13 @@ async function taskAction(state, action, data, library) {
   if (action !== 'delete') throw Error('Unknown task action.');
   const task = findTask(state, data.id);
   if (state.oath?.taskIds.includes(task.id)) throw Error('This task is selected for an Oath. End that commitment before deleting it.');
-  for (const entry of state.plan?.entries || []) {
-    if (entry.kind === 'task' && entry.ref === task.id) {
-      entry.missing = true;
-      entry.label = task.title;
+  for (const plan of [state.plan, ...(state.scheduledPlans || [])].filter(Boolean)) {
+    for (const entry of plan.entries) {
+      if (entry.kind === 'task' && entry.ref === task.id && !entry.missing) {
+        entry.missing = true;
+        entry.label = task.title;
+        if (state.version === 2) plan.revision = (plan.revision || 0) + 1;
+      }
     }
   }
   state.tasks = state.tasks.filter(t => t.id !== task.id);

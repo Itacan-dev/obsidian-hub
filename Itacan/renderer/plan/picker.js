@@ -1,20 +1,24 @@
 import {choiceGroup} from '../ui/choice.js';
 import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
+import {planItem} from './plan-card.js';
+import {planTarget} from './plan-actions.js';
 
 const categories = ['Tasks', 'Files', 'Workspaces'];
 const groupFor = kind => kind === 'task' ? 'Tasks' : kind === 'workspace' ? 'Workspaces' : 'Files';
 
-export async function planPicker(ctx, plan, relink) {
+export async function planPicker(ctx, plan, relink, addLocal) {
   const body = el('div', 'plan-picker');
   const types = categories.map(id => ({id, disabled: !!relink && id !== 'Files'}));
   const tabs = choiceGroup('Item type', changeCategory);
-  const workspaces = [...ctx.library.projects, ...ctx.library.resources];
+  const allowed=path=>ctx.allowsPath?.(path)!==false;
+  const workspaces = [...ctx.library.projects, ...ctx.library.resources,...(ctx.library.extraResources || [])].filter(w=>allowed(w.path));
   const names = workspaces.map(w => w.path);
+  const fileRoots=[...new Set([...names,...(ctx.oathRoots?.() || []).filter(allowed)])];
   const all = 'All workspaces';
   const search = el('input','text-input'); search.type='search'; search.setAttribute('aria-label','Filter items');
   const scope = el('select','text-input'); scope.setAttribute('aria-label','Workspace');
-  for(const name of [all,...names]) scope.add(new Option(name,name));
+  for(const name of [all,...fileRoots]) scope.add(new Option(name,name));
   body.append(search,scope);
   search.placeholder = 'Search';
   const trail = el('div', 'actions');
@@ -27,6 +31,7 @@ export async function planPicker(ctx, plan, relink) {
   tabs.update(types, category);
   let folder = '', generation = 0;
   const selection = new Map();
+  const target=planTarget(plan);
   async function matchingFiles(roots, query, ticket) {
     const found = [];
     async function visit(folder) {
@@ -69,10 +74,10 @@ export async function planPicker(ctx, plan, relink) {
     }
   }
 
-  function option(kind, ref, label, detail) {
+  function option(kind, ref, label) {
     const key = kind + '|' + ref;
     const status = el('small','muted');
-    const control = button(label, () => {
+    const control = button('', () => {
       if (selection.has(key)) selection.delete(key);
       else {
         if (relink) selection.clear();
@@ -85,14 +90,14 @@ export async function planPicker(ctx, plan, relink) {
       status.textContent=selection.has(key)?'New':'';
       control.setAttribute('aria-pressed',String(selection.has(key)));
       refreshSelection();
-    });
+    },{appearance:'quiet',variant:'plan-pick-row'});
     control.setAttribute('aria-label', label);
-    const context = el('small','muted',detail);
+    const context = planItem(ctx,{kind,ref,label});
     context.id = 'pick-context-'+crypto.randomUUID();
     status.id = 'pick-status-'+crypto.randomUUID();
     control.setAttribute('aria-describedby',context.id+' '+status.id);
     control.append(context);
-    control.disabled = plan.entries.some(e => !e.missing && e.ref === ref && e.id !== relink?.id);
+    control.disabled = plan.entries.some(e => !e.missing && e.kind === kind && e.ref === ref && e.id !== relink?.id);
     status.textContent=control.disabled?'In plan':selection.has(key)?'New':'';
     control.append(status);
     control.setAttribute('aria-pressed', String(control.disabled || selection.has(key)));
@@ -105,7 +110,7 @@ export async function planPicker(ctx, plan, relink) {
     const matches = text => text.toLowerCase().includes(query);
     let entries;
     if (category === 'Files' && query) {
-      entries = await matchingFiles(scope.value === all ? names : [scope.value],query,ticket);
+      entries = await matchingFiles(scope.value === all ? fileRoots : [scope.value],query,ticket);
       if (ticket !== generation) return;
     } else if (category === 'Files' && scope.value !== all) {
       folder ||= scope.value;
@@ -119,7 +124,7 @@ export async function planPicker(ctx, plan, relink) {
     scope.hidden = category === 'Workspaces';
     if (category === 'Tasks') {
       for (const task of ctx.tasks.list()) {
-        if (!task.done && (scope.value === all || ctx.tasks.inWorkspace(scope.value,task)) && matches(task.title))
+        if (!task.done && !task.missingOwner && ctx.allowsTask?.(task)!==false && (scope.value === all || ctx.tasks.inWorkspace(scope.value,task)) && matches(task.title))
           option('task', task.id, task.title, task.owner);
       }
     } else if (category === 'Files' && query) {
@@ -129,10 +134,12 @@ export async function planPicker(ctx, plan, relink) {
         if (category === 'Workspaces') option('workspace', workspace.path, workspace.name, workspace.path.startsWith('Projects/') ? 'Project' : 'Resource');
         else list.append(button(workspace.name, () => { scope.value = folder = workspace.path; return render(); }));
       }
+      if(category==='Files') for(const root of fileRoots.filter(path=>!names.includes(path) && matches(path)))
+        list.append(button(root,()=>{scope.value=folder=root;return render();},{symbol:'folder'}));
     } else {
       folder ||= scope.value;
       const parts = folder.split('/');
-      for (let depth = 2; depth <= parts.length; depth++) {
+      for (let depth = scope.value.split('/').length; depth <= parts.length; depth++) {
         const path = parts.slice(0, depth).join('/');
         trail.append(button(parts[depth - 1], () => { folder = path; return render(); }, {appearance:'quiet'}));
       }
@@ -152,8 +159,10 @@ export async function planPicker(ctx, plan, relink) {
   function changeCategory(name) {
     category = name;
     search.value = '';
-    if (name === 'Files' && !folder && scope.value === all)
-      scope.value = ctx.workspaces.lastFolder()?.split('/').slice(0, 2).join('/') || workspaces.find(w => w.name === 'Explorations')?.path || names[0];
+    if (name === 'Files' && !folder && scope.value === all) {
+      const recent=ctx.workspaces.lastFolder()?.split('/').slice(0,2).join('/');
+      scope.value = fileRoots.includes(recent)?recent:workspaces.find(w=>w.name==='Explorations')?.path || fileRoots[0] || all;
+    }
     return render();
   }
   scope.onchange = () => { folder = ''; render().catch(report); };
@@ -174,8 +183,9 @@ export async function planPicker(ctx, plan, relink) {
       {label:'Cancel', value:false}, {label:'Add selected', value:true, primary:true, run:async () => {
         const items = [...selection.values()];
         if (!items.length) throw Error('Select an item.');
-        if (relink) await ctx.plans.relink({planId:plan.id, id:relink.id, ref:items[0].ref});
-        else await ctx.plans.addMany({planId:plan.id, items});
+        if (addLocal) await addLocal(items);
+        else if (relink) await ctx.plans.relink({...target, id:relink.id, ref:items[0].ref});
+        else await ctx.plans.addMany({...target, items});
       }}
     ]
   });

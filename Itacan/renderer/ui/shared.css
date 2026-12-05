@@ -158,6 +158,7 @@ h1, h2, h3, p { margin: 0; }
 .dialog:has(.statistics) {--dialog-width:980px;}
 .dialog:has(.daily-plan:not(.historical-plan)) {--dialog-height:554px;}
 .dialog:has(.plan-picker) {--dialog-height:680px;}
+.dialog:has(.planner-body) {--dialog-width:760px;--dialog-height:650px;}
 .dialog:has(.daily-plan,.plan-picker) {--dialog-limit:min(680px,calc(100dvh - 2 * var(--dialog-viewport-block-gap)));}
 .dialog[open] {display:flex;flex-direction:column;}
 .dialog::backdrop { background: var(--dialog-backdrop); }

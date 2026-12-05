@@ -11,7 +11,7 @@
     "start": "electron . --itacan-dev",
     "build": "node scripts/build.mjs",
     "test": "node --test test/*.test.mjs",
-    "test:desktop": "npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs"
+    "test:desktop": "npm run build && node test/preset-save.desktop.mjs && node test/desktop.mjs && node test/commitments.desktop.mjs && node test/plan-oath.desktop.mjs && node test/navigation-desktop.mjs && node test/recovery.desktop.mjs && node test/manuscript.desktop.mjs"
   },
   "engines": {
     "node": ">=24"

@@ -1,0 +1,32 @@
+const {workspaceIncludes, taskInWorkspace} = require('./workspace.cjs');
+
+function oathOwners(oath) {
+  if (!oath) return [];
+  return oath.model === 'plan-time' ? oath.owners : [oath.owner];
+}
+
+function oathAllows(state, path) {
+  const oath = state?.oath;
+  return oath?.status !== 'active' || oathOwners(oath).some(owner => workspaceIncludes(state, owner, path)) ||
+    (oath.model === 'plan-time' && oath.files.includes(path));
+}
+
+function oathAllowsTask(state, task) {
+  const oath = state?.oath;
+  return oath?.status !== 'active' || oathOwners(oath).some(owner => taskInWorkspace(state, owner, task));
+}
+
+// A task can move or be renamed without editing the Plan that references it.
+function oathReview(state,plan,entryIds) {
+  const selected=new Set(entryIds);
+  const items=plan.entries.filter(e=>selected.has(e.id)).map(entry=>{
+    const task=entry.kind==='task' && state.tasks.find(t=>t.id===entry.ref);
+    return {id:entry.id,label:task?.title || entry.label,owner:task?.owner || entry.ref.split('/').slice(0,2).join('/')};
+  });
+  const workspaces=[...new Set(items.map(item=>item.owner))].map(owner=>({
+    owner,folders:[...(state.sharedFolders?.[owner] || [])].sort()
+  }));
+  return {items,workspaces};
+}
+
+module.exports = {oathOwners, oathAllows, oathAllowsTask, oathReview};

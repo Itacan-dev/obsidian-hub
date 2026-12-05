@@ -1,8 +1,12 @@
 const {validName} = require('./library.cjs');
 const {validLayout} = require('./work-format.cjs');
+const {allowsLayout} = require('../contracts/oath-layout.cjs');
 
 function updateLayout(state, action, {name, layout, next}) {
   const index = state.presets.findIndex(p => p.name === name);
+  if (!allowsLayout(state,layout) || index >= 0 && !allowsLayout(state,state.presets[index].layout)) {
+    throw Error('This preset includes content outside the active Oath.');
+  }
   if (['rename','up','down','reorder'].includes(action)) {
     if (index < 0) throw Error('Preset is unavailable.');
     if (action === 'rename') {

@@ -26,9 +26,12 @@ export async function historyChecks({page,btn,dlg,theme,shot,results,disk}) {
     await settings.getByRole('button',{name:task.title,exact:true}).first().click();
     await page.getByRole('dialog',{name:'Edit task',exact:true}).waitFor();await close();
     await select('Plans');await settings.getByRole('button',{name:plan.note || 'Plan · '+plan.day,exact:true}).first().click();
-    const snapshot=page.getByRole('dialog',{name:'Plan',exact:true});
-    await snapshot.getByText('Historical plan · '+plan.day,{exact:true}).waitFor();
-    await snapshot.getByRole('button',{name:plan.entries[0].label,exact:true}).first().waitFor();
+    const snapshot=page.getByRole('dialog',{name:'Planner',exact:true});
+    assert.equal(await snapshot.getByLabel('Planner date').inputValue(),plan.activeDay || plan.day);
+    const interval=snapshot.locator('details[open][data-plan-key="'+plan.occurrenceId+'"]');
+    await interval.getByText(plan.reason,{exact:true}).waitFor();
+    await interval.getByRole('button',{name:plan.entries[0].label,exact:true}).waitFor();
+    assert.equal(await interval.locator('textarea').count(),0);
     await close();
     await select('Oaths');await settings.getByLabel('Oath year').selectOption(oath.day.slice(0,4));
     const summary=settings.locator('.history-records summary').filter({hasText:'Oath '+oath.status+' · '+oath.day}).first();

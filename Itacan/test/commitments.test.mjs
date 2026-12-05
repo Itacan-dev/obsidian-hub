@@ -19,7 +19,15 @@ async function setup(t) {
   const state={tasks:[],history:[],sharedFolders:{[owner]:[source]}};
   const task=await taskAction(state,'save',{owner,title:'Calibrate',steps:[{text:'Check level'}]},library);
   const apply=(action,data,at=start)=>oathAction(state,action,{id:state.oath?.id,...data},library,at);
-  const take=(condition,extra={})=>apply('start',{owner,condition,taskIds:[task.id],...extra});
+  // These are pre-upgrade commitments read from a v1 work file.
+  const take=async(condition,extra={})=>{
+    const startsAt=extra.startsAt || new Date(start).toISOString();
+    const scheduled=Date.parse(startsAt)>start;
+    state.oath={id:crypto.randomUUID(),mode:'regular',status:scheduled?'scheduled':'active',owner,originalOwner:owner,condition,
+      day:'2026-09-07',timeZone:'UTC',startsAt,startedAt:scheduled?null:startsAt,rests:[],
+      taskIds:[task.id],selected:[{id:task.id,title:task.title}]};
+    if(condition==='duration')state.oath.endsAt=new Date(Date.parse(startsAt)+extra.minutes*minute).toISOString();
+  };
   return {state,task,library,owner,source,apply,take};
 }
 
@@ -61,7 +69,7 @@ test('timed Oath fulfils only by time; ending manual Oath supports deliberate Br
 });
 test('scheduled and interrupted sessions recover once without imposing restrictions',async t=>{
   const {state,task,apply,take}=await setup(t);
-  await assert.rejects(take('tasks',{mode:'strict'}),/Only Regular/);
+  await assert.rejects(apply('start',{mode:'strict'}),/Only Regular/);
   assert.equal(state.oath,undefined);
   const startsAt=new Date(start+minute).toISOString();
   await take('manual',{startsAt});

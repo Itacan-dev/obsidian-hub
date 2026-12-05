@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Phase 6.3b dated Plans, Planner and Regular Oath
+
+The [implementation and verification record](phase-6/implementation-6-3b/README.md) includes eight production renderer captures, deterministic timing and persistence checks, forced-process recovery, normal early quit with a failed save and retry, scoped file access and launcher asset correspondence. The [measured transitions](phase-6/implementation-6-3b/results.json) distinguish the original pledge from the effective Plan after a handoff. The [Windows launcher receipt](phase-6/implementation-6-3b/launcher.json) lists the three served asset hashes for independent comparison.
+
 ## Phase 6.2 · Calendar and Progress · 5 December 2026
 
 The same built renderer opened the everyday task Calendar and the controlled external-event Agenda. The latter preserved a browsed date through synchronization, leap-day midnight and expansion. Genuine saved reports exercised the rolling count, zero-intensity access, two workspace scopes, historical backfill and annual navigation. Both Classic themes, working Settings destinations, live motion reduction, interrupted panel switches, provisional tracks and independent adjustment trials are recorded in the [Phase 6.2 review](phase-6/implementation-6-2/README.md). [Renderer measurements](phase-6/implementation-6-2/results.json) · [Everyday launcher](phase-6/implementation-6-2/launcher.json)

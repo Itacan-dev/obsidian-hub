@@ -68,7 +68,8 @@ export async function statistics(ctx) {
     const edited=new Set(events.filter(e=>e.action==='edited' && !e.removed && surviving.has(e.path)).map(e=>e.path));
     chart(noteCard,created.map(n=>({day:n.day,series:0})),start,end,['Notes created']);
     noteCard.append(el('p','',inventory.length+' notes currently in library scope · '+edited.size+' edited in period'));
-    const oathCard=card('Oaths'),sessions=oaths.filter(visible);
+    const oathCard=card('Oaths'),sessions=oaths.filter(r=>period(r) && (scope.value===all ||
+      (r.pledgedEntries ? r.pledgedEntries.some(entry=>entry.owner===scope.value) : r.owner===scope.value && !r.removedWorkspace)));
     const totalTime=sessions.reduce((ms,o)=>ms+(o.activeMs || 0),0);
     oathCard.append(el('p','',sessions.filter(o=>o.startedAt).length+' started · '+Math.round(totalTime/60000)+' min committed'),
       el('p','', ['fulfilled','broken','interrupted','missed','cancelled'].map(s=>sessions.filter(o=>o.status===s).length+' '+s).join(' · ')));

@@ -1,0 +1,20 @@
+{
+  "launcher": "Open Itacan.cmd",
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan",
+  "freshProfile": true,
+  "library": "Bundled Field Library (disposable copy)",
+  "sequence": [
+    "Expand Workspaces with Enter",
+    "ArrowRight to Progress",
+    "Select annual Progress with Space",
+    "ArrowRight to Tasks",
+    "Select Tasks with Space",
+    "Collapse Tasks with Enter"
+  ],
+  "focus": "Expand Tasks",
+  "served": {
+    "app.js": "57e3db4707449f4ff085a26ce0a3f637a2b7113f772257239c94c4a7abe01b04",
+    "app.css": "fa942d5d0af9fb509e0c188a1481d300b3846e2db3443d0209053246bdd33b3e",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

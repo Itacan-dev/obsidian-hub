@@ -1,4 +1,4 @@
-const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, nativeTheme, protocol, session, shell } = require('electron');
+const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, nativeTheme, protocol, session, shell, powerMonitor } = require('electron');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { openLibrary, atomicReplace, imageTypes } = require('./library.cjs');
@@ -6,7 +6,9 @@ const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const { LibrarySearch } = require('./search.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
-const { oathAllows } = require('./oath.cjs');
+const { oathAllows, oathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
+const { allowsLayout } = require('../contracts/oath-layout.cjs');
+const { nextPlanBoundary } = require('./plan.cjs');
 const { audioPath, audioTypes } = require('./music.cjs');
 const { createReadStream } = require('node:fs');
 const { Readable } = require('node:stream');
@@ -41,7 +43,7 @@ async function serve(request) {
     if (media && url.hostname === 'app') relative = relative.slice(6);
     let file, type;
     if (url.hostname === 'audio') {
-      if (!library || url.searchParams.get('library') !== library.session || !oathAllows(work?.latest || {},relative)) return new Response(null,{status:404});
+      if (!library || !work?.latest || url.searchParams.get('library') !== library.session || !oathAllows(work.latest,relative)) return new Response(null,{status:404});
       file = await audioPath(library,relative);
       const {size} = await fs.stat(file);
       const range = request.headers.get('range');
@@ -61,12 +63,12 @@ async function serve(request) {
     if (url.hostname === 'image' || media) {
       type = imageTypes[path.extname(relative).toLowerCase()];
       if (!type && media && /\.pdf$/i.test(relative)) type = 'application/pdf';
-      if (!type || !library || url.searchParams.get('library') !== library.session) return new Response(null, { status: 404 });
+      if (!type || !library || !work?.latest || url.searchParams.get('library') !== library.session) return new Response(null, { status: 404 });
       if (url.hostname === 'image' && managedArtwork.test(relative)) {
         const state = work?.latest;
-        const activeOwner = state?.oath?.status === 'active' ? state.oath.owner : '';
+        const owners = state.oath?.status === 'active' ? oathOwners(state.oath) : null;
         const allowed = state?.projectCategories?.some(category => category.artwork === relative &&
-          (!activeOwner || state.projectCategoriesByPath?.[activeOwner] === category.id));
+          (!owners || owners.some(owner=>state.projectCategoriesByPath?.[owner] === category.id)));
         if (!allowed) return new Response(null,{status:403});
         file = await artworkPath(library,relative);
       } else {
@@ -97,12 +99,32 @@ async function serve(request) {
   } catch { return new Response(null, { status: 404 }); }
 }
 
+function visibleWork(state) {
+  if (state?.oath?.status !== 'active') return state;
+  const allowedRecord = record=>oathAllows(state,record.owner);
+  return {...state,tasks:state.tasks.filter(task=>oathAllowsTask(state,task)),
+    reports:state.reports?.filter(allowedRecord),activity:state.activity?.filter(allowedRecord),
+    presets:state.presets?.filter(p=>allowsLayout(state,p.layout)),
+    history:[],oathHistory:state.oathHistory?.filter(record=>
+      record.model==='plan-time' ? record.pledgedEntries.every(item=>oathAllows(state,item.owner)) : allowedRecord(record))};
+}
+
 function handle(channel, action) {
   ipcMain.handle(channel, async (event, ...args) => {
     if (event.sender !== win?.webContents || event.senderFrame !== win.webContents.mainFrame ||
         event.senderFrame.url !== appURL) throw Error('Unknown window.');
-    try { return { value: await action(...args) }; }
-    catch (error) { return { error: error.message || 'The operation failed.' }; }
+    const previousStore=work, previousRevision=work?.latest?.revision;
+    try {
+      const value = await action(...args);
+      if (value?.state?.oath) return {value:{...value,state:visibleWork(value.state)}};
+      return {value:value?.oath ? visibleWork(value) : value};
+    }
+    catch (error) {
+      if (work && work===previousStore && work.latest?.revision!==previousRevision && !win.isDestroyed()) {
+        win.webContents.send('work-changed',work.library.session);
+      }
+      return {error:error.message || 'The operation failed.'};
+    }
   });
 }
 
@@ -127,10 +149,55 @@ async function start() {
     }
   }
   const drafts = new DeviceDrafts(app.getPath('userData'));
+  let recoverySession;
+  let deadlineTimer, lastScope, oathFullscreen = false, beforeFullscreen = false;
+  function refreshClock(state) {
+    clearTimeout(deadlineTimer);
+    const oath = state.oath;
+    const active = oath?.status === 'active';
+    const scope = JSON.stringify(active ? [oath.id,oathOwners(oath),oath.files,state.sharedFolders] : null);
+    if (scope !== lastScope) { search.clear(); lastScope = scope; }
+    if (win && !win.isDestroyed() && active !== oathFullscreen) {
+      if (active) beforeFullscreen = win.isFullScreen();
+      oathFullscreen = active;
+      win.setFullScreen(active || beforeFullscreen);
+    }
+    const oathAt = oath?.status === 'scheduled' ? oath.startsAt : oath?.restUntil || (!oath?.fulfilledAt && oath?.endsAt);
+    const now = Date.now();
+    const at = Math.min(nextPlanBoundary(state,now), oathAt ? Date.parse(oathAt) : Infinity);
+    if (Number.isFinite(at)) {
+      // An awake system's wall clock can change while a monotonic timeout is pending.
+      // Re-arm the same timer without reading the work file until its boundary is due.
+      deadlineTimer = setTimeout(()=>{
+        if (Date.now()>=at) void wake();
+        else if (work?.latest) refreshClock(work.latest);
+      },Math.min(60000,Math.max(1,at-now)));
+      deadlineTimer.unref();
+    }
+  }
+  async function wake() {
+    const store = work;
+    if (!store?.latest || !win || win.isDestroyed()) return;
+    try {
+      await store.transaction();
+      if (work === store && !win.isDestroyed()) win.webContents.send('work-changed',store.library.session);
+    } catch (error) {
+      if (work !== store || win.isDestroyed()) return;
+      clearTimeout(deadlineTimer);
+      deadlineTimer = setTimeout(wake,5000);
+      win.webContents.send('library-notice',error.message);
+    }
+  }
   function checked(id,file) {
     const selected = current(id);
-    if (!oathAllows(work?.latest || {},file)) throw Error('This item is outside your active Oath.');
+    if (!work?.latest || !oathAllows(work.latest,file)) throw Error('This item is outside your active Oath.');
     return selected;
+  }
+  function readableSource(id,file) {
+    // Recovery can browse portable files when this session has never had readable work metadata.
+    // If metadata fails during use, the last known Oath still governs these reads.
+    if (recoverySession===id && !work?.latest) return current(id);
+    return checked(id,file);
   }
   function checkExternal() {
     if (work?.latest?.oath?.status === 'active') throw Error('Finish or break the active Oath before opening an external shortcut.');
@@ -138,7 +205,10 @@ async function start() {
   protocol.handle('itacan', serve);
   session.defaultSession.setPermissionRequestHandler((_contents, _permission, reply) => reply(false));
   session.defaultSession.setPermissionCheckHandler(() => false);
-  handle('home', async () => ({ library: library ? await library.home() : null, message: startupMessage }));
+  handle('home', async () => {
+    if (library && !work?.latest) await currentWork(library.session).transaction().catch(()=>{});
+    return { library: library ? await library.home() : null, message: startupMessage };
+  });
   handle('choose-library', async mode => {
     if (['active','rest'].includes(work?.latest?.oath?.status)) throw Error('Finish or break the active Oath before switching libraries.');
     const sample = mode === 'sample';
@@ -152,32 +222,54 @@ async function start() {
     await atomicReplace(settingsFile, JSON.stringify({ directory: next.root }, null, 2) + '\n');
     search.clear();
     library = next;
+    clearTimeout(deadlineTimer);
     work = null;
+    await currentWork(next.session).transaction().catch(()=>{});
     startupMessage = '';
     return overview;
   });
   function currentWork(id) {
     const selected = current(id);
-    if (work?.library !== selected) work = new LibraryWork(selected, () => nativeTheme.shouldUseDarkColors);
+    if (work?.library !== selected) work = new LibraryWork(selected, () => nativeTheme.shouldUseDarkColors, {
+      onState: state => { if (work?.library === selected) refreshClock(state); }
+    });
     return work;
   }
   installDeviceShortcuts({handle:(channel,action)=>handle(channel,(...args)=>{
     if(channel==='launch-device-app') checkExternal();
     return action(...args);
   }),app,dialog,shell,window:()=>win});
-  handle('search', (id,request)=>search.query(current(id),work?.latest || {},request,
+  handle('search', (id,request)=>{
+    const selected = current(id);
+    if (!work?.latest) throw Error('Open the library before searching.');
+    return search.query(selected,work.latest,request,
     request.phase === 'content' && request.stream ? matches=>{
       if (library?.session === id && !win.isDestroyed()) win.webContents.send('search-matches',id,request.token,matches);
-    } : undefined));
+    } : undefined);
+  });
   handle('cancel-search', (id,token)=>{current(id);search.cancel(token);});
   handle('get-draft',(id,file)=>drafts.get(checked(id,file),file));
-  handle('put-draft',(id,file,draft)=>drafts.put(current(id),file,draft));
+  handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft));
   handle('document-path',async (id,file)=>{
     const selected = checked(id,file);
     return selected.relativePath(await selected.documentPath(file));
   });
-  handle('statistics-notes',id=>statisticsNotes(current(id)));
-  handle('work-read', id => currentWork(id).transaction());
+  handle('statistics-notes',id=>{
+    const selected = current(id);
+    if (!work?.latest || work.latest.oath?.status === 'active') throw Error('Library-wide Statistics are unavailable during an active Oath.');
+    return statisticsNotes(selected);
+  });
+  handle('work-read', async id => {
+    const store=currentWork(id);
+    try {
+      const state=await store.transaction();
+      if (recoverySession===id) recoverySession=undefined;
+      return state;
+    } catch (error) {
+      if (store===work && !store.latest) recoverySession=id;
+      throw error;
+    }
+  });
   for (const group of ['task','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox']) {
     handle(group+'-operation',(id,action,data)=>currentWork(id).command(group,action,data));
   }
@@ -189,10 +281,10 @@ async function start() {
   handle('copy-item',(id,source,parent)=>copyItem(currentWork(id),source,parent));
   handle('copy-paths',async (id,paths)=>{
     const library = current(id);
-    for (const path of paths) await library.resolve(path);
+    for (const path of paths) await checked(id,path).resolve(path);
     clipboard.writeText(paths.join('\n'));
   });
-  handle('reveal-item',async(id,path)=>shell.showItemInFolder(await current(id).resolve(path)));
+  handle('reveal-item',async(id,path)=>shell.showItemInFolder(await readableSource(id,path).resolve(path)));
   handle('capture-files', async (id) => {
     const selected = await dialog.showOpenDialog(win, {title:'Capture files', properties:['openFile','multiSelections']});
     const store = currentWork(id);
@@ -202,10 +294,14 @@ async function start() {
   handle('stage-files', (id, files) => captureFiles(currentWork(id), files, '', true));
   handle('file-text', (id, data) => fileText(currentWork(id), data));
   handle('resolve-attachment', (id, capture, parent, staged) => resolveAttachment(currentWork(id), capture, parent, staged));
-  handle('entries', (id, folder, times) => checked(id,folder).entries(folder,2,times));
+  handle('entries', (id, folder, times) => readableSource(id,folder).entries(folder,2,times));
   handle('create', (id, parent, name, kind, text) => createItem(currentWork(id), parent, name, kind, text));
-  handle('read-note', (id, file) => checked(id,file).readNote(file));
-  handle('resolve-layout', (id, layout) => current(id).resolveLayout(layout));
+  handle('read-note', (id, file) => readableSource(id,file).readNote(file));
+  handle('resolve-layout', (id, layout) => {
+    const selected = current(id);
+    if (!work?.latest || !allowsLayout(work.latest,layout)) throw Error('This preset includes content outside the active Oath.');
+    return selected.resolveLayout(layout);
+  });
   handle('open-attachment', async (id, file) => {
     checkExternal();
     const problem = await shell.openPath(await checked(id,file).attachmentPath(file));
@@ -222,7 +318,8 @@ async function start() {
   handle('close-answer', allowed => {
     if (!closeRequested) return;
     closeRequested = false;
-    closeApproved = allowed === true;
+    const oath = work?.latest?.oath;
+    closeApproved = allowed === true && !(oath?.model === 'plan-time' && !oath.fulfilledAt);
     if (closeApproved) win.close();
   });
 
@@ -232,36 +329,24 @@ async function start() {
       preload: path.join(__dirname, 'preload.cjs'), sandbox: true, contextIsolation: true, nodeIntegration: false, webviewTag: false
     } });
   rememberWindowBounds(app,win);
-  let oathFullscreen = false, beforeFullscreen = false;
-  const refreshOath = () => {
-    const active = work?.latest?.oath?.status === 'active';
-    if (!win || win.isDestroyed() || active === oathFullscreen) return;
-    if (active) beforeFullscreen = win.isFullScreen();
-    oathFullscreen = active;
-    win.setFullScreen(active || beforeFullscreen);
-  };
   win.on('leave-full-screen',()=>{ if (oathFullscreen) win.setFullScreen(true); });
-  const tick = setInterval(async () => {
-    const oath = work?.latest?.oath;
-    const boundary = oath?.status === 'scheduled' ? oath.startsAt : oath?.restUntil || oath?.endsAt;
-    if (!boundary || Date.parse(boundary) > Date.now() || work.ticking) return refreshOath();
-    const store = work;
-    store.ticking = true;
-    try {
-      const prev = store.latest.revision;
-      const state = await store.transaction();
-      if (work === store && prev !== state.revision && !win.isDestroyed()) win.webContents.send('work-changed',store.library.session);
-    } catch (error) { console.error('Oath clock:',error.message); }
-    finally { store.ticking = false; refreshOath(); }
-  },1000);
-  tick.unref();
-  win.on('closed',()=>clearInterval(tick));
+  powerMonitor.on('resume',wake);
+  win.on('focus',wake);
+  win.on('closed',()=>{
+    clearTimeout(deadlineTimer);
+    powerMonitor.removeListener('resume',wake);
+  });
   win.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   win.webContents.on('will-navigate', event => event.preventDefault());
   win.on('close', event => {
-    if (closeApproved || win.webContents.isCrashed() || win.webContents.isLoadingMainFrame()) return;
+    if (closeApproved || win.webContents.isCrashed()) return;
     event.preventDefault();
-    if (!closeRequested) { closeRequested = true; win.webContents.send('request-close'); }
+    if (!closeRequested) {
+      closeRequested = true;
+      const request = () => win.webContents.send('request-close');
+      if (win.webContents.isLoadingMainFrame()) win.webContents.once('did-finish-load',request);
+      else request();
+    }
   });
   Menu.setApplicationMenu(Menu.buildFromTemplate([
     ...(process.platform === 'darwin' ? [{ role: 'appMenu' }] : []),

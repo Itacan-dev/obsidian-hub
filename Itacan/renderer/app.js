@@ -23,6 +23,8 @@ import preferences from '../contracts/preferences.cjs';
 import { settingsDialog, applyPreferences, matchCommand } from './settings/settings.js';
 import { musicButton } from './music/music.js';
 import { oathControl, confirmBreak } from './oath/oath.js';
+import oathScope from '../contracts/oath-scope.cjs';
+import oathLayouts from '../contracts/oath-layout.cjs';
 
 const api = window.itacan;
 const frame = document.querySelector('#application');
@@ -41,18 +43,31 @@ const ctx = {
   get documents() { return documents; },
   get layout() { return layout || state?.lastLayout; },
   report,
+  allowsPath: path=>allowed(path),
+  allowsTask: task=>oathScope.oathAllowsTask(state,task),
+  oathOwners: ()=>oathScope.oathOwners(state?.oath),
+  oathRoots: ()=>ctx.oathOwners().flatMap(owner=>[owner,...ctx.workspaces.attachments(owner)]),
   observeWorkspace: path=>observeWorkspace(ctx,ctx.workspaces.contextFor(path,screen?.owner || ctx.layout?.workspace)),
   noteBreadcrumb: () => navigation('desk'),
   install(next, group, action, id) {
     if ((next.revision || 0) < (state?.revision || 0)) return;
-    const wasActive = state?.oath?.status === 'active';
+    const previousOath = state?.oath;
     state = next;
     if (group === 'settings' || !group) applyPreferences(state.settings,library.session);
     screen?.refresh?.(group, action, id);
     if (mode) navigation(mode);
-    if (!wasActive && state.oath?.status === 'active') {
-      layout = null;
-      setTimeout(()=>ctx.openFolder(state.oath?.owner || state.lastFolder),0);
+    document.dispatchEvent(new Event('itacan-work-updated'));
+    if (state.oath?.status === 'active') {
+      const outside = mode==='desk' && !oathLayouts.allowsLayout(state,layout) || mode==='folder' && !allowed(screen?.owner);
+      if (outside) {
+        screen?.dispose?.();
+        screen = null;
+        view.replaceChildren();
+        layout = null;
+      }
+      if (state.oath.model!=='plan-time' && (previousOath?.status!=='active' || outside)) {
+        setTimeout(()=>ctx.openFolder(state.oath?.owner || state.lastFolder),0);
+      } else if (outside) setTimeout(()=>ctx.refresh(),0);
     }
   },
   async reloadWork() {
@@ -62,6 +77,9 @@ const ctx = {
   },
   ...workOperations(async (group, action, data) => {
     const session = library.session;
+    if (group==='oath' && ['start','update'].includes(action) && documents) {
+      await Promise.all([...documents.open.values()].filter(buffer=>buffer.dirty).map(buffer=>buffer.backups));
+    }
     const next = await api[group](session,action,data);
     if (session !== library?.session || (next.revision || 0) < (state?.revision || 0)) return state;
     if (group === 'task') {
@@ -84,7 +102,7 @@ const ctx = {
     const restored = await api.resolveLayout(library.session, preset.layout);
     if ((restored.workspace && !allowed(restored.workspace)) || restored.panes.some(p=>p.tabs.some(file=>!allowed(file)))) throw Error('This preset includes content outside the active Oath.');
     const retained = new Set(restored.panes.flatMap(p => p.tabs));
-    const closing = [...documents.open.values()].filter(b => !retained.has(b.path));
+    const closing = [...documents.open.values()].filter(b => allowed(b.path) && !retained.has(b.path));
     if (!await documents.allowClose(closing)) return;
     const explorer = restored.explorer;
     if (explorer && restored.folder) await ctx.workspaces.saveExplorer({...explorer,path:restored.workspace || restored.folder.split('/').slice(0,2).join('/')});
@@ -117,8 +135,7 @@ const music = musicButton(ctx);
 api.onNotice(report);
 api.onWorkChanged(id=>{ if (library?.session===id) ctx.reloadWork().catch(report); });
 function allowed(path) {
-  const oath = state?.oath;
-  return oath?.status !== 'active' || ctx.workspaces.contextFor(path,oath.owner) === oath.owner;
+  return oathScope.oathAllows(state || {},path);
 }
 tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
   quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',async()=>{
@@ -149,9 +166,9 @@ function navigation(kind) {
   const desk = ctx.layout;
   const dashboard = kind === 'home' || kind === 'folder';
   for (const [control, current, available] of [
-    [homeButton, kind === 'home', state?.oath?.status !== 'active'],
-    [workspaceButton, kind === 'folder', kind === 'desk' ? desk?.folder : state?.lastFolder],
-    [fileButton, kind === 'desk', lastDesk()?.panes[lastDesk().active]?.file]
+    [homeButton, kind === 'home', state?.oath?.status !== 'active' || state.oath.model==='plan-time'],
+    [workspaceButton, kind === 'folder', (kind === 'desk' ? desk?.folder : state?.lastFolder) && allowed(kind === 'desk' ? desk.folder : state.lastFolder)],
+    [fileButton, kind === 'desk', lastDesk()?.panes[lastDesk().active]?.file && oathLayouts.allowsLayout(state,lastDesk())]
   ]) {
     control.disabled = !available || current && !dashboard;
     control.classList.toggle('primary',current && dashboard);
@@ -170,14 +187,17 @@ async function navigate(route) {
   frame.inert = true;
   try {
     document.querySelector('#message').hidden = true;
-    if (state?.oath?.status === 'active' && (route.kind === 'home' || route.path && !allowed(route.path))) {
+    if (state?.oath?.model==='plan-time' && route.path && !allowed(route.path)) {
+      throw Error('This item is outside the active Oath.');
+    }
+    if (state?.oath?.status === 'active' && state.oath.model!=='plan-time' && (route.kind === 'home' || route.path && !allowed(route.path))) {
       report('Your active Oath is scoped to '+state.oath.owner+'.');
       route = {kind:'folder',path:state.oath.owner,workspace:state.oath.owner};
     }
     let next;
     if(screen?.snapshot && ['home','folder','choose'].includes(route.kind)) {
       const captured=screen.snapshot();
-      if (JSON.stringify(captured)!==JSON.stringify(state.lastLayout)) await ctx.presets.remember({layout:captured});
+      if (oathLayouts.allowsLayout(state,captured) && JSON.stringify(captured)!==JSON.stringify(state.lastLayout)) await ctx.presets.remember({layout:captured});
     }
     if (route.kind === 'choose' || route.kind === 'home' || route.kind === 'desk' && !ctx.layout?.panes.some(p => p.file)) {
       let selected;
@@ -231,14 +251,14 @@ async function navigate(route) {
     else {
       const { addTab, deskView } = await import('./workspace/desk.js');
       if (!layout) {
-        layout = state.lastLayout ? await api.resolveLayout(library.session, state.lastLayout) :
+        layout = state.lastLayout && oathLayouts.allowsLayout(state,state.lastLayout) ? await api.resolveLayout(library.session, state.lastLayout) :
           { active: 0, panes: [{ tabs: [], file: '', edit: false }] };
-        if (state.lastLayout && JSON.stringify(layout) !== JSON.stringify(state.lastLayout)) {
+        if (state.lastLayout && oathLayouts.allowsLayout(state,state.lastLayout) && JSON.stringify(layout) !== JSON.stringify(state.lastLayout)) {
           await ctx.presets.remember({ layout });
         }
       }
-      if (state.oath?.status === 'active' && layout.panes.some(p=>p.tabs.some(path=>!allowed(path)))) {
-        layout = {active:0,panes:[{file:'',tabs:[],edit:false}],workspace:state.oath.owner,folder:state.oath.owner};
+      if (!oathLayouts.allowsLayout(state,layout)) {
+        layout = {active:0,panes:[{file:'',tabs:[],edit:false}]};
         if (screen?.syncDesk) {screen.dispose();screen=null;}
       }
       if (route.kind === 'note') {
@@ -307,20 +327,26 @@ document.addEventListener('keydown',event=>{
   }
 });
 api.onRequestClose(async () => {
-  if (navigating || document.querySelector('dialog[open]')) return api.answerClose(false);
+  if (navigating) return api.answerClose(false);
+  if (document.querySelector('dialog[open]') && state?.oath?.model!=='plan-time') return api.answerClose(false);
   navigating = true;
   frame.inert = true;
   try {
-    if (['active','rest'].includes(state?.oath?.status) && !await confirmBreak(ctx)) return api.answerClose(false);
-    if (documents && !await documents.allowClose()) return api.answerClose(false);
+    if (library && !recovering) await ctx.reloadWork();
+    const oath=state?.oath;
+    if (['active','rest'].includes(oath?.status) && !oath.fulfilledAt && !await confirmBreak(ctx,{closing:true})) return api.answerClose(false);
+    for (const modal of [...document.querySelectorAll('dialog[open]')].reverse()) {
+      if (modal.open && !await modal.dismissForExit?.()) return api.answerClose(false);
+    }
+    if (documents && !await documents.allowClose([...documents.open.values()].filter(buffer=>allowed(buffer.path)))) return api.answerClose(false);
     if (screen?.snapshot) {
       const captured=screen.snapshot();
-      if(JSON.stringify(captured)!==JSON.stringify(state.lastLayout))await ctx.presets.remember({layout:captured});
+      if(oathLayouts.allowsLayout(state,captured) && JSON.stringify(captured)!==JSON.stringify(state.lastLayout))await ctx.presets.remember({layout:captured});
     }
     if (library && !recovering) {
       state=await api.work(library.session);
       const day=localDay();
-      const pending=pendingWorkspaces(ctx,day);
+      const pending=pendingWorkspaces(ctx,day).filter(allowed);
       if (pending.length && !await progressEditor(ctx,day,null,{pending})) return api.answerClose(false);
     }
     await api.answerClose(true);

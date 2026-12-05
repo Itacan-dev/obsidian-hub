@@ -72,7 +72,7 @@ async function prepareFiling(library,raw,state,target,original,written) {
   });
 }
 
-async function recoverMove(library) {
+async function recoverMove(library,expectWorkFile=false) {
   if (await fs.realpath(library.root) !== library.root) throw Error('The library moved. Choose its folder again.');
   const file = path.join(library.root,journalName);
   const raw = await regularText(file);
@@ -93,11 +93,18 @@ async function recoverMove(library) {
   }
   const work = path.join(library.root,'itacan-work.json');
   const stored = await regularText(work);
+  if (expectWorkFile && stored===null) throw ambiguous();
   if (applied) {
     try { validateStoredWork(JSON.parse(p.after)); }
     catch { throw ambiguous(); }
     if (stored !== p.after) {
       if (digest(stored) !== p.before) throw ambiguous();
+      // The digest ties this journal to its original bytes. Also verify the
+      // current reader supports them before replacing any existing work file.
+      if (stored !== null) {
+        try { validateStoredWork(JSON.parse(stored)); }
+        catch { throw ambiguous(); }
+      }
       await atomicReplace(work,p.after,undefined,async () => {
         if (stored !== await regularText(work)) throw ambiguous();
       });

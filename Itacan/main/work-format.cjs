@@ -1,5 +1,6 @@
 const {choices} = require('../contracts/preferences.cjs');
 const {managedArtwork} = require('./category-artwork.cjs');
+const {civilDay} = require('../contracts/plan-time.cjs');
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const text = value => typeof value === 'string';
 const strings = value => Array.isArray(value) && value.every(text);
@@ -21,12 +22,15 @@ function plan(value) {
   const day = new Date(value.day + 'T00:00:00Z');
   if (!Number.isFinite(+day) || day.toISOString().slice(0,10) !== value.day) return false;
   // Version 0.2 Plans only had id, day, note and entries before they finished.
-  if ([value.started,value.endsAt,value.finished].some(at => at !== undefined && !timestamp(at))) return false;
+  if ([value.started,value.endsAt,value.finished,value.assignedAt,value.recordedAt].some(at => at !== undefined && !timestamp(at))) return false;
+  if (value.revision !== undefined && (!Number.isSafeInteger(value.revision) || value.revision<0) ||
+      value.occurrenceId !== undefined && !text(value.occurrenceId)) return false;
   return Array.isArray(value.entries) && value.entries.every(entry => record(entry) && text(entry.id) &&
     ['task','note','file','workspace'].includes(entry.kind) && text(entry.ref) && text(entry.label));
 }
 
 function oath(value) {
+  if (value?.model==='plan-time') return require('./oath.cjs').validateTimeOath(value,!!value.endedAt);
   return record(value) && text(value.id) && text(value.owner) && text(value.day) && timestamp(value.startsAt) &&
     ['manual','duration','tasks'].includes(value.condition) && strings(value.taskIds) &&
     Array.isArray(value.selected) && value.selected.every(task => record(task) && text(task.id) && text(task.title)) &&
@@ -34,9 +38,16 @@ function oath(value) {
       (rest.end === undefined || timestamp(rest.end))) &&
     (value.startedAt == null || timestamp(value.startedAt)) && (value.endsAt === undefined || timestamp(value.endsAt));
 }
+function scheduledPlan(value) {
+  if (!plan(value) || !timestamp(value.assignedAt) || value.assignedAt!==new Date(value.assignedAt).toISOString() ||
+      typeof value.timeZone!=='string' || value.started!=null || value.endsAt!=null ||
+      !Number.isSafeInteger(value.revision) || !value.entries.length && !value.note.trim()) return false;
+  try {return civilDay(Date.parse(value.assignedAt),value.timeZone)===value.day;}
+  catch {return false;}
+}
 
 function validateStoredWork(state) {
-  if (!record(state) || state.version !== 1 || !Array.isArray(state.tasks) || !Array.isArray(state.inbox)) throw Error('Unknown library work format.');
+  if (!record(state) || ![1,2].includes(state.version) || !Array.isArray(state.tasks) || !Array.isArray(state.inbox)) throw Error('Unknown library work format.');
   function invalid(field) { throw Error('Invalid library ' + field + '. Preserve the work file for recovery.'); }
   const categories = state.projectCategories === undefined ? [] : state.projectCategories;
   if (!Array.isArray(categories) || categories.some(category => !record(category) || !text(category.id) || !category.id ||
@@ -56,6 +67,17 @@ function validateStoredWork(state) {
   }
   if (state.lastLayout != null && !validLayout(state.lastLayout)) invalid('last layout');
   if (state.plan != null && !plan(state.plan)) invalid('Plan');
+  if (state.version === 2) {
+    if (!Array.isArray(state.scheduledPlans) || state.scheduledPlans.some((p,i)=>!scheduledPlan(p) ||
+        i>0 && state.scheduledPlans[i-1].assignedAt>p.assignedAt)) invalid('scheduled Plans');
+    const editable = [state.plan,...state.scheduledPlans].filter(Boolean);
+    if (new Set(editable.map(p=>p.id)).size!==editable.length) invalid('duplicate Plan IDs');
+    const starts = editable.map(p=>p.assignedAt || p.started).filter(Boolean).map(Date.parse);
+    if (new Set(starts).size!==starts.length) invalid('duplicate Plan starts');
+    if (state.oath && (state.oath.model!=='plan-time' || state.oath.planId!==state.plan?.id)) invalid('bound Oath');
+  } else if (state.oath?.model==='plan-time' || state.scheduledPlans!==undefined) invalid('work format version');
+  if (state.lifecycleReceipts!==undefined && (!Array.isArray(state.lifecycleReceipts) ||
+      state.lifecycleReceipts.some(receipt=>!record(receipt) || !text(receipt.id) || !text(receipt.digest)))) invalid('lifecycle receipts');
   if (state.oath != null && (!oath(state.oath) || !['scheduled','active','rest'].includes(state.oath.status) ||
       state.oath.status === 'rest' && (!timestamp(state.oath.restUntil) || !state.oath.rests.length))) invalid('Oath');
   const capture = item => record(item) && text(item.id) && (text(item.text) || text(item.name));

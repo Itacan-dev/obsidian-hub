@@ -10,6 +10,7 @@ import { fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
 import { resizeDivider } from './divider.js';
 import { workspaceName } from './context.js';
+import {addToCurrentPlan} from '../plan/plan-actions.js';
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
@@ -186,9 +187,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   function fileOptions(entry) {
     const paths=[...selected];
     const files=entries.filter(e=>selected.has(e.path) && (e.kind==='note' || e.openable));
-    const items = [{label:'Add selected files to plan',disabled:!files.length,run:()=>ctx.plans.addMany({
-      items:files.map(e=>({kind:e.kind,ref:e.path}))
-    })}];
+    const active=ctx.plans.current();
+    const items = [{label:'Add selected files to plan',disabled:!files.length,
+      run:()=>addToCurrentPlan(ctx,files.map(e=>({kind:e.kind,ref:e.path})),active)}];
     if (paths.length===1) {
       if (entry.kind==='note' || entry.openable) items.push(...placements(ctx,entry,owner));
       else items.push({label:'Open',run:()=>open(entry),disabled:entry.kind==='file' && !entry.openable});

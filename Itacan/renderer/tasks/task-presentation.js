@@ -76,7 +76,7 @@ function partition(task,priorities,now){
 function eligibleTasks(ctx,owner,priorities){
   const {oath,selected}=priorities;
   return ctx.tasks.list().filter(t=>(!owner || ctx.tasks.inWorkspace(owner,t)) &&
-    (oath?.status!=='active' || ctx.tasks.inWorkspace(oath.owner,t)) &&
+    (oath?.status!=='active' || ctx.allowsTask(t)) &&
     (owner || selected.has(t.id) || ctx.workspaces.status(t.owner)==='Active'));
 }
 export function hasTaskWorkspaceGroups(ctx) {

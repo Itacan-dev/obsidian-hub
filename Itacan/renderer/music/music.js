@@ -10,8 +10,7 @@ export function musicButton(ctx) {
   if(savedVolume!==null && Number.isFinite(+savedVolume))player.volume=Math.max(0,Math.min(1,+savedVolume));
   let playingPath='',session,renderTransport,renderList,status='';
   function allowed(path) {
-    const oath=ctx.oaths.current();
-    return oath?.status!=='active' || ctx.workspaces.contextFor(path,oath.owner)===oath.owner;
+    return ctx.allowsPath(path);
   }
   function stop() {
     player.pause(); player.removeAttribute('src'); player.load(); playingPath='';status='';

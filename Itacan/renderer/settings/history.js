@@ -9,9 +9,11 @@ const empty={Tasks:'No task progress recorded.',Plans:'No historical plans.',Oat
 
 function oathDetails(record) {
   const details=el('details');
-  details.append(el('summary','','Oath '+record.status+' · '+record.day),el('p','muted',record.originalOwner || record.owner),
+  const pledged = record.pledgedEntries;
+  const owners = pledged ? [...new Set(pledged.map(e=>e.owner))].join(' · ') : record.originalOwner || record.owner;
+  details.append(el('summary','','Oath '+record.status+' · '+record.day),el('p','muted',owners),
     el('p','',record.condition==='duration'?'Fixed duration':record.condition==='manual'?'Until ended':'Until selected tasks are complete'),
-    el('p','',(record.selected || []).map(task=>task.title).join(' · ')),
+    el('p','',pledged ? pledged.map(e=>e.label).join(' · ') : (record.selected || []).map(task=>task.title).join(' · ')),
     el('small','muted',record.activeMs==null?'Active time unknown':Math.round(record.activeMs/60000)+' min committed'));
   return details;
 }
@@ -19,7 +21,8 @@ function oathDetails(record) {
 // Keep source navigation, snapshots and task editing on their existing production paths.
 export function historyPage(panel,ctx,leaveForSource) {
   const active=ctx.oaths.current();
-  const restricted=active?.status==='active' ? active.owner : '';
+  const restricted=active?.status==='active';
+  const permitted=restricted ? ctx.oathOwners() : [];
   const categories=(restricted?['Tasks','Oaths','Activity']:['Tasks','Plans','Oaths','Activity']).map(id=>({id}));
   const choices=choiceGroup('History category',next=>{
     if (category===next) return;
@@ -31,8 +34,9 @@ export function historyPage(panel,ctx,leaveForSource) {
   const all='All workspaces';
   const owners=[...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].map(w=>w.path);
   const initialScope=owners.includes(ctx.dashboardWorkspace)?ctx.dashboardWorkspace:all;
-  const scope=field(filters,'History workspace','select',restricted || initialScope,restricted?[restricted]:[all,...owners]);
-  scope.disabled=!!restricted;
+  const choicesForScope=restricted ? permitted.length ? permitted : ['No workspace in scope'] : [all,...owners];
+  const scope=field(filters,'History workspace','select',restricted ? choicesForScope[0] : initialScope,choicesForScope);
+  scope.disabled=restricted && choicesForScope.length===1;
   const thisYear=String(new Date().getFullYear());
   const years=[...new Set([thisYear,...ctx.oaths.history().map(r=>r.day?.slice(0,4)).filter(Boolean)])].sort().reverse();
   const year=field(filters,'Oath year','select',thisYear,years);
@@ -45,7 +49,8 @@ export function historyPage(panel,ctx,leaveForSource) {
     scope.parentElement.hidden=category==='Plans';
     year.parentElement.hidden=category!=='Oaths';
     const fragment=document.createDocumentFragment();
-    const matches=r=>scope.value===all || r.owner===scope.value && !r.removedWorkspace;
+    const matches=r=>scope.value===all || !r.removedWorkspace && (r.pledgedEntries ?
+      r.pledgedEntries.some(entry=>entry.owner===scope.value) : r.owner===scope.value);
     let rows;
     if (category==='Plans') rows=ctx.plans.history();
     else if (category==='Oaths') rows=ctx.oaths.history().filter(r=>r.day?.startsWith(year.value+'-') && matches(r));

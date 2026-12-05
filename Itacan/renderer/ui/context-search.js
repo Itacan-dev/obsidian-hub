@@ -40,7 +40,7 @@ export function contextSearch(ctx, scope) {
     const key=crypto.randomUUID(), session=ctx.library.session;
     token=key;
     const oath=ctx.oaths.current();
-    const allowed=oath?.status==='active' ? [oath.owner,...ctx.workspaces.attachments(oath.owner)] : null;
+    const allowed=oath?.status==='active' ? ctx.oathRoots() : null;
     const roots=scope ? [scope,...ctx.workspaces.attachments(scope)] : allowed;
     const inside=(path,folders)=>!folders || folders.some(folder=>path===folder || path?.startsWith(folder+'/'));
     const visible=path=>inside(path,roots) && inside(path,allowed);
@@ -70,7 +70,7 @@ export function contextSearch(ctx, scope) {
     }
     for(const task of ctx.tasks.list()) {
       if(scope && !ctx.tasks.inWorkspace(scope,task)) continue;
-      if(allowed && !ctx.tasks.inWorkspace(oath.owner,task)) continue;
+      if(allowed && !ctx.allowsTask(task)) continue;
       if([task.title,task.description].some(s=>s?.toLowerCase().includes(query)))
         match('Tasks',task.title,task.owner,()=>taskEditor(ctx,task));
     }

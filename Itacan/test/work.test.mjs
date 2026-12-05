@@ -7,6 +7,7 @@ import storage from '../main/library.cjs';
 import work from '../main/work.cjs';
 import files from '../main/files.cjs';
 import {taskInWorkspace} from '../contracts/workspace.cjs';
+import {oathReview} from '../contracts/oath-scope.cjs';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'itacan-work-'));
@@ -76,25 +77,33 @@ test('a captured Project task retains its owner through changes inside its attac
   assert.ok(taskInWorkspace(state,owner,task));
   assert.equal(taskInWorkspace(state,other,task),false);
   assert.equal(taskInWorkspace(state,resource,task),false);
-  const take=(workspace,id)=>store.command('oath','start',{owner:workspace,taskIds:[id],condition:'tasks'});
-  await assert.rejects(take(other,task.id),/selected workspace/);
-  await take(owner,task.id);
+  let plan=(await store.command('plan','start',{newId:crypto.randomUUID(),items:[{kind:'task',ref:task.id}],
+    operationId:crypto.randomUUID()})).plan;
+  const take=ids=>store.command('oath','start',{planId:plan.id,expectedRevision:plan.revision,entryIds:ids,review:oathReview(store.latest,plan,ids),
+    minutes:25,nextStart:null,operationId:crypto.randomUUID()});
+  await assert.rejects(take(['missing-entry']),/Selected items changed/);
+  const first=(await take([plan.entries[0].id])).oath;
   const moved=await files.moveItem(store,note,folder,'Methodology.md');
   const renamed=folder+'/Methodology.md';
   assert.equal(moved.state.tasks[0].owner,owner);
   assert.equal(moved.state.tasks[0].location,renamed);
-  await assert.rejects(files.moveItem(store,renamed,other,'Revised.md'),/Oath workspace/);
+  await assert.rejects(files.moveItem(store,renamed,other,'Revised.md'),/Oath/);
   await store.command('task','complete',{id:task.id,done:true});
-  assert.equal((await store.transaction()).oathHistory[0].owner,owner);
+  assert.equal((await store.transaction()).oath.id,first.id);
+  assert.equal((await store.command('oath','break',{id:first.id,operationId:crypto.randomUUID()})).oathHistory[0].owner,owner);
   const bulk=(await store.command('inbox','add',{text:'Second review'})).inbox;
   state=await store.command('task','captures',{ids:bulk.map(i=>i.id),path:renamed,owner});
   assert.equal(state.tasks[1].owner,owner);
   state=await store.command('task','save',{title:'Resource review',owner:resource,location:renamed});
   const physical=state.tasks[2];
   assert.ok(taskInWorkspace(state,other,physical));
-  await take(owner,physical.id);
-  await assert.rejects(store.command('workspace','detach',{project:owner,folder}),/selected tasks/);
+  await store.command('task','complete',{id:task.id,done:false});
+  plan=(await store.transaction()).plan;
+  plan=(await store.command('plan','add',{kind:'task',ref:physical.id,planId:plan.id,expectedRevision:plan.revision,operationId:crypto.randomUUID()})).plan;
+  const second=(await take(plan.entries.map(e=>e.id))).oath;
+  await assert.rejects(store.command('workspace','detach',{project:owner,folder}),/Oath/);
   await store.command('task','complete',{id:physical.id,done:true});
+  await store.command('oath','break',{id:second.id,operationId:crypto.randomUUID()});
   state=await store.command('workspace','detach',{project:owner,folder});
   assert.equal(state.tasks[0].missingLocation,renamed);
   assert.equal(state.tasks[0].owner,owner);
@@ -117,9 +126,9 @@ test('recurring capture task has one successor and finished Plan labels survive 
   assert.equal(state.inbox.length, 0);
   await assert.rejects(store.command('task', 'save', data), /resolved/);
   const id = state.tasks[0].id;
-  await store.command('plan', 'add', { kind: 'task', ref: id });
+  const {plan}=await store.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items:[{kind:'task',ref:id}]});
   for (let i = 0; i < 3; i++) await store.command('task', 'toggle', { id });
-  const finished = await store.command('plan', 'finish');
+  const finished = await store.command('plan','finish',{planId:plan.id,expectedRevision:plan.revision,operationId:crypto.randomUUID()});
   assert.equal(finished.tasks.length, 2);
   assert.equal(finished.tasks[1].due, '2026-04-12');
   assert.equal(finished.tasks[1].steps[0].done, false);
@@ -134,7 +143,7 @@ test('folder moves repair nested task, Plan and named layout references', async 
   const folder = await library.create(owner, 'Papers', 'folder');
   const file = await library.create(folder, 'Methods', 'note');
   await store.command('task', 'save', { title: 'Review', owner, location: file });
-  await store.command('plan', 'add', { kind: 'note', ref: file });
+  await store.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items:[{kind:'note',ref:file}]});
   const layout = { active: 0, panes: [{ file, tabs: [file], edit: true }] };
   await store.command('layout', 'preset', { name: 'Review desk', layout });
   await store.command('layout', 'remember', { layout });
@@ -194,16 +203,19 @@ test('a failed first write removes only the partially created note', async t => 
 
 
 test('a plan open at midnight can save its notes before the next day opens', async t => {
-  const {store} = await fixture(t);
-  const {plan} = await store.command('plan', 'start');
-  await store.transaction(state => { state.plan.day = '2000-01-01'; state.plan.endsAt=new Date(2000,0,2).toISOString(); });
-  await store.command('plan', 'note', {planId:plan.id, note:'Late observation'});
+  const {library} = await fixture(t);
+  let now=+new Date(2000,0,1,23,59);
+  const store=new work.LibraryWork(library,undefined,{now:()=>now});
+  const {plan} = await store.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID()});
+  now=+new Date(2000,0,2,0,0);
+  const target={planId:plan.id,expectedRevision:plan.revision};
+  await store.command('plan','note',{...target,operationId:crypto.randomUUID(),note:'Late observation'});
   const reopened = await store.transaction();
   assert.equal(reopened.plan, null);
   assert.equal(reopened.history[0].note, 'Late observation');
   assert.equal(reopened.history[0].day, '2000-01-01');
   assert.equal(reopened.history[0].finished,new Date(2000,0,2).toISOString());
-  await assert.rejects(store.command('plan','note',{planId:plan.id,note:'stale'}), /ended/);
+  await assert.rejects(store.command('plan','note',{...target,operationId:crypto.randomUUID(),note:'stale'}), /ended/);
 });
 
 test('daily ratings, reflections and report evidence survive later task and file changes', async t => {

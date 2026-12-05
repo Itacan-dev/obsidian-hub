@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const {validName} = require('./library.cjs');
+const {oathAllows} = require('../contracts/oath-scope.cjs');
 
 async function resourceFolder(library, folder, existing) {
   if (typeof folder !== 'string' || !/^Resources\/[^/]+\/[^/]+/.test(folder)) throw Error('Choose a folder inside a Resource.');
@@ -73,6 +74,18 @@ async function relinkDestination(library, {from,to}) {
 }
 
 async function workspaceAction(state, action, data, library) {
+  if (state.oath?.status === 'active' && ['attach','detach'].includes(action)) {
+    if (!oathAllows(state,data.project) || action==='attach' && !oathAllows(state,data.folder)) {
+      throw Error('This attachment is outside the active Oath.');
+    }
+    if (action==='detach' && state.oath.model==='plan-time' && state.oath.owners.includes(data.project) &&
+        state.tasks.some(task=>task.owner===data.project && state.oath.taskIds.includes(task.id) && within(task.location,data.folder))) {
+      throw Error('End the Oath before detaching a selected task source.');
+    }
+  }
+  if ([data.path,data.folder,data.workspace,...(data.expanded || [])].some(path=>path && !oathAllows(state,path))) {
+    throw Error('This workspace is outside the active Oath.');
+  }
   if (action==='attach' || action==='detach') return setAttachment(state,action,data,library);
   await library.resolve(data.path);
   if (action==='visit') {

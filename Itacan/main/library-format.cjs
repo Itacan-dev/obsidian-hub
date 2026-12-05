@@ -26,4 +26,22 @@ async function protectFormat(library, raw, atomicReplace) {
   });
   library.formatVersion = 2;
 }
-module.exports = { protectFormat };
+
+// Keep the source bytes even if an earlier application already upgraded the
+// library marker. A retry of the same conversion reuses the same snapshot.
+async function protectWorkFormat(library,raw,atomicReplace) {
+  if (raw===null || JSON.parse(raw).version!==1) return;
+  const directory=path.join(library.root,'.itacan-recovery');
+  await fs.mkdir(directory,{recursive:true});
+  if (!(await fs.lstat(directory)).isDirectory()) throw Error('Invalid recovery directory.');
+  const hash=require('node:crypto').createHash('sha256').update(raw).digest('hex');
+  const file=path.join(directory,'before-work-format-2-'+hash+'.json');
+  async function existing() {
+    try {
+      if (!(await fs.lstat(file)).isFile() || await fs.readFile(file,'utf8')!==raw) throw Error('The saved original work metadata differs. Preserve it for recovery.');
+      return true;
+    } catch (error) {if (error.code==='ENOENT') return false; throw error;}
+  }
+  if (!await existing()) await atomicReplace(file,raw,undefined,existing);
+}
+module.exports = { protectFormat, protectWorkFormat };

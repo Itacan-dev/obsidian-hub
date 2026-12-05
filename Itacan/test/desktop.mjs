@@ -171,8 +171,11 @@ try {
   await tab('Results.md').dragTo(tab('Results copy.md'),{targetPosition:{x:2,y:10}});
   await page.waitForFunction(()=>document.querySelector('.document-tab')?.dataset.file.endsWith('/Results.md'));
   assert.deepEqual(await page.locator('.tabs [data-path]').allTextContents(),['Results.md','Results copy.md']);
+  await page.waitForFunction(()=>!document.querySelector('#application').inert);
   const paneBox=await bounds('.pane');
-  await rail('Results.md').dragTo(page.locator('.pane'),{targetPosition:{x:Math.floor(paneBox.width)-6,y:150}});
+  await rail('Results.md').dragTo(page.locator('.pane'),{
+    targetPosition:{x:Math.floor(paneBox.width*.88),y:Math.floor(paneBox.height/2)}
+  });
   await page.locator('.pane').nth(1).waitFor();
   const left = page.locator('.pane').first(), right=page.locator('.pane').nth(1);
   await left.getByRole('button',{name:'Edit',exact:true}).click();
@@ -183,8 +186,12 @@ try {
   await page.keyboard.press('Control+s'); await left.getByText('Saved',{exact:true}).waitFor();
   assert.equal(await readFile(file,'utf8'),'Shared edit');
   const resize=page.getByRole('separator',{name:'Resize document split'});
+  assert.equal(await resize.getAttribute('aria-orientation'),'vertical');
+  await page.waitForFunction(()=>!document.querySelector('#application').inert);
+  await resize.focus();
   const originalWidth=(await left.boundingBox()).width;
   await resize.press('ArrowRight');
+  await page.waitForFunction(width=>document.querySelector('.pane').getBoundingClientRect().width>width,originalWidth);
   const adjusted=(await left.boundingBox()).width;
   assert.ok(adjusted>originalWidth);
   await context(right.locator('.tabs [aria-pressed=true]'),'Split below');
@@ -262,15 +269,15 @@ try {
   await db('Experiment').click(); await db('Choose').click(); await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Dataset.pdf'),'utf8'),'sample bytes');
   await btn('Home').click();
-  await measure('openPlan',async()=>{await btn('New plan').click();await db('Add to plan').waitFor();});
-  await db('Add to plan').click();
+  await measure('openPlan',async()=>{await btn('New plan').click();await db('Add to Plan').waitFor();});
+  await db('Add to Plan').click();
   await db('Review results').click(); await db('Files').click();
   await dialog().getByLabel('Filter items').fill('Run one/Results.md');await db('Results.md').click();
   await db('Workspaces').click(); await db('Experiment').click(); await dialog().getByText('Review selected (3)').waitFor();
   await dialog().getByText('Review selected (3)').click(); await screenshot('plan-selection');
   await db('Add selected (3)').click(); await db('Reorder Results.md').press('Alt+ArrowUp');
   await dialog().locator('.plan-entry').first().getByText('Results.md',{exact:true}).waitFor();
-  await page.getByLabel('Plan notes').fill('Repeat the measurements'); await db('Done').click();
+  await dialog().getByLabel('Plan note',{exact:true}).fill('Repeat the measurements'); await db('Close dialog').click();
   await btn('Workspace').click(); await context(row('Results.md'),'Rename'); await renameItem('Field results');
   await row('Field results.md').waitFor(); await btn('Home').click();
   await page.locator('.plan-panel').getByRole('button',{name:'Field results.md',exact:true}).waitFor();
@@ -285,12 +292,12 @@ try {
   await btn('Home').click();
   // A deletion outside Itacan keeps the Plan entry available for relinking.
   await writeFile(path.join(fresh,'Projects/Experiment/Temporary.md'),'Temporary');
-  await btn('Edit plan').click(); await db('Add to plan').click(); await db('Files').click();
-  await db('Temporary.md').click(); await db('Add selected (1)').click(); await db('Done').click();
+  await btn('Edit plan').click(); await db('Add to Plan').click(); await db('Files').click();
+  await db('Temporary.md').click(); await db('Add selected (1)').click(); await db('Close dialog').click();
   await rm(path.join(fresh,'Projects/Experiment/Temporary.md'));
   await btn('Edit plan').click(); await db('Relink').click();
   await db('Abstract.md').click(); await db('Relink selected').click();
-  await dialog().locator('.plan-entry').getByText('Abstract.md',{exact:true}).waitFor(); await db('Done').click();
+  await dialog().locator('.plan-entry').getByText('Abstract.md',{exact:true}).waitFor(); await db('Close dialog').click();
   await btn('Finish plan').click(); await db('Finish plan').click(); await btn('Hide').waitFor();
   const progress=page.locator('.home .progress-panel');
   const progressBounds=await progress.boundingBox();
@@ -298,7 +305,7 @@ try {
   const score=dialog().getByRole('group',{name:'Rating for Projects/Experiment'}).getByRole('button',{name:'3',exact:true});
   await score.click(); await dialog().getByLabel('Reflection for Projects/Experiment').fill('Repeated the measurement');
   await dialog().getByText('Current plan - optional').click();await db('View plan').click();
-  await dialog().getByText('Repeat the measurements').waitFor();await db('Done').click();
+  await dialog().locator('.plan-card-body').getByText('Repeat the measurements',{exact:true}).waitFor();await db('Close dialog').click();
   await db('Save progress').click();
   await progress.locator('.heat-day[aria-current="date"][aria-disabled="false"]').waitFor();
   assert.equal((await progress.boundingBox()).height,progressBounds.height);

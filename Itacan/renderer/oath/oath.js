@@ -1,64 +1,131 @@
 import {quietIconCommand,button,el,report} from '../ui/elements.js';
 import {showDialog} from '../ui/dialog.js';
 import { checkTarget, field } from '../ui/field.js';
-import {taskEditor} from '../tasks/tasks.js';
+import {choiceGroup} from '../ui/choice.js';
+import {selectablePlanCard} from '../plan/plan-card.js';
+import {openPlanner} from '../plan/planner.js';
 import './oath.css';
 
 const conditions={duration:'Fixed duration',manual:'Until ended',tasks:'Until selected tasks are complete'};
 function taskCandidates(ctx,owner) {
   return ctx.tasks.list().filter(t=>!t.done && ctx.tasks.inWorkspace(owner,t));
 }
-async function setup(ctx) {
-  const body=el('div','oath-form');
-  const workspaces=[...ctx.library.projects,...ctx.library.resources];
-  if (!workspaces.length) throw Error('Create a workspace before taking an Oath.');
-  const defaultOwner=ctx.workspaces.lastWorkspace() || ctx.workspaces.lastFolder()?.split('/').slice(0,2).join('/');
-  const owner=field(body,'Workspace','select',workspaces.some(w=>w.path===defaultOwner)?defaultOwner:workspaces[0].path,workspaces.map(w=>w.path));
-  const when=field(body,'Start','select','Now',['Now','Schedule']);
-  const start=field(body,'Scheduled start','datetime-local');
-  function schedule() { start.parentElement.hidden=when.value==='Now'; start.required=!start.parentElement.hidden; }
-  when.onchange=schedule; schedule();
-  const condition=field(body,'Fulfilment','select',conditions.duration,Object.values(conditions));
-  const minutes=field(body,'Duration in minutes','number',50);
-  minutes.min=1; minutes.max=10080;
-  function duration() { minutes.parentElement.hidden=condition.value!==conditions.duration; minutes.required=!minutes.parentElement.hidden; }
-  condition.onchange=duration; duration();
-  const list=el('fieldset','oath-tasks');
-  const selected=new Set();
-  function draw() {
-    list.replaceChildren(el('legend','','Selected work'));
-    for (const t of taskCandidates(ctx,owner.value)) {
-      const row=el('label'), box=el('input');
-      box.type='checkbox'; box.checked=selected.has(t.id);
-      box.onchange=()=>box.checked?selected.add(t.id):selected.delete(t.id);
-      row.append(checkTarget(box,'span'),t.title); list.append(row);
-    }
-    if(list.children.length===1) list.append(el('p','empty','Create a task for this session.'));
-  }
-  owner.onchange=()=>{selected.clear();draw();};
-  draw();
-  body.append(list,button('New task',async()=>{
-    const before=new Set(ctx.tasks.list().map(t=>t.id));
-    await taskEditor(ctx,{owner:owner.value});
-    for (const t of taskCandidates(ctx,owner.value)) if (!before.has(t.id)) selected.add(t.id);
-    draw();
-  }));
-  body.append(el('p','oath-pledge','I solemnly swear that I will do the work, the whole work, and nothing but the work.'));
-  return showDialog({title:'Take a Regular Oath',description:'Commit to one workspace and its attached folders. Itacan keeps you in that workspace until fulfilment or Break Oath. Other applications and their notifications remain available.',content:body,actions:[
-    {label:'Cancel',value:false},{label:'Take Oath',value:true,primary:true,run:()=>ctx.oaths.start({
-      owner:owner.value,condition:Object.keys(conditions).find(key=>conditions[key]===condition.value),
-      taskIds:[...selected],minutes:minutes.valueAsNumber,startsAt:when.value==='Schedule'?new Date(start.value).toISOString():null
-    })}
-  ]});
+function eligible(ctx,entry) {
+  if (entry.missing) return false;
+  const task = entry.kind === 'task' && ctx.tasks.find(entry.ref);
+  if (entry.kind === 'task' && (!task || task.done || !task.owner)) return false;
+  const owner = task ? task.owner : entry.ref.split('/').slice(0,2).join('/');
+  return [...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].some(w=>w.path===owner);
 }
 
-export async function confirmBreak(ctx) {
+async function setup(ctx) {
+  const selected = new Set();
+  let duration = '25', custom = '', previousId;
+  while (true) {
+    await ctx.reloadWork();
+    const plan = ctx.plans.current();
+    if (!plan || !ctx.plans.dated()) {
+      const next=await showDialog({title:'Make an Oath',symbol:'windowOath',
+        description:'Start a Plan and add at least one task, file or workspace to make an Oath.',
+        actions:ctx.plans.dated() ? [{label:'Done',value:false},{label:'Open Planner',value:true,primary:true}] : [{label:'Done',value:false}]});
+      if (next) await openPlanner(ctx);
+      return;
+    }
+    if (previousId !== plan.id) selected.clear();
+    previousId = plan.id;
+    for (const id of selected) if (!plan.entries.some(e=>e.id===id && eligible(ctx,e))) selected.delete(id);
+    const body = el('div','oath-form');
+    const planCard = selectablePlanCard(ctx,plan,{selected,eligible:e=>eligible(ctx,e),onSelect:e=>{
+      if (selected.has(e.id)) selected.delete(e.id); else selected.add(e.id);
+      update();
+    }});
+    const choices = choiceGroup('Commitment duration', id=>{duration=id; update();});
+    const options = ['25','50','60','Custom'].map(id=>({id,label:id==='Custom' ? id : id+' min'}));
+    body.append(planCard,el('h3','type-section','Duration'),choices.element);
+    const minutes = field(body,'Custom minutes','number',custom);
+    minutes.min=1; minutes.max=60; minutes.step=1;
+    minutes.oninput=()=>{custom=minutes.value;update();};
+    const hint = el('p','muted');
+    body.append(hint);
+    const nextStart = ctx.plans.scheduled()[0]?.assignedAt || null;
+    const length = ()=>duration==='Custom' ? minutes.valueAsNumber : Number(duration);
+    function update() {
+      choices.update(options,duration);
+      minutes.parentElement.hidden = duration!=='Custom';
+      minutes.disabled = duration!=='Custom';
+      const size = length();
+      const fits = !nextStart || Date.now()+size*60000<=Date.parse(nextStart);
+      const ready = selected.size && Number.isInteger(size) && size>=1 && size<=60 && fits;
+      hint.textContent = !plan.entries.some(e=>eligible(ctx,e)) ? 'Add an eligible item to the active Plan.' :
+        !selected.size ? 'Select at least one Plan item.' :
+        !fits && nextStart ? 'The next Plan starts at '+new Date(nextStart).toLocaleTimeString()+'. Choose a shorter commitment.' : '';
+      hint.hidden = !hint.textContent;
+      const review = body.closest('dialog')?.querySelector('[data-submit-action]');
+      if (review) review.disabled = !ready;
+    }
+    update();
+    const make = showDialog({title:'Make an Oath',symbol:'windowOath',content:body,actions:[
+      {label:'Cancel',value:false},{label:'Review your Oath',value:true,primary:true}
+    ]});
+    update();
+    if (!await make) return;
+    const review = el('div','oath-form oath-review');
+    const selectedPlan = {...plan,entries:plan.entries.filter(e=>selected.has(e.id))};
+    const estimate=el('small','muted');
+    review.append(selectablePlanCard(ctx,selectedPlan,{selected,readonly:true}),
+      el('h3','type-section','Duration'),
+      el('p','',length()+' minutes, beginning when you take the Oath.'),estimate,
+      el('h3','type-section','During the Oath'),
+      el('p','','Itacan stays fullscreen and limits access to the selected work and its associated workspaces.'),
+      el('h3','type-section','Ending the Oath'),
+      el('p','','You may break a Regular Oath early. Once the commitment time is fulfilled, you may continue Oathbound or end the Oath.'),
+      el('p','oath-pledge','I solemnly swear that I will do the work, the whole work, and nothing but the work.'));
+    const reviewed=ctx.oaths.review(plan,[...selected]);
+    const places=el('ul');
+    for (const {owner,folders} of reviewed.workspaces) {
+      places.append(el('li','',folders.length ? owner+' · '+folders.join(', ') : owner));
+    }
+    review.querySelector('.oath-pledge').before(places);
+    const terms = {planId:plan.id,expectedRevision:plan.revision || 0,entryIds:[...selected],review:reviewed,minutes:length(),nextStart,operationId:crypto.randomUUID()};
+    const updateEnd=()=>{estimate.textContent='If taken now, ends at '+new Date(Date.now()+terms.minutes*60000).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})+'.';};
+    updateEnd();
+    const clock=setInterval(updateEnd,1000);
+    let answer;
+    try {
+      answer=await showDialog({title:'Review your Oath',symbol:'windowOath',content:review,actions:[
+        {label:'Back',value:'back'},{label:'Take the Oath',value:'taken',primary:true,run:()=>ctx.oaths.start(terms)}
+      ]});
+    } finally {clearInterval(clock);}
+    if (answer !== 'back') return;
+  }
+}
+
+export async function confirmBreak(ctx,{closing=false}={}) {
   const oath=ctx.oaths.current();
   if (!oath) return true;
-  return showDialog({title:'Break this Oath?',description:'Breaking ends this commitment and records the outcome in Oath history.',actions:[
+  const operationId=crypto.randomUUID();
+  if (oath.model==='plan-time' && oath.fulfilledAt) {
+    if (closing) return true;
+    return showDialog({title:'End your Oath?',description:'Your time commitment is fulfilled.',actions:[
+      {label:'Continue Oathbound',value:false},{label:'End Oath',value:true,primary:true,run:()=>ctx.oaths.end({id:oath.id,operationId})}
+    ]});
+  }
+  let elapsed=false;
+  async function breakNow() {
+    try { await ctx.oaths.break({id:oath.id,operationId}); }
+    catch(error) {
+      await ctx.reloadWork();
+      const current=ctx.oaths.current();
+      if (current?.id===oath.id && current.fulfilledAt) elapsed=true;
+      else if (current || !ctx.oaths.history().some(row=>row.id===oath.id && row.status==='broken')) throw error;
+    }
+  }
+  const answer=await showDialog({title:'Break your Oath?',description:'Ending this commitment early records a broken Oath in your history.',actions:[
     {label:'Keep Oath',value:false,primary:true},
-    {label:'Break Oath',value:true,appearance:'destructive-entry',run:()=>ctx.oaths.break({id:oath.id})}
+    {label:'Break Oath',value:true,appearance:'destructive-entry',run:breakNow}
   ]});
+  if (answer && elapsed && !closing) return confirmBreak(ctx);
+  return answer;
 }
 
 async function activeDialog(ctx,oath) {
@@ -126,25 +193,110 @@ async function activeDialog(ctx,oath) {
   finally {clearInterval(interval);}
 }
 
+function dueChoices(ctx) {
+  const root=el('section','oath-due');
+  root.setAttribute('aria-label','Scheduled Plans ready');
+  let displayed;
+  function refresh() {
+    const oath=ctx.oaths.current();
+    const due = oath?.fulfilledAt ? ctx.plans.scheduled().filter(p=>Date.parse(p.assignedAt)<=Date.now() && p.deferredOathId!==oath.id) : [];
+    root.hidden=!due.length;
+    const key=JSON.stringify([oath?.id,due.map(p=>[p.id,p.revision])]);
+    if (key===displayed) return;
+    displayed=key;
+    const fragment=document.createDocumentFragment();
+    for (const plan of due) {
+      const line=el('div','oath-due-row');
+      const name=plan.note?.trim() || 'Scheduled Plan';
+      line.append(el('strong','',name+' · '+new Date(plan.assignedAt).toLocaleTimeString()));
+      for (const [label,operation] of [['Update Plan',ctx.oaths.update],['Continue current Plan',ctx.oaths.continue]]) {
+        const request={id:oath.id,planId:plan.id,expectedRevision:plan.revision || 0,operationId:crypto.randomUUID()};
+        line.append(button(label,async()=>{await operation(request);refresh();}));
+      }
+      fragment.append(line);
+    }
+    root.replaceChildren(fragment);
+  }
+  refresh();
+  return {root,refresh};
+}
+
+function timeLabel(oath) {
+  return oath.fulfilledAt ? 'Fulfilled' : Math.max(0, Math.ceil((Date.parse(oath.endsAt)-Date.now())/60000))+'m';
+}
+
+async function timedDialog(ctx,oath) {
+  const body=el('div','oath-form');
+  const status=el('p','type-section'), work=el('ul'), controls=el('div','actions');
+  const choices=dueChoices(ctx);
+  body.append(status,work,choices.root,controls);
+  let last;
+  function refresh() {
+    const current=ctx.oaths.current();
+    if (current?.id!==oath.id) {
+      status.textContent='Oath '+(ctx.oaths.history().find(r=>r.id===oath.id)?.status || 'ended');
+      work.replaceChildren(); controls.replaceChildren(); choices.root.hidden=true;
+      return;
+    }
+    status.textContent=current.fulfilledAt ? 'Fulfilled · continuing Oathbound' : timeLabel(current)+' remaining';
+    choices.refresh();
+    const key=JSON.stringify([current.fulfilledAt,current.focusEntries]);
+    if (key===last) return;
+    last=key;
+    work.replaceChildren(...current.focusEntries.map(e=>el('li',e.missing?'muted':'',e.label+(e.missing?' · Source unavailable':''))));
+    if (!current.owners.length) work.append(el('li','muted',current.fulfilledAt ?
+      'There are no available focus items. You can return Home or end the Oath.' :
+      'There are no available focus items. You can return Home or break the Oath.'));
+    const operationId=crypto.randomUUID();
+    controls.replaceChildren(current.fulfilledAt ?
+      button('End Oath',async()=>{await ctx.oaths.end({id:oath.id,operationId});refresh();},{appearance:'primary'}) :
+      button('Break Oath',async()=>{await confirmBreak(ctx);refresh();},{appearance:'destructive-entry'}));
+  }
+  refresh();
+  const timer=setInterval(refresh,1000);
+  try {return await showDialog({title:'The Oath',symbol:'windowOath',content:body,actions:[{label:'Done',value:true}]});}
+  finally {clearInterval(timer);}
+}
+
 export function oathControl(ctx) {
   const root=quietIconCommand('The Oath','oath',async()=>{
     await ctx.reloadWork();
-    if(ctx.oaths.current()) await activeDialog(ctx,ctx.oaths.current());
+    const oath=ctx.oaths.current();
+    if(oath?.model==='plan-time') await timedDialog(ctx,oath);
+    else if(oath) await activeDialog(ctx,oath);
     else await setup(ctx);
   });
   root.classList.add('oath-control');
   const status=el('span');
   root.append(status);
+  const choices=dueChoices(ctx);
+  let timer;
   function refresh() {
     root.hidden=!ctx.library;
     const oath=ctx.oaths.current();
-    const label=oath?'The Oath · '+oath.status:'The Oath';
+    const timed=oath?.model==='plan-time';
+    const value=timed ? timeLabel(oath) : oath?.status || '';
+    const label=oath?'The Oath · '+value:'The Oath';
     root.title=label;
     root.setAttribute('aria-label',label);
     status.hidden=!oath;
-    status.textContent=oath?.status || '';
+    status.textContent=value;
     const active = !!oath && oath.status!=='scheduled';
     root.classList.toggle('active',active);
+    if (root.parentNode && !choices.root.isConnected) root.after(choices.root);
+    choices.refresh();
+    clearTimeout(timer);
+    if (timed) {
+      const now=Date.now();
+      const nextStart=ctx.plans.scheduled().map(plan=>Date.parse(plan.assignedAt)).find(at=>at>now);
+      const until=Date.parse(oath.endsAt)-now;
+      const nextTick=oath.fulfilledAt ? Infinity : now+Math.max(1000,(until%60000)+10);
+      const boundary=Math.min(nextStart || Infinity,nextTick);
+      if (Number.isFinite(boundary)) timer=setTimeout(()=>{
+        if (!oath.fulfilledAt && Date.now()>=Date.parse(oath.endsAt)) ctx.reloadWork().catch(report);
+        refresh();
+      },Math.min(2147483647,Math.max(20,boundary-Date.now()+10)));
+    }
   }
   return {root,refresh};
 }

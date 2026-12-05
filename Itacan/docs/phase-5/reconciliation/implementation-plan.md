@@ -17,7 +17,7 @@ Use temporary, controlled data through the real production renderer for long tit
 
 ## Phase 6 · Reconstruct Home with real consumers
 
-Product approved 6.1 and 6.2. Phase 6.3a completes the requested lifecycle investigation. Its five decisions and release boundary are the next review gate before any Plan or Oath production work. [Phase 6.2 approval](../../phase-6/implementation-6-2/README.md) · [Phase 6.3a reconciliation and sequence](../../phase-6/plan-oath-lifecycle.md)
+Product approved 6.1, 6.2 and the Phase 6.3a lifecycle architecture. The 6.3b review covers implementation increments 1–4, including deliberate quit versus unexpected interruption. The three-column Plan browser, Home registration and final track calibration remain in 6.3c. [Phase 6.3b evidence](../../phase-6/implementation-6-3b/README.md)
 
 | Suggested order | Dependencies and scope boundary | Acceptance |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Use the [actual workflow and migration findings](workflows.md) for precise diffe
 
 ## Product decisions and when they matter
 
-The original gates below track decisions across Phases 5–7. The immediate review concerns the five lifecycle and migration decisions identified in Phase 6.3a. [Current decisions](../../phase-6/plan-oath-lifecycle.md#decisions-for-product)
+The original gates below track decisions across Phases 5–7. Product approved the lifecycle and migration decisions for 6.3b. [Qualified R5 and approved R1–R4](../../phase-6/plan-oath-lifecycle.md#decisions-for-product)
 
 | Gate | Decision with a real user-visible consequence | Recommendation |
 | --- | --- | --- |
@@ -59,7 +59,7 @@ The original gates below track decisions across Phases 5–7. The immediate revi
 | Before category/Resource writes | What happens to uncategorized legacy Projects? If both Literature and Research exist, which physical root is canonical for the Research card? | Preserve existing references and both folders. Prefer a compatibility display alias to the existing canonical target and expose the other distinctly. Use explicit category assignment or a clearly identified legacy category before enforcing required membership on existing Projects. Require a deliberate choice before any reassignment or destructive migration. |
 | Calendar priority approved in 6.2 | Product approved the all-day and multi-day priority rules. | Retain the reviewed dimensions and everyday task Calendar. Live Google Calendar integration and production Agenda cutover remain deferred. [Approval and measured behavior](../../phase-6/implementation-6-2/README.md) |
 | Progress counts approved in 6.2 | Count each eligible saved workspace/day once, including explicit zero ratings and reflection-only reports. | Keep the approved dimensions and Settings routes to History and Statistics. [Approval and verification](../../phase-6/implementation-6-2/README.md) |
-| Before dated Plan and immediate Regular Oath writes | Review creation/cleanup, preservation of active intervals, local clock and midnight precedence, outstanding legacy Oaths and new Oath restart. | Use R1–R5 and the coordinated release boundary. Hub drafts have no standalone storage or import path. [Decisions and worked examples](../../phase-6/plan-oath-lifecycle.md#decisions-for-product) |
+| Dated Plan and immediate Regular Oath · approved | R1–R4 govern explicit creation, active intervals, local time and legacy commitments. Qualified R5 distinguishes deliberate quit from interruption. | The coordinated implementation and renderer evidence are ready for review. [Phase 6.3b](../../phase-6/implementation-6-3b/README.md) |
 | Before constrained Inbox cutover | At a narrow width, should the list stack above detail, or should detail have a Back action? May a bulk action include selections hidden by a filter or search? | Compare both at 620 × 710 with edited text and multiple files. Start with the existing stack. Preserve the draft, explicitly disclose any hidden pending selection/count, and restrict bulk actions to an understandable set. Decide after keyboard and retry evidence. |
 
 Panel glyph choices where unspecified, exact separator/heatmap dimensions, two-digit countdown rounding, supported native-input clearing mechanics and year-control placement can be calibrated on the relevant consumer. Bring a concrete comparison to Product only when it changes the intended behavior or visual design. Historical rail hysteresis stays in its own later desk review.

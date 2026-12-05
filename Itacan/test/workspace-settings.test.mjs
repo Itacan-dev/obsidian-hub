@@ -33,7 +33,7 @@ test('Research uses its real directory on new, legacy and dual-folder libraries'
   const work=new workModule.LibraryWork(reopened);
   await work.command('workspace','attach',{project,folder});
   await work.command('task','save',{owner:project,location:note,title:'Read the original'});
-  const previous=await work.command('plan','add',{kind:'note',ref:note});
+  const previous=await work.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items:[{kind:'note',ref:note}]});
   await fs.mkdir(path.join(root,'Resources/Research'));
   await reopened.create('Resources/Research','Source','note','independent second folder');
   const both = await reopened.home();

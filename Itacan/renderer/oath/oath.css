@@ -1,8 +1,20 @@
 .button.oath-control.active { color:var(--on-accent); background:var(--accent-fill); border-color:var(--accent-fill); }
 .button.oath-control.active:is(:hover,:active):enabled { background:var(--accent-hover); }
 .button.oath-control.active:focus-visible { outline-color:var(--on-accent); }
-.oath-form { display: grid; gap: 10px; }
+.oath-form { display: grid; align-content:start; gap:var(--s3); }
+.dialog:has(.oath-form) { --dialog-width:640px; }
+.oath-form .segmented-controls > button { flex:1 0 0; min-width:max-content; }
+.oath-form ul { margin:0; padding-inline-start:var(--s5); }
+.oath-form .field { max-width:15rem; }
 .oath-form [hidden] { display: none; }
 .oath-tasks { display: grid; align-content: start; gap: 5px; max-height: 13rem; overflow: auto; padding: 8px; }
 .oath-tasks label { display: flex; gap: 8px; align-items: baseline; }
-.oath-pledge { font-style: italic; }
+.oath-pledge { font-style:italic; padding-block-start:var(--s2); }
+.oath-due { display:grid; gap:var(--s2); }
+.oath-due[hidden] {display:none;}
+.oath-due-row { display:flex; align-items:center; flex-wrap:wrap; gap:var(--s2); }
+.oath-due-row strong { flex:1 1 100%; }
+#capture-bar:has(.oath-due:not([hidden])) {position:relative;}
+#capture-bar .oath-due { position:absolute; z-index:4; inset-inline-start:var(--s2); bottom:100%;
+  max-width:min(36rem,calc(100vw - 2 * var(--s2))); max-height:40vh; overflow:auto;
+  padding:var(--s3); border:var(--border-width) solid var(--line); background:var(--panel); }

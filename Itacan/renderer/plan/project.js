@@ -2,7 +2,7 @@ import {button,el} from '../ui/elements.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
 import { checkTarget, field } from '../ui/field.js';
 import {taskRow} from '../tasks/tasks.js';
-import {openPlan} from './plan.js';
+import {openPlan,openPlanner} from './plan.js';
 
 async function editItem(ctx,owner,kind,item={}) {
   const body=el('div','daily-plan roadmap-fields');
@@ -72,8 +72,12 @@ export function workspacePlan(ctx,owner) {
     if(!list.children.length)list.append(el('p','empty','No entries from this workspace in today’s plan.'));
   }
   body.append(list,button('Edit daily plan',async()=>{
-    if(!ctx.plans.current())await ctx.plans.start({});
-    await openPlan(ctx,ctx.plans.current());draw();
+    if(ctx.plans.dated()) await openPlanner(ctx,{selected:ctx.plans.current() || undefined,create:!ctx.plans.current()});
+    else {
+      if(!ctx.plans.current())await ctx.plans.start({expectEmpty:true});
+      await openPlan(ctx,ctx.plans.current());
+    }
+    draw();
   }));
   draw();
   return showDialog({title:'Today’s plan',description:owner,content:body,actions:[{label:'Done',value:true}]});

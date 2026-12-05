@@ -5,6 +5,11 @@ const { validName } = require('./library.cjs');
 const { recordActivity } = require('./progress.cjs');
 const { prepareMove, prepareFiling, digest, identity } = require('./recovery.cjs');
 const { rewriteRefs } = require('./work.cjs');
+const { oathAllows } = require('../contracts/oath-scope.cjs');
+
+function checkScope(state, ...paths) {
+  if (paths.some(file => !oathAllows(state,file))) throw Error('This item is outside the active Oath.');
+}
 
 async function privateFolder(library, name) {
   const folder = path.join(library.root, name);
@@ -16,6 +21,7 @@ async function moveItem(work, from, parent, name, trash) {
   const { library } = work;
   let removed;
   await work.transaction(async (data, raw) => {
+    checkScope(data,from,...(trash ? [] : [parent]));
     const source = await library.resolve(from);
     const parts = from.split('/');
     if (parts.length === 2 && (parts[0] !== 'Projects' || parent !== 'Projects' && !trash)) throw Error('Keep workspaces in their collection.');
@@ -54,6 +60,12 @@ async function moveItem(work, from, parent, name, trash) {
 }
 async function copyItem(work, from, parent) {
   const {library}=work;
+  return work.transaction(async state => {
+    checkScope(state,from,parent);
+    return copyInto(state,library,from,parent);
+  });
+}
+async function copyInto(state,library,from,parent) {
   const source = await fs.realpath(await library.resolve(from,3));
   const directory = await fs.realpath(await library.resolve(parent));
   const relative = path.relative(source,directory);
@@ -61,17 +73,14 @@ async function copyItem(work, from, parent) {
   const base = path.basename(source);
   const target = path.join(directory,base);
   if ((await fs.stat(source)).isFile()) {
-    if (!/\.md$/i.test(base)) return fs.copyFile(source,target,fs.constants.COPYFILE_EXCL);
-    await work.transaction(async state=>{
-      await fs.copyFile(source,target,fs.constants.COPYFILE_EXCL);
-      recordActivity(state,'created',library.relativePath(target));
-      const copied=await fs.stat(target);
-      return async ()=>{
-        const current=await fs.stat(target);
-        if(current.ino===copied.ino && current.size===copied.size && current.mtimeMs===copied.mtimeMs) await fs.unlink(target);
-      };
-    });
-    return;
+    await fs.copyFile(source,target,fs.constants.COPYFILE_EXCL);
+    if (!/\.md$/i.test(base)) return;
+    recordActivity(state,'created',library.relativePath(target));
+    const copied=await fs.stat(target);
+    return async ()=>{
+      const current=await fs.stat(target);
+      if(current.ino===copied.ino && current.size===copied.size && current.mtimeMs===copied.mtimeMs) await fs.unlink(target);
+    };
   }
   await fs.mkdir(target);
   try {
@@ -94,6 +103,7 @@ async function copyDroppedFile(source,destination) {
 }
 async function importFiles(work,parent,files) {
   return work.transaction(async state=>{
+    checkScope(state,parent);
     const folder=await work.library.resolve(parent,2), copied=[];
     const rollback=()=>Promise.all(copied.map(file=>fs.unlink(file)));
     try {
@@ -139,6 +149,7 @@ async function captureFiles(work, paths, text = '', stage = false) {
 async function resolveAttachment(work, id, parent, staged = false) {
   let source;
   await work.transaction(async (data,raw) => {
+    if (parent) checkScope(data,parent);
     const records = staged ? data.quickFiles || [] : data.inbox;
     const item = records.find(i => i.id === id);
     if (!item?.name) throw Error('Attachment unavailable.');
@@ -167,6 +178,7 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
   let saved;
   const library = work.library;
   await work.transaction(async (data,raw) => {
+    checkScope(data,note || folder);
     if (ids.length) {
       text = ids.map(key => {
         const item = data.inbox.find(i => i.id === key);
@@ -208,10 +220,11 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
 }
 async function createItem(work,parent,name,kind,text) {
   if (typeof parent === 'string' && parent.toLowerCase() === 'projects') throw Error('Choose a category in Create project.');
-  if (kind !== 'note') return work.library.create(parent,name,kind,text);
   let created;
   await work.transaction(async state => {
+    checkScope(state,parent);
     created = await work.library.create(parent,name,kind,text);
+    if (kind !== 'note') return;
     recordActivity(state,'created',created);
     return async () => {
       if ((await work.library.readNote(created)).text === (text || '')) await fs.unlink(await work.library.notePath(created));
@@ -220,10 +233,23 @@ async function createItem(work,parent,name,kind,text) {
   return created;
 }
 async function saveDocument(work,file,text,revision,onActivityError = () => {}) {
-  const saved = await work.library.saveNote(file,text,revision);
+  let saved;
+  let entered=false;
   try {
-    await work.transaction(state => { recordActivity(state,'edited',file); });
+    await work.transaction(async state => {
+      entered=true;
+      checkScope(state,file);
+      saved = await work.library.saveNote(file,text,revision);
+      recordActivity(state,'edited',file);
+    });
   } catch (error) {
+    // Preserve an open note when a separately damaged work file prevents activity logging.
+    // saveNote still requires the caller's exact document revision on disk.
+    if (!entered && error instanceof SyntaxError && work.latest && revision) {
+      checkScope(work.latest,file);
+      saved=await work.library.saveNote(file,text,revision);
+    }
+    if (!saved) throw error;
     onActivityError(error);
   }
   return saved;

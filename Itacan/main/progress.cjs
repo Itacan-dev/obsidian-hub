@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const { today } = require('./plan.cjs');
+const { oathAllows } = require('../contracts/oath-scope.cjs');
 
 function recordActivity(state, action, path, details = {}) {
   const at = new Date();
@@ -34,6 +35,9 @@ function recordTaskChanges(state, before, task) {
 }
 
 async function saveReports(state, {day,entries}, library) {
+  if (entries.some(entry=>!oathAllows(state,entry.owner))) {
+    throw Error('This report includes a workspace outside the active Oath.');
+  }
   const date = new Date(day+'T12:00:00');
   if (!/^\d{4}-\d\d-\d\d$/.test(day) || today(date)!==day || day>today()) throw Error('Choose today or an earlier date.');
   const reports = state.reports ||= [];

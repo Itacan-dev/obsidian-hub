@@ -1,6 +1,6 @@
 import { el } from '../ui/elements.js';
 
-const placeholder='/assets/project-placeholder.jpg';
+import {projectImage} from '../workspace/artwork.js';
 
 // The editor uses the same Project surface, with a noninteractive outer element.
 export function projectCard(name,category,session,{preview=false,previewUrl}={}) {
@@ -11,11 +11,8 @@ export function projectCard(name,category,session,{preview=false,previewUrl}={})
     tile.title=name;
   }
   const face=el('span','card-face'),caption=el('span','card-caption');
-  const image=el('img','project-image');
-  image.alt='';image.draggable=false;
-  const managedUrl=category?.artwork && 'itacan://image/'+category.artwork.split('/').map(encodeURIComponent).join('/')+'?library='+encodeURIComponent(session);
-  image.src=previewUrl || managedUrl || (category?placeholder:'/assets/project.jpg');
-  if (managedUrl && !previewUrl) image.addEventListener('error',()=>{ image.src=placeholder; },{once:true});
+  const image=projectImage(category,session,previewUrl);
+  image.classList.add('project-image');
   const label=el('small','project-category muted',category?.name || 'No category');
   label.title=label.textContent;
   caption.append(el('span','card-title',name),label);

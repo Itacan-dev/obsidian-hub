@@ -66,6 +66,13 @@ try {
   await page.getByRole('button',{name:'File 999.md',exact:true}).click();
   await page.waitForFunction(()=>document.querySelector('pre.prose')?.textContent.includes('Spectrographic fingerprint'));
   assert.match(await page.locator('pre.prose').innerText(),/Spectrographic fingerprint/);
+  const writeRefused=await page.evaluate(async folder=>{
+    const {library}=await window.itacan.home();
+    try { await window.itacan.create(library.session,folder,'Unexpected write','note',''); return false; }
+    catch { return true; }
+  },folder);
+  assert.equal(writeRefused,true);
+  await assert.rejects(fs.stat(path.join(root,folder,'Unexpected write.md')),{code:'ENOENT'});
   assert.equal(await fs.readFile(path.join(root,'itacan-work.json'),'utf8'),damaged);
   assert.deepEqual(errors,[]);
   console.log('Passed read-only recovery and offline 1000-note search. Query to visible result (ms):',timings);

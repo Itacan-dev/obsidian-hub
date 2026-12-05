@@ -23,6 +23,17 @@ The category editor previews the production Project card with the same root cove
 
 The approved `--task-row-separator-width` default is `0px`. Set it to `1px` on a live `.task-list` to restore individual lines. Remove the override to return to the default. Group rules, panel-header dividers, window rules and Files rows have their own owners. `--task-row-inset` and `--task-row-column-gap` control alignment separately. [Task CSS](../renderer/tasks/tasks.css) · [Matched review images](phase-6/implementation-6-1b/README.md)
 
+### Adjust Planner and the Regular Oath
+
+| What to adjust | Local edit point and check |
+| --- | --- |
+| Planner envelope | The working-window envelope for `.dialog:has(.planner-body)` sets the 760 × 650 px design size. The shared viewport limits, stationary edges and their separators still apply. Open multiple Plan cards and test the single scrolling body at enlarged text. [Working windows](../renderer/ui/shared.css) |
+| Plan cards and item rows | Edit `--plan-card-inset` and `--plan-card-gap` together for Planner and Make an Oath. The item caption, task mark and artwork dimensions live with the same feature. Compare an editable card, a historical interval and the read-only selection in Make. [Plan styles](../renderer/plan/plan.css) · [Card anatomy](../renderer/plan/plan-card.js) |
+| Date navigation | The Planner footer grid gives equal space to the sides of the centered date group. Its 30 em container rule moves New Plan to a separate trailing row at limited width. Check keyboard navigation and a visible footer with long card contents. [Footer layout](../renderer/plan/plan.css) |
+| Oath window and status | The Oath form owns its window width, option-group spacing and declaration styling. The active bar button uses shared accent roles. Its due-choice area has its own bounds and scrolling. Inspect pre-fulfillment, continued Fulfilled and the due-choice state. [Oath styles](../renderer/oath/oath.css) · [Window and bar controls](../renderer/oath/oath.js) |
+
+These are Phase 6.3b implementation values for review. The Plan Home panel continues to use the Phase 5 dashboard tracks. [Phase 6.3b evidence](phase-6/implementation-6-3b/README.md)
+
 ### Adjust the Phase 5.1 dashboard
 
 The following values are provisional CSS pixels. Edit the card inputs at the root of [shared.css](../renderer/ui/shared.css). The same file owns the derived rows in `.dashboard-panels`. The real consumers and the checks for undoing each edit are in the [renderer review](phase-5/implementation-5-1/README.md).

@@ -37,6 +37,7 @@ function allocateFooter(footer, leading) {
 // Native dialog supplies focus trapping, Escape and focus return. Each caller owns its fields.
 export function showDialog({ title, symbol, description, metadata, headerControls, content, actions = [], footerControls = [], leadingControl, wide = false, beforeClose }) {
   const dialog = el('dialog', wide ? 'dialog wide' : 'dialog');
+  dialog.dismissForExit = async () => { await submit({value:null}); return !dialog.open; };
   const heading = el('h2', '', title);
   heading.id = 'dialog-' + crypto.randomUUID();
   dialog.setAttribute('aria-labelledby', heading.id);
@@ -98,7 +99,7 @@ export function showDialog({ title, symbol, description, metadata, headerControl
     busy = true;
     form.inert = true;
     try {
-      await beforeClose?.();
+      if (await beforeClose?.() === false) return;
       if(await action.run?.()===false)return;
       busy = false;
       finish(action.value);

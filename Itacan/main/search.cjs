@@ -1,6 +1,6 @@
 // Each query has its own cancellation token. Filename results are requested first.
 const fs = require('node:fs/promises');
-const { oathAllows } = require('./oath.cjs');
+const { oathAllows, oathOwners } = require('../contracts/oath-scope.cjs');
 
 class LibrarySearch {
   constructor() { this.active = new Map(); }
@@ -52,8 +52,7 @@ class LibrarySearch {
     try {
       let roots = folders?.length ? folders : scope ? [scope] : null;
       if (!roots && state.oath?.status === 'active') {
-        const owner = state.oath.owner;
-        roots = [owner,...(state.sharedFolders?.[owner] || [])];
+        roots = oathOwners(state.oath).flatMap(owner=>[owner,...(state.sharedFolders?.[owner] || [])]);
       }
       if (!roots) {
         const {projects,resources,extraResources} = await library.home();

@@ -3,8 +3,10 @@ type Id = { id: string }
 type Named = { name: string }
 type Attachment = { project: string, folder: string }
 type ProjectStatus = 'Active' | 'Future' | 'Shelved'
-type PlanTarget = { planId?: string }
+type PlanTarget = { planId?: string, expectedRevision?: number, operationId?: string, expectEmpty?: boolean }
 type PlanEntry = { kind: 'task' | 'note' | 'file' | 'workspace', ref: string }
+type PlanStart = { assignedAt: string, timeZone: string, day: string, localTime: string }
+type NewPlan = { newId: string, operationId: string, items: PlanEntry[], note: string }
 type Split = string | { axis: 'row' | 'column', share: number, first: Split, second: Split }
 
 interface Layout {
@@ -90,7 +92,11 @@ export interface OperationInputs {
     down: Named
   }
   plan: {
-    start: PlanTarget
+    start: {newId?: string, operationId?: string, items?: PlanEntry[], note?: string, expectEmpty?: boolean}
+    schedule: NewPlan & PlanStart
+    replace: NewPlan & PlanTarget
+    reschedule: PlanTarget & PlanStart
+    delete: PlanTarget
     note: PlanTarget & { note: string }
     abandon: PlanTarget
     add: PlanTarget & PlanEntry
@@ -102,10 +108,13 @@ export interface OperationInputs {
     relink: PlanTarget & Id & { ref: string }
   }
   oath: {
-    start: { owner: string, condition: 'duration' | 'tasks' | 'manual', mode?: 'regular', minutes?: number, startsAt?: string | null, taskIds: string[] }
-    break: Id
+    start: { planId:string, expectedRevision:number, entryIds:string[], minutes:number, nextStart:string|null, operationId:string,
+      review:{items:{id:string,label:string,owner:string}[],workspaces:{owner:string,folders:string[]}[]} }
+    break: Id & {operationId?:string}
     add: Id & { taskId: string }
-    end: Id & { fulfilled: true }
+    end: Id & { fulfilled?:true, operationId?:string }
+    update: Id & {planId:string, expectedRevision:number, operationId:string}
+    continue: Id & {planId:string, expectedRevision:number, operationId:string}
     rest: Id & { minutes: number }
     resume: Id
     cancel: Id

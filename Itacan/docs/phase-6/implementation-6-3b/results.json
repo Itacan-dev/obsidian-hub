@@ -1,0 +1,72 @@
+{
+  "screens": [
+    "picker-light",
+    "planner-light",
+    "planner-constrained-dark",
+    "oath-make-dark",
+    "oath-review-dark",
+    "keep-or-break",
+    "fulfilled-handoff",
+    "oath-history"
+  ],
+  "events": [
+    "An unreadable work file during use retained the last known Oath access rules",
+    "Unexpected interruption before deadline retained Oath and permissions",
+    "Recovered fifteen seconds after deadline with original fulfillment instant, retained Continue across restart, updated to note-only successor",
+    "Edited active start in Planner, retained prior interval, observed automatic timed activation of the same ID",
+    "An observed missing sole source returned its mounted workspace to Home with safe exit available",
+    "Confirmed Break persisted before requested exit"
+  ],
+  "errors": [],
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "57e3db4707449f4ff085a26ce0a3f637a2b7113f772257239c94c4a7abe01b04",
+    "app.css": "fa942d5d0af9fb509e0c188a1481d300b3846e2db3443d0209053246bdd33b3e",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "plannerGeometry": {
+    "width": 676,
+    "scrollWidth": 676,
+    "height": 478,
+    "footerBottom": 505.625,
+    "viewport": 565
+  },
+  "permissions": {
+    "shared": "Water level observations.",
+    "secondScope": true,
+    "outside": true,
+    "preset": true,
+    "search": 0
+  },
+  "recovery": {
+    "oathId": "199a6058-5fda-4e91-b493-cca1c06616fc",
+    "started": "2026-12-05T09:00:00.000Z",
+    "deadline": "2026-12-05T09:01:00.000Z",
+    "fulfilled": "2026-12-05T09:01:00.000Z",
+    "observed": "2026-12-05T09:01:15.000Z",
+    "pledgedPlan": "a1043c4c-3880-4be5-b3f2-0df67ea393cb",
+    "currentPlan": "db51f4de-db6f-492d-ace3-ae6c2d06e837",
+    "originalItems": [
+      "Read the gauge",
+      "Knowledge"
+    ],
+    "currentScopes": [],
+    "history": [
+      {
+        "reason": "Never activated",
+        "assigned": "2026-12-05T09:01:00.000Z",
+        "actual": null,
+        "ended": "2026-12-05T09:01:00.000Z",
+        "recorded": "2026-12-05T09:02:00.000Z"
+      },
+      {
+        "reason": "Time ran out",
+        "assigned": "2026-12-05T09:00:00.000Z",
+        "actual": "2026-12-05T09:00:00.000Z",
+        "ended": "2026-12-05T09:02:00.000Z",
+        "recorded": "2026-12-05T09:02:00.000Z"
+      }
+    ]
+  }
+}

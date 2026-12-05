@@ -1,4 +1,5 @@
 import scope from '../contracts/workspace.cjs';
+import oathScope from '../contracts/oath-scope.cjs';
 import preferences from '../contracts/preferences.cjs';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
@@ -68,10 +69,16 @@ export function workOperations(dispatch,getState) {
       moveDown: operation('layout','down')
     },
     plans: {
+      dated: () => getState()?.version === 2,
       current: () => getState()?.plan,
+      scheduled: () => getState()?.scheduledPlans || [],
       history: () => getState()?.history || [],
       finishedPreviewId: () => getState()?.finishedPreview,
       start: operation('plan','start'),
+      schedule: operation('plan','schedule'),
+      replace: operation('plan','replace'),
+      reschedule: operation('plan','reschedule'),
+      delete: operation('plan','delete'),
       saveNote: operation('plan','note'),
       discardEmpty: operation('plan','abandon'),
       add: operation('plan','add'),
@@ -83,8 +90,11 @@ export function workOperations(dispatch,getState) {
       relink: operation('plan','relink')
     },
     oaths: {
+      review: (plan,entryIds) => oathScope.oathReview(getState(),plan,entryIds),
       current: () => getState()?.oath,
       history: () => getState()?.oathHistory || [],
+      update: operation('oath','update'),
+      continue: operation('oath','continue'),
       start: operation('oath','start'),
       break: operation('oath','break'),
       addTask: operation('oath','add'),
