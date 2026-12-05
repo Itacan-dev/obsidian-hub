@@ -1,7 +1,29 @@
-import {el,button} from '../ui/elements.js';
-import {planDays,planKey,plansOnDay} from './plan-card.js';
+import {el,button,icon,quietIconCommand} from '../ui/elements.js';
+import {planDays,planKey,plansOnDay,planStamp,planTitle} from './plan-card.js';
 
 const dateLabel=(day,options)=>new Date(day+'T12:00:00').toLocaleDateString(undefined,options);
+
+export function planSummary(plan,{date,active,onBrowse,onTime,onDelete,deleteLabel}) {
+  const root=el('article','plan-summary'),note=plan.note?.trim();
+  root.dataset.planKey=planKey(plan);
+  const browse=button('',onBrowse,{appearance:'quiet',variant:'plan-browse'});
+  browse.append(el(note?'span':'em','',note || 'No note'));
+  browse.title=note || 'No note';
+  const title=planTitle(plan),status=el('span','plan-summary-status');
+  status.setAttribute('role','img');status.setAttribute('aria-label',title);status.title=title;
+  root.classList.toggle('is-active',active);
+  const finished=plan.reason==='Finished';
+  status.classList.toggle('is-finished',finished);
+  status.append(icon(finished?'planFinished':plan.finished?'planHistory':active?'panelPlan':'planScheduled'));
+  const tools=el('div','plan-summary-tools');tools.append(status);
+  if(onDelete)tools.append(quietIconCommand(deleteLabel,'deletePlan',onDelete));
+  const meta=el('div','plan-summary-meta type-meta muted');
+  const stamp=plan.finished && date===plan.activeDay && date!==plan.day?{...plan,assignedAt:plan.started}:plan;
+  meta.append(dateLabel(date,{month:'short',day:'numeric',year:'numeric'}),' · ',planStamp(stamp,onTime));
+  browse.setAttribute('aria-description',title+' · '+meta.textContent);
+  root.append(browse,tools,meta);
+  return {root};
+}
 
 // Only the browsing position belongs to this view. The records come from the same
 // current, scheduled and historical collections used by Planner.
@@ -36,13 +58,9 @@ export function planBrowser(ctx,renderCard,onBrowse) {
     function summaries(side,dates,reverse) {
       const fragment=document.createDocumentFragment();
       for(const date of dates){
-        fragment.append(el('h4','type-meta plan-day-label',dateLabel(date,{month:'short',day:'numeric',year:'numeric'})));
         const cards=timed(date);
         for(const plan of reverse?cards.reverse():cards){
-          const card=renderCard(plan,{summary:true});
-          const browse=button(plan.note || 'View Plan',()=>select(date,plan),{appearance:'quiet',variant:'plan-browse'});
-          browse.title='Show '+date;
-          card.body.append(browse);fragment.append(card.root);
+          fragment.append(renderCard(plan,{date,onBrowse:()=>select(date,plan)}).root);
         }
       }
       if(!dates.length)fragment.append(el('p','empty','No '+side.heading.textContent.toLowerCase()+' Plans.'));

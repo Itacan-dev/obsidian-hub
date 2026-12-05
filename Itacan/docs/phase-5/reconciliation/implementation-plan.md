@@ -17,7 +17,7 @@ Use temporary, controlled data through the real production renderer for long tit
 
 ## Phase 6 · Reconstruct Home with real consumers
 
-Product approved 6.1, 6.2, the 6.3a lifecycle architecture and the functional implementation and verification of 6.3b. Phase 6.3c implements the three-column Plan browser and Home registration, refines the shared Plan and Oath presentations and measures the complete dashboard. The track dimensions and visual result await Product review. [Lifecycle evidence](../../phase-6/implementation-6-3b/README.md) · [Home composition review](../../phase-6/implementation-6-3c/README.md)
+Product approved 6.1, 6.2, the 6.3a lifecycle architecture and the functional implementation and verification of 6.3b. Phase 6.3c implements the three-column Plan browser and Home registration, refines the shared Plan and Oath presentations and measures the complete dashboard. Product approved the 376 / 460 px tracks and Phase 6.3c subject to the final compact Plan and side-entry refinements. [Lifecycle evidence](../../phase-6/implementation-6-3b/README.md) · [Home composition review](../../phase-6/implementation-6-3c/README.md)
 
 | Suggested order | Dependencies and scope boundary | Acceptance |
 | --- | --- | --- |

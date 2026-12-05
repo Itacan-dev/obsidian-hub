@@ -142,7 +142,7 @@ export async function taskEditor(ctx, original = {}, captureId) {
   return showDialog({title:task.id ? 'Edit task' : 'Add task',wide:true,content:body,actions});
 }
 
-export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group}={}) {
+export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group,compactPlan=false}={}) {
   const row = el('div','task-row');
   row.dataset.id = task.id;
   row.classList.toggle('is-completed',!!task.done);
@@ -168,8 +168,8 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     importance.title=task.importance;
     row.prepend(importance);
   }
-  const dates=taskDates(task,now);
-  if(dates.dateLines.length){
+  const dates=compactPlan?null:taskDates(task,now);
+  if(dates?.dateLines.length){
     const date=el('small','task-row-date muted');
     date.title=dates.full;
     for(const [index,line] of dates.dateLines.entries()){
@@ -222,10 +222,11 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
   }
   if (task.missingLocation || task.missingOwner) metadata.append(button('Relink',relink,{appearance:'quiet',variant:'type-meta'}));
   const inPlan=!task.done && priorities.plan.has(task.id),bound=!task.done && priorities.selected.has(task.id);
-  if(bound || (inPlan && group!=='In Plan')){
-    const label=[bound?'Oath':'',inPlan && group!=='In Plan'?'In Plan':''].filter(Boolean).join(' · ');
+  const showPlan=inPlan && !compactPlan && group!=='In Plan';
+  if(bound || showPlan){
+    const label=[bound?'Oath':'',showPlan?'In Plan':''].filter(Boolean).join(' · ');
     const mark=el('small','task-relevance',label);
-    mark.title=[bound?'Selected for this Oath':'',inPlan?'Included in the active Plan':''].filter(Boolean).join(' · ');
+    mark.title=[bound?'Selected for this Oath':'',inPlan && !compactPlan?'Included in the active Plan':''].filter(Boolean).join(' · ');
     metadata.append(mark);
   }
   if(metadata.childElementCount) row.append(metadata);
@@ -238,7 +239,7 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     {label:'Delete',run:async()=>{if(await confirmAction('Delete task?',task.title,'Delete',{destructive:true})) {await ctx.tasks.remove({id:task.id});afterChange();}}}
     ];
   },{name:task.title+' actions',resolveFocus:()=>document.querySelector('.task-row[data-id="'+CSS.escape(task.id)+'"] .task-row-title button'),fallback:()=>document.querySelector('.task-row-title button')});
-  if (task.description) {
+  if (!compactPlan && task.description) {
     const description=el('p','task-description multiline',task.description);
     description.hidden=true;
     const toggle=button('',()=>{
@@ -249,7 +250,7 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     toggle.setAttribute('aria-expanded','false');
     titleGroup.append(toggle);row.append(description);
   }
-  if (task.steps?.length) {
+  if (!compactPlan && task.steps?.length) {
     const steps = el('details','task-row-steps');
     const count=task.steps.length;
     steps.append(el('summary','',task.steps.filter(s=>s.done).length+' of '+count+(count===1?' step':' steps')));

@@ -7,7 +7,7 @@ import { planPicker } from './picker.js';
 import {openPlanner} from './planner.js';
 import {confirmPlanDeletion,planTarget} from './plan-actions.js';
 import {planCard,planInterval,planItem,planKey,planTime} from './plan-card.js';
-import {planBrowser} from './plan-browser.js';
+import {planBrowser,planSummary} from './plan-browser.js';
 export {addToCurrentPlan} from './plan-actions.js';
 export {openPlanner} from './planner.js';
 
@@ -22,7 +22,7 @@ async function openEntry(ctx,entry){
   return ctx.openNote(entry.ref);
 }
 
-function entryList(ctx,plan,{edit=false,historical=false,card=false,execute=!historical,refresh=()=>{},before=async()=>{},leave=()=>{}}={}) {
+function entryList(ctx,plan,{edit=false,historical=false,card=false,compactPlan=false,execute=!historical,refresh=()=>{},before=async()=>{},leave=()=>{}}={}) {
   const list=el('ol',card?'plan-card-items plan-execution-items':'plan-list');
 
   const contents = new Map();
@@ -33,7 +33,7 @@ function entryList(ctx,plan,{edit=false,historical=false,card=false,execute=!his
     row.dataset.entry = entry.id;
     const task=entry.kind==='task' && ctx.tasks.find(entry.ref);
     const permitted=task ? ctx.allowsTask?.(task)!==false : ctx.allowsPath?.(entry.ref)!==false;
-    if(task && execute && permitted) row.append(taskRow(ctx,task,refresh));
+    if(task && execute && permitted) row.append(taskRow(ctx,task,refresh,{compactPlan}));
     else {
       const open=button(card?'':entry.label,async()=>{
         await before();
@@ -166,6 +166,7 @@ export function planPanel(ctx) {
   root.append(header.root,body);
   const taskDisclosures=new Map();
   function rememberTasks(){
+    if(!expanded)return;
     for(const row of body.querySelectorAll('.task-row')){
       taskDisclosures.set(row.dataset.id,{steps:!!row.querySelector('.task-row-steps[open]'),
         description:!!row.querySelector('.task-description-toggle[aria-expanded=true]')});
@@ -179,7 +180,7 @@ export function planPanel(ctx) {
     }
   }
 
-  function dashboardCard(plan,{summary=false,compactView=false}={}) {
+  function dashboardCard(plan,{onBrowse,date,compactView=false}={}) {
     const active=!plan.finished && ctx.plans.current()?.id===plan.id;
     const dated=ctx.plans.dated(),bound=active && !!ctx.oaths.current();
     const editable=dated && !plan.finished && !bound;
@@ -198,16 +199,16 @@ export function planPanel(ctx) {
         (command || planner).focus({preventScroll:true});
       }
     };
-    const card=planCard(plan,{onTime:editable?()=>openEditor(true):undefined,
-      onEdit:!summary && !plan.finished?()=>openEditor():undefined,
+    const actions={onTime:editable?()=>openEditor(true):undefined,
       deleteLabel:deletion,onDelete:editable?async()=>{
         if(await confirmPlanDeletion(plan,!active))await ctx.plans.delete(deletionTarget);
-      }:undefined});
-    if(summary)return card;
+      }:undefined};
+    if(onBrowse)return planSummary(plan,{...actions,onBrowse,date,active});
+    const card=planCard(plan,{...actions,onEdit:!plan.finished?()=>openEditor():undefined});
     if(compactView)card.root.classList.add('plan-compact-card');
     if(plan.finished)card.body.append(el('small','muted',planInterval(plan)));
     if(plan.note)card.body.append(el('p','plan-card-note multiline',plan.note));
-    card.body.append(entryList(ctx,plan,{card:true,historical:!!plan.finished,execute:active}));
+    card.body.append(entryList(ctx,plan,{card:true,compactPlan:compactView,historical:!!plan.finished,execute:active}));
     if(active) {
       const target=planTarget(plan);
       const finish=button('Finish plan',async()=>{
@@ -253,7 +254,7 @@ export function planPanel(ctx) {
     if(changedTask && !expanded){
       const previous=[...compactList.querySelectorAll('.task-row')].find(row=>row.dataset.id===changedTask);
       const task=ctx.tasks.find(changedTask);
-      if(previous && task){replaceTaskRow(ctx,task,previous).focus?.focus({preventScroll:true});return;}
+      if(previous && task){replaceTaskRow(ctx,task,previous,document.activeElement,{compactPlan:true}).focus?.focus({preventScroll:true});return;}
     }
     const focus=document.activeElement,within=body.contains(focus);
     const focusedKey=focus?.closest('[data-plan-key]')?.dataset.planKey;

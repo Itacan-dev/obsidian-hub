@@ -25,6 +25,10 @@ The approved `--task-row-separator-width` default is `0px`. Set it to `1px` on a
 
 ### Adjust Planner and the Regular Oath
 
+Compact Home passes `compactPlan` to the shared task-row factory on creation and replacement. Adjust its visible fields there. Completion, importance, location, Oath state and source access use the ordinary task controls. The 3 px accent line belongs to the Plan item collection. [Shared task row](../renderer/tasks/tasks.js) · [Plan consumer](../renderer/plan/plan.js)
+
+For Earlier and Later entries, adjust `.plan-summary` padding and grid gap, `.plan-browse` for the one-line note and `.plan-summary-meta` for date and time. The trailing tools occupy their own column. `.plan-column > h3` centers all three headings. The column shares, minimum widths and responsive rule remain on `.plan-columns`. [Plan layout](../renderer/plan/plan.css) · [Summary construction](../renderer/plan/plan-browser.js) · [Matched captures](phase-6/implementation-6-3c/final-presentation/README.md)
+
 | What to adjust | Local edit point and check |
 | --- | --- |
 | Planner envelope | The working-window envelope for `.dialog:has(.planner-body)` sets the 760 × 650 px design size. The shared viewport limits, stationary edges and their separators still apply. Open multiple Plan cards and test the single scrolling body at enlarged text. [Working windows](../renderer/ui/shared.css) |
@@ -35,11 +39,11 @@ The approved `--task-row-separator-width` default is `0px`. Set it to `1px` on a
 | Date navigation | The Planner footer grid gives equal space to the sides of the centered date group. Its 30 em container rule moves New Plan to a separate trailing row at limited width. Check keyboard navigation and a visible footer with long card contents. [Footer layout](../renderer/plan/plan.css) |
 | Oath window and status | The Oath form owns its 640 px window width. `.oath-review` spaces the four sections and `.oath-terms` aligns their headings. Adjust the declaration inset and tint on `.oath-pledge`, the scroll emblem's clearance and separator on `.oath-seal`, and the italic Baskervville type on `.oath-pledge p`. The active bar button uses shared accent roles. `.oath-due` owns the separate bounded notice. Inspect both themes, the one-minute countdown and continued Fulfilled state. [Oath styles](../renderer/oath/oath.css) · [Window and bar controls](../renderer/oath/oath.js) |
 
-For a dashboard-height trial, use the Project growth or Resource height adjustment below. Restore the value before comparing column proportions or the desk. The 376 / 460 px reference tracks remain provisional. [Phase 6.3c captures and reversible measurements](phase-6/implementation-6-3c/README.md#dashboard-calibration) · [Approved lifecycle verification](phase-6/implementation-6-3b/README.md)
+For a dashboard-height trial, use the Project growth or Resource height adjustment below. Restore the value before comparing column proportions or the desk. Product approved the 376 / 460 px reference defaults. The taller 400 / 484 px comparison was a reversible trial. [Phase 6.3c captures and reversible measurements](phase-6/implementation-6-3c/README.md#dashboard-calibration) · [Approved lifecycle verification](phase-6/implementation-6-3b/README.md)
 
 ### Adjust the Phase 5.1 dashboard
 
-The following values are provisional CSS pixels. Edit the card inputs at the root of [shared.css](../renderer/ui/shared.css). The same file owns the derived rows in `.dashboard-panels`. The real consumers and the checks for undoing each edit are in the [renderer review](phase-5/implementation-5-1/README.md).
+The following adjustment values are in CSS pixels. Edit the card inputs at the root of [shared.css](../renderer/ui/shared.css). The same file owns the derived rows in `.dashboard-panels`. The real consumers and the checks for undoing each edit are in the [renderer review](phase-5/implementation-5-1/README.md).
 
 | To change | Edit | Expected result |
 | --- | --- | --- |
@@ -147,7 +151,7 @@ Change the theme's default action and its hover fill together with `--on-accent`
 | Agenda time lane and day rhythm | Set `--agenda-time-width` (5ch), `--agenda-column-gap`, `--agenda-row-padding` or `--agenda-day-clearance` in [event-agenda.css](../renderer/home/event-agenda.css). Compare a clipped title, an elapsed row and a sticky heading in both sizes. The time column and the semantic chronological projection are independent. |
 | Rolling square grid | In [heatmap.css](../renderer/progress/heatmap.css), set `--progress-square-max` (68 px), gap (8 px), radius (6 px), `--progress-grid-align` (center), `--progress-summary-clearance` or `--progress-today-stroke` (2 px). The actual square fits the available width and height in [the plot](../renderer/progress/progress.css). Keep the 5 × 6 mapping intact. For a reversible trial, use a 31 px maximum, 3 px gap and 9 px radius and restore them together. |
 | Year grid and report list | `--annual-square-min`, `--annual-square-max` and `--annual-square-gap` govern the year plot. It uses seven weekday rows with horizontal overflow at its minimum. The list below it owns vertical scroll. Keep year controls in the shared header and check a leap year and a long list. |
-| Dashboard height, accent and intensity | Keep the provisional dashboard tracks at their shared owner. The today stroke takes `--accent-indicator` and overlays the semantic cell fill. For heat levels change the applicable Classic theme base and weights as described below. |
+| Dashboard height, accent and intensity | Keep the approved dashboard reference tracks at their shared owner. The today stroke takes `--accent-indicator` and overlays the semantic cell fill. For heat levels change the applicable Classic theme base and weights as described below. |
 
 [Renderer measurements, captures and adjustment trial](phase-6/implementation-6-2/README.md)
 

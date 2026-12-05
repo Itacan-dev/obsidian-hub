@@ -2,6 +2,8 @@
 
 ## Phase 6.3c Home Plan and visual refinement
 
+The final presentation check exercises compact task completion and Oath state, ordinary Tasks, Planner and Make, keyboard browsing of dated occurrences, editable and read-only times, guarded deletion and constrained independent scrolling. Both Classic themes use the approved reference tracks. [Focused review and screenshots](phase-6/implementation-6-3c/final-presentation/README.md)
+
 Classic Light and Classic Dark captures cover the compact Home, expanded date browser, Planner, cross-mode picker, Make, Review, early exit, fulfilled handoff and narrow layouts. Matched renderer trials measure the provisional tracks, card anatomy, column proportions and 220 / 110 ms transition. The release-renderer lifecycle replay checks permissions, recovery, failed-save retry and both due choices. The ordinary Windows launcher opens the bundled sample and exercises the four functional destinations. The controlled external-event run exercises all five. [Implementation review and captures](phase-6/implementation-6-3c/README.md) · [Measurements](phase-6/implementation-6-3c/results.json) · [Launcher and asset hashes](phase-6/implementation-6-3c/launcher.json)
 
 ## Phase 6.3b dated Plans, Planner and Regular Oath

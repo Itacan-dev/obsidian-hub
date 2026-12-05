@@ -1,0 +1,96 @@
+{
+  "screens": [
+    "compact-home-light.png",
+    "expanded-plan-light.png",
+    "expanded-narrow-light.png",
+    "compact-home-dark.png",
+    "expanded-plan-dark.png",
+    "expanded-narrow-dark.png"
+  ],
+  "themes": {
+    "light": {
+      "tracks": "376px 460px",
+      "widths": [
+        303.953125,
+        699.078125,
+        303.953125
+      ],
+      "narrow": [
+        [
+          576,
+          264,
+          264
+        ],
+        [
+          51,
+          541,
+          541
+        ],
+        [
+          576,
+          264,
+          264
+        ]
+      ],
+      "verified": [
+        "shared completion and location",
+        "ordinary Tasks details",
+        "read-only selective Oath rows",
+        "Oath indicator and guard",
+        "Planner editing",
+        "keyboard historical occurrence and scheduled navigation",
+        "side rescheduling focus and guarded cancellation",
+        "independent centered regions",
+        "long note and missing note"
+      ]
+    },
+    "dark": {
+      "tracks": "376px 460px",
+      "widths": [
+        303.953125,
+        699.078125,
+        303.953125
+      ],
+      "narrow": [
+        [
+          576,
+          264,
+          264
+        ],
+        [
+          51,
+          541,
+          541
+        ],
+        [
+          576,
+          264,
+          264
+        ]
+      ],
+      "verified": [
+        "shared completion and location",
+        "ordinary Tasks details",
+        "read-only selective Oath rows",
+        "Oath indicator and guard",
+        "Planner editing",
+        "keyboard historical occurrence and scheduled navigation",
+        "side rescheduling focus and guarded cancellation",
+        "independent centered regions",
+        "long note and missing note"
+      ]
+    }
+  },
+  "errors": [],
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+  "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\itacan-6-3c-AaVkk3\\light-profile",
+  "pid": 37188,
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "07ab399032989f35bd2ff295150fb24476218a3e73bed175653bbb7c45449cf9",
+    "app.css": "704ea89940d25fd1eb751ede8d0c91f71594fc08b23c98f31684e032744c224d",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

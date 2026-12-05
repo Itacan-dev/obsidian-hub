@@ -6,7 +6,7 @@ import {LibraryWork} from '../../../main/work.cjs';
 
 export const base=+new Date(2026,11,5,10,0);
 const owner='Projects/River transects';
-export async function makeLibrary(directory,theme) {
+export async function makeLibrary(directory,theme,{presentation=false}={}) {
   await fs.mkdir(directory);
   const lib=await openLibrary(directory,true);
   let now=+new Date(2026,10,23,9);
@@ -49,7 +49,8 @@ export async function makeLibrary(directory,theme) {
     'Photograph the shoreline','Update the species register','Measure the reed bed','Review transect coverage','Calibrate the field instruments','Plan the next survey'];
   for(const [i,label] of upcoming.entries()){
     const at=i===0?new Date(base+25*60000):i===1?new Date(2026,11,5,14):new Date(2026,11,4+i,9);
-    await store.command('plan','schedule',{newId:randomUUID(),operationId:randomUUID(),note:label,
+    const note=presentation && i===2?'Catalogue water samples at each crossing and compare the measurements with the upstream station before the next field visit':presentation && i===3?'':label;
+    await store.command('plan','schedule',{newId:randomUUID(),operationId:randomUUID(),note,
       items:i===1?items:[items[1]],assignedAt:at.toISOString(),localTime:at.toTimeString().slice(0,5),day:at.toLocaleDateString('sv-SE'),timeZone});
   }
   for(const [i,days] of [1,3,6,9,13,16,19,25].entries()){

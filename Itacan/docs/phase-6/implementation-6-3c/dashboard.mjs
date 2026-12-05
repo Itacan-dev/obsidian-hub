@@ -33,9 +33,10 @@ export async function dashboardChecks({page,btn,command,settle,paints,shot,schem
   assert.ok(laptop.heatFits && laptop.shellWidths[0]===laptop.shellWidths[1]);
   await shot('home-laptop');
   await page.setViewportSize({width:1440,height:1400});await paints();
-  const steps=panel.locator('.task-row-steps');await steps.locator('summary').click();
+  const steps=panel.locator('.task-row-steps');assert.equal(await steps.count(),0);
   await command('Expand Plan');
   assert.deepEqual(await stripOrder(grid),['Plan','Tasks','Workspaces','Progress']);
+  await steps.locator('summary').click();await command('Tasks');await command('Plan');
   assert.ok(await steps.evaluate(n=>n.open));await steps.locator('summary').click();
   const mid=columns.locator('.plan-column-list').nth(1);
   const firstActive=await mid.locator('[data-plan-key="'+plan.id+'"]').boundingBox();
@@ -66,6 +67,8 @@ export async function dashboardChecks({page,btn,command,settle,paints,shot,schem
   await columns.evaluate(n=>n.style.removeProperty('--plan-center-share'));
   assert.deepEqual((await columnGeometry()).widths,geometry.widths);
   const earlier=columns.getByRole('region',{name:'Earlier Plans',exact:true});
+  // Exercise all three scroll positions with today's shorter browsing entries.
+  await columns.evaluate(n=>n.style.maxHeight='410px');
   const sidePositions=await columns.locator('[data-panel-scroll]').evaluateAll(ns=>ns.map((n,i)=>n.scrollTop=(i+1)*28).map((_,i)=>ns[i].scrollTop));
   assert.ok(sidePositions.every(position=>position>0));
   await mid.evaluate(n=>n.scrollTop=0);
@@ -74,6 +77,7 @@ export async function dashboardChecks({page,btn,command,settle,paints,shot,schem
   await command('Tasks');await command('Plan');
   assert.deepEqual(await columns.locator('[data-panel-scroll]').evaluateAll(ns=>ns.map(n=>n.scrollTop)),sidePositions);
   await earlier.getByRole('button',{name:'First frost survey',exact:true}).press('Enter');
+  await columns.evaluate(n=>n.style.removeProperty('max-height'));
   await mid.getByText('First frost survey',{exact:true}).waitFor();
   assert.ok(await page.evaluate(()=>document.activeElement===document.querySelector('.plan-column:nth-child(2) h3')));
   await columnDateCreation();

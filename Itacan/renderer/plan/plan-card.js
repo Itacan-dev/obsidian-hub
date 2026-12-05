@@ -11,6 +11,16 @@ export function planTime(plan) {
   return new Intl.DateTimeFormat(undefined,options).format(new Date(at));
 }
 
+export function planStamp(plan,onTime) {
+  const stamp=planTime(plan);
+  if(!onTime)return el('span','muted plan-stamp',stamp);
+  const time=button(stamp,onTime,{appearance:'quiet',variant:'plan-stamp',symbol:'setDate'});
+  time.title='Change starting time';
+  time.setAttribute('aria-label','Change starting time, '+stamp);
+  time.dataset.control='time';
+  return time;
+}
+
 export function planInterval(plan) {
   const when=stamp=>new Date(stamp).toLocaleString();
   return [plan.day,plan.started && 'Activated '+when(plan.started),plan.finished && 'Ended '+when(plan.finished)].filter(Boolean).join(' · ');
@@ -45,14 +55,8 @@ export function planCard(plan,{title=planTitle(plan),expanded=true,onToggle,onTi
     toggle.dataset.control='disclosure';
     heading.append(toggle);
   }else heading.textContent=title;
-  const tools=el('div','plan-card-tools'),stamp=planTime(plan);
-  if(onTime) {
-    const time=button(stamp,onTime,{appearance:'quiet',variant:'plan-stamp',symbol:'setDate'});
-    time.title='Change starting time';
-    time.setAttribute('aria-label','Change starting time, '+stamp);
-    time.dataset.control='time';
-    tools.append(time);
-  }else tools.append(el('span','muted plan-stamp',stamp));
+  const tools=el('div','plan-card-tools');
+  tools.append(planStamp(plan,onTime));
   if(onEdit)tools.append(quietIconCommand('Edit plan','editPlan',onEdit));
   if(onDelete)tools.append(quietIconCommand(deleteLabel,'deletePlan',onDelete));
   head.append(heading,tools);root.append(head);

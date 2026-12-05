@@ -1,5 +1,7 @@
 # Phase 6.3c · Home Plan, Planner and Regular Oath
 
+**Product decision following this review.** Product approved the implementation and verification recorded below, the 376 / 460 px reference defaults, the existing card and artwork geometry, and the Planner, Add to Plan and Oath windows. The following report and its measurements document the submitted build. The bounded compact-task and side-entry changes are presented separately for final review. [Final presentation and six matched captures](final-presentation/README.md)
+
 **Ready for Product review.** Home now shows an executable compact Plan and a three-column date browser. Planner, Home and Make an Oath use the same Plan-card construction. Review your Oath displays the complete selected work, the actual workspace scope and the original declaration. The 376 / 460 px dashboard tracks remain provisional. Product approved the preceding functional implementation and its verification. [6.3b approval and retained evidence](../implementation-6-3b/README.md) · [Dated lifecycle and scope rules](../plan-oath-lifecycle.md) · [Adjustment guide](../../ui.md#adjust-planner-and-the-regular-oath)
 
 ## Product review captures

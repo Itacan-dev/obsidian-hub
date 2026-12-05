@@ -9,8 +9,10 @@ import electron from 'electron';
 import {identity} from '../../phase-4h/implementation-review/measure.mjs';
 import {base,makeLibrary} from './fixture.mjs';
 import {dashboardChecks,controlledMotion} from './dashboard.mjs';
+import {presentationChecks} from './final-presentation/check.mjs';
 
-const out=process.env.ITACAN_REVIEW_OUTPUT || path.dirname(fileURLToPath(import.meta.url));
+const presentation=process.argv.includes('--presentation');
+const out=process.env.ITACAN_REVIEW_OUTPUT || (presentation?fileURLToPath(new URL('./final-presentation',import.meta.url)):path.dirname(fileURLToPath(import.meta.url)));
 const temp=await fs.mkdtemp(path.join(os.tmpdir(),'itacan-6-3c-'));
 const results={screens:[],themes:{},errors:[]};
 let app,page,scheme;
@@ -34,7 +36,7 @@ async function run(schemeName){
   scheme=schemeName;
   const theme=scheme==='light'?'Classic Light':'Classic Dark',library=path.join(temp,scheme);
   const disk=async()=>JSON.parse(await fs.readFile(path.join(library,'itacan-work.json'),'utf8'));
-  const {plan,taskName}=await makeLibrary(library,theme);
+  const {plan,taskName}=await makeLibrary(library,theme,{presentation});
   const env={...process.env};delete env.ELECTRON_RUN_AS_NODE;
   app=await _electron.launch({executablePath:electron,env,args:['--lang=en-US','--force-device-scale-factor=1',
     '--user-data-dir='+path.join(temp,scheme+'-profile'),path.resolve('build/app')]});
@@ -55,6 +57,7 @@ async function run(schemeName){
   if(results.served)assert.deepEqual(results.served,served.served);else Object.assign(results,served);
   const record=results.themes[scheme]={};
   const ctx={page,btn,command,settle,paints,shot,scheme,record,plan};
+  if(presentation){await presentationChecks({...ctx,taskName,disk});await stop();return;}
   await dashboardChecks(ctx);
   if(scheme==='light')await controlledMotion(ctx);
   await page.setViewportSize({width:1190,height:1000});

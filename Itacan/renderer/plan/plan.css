@@ -97,11 +97,20 @@
   grid-template-rows:minmax(0,1fr);
 }
 .plan-column {min-width:0;min-height:0;display:flex;flex-direction:column;gap:var(--s2);padding:var(--s2);border:var(--surface-frame-width) solid var(--line);border-radius:var(--card-radius);}
-.plan-column > h3 {margin-inline:var(--s1);overflow-wrap:anywhere;}
+.plan-column > h3 {margin-inline:var(--s1);text-align:center;overflow-wrap:anywhere;}
 .plan-column-list {display:flex;flex-direction:column;gap:var(--s2);overflow:auto;overscroll-behavior:contain;min-height:0;flex:1;}
-.plan-day-label {margin:var(--s1) 0 0;color:var(--muted);}
-.plan-column:not(:nth-child(2)) .plan-card {padding:var(--s2);}
-.plan-browse.button {font:var(--type-body);text-align:start;justify-content:start;overflow-wrap:anywhere;padding:var(--s1);min-inline-size:0;}
+.plan-summary {flex:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:0 var(--s1);padding:var(--s1) var(--s2);border:var(--surface-frame-width) solid var(--line);border-radius:var(--card-radius);background:var(--card);}
+.plan-summary.is-active {border-color:var(--accent-indicator);}
+.plan-browse.button {font:var(--type-body);text-align:start;justify-content:start;min-width:0;min-height:var(--check-target-min);padding:0;}
+.plan-summary {position:relative;}
+.plan-browse::after {content:"";position:absolute;inset:0;}
+.plan-summary-status,.plan-summary-tools .button,.plan-summary-meta .button {position:relative;}
+.plan-browse > :first-child {white-space:nowrap;text-overflow:ellipsis;overflow:hidden;}
+.plan-summary-meta {grid-column:1 / -1;overflow-wrap:anywhere;}
+.plan-summary-tools {display:flex;align-items:center;color:var(--muted);}
+.plan-summary-status {display:grid;place-items:center;min-width:var(--check-target-min);min-height:var(--check-target-min);}
+.plan-summary-status.is-finished {color:var(--accent-text);}
+.plan-summary-tools .button {min-width:var(--check-target-min);min-height:var(--check-target-min);padding:2px;}
 @container plan-panel (max-width:41rem) {
   .plan-columns {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:minmax(0,2fr) minmax(0,1fr);}
   .plan-column:nth-child(2) {grid-area:1 / 1 / 2 / 3;}

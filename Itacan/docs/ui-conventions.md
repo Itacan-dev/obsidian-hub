@@ -20,7 +20,7 @@ For a new entry, use the columns below. For an approval, add the dated product d
 
 ## Phase 5.1 dashboard shell
 
-**Product approved the Phase 5.1 implementation**, including the current shell composition and bottom-bar appearance. Both dashboard track dimensions remain provisional until the reconstructed panel anatomy and contents can be evaluated together. The shared allocation and operational destinations continue to govern the three full dashboards. [Specification](phase-5/reconciliation/product-specification.md) · [Screens, trials and qualifications](phase-5/implementation-5-1/README.md)
+**Product approved the Phase 5.1 implementation**, including the current shell composition and bottom-bar appearance. The dimensions were provisional at Phase 5.1. Product approved 376 / 460 px as reference defaults after the complete Phase 6.3c Home review. The shared allocation and operational destinations continue to govern the three full dashboards. [Specification](phase-5/reconciliation/product-specification.md) · [Screens, trials and qualifications](phase-5/implementation-5-1/README.md)
 
 | Existing convention | Current full-dashboard application |
 | --- | --- |
@@ -34,7 +34,7 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 
 ## Phase 5.2 dashboard panel headers
 
-**Product approved the implementation on 5 December 2026.** Retain the current panel-header appearance, six semantic icon mappings, separator dimensions and responsive behavior on Home, Project and Resource. Dashboard track dimensions remain provisional. [Command matrix, screenshots and measurements](phase-5/implementation-5-2/README.md)
+**Product approved the implementation on 5 December 2026.** Retain the current panel-header appearance, six semantic icon mappings, separator dimensions and responsive behavior on Home, Project and Resource. Product subsequently approved the 376 / 460 px reference tracks in Phase 6.3c. [Command matrix, screenshots and measurements](phase-5/implementation-5-2/README.md)
 
 | Convention | Current application |
 | --- | --- |
@@ -66,7 +66,7 @@ Product approved the complete Phase 6.1 implementation on 5 December 2026. Prese
 
 | Convention | Approved production application |
 | --- | --- |
-| E1–E4 / TYPO-08 / SPACE-07 | Compact and expanded Workspaces share mounted cards. The Project card and category preview use one face. The four Resource squares share the size available beside the widest rendered name, with equal top, bottom and leading insets. At the protected minimum the strip scrolls. A horizontal rule separates Projects and Resources. Dashboard track calibration remains provisional through Calendar, Progress and Plan. [Card face](../renderer/home/project-card.js) · [Layout](../renderer/home/home.css) |
+| E1–E4 / TYPO-08 / SPACE-07 | Compact and expanded Workspaces share mounted cards. The Project card and category preview use one face. The four Resource squares share the size available beside the widest rendered name, with equal top, bottom and leading insets. At the protected minimum the strip scrolls. A horizontal rule separates Projects and Resources. Product approved 376 / 460 px as the dashboard reference defaults after the complete Home review. [Card face](../renderer/home/project-card.js) · [Layout](../renderer/home/home.css) |
 | E3 / MOTION-01–05 | Project hover, drag feedback and neighbor interpolation are a scoped exception. Custom sorting allows center-crossing reorder within the current status and Plan tier. A drop commits through the workspace service. Cancellation restores the previous order. Effective Reduced keeps direct manipulation available. [Project reorder](../renderer/home/project-reorder.js) |
 | E5–E7 / C3 / BORDER | Task rows use a first-line checkbox, title, right-aligned date and context-sensitive location. Product selected a 0 px default for individual row strokes. Group and panel-header rules retain their own thickness. [Task CSS](../renderer/tasks/tasks.css) · [Phase 6.1b review](phase-6/implementation-6-1b/README.md) |
 | B2 / D9 | Each library owns its Project sort, recent Project order, Home grouping and one grouping for all full workspaces. Custom order remains per status. The document desk retains its independent presentation. [Settings](../renderer/settings/settings.js) · [Portable choices](../contracts/preferences.cjs) |
@@ -80,14 +80,14 @@ Product approved the reviewed visual treatment, dimensions and expansion behavio
 | --- | --- |
 | B2 / C5 / MOTION-04 | With external occurrences, Calendar uses one scrollable Agenda and one contextual centered Back to today control. Calendar stays continuous. Its feature owns local-day grouping, default placement, browsing anchors and clock changes. The everyday app retains the task Calendar pending cutover. |
 | B2 / C6 / COL-10 | Home Progress shows 30 days in six five-day columns. Its alternate body contains the selected year and that year's reports. Both use the same report projection, semantic fills and accessible cell controls. The today indicator uses the accent independently. Count each eligible saved workspace/day report once, including explicit zero ratings and reflection-only reports. |
-| C0 / MOTION-04 | Only available destinations appear. Progress uses the established 220 ms travel and 110 ms header/body halves. Outgoing inert visuals preserve nested scroll offsets. The dashboard retains its provisional 376 / 460 px tracks. |
+| C0 / MOTION-04 | Only available destinations appear. Progress uses the established 220 ms travel and 110 ms header/body halves. Outgoing inert visuals preserve nested scroll offsets. The dashboard uses the approved 376 / 460 px reference tracks. |
 | D9 / SEL | Settings hosts historical Tasks, Plans, Oaths and Activity, plus the existing Statistics command. Library appearance and device overrides have separate labels. |
 
 [Phase 6.2 approval, screenshots and verification qualifications](phase-6/implementation-6-2/README.md) · [Manual adjustment](ui.md#adjust-calendar-and-progress)
 
 ## Phase 6.3 Planner, Home Plan and immediate Regular Oath
 
-Product approved the 6.3b implementation and verification of dated Plans, Planner, immediate Regular Oath, persistence, recovery and permissions. R1–R5 continue to govern these operations. The 6.3c card, picker, Oath presentation and complete Home composition are ready for visual review. Dashboard heights remain provisional. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Functional approval](phase-6/implementation-6-3b/README.md) · [Visual review and measurements](phase-6/implementation-6-3c/README.md)
+Product approved the 6.3b implementation and verification of dated Plans, Planner, immediate Regular Oath, persistence, recovery and permissions. R1–R5 continue to govern these operations. Product approved Phase 6.3c implementation and verification subject to final compact Plan and side-entry refinements. The dashboard reference defaults are 376 / 460 px. Planner, Add to Plan, Oath windows, complete center cards and column proportions retain approval. [Lifecycle decisions](phase-6/plan-oath-lifecycle.md) · [Functional approval](phase-6/implementation-6-3b/README.md) · [Visual review and measurements](phase-6/implementation-6-3c/README.md)
 
 | Existing convention | Application |
 | --- | --- |
@@ -95,10 +95,10 @@ Product approved the 6.3b implementation and verification of dated Plans, Planne
 | D4.4 / D5 / SEL | Add to Plan and Make an Oath use the same item identity and a native row button with pressed state. The task mark describes completion. A workspace retains its artwork and a file retains its glyph. Existing membership is distinct from a pending pick. |
 | D5 / BUTTON / ICON | Make and Review are separate. The active bottom bar shows the Oath icon and time remaining, then Fulfilled until the user ends the Oath. Keep Oath is the safe initial choice for an early exit. Confirmed Break uses the existing destructive treatment. |
 | C4 / D4 / D5 | One Plan card puts its title at the leading edge and its time and permitted commands at the trailing edge. In Planner the disclosure controls only its own body. Editable times open rescheduling. Trash identifies the exact active or scheduled record for confirmation. In an editable body the item rail precedes the ordered rows, Add spans the content width and Finish stands separately. Make selects pledged work. Review displays the selected entries in Plan order. |
-| C4 / MOTION-04 | Home registers Plan as a replacing body. Its three scroll regions show earlier dates, all records on the selected date and later dates. The selected date gets 2.3 shares to either side's one. At constrained widths the date occupies the upper row above equal side regions. The ordinary switching order is Plan, Tasks, Workspaces, Progress. Supplying an external-event source adds Calendar first. |
+| C4 / MOTION-04 | Home registers Plan as a replacing body. Its three scroll regions show earlier dates, all records on the selected date and later dates. Compact Plan uses the shared executable task row with its title, checkbox, location, importance and applicable Oath state. The side entries show a single-line note or italic “No note”, secondary date and time, and a named status glyph. The three headings are centered. The selected date gets 2.3 shares to either side's one. At constrained widths the date occupies the upper row above equal side regions. The ordinary switching order is Plan, Tasks, Workspaces, Progress. Supplying an external-event source adds Calendar first. |
 | D4.4 / D5 / ICON / BUTTON | Add to Plan uses its semantic window glyph and a folder path with chevrons. Review your Oath explains the permitted scope and external limitations, then shows the original declaration with its scroll emblem and internal rule. The early-exit footer puts framed Break on the left and principal Keep on the right. A fulfilled due choice states what Update and Continue will do. |
 
-[Planner and Plan-card adjustment paths](ui.md#adjust-planner-and-the-regular-oath) · [Plan and Oath ownership](design-system.md#phase-63b-planner-and-regular-oath)
+[Planner and Plan-card adjustment paths](ui.md#adjust-planner-and-the-regular-oath) · [Plan and Oath ownership](design-system.md#phase-63b-planner-and-regular-oath) · [Final presentation review](phase-6/implementation-6-3c/final-presentation/README.md)
 
 ## Approved iconography
 
