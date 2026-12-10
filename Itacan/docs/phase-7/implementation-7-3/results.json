@@ -1,0 +1,1158 @@
+{
+  "screens": {
+    "light-add": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        171.6,
+        560,
+        506.8
+      ],
+      "header": [
+        337,
+        198.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        608.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        269.6,
+        526,
+        322.8
+      ],
+      "card": [
+        337,
+        269.6,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        282.6,
+        456,
+        24
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-edit": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        153.6,
+        560,
+        542.8
+      ],
+      "header": [
+        337,
+        180.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        626.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        251.6,
+        526,
+        358.8
+      ],
+      "card": [
+        337,
+        251.6,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        264.6,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        264.6,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-steps": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        109.2,
+        560,
+        631.6
+      ],
+      "header": [
+        337,
+        136.2,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        670.8,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        207.2,
+        526,
+        447.6
+      ],
+      "card": [
+        337,
+        207.2,
+        526,
+        187.6
+      ],
+      "title": [
+        394,
+        220.2,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        220.2,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-start": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        112.4,
+        560,
+        625.3
+      ],
+      "header": [
+        337,
+        139.4,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667.6,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        210.4,
+        526,
+        441.3
+      ],
+      "card": [
+        337,
+        210.4,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        223.4,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        223.4,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-due": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        112.4,
+        560,
+        625.3
+      ],
+      "header": [
+        337,
+        139.4,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667.6,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        210.4,
+        526,
+        441.3
+      ],
+      "card": [
+        337,
+        210.4,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        223.4,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        223.4,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-importance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        113,
+        560,
+        624
+      ],
+      "header": [
+        337,
+        140,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        211,
+        526,
+        440
+      ],
+      "card": [
+        337,
+        211,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        224,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        224,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-description": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        93.5,
+        560,
+        663
+      ],
+      "header": [
+        337,
+        120.5,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        686.5,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        191.5,
+        526,
+        479
+      ],
+      "card": [
+        337,
+        191.5,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        204.5,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        204.5,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-location": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        260,
+        148,
+        680,
+        554
+      ],
+      "header": [
+        277,
+        175,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        632,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        258.3,
+        646,
+        357.7
+      ],
+      "list": [
+        277,
+        465.7,
+        646,
+        150.3
+      ],
+      "listScroll": 105,
+      "overflow": 0
+    },
+    "light-attached": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        260,
+        148,
+        680,
+        554
+      ],
+      "header": [
+        277,
+        175,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        632,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        258.3,
+        646,
+        357.7
+      ],
+      "list": [
+        277,
+        465.7,
+        646,
+        150.3
+      ],
+      "listScroll": 0,
+      "overflow": 0
+    },
+    "light-constrained-editor": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        144.5,
+        414,
+        235.6
+      ],
+      "title": [
+        90,
+        157.5,
+        152,
+        53.4
+      ],
+      "date": [
+        278,
+        157.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-constrained-location": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        169.2,
+        414,
+        317.3
+      ],
+      "list": [
+        33,
+        392.5,
+        414,
+        94
+      ],
+      "listScroll": 1071,
+      "overflow": 0
+    },
+    "dark-add": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        171.6,
+        560,
+        506.8
+      ],
+      "header": [
+        337,
+        198.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        608.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        269.6,
+        526,
+        322.8
+      ],
+      "card": [
+        337,
+        269.6,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        282.6,
+        456,
+        24
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-edit": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        153.6,
+        560,
+        542.8
+      ],
+      "header": [
+        337,
+        180.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        626.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        251.6,
+        526,
+        358.8
+      ],
+      "card": [
+        337,
+        251.6,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        264.6,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        264.6,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-steps": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        109.2,
+        560,
+        631.6
+      ],
+      "header": [
+        337,
+        136.2,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        670.8,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        207.2,
+        526,
+        447.6
+      ],
+      "card": [
+        337,
+        207.2,
+        526,
+        187.6
+      ],
+      "title": [
+        394,
+        220.2,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        220.2,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-start": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        112.4,
+        560,
+        625.3
+      ],
+      "header": [
+        337,
+        139.4,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667.6,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        210.4,
+        526,
+        441.3
+      ],
+      "card": [
+        337,
+        210.4,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        223.4,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        223.4,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-due": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        112.4,
+        560,
+        625.3
+      ],
+      "header": [
+        337,
+        139.4,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667.6,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        210.4,
+        526,
+        441.3
+      ],
+      "card": [
+        337,
+        210.4,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        223.4,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        223.4,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-importance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        113,
+        560,
+        624
+      ],
+      "header": [
+        337,
+        140,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        667,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        211,
+        526,
+        440
+      ],
+      "card": [
+        337,
+        211,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        224,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        224,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-description": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        93.5,
+        560,
+        663
+      ],
+      "header": [
+        337,
+        120.5,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        686.5,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        191.5,
+        526,
+        479
+      ],
+      "card": [
+        337,
+        191.5,
+        526,
+        98.8
+      ],
+      "title": [
+        394,
+        204.5,
+        308.7,
+        24
+      ],
+      "date": [
+        738.7,
+        204.5,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-location": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        260,
+        148,
+        680,
+        554
+      ],
+      "header": [
+        277,
+        175,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        632,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        258.3,
+        646,
+        357.7
+      ],
+      "list": [
+        277,
+        465.7,
+        646,
+        150.3
+      ],
+      "listScroll": 105,
+      "overflow": 0
+    },
+    "dark-attached": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        260,
+        148,
+        680,
+        554
+      ],
+      "header": [
+        277,
+        175,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        632,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        258.3,
+        646,
+        357.7
+      ],
+      "list": [
+        277,
+        465.7,
+        646,
+        150.3
+      ],
+      "listScroll": 0,
+      "overflow": 0
+    },
+    "dark-constrained-editor": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        144.5,
+        414,
+        235.6
+      ],
+      "title": [
+        90,
+        157.5,
+        152,
+        53.4
+      ],
+      "date": [
+        278,
+        157.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-constrained-location": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        169.2,
+        414,
+        317.3
+      ],
+      "list": [
+        33,
+        392.5,
+        414,
+        94
+      ],
+      "listScroll": 1071,
+      "overflow": 0
+    }
+  },
+  "checks": {
+    "smallWindow": {
+      "viewport": [
+        400,
+        470
+      ],
+      "nativeFieldsStack": true,
+      "fixedFooter": true
+    },
+    "edit": {
+      "cancelPreserved": true,
+      "noOpPreserved": true,
+      "stableReorderedIds": true,
+      "pointerAndKeyboardOrder": true,
+      "focusReturnedToTask": true,
+      "completedSteps": 3,
+      "reopenedEvents": 1,
+      "planPreserved": true
+    },
+    "validation": {
+      "partialNativeDate": true,
+      "invalidRange": true,
+      "unfinishedInterval": true,
+      "unfinishedStep": true,
+      "writeFailure": "draft retained",
+      "retry": {
+        "committedTasks": 1,
+        "recurringSuccessors": 1,
+        "events": [
+          "step",
+          "task"
+        ]
+      },
+      "optionalFieldsCleared": true
+    },
+    "routes": [
+      "Home",
+      "Project",
+      "Resource",
+      "attached document desk",
+      "Planner",
+      "search",
+      "Calendar",
+      "History",
+      "compact Plan",
+      "Add to Plan selection"
+    ],
+    "concurrency": {
+      "staleDraftRetained": true,
+      "concurrentStepPreserved": true,
+      "delayedListingDiscarded": true,
+      "nestedFocusRestored": true
+    },
+    "pickers": {
+      "quickNotes": [
+        "Quick Add — 2026-12-05 10-00.md",
+        "Quick Add — 2026-12-05 10-00 2.md"
+      ],
+      "captureTextPreserved": true,
+      "image": "Projects/River transects/Field records/Sampling site.jpg",
+      "audio": "Projects/River transects/Field records/Gauge.wav"
+    },
+    "documentRecovery": {
+      "relinked": "Resources/Research/Field records/Reference table.md",
+      "workspace": "Projects/River transects",
+      "recoveredCopy": "Resources/Research/Field records/Reading copy.md",
+      "originalPreserved": true
+    },
+    "oath": [
+      {
+        "fulfilled": false,
+        "attachedReadable": true,
+        "denied": [
+          "This item is outside your active Oath.",
+          "This task is selected for an Oath. End that commitment before deleting it."
+        ]
+      },
+      {
+        "fulfilled": true,
+        "attachedReadable": true,
+        "denied": [
+          "This item is outside your active Oath.",
+          "This task is selected for an Oath. End that commitment before deleting it."
+        ]
+      }
+    ]
+  },
+  "rendererErrors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "469fa6fc8b3b79e67fcfb928566bb99e3f0c27b60180d1765613936b7f823442",
+    "app.css": "38bf48b2471f0d729ea87490989eb7f4b8f83ae649d45d26973f275b8e65c04d",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

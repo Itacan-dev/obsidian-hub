@@ -11,6 +11,7 @@ import { fileTree } from './tree.js';
 import { taskPanel } from '../tasks/tasks.js';
 import { settingsDialog } from '../settings/settings.js';
 import { presetMenu } from './presets.js';
+import workspacePaths from '../../contracts/workspace.cjs';
 
 export function addTab(layout, file, edit, placement) {
   if (placement === 'split' || placement === 'below') {
@@ -277,15 +278,23 @@ export async function deskView(ctx, anchor) {
         content = el('section','empty');
         const path=pane.file;
         content.append(el('p','','Document unavailable · '+path+' · '+error.message),button('Relink document',async()=>{
-          const selected=await pickPath(ctx,'Relink document','document','');
+          let file,workspace;
+          const selected=await pickPath(ctx,'Relink document','document',pane.views?.[path]?.workspace || layout.workspace,{
+            description:'Choose a replacement of the same document type.',
+            eligible:target=>workspacePaths.documentKind(target)===workspacePaths.documentKind(path),
+            async commit(target,owner) {
+              file=(await documents.get(target)).path;
+              await ctx.relinkDocument(path,file);
+              workspace=owner;
+            }
+          });
           if (!selected)return;
-          const file=(await documents.get(selected)).path;
-          await ctx.relinkDocument(path,file);
           for(const other of layout.panes) {
             other.tabs=[...new Set(other.tabs.map(tab=>tab===path?file:tab))];
             if(other.file===path)other.file=file;
             if(other.views?.[path]){other.views[file]=other.views[path];delete other.views[path];}
           }
+          pane.views ||= {};pane.views[file]={...pane.views[file],workspace};
           activate(pane,file);await remember();await ctx.showDesk();
         }));
       }

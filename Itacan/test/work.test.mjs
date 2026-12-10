@@ -62,6 +62,37 @@ test('detached tasks retain their original workspace and document through anothe
   assert.equal(task.missingLocation,note);
 });
 
+test('a stale task draft cannot overwrite a step change, relink or delete the revised task', async t => {
+  const {store}=await fixture(t);
+  const owner='Resources/Research';
+  const [original]=(await store.command('task','save',{owner,title:'Index measurements',steps:[{text:'Read gauge'}]})).tasks;
+  await store.command('task','step',{id:original.id,stepId:original.steps[0].id,done:true});
+  const saved=await fs.readFile(store.file,'utf8');
+  for(const [operation,data] of [['save',{...original,title:'Old draft'}],['attach',{owner}],['delete',{}]]) {
+    await assert.rejects(store.command('task',operation,{...data,id:original.id,expected:original}),/This task changed/);
+    assert.equal(await fs.readFile(store.file,'utf8'),saved);
+  }
+});
+
+test('reordering duplicate legacy steps and replacing one does not transfer its identity or completed work', async t => {
+  const {store}=await fixture(t);
+  const state=await store.command('task','save',{owner:'Resources/Research',title:'Repeat transect'});
+  const task=state.tasks[0];
+  task.steps=[{text:'Mark height',done:true},{text:'Mark height',done:false}];
+  await fs.writeFile(store.file,JSON.stringify(state));
+  const reordered=(await store.command('task','save',{...task,expected:task,
+    steps:[{...task.steps[1],originalIndex:1},{...task.steps[0],originalIndex:0}]})).tasks[0];
+  assert.deepEqual(reordered.steps.map(s=>s.done),[false,true]);
+  assert.equal(new Set(reordered.steps.map(s=>s.id)).size,2);
+  assert.deepEqual((await store.transaction()).activity,state.activity);
+  const [keep,remove]=reordered.steps;
+  const saved=await store.command('task','save',{...reordered,expected:reordered,steps:[keep,{text:remove.text,done:true}]});
+  const replacement=saved.tasks[0].steps[1];
+  assert.equal(saved.tasks[0].steps[0].id,keep.id);
+  assert.ok(replacement.id && replacement.id!==remove.id && replacement.id!==keep.id);
+  assert.deepEqual(saved.activity.filter(e=>e.action==='step').map(e=>[e.stepId,e.step]),[[replacement.id,remove.text]]);
+});
+
 test('a captured Project task retains its owner through changes inside its attached Resource', async t => {
   const {store,library}=await fixture(t);
   const owner=await library.create('Projects','Survey','folder');

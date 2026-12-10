@@ -57,7 +57,11 @@ function taskCalendar(ctx) {
       group.append(label);
       const entries = schedule.get(key) || [];
       for (const {task, time, label} of entries.sort((a,b)=>(a.time || '').localeCompare(b.time || ''))) {
-        const row = button([label,time,task.title].filter(Boolean).join(' · '),()=>taskEditor(ctx,task),{appearance:'quiet', variant:'type-body'});
+        const row = button([label,time,task.title].filter(Boolean).join(' · '),async()=>{
+          await taskEditor(ctx,task);
+          if(!row.isConnected && body.isConnected && document.activeElement===document.body)
+            (body.querySelector('[data-key="'+CSS.escape(row.dataset.key)+'"]') || body).focus({preventScroll:true});
+        },{appearance:'quiet', variant:'type-body'});
         row.dataset.key=task.id+label;
         group.append(row);
       }
@@ -86,7 +90,7 @@ function taskCalendar(ctx) {
     first.setDate(first.getDate() - (first.getDay() + 6) % 7);
     schedule.clear();
     for (const task of ctx.tasks.list()) {
-      if (task.done) continue;
+      if (task.done || !ctx.allowsTask(task)) continue;
       for (const [day, time, label] of [[task.start, task.startTime, 'Start'], [task.planned, task.plannedTime, 'Planned'], [task.until, task.untilTime, 'Until'], [task.due, task.dueTime, 'Due']]) {
         if (!day) continue;
         if (!schedule.has(day)) schedule.set(day, []);

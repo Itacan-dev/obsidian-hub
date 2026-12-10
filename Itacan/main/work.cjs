@@ -124,7 +124,7 @@ async function applyTaskChange(state, action, data, library,now) {
   const before = structuredClone(state.tasks.find(task => task.id === data.id));
   const saved = await taskAction(state, action, data, library);
   const after = action === 'save' ? saved : state.tasks.find(task => task.id === data.id);
-  recordTaskChanges(state, before, after);
+  recordTaskChanges(state, before, after, action==='save' && data.expected ? data.steps : undefined);
   advanceOath(state,{now});
   if (data.quick) state.quickText = '';
   if (capture) state.inbox = state.inbox.filter(item => item.id !== capture);

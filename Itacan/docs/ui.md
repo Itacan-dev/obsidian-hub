@@ -4,6 +4,18 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust destination windows and the live task editor
+
+| Relationship | Edit point and check |
+| --- | --- |
+| Destination allocation | In `renderer/ui/shared.css`, the shared path window requests 560 × 554 px. The task and capture locations use the 680 px width override. The common dialog viewport limits constrain both sizes. Check the fixed header and footer with a long directory and Extra large text. |
+| Workspace selector and route | In the same file, `.destination-workspace` owns the 56 px minimum, 48 × 40 px artwork and 10 px gap. `.destination-crumbs` owns the border, current location and root-button inset. The Files breadcrumb rules supply the horizontal overflow and chevrons. Check a Project-local folder and its identically named Research attachment. |
+| Child list | `.destination-picker .picker-list` owns the flexible 64 px starting allocation, 4 px inset, 7 px radius and internal scroll. Navigate to the last file by keyboard. Confirm that the action stays reachable and the current breadcrumb identifies the physical destination. |
+| Live task card | The content-driven editor requests 560 px in shared CSS. In `renderer/tasks/tasks.css`, `--task-card-inset` is 12 px and `--task-property-gap` sets the vertical separation. `.task-preview` limits a long card to 38% of viewport height. Check an expanded checklist, a long title and the date column beside it. |
+| Row, properties and native fields | `--task-row-column-gap`, `--check-target-min`, the task title grid and step list serve the row and editor. The date column can use 45% of the row. The property trigger aligns the configured mark, semantic icon, label and disclosure. The date/time pair stacks at viewport widths of 440 px or less. Below 500 px height the body can scroll the property stack. |
+
+Change a value at its listed owner and reopen the same disposable task to compare. The review contains measured rectangles in both Classic themes. [Production geometry and captures](phase-7/implementation-7-3/README.md#renderer-measurements-and-captures) · [Shared window CSS](../renderer/ui/shared.css) · [Task CSS](../renderer/tasks/tasks.css)
+
 ### Adjust the document desk
 
 | Relationship | Owner and check |
@@ -107,7 +119,7 @@ Start at **Working-window envelopes** in shared CSS. An omitted `--dialog-height
 | Line length | `--dialog-inline-inset` is 16 px from the inside of the frame on both sides. The header rule and footer border span that entire width, even with one short action. Try 28 px on the dialog. Both ends move 12 px and its outer width stays put. |
 | Header and footer edges | Each of `--dialog-header-rule-` and `--dialog-footer-rule-` has three suffixes, `thickness`, `above` and `below`. Both start with a 1 px stroke and 16 px Comfortable or 12 px Compact on either side. Edit the one property for the desired edge. Measure header-to-rule, rule-to-body, body/error-to-footer and footer-rule-to-buttons. Panel and row rules have their own owners. |
 | Content-driven dimensions | The ordinary width is 415 px for Name and short confirmations. The wide fallback is 680 px. Named widths include Task 560, Report 720, report workspace chooser 740 and Statistics 980. Omit a height for intrinsic growth. Add report entries and inspect its footer at the cap. Statistics has a scrolling region under its filters and no footer. |
-| Allocated dimensions | Edit the matching `.dialog:has(…)` rule. Inbox starts at 980 × 700, Quick Add at 560 × 427, location picker at 560 × 554 and Settings at 660 × 640. The Task location picker has a 680 px width override. Dated Planner uses 760 × 650 px and its item picker uses a 680 px design height. The legacy daily Plan uses a 554 px height and its historical window sizes to content. Resize the selected consumer and change its contents. |
+| Allocated dimensions | Edit the matching `.dialog:has(…)` rule. Inbox starts at 980 × 700, Quick Add at 560 × 427, the path picker at 560 × 554 and Settings at 660 × 640. Task and capture location windows have a 680 px width override. Dated Planner uses 760 × 650 px and its item picker uses a 680 px design height. The legacy daily Plan uses a 554 px height and its historical window sizes to content. Resize the selected consumer and change its contents. |
 | Viewport and scrolling | `--dialog-viewport-inline-gap` is 16 px per side and `--dialog-viewport-block-gap` is 24 px per side. The ordinary height cap is the smallest of 900 px, 85% of the viewport and viewport height less both gaps. The Plan family retains its own 680 px cap. Adjust inner pane layout in the feature CSS. Check close, keyboard access, error visibility and the last action at constrained height and enlarged text. |
 | Footer hierarchy | Supply `leadingControl`, `footerControls` or `actions` when they have real operations. Use the existing action appearance and primary flags. A single action stays intrinsic. The peer allocator chooses equal widths, intrinsic widths or wrapped rows as available space changes. [Button adjustment guide](#adjust-buttons) |
 
@@ -215,7 +227,7 @@ Edit one family and measure its production consumers at 100% zoom. Both Classic 
 | Dialog, cover and rail | [Shared CSS](../renderer/ui/shared.css) `.dialog` 12 px and `.dashboard-cover` 10 px. [Desk CSS](../renderer/workspace/desk.css) `.rail-panels` sets `--rail-panel-radius` to 8 px for its framed children. | Window and cover bounds, 12 px rail Task interior, square outer rail, 13 px document/media pane. |
 | Frame and separator widths | [Foundations](../renderer/ui/foundations.css) `--surface-frame-width`, `--control-frame-width`, `--separator-width`, `--floating-frame-width`. Each starts at the stable 1 px `--border-width` unit. Edit the purpose width for a family adjustment. | Surface-frame edits must preserve the protected dashboard 1 px edge in [shared CSS](../renderer/ui/shared.css). A change to that protected edge requires review of both the 14 px interior and the 15 px total. File/Inbox row minimum-height formulas follow their separator. |
 | Resize, interaction and elevation | `--divider-stroke-width` drives the visible edge in [shared CSS](../renderer/ui/shared.css) and the [stacked desk](../renderer/workspace/desk.css). In shared CSS inspect `:focus-visible`, the field override, `[aria-selected=true]`, drop rules and each floating owner's `box-shadow`. [Theme CSS](../renderer/ui/themes.css) owns the paints. | Preserve 5 px resize targets and split shares. Compare window/menu/notice shadows and selected keyboard focus independently. |
-| Local geometry | Shared CSS keeps the generic panel fallback at 13 px, Settings cover and notice at 7 px. [Document](../renderer/document/document.css) owns 13 px paper and 7 px inline images. [Tasks](../renderer/tasks/tasks.css) owns the 7 px location list. | Inspect open Settings covers, the nested picker, an illustrated note and media viewer. Keep heat cells at 1 px, chart circles, browser widgets and glyph geometry local. |
+| Local geometry | Shared CSS keeps the generic panel fallback at 13 px and the Settings cover, notice and destination list at 7 px. Document CSS owns 13 px paper and 7 px inline images. | Inspect open Settings covers, the nested picker, an illustrated note and media viewer. Keep heat cells at 1 px, chart circles, browser widgets and glyph geometry local. |
 
 ## Feature and interaction edit points
 
@@ -229,7 +241,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Home cover, card layout or order | `home/home.js` for composition, `home/home.css` for sizing, `assets/` for bundled art. |
 | Workspace Files menu, sort headings or rows | `workspace/workspace.js` supplies the actions, `workspace/workspace.css` owns the listing, and `ui/panel-header.js` constructs the header. |
 | Note width, reading typography or editor toolbar | `document/document.css` for appearance and `document/document.js` for placement and behavior. |
-| Task editor fields, recurrence controls, filters or task rows | `tasks/tasks.js` and `tasks/tasks.css`. Home, workspaces, capture and Plan use the same task editor. |
+| Task editor fields, recurrence controls, filters or task rows | `tasks/task-editor.js` owns the draft and fields. `tasks/task-face.js` supplies shared row anatomy. `tasks/tasks.js` owns ordinary execution and lists. `tasks/tasks.css` owns their geometry. |
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
 | Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` places Files, Tasks and Progress directly on those tracks. `progress/heatmap.js` and `progress/heatmap.css` own cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and report-list placement. |

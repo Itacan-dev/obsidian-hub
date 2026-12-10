@@ -39,7 +39,7 @@ interface TaskInput {
   interval?: number
   captureId?: string
   quick?: boolean
-  steps?: { id?: string, text: string, done: boolean }[]
+  steps?: { id?: string, text: string, done: boolean, originalIndex?: number }[]
 }
 
 interface Preferences {
@@ -69,11 +69,11 @@ export interface OperationInputs {
     'create-project': { name: string, categoryId: string }
   }
   task: {
-    save: TaskInput
+    save: TaskInput & { expected?: TaskInput }
     complete: Id & { done: boolean }
     step: Id & ({ index: number, stepId?: string } | { stepId: string, index?: number }) & { done: boolean }
-    attach: Id & { owner: string, location?: string }
-    delete: Id
+    attach: Id & { owner: string, location?: string, expected?: TaskInput }
+    delete: Id & { expected?: TaskInput }
     captures: { ids: string[], path: string, owner?: string }
   }
   workspace: {

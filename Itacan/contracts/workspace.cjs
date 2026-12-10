@@ -16,4 +16,7 @@ function taskInWorkspace(state, owner, task) {
   return task.owner?.startsWith('Resources/') && task.owner === physicalWorkspace(task.location) &&
     workspaceIncludes(state,owner,task.location);
 }
-module.exports = {includesPath,workspaceIncludes,workspaceContext,taskInWorkspace};
+function documentKind(path) {
+  return /\.md$/i.test(path)?'note':/\.pdf$/i.test(path)?'pdf':'image';
+}
+module.exports = {includesPath,workspaceIncludes,workspaceContext,taskInWorkspace,documentKind};

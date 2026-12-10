@@ -308,7 +308,7 @@ export function homeView(library, ctx) {
     if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
       tasks.refresh(id); calendar.refresh(); refreshContext();
-    }
+    } else if (group==='oath' || group==='workspace' && ['attach','detach'].includes(action)) calendar.refresh();
     if (!group || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
   } };
 }

@@ -4,12 +4,13 @@ import { field } from '../ui/field.js';
 import { pickPath } from '../ui/forms.js';
 
 export async function fileCapturedText(ctx,kind,items,quick = false) {
+  const session=ctx.library.session;
   const text = items.map(item => item.text).join('\n\n');
   const ids = items.map(item => item.id).filter(Boolean);
   if (!text.trim()) throw Error('Enter capture text.');
   if (kind==='task' && items.length>1) {
     const confirm='Create '+items.length+' tasks';
-    const path=await pickPath(ctx,confirm,'location',ctx.workspaces.lastWorkspace() || '',{confirm,commit:(path,owner)=>
+    const path=await pickPath(ctx,'Task location','location',ctx.workspaces.lastWorkspace() || '',{confirm,description:'Choose where these tasks belong.',commit:(path,owner)=>
       ctx.tasks.fileCaptures({ids,path,owner})});
     return !!path;
   }
@@ -21,26 +22,29 @@ export async function fileCapturedText(ctx,kind,items,quick = false) {
   const fields = el('div','capture-target');
   const suggested = value => value.split('\n').find(s=>s.trim())?.trim().replace(/[<>:"/\\|?*]/g,' ').slice(0,120) || 'Untitled';
   const stamp = new Date().toLocaleString('sv-SE').slice(0,16).replace(':','-');
-  const title = !append && !bulk ? field(fields,'Name','text',quick?'Quick Add — '+stamp:suggested(text)) : null;
-  if (title) {title.required=true;title.readOnly=quick;}
+  const title = !append && !bulk && !quick ? field(fields,'Name','text',suggested(text)) : null;
+  if (title) title.required=true;
   const position = append ? field(fields,'Position','select','',[]) : null;
-  let positions, original, selectedPath;
+  let positions, original, selectedPath,selection=0;
   async function select(path) {
+    const ticket=++selection;
     selectedPath = path;
     if (!position) return;
     position.replaceChildren(); position.parentElement.hidden=!path;
     original = null;
     if (!path) return;
-    const source=ctx.documents.open.get(path) || await window.itacan.readNote(ctx.library.session,path);
+    const source=ctx.documents.open.get(path) || await window.itacan.readNote(session,path);
     const {notePositions}=await import('./positions.js');
-    if (selectedPath!==path) return;
+    if (ticket!==selection || ctx.library?.session!==session) return;
     original={text:source.text,revision:source.revision};
     positions=notePositions(source.text);
     positions.forEach((p,i)=>position.add(new Option(p.label,i)));
   }
   const completed = new Set();
-  const target = await pickPath(ctx,append?'Add to note':bulk?'Create notes':'Create note',append?'note':'folder','',{
-    fields, onSelect:select, confirm:append?'Add to note':bulk?'Create notes':'Create note',
+  const target = await pickPath(ctx,append?'Text location':'Note location',append?'note':'folder','',{
+    preferWorkspace:true,fields:fields.childElementCount?fields:undefined,onSelect:position?select:undefined,
+    description:append?'Choose a note and insertion position.':bulk?'Choose a folder for these notes.':'Choose where this note belongs.',
+    confirm:append?'Add to note':bulk?'Create notes':'Create note',
     async commit(path) {
       if (append) {
         if (!original || selectedPath!==path) throw Error('Select the note again.');
@@ -48,15 +52,15 @@ export async function fileCapturedText(ctx,kind,items,quick = false) {
         await buffer?.pending;
         if (buffer && buffer.text!==original.text) throw Error('The note changed. Select it again.');
         const point=positions[position.value];
-        const {state,saved}=await window.itacan.fileText(ctx.library.session,{
+        const {state,saved}=await window.itacan.fileText(session,{
           ids,quick,text,path,draft:original.text,revision:original.revision,offset:point.offset,marker:point.marker
         });
         buffer?.acceptAppend(saved,original.text); ctx.install(state,'capture');
       } else {
         for (const item of items) {
           if (completed.has(item)) continue;
-          const name=bulk?suggested(item.text):title.value.trim();
-          const {state}=await window.itacan.fileText(ctx.library.session,{id:item.id,quick,text:item.text,folder:path,name});
+          const name=quick?'Quick Add — '+stamp:bulk?suggested(item.text):title.value.trim();
+          const {state}=await window.itacan.fileText(session,{id:item.id,quick,text:item.text,folder:path,name});
           completed.add(item); ctx.install(state,'capture');
         }
       }
@@ -65,8 +69,16 @@ export async function fileCapturedText(ctx,kind,items,quick = false) {
   return !!target;
 }
 export async function fileAttachments(ctx,items,staged,remove = false) {
-  const parent = remove ? null : await pickPath(ctx,'File location','folder');
-  if (!remove && !parent) return false;
-  for (const item of items) ctx.install(await window.itacan.resolveAttachment(ctx.library.session,item.id,parent,staged),'capture');
-  return true;
+  const session=ctx.library.session,remaining=new Set(items);
+  async function file(parent) {
+    for (const item of remaining) {
+      ctx.install(await window.itacan.resolveAttachment(session,item.id,parent,staged),'capture');
+      remaining.delete(item);
+    }
+  }
+  if(remove){await file(null);return true;}
+  const single=items.length===1;
+  return !!await pickPath(ctx,'File location','folder','',{preferWorkspace:true,
+    description:single?'Choose where this file belongs.':'Choose where these files belong.',
+    confirm:single?'Add file':'Add files',commit:file});
 }

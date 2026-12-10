@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const { randomUUID } = require('node:crypto');
+const { isDeepStrictEqual } = require('node:util');
 const {workspaceIncludes,taskInWorkspace} = require('../contracts/workspace.cjs');
 const {oathOwners,oathAllowsTask} = require('../contracts/oath-scope.cjs');
 
@@ -45,7 +46,7 @@ async function saveTask(state, values, library) {
     start, due, startTime, dueTime, until, untilTime, planned, plannedTime, importance: values.importance || '', repeat, interval,
     steps: (values.steps || []).map((step, index) => {
       const existing=old?.steps?.find(s=>s.id && s.id===step.id);
-      const legacy=old?.steps?.[index];
+      const legacy=!values.expected && old?.steps?.[index];
       const id=existing?.id || (legacy?.text===step.text && legacy.id) || randomUUID();
       return {id, text:step.text.trim(), done:!!step.done};
     }).filter(step => step.text),
@@ -54,7 +55,7 @@ async function saveTask(state, values, library) {
   if (old) {
     Object.assign(old, task);
     if (old.missingOwner && owner) delete old.missingOwner;
-    if (old.missingLocation && location) delete old.missingLocation;
+    if (old.missingLocation && (location || values.expected?.missingLocation && !values.missingLocation)) delete old.missingLocation;
   }
   else state.tasks.push(task);
   if (typeof values.done==='boolean') setCompleted(state,task.id,values.done);
@@ -94,6 +95,7 @@ async function taskAction(state, action, data, library) {
       throw Error('Choose a task in the active Oath workspace.');
     }
   }
+  if(data.expected && !isDeepStrictEqual(current,data.expected)) throw Error('This task changed. Reopen it to review the latest version.');
   if (action==='attach') {
     if (!current) throw Error('Choose an existing task.');
     await saveTask(state,{...current,owner:data.owner,location:data.location || ''},library);

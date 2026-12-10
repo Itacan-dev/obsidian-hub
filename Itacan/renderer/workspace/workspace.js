@@ -10,7 +10,7 @@ import { contextSearch } from '../ui/context-search.js';
 import { filePlanCommand, fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
 import { filePreview } from './file-preview.js';
-import { workspaceName } from './context.js';
+import { relativeFolders, workspaceName } from './context.js';
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
@@ -374,20 +374,10 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       if(folder===owner)location.append(el('span','type-card','Contents'));
       else {
         location.append(home);
-        const shared=ctx.workspaces.attachments(owner).filter(base=>folder===base || folder.startsWith(base+'/'))
-          .sort((a,b)=>b.length-a.length)[0];
-        const crumb=(label,target)=>{
+        for(const {label,path:target} of relativeFolders(owner,folder,ctx.workspaces.attachments(owner))) {
           const item=button(label,()=>go(target),{appearance:'quiet'});
           if(target===folder)item.setAttribute('aria-current','location');
           location.append(icon('discloseClosed'),item);
-        };
-        let parent=shared || owner;
-        if(shared){
-          const parts=shared.split('/');
-          crumb([workspaceName(parts.slice(0,2).join('/')),...parts.slice(2)].join(' / '),shared);
-        }
-        for(const name of folder.slice(parent.length+1).split('/').filter(Boolean)){
-          parent+='/'+name;crumb(name,parent);
         }
       }
     }

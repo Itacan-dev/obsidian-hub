@@ -90,6 +90,10 @@ try {
     await dialog().getByLabel('Name',{exact:true}).fill(name);
     await db(action).click();
   }
+  async function pickWorkspace(name,type='Project') {
+    await dialog().locator('.destination-workspace').click();
+    await page.getByRole('menuitemradio',{name:name+' · '+type,exact:true}).click();
+  }
   async function renameItem(value) {
     const input=page.getByRole('textbox',{name:'Item name'});
     await input.fill(value); await input.press('Enter'); await input.waitFor({state:'hidden'});
@@ -225,16 +229,16 @@ try {
   await row('Run one').dblclick(); await btn('Modified').click();
   assert.equal(await page.getByRole('separator',{name:'Folder navigation width'}).count(),0);
   await btn('Add task').click(); await page.getByLabel('Title',{exact:true}).fill('Review results');
-  await db('Projects/Experiment').click(); assert.equal(await dialog().getByLabel('Workspace',{exact:true}).inputValue(),'Projects/Experiment'); await db('Run one').click();
-  await db('Results.md').click(); await db('Choose').click();
-  await dialog().getByText('Add steps',{exact:true}).click(); await db('Add step').click();
+  await db('Task location').click(); await db('Change workspace, Experiment').waitFor(); await db('Run one').click();
+  await db('Results.md').click(); await db('Select location').click();
+  await dialog().getByText('Add steps',{exact:true}).click();
   const taskActions = await bounds('dialog[open] footer');
   await page.getByLabel('Step text').fill('Check baseline');
   assert.deepEqual(await bounds('dialog[open] footer'),taskActions);
-  await db('Due date').click(); await page.locator('input[type=date]:visible').fill('2028-06-11'); await db('Apply').click();
-  await db('Due date').click(); await screenshot('task-properties'); await page.locator('.task-property-fields:visible').getByText('Cancel').click();
-  await db('Repeat task').click(); await page.getByLabel('Repeat frequency').selectOption('weekly'); await db('Apply').click();
-  await db('Set importance').click(); await dialog().getByRole('combobox').selectOption({label:'Must do'}); await db('Apply').click();
+  await db('Add due date').click(); await page.locator('input[type=date]:visible').fill('2028-06-11');
+  await screenshot('task-properties');
+  await db('Repeat task').click(); await page.getByLabel('Repeat frequency').selectOption('weekly');
+  await db('Set importance').click(); await dialog().getByLabel('Importance',{exact:true}).selectOption({label:'Must do'});
   await db('Add task').click(); await btn('Review results').waitFor();
   await measure('openQuickAdd',async()=>{await btn('Quick Add').click();await page.getByLabel('Capture text').waitFor();});
   const draft=page.getByLabel('Capture text');
@@ -246,7 +250,7 @@ try {
   await btn('Inbox').click(); await db('Texts (2)').click(); await db('Sort by').click(); await page.getByRole('menuitemradio',{name:'Oldest first',exact:true}).click();
   await db('Collect sample').click(); await db('Create task…').click(); await db('Add task').click();
   await dialog().getByLabel('Captured text').fill('Edited abstract');
-  await db('Create note…').click(); await db('Experiment').click(); await nameDialog('Abstract','Create note');
+  await db('Create note…').click(); await pickWorkspace('Experiment'); await nameDialog('Abstract','Create note');
   await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Abstract.md'),'utf8'),'Edited abstract');
   const attachment=path.join(tmp,'Dataset.pdf'); await writeFile(attachment,'sample bytes');
@@ -261,12 +265,12 @@ try {
     const transfer=new DataTransfer(); transfer.items.add(new File(['dropped bytes'],'Dropped.txt'));
     body.dispatchEvent(new DragEvent('drop',{bubbles:true,cancelable:true,dataTransfer:transfer}));
   });
-  await db('Remove Dropped.txt').waitFor(); await db('Add files to…').click(); await db('Experiment').click(); await db('Choose').click();
+  await db('Remove Dropped.txt').waitFor(); await db('Add files to…').click(); await pickWorkspace('Experiment'); await db('Add file').click();
   await db('Choose files').waitFor();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Dropped.txt'),'utf8'),'dropped bytes');
   await db('Close dialog').click();
   await btn('Inbox').click(); await db('Files (1)').click(); await db('Add file to…').click();
-  await db('Experiment').click(); await db('Choose').click(); await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
+  await pickWorkspace('Experiment'); await db('Add file').click(); await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Dataset.pdf'),'utf8'),'sample bytes');
   await btn('Home').click();
   await measure('openPlan',async()=>{await btn('New plan').click();await db('Add to Plan').waitFor();});
@@ -359,11 +363,11 @@ try {
   await btn('Quick Add').click(); await capture('Follow-up A'); await capture('Follow-up B'); await db('Close dialog').click();
   await btn('Inbox').click(); await db('Follow-up A').click(); await db('Follow-up B').click({modifiers:['Shift']});
   await dialog().getByText('2 texts selected').waitFor(); await screenshot('inbox-selection'); await db('Add 2 texts to note…').click();
-  await db('Research').click(); await db('Abstract.md').click(); await db('Add to note').click();
+  await pickWorkspace('Research','Resource'); await db('Abstract.md').click(); await db('Add to note').click();
   await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
   assert.equal(await readFile(moved,'utf8'),'Edited abstract\n\nFollow-up A\n\nFollow-up B');
   await btn('Quick Add').click(); await page.getByLabel('Capture text').fill('Opening line'); await db('Add to note…').click();
-  await db('Research').click(); await db('Abstract.md').click(); await dialog().getByLabel('Position').selectOption({label:'Start of note'});
+  await pickWorkspace('Research','Resource'); await db('Abstract.md').click(); await dialog().getByLabel('Position').selectOption({label:'Start of note'});
   await db('Add to note').click(); await db('Close dialog').click();
   assert.match(await readFile(moved,'utf8'),/^Opening line\n\nEdited abstract/);
   await btn('Home').click(); await btn('Research').click(); await context(row('Abstract.md'),'Delete');

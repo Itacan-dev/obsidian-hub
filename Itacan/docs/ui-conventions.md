@@ -2,6 +2,17 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Phase 7.3 · Destinations and Add/Edit task
+
+The approved D6 and D8 designs have production consumers. The Phase 7.3 implementation is ready for Product review. [Specification](phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Paired captures and verification](phase-7/implementation-7-3/README.md)
+
+| Convention | Production application |
+| --- | --- |
+| D6, D1, C1 | The destination window has an identifying header, workspace artwork/name/type, a keyboard-operable root, relative breadcrumbs and a bounded child list. The header and footer stay in place as the list scrolls. A Project attachment keeps its physical Resource path and its selected logical Project. |
+| D6, MENU, INPUT | Task location accepts a workspace, folder or eligible document. Note and File location accept a folder. Text location accepts an existing note and insertion position. A missing document accepts its own document type. Move, recovery, cover and audio retain their individual actions. |
+| D8, E5–E7, INPUT, BUTTON-03 | The editable title, completion, location, importance, date metadata, description disclosure and steps share the Tasks face. Each inline property edits a temporary task. Native inputs retain unfinished values across disclosure changes. Add task or Save commits the entire edit. The confirmed Delete operation retains its own protection. |
+| D8, E6/E7 | Ordinary task checkboxes execute immediately. Compact Plan keeps its concise execution face. Add to Plan and Make an Oath use selectable identities. Oath eligibility follows the current task and logical workspace through attachments, including after fulfillment while the commitment continues. |
+
 ## Phase 7.2 · Document desk
 
 Product approved the completed desk adoption, verification and final drag-collapse and reopening behavior at `bb616fb`. A4 and EX-RAIL retain independent rail and split geometry. [Desk review, captures and qualifications](phase-7/implementation-7-2/README.md#final-rail-gesture)
@@ -260,7 +271,7 @@ Product approved BUTTON-01 through BUTTON-08 and the revised decisions A–G on 
 | --- | --- | --- |
 | BUTTON-01 | Features construct repeated commands with the native `button()` and own the operation, name, optional symbol and presentation. `showDialog()` owns form validation, submission, busy protection and focus. | Native pointer, Space and Enter activation, real confirmations and deterministic Preset save. |
 | BUTTON-02 | Shared CSS maps ordinary, principal, quiet, framed destructive and filled destructive confirmation to the existing semantic theme roles. The framed foreground has its own mapping. | Both Classic themes, default and Blue accent, and reversible paint edits. |
-| BUTTON-03 | The containing decision selects its principal commit. Local task Apply supports the enclosing Save. Keep Oath is principal and Break Oath uses the approved framed destructive exception. | Task editor, Project creation, Settings, Quick Add and both Oath decisions. |
+| BUTTON-03 | The containing decision selects its principal commit. Under D8, task properties update the draft and the enclosing Add task or Save commits it. Keep Oath is principal and Break Oath uses the approved framed destructive exception. | Task editor, Project creation, Settings, Quick Add and both Oath decisions. |
 | BUTTON-04 | Appearance, sizing, typography and icon composition have independent owners. B2 supersedes the earlier framed dashboard Files tools with one quiet creation trigger. Close and rail controls retain their quiet treatment. | [Phase 5.2 dashboard targets](phase-5/implementation-5-2/README.md) and the original Phase 4F icon preservation matrix. |
 | BUTTON-05 | Shared selectors own rest, hover, native momentary activation, focus and disabled paint. Features own persistent pressed, expanded and pending semantics. | Keyboard/pointer holds and release, disclosure, selection and failed/retried submission. |
 | BUTTON-06 | The modal footer allocates visible peers at the widest intrinsic width when possible, then intrinsic widths on one row, then equal wrapped rows where feasible. A single peer stays intrinsic. | Group widths on each side of both thresholds, label changes, hidden peers and resizing back. Quick Add Clear leads independently. |

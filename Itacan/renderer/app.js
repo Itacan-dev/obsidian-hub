@@ -80,7 +80,11 @@ const ctx = {
     if (group==='oath' && ['start','update'].includes(action) && documents) {
       await Promise.all([...documents.open.values()].filter(buffer=>buffer.dirty).map(buffer=>buffer.backups));
     }
-    const next = await api[group](session,action,data);
+    const next = await api[group](session,action,data).catch(async error=>{
+      // The rejected draft stays open. Reopening its source must read the current task.
+      if(group==='task' && data.expected && session===library?.session) await ctx.reloadWork().catch(report);
+      throw error;
+    });
     if (session !== library?.session || (next.revision || 0) < (state?.revision || 0)) return state;
     if (group === 'task') {
       const owner=data.owner || data.path || state.tasks.find(t=>t.id===data.id)?.owner;

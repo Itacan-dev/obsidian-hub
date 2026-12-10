@@ -15,7 +15,7 @@ function recordActivity(state, action, path, details = {}) {
   events.unshift(event);
 }
 
-function recordTaskChanges(state, before, task) {
+function recordTaskChanges(state, before, task, editedSteps) {
   if (!task) return;
   const details = {owner:task.owner, taskId:task.id, title:task.title};
   const path = task.location || task.owner;
@@ -29,7 +29,10 @@ function recordTaskChanges(state, before, task) {
   }
   transition('task',before?.done,task.done);
   task.steps.forEach((step,index)=>{
-    const prior=before?.steps?.find(s=>s.id && s.id===step.id) || (!before?.steps?.[index]?.id ? before?.steps?.[index] : null);
+    // Older steps can lack IDs. The live editor retains their original slots
+    // through reordering. New draft rows have no previous completion state.
+    const original=before?.steps?.[editedSteps ? editedSteps[index]?.originalIndex : index];
+    const prior=before?.steps?.find(s=>s.id && s.id===step.id) || (!original?.id && original);
     transition('step',prior?.done,step.done,step);
   });
 }

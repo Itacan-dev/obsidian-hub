@@ -43,8 +43,8 @@ try {
   await btn('Research / Papers').click();
   await btn('Quick Add').click();
   await dlg().getByLabel('Capture text').fill('Calibrate instrument');
-  await db('Create task…').click();await db('Projects/Measurements').click();
-  for(const name of ['Research / Papers','Incoming','Canopy.jpg','Choose']) await db(name).click();
+  await db('Create task…').click();await db('Task location').click();
+  for(const name of ['Research / Papers','Incoming','Canopy.jpg','Select location']) await db(name).click();
   await db('Add task').click();await db('Close dialog').click();
   await btn('Location').click();
   await page.waitForFunction(()=>document.querySelector('.media-image')?.naturalWidth>0);
@@ -54,7 +54,7 @@ try {
   await rename(path.join(papers,'Incoming'),path.join(papers,'Relocated'));
   await btn('Location').click();
   await dlg().getByRole('heading',{name:'Relink task source'}).waitFor();
-  for(const name of ['Research / Papers','Relocated','Sampling.pdf','Choose']) await db(name).click();
+  for(const name of ['Research / Papers','Relocated','Sampling.pdf','Select location']) await db(name).click();
   await page.waitForFunction(()=>!document.querySelector('dialog[open]'));
   await btn('Location').click();
   await page.locator('.pdf-text-layer').getByText('Sampling methods').waitFor();

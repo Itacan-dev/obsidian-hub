@@ -152,7 +152,9 @@ try {
   await launch('repair-profile',moved);
   await button('Presets').click();await item('Restore Research desk').click();
   await button('Relink document').click();
-  for (const name of ['Research','Papers','Recovered.md','Choose']) await choose(name).click();
+  await dialog().locator('.destination-workspace').press('ArrowDown');
+  await page.getByRole('menuitemradio',{name:'Research · Resource',exact:true}).press('Enter');
+  for (const name of ['Papers','Recovered.md','Choose']) await choose(name).click();
   await page.getByRole('heading',{name:'Recovered',exact:true}).waitFor();
   assert.match(await fs.readFile(path.join(moved,papers,'Recovered.md'),'utf8'),/unique observation/);
   await quit();

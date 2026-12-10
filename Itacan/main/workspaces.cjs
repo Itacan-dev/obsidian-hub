@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const {validName} = require('./library.cjs');
 const {oathAllows} = require('../contracts/oath-scope.cjs');
+const {documentKind} = require('../contracts/workspace.cjs');
 
 async function resourceFolder(library, folder, existing) {
   if (typeof folder !== 'string' || !/^Resources\/[^/]+\/[^/]+/.test(folder)) throw Error('Choose a folder inside a Resource.');
@@ -68,8 +69,7 @@ async function relinkDestination(library, {from,to}) {
   from.split('/').forEach(validName);
   await library.resolve(from,3).then(()=>{throw Error('The original document still exists.');},error=>{if(error.code!=='ENOENT')throw error;});
   const resolved=library.relativePath(await library.documentPath(to));
-  const kind=file=>/\.md$/i.test(file)?'note':/\.pdf$/i.test(file)?'pdf':'image';
-  if(kind(from)!==kind(resolved))throw Error('Choose a replacement of the same document type.');
+  if(documentKind(from)!==documentKind(resolved))throw Error('Choose a replacement of the same document type.');
   return resolved;
 }
 

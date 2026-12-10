@@ -73,7 +73,8 @@ export function historyPage(panel,ctx,leaveForSource) {
       } else {
         const label=eventLabel(r);
         const project=r.action.startsWith('project-');
-        const available=!r.removed && (r.taskId?!!ctx.tasks.find(r.taskId):project || /\.md$/i.test(r.path));
+        const sourceTask=r.taskId && ctx.tasks.find(r.taskId);
+        const available=!r.removed && (r.taskId?sourceTask && ctx.allowsTask(sourceTask):project || /\.md$/i.test(r.path));
         async function open(){
           if (!r.taskId) return project?sources.openFolder(r.owner):sources.openNote(r.path,undefined,'','replace',r.owner);
           const activity=ctx.progress.activity();

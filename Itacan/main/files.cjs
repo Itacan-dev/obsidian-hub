@@ -206,6 +206,11 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
       saved = { text: content, revision: await library.saveNote(note, content, revision) };
       rollback = () => library.saveNote(note, before.text, saved.revision);
     } else {
+      if (quick) {
+        const occupied=new Set((await library.entries(folder)).map(item=>item.name.toLowerCase()));
+        const base=validName(name);
+        for(let suffix=2;occupied.has(name.toLowerCase()+'.md');suffix++) name=base+' '+suffix;
+      }
       const target = folder+'/'+validName(/\.md$/i.test(name) ? name : name+'.md');
       recordActivity(data,'created',target);
       await prepareFiling(library,raw,data,target,null,digest(text));
