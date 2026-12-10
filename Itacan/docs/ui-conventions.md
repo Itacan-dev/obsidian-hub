@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.3 · Destinations and Add/Edit task
 
-Product approved the D6 selector, D8 live draft, authoritative save, permission behavior and functional verification at `ba18bce`. Generated Quick Add names take the next available numeric suffix. An explicit name collision preserves the existing file and returns to the editable name. The final presentation and provisional 680 px destination height await visual review. [Specification](phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Final captures and verification](phase-7/implementation-7-3/refinement/README.md)
+Product approved the D6 selector, D8 live draft, authoritative save, permission behavior and functional verification at `ba18bce`. Generated Quick Add names take the next available numeric suffix. An explicit name collision preserves the existing file and returns to the editable name. Product approved the final presentation, 680 × 680 px destination reference, 560 px task-editor width and adjustment paths at `5bdbc31`. [Specification](phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Final captures and verification](phase-7/implementation-7-3/refinement/README.md)
 
 | Convention | Production application |
 | --- | --- |

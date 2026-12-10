@@ -1,6 +1,6 @@
 # Phase 7.3 final presentation review
 
-Product approved the destination, temporary draft, live property updates, authoritative persistence and permission behavior at `ba18bce`. The original verification remains the reference for unchanged workflows. The pending visual decision is the ordinary destination height, calibrated to **680 px**. [Earlier implementation and qualifications](../README.md) · [Adjustment guide](../../../ui.md#adjust-destination-windows-and-the-live-task-editor)
+Product approved the destination, temporary draft, live property updates, authoritative persistence and permission behavior at `ba18bce`. The original verification remains the reference for unchanged workflows. Product approved the final presentation at `5bdbc31`, including the 680 × 680 px destination reference, 560 px task-editor width and documented adjustment paths. The compact Plan showed a horizontal scrollbar in the review captures. Record it for subsequent responsive-layout verification. The existing verification qualifications still apply. [Earlier implementation and qualifications](../README.md) · [Adjustment guide](../../../ui.md#adjust-destination-windows-and-the-live-task-editor)
 
 ## Destination measurements
 
