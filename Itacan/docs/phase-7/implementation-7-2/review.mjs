@@ -8,9 +8,10 @@ import electron from 'electron';
 import {_electron} from 'playwright-core';
 import {identity} from '../../phase-4h/implementation-review/measure.mjs';
 import {makeFixture,project,resource,local,attached,now} from '../implementation-7-1/fixture.mjs';
-import {standaloneRail,prototypeRail} from './rail-comparison.mjs';
+import {railGesture,collapseByPointer} from './rail-gesture.mjs';
 
-const out=path.dirname(fileURLToPath(import.meta.url)), build=path.resolve('build/app');
+const out=path.join(path.dirname(fileURLToPath(import.meta.url)),'rail-refinement'), build=path.resolve('build/app');
+const railOnly=process.argv.includes('--rail');
 const temp=await fs.mkdtemp(path.join(os.tmpdir(),'itacan-desk-review-'));
 const library=path.join(temp,'Field library'),profile=path.join(temp,'profile');
 const ref=attached+'/Reference table.md',journal=local+'/Transect journal.md',privateNote=resource+'/Private shelf/Notebook.md';
@@ -189,37 +190,38 @@ async function presentation(){
   await page.setViewportSize({width:1440,height:900});await appearance('Classic Light');await railEdge().dblclick();
 }
 async function railReview(){
-  results.checks.standalone=await standaloneRail(page);
+  results.checks.gesture=await railGesture(page);
   await savePreset('Open rail');
-  await railEdge().press('Home');
+  await collapseByPointer(page);
   await toggle().press('Shift+F10');await item('Save as new preset').waitFor();await shot('desk-rail-closed');
   await page.keyboard.press('Escape');await savePreset('Closed rail',true);
   const stored=(await state()).presets.filter(p=>p.name.endsWith(' rail')).map(p=>({name:p.name,closed:!!p.layout.railClosed,width:p.layout.railWidth}));
   assert.deepEqual(stored,[{name:'Open rail',closed:false,width:287},{name:'Closed rail',closed:true,width:287}]);
   await stop();await launch();await btn('Last File').press('Enter');await ready();assert.ok(await toggle().getAttribute('aria-expanded')==='false');
+  const cold=(await state()).lastLayout;
+  assert.ok(cold.railClosed);assert.equal(cold.railWidth,287);
   await restore('Open rail',true);await desk(ref);assert.equal(await page.locator('.desk-rail').evaluate(n=>n.offsetWidth),287);
   await restore('Closed rail');await btn('Show workspace rail').press('Enter');await btn('Hide workspace rail').waitFor();
   assert.equal(await page.locator('.desk-rail').evaluate(n=>n.offsetWidth),287);
-  const before=await state();
-  results.checks.prototype=await prototypeRail(page,shot);
-  assert.deepEqual((await state()).lastLayout,before.lastLayout);
-  assert.deepEqual((await state()).presets,before.presets);
-  // Round-trip the observed Hub values through the normal standalone layout store
-  // in this disposable library. No experimental listener participates in restoration.
-  const trial=results.checks.prototype;
-  const samples=[['Gesture closed',trial.retreat.end],['Gesture reopened',trial.reopen.end]];
-  await page.evaluate(async samples=>{
-    const api=window.itacan,session=(await api.home()).library.session;
-    const {lastLayout}=await api.work(session);
-    for (const [name,sample] of samples) await api.layout(session,'preset',{name,layout:{...lastLayout,railClosed:sample.hidden,railWidth:sample.preferred}});
-  },samples);
-  await stop();await launch();
-  await restore('Gesture closed');await btn('Show workspace rail').waitFor();
-  await stop();await launch();await btn('Last File').press('Enter');await btn('Show workspace rail').press('Enter');
-  assert.equal(await page.locator('.desk-rail').evaluate(n=>n.offsetWidth),170);
-  await restore('Gesture reopened');await page.waitForFunction(()=>document.querySelector('.desk-rail')?.offsetWidth===271);
-  await restore('Open rail');await page.waitForFunction(()=>document.querySelector('.desk-rail')?.offsetWidth===287);
-  results.checks.restoration={stored,coldLastFileClosed:true,trialRemoved:true,gestureSnapshots:samples};
+  await stop();await launch();await btn('Last File').press('Enter');await desk(ref);
+  assert.equal(await railEdge().getAttribute('aria-valuenow'),'287');
+  results.checks.restoration={stored,coldLastFileClosed:true,coldClosedPreference:cold.railWidth,coldLastFileOpenWidth:287};
+}
+async function splitDividerCheck(){
+  await folder(project,attached);await placed(row(ref),'Right split');await desk(ref);
+  const edge=page.getByRole('separator',{name:'Resize document split'});
+  const share=async()=>Number(await edge.getAttribute('aria-valuenow'));
+  const start=await share();
+  for (const cancel of [true,false]){
+    const box=await edge.boundingBox(),x=box.x+2,y=box.y+80;
+    await page.mouse.move(x,y);await page.mouse.down();await page.mouse.move(x+50,y);
+    assert.ok(await share()>start);
+    if(cancel)await page.keyboard.press('Escape');
+    await page.mouse.up();
+    assert.equal((await share())===start,cancel);
+  }
+  results.checks.split={start,afterRelease:await share(),rail:await railEdge().getAttribute('aria-valuenow')};
+  assert.equal(results.checks.split.rail,'287');
 }
 async function oathReview() {
   // Put a physically restricted file in the desk before taking the commitment.
@@ -250,6 +252,7 @@ async function oathReview() {
   await btn('The Oath · Fulfilled').waitFor();results.checks.oath=[first,await check(true)];
 }
 try {
+  await fs.mkdir(out,{recursive:true});
   fixture=await makeFixture(library);await fs.mkdir(profile);
   await fs.writeFile(path.join(library,longFile),'# Upstream reference station\n\nCalibration readings for the river survey.');
   const intro=[
@@ -270,9 +273,14 @@ try {
   await app.evaluate(({dialog},dir)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[dir]});},library);
   await btn('Choose a folder').click();await btn('Expand Tasks').waitFor();
   const {served,electron:version}=await identity(page,app);Object.assign(results,{electron:version,served});
-  for(const [label,test] of [['Open, edit, media and routes',documentReview],['Appearance',presentation],['Rail comparison and restoration',railReview],['Oath scope',oathReview]]){
+  if(railOnly){
+    await folder(project,attached);
+    assert.equal(await page.locator('.folder-browser .divider,.folder-browser [role=separator][tabindex]').count(),0);
+    await row(ref).dblclick();await desk(ref);await checkDeskBundle();
+    await railReview();await splitDividerCheck();
+  } else for(const [label,test] of [['Open, edit, media and routes',documentReview],['Appearance',presentation],['Rail gesture and restoration',railReview],['Oath scope',oathReview]]){
     console.log(label);await test();
   }
   assert.deepEqual(results.errors,[]);await fs.writeFile(path.join(out,'results.json'),JSON.stringify(results,null,2)+'\n');
-  console.log('Passed desk, appearance, rail comparison, Last File, Presets and both Oath states.');
+  console.log(railOnly?'Passed rail gesture, Last File and Presets.':'Passed desk, appearance, rail gesture, Last File, Presets and both Oath states.');
 } finally {try {await stop();}finally{await fs.rm(temp,{recursive:true,force:true,maxRetries:10,retryDelay:150});}}

@@ -6,32 +6,58 @@ export function resizeDivider(label, value, change, commit = () => {}, options =
   grip.setAttribute('aria-orientation','vertical');
   grip.setAttribute('aria-label',label);
   const axis = options.axis || (() => 'x');
+  let dragging = false;
   grip.onpointerdown = event => {
-    if (event.button !== 0 || !event.isPrimary || grip.onpointermove) return;
+    if (event.button !== 0 || !event.isPrimary || dragging) return;
     const coord = axis()==='x'?'clientX':'clientY';
     const start = event[coord], initial = value();
-    const restore=options.rememberSize?.() || (()=>change(initial));
-    let cancelled=false;
+    const gesture = options.beginDrag?.(event);
+    const cancel = gesture?.cancel || options.rememberSize?.() || (()=>change(initial));
+    const listeners = new AbortController();
+    const listener = {signal:listeners.signal};
+    dragging = true;
     grip.setPointerCapture(event.pointerId);
-    grip.onpointermove = e => {if (!cancelled && e.pointerId===event.pointerId) change(initial + e[coord] - start);};
-    const cancel=()=>{if(!cancelled){cancelled=true;restore();}};
-    const escape=e=>{
-      if(e.key==='Escape' && grip.hasPointerCapture(event.pointerId)) {
-        e.preventDefault();cancel();grip.releasePointerCapture(event.pointerId);
+    function finish(accepted) {
+      listeners.abort();
+      dragging = false;
+      if (grip.hasPointerCapture(event.pointerId)) grip.releasePointerCapture(event.pointerId);
+      if (accepted) {
+        gesture?.accept();
+        Promise.resolve(commit()).catch(report);
+      } else cancel();
+    }
+    let position=start;
+    function update(e) {
+      if (e[coord] === position) return;
+      position=e[coord];
+      change(initial + position - start);
+    }
+    grip.addEventListener('pointermove', e => {
+      if (e.pointerId === event.pointerId) update(e);
+    },listener);
+    grip.addEventListener('pointerup', e => {
+      if (e.pointerId !== event.pointerId) return;
+      update(e);
+      finish(true);
+    },listener);
+    for (const type of ['pointercancel','lostpointercapture']) {
+      document.addEventListener(type, e => {
+        if (e.pointerId === event.pointerId) finish(false);
+      },{...listener,capture:true});
+    }
+    window.addEventListener('blur', () => finish(false),listener);
+    window.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        e.stopPropagation();
+        finish(false);
       }
-    };
-    grip.onpointercancel=e=>{if(e.pointerId===event.pointerId) cancel();};
-    window.addEventListener('keydown',escape,true);
-    grip.onlostpointercapture = () => {
-      window.removeEventListener('keydown',escape,true);
-      grip.onpointermove=null;grip.onpointercancel=null;
-      if(!cancelled)Promise.resolve(commit()).catch(report);
-    };
+    },{...listener,capture:true});
   };
-  grip.onkeydown = e => {
+  grip.onkeydown = options.keydown || (e => {
     const keys=axis()==='x'?['ArrowLeft','ArrowRight']:['ArrowUp','ArrowDown'];
     if (!keys.includes(e.key)) return;
     e.preventDefault(); change(value() + (e.key === keys[1] ? 16 : -16)); Promise.resolve(commit()).catch(report);
-  };
+  });
   return grip;
 }

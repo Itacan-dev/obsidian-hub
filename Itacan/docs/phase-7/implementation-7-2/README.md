@@ -1,8 +1,22 @@
 # Phase 7.2 · Desk and editor
 
-**Ready for Product review.** The document desk now uses the established workspace identity, task controls, file menu and focus conventions. Its rail, split layout, toolbar and paper keep their own geometry. The production drag still stops at 170 px. The outstanding interaction decision is whether to retain that floor with explicit close or adopt the prototype gesture. [Rail comparison](#rail-comparison) · [Adjustment guide](../../ui.md#adjust-the-document-desk)
+**Product approved the desk adoption and verification.** Product selected drag-collapse and reopening for the final refinement. The implemented gesture is ready for review on the Phase 7.2 branch. [Measured refinement](#final-rail-gesture) · [Adjustment guide](../../ui.md#adjust-the-document-desk)
 
-Product approved Phase 7.1 and the independent coexistence of both physical Resource folders in `ca0ff17a4219f05b1542ccf467370d6b8c8c3d1e`. The desk uses those physical identities. This review covers renderer tree `376ab24f079606d4f499397064b6c0efe93f3bd8` on `implementation/phase-7-2-desk`. The production renderer, including its loaded desk module, matched the build in the ordinary checkout. [Phase 7.1 approval and qualifications](../implementation-7-1/refinements/README.md) · [Served hashes and geometry](results.json)
+Product approved Phase 7.1 and the independent coexistence of both physical Resource folders in `ca0ff17a4219f05b1542ccf467370d6b8c8c3d1e`. The original desk adoption evidence covers renderer tree `376ab24f079606d4f499397064b6c0efe93f3bd8` on `implementation/phase-7-2-desk`. The production renderer, including its loaded desk module, matched the build in the ordinary checkout. [Phase 7.1 approval and qualifications](../implementation-7-1/refinements/README.md) · [Original served hashes and geometry](results.json)
+
+## Final rail gesture
+
+The desk previews the pointer position through the existing captured divider. Last File and Presets continue to read the committed layout. The divider stays at the leading edge while closed, so the same pointer can reverse direction or a new drag can start there. A pointer close moves focus from a hidden rail control to the visible toggle. Escape or cancellation restores the original rail control if focus was moved there by the collapse.
+
+| Production check | Result |
+| --- | --- |
+| Continuous resizing and reversal | The rail followed the pointer to 320 px. At 141 px it still displayed the 170 px minimum. It closed at 140, stayed closed while the pointer traversed 145, 159 and 153, and reopened at 160. A second reversal in the same capture ended open at 287 px. A fresh closed-edge drag continued to 320 px. |
+| Cancellation and focus | Escape, a delivered pointer-cancel event and loss of capture restored an open 287 px rail and its focused search field. Starting closed, Escape and pointer cancellation after reopening to 241 px each restored the closed state. Explicit reopen recovered 287 px. Cancelling from the responsive default retained the absence of a custom width. |
+| Narrow viewport and keyboard | At 680 px the 480 px preference displayed at 408 px. Dragging against the ceiling, collapsing, reopening and widening recovered 480 px. At 1440 px, Left stepped from 564 to 282 and then closed onto the toggle. Right at the closed edge recovered 282. End recovered the responsive 564. |
+| Last File and Presets | After a pointer collapse, a cold Last File restored closed with the 287 px preference. Open and closed Presets independently restored their corresponding states at 287 px. A second cold Last File restored open at 287 px. |
+| Adjustment and scope | Temporary floor/collapse/reopen settings of 185/120/150 px produced the corresponding transitions. The dashboard Files surface exposed no draggable divider. A document split restored its 50% share on Escape, then accepted 54% on release with the rail still at 287 px. |
+
+The focused replay passed in Windows Electron 45.4.1 against the production build in a disposable standalone library. It checked the loaded desk bundle against the built bytes and recorded zero renderer exceptions. Pointer cancellation was delivered to a real captured divider through a synthetic cancel event. Physical touch input and spoken Narrator output retain the qualifications below. [Pointer traces, saved layouts and build hashes](rail-refinement/results.json) · [Closed desk and Presets](rail-refinement/desk-rail-closed.png) · [Gesture checks](rail-gesture.mjs)
 
 ## Desk presentation
 
@@ -24,7 +38,7 @@ The rail heading opens its workspace root. File rows, folder disclosure and the 
 
 ## Rail comparison
 
-The replay drove the standalone divider, then mounted the actual Hub controller on the **same production desk**. A temporary adapter connected its width to the desk grid and supplied host icons, tooltips and theme binding. The fixture removed the controller and styles and checked the original saved layout and Presets before trying the captured values in a disposable library. [Hub source](../../../../.obsidian/plugins/hub-project-menu/lib/ui/note-rail.js) · [Comparison driver](rail-comparison.mjs) · [Pointer traces](results.json)
+The original comparison at `975f20c` drove the then-current standalone divider, then mounted the Hub controller on the same production desk. The temporary comparison driver is preserved in that revision at `Itacan/docs/phase-7/implementation-7-2/rail-comparison.mjs`. Its measurements and captures are retained below. [Hub source](../../../../.obsidian/plugins/hub-project-menu/lib/ui/note-rail.js) · [Historical pointer traces](results.json)
 
 | Operation | Standalone production | Hub controller on the desk |
 | --- | --- | --- |
@@ -35,7 +49,7 @@ The replay drove the standalone divider, then mounted the actual Hub controller 
 | Keyboard and focus | At 1440 px, Left moved from 564 to 282, then closed. Right or End restored full width. The toggle retained focus on keyboard reopen. | The closed edge retained focus after Home. Right reopened to half width and End restored full width. With the rail filter focused before a pointer close, Chromium returned focus to the document body in this host. |
 | Last File and Presets | Open and closed Presets each retained a 287 px preference. A cold Last File restored the closed state. | The measured closed/170 and open/271 values round-tripped through the ordinary layout store and Preset commands. A cold Last File restored the closed trial values with the experiment removed. |
 
-**Recommendation for Product.** Retain the standalone floor, explicit toggle and keyboard controls. This keeps reducing the reading rail predictable and makes accidental manipulation reversible. The Hub gesture offers a one-drag close and reopen. If Product prefers that gesture, preserve the pre-drag width for explicit reopening, restore the starting state on cancellation and return focus to a visible control on collapse. The prototype behavior remains confined to the comparison. The production rail policy awaits Product’s decision.
+The original recommendation favored the standalone floor and explicit close. Product selected the Hub gesture with preferred-width retention, reversible cancellation and a surviving focus target. [Final implementation](#final-rail-gesture)
 
 ## Verification and qualifications
 
@@ -45,4 +59,4 @@ A one-minute Regular Oath permitted the Project’s attached Research file, deni
 
 The captures and pointer/keyboard measurements used Windows Electron 45.4.1 with disposable libraries and profiles. The host focus result applies to the mounted comparison. Physical touch cancellation, native tooltip timing, spoken Narrator output, other platforms and physical multi-device synchronization retain their existing qualifications. Navigation-position, scoped-search, navigation-close and intermittent Project reordering remain in their originating records. The prototype artwork requires clearance or replacement before public distribution. [Phase 7.1 qualifications](../implementation-7-1/refinements/README.md#verification) · [Phase 6 historical record](../../phase-6/README.md#source-acceptance-and-retained-qualifications)
 
-From the ordinary Itacan checkout, run `npm.cmd run build` and `node docs/phase-7/implementation-7-2/review.mjs` to reproduce the measurements and eight screenshots. The comparison reads the prototype source from the surrounding vault. All library writes target disposable standalone data.
+From the ordinary Itacan checkout, run `npm.cmd run build`, then `node docs/phase-7/implementation-7-2/review.mjs --rail` for the focused final checks. The replay writes its results under `rail-refinement/` and uses a disposable standalone library. The earlier desk, manuscript, recovery, permission and prototype comparison evidence remains attached to its original build.

@@ -315,7 +315,9 @@ export async function deskView(ctx, anchor) {
     mountSplits(tree,elements,panes,remember);
     renderedTree=tree;renderedPanes=[...layout.panes];
   }
+  let railPreview;
   const railToggle = button('', async () => {
+    if (railPreview) return;
     layout.railClosed = !layout.railClosed; styleRail(); await remember();
   },{appearance:'quiet', variant:'icon-button rail-toggle'});
   railToggle.setAttribute('aria-controls',rail.id);
@@ -325,16 +327,18 @@ export async function deskView(ctx, anchor) {
     const width=rail.offsetWidth;
     divider.setAttribute('aria-valuenow',String(width));
     divider.setAttribute('aria-valuemax',String(fullRail.offsetWidth));
-    divider.setAttribute('aria-valuetext',width+' pixels');
+    divider.setAttribute('aria-valuetext',width ? width+' pixels' : 'Closed');
   }
   function styleRail() {
-    grid.classList.toggle('closed-rail',!!layout.railClosed);
-    if (layout.railWidth) grid.style.setProperty('--rail-width',layout.railWidth+'px');
+    const {railClosed,railWidth}=railPreview || layout;
+    if (railClosed && rail.contains(document.activeElement)) railToggle.focus({preventScroll:true});
+    grid.classList.toggle('closed-rail',!!railClosed);
+    if (railWidth) grid.style.setProperty('--rail-width',railWidth+'px');
     else grid.style.removeProperty('--rail-width');
-    railToggle.setAttribute('aria-expanded',String(!layout.railClosed));
-    const intent = layout.railClosed ? 'showRail' : 'hideRail';
+    railToggle.setAttribute('aria-expanded',String(!railClosed));
+    const intent = railClosed ? 'showRail' : 'hideRail';
     if (railToggle.firstElementChild?.dataset.intent !== intent) railToggle.replaceChildren(icon(intent));
-    railToggle.title = layout.railClosed ? 'Show workspace rail' : 'Hide workspace rail';
+    railToggle.title = railClosed ? 'Show workspace rail' : 'Hide workspace rail';
     railToggle.setAttribute('aria-label',railToggle.title);
     describeWidth();
   }
@@ -342,34 +346,68 @@ export async function deskView(ctx, anchor) {
   const fullRail=el('div','rail-measure');
   grid.append(fullRail);
   const railMinimum=()=>parseFloat(getComputedStyle(fullRail).minWidth);
+  function beginRailDrag(event) {
+    const focus=document.activeElement;
+    if (rail.contains(focus)) event.preventDefault();
+    railPreview={railClosed:!!layout.railClosed,railWidth:layout.railWidth};
+    return {
+      accept() {
+        layout.railClosed=railPreview.railClosed;
+        if (railPreview.railWidth === undefined) delete layout.railWidth;
+        else layout.railWidth=railPreview.railWidth;
+        railPreview=undefined;
+      },
+      cancel() {
+        railPreview=undefined;
+        styleRail();
+        if (focus?.isConnected && [divider,railToggle].includes(document.activeElement)) {
+          focus.focus({preventScroll:true});
+        }
+      }
+    };
+  }
+  function previewRailWidth(width) {
+    const css=getComputedStyle(grid);
+    if (width <= parseFloat(css.getPropertyValue('--desk-rail-collapse'))) railPreview.railClosed=true;
+    else if (width >= parseFloat(css.getPropertyValue('--desk-rail-reopen'))) railPreview.railClosed=false;
+    const ceiling=fullRail.offsetWidth;
+    if (railPreview.railClosed || (width >= ceiling && (layout.railWidth ?? Infinity) >= ceiling)) {
+      railPreview.railWidth=layout.railWidth;
+    } else {
+      railPreview.railWidth=Math.round(Math.max(railMinimum(),Math.min(width,ceiling)));
+    }
+    styleRail();
+  }
   const divider = resizeDivider('Workspace rail width', () => rail.offsetWidth,
-    width => {
-      layout.railWidth=Math.round(Math.max(railMinimum(),Math.min(width,fullRail.offsetWidth)));
-      styleRail();
-    }, remember, {rememberSize:()=>{
-      const previous=layout.railWidth;
-      return ()=>{layout.railWidth=previous;styleRail();};
-    }});
+    previewRailWidth, remember, {beginDrag:beginRailDrag,keydown:railKey});
   divider.setAttribute('aria-valuemin','0');
   divider.setAttribute('aria-controls',rail.id);
-  divider.setAttribute('aria-description','Left arrow reduces or closes. Right arrow or End restores full width. Home closes.');
+  divider.setAttribute('aria-description','Left arrow reduces or closes. Right arrow reopens or restores full width. Home closes. End restores full width.');
   const railSize=new ResizeObserver(describeWidth);
   railSize.observe(fullRail);
   railSize.observe(rail);
-  divider.onkeydown=e=>{
+  function railKey(e) {
     const full=fullRail.offsetWidth, half=Math.max(railMinimum(),Math.round(full/2));
     const sizes={Home:0,End:full,ArrowLeft:rail.offsetWidth>half+1?half:0,ArrowRight:full};
     if (!(e.key in sizes)) return;
     e.preventDefault();
+    if (railPreview) return;
+    const reopenPreferred=layout.railClosed && e.key==='ArrowRight';
     const width=sizes[e.key];
     layout.railClosed=width===0;
-    if(width===full) delete layout.railWidth;
-    else if(width) layout.railWidth=width;
+    if(width && !reopenPreferred) {
+      if(width===full) delete layout.railWidth;
+      else layout.railWidth=width;
+    }
     styleRail();
     if(layout.railClosed) railToggle.focus();
     remember().catch(report);
+  }
+  divider.ondblclick=()=>{
+    if(layout.railClosed) layout.railClosed=false;
+    else delete layout.railWidth;
+    styleRail();remember().catch(report);
   };
-  divider.ondblclick=()=>{delete layout.railWidth;styleRail();remember().catch(report);};
   styleRail();
   grid.append(rail,divider,panes,railToggle); root.append(grid);
   await syncDesk(anchor);
