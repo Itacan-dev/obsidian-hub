@@ -1,6 +1,6 @@
 # Phase 7.1 final refinements
 
-Product approved the initial Phase 7.1 implementation and verification subject to the Files heading and canonical Research identity. The refined implementation is `8bad0975ef8a947f9dcec7b0c2685d6359056566`, with renderer tree `de382edc33a49c687248cc87c3df6ed0b290c8fe`. This batch is ready for final Product review. [Original approval evidence](../README.md)
+Product gave final approval to Phase 7.1, including the Files heading, canonical Research identity and migration behavior. The approved implementation is `8bad0975ef8a947f9dcec7b0c2685d6359056566`, with renderer tree `de382edc33a49c687248cc87c3df6ed0b290c8fe`. The verification qualifications below remain open. [Original implementation evidence](../README.md)
 
 ## Files heading
 
@@ -25,7 +25,7 @@ New libraries initialize `Resources/Research`. The shipped catalogue, artwork fi
 | The library has an outstanding Oath or a recovery draft at either root | The working folder remains accessible at its existing path, subject to the Oath. Home reports the deferral. Reopening retries after the commitment or draft is resolved. An already claimed destination in stored routes, conflicting spellings or a reintroduced former folder after a recorded migration also require review. |
 | Both directories exist | The fixed Research card opens `Resources/Research`. **Other folders in Resources** opens the distinct Literature directory. Home explains the collision. Both documents with the same relative filename opened their own bytes, and an Oath on one preserved the access restriction on the other. [Collision in Home](collision-folders.png) |
 
-**Recommended collision policy for Product.** Keep both workspaces independently accessible. If consolidation is requested later, show an inventory of files and referring records, require an explicit destination for each conflicting item and review the resulting routes before any move. The present migration performs no consolidation.
+**Approved collision policy.** When both physical folders coexist, preserve each folder, its independent access and its distinct references. Product excluded automatic consolidation and a dedicated consolidation interface.
 
 Tasks keep their UUIDs and Project ownership. Attachments, category defaults, active and scheduled Plan entries, navigable history references, report owners, activity paths, cover paths, playlist entries and desk locations follow the physical rename. Presets keep their names, split geometry, empty panes, tabs and per-file view state. Authored Markdown bytes, report evidence, removed-workspace records and pledged Oath terms keep their recorded values. History and Statistics use separate current workspace routes for a historical Oath. An overdue Plan archives its original terms before the rename. [Historical pledge under the current Research filter](history-pledge.png) · [Migration regression cases](../../../../test/research-migration.test.mjs)
 

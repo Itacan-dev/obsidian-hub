@@ -1,6 +1,6 @@
 # Phase 7.1 · Project, Resource and Files
 
-**Product approved the initial implementation subject to two refinements.** The [final refinement review](refinements/README.md) covers the filename heading and canonical Research identity. Project and Resource now share a dashboard-local Files, Tasks, Progress switcher. Files occupies the two reference tracks in the ordinary arrangement. The workspace banner, fixed search scope, navigation, bottom bar and card-driven track allocation continue to use their existing owners. Product approved the six-batch roadmap and preview preference policy before implementation. [Approved scope](../README.md) · [Source audit](../consumer-audit.md)
+**Product gave final approval to Phase 7.1 and both refinements.** The [final refinement review](refinements/README.md) covers the filename heading and canonical Research identity. Project and Resource now share a dashboard-local Files, Tasks, Progress switcher. Files occupies the two reference tracks in the ordinary arrangement. The workspace banner, fixed search scope, navigation, bottom bar and card-driven track allocation continue to use their existing owners. Product approved the six-batch roadmap and preview preference policy before implementation. [Approved scope](../README.md) · [Source audit](../consumer-audit.md)
 
 ## Production renderer gallery
 

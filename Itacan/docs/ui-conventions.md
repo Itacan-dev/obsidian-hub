@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.1 · Project, Resource and Files
 
-Product approved the Phase 7.1 implementation and verification subject to the filename heading and canonical Research refinements. Product retained the Files pane shares, minima and manual adjustment paths. The two refinements are submitted for final review. [Roadmap](phase-7/README.md) · [Original measurements](phase-7/implementation-7-1/README.md) · [Refinements and screenshots](phase-7/implementation-7-1/refinements/README.md)
+Product gave final approval to Phase 7.1, the filename heading, the Files pane shares and minima, canonical Research and its migration. Coexisting physical folders retain independent access and references. [Roadmap](phase-7/README.md) · [Original measurements](phase-7/implementation-7-1/README.md) · [Refinements and screenshots](phase-7/implementation-7-1/refinements/README.md)
 
 | Convention | Production application |
 | --- | --- |
