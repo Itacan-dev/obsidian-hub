@@ -100,7 +100,7 @@ const ctx = {
   showDesk: () => navigate({ kind: 'desk' }),
   restore: async preset => {
     const restored = await api.resolveLayout(library.session, preset.layout);
-    if ((restored.workspace && !allowed(restored.workspace)) || restored.panes.some(p=>p.tabs.some(file=>!allowed(file)))) throw Error('This preset includes content outside the active Oath.');
+    if (!oathLayouts.allowsLayout(state,restored)) throw Error('This preset includes content outside the active Oath.');
     const retained = new Set(restored.panes.flatMap(p => p.tabs));
     const closing = [...documents.open.values()].filter(b => allowed(b.path) && !retained.has(b.path));
     if (!await documents.allowClose(closing)) return;
@@ -265,7 +265,6 @@ async function navigate(route) {
       if (route.kind === 'note') {
         const buffer = await documents.get(route.path);
         const owner = ctx.workspaces.contextFor(buffer.path,route.workspace || screen?.owner || layout.workspace);
-        layout.workspace = owner;
         const preferred = state.settings?.editorMode || preferences.defaults.editorMode;
         route.editing ??= preferred === 'source' ? true : preferred === 'live' ? 'live' : false;
         const pane = layout.panes[layout.active];
@@ -274,10 +273,18 @@ async function navigate(route) {
           && !layout.panes.some(other => other !== pane && other.tabs.includes(previous));
         const closing = replaces && documents.open.get(previous);
         if (closing && !await documents.allowClose([closing])) return false;
-        if (addTab(layout, buffer.path, route.editing, route.placement)) {
-          const previousFolder=state.lastFolder===owner || state.lastFolder?.startsWith(owner+'/') ? state.lastFolder : owner;
-          layout.folder = state.explorers?.[owner]?.folder || previousFolder;
-          if (layout.folder !== state.lastFolder) await ctx.workspaces.visit({path:layout.folder,workspace:owner});
+        const changed=addTab(layout, buffer.path, route.editing, route.placement);
+        const target=layout.panes[layout.active];
+        const positions=target.views ||= {};
+        const location=positions[buffer.path];
+        const changedOwner=location?.workspace!==owner;
+        if (changedOwner) positions[buffer.path]={...location,workspace:owner};
+        layout.workspace=owner;
+        if (changed || changedOwner) {
+          const previousFolder=ctx.workspaces.contextFor(state.lastFolder,owner)===owner ? state.lastFolder : owner;
+          const stored=state.explorers?.[owner]?.folder;
+          layout.folder=ctx.workspaces.contextFor(stored,owner)===owner ? stored : previousFolder;
+          if (layout.folder !== state.lastFolder || state.lastWorkspace!==owner) await ctx.workspaces.visit({path:layout.folder,workspace:owner});
           await ctx.presets.remember({ layout });
           if (closing) documents.open.delete(previous);
         }

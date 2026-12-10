@@ -77,10 +77,10 @@
 .folder-browser .tree-line:is(:hover,:has(> [aria-current])) {background:var(--tint);}
 .folder-browser .tree-line:has(> [aria-current]) {box-shadow:inset 2px 0 var(--accent-indicator);}
 .folder-browser .tree-line [data-folder][aria-current] {background:transparent;color:var(--accent-text);}
-.folder-browser .tree-line [data-toggle],.folder-browser .tree-line [data-reorder] {flex:none;}
-.folder-browser .file-tree [data-folder] {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-.folder-browser .file-tree [data-folder] > span {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-.folder-browser .tree-line [data-folder] {flex:1;}
+.tree-line [data-toggle],.tree-line [data-reorder] {flex:none;}
+.file-tree [data-folder] {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tree-label {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.tree-line [data-folder] {flex:1;}
 @keyframes files-preview-in {from {opacity:0;} to {opacity:1;}}
 @keyframes files-preview-out {from {opacity:1;} to {opacity:0;}}
 @media (prefers-reduced-motion:no-preference) {

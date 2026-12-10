@@ -4,6 +4,17 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust the document desk
+
+| Relationship | Owner and check |
+| --- | --- |
+| Full, custom and minimum rail width | In `renderer/workspace/desk.css`, `--full-rail` and the 1100 px media query set the responsive ceiling. `--desk-rail-min` sets the open floor. The measurement element supplies CSS-pixel bounds to `desk.js` for pointer and keyboard input. The separate 170 px document reserve and pane minimum protect the paper. |
+| User adjustment and saved layouts | Drag the 5 px rail divider to resize. Double-click or press End to reset to responsive full width. Left reduces to half, then closes. Home closes immediately. Right restores full width. The toggle, including Enter and Space, reopens at the saved preference. Right-click the toggle or press Shift+F10 on it to use Presets while closed. |
+| Rail interior and tree | In `desk.css`, `.desk-rail` sets the 12 px inset, `.rail-panels` sets the 7:3 tracks, radius and density gap, and `.rail-task-heading` and `.rail-file-tools` own their local rules. The 340 px rail container query adapts navigation and disclosure/reorder targets. Shared folder-label truncation and child indentation live in `workspace.css`. Check a long attached folder name under keyboard focus. |
+| Tabs, splits and document controls | `.tabs` and `.document-tab` in `desk.css` own strip height, maximum label width and the current face. `splits.js` applies each saved split share. In `document.css`, `.document-tools` wraps its command groups and the 36 em **pane** query gives the path its own line. Reading measure, prose and source type remain under the document mappings. Check a narrow split as well as a single pane. |
+
+The ordinary width preference lives in `layout.railWidth`, visibility in `layout.railClosed`. The prototype’s drag thresholds are exercised only in the verification fixture. [Desk layout](../renderer/workspace/desk.css) · [Document tools](../renderer/document/document.css) · [Measured gestures and saved layouts](phase-7/implementation-7-2/README.md)
+
 ### Adjust Project and Resource cards
 
 The shared dashboard derives both tracks from the card budget. Edit `--project-card-growth` or `--resource-card-height` at the layout owner when changing a design height. Inspect Home, a full Project and a full Resource with the same viewport and density. Check both compact rows with Resources closed. [Dashboard geometry](../renderer/ui/shared.css) · [Measured adjustments](phase-6/implementation-6-1/README.md)

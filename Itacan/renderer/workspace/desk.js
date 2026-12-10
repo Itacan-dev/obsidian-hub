@@ -1,7 +1,7 @@
 import {el, button, report, icon} from '../ui/elements.js';
 import { splitLayout, splitPane, mountSplits } from './splits.js';
 import { resizeDivider } from './divider.js';
-import { onContext } from '../ui/menu.js';
+import { bindContext, onContext } from '../ui/menu.js';
 import { pickPath } from '../ui/forms.js';
 import { mediaView } from '../document/media.js';
 import { documentView } from '../document/document.js';
@@ -10,6 +10,7 @@ import {paneDrop} from './pane-drop.js';
 import { fileTree } from './tree.js';
 import { taskPanel } from '../tasks/tasks.js';
 import { settingsDialog } from '../settings/settings.js';
+import { presetMenu } from './presets.js';
 
 export function addTab(layout, file, edit, placement) {
   if (placement === 'split' || placement === 'below') {
@@ -21,7 +22,10 @@ export function addTab(layout, file, edit, placement) {
   const pane = layout.panes[layout.active];
   if (pane.file === file && pane.edit === edit) return false;
   if (!pane.tabs.includes(file)) {
-    if (placement === 'replace' && pane.file) pane.tabs.splice(pane.tabs.indexOf(pane.file),1,file);
+    if (placement === 'replace' && pane.file) {
+      pane.tabs.splice(pane.tabs.indexOf(pane.file),1,file);
+      delete pane.views?.[pane.file];
+    }
     else pane.tabs.push(file);
   }
   pane.file = file;
@@ -39,6 +43,8 @@ export async function deskView(ctx, anchor) {
   const panes = el('div', 'panes');
   const hosts = new Map();
   const rail = el('aside','desk-rail');
+  rail.id='workspace-rail';
+  rail.setAttribute('aria-label','Workspace rail');
   const railHeading = el('header','rail-heading');
   const navigationHost = el('div','rail-navigation');
   const librarySettings = button('Library',()=>settingsDialog(ctx,'Files & Data'),{appearance:'quiet',variant:'rail-library'});
@@ -47,11 +53,16 @@ export async function deskView(ctx, anchor) {
   navigationHost.append(librarySettings);
   const panels = el('div','rail-panels');
   rail.append(railHeading,navigationHost,panels);
-  let tree, tasks, explorer, workspace;
+  let tree, tasks, explorer, workspace, attachments;
+  function saveView(pane,part) {
+    const views=pane.views ||= {};
+    views[part.file]={...views[part.file],...part.view.snapshot()};
+  }
   function snapshot() {
     splitLayout(layout);
+    locateWorkspace();
     for (const [pane,part] of hosts) {
-      if (part.view && pane.tabs.includes(part.file)) (pane.views ||= {})[part.file]=part.view.snapshot();
+      if (part.view && pane.tabs.includes(part.file)) saveView(pane,part);
       if (pane.views) for (const file of Object.keys(pane.views)) if (!pane.tabs.includes(file)) delete pane.views[file];
     }
     return structuredClone(layout);
@@ -66,15 +77,28 @@ export async function deskView(ctx, anchor) {
     ctx.install(await window.itacan.importFiles(ctx.library.session,parent,files),'files');
     await explorer.refresh();
   });
-  function showContext() {
-    const folder = ctx.workspaces.contextFor(current().file,layout.workspace);
+  function locateWorkspace() {
+    const pane=current(), file=pane.file;
+    const folder = file ? ctx.workspaces.contextFor(file,pane.views?.[file]?.workspace || layout.workspace) : layout.workspace;
+    if (!folder) return;
     layout.workspace=folder;
-    if (!layout.folder?.startsWith(folder+'/') && layout.folder !== folder) layout.folder = ctx.workspaces.explorer(folder)?.folder || folder;
-    if (folder !== workspace) {
+    if (ctx.workspaces.contextFor(layout.folder,folder)!==folder) {
+      const saved=ctx.workspaces.explorer(folder)?.folder;
+      layout.folder=ctx.workspaces.contextFor(saved,folder)===folder ? saved : folder;
+    }
+    return folder;
+  }
+  function showContext() {
+    const folder=locateWorkspace();
+    if(!folder)return;
+    const associations=JSON.stringify(ctx.workspaces.attachments(folder));
+    if (folder !== workspace || associations!==attachments) {
       workspace = folder;
+      attachments=associations;
       if (!layout.expanded) {
-        const parts=current().file.split('/');
-        layout.expanded=parts.slice(2,-1).map((_,i)=>parts.slice(0,i+3).join('/'));
+        const parts=(current().file || '').split('/');
+        layout.expanded=parts.slice(2,-1).map((_,i)=>parts.slice(0,i+3).join('/'))
+          .filter(path=>ctx.workspaces.contextFor(path,folder)===folder);
       }
       const order=[...(ctx.workspaces.explorer(folder)?.order || [])];
       const reorderFolders=()=>ctx.workspaces.saveExplorer({
@@ -85,10 +109,15 @@ export async function deskView(ctx, anchor) {
       tree = explorer.root;
       tasks?.dispose();
       tasks = taskPanel(ctx,folder,()=>current().file);
+      explorer.header.setAttribute('aria-description',(folder.startsWith('Projects/')?'Project':'Resource')+' · Open workspace');
       railHeading.replaceChildren(explorer.header);
       panels.replaceChildren(tree,tasks.root);
     }
-    for (const [pane, part] of hosts) part.host.classList.toggle('selected-pane', pane === current());
+    for (const [pane, part] of hosts) {
+      part.host.classList.toggle('selected-pane',pane===current());
+      if (pane===current()) part.tabs.setAttribute('aria-description','Active pane');
+      else part.tabs.removeAttribute('aria-description');
+    }
     for (const btn of tree?.querySelectorAll('[data-path]') || []) {
       if (btn.dataset.path===current().file) btn.setAttribute('aria-current','page'); else btn.removeAttribute('aria-current');
     }
@@ -108,11 +137,13 @@ export async function deskView(ctx, anchor) {
     layout.active=layout.panes.includes(active)?layout.panes.indexOf(active):Math.min(layout.active,layout.panes.length-1);
   }
   async function closeTabs(pane,files) {
+    const origin=document.activeElement;
     const closing=files.filter(file=>!layout.panes.some(p=>p!==pane && p.tabs.includes(file))).map(file=>documents.open.get(file)).filter(Boolean);
     if (!await documents.allowClose(closing)) return;
     for (const buffer of closing) documents.open.delete(buffer.path);
     for (const file of files) removeTab(pane,file);
     await remember(); await ctx.showDesk();
+    if(!origin.isConnected && root.isConnected) hosts.get(current())?.tabs.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
   }
   const tabType='application/x-itacan-tab';
   let drag;
@@ -131,7 +162,7 @@ export async function deskView(ctx, anchor) {
       to.tabs.splice(to.tabs.indexOf(file),1);
       to.tabs.splice(index,0,file);
     } else {
-      const prefs=from?.views?.[file];
+      const prefs=from ? from.views?.[file] : {workspace:ctx.workspaces.contextFor(file,workspace)};
       if(from)removeTab(from,file);
       if (!to.tabs.includes(file)) {
         to.tabs.splice(index,0,file);
@@ -147,10 +178,11 @@ export async function deskView(ctx, anchor) {
     tab.onmousedown=e=>{if(e.button===1)e.preventDefault();};
     tab.onauxclick=e=>{if(e.button===1){e.preventDefault();closeTabs(pane,[path]).catch(report);}};
     onContext(tab,()=>{
+      const editing=pane.file===path ? pane.edit : pane.views?.[path]?.editing;
       const options=[{label:'Close tab',run:()=>closeTabs(pane,[path])},
         {label:'Close pane',run:()=>closeTabs(pane,[...pane.tabs])},
-        {label:'Split right',run:()=>ctx.openNote(path,pane.edit,'','split')},
-        {label:'Split below',run:()=>ctx.openNote(path,pane.edit,'','below')}];
+        {label:'Split right',run:()=>ctx.openNote(path,editing,'','split',pane.views?.[path]?.workspace)},
+        {label:'Split below',run:()=>ctx.openNote(path,editing,'','below',pane.views?.[path]?.workspace)}];
       for(const [index,target] of layout.panes.entries())if(target!==pane)
         options.push({label:'Move to pane '+(index+1),run:()=>moveTab(pane,path,target,target.tabs.length)});
       for(const [delta,label] of [[-1,'Move tab earlier'],[1,'Move tab later']]){
@@ -164,6 +196,7 @@ export async function deskView(ctx, anchor) {
     const host = el('div', 'pane');
     host.dataset.paneId=pane.id;
     const tabs = el('div', 'tabs');
+    tabs.setAttribute('role','group');
     host.append(tabs);
     function select() {
       const index = layout.panes.indexOf(pane);
@@ -201,6 +234,7 @@ export async function deskView(ctx, anchor) {
     }
     for (const pane of layout.panes) {
       const part = hosts.get(pane) || createPane(pane);
+      part.tabs.setAttribute('aria-label','Open documents in pane '+(layout.panes.indexOf(pane)+1));
       for (const wrap of [...part.tabs.children]) {
         if (!pane.tabs.includes(wrap.dataset.file)) {
           part.positions.delete(wrap.dataset.file);wrap.remove();
@@ -215,7 +249,9 @@ export async function deskView(ctx, anchor) {
             if (pane.file===path) return;
             activate(pane,path);await remember();await ctx.showDesk();
           });
-          tab.title=tab.dataset.path=path;bindTab(tab,pane,path);
+          tab.title=tab.dataset.path=path;
+          tab.setAttribute('aria-description',path);
+          bindTab(tab,pane,path);
           const close=button('',()=>closeTabs(pane,[path]),{variant:'tab-close',symbol:'closeDocument'});
           close.title='Close '+name;close.setAttribute('aria-label',close.title);
           wrap.append(tab,close);
@@ -253,7 +289,7 @@ export async function deskView(ctx, anchor) {
           activate(pane,file);await remember();await ctx.showDesk();
         }));
       }
-      if (part.view && pane.tabs.includes(part.file)) (pane.views ||= {})[part.file]=part.view.snapshot();
+      if (part.view && pane.tabs.includes(part.file)) saveView(pane,part);
       part.view?.dispose();
       if (part.host.lastElementChild === part.tabs) part.host.append(content);
       else part.host.lastElementChild.replaceWith(content);
@@ -282,6 +318,15 @@ export async function deskView(ctx, anchor) {
   const railToggle = button('', async () => {
     layout.railClosed = !layout.railClosed; styleRail(); await remember();
   },{appearance:'quiet', variant:'icon-button rail-toggle'});
+  railToggle.setAttribute('aria-controls',rail.id);
+  railToggle.setAttribute('aria-description','Open the context menu for document presets.');
+  bindContext(railToggle,event=>presetMenu(ctx,railToggle,true,event));
+  function describeWidth(){
+    const width=rail.offsetWidth;
+    divider.setAttribute('aria-valuenow',String(width));
+    divider.setAttribute('aria-valuemax',String(fullRail.offsetWidth));
+    divider.setAttribute('aria-valuetext',width+' pixels');
+  }
   function styleRail() {
     grid.classList.toggle('closed-rail',!!layout.railClosed);
     if (layout.railWidth) grid.style.setProperty('--rail-width',layout.railWidth+'px');
@@ -291,20 +336,28 @@ export async function deskView(ctx, anchor) {
     if (railToggle.firstElementChild?.dataset.intent !== intent) railToggle.replaceChildren(icon(intent));
     railToggle.title = layout.railClosed ? 'Show workspace rail' : 'Hide workspace rail';
     railToggle.setAttribute('aria-label',railToggle.title);
+    describeWidth();
   }
   // CSS measures the responsive full rail. Only a deliberate adjustment is saved.
   const fullRail=el('div','rail-measure');
   grid.append(fullRail);
+  const railMinimum=()=>parseFloat(getComputedStyle(fullRail).minWidth);
   const divider = resizeDivider('Workspace rail width', () => rail.offsetWidth,
     width => {
-      layout.railWidth=Math.round(Math.max(170,Math.min(width,fullRail.offsetWidth)));
+      layout.railWidth=Math.round(Math.max(railMinimum(),Math.min(width,fullRail.offsetWidth)));
       styleRail();
     }, remember, {rememberSize:()=>{
       const previous=layout.railWidth;
       return ()=>{layout.railWidth=previous;styleRail();};
     }});
+  divider.setAttribute('aria-valuemin','0');
+  divider.setAttribute('aria-controls',rail.id);
+  divider.setAttribute('aria-description','Left arrow reduces or closes. Right arrow or End restores full width. Home closes.');
+  const railSize=new ResizeObserver(describeWidth);
+  railSize.observe(fullRail);
+  railSize.observe(rail);
   divider.onkeydown=e=>{
-    const full=fullRail.offsetWidth, half=Math.max(170,Math.round(full/2));
+    const full=fullRail.offsetWidth, half=Math.max(railMinimum(),Math.round(full/2));
     const sizes={Home:0,End:full,ArrowLeft:rail.offsetWidth>half+1?half:0,ArrowRight:full};
     if (!(e.key in sizes)) return;
     e.preventDefault();
@@ -329,8 +382,11 @@ export async function deskView(ctx, anchor) {
       activate(pane,pane.tabs[(pane.tabs.indexOf(pane.file)+step+count)%count]);
       await remember();await ctx.showDesk();
     },
-    refresh(group,action,id) {if (!group || group === 'task' || group === 'plan' || group === 'oath') tasks?.refresh(group==='task'?id:undefined);}, save: () => documents.open.get(current().file)?.save().catch(report),
+    refresh(group,action,id) {
+      if (!group || group==='workspace' || group==='oath') showContext();
+      if (!group || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
+    }, save: () => documents.open.get(current().file)?.save().catch(report),
     mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },
-    dispose: () => { tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
+    dispose: () => { railSize.disconnect();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
   };
 }

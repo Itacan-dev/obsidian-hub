@@ -41,7 +41,12 @@ export function mountSplits(tree,hosts,container,commit) {
     const vertical=node.axis==='column';
     group.classList.toggle('stacked',vertical);
     const size=e=>vertical?e.clientHeight:e.clientWidth;
-    function apply(){a.style.flexGrow=node.share;b.style.flexGrow=1-node.share;}
+    function apply(){
+      a.style.flexGrow=node.share;b.style.flexGrow=1-node.share;
+      const percent=Math.round(node.share*100);
+      divider.setAttribute('aria-valuenow',String(percent));
+      divider.setAttribute('aria-valuetext',percent+'% on the '+(vertical?'top':'left'));
+    }
     const divider=resizeDivider('Resize document split',()=>size(a),extent=>{
       node.share=Math.max(.12,Math.min(.88,extent/Math.max(1,size(a)+size(b))));apply();
     },commit,{axis:()=>vertical?'y':'x',rememberSize:()=>{

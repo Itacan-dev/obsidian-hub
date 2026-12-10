@@ -7,20 +7,20 @@ export function resizeDivider(label, value, change, commit = () => {}, options =
   grip.setAttribute('aria-label',label);
   const axis = options.axis || (() => 'x');
   grip.onpointerdown = event => {
-    if (event.button !== 0) return;
+    if (event.button !== 0 || !event.isPrimary || grip.onpointermove) return;
     const coord = axis()==='x'?'clientX':'clientY';
     const start = event[coord], initial = value();
     const restore=options.rememberSize?.() || (()=>change(initial));
     let cancelled=false;
     grip.setPointerCapture(event.pointerId);
-    grip.onpointermove = e => change(initial + e[coord] - start);
-    const cancel=()=>{cancelled=true;restore();};
+    grip.onpointermove = e => {if (!cancelled && e.pointerId===event.pointerId) change(initial + e[coord] - start);};
+    const cancel=()=>{if(!cancelled){cancelled=true;restore();}};
     const escape=e=>{
       if(e.key==='Escape' && grip.hasPointerCapture(event.pointerId)) {
         e.preventDefault();cancel();grip.releasePointerCapture(event.pointerId);
       }
     };
-    grip.onpointercancel=cancel;
+    grip.onpointercancel=e=>{if(e.pointerId===event.pointerId) cancel();};
     window.addEventListener('keydown',escape,true);
     grip.onlostpointercapture = () => {
       window.removeEventListener('keydown',escape,true);

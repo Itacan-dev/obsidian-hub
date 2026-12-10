@@ -1,0 +1,672 @@
+{
+  "screens": {
+    "desk-split-edit": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        564,
+        855
+      ],
+      "panes": [
+        [
+          569,
+          0,
+          425.5,
+          855
+        ],
+        [
+          999.5,
+          0,
+          425.5,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          570,
+          41,
+          423.5,
+          57.8
+        ],
+        [
+          1000.5,
+          41,
+          423.5,
+          57.8
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0,
+        0
+      ]
+    },
+    "desk-light": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        564,
+        855
+      ],
+      "panes": [
+        [
+          569,
+          0,
+          856,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          570,
+          41,
+          854,
+          38
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "desk-dark": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        564,
+        855
+      ],
+      "panes": [
+        [
+          569,
+          0,
+          856,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          570,
+          41,
+          854,
+          38
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "desk-constrained": {
+      "viewport": [
+        740,
+        740
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "rail": [
+        0,
+        0,
+        204,
+        695
+      ],
+      "panes": [
+        [
+          209,
+          0,
+          516,
+          695
+        ]
+      ],
+      "tools": [
+        [
+          210,
+          41,
+          514,
+          65.33
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "desk-constrained-dark": {
+      "viewport": [
+        680,
+        660
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "rail": [
+        0,
+        0,
+        204,
+        615
+      ],
+      "panes": [
+        [
+          209,
+          0,
+          456,
+          615
+        ]
+      ],
+      "tools": [
+        [
+          210,
+          41,
+          454,
+          65.33
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "desk-rail-closed": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "panes": [
+        [
+          0,
+          0,
+          1425,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          1,
+          41,
+          1423,
+          38
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "rail-trial-closed": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        0,
+        855
+      ],
+      "panes": [
+        [
+          0,
+          0,
+          1425,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          1,
+          41,
+          1423,
+          38
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    },
+    "rail-trial-reopened": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "rail": [
+        0,
+        0,
+        271,
+        855
+      ],
+      "panes": [
+        [
+          276,
+          0,
+          1149,
+          855
+        ]
+      ],
+      "tools": [
+        [
+          277,
+          41,
+          1147,
+          38
+        ]
+      ],
+      "horizontalOverflow": 0,
+      "toolOverflow": [
+        0
+      ]
+    }
+  },
+  "checks": {
+    "documents": {
+      "paths": [
+        "Projects/River transects/Field records/Transect journal.md",
+        "Resources/Research/Field records/Reference table.md"
+      ],
+      "logicalOwners": [
+        "Projects/River transects",
+        "Resources/Research"
+      ],
+      "scrolls": [
+        0,
+        7704
+      ],
+      "planEntryCount": 1,
+      "media": [
+        "PDF page 2 and text layer",
+        "decoded image and zoom"
+      ],
+      "taskEditor": "Add at attached file and edit existing task"
+    },
+    "standalone": {
+      "full": 564,
+      "half": 282,
+      "sweep": {
+        "start": {
+          "width": 564,
+          "hidden": false
+        },
+        "trace": [
+          {
+            "raw": 320,
+            "width": 320,
+            "hidden": false
+          },
+          {
+            "raw": 170,
+            "width": 170,
+            "hidden": false
+          },
+          {
+            "raw": 141,
+            "width": 170,
+            "hidden": false
+          },
+          {
+            "raw": 140,
+            "width": 170,
+            "hidden": false
+          },
+          {
+            "raw": 159,
+            "width": 170,
+            "hidden": false
+          },
+          {
+            "raw": 160,
+            "width": 170,
+            "hidden": false
+          },
+          {
+            "raw": 287,
+            "width": 287,
+            "hidden": false
+          }
+        ],
+        "end": {
+          "width": 287,
+          "hidden": false
+        }
+      },
+      "cancelledWidth": 287,
+      "keyboardFocus": "rail toggle on close and reopen",
+      "widePreference": 480,
+      "constrainedWidth": 408,
+      "afterConstrainedDrag": 408
+    },
+    "prototype": {
+      "sourceSha256": "c94b34d235a9842e0ca402bb90dbcf3bdc8e645e64da0287f55b0a311774c74a",
+      "sweep": {
+        "start": {
+          "width": 287,
+          "hidden": false,
+          "preferred": 287
+        },
+        "trace": [
+          {
+            "raw": 240,
+            "width": 240,
+            "hidden": false,
+            "preferred": 240
+          },
+          {
+            "raw": 170,
+            "width": 170,
+            "hidden": false,
+            "preferred": 170
+          },
+          {
+            "raw": 141,
+            "width": 170,
+            "hidden": false,
+            "preferred": 170
+          },
+          {
+            "raw": 140,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          },
+          {
+            "raw": 150,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          },
+          {
+            "raw": 159,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          },
+          {
+            "raw": 160,
+            "width": 170,
+            "hidden": false,
+            "preferred": 170
+          },
+          {
+            "raw": 235,
+            "width": 235,
+            "hidden": false,
+            "preferred": 235
+          },
+          {
+            "raw": 287,
+            "width": 287,
+            "hidden": false,
+            "preferred": 287
+          }
+        ],
+        "end": {
+          "width": 287,
+          "hidden": false,
+          "preferred": 287
+        }
+      },
+      "cancel": {
+        "start": {
+          "width": 287,
+          "hidden": false,
+          "preferred": 287
+        },
+        "trace": [
+          {
+            "raw": 219,
+            "width": 219,
+            "hidden": false,
+            "preferred": 219
+          }
+        ],
+        "end": {
+          "width": 219,
+          "hidden": false,
+          "preferred": 219
+        }
+      },
+      "escape": {
+        "start": {
+          "width": 219,
+          "hidden": false,
+          "preferred": 219
+        },
+        "trace": [
+          {
+            "raw": 247,
+            "width": 247,
+            "hidden": false,
+            "preferred": 247
+          }
+        ],
+        "end": {
+          "width": 247,
+          "hidden": false,
+          "preferred": 247
+        }
+      },
+      "narrow": {
+        "width": 408,
+        "hidden": false,
+        "preferred": 480
+      },
+      "afterConstrainedDrag": 480,
+      "half": 282,
+      "full": 564,
+      "retreat": {
+        "start": {
+          "width": 564,
+          "hidden": false,
+          "preferred": 564
+        },
+        "trace": [
+          {
+            "raw": 290,
+            "width": 290,
+            "hidden": false,
+            "preferred": 290
+          },
+          {
+            "raw": 170,
+            "width": 170,
+            "hidden": false,
+            "preferred": 170
+          },
+          {
+            "raw": 140,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          }
+        ],
+        "end": {
+          "width": 0,
+          "hidden": true,
+          "preferred": 170
+        }
+      },
+      "reopen": {
+        "start": {
+          "width": 0,
+          "hidden": true,
+          "preferred": 170
+        },
+        "trace": [
+          {
+            "raw": 100,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          },
+          {
+            "raw": 159,
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          },
+          {
+            "raw": 160,
+            "width": 170,
+            "hidden": false,
+            "preferred": 170
+          },
+          {
+            "raw": 271,
+            "width": 271,
+            "hidden": false,
+            "preferred": 271
+          }
+        ],
+        "end": {
+          "width": 271,
+          "hidden": false,
+          "preferred": 271
+        }
+      },
+      "keyboardFocusClosed": true,
+      "focusAfterDragClose": "BODY",
+      "commits": [
+        {
+          "state": "full",
+          "width": 287
+        },
+        {
+          "state": "closed",
+          "width": 287
+        },
+        {
+          "state": "full",
+          "width": 287
+        },
+        {
+          "state": "half",
+          "width": 219
+        },
+        {
+          "state": "half",
+          "width": 247
+        },
+        {
+          "state": "full",
+          "width": 480
+        },
+        {
+          "state": "full",
+          "width": 480
+        },
+        {
+          "state": "closed",
+          "width": 480
+        },
+        {
+          "state": "half",
+          "width": 282
+        },
+        {
+          "state": "full",
+          "width": 564
+        },
+        {
+          "state": "closed",
+          "width": 170
+        },
+        {
+          "state": "half",
+          "width": 271
+        }
+      ]
+    },
+    "restoration": {
+      "stored": [
+        {
+          "name": "Open rail",
+          "closed": false,
+          "width": 287
+        },
+        {
+          "name": "Closed rail",
+          "closed": true,
+          "width": 287
+        }
+      ],
+      "coldLastFileClosed": true,
+      "trialRemoved": true,
+      "gestureSnapshots": [
+        [
+          "Gesture closed",
+          {
+            "width": 0,
+            "hidden": true,
+            "preferred": 170
+          }
+        ],
+        [
+          "Gesture reopened",
+          {
+            "width": 271,
+            "hidden": false,
+            "preferred": 271
+          }
+        ]
+      ]
+    },
+    "oath": [
+      {
+        "status": "active",
+        "fulfilled": false,
+        "read": {
+          "valid": "Resources/Research/Field records/Reference table.md",
+          "denied": "This item is outside your active Oath."
+        },
+        "protectedTask": true,
+        "mixedPresetHidden": true
+      },
+      {
+        "status": "active",
+        "fulfilled": true,
+        "read": {
+          "valid": "Resources/Research/Field records/Reference table.md",
+          "denied": "This item is outside your active Oath."
+        },
+        "protectedTask": true,
+        "mixedPresetHidden": true
+      }
+    ]
+  },
+  "errors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e83740676c81a88d7da2389d0c71f4acc60e73e0095a41d6acb12cec4eff3fbc",
+    "app.css": "389b50fa3fd0a9d287861c9214d8a9cea84744062d99682c7614944ce4f514ab",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "chunks/desk-QLDOVVEA.js": "5ab5a63af1ca47d7cb70cba8d5dce8fc06b47364a8fe75df7956411aa3e892a0"
+  }
+}

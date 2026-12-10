@@ -13,8 +13,10 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   heading.title = heading.textContent;
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
-  const toolbar = el('div', 'document-tools');
+  const toolbar = el('header', 'document-tools');
   const modes = el('div', 'switcher mode-choices');
+  modes.setAttribute('role','group');
+  modes.setAttribute('aria-label','Document mode');
   const actions = el('div', 'actions');
   const preview = el('article', 'prose');
   const source = el('div', 'source');
@@ -26,6 +28,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   modes.append(read,live,edit);
   const save = button('Save', () => buffer.save(), { appearance: 'primary' });
   const status = el('span', 'save-status');
+  status.setAttribute('role','status');
   const copy = button('Save a copy', async () => {
     const parts = buffer.path.split('/');
     const name = await askName('Save a copy', parts.pop().replace(/\.md$/i, '') + ' copy');
@@ -73,7 +76,8 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     }
     save.disabled = !buffer.dirty;
     status.dataset.state = buffer.failed ? 'error' : buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
-    status.textContent = buffer.failed ? 'Disk conflict or save failure' : buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved';
+    const message = buffer.failed ? 'Disk conflict or save failure' : buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved';
+    if(status.textContent!==message) status.textContent=message;
     copy.hidden = !buffer.failed;
     reload.hidden = !buffer.failed;
   }

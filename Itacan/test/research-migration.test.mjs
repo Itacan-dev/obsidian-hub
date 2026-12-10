@@ -46,7 +46,7 @@ test('one Resource move preserves identity, document bytes, authored text and ca
   const original=before.lastLayout, file=atResearch(note);
   const expected={...original,workspace:research,folder:atResearch(papers),expanded:[atResearch(papers)],
     explorer:{folder:atResearch(papers),expanded:[atResearch(papers)],order:[atResearch(papers)]},
-    panes:[original.panes[0],{...original.panes[1],file,tabs:[file],views:{[file]:original.panes[1].views[note]}}]};
+    panes:[original.panes[0],{...original.panes[1],file,tabs:[file],views:{[file]:{...original.panes[1].views[note],workspace:research}}}]};
   assert.deepEqual(state.lastLayout,expected); assert.deepEqual(state.workspaceLayouts[research],expected);
   assert.deepEqual(state.presets,[{name:'Literature seminar',layout:expected}]);
   assert.equal(state.settings.covers.Morning.path,atResearch(papers)+'/River.jpg');
@@ -230,8 +230,8 @@ test('a process terminated after the physical rename rolls forward exactly once 
     const {openLibrary}=require('./main/library.cjs'),{LibraryWork}=require('./main/work.cjs');
     const root=process.argv[1],rename=fs.rename;
     fs.rename=async(a,b)=>{await rename(a,b);if(b===p.join(root,'Resources','Research'))process.exit(41);};
-    openLibrary(root).then(lib=>new LibraryWork(lib).transaction()).catch(e=>{console.error(e);process.exitCode=1;});
-  `,root],{cwd:new URL('../',import.meta.url),encoding:'utf8',timeout:15000});
+    openLibrary(root).then(lib=>new LibraryWork(lib,false,{now:()=>Number(process.argv[2])}).transaction()).catch(e=>{console.error(e);process.exitCode=1;});
+  `,root,String(now)],{cwd:new URL('../',import.meta.url),encoding:'utf8',timeout:15000});
   assert.equal(child.status,41,child.stderr || String(child.error));
   const journal=path.join(root,'.itacan-pending.json');
   const prepared=await fs.readFile(journal,'utf8');

@@ -292,10 +292,14 @@ export function taskPanel(ctx,owner,source,projectOrder) {
     const path=typeof source==='function' ? source() : source;
     return taskEditor(ctx,path ? {owner:ctx.workspaces.contextFor(path,owner),location:path} : {owner});
   }
-  // The desk rail is independent of the dashboard and retains its labeled action.
-  const header=source ? null : panelHeader('Tasks',{create:panelCreate('Add task',addTask)});
-  const heading=header?.root || el('header','section-heading');
-  if(source) heading.append(el('h2','type-panel','Tasks'),button('Add task',addTask,{symbol:'add'}));
+  const create=panelCreate('Add task',addTask);
+  const header=source ? null : panelHeader('Tasks',{create});
+  const heading=header?.root || el('header','rail-task-heading');
+  if(source) {
+    const title=el('h2','type-panel');
+    title.append(icon('panelTasks'),document.createTextNode('Tasks'));
+    heading.append(title,create);
+  }
   const list = el('div','task-list scroll-body'); root.append(heading,list);
   const disclosures = new Map();
   const empty = el('p','empty','No tasks to do.');

@@ -1,26 +1,36 @@
 .desk {height:100%;min-height:0;}
 .desk-grid {
+  --desk-rail-min:170px;
   --full-rail:min(calc(clamp(460px,40vw,600px) - 12px),calc(100% - 170px));
   position:relative;height:100%;display:grid;
-  --rail-size:clamp(170px,var(--rail-width,var(--full-rail)),var(--full-rail));
+  --rail-size:clamp(var(--desk-rail-min),var(--rail-width,var(--full-rail)),var(--full-rail));
   grid-template-columns:var(--rail-size) 5px minmax(0,1fr);
   grid-template-rows:minmax(0,1fr);
 }
 @media(max-width:1100px) {
   .desk-grid {--full-rail:min(calc(clamp(420px,46vw,506px) - 12px),calc(100% - 170px));}
 }
-.rail-measure {position:absolute;visibility:hidden;pointer-events:none;width:var(--full-rail);}
+.rail-measure {position:absolute;visibility:hidden;pointer-events:none;width:var(--full-rail);min-width:var(--desk-rail-min);}
 .desk-grid > .divider {width:5px;}
 .desk-grid.closed-rail { grid-template-columns:minmax(0,1fr); }
 .closed-rail > :is(.desk-rail,.divider) {display:none;}
-.rail-create:not(:empty) {display:grid;gap:var(--s1);}
+.rail-file-tools {display:flex;align-items:center;gap:var(--s1);padding-block-end:var(--s1);border-block-end:var(--separator-width) solid var(--line);}
+.rail-file-tools .text-input {min-width:0;flex:1;}
+.rail-file-tools .button {flex:none;justify-content:center;}
+.rail-create:not(:empty) {display:grid;gap:var(--s1);padding-block:var(--s1);}
+.rail-create strong {overflow-wrap:anywhere;}
+.desk-rail .tree-rows [data-path] {width:100%;padding-inline-start:var(--s2);}
+.desk-rail .tree-rows [aria-current=page] {box-shadow:inset 2px 0 var(--accent-indicator);color:var(--accent-text);}
+.desk-rail .tree-rows .button:focus-visible .tree-label,.rail-heading .button:focus-visible .tree-label {white-space:normal;overflow-wrap:anywhere;}
 .panes { display:flex; min-width:0; min-height:0; gap:0; overflow:auto; }
 .pane { position:relative;display:grid; grid-template-rows:auto minmax(0,1fr); min-height:0; min-width:170px; flex:1; }
-.tabs { display:flex; align-items:start; min-width:0; height:40px; overflow-x:auto; gap:3px; padding:2px; }
+.tabs { display:flex; align-items:start; min-width:0; height:40px; overflow-x:auto; gap:var(--s1); padding:2px; }
 .tabs:focus-within { height:auto; min-height:40px; }
 .tabs .button:focus-visible { white-space:normal; overflow-wrap:anywhere; }
 .tabs .button { white-space:nowrap; display:block; min-width:0; overflow:hidden; text-overflow:ellipsis; min-height:29px; padding:4px 8px; }
-.document-tab {display:flex;align-items:center;flex:none;max-width:min(18em,85%);}
+.document-tab {display:flex;align-items:center;flex:none;max-width:min(18em,85%);border:var(--control-frame-width) solid var(--line);border-radius:var(--control-radius);background:var(--button);}
+.document-tab .button[data-path] {border:0;}
+.document-tab:has([aria-pressed=true]) {background:var(--tint);color:var(--accent-text);}
 .document-tab .tab-close {padding:2px;min-width:var(--command-compact-min);min-height:var(--command-compact-min);background:transparent;border:0;opacity:0;}
 .tabs .tab-close {display:inline-flex;align-items:center;justify-content:center;}
 .document-tab:is(:hover,:focus-within,:has([aria-pressed=true])) .tab-close {opacity:1;}
@@ -30,7 +40,7 @@
 .pane[data-drop=right]::after {left:50%;}
 .pane[data-drop=top]::after {bottom:50%;}
 .pane[data-drop=bottom]::after {top:50%;}
-.selected-pane .tabs .button[aria-pressed=true] { border-color:var(--accent-indicator); }
+.selected-pane .document-tab:has([aria-pressed=true]) {border-color:var(--accent-indicator);}
 
 .split-group {display:flex;flex:1 1 0;min-width:min-content;min-height:0;}
 .split-group.stacked {flex-direction:column;}
@@ -39,8 +49,8 @@
 .stacked > .pane {min-height:180px;}
 
 .desk-rail {container:rail / inline-size;display:flex;flex-direction:column;min-width:0;min-height:0;padding:12px;gap:10px;}
-.rail-heading {display:flex;justify-content:center;align-items:center;min-height:44px;padding-inline:26px;}
-.rail-heading .button {min-width:0;overflow:hidden;text-overflow:ellipsis;}
+.rail-heading {display:flex;justify-content:center;align-items:center;min-height:44px;padding-inline:max(30px,4.5em);}
+.rail-heading .button {min-width:0;max-width:100%;font:var(--type-card);}
 .rail-navigation {position:relative;}
 .rail-navigation .rail-library {position:absolute;bottom:calc(100% + 16px);left:0;max-width:23%;padding:3px 4px;overflow:hidden;text-overflow:ellipsis;}
 .rail-navigation #navigation {justify-content:center;min-height:34px;padding:0;border:0;background:transparent;}
@@ -50,12 +60,19 @@
 .rail-panels {--rail-panel-radius:8px;--rail-panel-gap:12px;display:grid;grid-template-rows:minmax(0,7fr) minmax(0,3fr);gap:var(--rail-panel-gap);flex:1;min-height:0;}
 .rail-panels > .panel {border-radius:var(--rail-panel-radius);}
 .rail-panels .work-panel {margin:0;padding:12px;overflow:hidden;}
+.rail-task-heading {display:flex;align-items:center;justify-content:space-between;gap:var(--s1);border-block-end:var(--separator-width) solid var(--line);padding-block-end:var(--s1);}
+.rail-task-heading h2 {min-width:0;display:flex;align-items:center;gap:var(--s2);}
+.rail-task-heading .button {flex:none;}
 .rail-toggle.button {position:absolute;top:6px;left:calc(var(--rail-size) - 32px);min-width:26px;min-height:26px;padding:0;z-index:2;}
 .closed-rail .rail-toggle.button {left:3px;}
 .closed-rail .panes .tabs {padding-left:32px;}
 @container rail (max-width:340px) {
+  .rail-heading {padding-inline:26px;}
+  .desk-rail .tree-line :is([data-toggle],[data-reorder]) {width:var(--command-compact-min);min-width:var(--command-compact-min);padding-inline:0;justify-content:center;}
+  .desk-rail .tree-line [data-folder] {padding-inline:var(--s1);gap:var(--s1);}
   .rail-navigation:has(.rail-library) {display:flex;flex-direction:column;align-items:center;gap:2px;}
   .rail-navigation .rail-library {position:static;max-width:100%;}
   .rail-navigation #routes {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));}
+  .rail-navigation #routes .button {padding-inline:var(--s1);overflow-wrap:anywhere;}
   .rail-navigation #navigation {flex-direction:column;gap:2px;}
 }

@@ -10,10 +10,12 @@ type NewPlan = { newId: string, operationId: string, items: PlanEntry[], note: s
 type Split = string | { axis: 'row' | 'column', share: number, first: Split, second: Split }
 
 interface Layout {
-  panes: { id?: string, tabs: string[], file: string, edit?: boolean, views?: Record<string, object> }[]
+  panes: { id?: string, tabs: string[], file: string, edit?: boolean | 'live', views?: Record<string, { workspace?: string, [key: string]: unknown }> }[]
   active: number
   folder?: string
   workspace?: string
+  railClosed?: boolean
+  railWidth?: number
   split?: Split
 }
 

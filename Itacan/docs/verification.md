@@ -2,6 +2,10 @@
 
 **Phase 6 is formally closed.** Product accepted the final presentation revision `e2843fea5e85050982c206a4c0ec7e9b652834ee`. The closure record indexes the batch-specific production checks, screenshots and normal-launcher comparisons and distinguishes the controlled Agenda proof from everyday functionality. [Phase 6 evidence, source correspondence and qualifications](phase-6/README.md)
 
+## Phase 7.2 Desk and editor
+
+The built Electron desk was exercised with attached Research documents, shared editing and undo, independent scrolling, both media viewers and both active Oath states. The rail comparison used the actual prototype controller on the mounted desk and restored the production controls. The record includes saved layouts, Classic Light and Dark captures at ordinary and constrained widths, focused regressions and retained qualifications. [Desk review and renderer evidence](phase-7/implementation-7-2/README.md)
+
 ## Phase 7.1 Project, Resource and Files
 
 The final refinement record includes the built-renderer heading measurements, Resource identity across production consumers, an actual process interruption during migration and collision/retry checks. It also distinguishes current navigable paths from captured evidence. [Migration report and six screenshots](phase-7/implementation-7-1/refinements/README.md)

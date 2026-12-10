@@ -11,15 +11,17 @@
 }
 :root[data-reading-width="Wide"] { --reading-width: 900px; }
 :root[data-reading-width="Narrow"] { --reading-width: 600px; }
-.document-pane { border-radius:13px; display:grid; grid-template-rows:minmax(38px,max-content) minmax(0,1fr); min-height:0; min-width:0; overflow:hidden; }
-.note-name { flex:1;text-align:center;min-width:4ch;font:var(--type-meta); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.document-tools { display: flex; align-items: center; justify-content: space-between; gap: var(--s2); padding: 2px 8px; overflow-x:auto; border-bottom: var(--separator-width) solid var(--line); }
-.switcher, .document-tools .actions { flex:none; }
-.switcher { display: flex; gap: var(--s1); }
+.document-pane { container:document / inline-size; border-radius:13px; display:grid; grid-template-rows:minmax(38px,max-content) minmax(0,1fr); min-height:0; min-width:0; overflow:hidden; }
+.note-name { flex:1 1 12em;text-align:start;min-width:0;font:var(--type-meta); color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.document-tools { display:flex; flex-wrap:wrap; align-items:center; gap:var(--s1) var(--s2); padding:var(--s1) var(--s2); border-bottom:var(--separator-width) solid var(--line); }
+.switcher, .document-tools .actions { display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1);min-width:0; }
+.document-tools .actions {margin-inline-start:auto;justify-content:flex-end;}
 .switcher .button { border-color: transparent; }
-.document-tools:has(.note-name:focus-visible) { flex-wrap:wrap; }
 .note-name:focus-visible { flex-basis:100%; white-space:normal; overflow-wrap:anywhere; }
-.save-status { min-width:6.5em; text-align:right; font:var(--type-meta); color: var(--muted); }
+.save-status { text-align:end; font:var(--type-meta); color: var(--muted); }
+@container document (max-width:36em) {
+  .document-tools .note-name {flex-basis:100%;}
+}
 .prose, .source { min-height:0; min-width:0; }
 .prose { overflow:auto; scrollbar-gutter:stable; padding:var(--s6) var(--s4); }
 .prose { font:var(--doc-prose); overflow-wrap: anywhere; }

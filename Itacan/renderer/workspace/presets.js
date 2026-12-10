@@ -2,11 +2,12 @@ import { reorderRows } from '../ui/reorder.js';
 import { menu } from '../ui/menu.js';
 import { askName, confirmAction } from '../ui/dialog.js';
 
-export function presetMenu(ctx, anchor, inDesk) {
+export function presetMenu(ctx, anchor, inDesk, event) {
   const items = ctx.presets.list();
   const snapshot = () => {
-    const owner = ctx.layout.folder?.split('/').slice(0,2).join('/');
-    return {...ctx.snapshot(), explorer:ctx.workspaces.explorer(owner)};
+    const layout=ctx.snapshot();
+    const owner=layout.workspace || layout.folder?.split('/').slice(0,2).join('/');
+    return {...layout,explorer:ctx.workspaces.explorer(owner)};
   };
   const save = async () => {
     let number=1;
@@ -34,7 +35,7 @@ export function presetMenu(ctx, anchor, inDesk) {
   }));
   if (inDesk) options.unshift({label:'Save as new preset',run:save});
   if (!options.length) options.push({label:'No presets',disabled:true});
-  const list=menu(anchor,options,{name:'Presets'});
+  const list=menu(anchor,options,{name:'Presets',event});
   for (const label of list.querySelectorAll('.menu-row > button:first-child')) {
     label.draggable=true;label.dataset.reorder='';
   }

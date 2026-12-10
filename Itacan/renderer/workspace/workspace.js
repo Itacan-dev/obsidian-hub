@@ -7,11 +7,10 @@ import { taskPanel } from '../tasks/tasks.js';
 import { pickPath } from '../ui/forms.js';
 import { askName, confirmAction } from '../ui/dialog.js';
 import { contextSearch } from '../ui/context-search.js';
-import { fileTree, placements } from './tree.js';
+import { filePlanCommand, fileTree, placements } from './tree.js';
 import { fileDrag } from './file-drag.js';
 import { filePreview } from './file-preview.js';
 import { workspaceName } from './context.js';
-import {addToCurrentPlan} from '../plan/plan-actions.js';
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
@@ -199,11 +198,8 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   function fileOptions(entry) {
     const paths=[...selected];
-    const active=ctx.plans.current();
-    const eligible=entries.filter(e=>selected.has(e.path) && permitted(e.path) && (e.kind==='note' || e.openable) &&
-      !active?.entries.some(member=>!member.missing && member.kind===e.kind && member.ref===e.path));
-    const items = [preview.command(chosenFile()),{label:'Add selected files to plan',disabled:!eligible.length,
-      run:()=>addToCurrentPlan(ctx,eligible.map(e=>({kind:e.kind,ref:e.path})),active)}];
+    const eligible=entries.filter(e=>selected.has(e.path) && permitted(e.path));
+    const items = [preview.command(chosenFile()),filePlanCommand(ctx,eligible,'Add selected files to plan')];
     if (paths.length===1) {
       if (entry.kind==='note' || entry.openable) items.push(...placements(ctx,entry,owner));
       else items.push({label:'Open',run:()=>open(entry),disabled:entry.kind==='file' && !entry.openable});

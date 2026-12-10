@@ -54,7 +54,7 @@ export async function legacyFixture(root) {
     timeZone:'UTC',assignedAt:'2026-12-06T11:00:00.000Z',note:'Prepare the next survey',items});
   const layout={workspace:former,folder:papers,expanded:[papers],active:1,
     explorer:{folder:papers,expanded:[papers],order:[papers]},panes:[
-      {id:'empty',file:'',tabs:[]},{id:'reading',file:note,tabs:[note],views:{[note]:{editing:false,read:17}}}],
+      {id:'empty',file:'',tabs:[]},{id:'reading',file:note,tabs:[note],views:{[note]:{editing:false,read:17,workspace:former}}}],
     split:{axis:'row',share:.56,first:'empty',second:'reading'}};
   await work.command('layout','remember',{layout});
   await work.command('layout','preset',{name:'Literature seminar',layout});

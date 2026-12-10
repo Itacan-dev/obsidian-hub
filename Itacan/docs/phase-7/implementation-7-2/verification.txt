@@ -1,0 +1,68 @@
+Phase 7.2 verification in the ordinary Windows checkout
+Production renderer tree 376ab24f079606d4f499397064b6c0efe93f3bd8
+All desktop commands ran sequentially with disposable libraries and device profiles.
+
+> npm.cmd run build
+> itacan@0.4.0-internal.1 build
+> node scripts/build.mjs
+Exit 0
+
+> npm.cmd test
+TEMP and TMP set to the canonical LocalAppData Temp directory.
+ℹ tests 77
+ℹ pass 77
+ℹ fail 0
+Exit 0
+
+> node docs/phase-7/implementation-7-2/review.mjs
+Open, edit, media and routes
+Appearance
+Rail comparison and restoration
+Oath scope
+Passed desk, appearance, rail comparison, Last File, Presets and both Oath states.
+Exit 0
+
+> node test/manuscript.desktop.mjs
+Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 475 ms; input through two mounted panes 21 ms. Cross-pane undo and independent scrolling passed.
+Exit 0
+
+> node test/preset-save.desktop.mjs
+✔ new preset stays modal through persistence and renderer installation, including retry (1762.795ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1765.7712
+Exit 0
+
+> node test/recovery.desktop.mjs
+Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 873, filename: 211, repeatBody: 822, repeatFilename: 213 }
+Exit 0
+
+> node test/desktop.mjs
+Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {
+  launchToHome: 372,
+  openWorkspace: 57,
+  switchTab: 47,
+  openQuickAdd: 22,
+  openPlan: 63,
+  completeTask: 38,
+  restoreTwoPanes: 51,
+  openProgress: 26,
+  openStatistics: 56,
+  openDocument: 78
+}
+Exit 0
+
+> node test/commitments.desktop.mjs
+Passed shared image/PDF task source, relink, retained roadmap data, immediate Regular Oath, scoped History and deliberate Break.
+Exit 0
+
+> node docs/phase-7/implementation-7-1/review.mjs files oath
+Checking files
+Checking oath
+Passed files, oath
+Exit 0

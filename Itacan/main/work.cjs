@@ -102,7 +102,10 @@ function rewriteRefs(state, from, to) {
     if (layout.folder) layout.folder = rewrite(layout.folder);
     if (layout.expanded) layout.expanded = layout.expanded.map(rewrite).filter(Boolean);
     for (const pane of layout.panes) {
-      if (pane.views) pane.views=Object.fromEntries(Object.entries(pane.views).filter(([file])=>rewrite(file)).map(([file,prefs])=>[rewrite(file),prefs]));
+      if (pane.views) pane.views=Object.fromEntries(Object.entries(pane.views).filter(([file])=>rewrite(file)).map(([file,prefs])=>{
+        if (typeof prefs?.workspace==='string') prefs.workspace=rewrite(prefs.workspace);
+        return [rewrite(file),prefs];
+      }));
       pane.tabs = pane.tabs.map(rewrite).filter(Boolean);
       if (pane.file) pane.file = rewrite(pane.file) || pane.tabs[0] || '';
     }

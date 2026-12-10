@@ -18,6 +18,10 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 These rules apply across the standalone renderer. Their implementation references are the registry owners and the current service map. Verify them at change review by tracing an adjustment from its documented owner through representative consumers, and by running the checks for the affected workflow. The [registry](ui-conventions.md) records individual exceptions.
 
+## Desk composition in Phase 7.2
+
+The desk mounts the shared file tree and ordinary task collection inside its own resizable rail. The workspace root opens the full dashboard in the same logical context. The Tasks identity and creation command come from the icon catalogue and shared button factory. Local rail rules supply the section boundaries. The viewport allocation, tab faces, document toolbar and nested splits remain adjustable at the desk or document owner. The shared dashboard header, track heights and expansion host apply to dashboard surfaces. [Adjustment guide](ui.md#adjust-the-document-desk) · [Product review](phase-7/implementation-7-2/README.md)
+
 ## Phase 5.1 dashboard allocation
 
 The existing CSS grid owns the design allocation for Home, full Project and full Resource. Two card-height inputs feed one lower track. The upper track follows at a fixed difference. A font-relative container query provides room for a wrapped collection header. Home owns card and strip layout. Files, Tasks and Progress are direct children of the workspace grid. Files spans the two ordinary tracks. The document desk owns its rail, pane splits and saved sizes. Record counts, status filters and Resources disclosure change what is visible inside these rectangles. [Shared grid](../renderer/ui/shared.css) · [Home collection](../renderer/home/home.css) · [Workspace spans](../renderer/workspace/workspace.css) · [Measured allocation](phase-5/implementation-5-1/README.md)

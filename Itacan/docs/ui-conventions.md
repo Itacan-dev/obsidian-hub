@@ -2,6 +2,17 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Phase 7.2 · Document desk
+
+The desk adoption is implemented and submitted for Product review. A4 and EX-RAIL retain independent rail and split geometry. The drag-close comparison remains a Product decision. [Desk review and captures](phase-7/implementation-7-2/README.md)
+
+| Convention | Desk application |
+| --- | --- |
+| A4, SPACE-04/07, BORDER-02 | The rail owns its responsive width, 170 px open floor, 7:3 Files/Tasks allocation and 12 px insets. Its divider exposes the displayed width. Each nested split retains its own direction and share. |
+| ICON, MENU, TYPO, BUTTON | One folder/title button opens the logical workspace. Quiet disclosure and file commands share the Files tree owner. The desk search and New folder action sit together. The Tasks heading uses the semantic Tasks icon and shared Add task command. Its internal rule belongs to the rail. |
+| SEL-03, TIP-01, TYPO-06 | Each tab has a document activation button and a separately named close button in one face. The focused filename and path can wrap. The three Markdown modes keep their independent faces and active paint. The document toolbar wraps within its pane. |
+| A4, MENU-01/03 | The rail toggle and divider retain explicit keyboard operation. The toggle’s context menu opens the existing Presets menu when the rail is closed. Each tab can retain a logical workspace alongside its physical file. Layout restore and file/Plan commands use the existing permission checks. |
+
 ## Phase 7.1 · Project, Resource and Files
 
 Product gave final approval to Phase 7.1, the filename heading, the Files pane shares and minima, canonical Research and its migration. Coexisting physical folders retain independent access and references. [Roadmap](phase-7/README.md) · [Original measurements](phase-7/implementation-7-1/README.md) · [Refinements and screenshots](phase-7/implementation-7-1/refinements/README.md)

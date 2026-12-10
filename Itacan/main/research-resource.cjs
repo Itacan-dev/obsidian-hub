@@ -32,7 +32,10 @@ function* storedRoutes(state) {
   for (const layout of [state.lastLayout,...Object.values(state.workspaceLayouts || {}),...state.presets.map(p=>p.layout)].filter(Boolean)) {
     yield layout.workspace; yield* explorer(layout);
     if (layout.explorer) yield* explorer(layout.explorer);
-    for (const pane of layout.panes) { yield pane.file; yield* pane.tabs; yield* Object.keys(pane.views || {}); }
+    for (const pane of layout.panes) {
+      yield pane.file; yield* pane.tabs;
+      for (const [file,view] of Object.entries(pane.views || {})) { yield file; yield view?.workspace; }
+    }
   }
 }
 
