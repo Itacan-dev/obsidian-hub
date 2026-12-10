@@ -2,9 +2,15 @@
 
 **Phase 6 is formally closed.** Product accepted the final presentation revision `e2843fea5e85050982c206a4c0ec7e9b652834ee`. The closure record indexes the batch-specific production checks, screenshots and normal-launcher comparisons and distinguishes the controlled Agenda proof from everyday functionality. [Phase 6 evidence, source correspondence and qualifications](phase-6/README.md)
 
+## Phase 7.5 Progress reports
+
+The production editor, viewer, conditional offers, historical snapshots, archived occurrences, count and intensity updates, and active and continuing Oath scopes passed the focused offline renderer review. The evidence includes sixteen matched screenshots and a reversible geometry trial. The production build, all 81 domain and foundation tests and the existing offline desktop workflow passed. [Report review and qualifications](phase-7/implementation-7-5/README.md)
+
 ## Phase 7.4 Quick Add and Inbox
 
 The production Electron review covers both Classic themes, full-row timestamp containment, ID-based search and selection, staged versus stored attachment operations, partial filing and retry, dirty-buffer append, and both continuing Oath states. The narrow comparison uses the same production list, processing controls and local edit for both arrangements. [Review and measurements](phase-7/implementation-7-4/README.md)
+
+Product approved the final presentation, constrained navigation and reference dimensions at `1f1214b`. Extra large action-tile label wrapping at constrained widths carries forward to TYPO-08. [Final measurements and qualifications](phase-7/implementation-7-4/refinement/README.md)
 
 ## Phase 7.3 Destinations and task editing
 

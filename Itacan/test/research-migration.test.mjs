@@ -51,7 +51,7 @@ test('one Resource move preserves identity, document bytes, authored text and ca
   assert.deepEqual(state.presets,[{name:'Literature seminar',layout:expected}]);
   assert.equal(state.settings.covers.Morning.path,atResearch(papers)+'/River.jpg');
   assert.deepEqual(state.playlist,before.playlist.map(atResearch));
-  assert.deepEqual(state.activity[0],{...before.activity[0],owner:research,path:file});
+  assert.deepEqual(state.activity[0],{...before.activity[0],owner:research,path:file,recordedPath:note});
   assert.deepEqual(state.reports,[{...before.reports[0],owner:research},before.reports[1]]);
   for (const [live,prior] of [[state.plan,before.plan],[state.scheduledPlans[0],before.scheduledPlans[0]]]) {
     assert.deepEqual(live,{...prior,revision:prior.revision+1,entries:prior.entries.map(e=>e.kind==='task'?e:

@@ -1,75 +1,68 @@
 import {el,button} from '../ui/elements.js';
-import { field } from '../ui/field.js';
+import {field} from '../ui/field.js';
+import {choiceGroup} from '../ui/choice.js';
 import {showDialog,confirmAction} from '../ui/dialog.js';
-import {reportPlan} from '../plan/plan.js';
+import {reportCard,evidence} from './report-card.js';
+import {isArchivedReport,projectReports} from './report-projection.js';
+import reporting from '../../contracts/report-evidence.cjs';
 
+export {eventLabel} from './report-card.js';
 export const localDay = (date=new Date()) => date.toLocaleDateString('sv-SE');
 function reportDate(day) {
-  const date=el('time','type-meta',day);
+  const full=new Date(day+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  const date=el('time','type-meta',full);
   date.dateTime=day;
   return date;
 }
-export const workspaces = ctx => [...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].filter(w=>!ctx.allowsPath || ctx.allowsPath(w.path));
-// A visit can make a workspace eligible for a report. Only its latest visit in
-// this library session is needed. Visits never become activity or statistics.
-const visits=new WeakMap();
-const sessionStart=new Date().toISOString();
+export const workspaces = ctx => [...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].filter(w=>ctx.allowsPath(w.path));
+// Visits inform the offer at close or Finish Plan. They never enter the evidence collection.
+const sessions=new WeakMap();
+export function startReportSession(documents) {
+  sessions.set(documents,{start:new Date().toISOString(),visits:new Map()});
+}
 export function observeWorkspace(ctx,path) {
-  if (!path || !ctx.documents) return;
+  const session=sessions.get(ctx.documents);
+  if (!path || !session) return;
   const owner=path.split('/').slice(0,2).join('/');
-  if (!visits.has(ctx.documents)) visits.set(ctx.documents,new Map());
-  visits.get(ctx.documents).set(owner,new Date().toISOString());
+  session.visits.set(owner,new Date().toISOString());
 }
 export function pendingWorkspaces(ctx,day) {
-  const latest=new Map(visits.get(ctx.documents));
+  const session=sessions.get(ctx.documents);
+  if (!session) return [];
+  const latest=new Map(session.visits);
   for (const event of ctx.progress.activity()) {
-    if (event.day!==day || event.at<sessionStart || event.removedWorkspace) continue;
+    if (event.day!==day || event.at<session.start || event.removedWorkspace) continue;
     if (!latest.has(event.owner) || latest.get(event.owner)<event.at) latest.set(event.owner,event.at);
   }
   const available=new Set(workspaces(ctx).map(w=>w.path));
   return [...latest].filter(([owner,at])=>available.has(owner) && localDay(new Date(at))===day &&
-    !ctx.progress.reports().some(r=>!r.removed && r.owner===owner && r.day===day && r.updated>=at))
+    !ctx.progress.reports().some(r=>!isArchivedReport(r) && r.owner===owner && r.day===day && r.updated>=at))
     .sort((a,b)=>b[1].localeCompare(a[1])).map(([owner])=>owner);
 }
-export function eventLabel(e) {
-  if (e.action === 'step') return e.title+' · '+e.step;
-  if (e.action === 'task') return e.title;
-  const action=e.action.replace('project-','');
-  const verb=action[0].toUpperCase()+action.slice(1);
-  return verb+(e.action.startsWith('project-')?' project':'')+' · '+(e.title || e.path.split('/').at(-1));
+
+export async function offerAfterFinish(ctx) {
+  const day=localDay();
+  if (pendingWorkspaces(ctx,day).length) await progressEditor(ctx,day);
 }
-function evidence(ctx,day,owner,saved) {
-  const rows=saved || ctx.progress.activity().filter(e=>!e.reopened && !e.removedWorkspace && e.day===day && e.owner===owner);
-  const box=el('details','report-evidence');
-  box.append(el('summary','','Recorded work ('+rows.length+')'));
-  const tasks=rows.filter(e=>e.taskId || ['task','step'].includes(e.action));
-  const activity=rows.filter(e=>!['task','step'].includes(e.action));
-  const line=e=>el('p','',new Date(e.at).toLocaleTimeString()+' · '+eventLabel(e));
-  if (tasks.length) box.append(el('strong','','Task progress'),...tasks.map(line));
-  if (activity.length) {
-    const details=el('details');
-    details.append(el('summary','','Activity summary ('+activity.length+')'),...activity.map(line));
-    box.append(details);
-  } else box.append(el('p','muted','No activity recorded for this day.'));
-  return box;
+
+export function visibleReports(ctx) {
+  const restricted=ctx.oaths.current()?.status==='active';
+  return ctx.progress.reports().filter(r=>ctx.allowsPath(r.owner) && !(restricted && isArchivedReport(r)));
 }
-async function chooseWorkspace(ctx) {
-  const body=el('div','report-picker');
-  const search=field(body,'Search Projects and Resources','search');
-  const list=el('div','picker-list');
-  let selected;
-  function render(){
-    list.replaceChildren();
-    for(const type of ['Projects','Resources']){
-      list.append(el('h3','type-section',type));
-      for(const w of workspaces(ctx).filter(w=>w.path.startsWith(type+'/') && w.name.toLowerCase().includes(search.value.toLowerCase())))
-        list.append(button(w.name,()=>{selected=w.path;body.closest('dialog').close();}));
-    }
+
+function reportWindow(ctx,body,options) {
+  const permission=()=>ctx.oaths.current()?.status==='active' ? JSON.stringify([ctx.oathRoots(),ctx.oaths.current().files]) : null;
+  let scope=permission();
+  function checkScope() {
+    const next=permission();
+    if (next!==null && next!==scope) body.closest('dialog')?.close();
+    scope=next;
   }
-  search.oninput=render; render(); body.append(list);
-  await showDialog({title:'Add workspace',content:body,actions:[{label:'Cancel'}]});
-  return selected;
+  document.addEventListener('itacan-work-updated',checkScope);
+  return showDialog({title:'Progress Report',symbol:'windowReport',content:body,...options})
+    .finally(()=>document.removeEventListener('itacan-work-updated',checkScope));
 }
+
 const ratingTitles={
   Projects:['No work','Showed up','Clearly advanced','A few substantive advances','Many substantive advances or one major advance'],
   Resources:['No work','Showed up','Meaningful engagement','Substantial engagement','Major engagement']
@@ -77,48 +70,85 @@ const ratingTitles={
 
 export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
   const body=el('div','report-body'),cards=el('div','report-cards'),rows=new Map();
-  const reports=ctx.progress.reports().filter(r=>r.day===day && !r.removed);
+  body.append(cards);
+  const recorded=()=>reporting.recordedWork(ctx.progress.activity(),day);
   function changed(r){return r.reviewed || r.score!== (r.initial?.score ?? null) || r.note.value.trim()!==(r.initial?.summary || '');}
   function update(){
     const save=body.closest('dialog')?.querySelector('footer [data-submit-action]');
     if (save) save.disabled=![...rows.values()].some(changed);
   }
-  function add(owner,expanded=true){
-    if (rows.has(owner)) {rows.get(owner).card.open=true;return;}
-    const initial=reports.find(r=>r.owner===owner);
-    const card=el('details','panel content-card report-card');card.open=expanded;
-    const head=el('summary'), status=el('small','muted');
-    head.append(el('strong','',owner),status);
-    const controls=el('div','actions rating-controls');
-    controls.setAttribute('role','group'); controls.setAttribute('aria-label','Rating for '+owner);
-    const note=field(card,'Reflection for '+owner,'textarea',initial?.summary || '');
-    note.maxLength=1000; note.placeholder='Optional reflection';
-    const row={owner,initial,score:initial?.score ?? null,note,card};
+  function add(workspace,initial){
+    const owner=workspace.path;
+    const {card,content,heading,showRating}=reportCard(ctx,owner,workspace,{editable:true});
+    card.open=!rows.size;
+    if (!rows.size) heading.setAttribute('autofocus','');
+    const titles=ratingTitles[owner.split('/')[0]];
+    const choices=titles.map((title,id)=>({id,label:String(id)}));
+    const controls=choiceGroup('Rating for '+owner,score=>{
+      row.reviewed=true;
+      rate(row.score===score?null:score);
+    },{allowUnset:true});
+    controls.element.classList.add('report-scores');
+    const note=el('textarea','text-input report-reflection-input'),help=el('p','muted','Select zero again to edit the reflection, or choose another rating.');
+    note.maxLength=1000;note.placeholder='Optional reflection';note.setAttribute('aria-label','Reflection for '+owner);
+    help.id='report-zero-'+crypto.randomUUID();
+    const row={owner,initial,score:null,note,card,reviewed:false};
     function rate(value){
-      row.score=value;status.textContent=value===null?'Not rated':value+'/4';
-      for(const b of controls.querySelectorAll('[data-score]')) b.setAttribute('aria-pressed',String(Number(b.dataset.score)===value));
-      note.disabled=value===0; update();
+      row.score=value; showRating(value);
+      controls.update(choices,value);
+      note.disabled=value===0;help.hidden=!note.disabled;
+      if (note.disabled) note.setAttribute('aria-describedby',help.id);
+      else note.removeAttribute('aria-describedby');
+      update();
     }
-    ratingTitles[owner.split('/')[0]].forEach((title,n)=>{
-      const b=button(String(n),()=>{row.reviewed=true;rate(n);});b.dataset.score=n;b.title=title;b.setAttribute('aria-description',title);controls.append(b);
-    });
-    controls.append(button('Clear rating',()=>{row.reviewed=true;rate(null);}));
-    row.useSaved=latest=>{
-      row.note.value=latest?.summary || '';
-      row.reviewed=false;
-      rate(latest?.score ?? null);
+    const work=el('div','report-work');
+    row.refreshEvidence=items=>{
+      const events=day!==localDay() && row.initial ? row.initial.evidence : items.filter(e=>e.owner===owner);
+      const signature=JSON.stringify(events);
+      if (work.childElementCount && row.signature===signature) return;
+      row.signature=signature;
+      const previous=work.firstElementChild,next=evidence(ctx,day,owner,events);
+      next.open=previous?.open || false;
+      const focused=previous?.contains(document.activeElement);
+      work.replaceChildren(next);
+      if (focused) next.firstElementChild.focus({preventScroll:true});
     };
-    card.prepend(head,controls);card.append(evidence(ctx,day,owner));cards.append(card);
-    rows.set(owner,row);note.oninput=update;rate(row.score);
+    row.useSaved=latest=>{
+      note.value=latest?.summary || '';
+      row.reviewed=false;rate(latest?.score ?? null);
+    };
+    rows.set(owner,row);row.useSaved(initial);
+    for(const [index,b] of [...controls.element.children].entries()) {
+      b.title=titles[index];b.dataset.score=index;
+      b.setAttribute('aria-description',titles[index]+'. Select the active rating again to clear it.');
+    }
+    note.oninput=update;
+    content.append(controls.element,note,help,work);cards.append(card);
   }
-  const candidates=workspaces(ctx).map(w=>w.path);
-  const activeOwners=ctx.progress.activity().filter(e=>e.day===day && !e.removedWorkspace && !e.reopened).map(e=>e.owner);
-  const suggested=options.pending || (scope?[scope]:[...new Set([options.current,...pendingWorkspaces(ctx,day),...reports.map(r=>r.owner),...activeOwners])]);
-  for(const owner of suggested.filter(o=>candidates.includes(o))) add(owner,!rows.size);
-  body.append(cards,button('Add workspace',async()=>{const owner=await chooseWorkspace(ctx);if(owner)add(owner);}),reportPlan(ctx,day));
+  function refreshRows() {
+    const events=recorded();
+    const available=workspaces(ctx);
+    const reports=projectReports(visibleReports(ctx),scope).byDay.get(day) || [];
+    const live=reports.filter(r=>!isArchivedReport(r));
+    const eligible=new Set([...live.map(r=>r.owner),...events.map(e=>e.owner)]);
+    for (const owner of [options.current,...eligible]) {
+      if (!eligible.has(owner) || scope && owner!==scope || options.pending && !options.pending.includes(owner)) continue;
+      const workspace=available.find(w=>w.path===owner);
+      if (workspace && !rows.has(owner)) add(workspace,live.find(r=>r.owner===owner));
+    }
+    for (const row of rows.values()) {
+      if (!eligible.has(row.owner) && !changed(row)) {
+        rows.delete(row.owner);row.card.remove();
+      } else row.refreshEvidence(events);
+    }
+    empty.hidden=rows.size>0;
+  }
+  const empty=el('p','empty','No recorded work or saved progress reports for this date.');
+  body.append(empty);refreshRows();
   const actions=options.pending?[{label:'Keep working',value:false},{label:'Close without reporting',value:true}]:[{label:'Cancel',value:false}];
   actions.push({label:options.pending?'Save and close':'Save progress',primary:true,value:true,run:async()=>{
     const drafts=[...rows.values()].filter(changed);
+    if (!drafts.length) return false;
     try {
       await ctx.progress.saveReport({day,entries:drafts.map(r=>({
         owner:r.owner,score:r.score,summary:r.note.value,expected:r.initial?.updated || null
@@ -127,8 +157,12 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       if (!error.message.includes('This report changed.')) throw error;
       await ctx.reloadWork();
       for (const row of drafts) {
-        const latest=ctx.progress.reports().find(r=>r.owner===row.owner && r.day===day && !r.removed);
+        const latest=ctx.progress.reports().find(r=>r.owner===row.owner && r.day===day && !isArchivedReport(r));
         if (latest?.updated===row.initial?.updated) continue;
+        if (row.initial && ctx.progress.reports().some(r=>isArchivedReport(r) && r.day===day && r.owner===row.owner &&
+          (r.created || r.updated)===(row.initial.created || row.initial.updated))) {
+          throw Error('This workspace was archived. Reopen the report to view its saved record.');
+        }
         const saved=el('div','multiline');
         saved.append(el('p','',latest?'Saved rating · '+(latest.score ?? 'Unrated'):'Report removed'),el('p','',latest?.summary || 'No saved reflection'));
         const choice=await showDialog({title:'Review changed report',description:row.owner,content:saved,actions:[
@@ -138,6 +172,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
         row.initial=latest;
         if (choice==='saved') row.useSaved(latest);
         else row.reviewed=true;
+        row.refreshEvidence(recorded());
       }
       update();
       throw Error('Review your entries before saving.');
@@ -155,32 +190,51 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
         'The unsaved changes for '+day+' will be discarded.','Discard edits',{destructive:true}))return;
       nextDay=date.value;body.closest('dialog').close();
     },{appearance:'quiet',variant:'compact-command',symbol:'setDate'});
-    change.setAttribute('aria-label','Choose report date');change.setAttribute('aria-description',day);
+    change.setAttribute('aria-label','Choose report date');change.setAttribute('aria-description',metadata.textContent);
     change.title='Choose report date';change.append(metadata);metadata=change;
   }
-  const result=showDialog({title:'Progress Report',symbol:'windowReport',description:'Evaluate the whole day so far.',metadata,wide:true,content:body,actions});
+
+  const result=reportWindow(ctx,body,{description:'Reflect on your progress.',metadata,actions});
+  document.addEventListener('itacan-work-updated',refreshRows);
   update();
-  const saved=await result;
+  let saved;
+  try {saved=await result;}
+  finally {document.removeEventListener('itacan-work-updated',refreshRows);}
   return nextDay?progressEditor(ctx,nextDay,scope,options):saved;
 }
 
 export async function dailyReport(ctx,day,scope=null,archivedRecord=null) {
-  const reports=archivedRecord?[archivedRecord]:ctx.progress.reports().filter(r=>r.day===day && (!scope || r.owner===scope && !r.removed));
-  if (!reports.length) return progressEditor(ctx,day,scope);
-  const body=el('div','report-body');
+  const session=ctx.library.session;
   const {renderPreview}=await import('../document/preview.js');
+  if (ctx.library?.session!==session) return;
+  const visible=visibleReports(ctx);
+  const reports=archivedRecord ? visible.filter(r=>isArchivedReport(r) && r.day===day && r.owner===archivedRecord.owner &&
+    (r.created || r.updated)===(archivedRecord.created || archivedRecord.updated)) : projectReports(visible,scope).byDay.get(day) || [];
+  if (!reports.length) return;
+  const body=el('div','report-body'),cards=el('div','report-cards');
+  body.append(cards);
+  const available=workspaces(ctx);
+  let editable=false;
   for (const r of reports) {
-    const card=el('section','panel content-card report-card');
+    const archived=isArchivedReport(r);
+    const workspace=!archived && available.find(w=>w.path===r.owner);
+    editable ||= !!workspace;
+    const {card,content,showRating}=reportCard(ctx,r.owner,workspace,{archive:archived?r:undefined});
+    showRating(r.score);
     const reflection=el('div','report-reflection');
-    if (r.summary) renderPreview(reflection,r.summary,r.owner+'/',ctx.library.session,async (...args)=>{
-      if(await ctx.openNote(...args)) body.closest('dialog')?.close();
-    },ctx.report);
-    else reflection.textContent='No reflection';
-    card.append(el('h3','type-card',r.owner+(r.removed?' (removed)':'')),el('strong','',r.score===null?'Unrated':r.score+'/4'),
-      reflection,evidence(ctx,day,r.owner,r.evidence));body.append(card);
+    if (!r.summary) reflection.append(el('p','muted','No reflection recorded.'));
+    else {
+      renderPreview(reflection,r.summary,workspace?r.owner+'/':null,ctx.library.session,async (path,editing,anchor)=>{
+        if(await ctx.openNote(path,editing,anchor,'replace',r.owner)) body.closest('dialog')?.close();
+      },ctx.report);
+      // An archive keeps web links but cannot use its replacement's relative source paths.
+      if (!workspace) for (const link of reflection.querySelectorAll('a[href]')) {
+        if (!/^https?:\/\//i.test(link.getAttribute('href'))) link.replaceWith(...link.childNodes);
+      }
+    }
+    content.append(reflection,evidence(ctx,day,r.owner,r.evidence,{navigate:!!workspace}));cards.append(card);
   }
-  body.append(reportPlan(ctx,day));
-  const actions=reports.some(r=>!r.removed)?[{label:'Edit progress',value:true},{label:'Close'}]:[{label:'Close'}];
-  const edit=await showDialog({title:'Progress report',symbol:'windowReport',description:'A summary of your work and progress for the day',metadata:reportDate(day),content:body,wide:true,actions});
+  const actions=editable?[{label:'Edit progress',value:true},{label:'Close'}]:[{label:'Close'}];
+  const edit=await reportWindow(ctx,body,{description:'A summary of your work and progress for the day.',metadata:reportDate(day),actions});
   if(edit) return progressEditor(ctx,day,scope);
 }

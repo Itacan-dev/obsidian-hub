@@ -7,6 +7,8 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {samplePdf} from './sample-pdf.mjs';
 import {createTestProject} from './project-fixture.mjs';
+import {openLibrary} from '../main/library.cjs';
+import {LibraryWork} from '../main/work.cjs';
 
 const require = createRequire(import.meta.url);
 const tmp = await mkdtemp(path.join(tmpdir(), 'itacan-desktop-'));
@@ -37,10 +39,8 @@ if (testAliases) {
 await mkdir(fresh);
 const env = { ...process.env };
 delete env.ELECTRON_RUN_AS_NODE;
-const appCopy=path.join(tmp,'app');
-await cp('build/app',appCopy,{recursive:true});
 const options = { executablePath: require('electron'), env,
-  args: ['--user-data-dir=' + path.join(tmp, 'profile'), appCopy] };
+  args: ['--user-data-dir=' + path.join(tmp, 'profile'), path.resolve('build/app')] };
 let desktop;
 async function select(page, directory, control) {
   await desktop.evaluate(({ dialog }, selected) => {
@@ -305,14 +305,15 @@ try {
   await btn('Edit plan').click(); await db('Relink').click();
   await db('Abstract.md').click(); await db('Relink selected').click();
   await dialog().locator('.plan-entry').getByText('Abstract.md',{exact:true}).waitFor(); await db('Close dialog').click();
-  await btn('Finish plan').click(); await db('Finish plan').click(); await btn('Hide').waitFor();
+  await btn('Finish plan').click(); await db('Finish plan').click(); await db('Cancel').click(); await btn('Hide').waitFor();
   const progress=page.locator('.home .progress-panel');
   const progressBounds=await progress.boundingBox();
   await measure('openProgress',async()=>{await btn('Log progress').click();await db('Save progress').waitFor();});
   const score=dialog().getByRole('group',{name:'Rating for Projects/Experiment'}).getByRole('button',{name:'3',exact:true});
+  const projectReport=dialog().locator('.report-card[data-owner="Projects/Experiment"]');
+  if (!await projectReport.evaluate(node=>node.open)) await projectReport.locator(':scope > summary').click();
   await score.click(); await dialog().getByLabel('Reflection for Projects/Experiment').fill('Repeated the measurement');
-  await dialog().getByText('Current plan - optional').click();await db('View plan').click();
-  await dialog().locator('.plan-card-body').getByText('Repeat the measurements',{exact:true}).waitFor();await db('Close dialog').click();
+  assert.equal(await dialog().getByText('Current plan - optional').count(),0);
   await db('Save progress').click();
   await progress.locator('.heat-day[aria-current="date"][aria-disabled="false"]').waitFor();
   assert.equal((await progress.boundingBox()).height,progressBounds.height);
@@ -322,9 +323,14 @@ try {
   await db('Save progress').click();
   const previousDay=new Date();previousDay.setDate(previousDay.getDate()-1);
   const prior=previousDay.toLocaleDateString('sv-SE');
+  const fixtureStore=new LibraryWork(await openLibrary(fresh));
+  await fixtureStore.transaction(state=>{
+    (state.activity ||= []).push({day:prior,at:previousDay.toISOString(),owner:'Resources/Research',action:'edited',
+      path:'Resources/Research/Field notes.md',title:'Field notes.md'});
+  });
   await btn('Create progress report').click();await db('Choose report date').click();
   await dialog().getByLabel('Report date',{exact:true}).fill(prior);await db('Use date').click();
-  await db('Add workspace').click();await db('Research').click();
+  assert.equal(await db('Add workspace').count(),0);
   await dialog().getByRole('group',{name:'Rating for Resources/Research'}).getByRole('button',{name:'2',exact:true}).click();
   await dialog().getByLabel('Reflection for Resources/Research').fill('Reviewed earlier notes');
   await db('Save progress').click();
@@ -445,7 +451,9 @@ try {
   await readingTab.dragTo(surface,{targetPosition:{x:Math.floor(box.width/2),y:Math.floor(box.height)-8}});
   await page.waitForFunction(top=>document.querySelector('.split-group.stacked .pane:last-child .prose')?.scrollTop===top,readingOffset);
   await btn('Presets').click();await item('Restore Reading position').click();
-  await page.getByRole('link', { name: 'Linked method' }).click();
+  await page.waitForFunction(top=>document.querySelectorAll('.pane').length===1 &&
+    document.querySelector('.selected-pane .prose')?.scrollTop===top && !document.querySelector('#application').inert,readingOffset);
+  await page.locator('.selected-pane').getByRole('link', { name: 'Linked method' }).click();
   await page.locator('article #heading-method').waitFor();
   await btn('Home').click(); await btn('Forest survey').click(); await row('Field notes.md').dblclick();
   await page.getByRole('link', { name: 'sampling protocol' }).click();

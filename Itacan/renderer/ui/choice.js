@@ -1,7 +1,7 @@
 import {button, el} from './elements.js';
 
 // The caller commits the value, then presents its current options with update().
-export function choiceGroup(label, choose) {
+export function choiceGroup(label, choose, {allowUnset = false} = {}) {
   const element = el('div', 'segmented-controls mode-choices');
   element.setAttribute('role', 'group');
   element.setAttribute('aria-label', label);
@@ -18,7 +18,7 @@ export function choiceGroup(label, choose) {
 
   function update(options, selected) {
     const ids = new Set(options.map(option => option.id));
-    if (ids.size !== options.length || (options.length && !ids.has(selected))) {
+    if (ids.size !== options.length || (options.length && !ids.has(selected) && !(allowUnset && selected === null))) {
       throw new Error('Invalid options or selected value for ' + label);
     }
     for (const [id, control] of buttons) {

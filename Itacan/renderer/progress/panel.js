@@ -1,8 +1,8 @@
 import {createHeatmap} from './heatmap.js';
-import {projectReports,rollingStart} from './report-projection.js';
+import {isArchivedReport,projectReports,rollingStart} from './report-projection.js';
 import {el,button} from '../ui/elements.js';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
-import {dailyReport,progressEditor,localDay} from './report.js';
+import {dailyReport,progressEditor,localDay,visibleReports} from './report.js';
 
 export function progressPanel(ctx,owner) {
   const root=el('section','panel bounded-panel progress-panel');
@@ -36,7 +36,7 @@ export function progressPanel(ctx,owner) {
       row.dataset.day=record.day;row.dataset.owner=record.owner;
       row.dataset.created=record.created || '';
       const open=async()=>{
-        if(record.removed)await dailyReport(ctx,record.day,null,record);
+        if(isArchivedReport(record))await dailyReport(ctx,record.day,null,record);
         else await progressEditor(ctx,record.day,record.owner);
         if(!root.isConnected || root.inert || document.querySelector('dialog[open]'))return;
         const rows=[...list.querySelectorAll('.progress-row')];
@@ -45,7 +45,7 @@ export function progressPanel(ctx,owner) {
         (target?.querySelector('button') || header.root.querySelector('.panel-actions button')).focus({preventScroll:true});
       };
       const text=record.summary || 'No reflection',control=button(text,open,{appearance:'quiet',variant:'type-body'});
-      const metadata=[record.owner+(record.removed?' (removed)':''),record.day,record.score==null?'Unrated':record.score+'/4'].join(' · ');
+      const metadata=[record.owner+(isArchivedReport(record)?' (removed)':''),record.day,record.score==null?'Unrated':record.score+'/4'].join(' · ');
       control.setAttribute('aria-description',metadata);
       row.append(control,el('small','muted',metadata));fragment.append(row);
     }
@@ -58,11 +58,11 @@ export function progressPanel(ctx,owner) {
     if(focusIndex>=0)list.querySelectorAll('button')[focusIndex]?.focus({preventScroll:true});
   }
   function refresh(group,preferredDay){
-    if(group && group!=='progress')return;
+    if(group && group!=='progress' && group!=='oath')return;
     const today=localDay(),nowYear=Number(today.slice(0,4)),rolling=!expanded;
     if(year===currentYear || year>nowYear) year=nowYear;
     currentYear=nowYear;
-    const projection=projectReports(ctx.progress.reports(),owner);
+    const projection=projectReports(visibleReports(ctx),owner);
     body.dataset.presentation=rolling?'rolling':'annual';
     nav.hidden=rolling;list.hidden=rolling;summary.hidden=!rolling;
     heat.refresh(year,today,projection,rolling,preferredDay);

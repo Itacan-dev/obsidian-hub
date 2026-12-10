@@ -205,6 +205,19 @@ Change the theme's default action and its hover fill together with `--on-accent`
 
 [Renderer measurements, captures and adjustment trial](phase-6/implementation-6-2/README.md)
 
+### Adjust Progress Reports
+
+Edit the report-scoped properties on `.dialog:has(.report-body)` in [Progress CSS](../renderer/progress/progress.css). Editor and viewer share the following controls.
+
+| Adjustment | Owner and effect |
+| --- | --- |
+| Window width and height | `--dialog-width` starts at 720 px. Height follows content up to the shared viewport limit. A report-only override of `--dialog-limit` belongs on the same selector. |
+| Artwork and card geometry | `--report-art` controls both dimensions of the 36 px square. `--report-inset` is 16 px. `--report-card-gap` follows the density-aware related gap. `--report-section-gap` starts at 10 px for identity clearance and spacing between card sections. |
+| Evidence rows | `--report-event-padding` starts at 5 px above and below each event. The whole list grows into the report body. |
+| Rating and reflection | `--report-rating-height` sets the 32 px minimum. Each choice gets one fifth of the available width. `--report-reflection-height` sets the 60 px starting height and minimum for the vertically resizable field. |
+
+Rating descriptions live beside the choices in the editor. The existing category artwork and Resource catalogue supply the images. [Editor](../renderer/progress/report.js) · [Recorded-work presentation](../renderer/progress/report-card.js) · [Reversible renderer measurements](phase-7/implementation-7-5/results.json)
+
 ### Adjust the progress heatmap
 
 In [themes.css](../renderer/ui/themes.css), edit `--heat-activity` in the named theme block to change all four positive fills. Classic Light uses the initial Classic block. Level 4 uses that value directly. The first `:root` block owns the three shared weights `--heat-opacity-1`, `--heat-opacity-2` and `--heat-opacity-3`. Each intermediate fill mixes its percentage of the activity colour with the theme’s `--panel` in sRGB. Change `--heat-0` in the theme block to adjust empty days independently. The accent override has its own role set.
@@ -258,7 +271,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the windows. Both use `capture/presentation.js` for tiles and attachment rows, `capture/actions.js` for filing and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
 | Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` places Files, Tasks and Progress directly on those tracks. `progress/heatmap.js` and `progress/heatmap.css` own cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and report-list placement. |
-| Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights and Statistics columns in `progress/progress.css`. Adjust the outer windows in `ui/shared.css`. Rating descriptions live beside the rating controls. |
+| Report and Statistics windows | Adjust report width and card geometry in `progress/progress.css`. The same file owns Statistics charts and columns. Its outer window width lives in `ui/shared.css`. |
 | Tabs, split panes or contextual file tree | `workspace/desk.js` owns tab actions. `workspace/splits.js` places pane hosts around shared dividers. `workspace/desk.css` sets the responsive rail width, Files and Tasks allocation, tab height, pane minima and split overflow. `workspace/tree.js` owns folder navigation. |
 | Sortable cards, folders, steps, Plan entries and presets | `ui/reorder.js` handles insertion and keyboard order. Each feature supplies its own save action. Change the focus, selection and insertion styles in `ui/shared.css`. |
 | File and tab drops | `workspace/file-drag.js` handles folder targets. `workspace/pane-drop.js` determines tab insertion and pane edges. `workspace/desk.css` paints the pane previews and per-tab close controls. |

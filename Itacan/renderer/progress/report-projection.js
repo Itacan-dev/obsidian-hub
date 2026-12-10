@@ -1,7 +1,10 @@
+import reporting from '../../contracts/report-evidence.cjs';
+export const {isArchivedReport}=reporting;
+
 // Each saved workspace/day record contributes once, including reflections with
 // an unset rating. Historical records for a removed workspace remain on Home.
 export function projectReports(records,owner) {
-  const reports=records.filter(report=>!owner || report.owner===owner && !report.removedWorkspace && !report.removed)
+  const reports=records.filter(report=>!owner || report.owner===owner && !isArchivedReport(report))
     .sort((a,b)=>b.day.localeCompare(a.day) || (b.updated || '').localeCompare(a.updated || '') || a.owner.localeCompare(b.owner));
   const byDay=new Map();
   for (const report of reports) {

@@ -318,13 +318,39 @@ test('previous days can be reported independently and a failed multi-workspace s
   const {store}=await fixture(t);
   const entry={owner:'Resources/Research',score:2,summary:'Field observations',expected:null};
   const save=entries=>store.command('progress','save',{day:'2020-02-29',entries});
+  await assert.rejects(save([entry]),/no recorded work/);
+  const event={day:'2020-02-29',at:'2020-02-29T11:30:00Z',owner:entry.owner,action:'edited',path:entry.owner+'/Field notes.md',title:'Field notes.md'};
+  await store.transaction(state=>{state.activity=[event];});
   await assert.rejects(save([entry,{...entry,owner:'Resources/Missing'}]));
   assert.equal((await store.transaction()).reports,undefined);
   const first=(await save([entry])).reports[0];
   const revised=(await save([{...entry,expected:first.updated,summary:'Reviewed observations'}])).reports[0];
   assert.equal(revised.created,first.created);
   assert.equal(revised.day,'2020-02-29');
-  assert.deepEqual(revised.evidence,[]);
+  assert.deepEqual(revised.evidence,first.evidence);
+  assert.equal(revised.evidence[0].title,event.title);
+});
+
+test('historical edits retain captured evidence across reopening, reassignment, a managed move and missing legacy snapshots', async t=>{
+  t.mock.timers.enable({apis:['Date'],now:+new Date('2026-03-07T10:00:00')});
+  const {store}=await fixture(t),owner='Resources/Research',other='Resources/Knowledge',day='2026-03-07';
+  const file=await files.createItem(store,owner,'Winter reading','note','The original observations.');
+  const task=(await store.command('task','save',{owner,title:'Review winter readings',done:true})).tasks[0];
+  const save=(owner,expected,score,summary)=>store.command('progress','save',{day,entries:[{owner,expected,score,summary}]});
+  const original=(await save(owner,null,2,'First pass')).reports[0];
+  await store.transaction(state=>{
+    state.reports.push({owner:other,day,score:null,summary:'Legacy reflection',updated:original.updated});
+  });
+  t.mock.timers.tick(86400000);
+  await store.command('task','complete',{id:task.id,done:false});
+  await store.command('task','attach',{id:task.id,owner:other,location:''});
+  await files.moveItem(store,file,other,'Spring reading.md');
+  const changed=(await save(owner,original.updated,0,'Review of the original day')).reports[0];
+  assert.deepEqual(changed.evidence,original.evidence);
+  assert.ok(changed.evidence.some(e=>e.taskId===task.id && e.title===task.title));
+  assert.ok(changed.evidence.some(e=>e.path===file));
+  const legacy=(await save(other,original.updated,null,'Corrected reflection')).reports.find(r=>r.owner===other);
+  assert.equal(Object.hasOwn(legacy,'evidence'),false);
 });
 
 test('dropped files preserve colliding originals and roll back an incomplete import', async t=>{

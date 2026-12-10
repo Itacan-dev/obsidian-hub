@@ -18,6 +18,12 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 These rules apply across the standalone renderer. Their implementation references are the registry owners and the current service map. Verify them at change review by tracing an adjustment from its documented owner through representative consumers, and by running the checks for the affected workflow. The [registry](ui-conventions.md) records individual exceptions.
 
+## Progress Report windows in Phase 7.5
+
+The shared native dialog supplies the icon, title, description, date slot, footer and focus lifecycle. The editor binds each independently expandable card to a local draft and an expected saved revision. The viewer presents a section for each saved occurrence. Both call the same workspace-header and work-disclosure builders. Live Projects resolve their category and image through the existing library owners. An archived occurrence uses its captured path name and a generic Project identity where no category was captured. A same-path replacement supplies none of its metadata or relative links. [Report window](../renderer/progress/report.js) · [Card and evidence](../renderer/progress/report-card.js)
+
+The score group opts into an unset value through the shared choice control. Other choice groups retain their required selection. The reflection uses the native field treatment. The report CSS owns the content dimensions and inherits the working-window maximum. The open evidence list takes its natural height inside the body. [Selection owner](../renderer/ui/choice.js) · [Report geometry](../renderer/progress/progress.css) · [Manual adjustment](ui.md#adjust-progress-reports)
+
 ## Capture and Inbox in Phase 7.4
 
 Quick Add and Inbox call the same capture tile and attachment-row factories. The calling window supplies the operation. Quick Add checkpoints its draft and stages private copies. Inbox keys selection and pending edits by capture ID. Search and type filtering project that state onto the visible rows. Filing saves the affected text drafts and submits the visible eligible IDs. Close saves outstanding edits, including hidden ones. A failed edit reopens its field. The existing destination picker, task editor, open document buffer and journaled filing transactions own the destination write. Each successful bulk member leaves the retry set. [Quick Add](../renderer/capture/capture.js) · [Inbox](../renderer/capture/inbox.js) · [Capture presentation](../renderer/capture/presentation.js) · [Filing](../renderer/capture/actions.js)

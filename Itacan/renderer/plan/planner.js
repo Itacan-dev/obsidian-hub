@@ -7,6 +7,7 @@ import {planCard,planItem,planTime,planInterval,planKey,planDays,plansOnDay} fro
 import {confirmPlanDeletion,planTarget} from './plan-actions.js';
 import {planPicker} from './picker.js';
 import {taskEditor} from '../tasks/tasks.js';
+import {offerAfterFinish} from '../progress/report.js';
 
 const zone=()=>Intl.DateTimeFormat().resolvedOptions().timeZone;
 const today=()=>clock.civilDay(Date.now(),zone());
@@ -320,6 +321,7 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
           const target=find(id);
           if(!target || !await confirmAction('Finish this Plan?',identity(target),'Finish Plan'))return;
           await issue('finish',{planId:id,expectedRevision:revision(target)},id+'-finish');
+          await offerAfterFinish(ctx);
         }),{appearance:'quiet',variant:'plan-finish'}));
       }
     }

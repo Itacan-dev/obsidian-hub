@@ -1,5 +1,5 @@
 import {workOperations} from './work-operations.js';
-import { progressEditor,localDay,observeWorkspace,pendingWorkspaces } from './progress/report.js';
+import { progressEditor,localDay,observeWorkspace,pendingWorkspaces,startReportSession } from './progress/report.js';
 import { homeView } from './home/home.js';
 import { workspaceView } from './workspace/workspace.js';
 import { Documents } from './document/buffers.js';
@@ -236,6 +236,7 @@ async function navigate(route) {
         if (changed || !documents) {
           ctx.fileClipboard = null;
           documents = new Documents(library.session,()=>state?.settings?.saveMode !== 'manual');
+          startReportSession(documents);
           layout = null;
         }
       }

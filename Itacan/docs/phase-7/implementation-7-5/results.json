@@ -1,0 +1,1295 @@
+{
+  "screens": {
+    "light-empty-offer": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        293.4,
+        720,
+        263.2
+      ],
+      "header": [
+        257,
+        320.4,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        403.8,
+        686,
+        66.8
+      ],
+      "footer": [
+        257,
+        486.6,
+        686,
+        53
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": null,
+      "cards": 0,
+      "events": 0,
+      "cardInset": null,
+      "scrolling": {
+        "offset": 0,
+        "content": 67,
+        "visible": 67,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-empty-offer": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        293.4,
+        720,
+        263.2
+      ],
+      "header": [
+        257,
+        320.4,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        403.8,
+        686,
+        66.8
+      ],
+      "footer": [
+        257,
+        486.6,
+        686,
+        53
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": null,
+      "cards": 0,
+      "events": 0,
+      "cardInset": null,
+      "scrolling": {
+        "offset": 0,
+        "content": 67,
+        "visible": 67,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-creation": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        87.7,
+        720,
+        674.7
+      ],
+      "header": [
+        257,
+        114.7,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        198,
+        686,
+        478.3
+      ],
+      "footer": [
+        257,
+        692.3,
+        686,
+        53
+      ],
+      "art": [
+        298,
+        215.4,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ]
+      ],
+      "reflection": [
+        274,
+        315,
+        652,
+        60
+      ],
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 2,
+      "events": 7,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 478,
+        "visible": 478,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-viewer": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        87.9,
+        720,
+        674.2
+      ],
+      "header": [
+        257,
+        114.9,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        198.3,
+        686,
+        477.8
+      ],
+      "footer": [
+        257,
+        692.1,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        215.6,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 478,
+        "visible": 478,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-recorded-work": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        63.8,
+        720,
+        722.5
+      ],
+      "header": [
+        257,
+        90.8,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        174.1,
+        686,
+        526.2
+      ],
+      "footer": [
+        257,
+        716.3,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        191.5,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 650,
+        "visible": 526,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-editing": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        63.8,
+        720,
+        722.5
+      ],
+      "header": [
+        257,
+        90.8,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        174.1,
+        686,
+        526.2
+      ],
+      "footer": [
+        257,
+        716.3,
+        686,
+        53
+      ],
+      "art": [
+        298,
+        191.5,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ]
+      ],
+      "reflection": [
+        274,
+        291.1,
+        637,
+        60
+      ],
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 590,
+        "visible": 526,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-archive": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        189.7,
+        720,
+        470.5
+      ],
+      "header": [
+        257,
+        216.7,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        300.1,
+        686,
+        274.2
+      ],
+      "footer": [
+        257,
+        590.3,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        317.5,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 1,
+      "events": 1,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 274,
+        "visible": 274,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-constrained-editor": {
+      "viewport": [
+        540,
+        610
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        45.8,
+        508,
+        518.5
+      ],
+      "header": [
+        33,
+        72.8,
+        474,
+        62.7
+      ],
+      "body": [
+        33,
+        160.4,
+        474,
+        324.8
+      ],
+      "footer": [
+        33,
+        497.2,
+        474,
+        50
+      ],
+      "art": [
+        74,
+        -429.3,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ]
+      ],
+      "reflection": [
+        50,
+        -319.9,
+        425,
+        60
+      ],
+      "cardGap": 8,
+      "eventPadding": 5,
+      "cards": 7,
+      "events": 71,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 612,
+        "content": 6007,
+        "visible": 325,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "light-constrained-viewer": {
+      "viewport": [
+        540,
+        610
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        45.8,
+        508,
+        518.5
+      ],
+      "header": [
+        33,
+        72.8,
+        474,
+        62.7
+      ],
+      "body": [
+        33,
+        160.4,
+        474,
+        324.8
+      ],
+      "footer": [
+        33,
+        497.2,
+        474,
+        50
+      ],
+      "art": [
+        50,
+        -151.3,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 8,
+      "eventPadding": 5,
+      "cards": 7,
+      "events": 71,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 334,
+        "content": 6313,
+        "visible": 325,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-creation": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        87.7,
+        720,
+        674.7
+      ],
+      "header": [
+        257,
+        114.7,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        198,
+        686,
+        478.3
+      ],
+      "footer": [
+        257,
+        692.3,
+        686,
+        53
+      ],
+      "art": [
+        298,
+        215.4,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ],
+        [
+          130.4,
+          32.2
+        ]
+      ],
+      "reflection": [
+        274,
+        315,
+        652,
+        60
+      ],
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 2,
+      "events": 7,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 478,
+        "visible": 478,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-viewer": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        87.9,
+        720,
+        674.2
+      ],
+      "header": [
+        257,
+        114.9,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        198.3,
+        686,
+        477.8
+      ],
+      "footer": [
+        257,
+        692.1,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        215.6,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 478,
+        "visible": 478,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-recorded-work": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        63.8,
+        720,
+        722.5
+      ],
+      "header": [
+        257,
+        90.8,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        174.1,
+        686,
+        526.2
+      ],
+      "footer": [
+        257,
+        716.3,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        191.5,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 650,
+        "visible": 526,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-editing": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        63.8,
+        720,
+        722.5
+      ],
+      "header": [
+        257,
+        90.8,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        174.1,
+        686,
+        526.2
+      ],
+      "footer": [
+        257,
+        716.3,
+        686,
+        53
+      ],
+      "art": [
+        298,
+        191.5,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ],
+        [
+          127.4,
+          32.2
+        ]
+      ],
+      "reflection": [
+        274,
+        291.1,
+        637,
+        60
+      ],
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 3,
+      "events": 4,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 590,
+        "visible": 526,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-archive": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        240,
+        189.7,
+        720,
+        470.5
+      ],
+      "header": [
+        257,
+        216.7,
+        686,
+        50.3
+      ],
+      "body": [
+        257,
+        300.1,
+        686,
+        274.2
+      ],
+      "footer": [
+        257,
+        590.3,
+        686,
+        53
+      ],
+      "art": [
+        274,
+        317.5,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 12,
+      "eventPadding": 5,
+      "cards": 1,
+      "events": 1,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 0,
+        "content": 274,
+        "visible": 274,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-constrained-editor": {
+      "viewport": [
+        540,
+        610
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        45.8,
+        508,
+        518.5
+      ],
+      "header": [
+        33,
+        72.8,
+        474,
+        62.7
+      ],
+      "body": [
+        33,
+        160.4,
+        474,
+        324.8
+      ],
+      "footer": [
+        33,
+        497.2,
+        474,
+        50
+      ],
+      "art": [
+        74,
+        -429.3,
+        36,
+        36
+      ],
+      "buttons": [
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ],
+        [
+          85,
+          37
+        ]
+      ],
+      "reflection": [
+        50,
+        -319.9,
+        425,
+        60
+      ],
+      "cardGap": 8,
+      "eventPadding": 5,
+      "cards": 7,
+      "events": 71,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 612,
+        "content": 6007,
+        "visible": 325,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    },
+    "dark-constrained-viewer": {
+      "viewport": [
+        540,
+        610
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        45.8,
+        508,
+        518.5
+      ],
+      "header": [
+        33,
+        72.8,
+        474,
+        62.7
+      ],
+      "body": [
+        33,
+        160.4,
+        474,
+        324.8
+      ],
+      "footer": [
+        33,
+        497.2,
+        474,
+        50
+      ],
+      "art": [
+        50,
+        -151.3,
+        36,
+        36
+      ],
+      "buttons": null,
+      "cardGap": 8,
+      "eventPadding": 5,
+      "cards": 7,
+      "events": 71,
+      "cardInset": 16,
+      "scrolling": {
+        "offset": 334,
+        "content": 6313,
+        "visible": 325,
+        "overflowY": "auto",
+        "nested": [],
+        "horizontal": 0
+      }
+    }
+  },
+  "checks": {
+    "pdf": {
+      "readPages": 2,
+      "closeOffered": true,
+      "newActivities": 0,
+      "newReports": 0
+    },
+    "adjustment": {
+      "before": {
+        "viewport": [
+          1200,
+          850
+        ],
+        "theme": "Classic Dark",
+        "text": "Standard",
+        "density": "Comfortable",
+        "window": [
+          240,
+          86,
+          720,
+          678
+        ],
+        "header": [
+          257,
+          113,
+          686,
+          50.3
+        ],
+        "body": [
+          257,
+          196.3,
+          686,
+          481.6
+        ],
+        "footer": [
+          257,
+          694,
+          686,
+          53
+        ],
+        "art": [
+          298,
+          213.7,
+          36,
+          36
+        ],
+        "buttons": [
+          [
+            130.4,
+            32.2
+          ],
+          [
+            130.4,
+            32.2
+          ],
+          [
+            130.4,
+            32.2
+          ],
+          [
+            130.4,
+            32.2
+          ],
+          [
+            130.4,
+            32.2
+          ]
+        ],
+        "reflection": [
+          274,
+          313.3,
+          652,
+          60
+        ],
+        "cardGap": 12,
+        "eventPadding": 5,
+        "cards": 2,
+        "events": 7,
+        "cardInset": 16,
+        "scrolling": {
+          "offset": 0,
+          "content": 482,
+          "visible": 482,
+          "overflowY": "auto",
+          "nested": [],
+          "horizontal": 0
+        }
+      },
+      "trial": {
+        "viewport": [
+          1200,
+          850
+        ],
+        "theme": "Classic Dark",
+        "text": "Standard",
+        "density": "Comfortable",
+        "window": [
+          272,
+          63.8,
+          656,
+          722.5
+        ],
+        "header": [
+          289,
+          90.8,
+          622,
+          50.3
+        ],
+        "body": [
+          289,
+          174.1,
+          622,
+          526.2
+        ],
+        "footer": [
+          289,
+          716.3,
+          622,
+          53
+        ],
+        "art": [
+          328,
+          186.1,
+          46,
+          46
+        ],
+        "buttons": [
+          [
+            116.6,
+            42
+          ],
+          [
+            116.6,
+            42
+          ],
+          [
+            116.6,
+            42
+          ],
+          [
+            116.6,
+            42
+          ],
+          [
+            116.6,
+            42
+          ]
+        ],
+        "reflection": [
+          301,
+          314.1,
+          583,
+          82
+        ],
+        "cardGap": 17,
+        "eventPadding": 8,
+        "cards": 2,
+        "events": 7,
+        "cardInset": 11,
+        "scrolling": {
+          "offset": 0,
+          "content": 556,
+          "visible": 526,
+          "overflowY": "auto",
+          "nested": [],
+          "horizontal": 0
+        }
+      },
+      "restored": true
+    },
+    "today": {
+      "created": 2,
+      "countBefore": 12,
+      "countAfter": 14,
+      "intensities": [
+        2,
+        4
+      ],
+      "before": 3,
+      "after": 4
+    },
+    "history": {
+      "before": [
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "step",
+          "path": "Projects/River transects",
+          "title": "Measure the upstream water level",
+          "taskId": "267c4629-eda0-46d0-8dcf-76fa9e4dfe61",
+          "step": "Read the gauge at the footbridge",
+          "stepId": "51325fc4-930e-4726-bf61-611025f5d587"
+        },
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "task",
+          "path": "Projects/River transects",
+          "title": "Measure the upstream water level",
+          "taskId": "267c4629-eda0-46d0-8dcf-76fa9e4dfe61"
+        },
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "created",
+          "path": "Projects/River transects/Gauge notebook.md",
+          "title": "Gauge notebook.md"
+        }
+      ],
+      "after": [
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "step",
+          "path": "Projects/River transects",
+          "title": "Measure the upstream water level",
+          "taskId": "267c4629-eda0-46d0-8dcf-76fa9e4dfe61",
+          "step": "Read the gauge at the footbridge",
+          "stepId": "51325fc4-930e-4726-bf61-611025f5d587"
+        },
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "task",
+          "path": "Projects/River transects",
+          "title": "Measure the upstream water level",
+          "taskId": "267c4629-eda0-46d0-8dcf-76fa9e4dfe61"
+        },
+        {
+          "at": "2026-12-09T08:00:00.000Z",
+          "action": "created",
+          "path": "Projects/River transects/Gauge notebook.md",
+          "title": "Gauge notebook.md"
+        }
+      ],
+      "originalDigest": "30157a26ca0400592b4f869d1f61b730af796f3809186b3472f041ccc93134fd",
+      "editedDigest": "30157a26ca0400592b4f869d1f61b730af796f3809186b3472f041ccc93134fd",
+      "reopenedTask": true,
+      "movedSource": "Resources/Research/Water-level archive.md",
+      "legacyEmptyRetained": true
+    },
+    "archive": {
+      "occurrences": 2,
+      "archivedSnapshot": "d12b29645f5ce8aa5fe4aa077196e6e6db50738eda3436a76a55315f6dca93a6",
+      "archivedReadOnly": true,
+      "replacementEdited": true,
+      "coexistingResources": [
+        "Resources/Literature",
+        "Resources/Research"
+      ]
+    },
+    "writeFailure": "The library work file is missing. Restore it or wait for synchronization, then retry.",
+    "backfill": {
+      "recordedPath": "Resources/Research/Estuary chart.md",
+      "countWithZero": 15,
+      "countAfterClear": 14,
+      "explicitZero": true,
+      "unrated": true,
+      "discard": true,
+      "conflictRetry": true,
+      "failedWriteRetry": true,
+      "removedFromAnnual": true
+    },
+    "oath": [
+      {
+        "fulfilled": false,
+        "visible": [
+          "Projects/River transects"
+        ],
+        "inScopeEdit": true,
+        "denied": "This report includes a workspace outside the active Oath."
+      },
+      {
+        "fulfilled": true,
+        "visible": [
+          "Projects/River transects"
+        ],
+        "inScopeEdit": true,
+        "denied": "This report includes a workspace outside the active Oath."
+      }
+    ],
+    "finishPlan": {
+      "offeredAfterFinish": true,
+      "additionalActivities": 0,
+      "additionalReports": 0,
+      "closeCanKeepWorking": true,
+      "planAloneOffered": false,
+      "visitOnlyPlannerOffer": "empty",
+      "closeWithoutReporting": true
+    }
+  },
+  "rendererErrors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "850ab6e2e6f309d18603ab72f680887d2904ad6c98936a2c373bae88befb8109",
+    "app.css": "f9c23c9c9c8a45b6dff0ba6fec052995162d63512e1281feac35d0998b3c3014",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

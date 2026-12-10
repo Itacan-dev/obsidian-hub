@@ -2,6 +2,17 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Phase 7.5 · Progress reports
+
+Product approved D3 and commissioned this implementation. The editor, viewer and offer behavior are ready for Product review. [Report review and renderer evidence](phase-7/implementation-7-5/README.md)
+
+| Convention | Production application |
+| --- | --- |
+| D3, ICON, TYPO | Both windows pair the report icon and title with a supporting description and a right-aligned local date in day–month name–year order. A card identifies its workspace with square artwork, logical name, category or Resource identity, and a distinct rating. Archived cards use their historical identity. |
+| D3, SEL, INPUT | Each editor card opens independently. Five equal selection buttons set the draft score. Selecting the active score again clears it. Zero reads **0/4** and retains any reflection while the field is disabled. Clearing the score re-enables editing. Saving an unset score and blank reflection removes an existing report. |
+| D3, BORDER, working windows | Editor and viewer grow to the shared viewport limit. The card collection, reflection and both recorded-work sections participate in the body scroll. Window chrome stays stationary. The disclosure reads **View work done**. [Adjustment paths](ui.md#adjust-progress-reports) |
+| D3, report eligibility | Session visits, including PDF reading, can trigger an offer. Recorded work and existing saved reports determine the eligible live workspaces. Past report edits preserve their saved evidence. Home and workspace grids and annual lists use the same permission-filtered projection. |
+
 ## Phase 7.4 · Quick Add and Inbox
 
 Product approved D6 capture anatomy, D7 ordinary two-column processing, search and selection semantics, and in-app opening of supported stored attachments. The quiet filter menu supersedes the earlier visible Inbox filter group. Product approved the functional implementation and selected B. At 680 px and below, View selection and Back navigate between the live regions. Detail retains the selection summary and Clear selection. Product approved the 560 / 90 / 66 px Quick Add references and 980 × 700 px Inbox with a 16 px column gap. Product approved the final presentation and constrained Inbox navigation at `1f1214b`. Extra large action-tile label wrapping at constrained widths is recorded for TYPO-08. [Refined controls and captures](phase-7/implementation-7-4/refinement/README.md) [Renderer evidence](phase-7/implementation-7-4/README.md)

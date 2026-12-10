@@ -1,6 +1,7 @@
 const fs = require('node:fs/promises');
 const { today } = require('./plan.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
+const { isArchivedReport, recordedWork, snapshot } = require('../contracts/report-evidence.cjs');
 
 function recordActivity(state, action, path, details = {}) {
   const at = new Date();
@@ -24,7 +25,10 @@ function recordTaskChanges(state, before, task, editedSteps) {
     if(done) recordActivity(state,action,path,{...details,...(step?{step:step.text,stepId:step.id}:{})});
     else {
       const previous=state.activity?.find(e=>e.action===action && e.taskId===task.id && !e.reopened && (!step || e.stepId===step.id));
-      if(previous)previous.reopened=true;
+      if(previous) {
+        previous.reopened=true;
+        previous.reopenedOn=today();
+      }
     }
   }
   transition('task',before?.done,task.done);
@@ -44,6 +48,8 @@ async function saveReports(state, {day,entries}, library) {
   const date = new Date(day+'T12:00:00');
   if (!/^\d{4}-\d\d-\d\d$/.test(day) || today(date)!==day || day>today()) throw Error('Choose today or an earlier date.');
   const reports = state.reports ||= [];
+  const isToday=day===today();
+  let recorded;
   const owners=new Set();
   for (const {owner,score,summary,expected} of entries) {
     if (owners.has(owner)) throw Error('Duplicate report workspace.');
@@ -51,32 +57,48 @@ async function saveReports(state, {day,entries}, library) {
     if (typeof owner !== 'string' || owner.split('/').length !== 2) throw Error('Choose a workspace.');
     if (score !== null && (!Number.isInteger(score) || score < 0 || score > 4)) throw Error('Choose a rating from 0 to 4.');
     if (typeof summary !== 'string' || summary.length > 1000) throw Error('Use up to 1000 characters for the reflection.');
-    const previous = reports.find(r => r.owner===owner && r.day===day && !r.removed);
+    const occurrences=reports.filter(r=>r.owner===owner && r.day===day);
+    const previous=occurrences.find(r=>!isArchivedReport(r));
     if ((previous?.updated || null) !== expected) throw Error('This report changed. Reopen it to review the latest version.');
     if (!(await fs.stat(await library.resolve(owner))).isDirectory()) throw Error('The workspace is unavailable.');
     const note = summary.trim();
     if (score === null && !note) {
       if (previous) reports.splice(reports.indexOf(previous),1);
     } else {
-      const stamp = new Date().toISOString();
-      const evidence = (state.activity || []).filter(e=>e.owner===owner && e.day===day && !e.reopened && !e.removedWorkspace)
-        .map(({at,action,path,title,step})=>({at,action,path,title,...(step?{step}:{})}));
-      if (previous) Object.assign(previous,{score,summary:note,updated:stamp,evidence});
-      else reports.push({day,owner,score,summary:note,created:stamp,updated:stamp,evidence});
+      const stamp=new Date(occurrences.reduce((at,r)=>Math.max(at,(Date.parse(r.updated) || 0)+1),Date.now())).toISOString();
+      const report=previous || {day,owner,created:stamp};
+      // Editing an older snapshot, including one without evidence, never reads current activity.
+      if (!previous || isToday) {
+        recorded ??= recordedWork(state.activity || [],day);
+        const evidence=recorded.filter(event=>event.owner===owner).map(snapshot);
+        if (!previous && !evidence.length) throw Error('There is no recorded work for this workspace on this date.');
+        report.evidence=evidence;
+      }
+      Object.assign(report,{score,summary:note,updated:stamp});
+      if (!previous) reports.push(report);
     }
   }
 }
 
 function moveProgress(state, from, to) {
   const matches = p => p === from || p?.startsWith(from+'/');
-  for (const record of [...state.activity || [], ...state.reports || []]) {
+  const liveReports=(state.reports || []).filter(r=>!isArchivedReport(r));
+  const categoryId=!to && state.projectCategoriesByPath?.[from];
+  const category=categoryId && state.projectCategories?.find(c=>c.id===categoryId);
+  if (category) for (const report of liveReports) {
+    if (report.owner===from) report.archivedCategory={id:category.id,name:category.name};
+  }
+  for (const record of [...state.activity || [], ...liveReports]) {
     if (record.removedWorkspace) continue;
     if (matches(record.owner)) {
       if (to) record.owner = to + record.owner.slice(from.length);
       else {record.removed = true;record.removedWorkspace = true;}
     }
     if (!record.removed && matches(record.path)) {
-      if (to) record.path = to + record.path.slice(from.length);
+      if (to) {
+        record.recordedPath ??= record.path;
+        record.path = to + record.path.slice(from.length);
+      }
       else record.removed = true;
     }
   }

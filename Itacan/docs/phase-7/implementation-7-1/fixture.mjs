@@ -40,13 +40,15 @@ export async function makeFixture(dir){
   const task=(await store.transaction()).tasks.find(t=>t.title===pledge);
   const state=await store.command('plan','start',{newId:randomUUID(),operationId:randomUUID(),note:'Morning survey',
     items:[{kind:'task',ref:task.id},{kind:'note',ref:note}]});
-  for(const [day,owner,score,summary] of [['2025-12-01',project,2,'Last winter survey'],['2026-11-29',project,3,'Compared the river bank'],
-    ['2026-12-04',resource,1,'Catalogued the reference table'],['2026-12-05',project,0,'']]){
-    await store.command('progress','save',{day,entries:[{owner,score,summary,expected:null}]});
-  }
   await store.command('settings','save',{theme:'Classic Light',textSize:'Standard',density:'Comfortable',motion:'System'});
   const work=path.join(dir,'itacan-work.json');
   const data=JSON.parse(await fs.readFile(work,'utf8'));
+  // These are pre-existing, evidence-free reports from an older library.
+  data.reports=[['2025-12-01',project,2,'Last winter survey'],['2026-11-29',project,3,'Compared the river bank'],
+    ['2026-12-04',resource,1,'Catalogued the reference table'],['2026-12-05',project,0,'']].map(([day,owner,score,summary])=>{
+    const stamp=day+'T07:00:00Z';
+    return {day,owner,score,summary,created:stamp,updated:stamp,evidence:[]};
+  });
   const current=data.reports.find(r=>r.day==='2026-12-05' && r.owner===project);
   data.reports.push({...current,removed:true,removedWorkspace:true,created:'2026-12-05T05:00:00Z',summary:'Earlier workspace on the same path'});
   await fs.writeFile(work,JSON.stringify(data,null,2));

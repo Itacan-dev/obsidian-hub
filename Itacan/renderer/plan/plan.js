@@ -1,3 +1,4 @@
+import {offerAfterFinish} from '../progress/report.js';
 import { el,button,report } from '../ui/elements.js';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import { showDialog, confirmAction } from '../ui/dialog.js';
@@ -128,23 +129,6 @@ export async function openPlan(ctx,plan) {
   return showDialog({title:'Plan',description:'Historical plan · '+plan.day,wide:true,content:body,actions:[{label:'Done',value:true}]});
 }
 
-export function reportPlan(ctx,day) {
-  const host=el('details');
-  host.append(el('summary','','Current plan - optional'));
-  function render(){
-    const records=[ctx.plans.current(),...ctx.plans.history()].filter(p=>p?.day===day);
-    host.replaceChildren(host.firstElementChild);
-    if (!records.length) host.append(el('p','muted','No plan for this date.'));
-    else {
-      const current=records[0];
-      host.append(el('p','multiline',current.note),entryList(ctx,current,{historical:current!==ctx.plans.current(),refresh:render}));
-      for (const [i,p] of records.entries()) host.append(button(i?'Earlier plan · '+new Date(p.finished).toLocaleTimeString():p===ctx.plans.current()?'Edit plan':'View plan',async()=>{await openPlan(ctx,p);render();}));
-    }
-  }
-  host.ontoggle=()=>{if(host.open)render();};
-  return host;
-}
-
 export function planPanel(ctx) {
   const root=el('section','panel work-panel bounded-panel plan-panel');
   const body=el('div','plan-panel-body'),compact=el('div','plan-compact');
@@ -212,7 +196,11 @@ export function planPanel(ctx) {
     if(active) {
       const target=planTarget(plan);
       const finish=button('Finish plan',async()=>{
-        if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan'))await ctx.plans.finish(target);
+        if(await confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan')) {
+          await ctx.plans.finish(target);
+          if (root.isConnected && document.activeElement===document.body) planner.focus({preventScroll:true});
+          await offerAfterFinish(ctx);
+        }
       },{appearance:'quiet',variant:'plan-finish'});
       finish.disabled=dated && bound;
       (compactView?footer:card.body).append(finish);
