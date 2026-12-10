@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.2 · Document desk
 
-Product approved the desk adoption and its verification, and selected the prototype gesture for the final refinement. A4 and EX-RAIL retain independent rail and split geometry. The final gesture implementation is ready for Product review. [Desk review and captures](phase-7/implementation-7-2/README.md#final-rail-gesture)
+Product approved the completed desk adoption, verification and final drag-collapse and reopening behavior at `bb616fb`. A4 and EX-RAIL retain independent rail and split geometry. [Desk review, captures and qualifications](phase-7/implementation-7-2/README.md#final-rail-gesture)
 
 | Convention | Desk application |
 | --- | --- |

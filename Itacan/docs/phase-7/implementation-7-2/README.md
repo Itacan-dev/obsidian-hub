@@ -1,6 +1,6 @@
 # Phase 7.2 · Desk and editor
 
-**Product approved the desk adoption and verification.** Product selected drag-collapse and reopening for the final refinement. The implemented gesture is ready for review on the Phase 7.2 branch. [Measured refinement](#final-rail-gesture) · [Adjustment guide](../../ui.md#adjust-the-document-desk)
+**Product approved Phase 7.2**, including the final drag-collapse and reopening implementation and verification at `bb616fb6a58b7fb77e3853d33de4782e0bcdd55f`. The measurements, manual adjustments and verification qualifications below remain the reference. [Measured refinement](#final-rail-gesture) · [Adjustment guide](../../ui.md#adjust-the-document-desk)
 
 Product approved Phase 7.1 and the independent coexistence of both physical Resource folders in `ca0ff17a4219f05b1542ccf467370d6b8c8c3d1e`. The original desk adoption evidence covers renderer tree `376ab24f079606d4f499397064b6c0efe93f3bd8` on `implementation/phase-7-2-desk`. The production renderer, including its loaded desk module, matched the build in the ordinary checkout. [Phase 7.1 approval and qualifications](../implementation-7-1/refinements/README.md) · [Original served hashes and geometry](results.json)
 
