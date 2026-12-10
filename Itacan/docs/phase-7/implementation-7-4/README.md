@@ -1,6 +1,6 @@
 # Phase 7.4 · Quick Add and Inbox
 
-**Product approved the functional implementation and verification at `5927749` and selected B.** The final presentation is ready for review. [Refinement report and screenshots](refinement/README.md)
+**Product approved the functional implementation and verification at `5927749` and selected B.** Product approved the final presentation and constrained Inbox navigation at `1f1214b`. [Refinement report and screenshots](refinement/README.md)
 
 **Initial implementation evidence.** The ordinary Inbox has a single toolbar above two aligned, framed regions. Quick Add and Inbox use the same text action tiles and attachment rows. Their X buttons have different effects. Quick Add discards one staged copy. Inbox deselects one stored file. This initial review measured a provisional stack and a Back trial. [Phase 7 roadmap](../README.md#74--quick-add-and-inbox) · [D6 and D7 specification](../../phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Convention registry](../../ui-conventions.md#phase-74--quick-add-and-inbox)
 

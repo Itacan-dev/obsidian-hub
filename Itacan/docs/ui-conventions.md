@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.4 · Quick Add and Inbox
 
-Product approved D6 capture anatomy, D7 ordinary two-column processing, search and selection semantics, and in-app opening of supported stored attachments. The quiet filter menu supersedes the earlier visible Inbox filter group. Product approved the functional implementation and selected B. At 680 px and below, View selection and Back navigate between the live regions. Detail retains the selection summary and Clear selection. Product approved the 560 / 90 / 66 px Quick Add references and 980 × 700 px Inbox with a 16 px column gap. The final presentation awaits review. [Refined controls and captures](phase-7/implementation-7-4/refinement/README.md) [Renderer evidence](phase-7/implementation-7-4/README.md)
+Product approved D6 capture anatomy, D7 ordinary two-column processing, search and selection semantics, and in-app opening of supported stored attachments. The quiet filter menu supersedes the earlier visible Inbox filter group. Product approved the functional implementation and selected B. At 680 px and below, View selection and Back navigate between the live regions. Detail retains the selection summary and Clear selection. Product approved the 560 / 90 / 66 px Quick Add references and 980 × 700 px Inbox with a 16 px column gap. Product approved the final presentation and constrained Inbox navigation at `1f1214b`. Extra large action-tile label wrapping at constrained widths is recorded for TYPO-08. [Refined controls and captures](phase-7/implementation-7-4/refinement/README.md) [Renderer evidence](phase-7/implementation-7-4/README.md)
 
 | Convention | Production application |
 | --- | --- |

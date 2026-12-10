@@ -4,6 +4,8 @@ Product approved the functional implementation and its verification at `5927749`
 
 Quick Add’s local paperclip identifies both file-picker labels. The folder-input icon identifies filing in both windows. The ordinary Inbox’s single and bulk file buttons each filled the measured 467 px processing width. The Text heading now leads directly into the textarea, whose accessible name remains **Captured text**. The production renderer retained the approved 560 px Quick Add width, 90 px starting textarea, 66 px tiles, 980 × 700 px Inbox and 16 px reference column gap. The column shares, minima and density owner retain their adjustment paths.
 
+Product gave final approval to these dimensions, adjustments, controls and responsive navigation at `1f1214b`. At constrained widths with Extra large text, some action-tile labels wrap. This observation carries forward to TYPO-08 alongside the verification qualifications below.
+
 ## Browsing and processing height
 
 Each pair gives list / processing height in CSS pixels. Both Classic themes produced the same dimensions. The original Back trial retained the toolbar on both screens. Hiding it in detail released 50.3 px at the ordinary text size and 55.7 px at Extra large. The 480 × 620 Large run in the historical record measured only the stack. [Original measurements](../results.json) · [Final measurements](results.json)
