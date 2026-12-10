@@ -13,9 +13,9 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 | Attachment rows | `--capture-thumbnail` sets the 40 px image or type-icon cell. The remaining name/size cell wraps around its trailing named control. The semantic file-type mappings are in `captureSymbol` and the shared icon catalogue. Check the stage-removal and bulk-deselection names separately. |
 | Ordinary Inbox | `--inbox-list-fraction` and `--inbox-detail-fraction` allocate .47 and .53 of the available track space. The provisional ordinary minima are `--inbox-list-min` (240 px) and `--inbox-detail-min` (300 px). `--form-group-gap` separates the columns. Their shared grid row fixes both outer edges. `--capture-frame` controls their rectangular boundary. |
 | Timestamp and processing actions | `.inbox-row` places the title and time on separate intrinsic rows. Adjust `--list-row-padding` at its density owner, or the feature's title-to-time gap locally. Check the timestamp text range in all three text sizes. `.inbox-management` owns the internal Delete separator. The outer Close separator belongs to the window footer. |
-| Constrained comparison | The provisional production stack begins at 680 px and allocates .65 to 1 after the gap. The Back trial decorates the same production regions only in the verification driver. Compare the same pending edit and selected IDs before choosing the narrow presentation. |
+| Constrained Inbox | The 680 px media query in `renderer/capture/inbox.js` selects list/detail navigation. `data-layout` selects the corresponding grid in capture CSS. Both views keep the selection row. Only the list needs a toolbar row. Check Back, the caret, both scroll positions and the transition through 681 px. |
 
-[Capture CSS](../renderer/capture/capture.css) · [Production measurements and captures](phase-7/implementation-7-4/README.md)
+Product approved 560 px Quick Add width, 90 px starting text height, 66 px tile height, 980 × 700 px Inbox and 16 px reference column gap. The button catalogue maps Choose files to a paperclip and attachment filing to folder-input. `.inbox-file-command` fills the processing width. [Capture CSS](../renderer/capture/capture.css) · [Final presentation measurements](phase-7/implementation-7-4/refinement/README.md)
 
 ### Adjust destination windows and the live task editor
 

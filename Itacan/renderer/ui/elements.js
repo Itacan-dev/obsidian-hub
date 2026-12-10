@@ -6,6 +6,8 @@ export function el(tag, className, text) {
 }
 
 const strokes = {
+  paperclip: 'm21 11-9.5 9.5a6 6 0 0 1-8.5-8.5l10-10a4 4 0 0 1 5.7 5.7l-10 10a2 2 0 0 1-2.8-2.8l9.4-9.4',
+  folderInput: 'M3 9V5h6l2 2h9v13H3v-3 M2 13h12m-4-4 4 4-4 4',
   check: 'm4 12 5 5L20 6',
   calendar: 'M3 5h18v16H3z M7 3v5m10-5v5M3 11h18',
   flag: 'M5 21V4q4-3 8 0t7 0v9q-4 3-7 0t-8 0',
@@ -55,6 +57,9 @@ const strokes = {
 };
 // The action owner chooses intent. Each mapping pairs one drawing with one size role.
 const icons = {
+  chooseCaptureFiles: ['paperclip','command'],
+  fileAttachments: ['folderInput','command'],
+  backToItems: ['left','command'],
   currentSort: ['check', 'command'],
   add: ['plus', 'command'],
   panelCalendar: ['calendar-days','panel'],

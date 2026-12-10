@@ -1,10 +1,12 @@
 # Phase 7.4 · Quick Add and Inbox
 
-**Ready for Product review, 10 December 2026.** The ordinary Inbox has a single toolbar above two aligned, framed regions. Quick Add and Inbox use the same text action tiles and attachment rows. Their X buttons have different effects. Quick Add discards one staged copy. Inbox deselects one stored file. The ordinary checkout contains one production Inbox with the provisional stack at constrained widths. [Phase 7 roadmap](../README.md#74--quick-add-and-inbox) · [D6 and D7 specification](../../phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Convention registry](../../ui-conventions.md#phase-74--quick-add-and-inbox)
+**Product approved the functional implementation and verification at `5927749` and selected B.** The final presentation is ready for review. [Refinement report and screenshots](refinement/README.md)
+
+**Initial implementation evidence.** The ordinary Inbox has a single toolbar above two aligned, framed regions. Quick Add and Inbox use the same text action tiles and attachment rows. Their X buttons have different effects. Quick Add discards one staged copy. Inbox deselects one stored file. This initial review measured a provisional stack and a Back trial. [Phase 7 roadmap](../README.md#74--quick-add-and-inbox) · [D6 and D7 specification](../../phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Convention registry](../../ui-conventions.md#phase-74--quick-add-and-inbox)
 
 Product approved the completed Phase 7.3 presentation at `5bdbc31`, including the 680 × 680 px destination reference, 560 px task-editor width and documented adjustments. Approval and the compact Plan scrollbar observation were recorded separately in `888cc3a`. The outstanding screenshot edit belongs to the ordinary checkout’s previous work. [Phase 7.3 approval, evidence and qualifications](../implementation-7-3/refinement/README.md)
 
-## Product decision on constrained Inbox
+## Original constrained Inbox comparison
 
 **Recommend B, list-to-detail navigation with an explicit Back action, at the existing constrained breakpoint.** At 620 × 710 the stack lets a user watch the selection change alongside its details. It also leaves only 115 px for browsing. B gives the list 309 px and puts the three text-filing actions in view with the editor. Its cost is an extra navigation step to return to the list or change a bulk selection. At 480 × 620 with Extra large text, moving the editor into the full region increases its initially visible area from 39 to 128 px. These differences favor B for sustained editing and browsing. The ordinary two-column composition is settled. [Production stack](light-stack.png) · [Trial list](light-back-list.png) · [Trial detail](light-back-detail.png)
 
@@ -13,7 +15,7 @@ Product approved the completed Phase 7.3 presentation at `5bdbc31`, including th
 | 620 × 710, Standard | 115.4 / 177.5 px | 308.9 px | 1 / 4 | 101 / 102 px |
 | 480 × 620, Extra large | 77.4 / 119.1 px | 212.5 px | 1 / 3 | 39 / 128 px |
 
-Both trials used the same mounted Inbox, selected capture ID and 375-character draft. Shift+Arrow selected the same two IDs in each layout. B supported Enter from a row, View selection and Back to items. Back restored the invoking row and list offsets of 960 and 1,152 px. Re-entering detail restored its 15 px scroll, the textarea’s 25 px scroll and the caret at character 270. A keeps both regions in keyboard order, with independent scrolling. The trial changes region visibility and supplies navigation controls exclusively in the review driver. [Comparison adapter](alternate.mjs) · [Exact measurements and selected IDs](results.json)
+Both trials used the same mounted Inbox, selected capture ID and 375-character draft. Shift+Arrow selected the same two IDs in each layout. B supported Enter from a row, View selection and Back to items. Back restored the invoking row and list offsets of 960 and 1,152 px. Re-entering detail restored its 15 px scroll, the textarea’s 25 px scroll and the caret at character 270. A keeps both regions in keyboard order, with independent scrolling. The trial changes region visibility and supplies navigation controls exclusively in the review driver. The historical adapter is available in Git at `5927749`. [Exact measurements and selected IDs](results.json)
 
 ## Capture, search and filing
 
@@ -60,7 +62,7 @@ The production build ran offline in Electron 45.4.1 on Windows with a disposable
 
 All 80 domain and foundation tests, the offline desktop workflow and the long-manuscript split-editor regression passed. One intermediate desktop replay timed out after Chromium clicked the compact Plan completion checkbox. An isolated repeat passed that step and the complete workflow. The previously observed compact Plan horizontal scrollbar remains recorded for a later responsive review. Historical navigation position, scoped search, navigation close and intermittent Project reordering retain their original qualifications. Physical touch, other operating systems and spoken Narrator output await their respective verification. The prototype artwork still requires redistribution clearance or replacement before public distribution. [Previous qualifications](../../phase-6/README.md#source-acceptance-and-retained-qualifications)
 
-From the ordinary `Itacan` directory, reproduce the measurements with the following commands. The review driver writes the screenshots and its results here. Its fixtures and profile live in temporary storage.
+These commands describe the original verification at `5927749`. The current renderer driver writes the focused final presentation results into `refinement/`.
 
 ```powershell
 npm.cmd run build

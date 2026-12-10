@@ -10,11 +10,10 @@ import {makeFixture,now,project,local,attached} from '../implementation-7-1/fixt
 import {openLibrary} from '../../../main/library.cjs';
 import {LibraryWork} from '../../../main/work.cjs';
 import {captureFiles} from '../../../main/files.cjs';
-import {samplePdf} from '../../../test/sample-pdf.mjs';
-import {compareBackLayout} from './alternate.mjs';
 import {operations} from './operations.mjs';
+import {samplePdf} from '../../../test/sample-pdf.mjs';
 
-const out=path.dirname(fileURLToPath(import.meta.url)),build=path.resolve('build/app');
+const out=path.join(path.dirname(fileURLToPath(import.meta.url)),'refinement'),build=path.resolve('build/app');
 const temp=await fs.mkdtemp(path.join(os.tmpdir(),'itacan-capture-review-')),library=path.join(temp,'Field library');
 const results={screens:{},timestamps:{},checks:{},rendererErrors:[]};
 const initial='Gauge readings\nCheck the daily water level against the upstream gauge before the next field walk.';
@@ -97,10 +96,10 @@ async function prepare(){
 async function visuals(name,paths) {
   const key=name.endsWith('Dark')?'dark-':'light-';
   await theme(name);await btn('Quick Add').click();await label('Capture text').fill('Compare the morning gauge reading with yesterday’s field notes.');
-  await shot(key+'quick-text');assert.equal(results.screens[key+'quick-text'].textarea[3],90);
+  assert.ok(await db('Choose files').locator('[data-intent=chooseCaptureFiles]').isVisible());await shot(key+'quick-text');assert.equal(results.screens[key+'quick-text'].textarea[3],90);
   const tiles=results.screens[key+'quick-text'].tiles;assert.ok(Math.max(...tiles.map(t=>t[0]))-Math.min(...tiles.map(t=>t[0]))<=1);
   await db('Clear').click();await native(paths.slice(0,1),'Choose files');await native(paths.slice(1),'Choose more files');
-  await dialog().locator('.attachment-picture img').waitFor();await shot(key+'quick-files');
+  await dialog().locator('.attachment-picture img').waitFor();assert.ok(await db('Choose more files').locator('[data-intent=chooseCaptureFiles]').isVisible());assert.ok(await db('Add files to…').locator('[data-intent=fileAttachments]').isVisible());await shot(key+'quick-files');
   const staged=(await stored()).quickFiles.find(i=>i.name===pdf);
   await db('Remove '+pdf).click();await db('Remove '+pdf).waitFor({state:'detached'});
   assert.equal((await stored()).quickFiles.length,2);
@@ -108,60 +107,77 @@ async function visuals(name,paths) {
   await fs.access(paths[1]);await db('Clear').click();await dialog().locator('.capture-form:not([inert])').waitFor();await db('Close dialog').click();
   await btn('Inbox').click();await row('Gauge readings').click();await label('Captured text').fill(edited);await shot(key+'inbox-text');
   await stamps(key+'standard');
-  await row('Trace the winter channel').click({modifiers:['Shift']});assert.equal((await selection()).length,2);
-  await row(photo).click({modifiers:['Control']});assert.equal((await selection()).length,2);
-  await db('Create 2 tasks…').waitFor();await shot(key+'inbox-texts');
-  await label('Search Inbox').fill('StAtIoN InDeX');await filter('Texts');await db('Filter items').press('Enter');
-  assert.deepEqual(await page.getByRole('menuitemradio').allTextContents(),['All (2)','Texts (1)','Files (1)']);
-  await page.keyboard.press('Escape');await filter('All');
-  await label('Search Inbox').fill('MORNING fIeLd');await db('Create task…').waitFor();
-  await dialog().getByText('2 selected · 1 hidden').waitFor();
-  await db('Filter items').press('Enter');assert.deepEqual(await page.getByRole('menuitemradio').allTextContents(),['All (1)','Texts (1)','Files (0)']);
-  await shot(key+'inbox-search');await page.getByRole('menuitemradio',{name:'Files (0)'}).press('Enter');
-  await dialog().getByText('2 selected · 2 hidden').waitFor();assert.equal(await detail().getByRole('button').count(),0);
-  await shot(key+'inbox-hidden');await db('Clear selection').press('Enter');await filter('All');await label('Search Inbox').fill('');
-  assert.deepEqual(await selection(),[]);await row('Gauge readings').click();assert.equal(await label('Captured text').inputValue(),edited);
-  await row(photo).click();await db('Open').waitFor();await detail().locator('img').waitFor();await shot(key+'inbox-file');
-  await row(pdf).press('Control+Space');await db('Deselect '+pdf).waitFor();
-  await row(csv).click({modifiers:['Control']});await shot(key+'inbox-files');
-  const before=(await stored()).inbox.length;await db('Deselect '+pdf).press('Enter');assert.equal((await selection()).length,2);
-  assert.equal((await stored()).inbox.length,before);
-  await compareAt(key,620,710);
+  assert.equal(await dialog().getByText('Captured text',{exact:true}).count(),0);
+  await row(photo).click();await db('Open').waitFor();
+  async function fileWidth(command){
+    const geometry=await command.evaluate(b=>[b.offsetWidth,b.parentElement.clientWidth,!!b.querySelector('[data-intent=fileAttachments]')]);
+    assert.deepEqual(geometry,[geometry[1],geometry[1],true]);return geometry[0];
+  }
+  results.checks[key+'fileWidth']=await fileWidth(db('Add file to…'));await shot(key+'inbox-file');
+  await row(pdf).press('Control+Space');await fileWidth(db('Add 2 files to…'));await shot(key+'inbox-files');
+  await db('Close').click();
+}
+async function narrowReview(key,width,height){
+  await page.setViewportSize({width,height});await btn('Inbox').click();
+  const toolbar=dialog().locator('.inbox-toolbar'),query=label('Search Inbox');
+  await stamps(key);await filter('Texts');await query.fill('STATION');
+  await db('Sort by').click();await page.getByRole('menuitemradio',{name:'Oldest first'}).press('Enter');
+  const target=row('Station 09 observation');await target.click();await target.evaluate(n=>n.scrollIntoView({block:'center',container:'nearest'}));
+  const top=await list().evaluate(l=>l.scrollTop),ids=await selection(),footer=await dialog().locator('footer').boundingBox();
+  await shot(key+'-list');await target.press('Enter');
+  await db('Back to items').waitFor();assert.ok(await toolbar.isHidden() && await list().isHidden());
+  const edit=label('Captured text'),draft=['Station 09 observation','Read the upstream gauge before the morning transect. The bank below the footbridge was still wet at the previous visit.',
+    'Photograph the high-water mark from the same position and compare it with the November survey. Record the time alongside the scale reading.',
+    'Before leaving the station, mark any exposed gravel on the field map and flag observations that need a second visit.'].join('\n\n');
+  await edit.fill(draft);await edit.evaluate(e=>{e.setSelectionRange(0,0);e.scrollTop=0;});
+  await shot(key+'-detail');assert.deepEqual(await dialog().locator('footer').boundingBox(),footer);
+  await edit.evaluate(e=>{e.setSelectionRange(270,275);e.scrollTop=25;});
+  await detail().evaluate(d=>{d.scrollTop=10;});
+  const position=()=>edit.evaluate(e=>[e.selectionStart,e.selectionEnd,e.scrollTop,e.closest('.inbox-detail').scrollTop]);
+  const bookmark=await position();
+  await db('Back to items').press('Enter');
+  assert.ok(await target.evaluate(e=>e===document.activeElement));assert.equal(await query.inputValue(),'STATION');
+  assert.equal(await list().evaluate(l=>l.scrollTop),top);assert.deepEqual(await selection(),ids);
+  assert.equal(await db('Filter items').getAttribute('aria-description'),'Texts');
+  assert.match(await db('Sort by').getAttribute('title'),/Oldest/);
+  await db('View selection').press('Enter');assert.equal(await edit.inputValue(),draft);assert.deepEqual(await position(),bookmark);
+  await page.setViewportSize({width:1200,height:850});await frames();assert.ok(await toolbar.isVisible() && await detail().isVisible());
+  await edit.focus();await page.setViewportSize({width,height});await frames();assert.ok(await toolbar.isHidden());assert.equal(await edit.inputValue(),draft);
+  await db('Back to items').press('Enter');await target.press('Shift+ArrowDown');assert.equal((await selection()).length,2);
+  await db('View selection').press('Enter');await db('Create 2 tasks…').press('Enter');await db('Cancel').press('Enter');
+  await db('Back to items').press('Enter');await query.fill('Station 09');await dialog().getByText('2 selected · 1 hidden').waitFor();
+  await db('View selection').press('Enter');await db('Create task…').waitFor();
+  await db('Clear selection').press('Enter');assert.ok(await toolbar.isVisible());assert.deepEqual(await selection(),[]);
+  assert.ok(await db('View selection').isDisabled());
+  results.checks[key]={listScroll:top,bookmark,hiddenSelection:true,resize:true,bulkDestination:true};
   await db('Close').press('Enter');await page.setViewportSize({width:1200,height:850});
 }
-async function compareAt(key,width,height){
-  await page.setViewportSize({width,height});
-  await row('Station 09 observation').click();const draft='Station 09 observation\nWorking correction from the field notebook. '+('Check the gauge and the station identifier. ').repeat(7);
-  await label('Captured text').fill(draft);await row('Station 09 observation').focus();
-  await row('Station 09 observation').evaluate(n=>n.scrollIntoView({block:'center',container:'nearest'}));
-  const selectedIds=await selection(),offset=await list().evaluate(l=>l.scrollTop);assert.ok(offset>0);
-  const alignEditor=()=>label('Captured text').evaluate(e=>{
-    e.setSelectionRange(0,0);e.scrollTop=0;e.closest('.inbox-detail').scrollTop=0;
-  });
-  await alignEditor();
-  await shot(key+'stack');
-  await row('Station 09 observation').press('Shift+ArrowDown');const stackedBulk=await selection();await db('Create 2 notes…').waitFor();
-  await row('Station 09 observation').click();assert.equal(await label('Captured text').inputValue(),draft);
-  await alignEditor();
-  await list().evaluate((l,y)=>{l.scrollTop=y;},offset);
-  await compareBackLayout(page);await shot(key+'back-list');
-  await row('Station 09 observation').press('Enter');assert.equal(await label('Captured text').inputValue(),draft);
-  await shot(key+'back-detail');
-  const textScroll=await label('Captured text').evaluate(e=>{e.setSelectionRange(270,270);e.scrollTop=25;return e.scrollTop;});
-  const detailScroll=await detail().evaluate(d=>{d.scrollTop=15;return d.scrollTop;});
-  await db('Back to items').press('Enter');assert.deepEqual(await selection(),selectedIds);
-  assert.ok(await row('Station 09 observation').evaluate(n=>n===document.activeElement));
-  assert.equal(await list().evaluate(l=>l.scrollTop),offset);
-  await db('View selection').press('Enter');
-  assert.equal(await detail().evaluate(d=>d.scrollTop),detailScroll);
-  assert.deepEqual(await label('Captured text').evaluate(e=>[e.selectionStart,e.scrollTop]),[270,textScroll]);
-  await db('Back to items').press('Enter');
-  await row('Station 09 observation').press('Shift+ArrowDown');assert.deepEqual(await selection(),stackedBulk);
-  await db('View selection').press('Enter');await db('Create 2 notes…').waitFor();await db('Back to items').press('Enter');
-  results.checks[key+'comparison']={selection:selectedIds,draftLength:draft.length,restoredScroll:offset,detailScroll,textScroll,caret:270,keyboardBulk:stackedBulk.length};
+async function verifyPresentation(paths){
+  for(const name of ['Classic Light','Classic Dark']){
+    const key=name.endsWith('Dark')?'dark':'light';
+    await visuals(name,paths);await narrowReview(key+'-620',620,710);
+    for(const size of ['Large','Extra large']){
+      await theme(name,size);await narrowReview(key+'-480-'+size.toLowerCase().replace(' ','-'),480,620);
+    }
+  }
+  await page.setViewportSize({width:680,height:710});await btn('Inbox').click();await filter('Files');
+  await row(photo).click();await row(pdf).press('Control+Space');await row(csv).press('Control+Space');
+  await label('Search Inbox').fill('s'); // Instrument sheet and Station index match. Bank photograph stays hidden.
+  await dialog().getByText('3 selected · 1 hidden').waitFor();
+  await db('View selection').press('Enter');await db('Add 2 files to…').waitFor();
+  await page.setViewportSize({width:681,height:710});await frames();assert.ok(await list().isVisible() && await detail().isVisible());
+  await db('Add 2 files to…').focus();await page.setViewportSize({width:680,height:710});await frames();
+  assert.ok(await list().isHidden());await db('Add 2 files to…').press('Enter');await workspace();await db('Add files').press('Enter');
+  await dialog().getByText('1 selected · 1 hidden').waitFor();
+  assert.ok(await list().isVisible() && await db('View selection').isDisabled());
+  const inbox=(await stored()).inbox;
+  assert.ok(inbox.some(i=>i.name===photo) && !inbox.some(i=>i.name===pdf || i.name===csv));
+  assert.equal(await disk(project+'/'+csv),'station,depth\n1,0.82');
+  assert.equal(await disk(project+'/'+pdf),samplePdf());
+  results.checks.constrainedFiling={filed:[pdf,csv],hiddenRetained:photo,breakpoint:[680,681]};
 }
 try {
-  const paths=await prepare();
+  await fs.mkdir(out,{recursive:true});const paths=await prepare();
   const start=path.join(temp,'clock.cjs');
   await fs.writeFile(start,[
     'const {app}=require("electron");globalThis.reviewTime=Number(process.env.ITACAN_REVIEW_TIME);',
@@ -175,21 +191,12 @@ try {
   await app.evaluate(({dialog},dir)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[dir]});},library);
   await btn('Choose a folder').click();await btn('Expand Tasks').waitFor();
   const {electron:version,served}=await identity(page,app);Object.assign(results,{electron:version,served});
-  for(const name of ['Classic Light','Classic Dark']){console.log(name);await visuals(name,paths);}
-  for(const size of ['Large','Extra large']){
-    await theme('Classic Light',size);await page.setViewportSize({width:480,height:620});await btn('Inbox').click();
-    await stamps(size);
-    if(size==='Extra large')await compareAt('extra-large-',480,620);else await shot('large-stack');
-    await db('Close').click();await page.setViewportSize({width:1200,height:850});
-  }
-  await page.setViewportSize({width:1440,height:1000});
-  for(const [size,density] of [['Standard','Comfortable'],['Standard','Compact'],['Large','Compact'],['Extra large','Compact']]){
-    await theme('Classic Light',size,density);await btn('Inbox').click();await stamps(size+' '+density+' 1440');await db('Close').click();
-  }
-  await page.setViewportSize({width:1200,height:850});
-  await theme('Classic Light');console.log('Capture operations');
-  await operations({page,app,fixture,now,btn,db,dialog,label,list,row,detail,stored,disk,library,project,local,attached,workspace,filter,selection,results,photo,pdf,csv,txt,md,missing,edited});
-  assert.deepEqual(results.rendererErrors,[]);await fs.writeFile(path.join(out,'results.json'),JSON.stringify(results,null,2)+'\n');
+  if(process.argv.includes('--operations')){
+    await btn('Inbox').click();await row('Gauge readings').click();await label('Captured text').fill(edited);await db('Close').click();
+    await operations({page,app,fixture,now,btn,db,dialog,label,list,row,detail,stored,disk,library,project,local,attached,workspace,filter,selection,results,photo,pdf,csv,txt,md,missing,edited});
+  } else await verifyPresentation(paths);
+  assert.deepEqual(results.rendererErrors,[]);
+  if(!process.argv.includes('--operations'))await fs.writeFile(path.join(out,'results.json'),JSON.stringify(results,null,2)+'\n');
   console.log(Object.keys(results.screens).length+' production screenshots; checks passed.');
 } finally {
   if(app){await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().forEach(w=>w.destroy()));await app.close();}

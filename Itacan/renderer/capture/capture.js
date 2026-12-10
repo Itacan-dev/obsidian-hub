@@ -34,12 +34,12 @@ export function quickAdd(ctx) {
   const choose = button('Choose files',() => run(async () => {
     const next = await window.itacan.captureFiles(ctx.library.session);
     if (next) ctx.install(next, 'capture');
-  }));
+  }),{symbol:'chooseCaptureFiles'});
   const clear = button('Clear',() => run(async () => {
     await fileAttachments(ctx,[...records()],true,true);
     await ctx.capture.saveDraft({text:''}); input.value = '';
   }));
-  const place = button('Add files to…',() => run(() => fileAttachments(ctx,[...records()],true)));
+  const place = button('Add files to…',() => run(() => fileAttachments(ctx,[...records()],true)),{symbol:'fileAttachments'});
   const send = button('Send to Inbox',() => run(async () => {
     await ctx.capture.send({text:input.value});
     input.value = ''; feedback.textContent = 'Sent to Inbox.';
@@ -47,7 +47,7 @@ export function quickAdd(ctx) {
   function sync() {
     const attached = records().length > 0, text = !!input.value.trim();
     editor.hidden = attached; files.hidden = !attached; place.hidden = !attached;
-    choose.textContent = attached ? 'Choose more files' : 'Choose files'; choose.disabled = text;
+    choose.lastChild.data = attached ? 'Choose more files' : 'Choose files'; choose.disabled = text;
     clear.disabled = !attached && !input.value; send.disabled = !attached && !text;
     for (const b of actions.children) b.disabled = !text;
     files.replaceChildren(...records().map(item=>attachmentRow(ctx,item,{
