@@ -207,6 +207,8 @@ Change the theme's default action and its hover fill together with `--on-accent`
 
 ### Adjust Progress Reports
 
+The approved reference is 720 px wide, with 36 px square artwork, 16 px card inset, 12/8 px Comfortable/Compact inter-card gap, 60 px starting reflection height and 5 px event-row vertical padding. Set `--report-date-font` on `.dialog:has(.report-body)` to adjust the right-aligned date independently for editing and viewing. Its default is the theme’s card role, measured at 16 px/700 for Classic Standard. [Reversible date trial](phase-7/implementation-7-5/refinement/results.json)
+
 Edit the report-scoped properties on `.dialog:has(.report-body)` in [Progress CSS](../renderer/progress/progress.css). Editor and viewer share the following controls.
 
 | Adjustment | Owner and effect |

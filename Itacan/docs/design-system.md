@@ -20,6 +20,8 @@ These rules apply across the standalone renderer. Their implementation reference
 
 ## Progress Report windows in Phase 7.5
 
+The report window owns its date typography. The report draft owns two independent values, a nullable numeric score and an editable reflection. The existing report transaction interprets an explicitly saved empty pair as removal. [Product approval](phase-7/implementation-7-5/README.md#final-product-approval)
+
 The shared native dialog supplies the icon, title, description, date slot, footer and focus lifecycle. The editor binds each independently expandable card to a local draft and an expected saved revision. The viewer presents a section for each saved occurrence. Both call the same workspace-header and work-disclosure builders. Live Projects resolve their category and image through the existing library owners. An archived occurrence uses its captured path name and a generic Project identity where no category was captured. A same-path replacement supplies none of its metadata or relative links. [Report window](../renderer/progress/report.js) · [Card and evidence](../renderer/progress/report-card.js)
 
 The score group opts into an unset value through the shared choice control. Other choice groups retain their required selection. The reflection uses the native field treatment. The report CSS owns the content dimensions and inherits the working-window maximum. The open evidence list takes its natural height inside the body. [Selection owner](../renderer/ui/choice.js) · [Report geometry](../renderer/progress/progress.css) · [Manual adjustment](ui.md#adjust-progress-reports)

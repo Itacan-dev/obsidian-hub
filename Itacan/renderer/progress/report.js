@@ -10,7 +10,7 @@ export {eventLabel} from './report-card.js';
 export const localDay = (date=new Date()) => date.toLocaleDateString('sv-SE');
 function reportDate(day) {
   const full=new Date(day+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
-  const date=el('time','type-meta',full);
+  const date=el('time','report-date',full);
   date.dateTime=day;
   return date;
 }
@@ -89,16 +89,12 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       rate(row.score===score?null:score);
     },{allowUnset:true});
     controls.element.classList.add('report-scores');
-    const note=el('textarea','text-input report-reflection-input'),help=el('p','muted','Select zero again to edit the reflection, or choose another rating.');
+    const note=el('textarea','text-input report-reflection-input');
     note.maxLength=1000;note.placeholder='Optional reflection';note.setAttribute('aria-label','Reflection for '+owner);
-    help.id='report-zero-'+crypto.randomUUID();
     const row={owner,initial,score:null,note,card,reviewed:false};
     function rate(value){
       row.score=value; showRating(value);
       controls.update(choices,value);
-      note.disabled=value===0;help.hidden=!note.disabled;
-      if (note.disabled) note.setAttribute('aria-describedby',help.id);
-      else note.removeAttribute('aria-describedby');
       update();
     }
     const work=el('div','report-work');
@@ -123,7 +119,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       b.setAttribute('aria-description',titles[index]+'. Select the active rating again to clear it.');
     }
     note.oninput=update;
-    content.append(controls.element,note,help,work);cards.append(card);
+    content.append(controls.element,note,work);cards.append(card);
   }
   function refreshRows() {
     const events=recorded();

@@ -4,12 +4,12 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.5 · Progress reports
 
-Product approved D3 and commissioned this implementation. The editor, viewer and offer behavior are ready for Product review. [Report review and renderer evidence](phase-7/implementation-7-5/README.md)
+Product approved D3, the report implementation and its reference dimensions. The report date uses a dedicated typography role. [Final renderer evidence](phase-7/implementation-7-5/README.md#final-product-approval)
 
 | Convention | Production application |
 | --- | --- |
 | D3, ICON, TYPO | Both windows pair the report icon and title with a supporting description and a right-aligned local date in day–month name–year order. A card identifies its workspace with square artwork, logical name, category or Resource identity, and a distinct rating. Archived cards use their historical identity. |
-| D3, SEL, INPUT | Each editor card opens independently. Five equal selection buttons set the draft score. Selecting the active score again clears it. Zero reads **0/4** and retains any reflection while the field is disabled. Clearing the score re-enables editing. Saving an unset score and blank reflection removes an existing report. |
+| D3, SEL, INPUT | Each editor card opens independently. Five equal selection buttons set the draft score. Selecting the active score again clears it. Zero reads **0/4**. Reflection stays independently editable at every score and when unrated. Saving an unset score and blank reflection removes an existing report. |
 | D3, BORDER, working windows | Editor and viewer grow to the shared viewport limit. The card collection, reflection and both recorded-work sections participate in the body scroll. Window chrome stays stationary. The disclosure reads **View work done**. [Adjustment paths](ui.md#adjust-progress-reports) |
 | D3, report eligibility | Session visits, including PDF reading, can trigger an offer. Recorded work and existing saved reports determine the eligible live workspaces. Past report edits preserve their saved evidence. Home and workspace grids and annual lists use the same permission-filtered projection. |
 

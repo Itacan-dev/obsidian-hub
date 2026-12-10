@@ -11,6 +11,7 @@
 .progress-row .button {white-space:normal;text-align:left;justify-content:start;}
 .dialog:has(.report-body) {
   --dialog-width:720px;
+  --report-date-font:var(--type-card);
   --report-art:36px;
   --report-card-gap:var(--related-gap);
   --report-inset:16px;
@@ -19,6 +20,7 @@
   --report-rating-height:32px;
   --report-reflection-height:60px;
 }
+.report-date {font:var(--report-date-font);}
 .report-cards,.report-card-content,.report-evidence-section {display:grid;grid-template-columns:minmax(0,1fr);}
 .report-cards {gap:var(--report-card-gap);}
 .report-card {min-width:0;padding:var(--report-inset);background:var(--card);}

@@ -1,0 +1,34 @@
+{
+  "themes": {
+    "Classic Light": {
+      "size": "16px",
+      "weight": "700",
+      "rightGap": 0
+    },
+    "Classic Dark": {
+      "size": "16px",
+      "weight": "700",
+      "rightGap": 0
+    }
+  },
+  "served": {
+    "app.js": "62db56e02cf1bc0b483de5a5d20ab2a2fb4e0422065b7a5d6a0c27a7a28c3792",
+    "app.css": "b8c58a26af2d5ec41ac7c3e3d70ca1350feaa63bb80e0ed7cfac61d0d9daf129",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "electron": "45.4.1",
+  "ratingsToggled": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "draftAndCancel": true,
+  "storedZero": true,
+  "storedUnratedReflection": true,
+  "explicitDeletion": true,
+  "historicalEvidenceUnchanged": true,
+  "dateChooser": true,
+  "rendererErrors": []
+}
