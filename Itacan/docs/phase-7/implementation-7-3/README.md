@@ -1,5 +1,7 @@
 # Phase 7.3 · Destinations and Add/Edit task
 
+Product approved the functional implementation and verification at `ba18bce`. The measurements below describe that revision. The final presentation has its own paired captures, measurements and collision checks. [Final presentation review](refinement/README.md)
+
 The shared destination window and live task editor are ready for Product review on `implementation/phase-7-3-tasks`. Product approved Phase 7.2, including its final rail gesture, at `bb616fb`. Approval was recorded separately at `17bac29`. The shared main baseline is the Phase 6 closure, `a4f53907057ea71ae1ca867b89420b412d076c06`. [Phase 7 roadmap](../README.md) · [Approved desk and qualifications](../implementation-7-2/README.md#final-rail-gesture)
 
 ## What changed

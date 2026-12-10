@@ -1,0 +1,634 @@
+{
+  "screens": {
+    "light-steps": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        99.1,
+        560,
+        651.9
+      ],
+      "header": [
+        337,
+        126.1,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        680.9,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        197.1,
+        526,
+        467.9
+      ],
+      "card": [
+        337,
+        197.1,
+        511,
+        207.9
+      ],
+      "title": [
+        394,
+        210.1,
+        293.7,
+        24
+      ],
+      "date": [
+        723.7,
+        210.1,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-importance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        320,
+        127.6,
+        560,
+        594.8
+      ],
+      "header": [
+        337,
+        154.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        652.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        225.6,
+        526,
+        410.8
+      ],
+      "card": [
+        337,
+        225.6,
+        511,
+        98.8
+      ],
+      "title": [
+        394,
+        238.6,
+        293.7,
+        24
+      ],
+      "date": [
+        723.7,
+        238.6,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-destination": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "window": [
+        260,
+        85,
+        680,
+        680
+      ],
+      "header": [
+        277,
+        112,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        695,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        195.3,
+        646,
+        483.7
+      ],
+      "list": [
+        277,
+        376.5,
+        646,
+        302.5
+      ],
+      "listScroll": 0,
+      "overflow": 0
+    },
+    "light-constrained-destination": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "window": [
+        16,
+        12,
+        448,
+        596
+      ],
+      "header": [
+        33,
+        39,
+        414,
+        62.7
+      ],
+      "footer": [
+        33,
+        537,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        134.7,
+        414,
+        386.3
+      ],
+      "list": [
+        33,
+        326.9,
+        414,
+        194
+      ],
+      "listScroll": 971,
+      "overflow": 0
+    },
+    "light-constrained-property": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        -345.5,
+        399,
+        667
+      ],
+      "title": [
+        90,
+        -332.5,
+        152,
+        207.6
+      ],
+      "date": [
+        278,
+        -332.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "light-constrained-steps": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        25.5,
+        399,
+        667
+      ],
+      "title": [
+        90,
+        38.5,
+        152,
+        207.6
+      ],
+      "date": [
+        278,
+        38.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-steps": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        99.1,
+        560,
+        651.9
+      ],
+      "header": [
+        337,
+        126.1,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        680.9,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        197.1,
+        526,
+        467.9
+      ],
+      "card": [
+        337,
+        197.1,
+        511,
+        207.9
+      ],
+      "title": [
+        394,
+        210.1,
+        293.7,
+        24
+      ],
+      "date": [
+        723.7,
+        210.1,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-importance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        320,
+        127.6,
+        560,
+        594.8
+      ],
+      "header": [
+        337,
+        154.6,
+        526,
+        38
+      ],
+      "footer": [
+        337,
+        652.4,
+        526,
+        53
+      ],
+      "body": [
+        337,
+        225.6,
+        526,
+        410.8
+      ],
+      "card": [
+        337,
+        225.6,
+        511,
+        98.8
+      ],
+      "title": [
+        394,
+        238.6,
+        293.7,
+        24
+      ],
+      "date": [
+        723.7,
+        238.6,
+        111.3,
+        18.8
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-destination": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "window": [
+        260,
+        85,
+        680,
+        680
+      ],
+      "header": [
+        277,
+        112,
+        646,
+        50.3
+      ],
+      "footer": [
+        277,
+        695,
+        646,
+        53
+      ],
+      "body": [
+        277,
+        195.3,
+        646,
+        483.7
+      ],
+      "list": [
+        277,
+        376.5,
+        646,
+        302.5
+      ],
+      "listScroll": 0,
+      "overflow": 0
+    },
+    "dark-constrained-destination": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "window": [
+        16,
+        12,
+        448,
+        596
+      ],
+      "header": [
+        33,
+        39,
+        414,
+        62.7
+      ],
+      "footer": [
+        33,
+        537,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        134.7,
+        414,
+        386.3
+      ],
+      "list": [
+        33,
+        326.9,
+        414,
+        194
+      ],
+      "listScroll": 971,
+      "overflow": 0
+    },
+    "dark-constrained-property": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        -345.5,
+        399,
+        667
+      ],
+      "title": [
+        90,
+        -332.5,
+        152,
+        207.6
+      ],
+      "date": [
+        278,
+        -332.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    },
+    "dark-constrained-steps": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        38
+      ],
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "body": [
+        33,
+        144.5,
+        414,
+        342
+      ],
+      "card": [
+        33,
+        25.5,
+        399,
+        667
+      ],
+      "title": [
+        90,
+        38.5,
+        152,
+        207.6
+      ],
+      "date": [
+        278,
+        38.5,
+        141,
+        23.3
+      ],
+      "listScroll": null,
+      "overflow": 0
+    }
+  },
+  "checks": {
+    "light-importanceWidths": [
+      158.328125,
+      158.328125,
+      158.328125
+    ],
+    "dark-importanceWidths": [
+      158.328125,
+      158.328125,
+      158.328125
+    ],
+    "collisions": {
+      "competingGeneratedSuffixes": [
+        2,
+        3
+      ],
+      "explicitCollisionRejected": true,
+      "originalPreserved": true,
+      "explicitRetrySucceeded": true
+    },
+    "edit": {
+      "cancelPreserved": true,
+      "noOpPreserved": true,
+      "stableReorderedIds": true,
+      "pointerAndKeyboardOrder": true,
+      "focusReturnedToTask": true,
+      "completedSteps": 3,
+      "reopenedEvents": 1,
+      "planPreserved": true
+    },
+    "validation": {
+      "partialNativeDate": true,
+      "invalidRange": true,
+      "unfinishedInterval": true,
+      "unfinishedStep": true,
+      "writeFailure": "draft retained",
+      "retry": {
+        "committedTasks": 1,
+        "recurringSuccessors": 1,
+        "events": [
+          "step",
+          "task"
+        ]
+      },
+      "optionalFieldsCleared": true
+    }
+  },
+  "rendererErrors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "296bd8449c314af641731b375322aef2d452783570419c52f93d07f78965469b",
+    "app.css": "5d13f779816925d9b85c0cdb6ad6c47750313068666c52148a104da7a5fa46a3",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

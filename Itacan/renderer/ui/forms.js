@@ -1,4 +1,3 @@
-import {field} from './field.js';
 import {el,button,icon,report} from './elements.js';
 import {menu,menuTrigger} from './menu.js';
 import {showDialog} from './dialog.js';
@@ -29,7 +28,8 @@ export async function pickPath(ctx,title,kind,start='',{
   const crumbs=el('nav','folder-crumbs destination-crumbs');
   crumbs.setAttribute('aria-label','Location');
   body.append(crumbs);
-  const search=field(body,'Filter','search');
+  const search=el('input','text-input');search.type='search';
+  search.setAttribute('aria-label','Filter');search.placeholder='Filter destinations…';body.append(search);
   const list=el('div','picker-list');
   list.setAttribute('role','group');list.setAttribute('aria-label','Destinations');
   body.append(list);
@@ -101,6 +101,7 @@ export async function pickPath(ctx,title,kind,start='',{
       const row=button(item.name,isFolder?()=>load(item.path,owner || item.path):()=>selectFile(item.path),
         {appearance:'quiet',symbol:item.kind});
       row.dataset.path=item.path;
+      if(isFolder)row.append(icon('discloseClosed'));
       if(!isFolder) row.setAttribute('aria-pressed',String(item.path===selected));
       list.append(row);
     }

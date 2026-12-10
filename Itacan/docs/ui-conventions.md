@@ -4,10 +4,11 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.3 · Destinations and Add/Edit task
 
-The approved D6 and D8 designs have production consumers. The Phase 7.3 implementation is ready for Product review. [Specification](phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Paired captures and verification](phase-7/implementation-7-3/README.md)
+Product approved the D6 selector, D8 live draft, authoritative save, permission behavior and functional verification at `ba18bce`. Generated Quick Add names take the next available numeric suffix. An explicit name collision preserves the existing file and returns to the editable name. The final presentation and provisional 680 px destination height await visual review. [Specification](phase-5/reconciliation/product-specification.md#d6-quick-add-and-destination-selection) · [Final captures and verification](phase-7/implementation-7-3/refinement/README.md)
 
 | Convention | Production application |
 | --- | --- |
+| D6, D8, SEL, INPUT | The destination workspace selector has a visible frame. Navigable folders carry trailing chevrons. The search field has a placeholder and accessible name. The task editor body scrolls continuously between the live card and properties. Inline step titles wrap and reveal their editing boundary on focus. Three equal-width importance choices update the draft, with the established priority stripes on Should do and Must do. |
 | D6, D1, C1 | The destination window has an identifying header, workspace artwork/name/type, a keyboard-operable root, relative breadcrumbs and a bounded child list. The header and footer stay in place as the list scrolls. A Project attachment keeps its physical Resource path and its selected logical Project. |
 | D6, MENU, INPUT | Task location accepts a workspace, folder or eligible document. Note and File location accept a folder. Text location accepts an existing note and insertion position. A missing document accepts its own document type. Move, recovery, cover and audio retain their individual actions. |
 | D8, E5–E7, INPUT, BUTTON-03 | The editable title, completion, location, importance, date metadata, description disclosure and steps share the Tasks face. Each inline property edits a temporary task. Native inputs retain unfinished values across disclosure changes. Add task or Save commits the entire edit. The confirmed Delete operation retains its own protection. |

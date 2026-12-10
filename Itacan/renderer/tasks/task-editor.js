@@ -1,6 +1,7 @@
 import {el,button,icon,quietIconCommand} from '../ui/elements.js';
 import {showDialog,confirmAction} from '../ui/dialog.js';
 import {field} from '../ui/field.js';
+import {choiceGroup} from '../ui/choice.js';
 import {reorderRows,reorderHandle} from '../ui/reorder.js';
 import {pickPath} from '../ui/forms.js';
 import {taskCheck,taskChecklist,taskFace,taskStep} from './task-face.js';
@@ -41,7 +42,7 @@ function taskProperties(task,refresh) {
       active?.();active=close;
       fields.hidden=false;trigger.setAttribute('aria-expanded','true');
       arrow.replaceChildren(icon('discloseOpen'));
-      if(focus)fields.querySelector('input,textarea,select')?.focus();
+      if(focus)fields.querySelector('input,textarea,select,[aria-pressed=true]')?.focus();
     }
     fields.addEventListener('keydown',e=>{
       if(e.key==='Escape' && !e.isComposing && !fields.querySelector('input:open')){
@@ -78,9 +79,21 @@ function taskProperties(task,refresh) {
     };
     pair.addEventListener('input',update);pair.addEventListener('change',update);
   }
-  const importance=field(property('importance','importance','Set importance','Change importance'),
-    'Importance','select',task.importance || '',['','Should do','Must do']);
-  importance.onchange=()=>{task.importance=importance.value;changed();};
+  const options=[{id:'',label:'None'},{id:'Should do'},{id:'Must do'}];
+  const importance=choiceGroup('Importance',value=>{
+    task.importance=value;
+    importance.update(options,value);
+    changed();
+  });
+  importance.update(options,task.importance || '');
+  importance.element.classList.add('task-importance-choices');
+  for(const [index,option] of options.entries()){
+    if(!option.id)continue;
+    const mark=el('span','task-importance-mark');
+    mark.dataset.importance=option.id;mark.setAttribute('aria-hidden','true');
+    importance.element.children[index].prepend(mark);
+  }
+  property('importance','importance','Set importance','Change importance').append(importance.element);
   const description=field(property('description','description','Add description','Edit description'),
     'Description','textarea',task.description || '');
   description.oninput=()=>{task.description=description.value;changed();};
@@ -112,7 +125,8 @@ function draftSteps(task) {
   function insert(step,fresh) {
     const handle=reorderHandle('Reorder step');
     const check=taskCheck('Step complete',step.done);
-    const input=el('input','text-input task-step-text');
+    const input=el('textarea','text-input task-step-text');
+    input.rows=1;
     input.value=step.text;input.required=true;input.placeholder='Describe this step…';input.setAttribute('aria-label','Step text');
     const remove=quietIconCommand('Remove step','removeTaskStep',()=>{
       const index=task.steps.indexOf(step);

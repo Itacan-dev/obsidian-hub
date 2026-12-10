@@ -8,7 +8,8 @@ import {_electron} from 'playwright-core';
 import {identity} from '../../phase-4h/implementation-review/measure.mjs';
 import {makeFixture,now,project,resource,attached,local} from '../implementation-7-1/fixture.mjs';
 
-const out=path.dirname(fileURLToPath(import.meta.url)),build=path.resolve('build/app');
+const refinement=process.argv.includes('--refinement');
+const out=path.join(path.dirname(fileURLToPath(import.meta.url)),refinement?'refinement':''),build=path.resolve('build/app');
 const temp=await fs.mkdtemp(path.join(os.tmpdir(),'itacan-task-review-'));
 const library=path.join(temp,'Field library'),ref=attached+'/Reference table.md';
 const results={screens:{},checks:{},rendererErrors:[]};
@@ -121,7 +122,7 @@ async function editDraft() {
   await label('Step complete').last().check();
   await prop('Change due date').click();await label('Due date').fill('2026-12-10');await label('Due time').fill('16:30');
   assert.match(await face().locator('.task-row-date').innerText(),/10 Dec, 16:30/);
-  await prop('Change importance').click();await label('Importance').selectOption('Must do');
+  await prop('Change importance').click();await db('Must do').click();
   assert.equal(await face().locator('.task-necessity').getAttribute('aria-label'),'Must do');
   await prop('Edit description').click();await label('Description').fill('Read both gauges before recording the difference.');
   await db('Read task description').press('Enter');assert.equal(await face().locator('.task-description').innerText(),await label('Description').inputValue());
@@ -146,7 +147,7 @@ async function validation() {
   await prop('Add start date').click();const date=label('Start date');
   await date.focus();await date.press('ArrowLeft');await date.press('ArrowLeft');await date.press('1');await date.press('2');
   assert.ok(await date.evaluate(e=>e.validity.badInput),'partial native date');
-  await prop('Set importance').click();await label('Importance').selectOption('Should do');
+  await prop('Set importance').click();await db('Should do').click();
   await db('Add task').click();assert.ok(await date.isVisible());assert.ok(await date.evaluate(e=>e.validity.badInput));
   await date.fill('2026-12-06');await label('Start time').fill('08:00');
   await prop('Add due date').click();await label('Due date').fill('2026-12-04');await db('Add task').click();
@@ -186,7 +187,7 @@ async function validation() {
   for(const [name,key] of [['Change start date','Start date'],['Change due date','Due date'],['Change until date','Until date'],['Change planned date','Planned date']]){
     await prop(name).click();await label(key).fill('');
   }
-  await prop('Change importance').click();await label('Importance').selectOption('');
+  await prop('Change importance').click();await db('None').click();
   await prop('Edit description').click();await label('Description').fill('');
   assert.equal(await face().locator('.task-row-date,.task-necessity,.task-description-toggle').count(),0);
   await db('Remove step').click();await db('Save').click();await page.locator('.task-form').waitFor({state:'detached'});
@@ -362,6 +363,7 @@ async function scopeReview(){
 }
 
 try {
+  await fs.mkdir(out,{recursive:true});
   fixture=await makeFixture(library);
   const file=path.join(library,'itacan-work.json'),seed=await stored();
   const task=seed.tasks.find(t=>t.id===fixture.taskId);
@@ -394,8 +396,15 @@ try {
   await app.evaluate(({dialog},dir)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[dir]});},library);
   await btn('Choose a folder').click();await btn('Expand Tasks').waitFor();
   const {electron:version,served}=await identity(page,app);Object.assign(results,{electron:version,served});
-  for(const name of ['Classic Light','Classic Dark']){console.log(name);await visual(name);}
-  for(const check of [editDraft,validation,selectionAndRoutes,staleAndDelayed,captureAndMedia,recoverDocuments,scopeReview]){console.log(check.name);await check();}
+  if(refinement){
+    const {presentations,collisions}=await import('./refinement/checks.mjs');
+    for(const name of ['Classic Light','Classic Dark'])await presentations(name,{page,theme,edit,dialog,label,db,prop,face,src,shot,focus,stored,local,results});
+    await collisions({page,library,project,results});
+    await editDraft();await validation();
+  }else{
+    for(const name of ['Classic Light','Classic Dark']){console.log(name);await visual(name);}
+    for(const check of [editDraft,validation,selectionAndRoutes,staleAndDelayed,captureAndMedia,recoverDocuments,scopeReview]){console.log(check.name);await check();}
+  }
   assert.deepEqual(results.rendererErrors,[]);
   await fs.writeFile(path.join(out,'results.json'),JSON.stringify(results,null,2)+'\n');
 } finally {
