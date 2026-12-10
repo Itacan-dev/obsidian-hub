@@ -132,7 +132,7 @@ Start at **Working-window envelopes** in shared CSS. An omitted `--dialog-height
 | Line length | `--dialog-inline-inset` is 16 px from the inside of the frame on both sides. The header rule and footer border span that entire width, even with one short action. Try 28 px on the dialog. Both ends move 12 px and its outer width stays put. |
 | Header and footer edges | Each of `--dialog-header-rule-` and `--dialog-footer-rule-` has three suffixes, `thickness`, `above` and `below`. Both start with a 1 px stroke and 16 px Comfortable or 12 px Compact on either side. Edit the one property for the desired edge. Measure header-to-rule, rule-to-body, body/error-to-footer and footer-rule-to-buttons. Panel and row rules have their own owners. |
 | Content-driven dimensions | The ordinary width is 415 px for Name and short confirmations. The wide fallback is 680 px. Named widths include Task 560, Report 720, report workspace chooser 740 and Statistics 980. Omit a height for intrinsic growth. Add report entries and inspect its footer at the cap. Statistics has a scrolling region under its filters and no footer. |
-| Allocated dimensions | Edit the matching `.dialog:has(…)` rule. Inbox starts at 980 × 700, Quick Add at 560 × 427 and Settings at 660 × 640. The path-picker fallback is 560 × 554. The destination picker requests a 680 px height, and task and capture locations also request a 680 px width. Dated Planner uses 760 × 650 px and its item picker uses a 680 px design height. The legacy daily Plan uses a 554 px height and its historical window sizes to content. Resize the selected consumer and change its contents. |
+| Allocated dimensions | Edit the matching `.dialog:has(…)` rule. Inbox starts at 980 × 700, Quick Add at 560 × 427 and Settings at 980 × 780. The path-picker fallback is 560 × 554. The destination picker requests a 680 px height, and task and capture locations also request a 680 px width. Dated Planner uses 760 × 650 px and its item picker uses a 680 px design height. The legacy daily Plan uses a 554 px height and its historical window sizes to content. Resize the selected consumer and change its contents. |
 | Viewport and scrolling | `--dialog-viewport-inline-gap` is 16 px per side and `--dialog-viewport-block-gap` is 24 px per side. The ordinary height cap is the smallest of 900 px, 85% of the viewport and viewport height less both gaps. The Plan family retains its own 680 px cap. Adjust inner pane layout in the feature CSS. Check close, keyboard access, error visibility and the last action at constrained height and enlarged text. |
 | Footer hierarchy | Supply `leadingControl`, `footerControls` or `actions` when they have real operations. Use the existing action appearance and primary flags. A single action stays intrinsic. The peer allocator chooses equal widths, intrinsic widths or wrapped rows as available space changes. [Button adjustment guide](#adjust-buttons) |
 
@@ -204,6 +204,19 @@ Change the theme's default action and its hover fill together with `--on-accent`
 | Dashboard height, accent and intensity | Keep the approved dashboard reference tracks at their shared owner. The today stroke takes `--accent-indicator` and overlays the semantic cell fill. For heat levels change the applicable Classic theme base and weights as described below. |
 
 [Renderer measurements, captures and adjustment trial](phase-6/implementation-6-2/README.md)
+
+### Adjust Settings, History and Statistics
+
+The Settings reference values live together on `.dialog:has(.settings-panel)`. They inherit the shared window ceiling and focus treatment. At 1200 × 850, the ceiling gives a 980 × 722.5 px window. [Settings CSS](../renderer/settings/settings.css) · [Measured adjustments](phase-7/implementation-7-6/results.json)
+
+| Adjustment | Edit point and effect |
+| --- | --- |
+| Window and sidebar | `--dialog-width` and `--dialog-height` request 980 × 780 px. `--settings-sidebar` requests 190 px. Its track caps at 32% of available width. The vertical divider uses the shared separator width. |
+| Page and sections | `--settings-page-inset` starts at 24 px and narrows with the viewport. `--settings-section-gap` follows the density-dependent form group gap, 16/12 px. The sidebar and page scroll independently. |
+| Setting rows | `--settings-row-padding` starts at 8 px above and below each row. `--settings-row-gap` follows the related gap, 12/8 px. Native selects request 11.6 rem. At or below a 25 em page width, controls move beneath their labels. History uses the same page and row clearance. |
+| Statistics | The `.dialog:has(.statistics)` rule requests 980 × 680 px. Its workspace and range toolbar stays above the scrolling metric grid. The existing 720 px Statistics container rule controls the change to one column. [Statistics CSS](../renderer/progress/progress.css) |
+
+For a reversible trial, set properties on the open Settings dialog in DevTools, then remove those inline properties. The renderer review changed the window to 840 × 620, sidebar to 150, page inset to 16, section gap to 25, row padding to 11 and row gap to 18 px. Removing them restored the original rectangles. [Trial and screenshots](phase-7/implementation-7-6/README.md#measurements)
 
 ### Adjust Progress Reports
 
@@ -342,7 +355,7 @@ Run `npm run design-lab`, open **Components → Selection** and change the theme
 | Selected row stripe | Adjust the shared inset shadow on selected file rows, result options and pressed Inbox rows in `renderer/ui/shared.css`. Their feature styles own their surfaces. | Check a Ctrl-selected pair, the focused Inbox row and a result with input focus. |
 | Framed pending pick | In `renderer/plan/plan.css`, adjust the inset on an enabled pressed Plan option. Scope supporting ink to the item. The picker supplies New, In plan and the accessible description. | Check a wrapped title, its owner and status, a disabled member and an independently focused target. |
 | Connected seam and corners | In `renderer/ui/shared.css`, the preceding face removes its inline-end edge and compensates with padding. The following face owns inline-start. The active border and selected predecessor rule use `--accent-indicator`. | Measure both touching edges with first, middle and last active. Compare the independent connected-search seam. |
-| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics uses its window header, History its Settings page and Plan its picker row. D7 moved Inbox filtering into its cross-column toolbar menu. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
+| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics uses its filter toolbar, History its Settings page and Plan its picker row. D7 moved Inbox filtering into its cross-column toolbar menu. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
 
 Document navigation and Markdown mode switches have different source owners in `renderer/workspace/desk.js` and `renderer/document/document.js`. Settings navigation, score controls, music tracks, completion, commitments and native checked inputs retain their scoped rules. See the [migration inventory and rendered trials](phase-4h/implementation-review/README.md).
 

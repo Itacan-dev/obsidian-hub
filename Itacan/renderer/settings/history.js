@@ -8,16 +8,23 @@ import oathScope from '../../contracts/oath-scope.cjs';
 
 const empty={Tasks:'No task progress recorded.',Plans:'No historical plans.',Oaths:'No Oaths recorded for this year.',Activity:'No recent activity.'};
 
-function oathDetails(record) {
+function oathDetails(record,ctx,knownOwners) {
   const details=el('details');
   const pledged = record.pledgedEntries;
   const owners = pledged ? [...new Set(pledged.map(e=>e.owner))].join(' · ') : record.originalOwner || record.owner;
-  const routes=oathScope.historicalOathOwners(record).filter(Boolean).join(' · ');
-  details.append(el('summary','','Oath '+record.status+' · '+record.day),
-    el('p','muted',owners && routes!==owners?'Pledged in '+owners:owners),
-    el('p','',record.condition==='duration'?'Fixed duration':record.condition==='manual'?'Until ended':'Until selected tasks are complete'),
+  const routes=oathScope.historicalOathOwners(record).filter(Boolean);
+  details.append(el('summary','','Oath '+record.status+' · '+record.day));
+  if(owners)details.append(el('p','muted',routes.join(' · ')!==owners?'Pledged in '+owners:owners));
+  if(record.pledgePlanNote)details.append(el('p','',record.pledgePlanNote));
+  details.append(el('p','',record.minutes?record.minutes+' min pledged':record.condition==='duration'?'Fixed duration':record.condition==='manual'?'Until ended':'Until selected tasks are complete'),
     el('p','',pledged ? pledged.map(e=>e.label).join(' · ') : (record.selected || []).map(task=>task.title).join(' · ')),
     el('small','muted',record.activeMs==null?'Active time unknown':Math.round(record.activeMs/60000)+' min committed'));
+  const links=el('div','actions');
+  for(const path of new Set(routes)){
+    if(!record.removedWorkspace && knownOwners.includes(path) && ctx.allowsPath(path))
+      links.append(button('Open '+path,()=>ctx.openFolder(path),{appearance:'quiet'}));
+  }
+  if(links.childElementCount)details.append(links);
   return details;
 }
 
@@ -33,7 +40,7 @@ export function historyPage(panel,ctx,leaveForSource) {
   });
   let category='Tasks',limit=50;
   const sources={...ctx,openNote:(...args)=>leaveForSource(()=>ctx.openNote(...args)),openFolder:(...args)=>leaveForSource(()=>ctx.openFolder(...args))};
-  const filters=el('div','actions');
+  const filters=el('div','history-filters');
   const all='All workspaces';
   const owners=[...ctx.library.projects,...ctx.library.resources,...(ctx.library.extraResources || [])].map(w=>w.path);
   const initialScope=owners.includes(ctx.dashboardWorkspace)?ctx.dashboardWorkspace:all;
@@ -43,8 +50,10 @@ export function historyPage(panel,ctx,leaveForSource) {
   const thisYear=String(new Date().getFullYear());
   const years=[...new Set([thisYear,...ctx.oaths.history().map(r=>r.day?.slice(0,4)).filter(Boolean)])].sort().reverse();
   const year=field(filters,'Oath year','select',thisYear,years);
-  const list=el('div','history-records');
-  panel.append(el('h3','type-section','History'),choices.element,filters,list);
+  const list=el('div','history-records'),records=el('section','settings-section');
+  list.setAttribute('aria-label','Historical records');
+  records.append(el('h4','type-section','Records'),list);
+  panel.append(choices.element,filters,records);
   scope.onchange=year.onchange=reset;
   function reset() {limit=50;panel.scrollTop=0;render();}
   function render() {
@@ -66,7 +75,7 @@ export function historyPage(panel,ctx,leaveForSource) {
     }
     for (const [index,r] of rows.slice(0,limit).entries()) {
       const row=el('div','progress-row');
-      if (category==='Oaths') row.append(oathDetails(r));
+      if (category==='Oaths') row.append(oathDetails(r,sources,owners));
       else if (category==='Plans') {
         row.append(button(r.note || 'Plan · '+r.day,()=>openPlan(sources,r),{appearance:'quiet',variant:'type-body'}),
           el('small','muted',[r.day,new Date(r.finished).toLocaleTimeString(),r.reason,r.entries.length+(r.entries.length===1?' planned item':' planned items')].filter(Boolean).join(' · ')));
@@ -74,7 +83,8 @@ export function historyPage(panel,ctx,leaveForSource) {
         const label=eventLabel(r);
         const project=r.action.startsWith('project-');
         const sourceTask=r.taskId && ctx.tasks.find(r.taskId);
-        const available=!r.removed && (r.taskId?sourceTask && ctx.allowsTask(sourceTask):project || /\.md$/i.test(r.path));
+        const available=!r.removed && !r.removedWorkspace && (r.taskId?sourceTask && ctx.allowsTask(sourceTask):
+          ctx.allowsPath(project?r.owner:r.path) && (project || /\.md$/i.test(r.path)));
         async function open(){
           if (!r.taskId) return project?sources.openFolder(r.owner):sources.openNote(r.path,undefined,'','replace',r.owner);
           const activity=ctx.progress.activity();
@@ -87,6 +97,8 @@ export function historyPage(panel,ctx,leaveForSource) {
         }
         row.append(available?button(label,open,{appearance:'quiet',variant:'type-body'}):el('span','',label),
           el('small','muted',[r.owner,r.day,new Date(r.at).toLocaleTimeString()].join(' · ')));
+        if(r.recordedPath && r.recordedPath!==r.path)row.append(el('small','muted','Recorded at '+r.recordedPath));
+        if(r.removedWorkspace || r.removed)row.append(el('small','history-status',r.removedWorkspace?'Archived workspace':'Removed source'));
       }
       fragment.append(row);
     }

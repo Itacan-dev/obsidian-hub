@@ -50,6 +50,8 @@ The prototype opens Inbox-owned attachments in an Obsidian leaf through the capt
 
 ## Settings, History and Statistics
 
+Phase 7.6 implemented D9 against the production consumers below. The table records the starting point. The review documents the migrated owners, confirmed permission boundaries, physical inventory and metric labels. [Implementation and evidence](implementation-7-6/README.md)
+
 | Area | Implemented and verified | Existing work to adopt | Approved work still to build | Decision or deferral |
 | --- | --- | --- | --- | --- |
 | Settings | Phase 4 appearance preferences, editing preferences, guarded library switch, working local controls, real category transactions, and immediate portable Project sort and Home/workspace task grouping. | Keep the preference vocabulary and library/device boundary. Reuse the current immediate display write, rollback and focus pattern. Keep category Save/Cancel and delete checks. | Navigation is a row of commands. Many controls still edit a clone awaiting global Save. Build the stable text sidebar and scrolling pages, save valid ordinary choices immediately and preserve pending text until valid. Give shortcut reassignment/conflicts, destructive operations and restore defaults explicit, bounded handling. Replace the old global path after every caller has migrated. | Only show functional destinations. Today's Shortcuts, Music and Device overrides include real controls. Preserve access and data through migration. Future app shortcuts, Music UI, Atlas and an empty Oath page are outside scope. |

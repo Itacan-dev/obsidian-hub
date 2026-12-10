@@ -95,7 +95,7 @@ try {
   assert.equal(await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Plans'}).count(),0);
   assert.equal(await db('Statistics').count(),0);
   await db('Files & Data').click();await db('Switch library').click();await db('Keep Oath').click();
-  await db('Cancel').click();
+  await db('Close dialog').click();
   assert.equal((await disk()).oath.id,oath.id);
   await active.click();await db('Break Oath').click();
   await db('Keep Oath').click();assert.equal((await disk()).oath.id,oath.id);
@@ -104,7 +104,7 @@ try {
   await btn('Settings').click();await db('History').click();
   await dlg().getByRole('group',{name:'History category'}).getByRole('button',{name:'Oaths'}).click();
   await dlg().getByText(/^Oath broken ·/).waitFor();
-  await db('Cancel').click();
+  await db('Close dialog').click();
   const state=await disk();
   assert.equal(state.oath,null);
   assert.deepEqual(state.oathHistory.map(o=>o.status),['broken']);

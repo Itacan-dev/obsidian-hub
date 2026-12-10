@@ -276,10 +276,15 @@ async function start() {
     const selected = checked(id,file);
     return selected.relativePath(await selected.documentPath(file));
   });
-  handle('statistics-notes',id=>{
-    const selected = current(id);
-    if (!work?.latest || work.latest.oath?.status === 'active') throw Error('Library-wide Statistics are unavailable during an active Oath.');
-    return statisticsNotes(selected);
+  handle('statistics-notes',async id=>{
+    function permittedLibrary() {
+      const selected=current(id);
+      if (!work?.latest || work.latest.oath?.status === 'active') throw Error('Library-wide Statistics are unavailable during an active Oath.');
+      return selected;
+    }
+    const notes=await statisticsNotes(permittedLibrary());
+    permittedLibrary();
+    return notes;
   });
   handle('work-read', async id => {
     const store=currentWork(id);

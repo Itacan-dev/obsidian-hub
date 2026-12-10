@@ -18,6 +18,12 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 These rules apply across the standalone renderer. Their implementation references are the registry owners and the current service map. Verify them at change review by tracing an adjustment from its documented owner through representative consumers, and by running the checks for the affected workflow. The [registry](ui-conventions.md) records individual exceptions.
 
+## Settings and record browsing in Phase 7.6
+
+The shared dialog owns the header, focus trap and dismissal. Settings owns the sidebar, page and native preference controls. A field submits one patch to the existing settings command. A per-window promise queue orders writes, and the field reconciles to the latest authoritative value on completion. Updating a control preserves its DOM node, page and scroll position. Appearance still uses the Phase 4 theme mappings. The Files preview keeps its override on the current document session. [Settings](../renderer/settings/settings.js) · [Window and row dimensions](ui.md#adjust-settings-history-and-statistics) · [Persistence domains](architecture.md)
+
+Cover sets, website lists and shortcut maps are edited in nested dialogs. Bindings validate both the portable map and the effective map on the device. Categories keep their existing editor, artwork preview, default Resource folders and deletion checks. History uses the current route only when a source is available and permitted. Statistics reads the physical note inventory on demand and checks the library and Oath again before delivering an asynchronous result. Each metric describes its own source and filters. [Management dialogs](../renderer/settings/management.js) · [History](../renderer/settings/history.js) · [Statistics](../renderer/progress/statistics.js) · [Production verification](phase-7/implementation-7-6/README.md)
+
 ## Progress Report windows in Phase 7.5
 
 The report window owns its date typography. The report draft owns two independent values, a nullable numeric score and an editable reflection. The existing report transaction interprets an explicitly saved empty pair as removal. [Product approval](phase-7/implementation-7-5/README.md#final-product-approval)

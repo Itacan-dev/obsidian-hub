@@ -159,7 +159,8 @@ const related=el('div','settings-fields');
 field(related,'Filename','text','Western sampling station afternoon observations.md');
 field(related,'Task','text','Compare the afternoon readings at the western sampling station');
 const measuredSize=el('small','muted');
-const groups=el('div','settings-panel');
+const groups=el('div','settings-fields');
+groups.style.gap='var(--form-group-gap)';
 groups.append(dimensionActions,related);
 const measuredGaps=el('small','muted');
 measuredGaps.dataset.spacingGaps='';
@@ -177,7 +178,7 @@ const dimensionObserver=new ResizeObserver(()=>{
     return (index?'Compact':'Ordinary')+' minimum '+minimum+', rendered '+Number(control.getBoundingClientRect().height.toFixed(2))+' px';
   }).join(' · ');
 });
-for (const item of spacing.querySelectorAll('.space i,.actions button,.settings-panel,.settings-fields')) dimensionObserver.observe(item);
+for (const item of spacing.querySelectorAll('.space i,.actions button,.settings-fields')) dimensionObserver.observe(item);
 const surfaces=specimen(foundations,'Boundary geometry');
 surfaces.parentElement.id='boundary-specimen';
 const refreshBoundaries=showBoundaries(surfaces,heatmap.root);

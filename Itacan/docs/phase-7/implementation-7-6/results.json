@@ -1,0 +1,1905 @@
+{
+  "screens": {
+    "light-appearance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 661,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-editing": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-workspaces": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-tasks": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        1037.5,
+        288.9,
+        13,
+        13
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-shortcuts": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": null,
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-music": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-device": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": null,
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-history-tasks": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 3891,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-history-plans": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-history-oaths": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-history-activity": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 1738,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-statistics": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        85,
+        980,
+        680
+      ],
+      "nav": null,
+      "page": [
+        127,
+        272.5,
+        946,
+        475.5
+      ],
+      "header": [
+        127,
+        112,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 0,
+      "contentHeight": 1042,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-statistics-inventory": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        85,
+        980,
+        680
+      ],
+      "nav": null,
+      "page": [
+        127,
+        272.5,
+        946,
+        475.5
+      ],
+      "header": [
+        127,
+        112,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 567,
+      "contentHeight": 1042,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-constrained-appearance": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": [
+        33,
+        161.2,
+        132.5,
+        395.3
+      ],
+      "page": [
+        165.5,
+        161.2,
+        281.5,
+        395.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "row": [
+        179.9,
+        289.2,
+        250.1,
+        142.5
+      ],
+      "control": [
+        179.9,
+        380.7,
+        220.4,
+        43
+      ],
+      "rowPadding": "8px",
+      "rowGap": "8px",
+      "sectionGap": "12px",
+      "pageInset": "14.4px",
+      "top": 0,
+      "contentHeight": 1267,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-constrained-history": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": [
+        33,
+        161.2,
+        132.5,
+        395.3
+      ],
+      "page": [
+        165.5,
+        161.2,
+        281.5,
+        395.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "14.4px",
+      "top": 0,
+      "contentHeight": 476,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "light-constrained-statistics": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": null,
+      "page": [
+        33,
+        312.2,
+        414,
+        244.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        86.6
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 0,
+      "contentHeight": 1744,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-appearance": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 661,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-editing": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-workspaces": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-tasks": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        1037.5,
+        288.9,
+        13,
+        13
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-shortcuts": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": null,
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-music": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": [
+        882,
+        275.9,
+        174,
+        39
+      ],
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-device": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": [
+        341,
+        266.8,
+        715,
+        57.1
+      ],
+      "control": null,
+      "rowPadding": "8px",
+      "rowGap": "12px",
+      "sectionGap": "16px",
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-history-tasks": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 3891,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-history-plans": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-history-oaths": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 595,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-history-activity": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        63.8,
+        980,
+        722.5
+      ],
+      "nav": [
+        127,
+        174.1,
+        190,
+        595.2
+      ],
+      "page": [
+        317,
+        174.1,
+        756,
+        595.2
+      ],
+      "header": [
+        127,
+        90.8,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "24px",
+      "top": 0,
+      "contentHeight": 1738,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-statistics": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        85,
+        980,
+        680
+      ],
+      "nav": null,
+      "page": [
+        127,
+        272.5,
+        946,
+        475.5
+      ],
+      "header": [
+        127,
+        112,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 0,
+      "contentHeight": 1042,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-statistics-inventory": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "window": [
+        110,
+        85,
+        980,
+        680
+      ],
+      "nav": null,
+      "page": [
+        127,
+        272.5,
+        946,
+        475.5
+      ],
+      "header": [
+        127,
+        112,
+        946,
+        50.3
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 567,
+      "contentHeight": 1042,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-constrained-appearance": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": [
+        33,
+        161.2,
+        132.5,
+        395.3
+      ],
+      "page": [
+        165.5,
+        161.2,
+        281.5,
+        395.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "row": [
+        179.9,
+        289.2,
+        250.1,
+        142.5
+      ],
+      "control": [
+        179.9,
+        380.7,
+        220.4,
+        43
+      ],
+      "rowPadding": "8px",
+      "rowGap": "8px",
+      "sectionGap": "12px",
+      "pageInset": "14.4px",
+      "top": 0,
+      "contentHeight": 1267,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-constrained-history": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": [
+        33,
+        161.2,
+        132.5,
+        395.3
+      ],
+      "page": [
+        165.5,
+        161.2,
+        281.5,
+        395.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        62.7
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "14.4px",
+      "top": 0,
+      "contentHeight": 476,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    },
+    "dark-constrained-statistics": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "nav": null,
+      "page": [
+        33,
+        312.2,
+        414,
+        244.3
+      ],
+      "header": [
+        33,
+        73.5,
+        414,
+        86.6
+      ],
+      "row": null,
+      "control": null,
+      "rowPadding": null,
+      "rowGap": null,
+      "sectionGap": null,
+      "pageInset": "0px",
+      "top": 0,
+      "contentHeight": 1744,
+      "horizontal": 0,
+      "navHorizontal": 0,
+      "footer": false
+    }
+  },
+  "checks": {
+    "geometry": {
+      "base": {
+        "viewport": [
+          1200,
+          850
+        ],
+        "theme": "Classic Dark",
+        "text": "Standard",
+        "density": "Comfortable",
+        "window": [
+          110,
+          63.8,
+          980,
+          722.5
+        ],
+        "nav": [
+          127,
+          174.1,
+          190,
+          595.2
+        ],
+        "page": [
+          317,
+          174.1,
+          756,
+          595.2
+        ],
+        "header": [
+          127,
+          90.8,
+          946,
+          50.3
+        ],
+        "row": [
+          341,
+          266.8,
+          715,
+          57.1
+        ],
+        "control": [
+          882,
+          275.9,
+          174,
+          39
+        ],
+        "rowPadding": "8px",
+        "rowGap": "12px",
+        "sectionGap": "16px",
+        "pageInset": "24px",
+        "top": 0,
+        "contentHeight": 661,
+        "horizontal": 0,
+        "navHorizontal": 0,
+        "footer": false
+      },
+      "trial": {
+        "viewport": [
+          1200,
+          850
+        ],
+        "theme": "Classic Dark",
+        "text": "Standard",
+        "density": "Comfortable",
+        "window": [
+          180,
+          115,
+          840,
+          620
+        ],
+        "nav": [
+          197,
+          225.3,
+          150,
+          492.7
+        ],
+        "page": [
+          347,
+          225.3,
+          656,
+          492.7
+        ],
+        "header": [
+          197,
+          142,
+          806,
+          50.3
+        ],
+        "row": [
+          363,
+          327.1,
+          623,
+          63.1
+        ],
+        "control": [
+          812,
+          339.1,
+          174,
+          39
+        ],
+        "rowPadding": "11px",
+        "rowGap": "18px",
+        "sectionGap": "25px",
+        "pageInset": "16px",
+        "top": 0,
+        "contentHeight": 731,
+        "horizontal": 0,
+        "navHorizontal": 0,
+        "footer": false
+      },
+      "restored": true
+    },
+    "failedWrite": "Accent colour could not be saved. The library work file is missing. Restore it or wait for synchronization, then retry.",
+    "preferences": {
+      "portable": {
+        "theme": "Classic Dark",
+        "accent": "Blue",
+        "textSize": "Large",
+        "density": "Compact",
+        "motion": "Reduced",
+        "editorMode": "source",
+        "saveMode": "manual",
+        "readingWidth": "Narrow",
+        "projectSort": "Category",
+        "homeTaskGrouping": "Workspace",
+        "workspaceTaskGrouping": "Due date",
+        "filesPreviewOpen": false,
+        "musicEnabled": true
+      },
+      "rapidAccent": [
+        "Forest",
+        "Amber",
+        "Blue"
+      ],
+      "rollback": "Blue",
+      "retry": "Plum",
+      "cover": {
+        "art": "research",
+        "path": "",
+        "position": 61
+      },
+      "websites": [
+        {
+          "label": "Survey catalogue",
+          "url": "https://example.invalid/surveys"
+        },
+        {
+          "label": "Tidal charts",
+          "url": "https://example.invalid/tides"
+        }
+      ],
+      "portableBinding": "Mod+Alt+I",
+      "localOverride": "Mod+Alt+J",
+      "categories": [
+        "Field studies",
+        "Conservation",
+        "Wetlands"
+      ],
+      "shortcutsAndSitesTransactional": true,
+      "guardedCategoryDelete": true,
+      "localLauncher": true,
+      "musicPlayer": true,
+      "previewOverride": "Projects/River transects",
+      "scopedDefaults": [
+        "Appearance",
+        "Editing",
+        "Workspaces",
+        "Tasks",
+        "Files & Data",
+        "Shortcuts",
+        "Device overrides",
+        "Music"
+      ]
+    },
+    "restart": {
+      "libraryAppearance": true,
+      "libraryEditing": true,
+      "deviceOverride": true,
+      "previewOverrideCleared": true
+    },
+    "freshDevice": {
+      "libraryAppearance": true,
+      "libraryEditing": true,
+      "deviceOverride": false,
+      "previewOverrideCleared": false
+    },
+    "history": {
+      "taskRowsAfterPaging": 68,
+      "taskFocus": true,
+      "planOccurrence": "10de7899-d913-4a93-8070-dfc7040cd2bf",
+      "oathYearAndCapturedOwners": true,
+      "archivedRowsHadNoCommands": true,
+      "movedSource": "Resources/Research/Water-level archive.md",
+      "dirtyDocumentGuard": true
+    },
+    "statistics": {
+      "ranges": {
+        "7 days": {
+          "dates": "2026-12-04 — 2026-12-10",
+          "comparison": "Projects 4 pts · Resources 11 pts"
+        },
+        "30 days": {
+          "dates": "2026-11-11 — 2026-12-10",
+          "comparison": "Projects 4 pts · Resources 11 pts"
+        },
+        "3 months": {
+          "dates": "2026-09-11 — 2026-12-10",
+          "comparison": "Projects 4 pts · Resources 11 pts"
+        },
+        "1 year": {
+          "dates": "2025-12-11 — 2026-12-10",
+          "comparison": "Projects 4 pts · Resources 11 pts"
+        },
+        "All time": {
+          "dates": "2025-11-18 — 2026-12-10",
+          "comparison": "Projects 4 pts · Resources 11 pts"
+        }
+      },
+      "options": [
+        "All workspaces",
+        "Projects/Marsh survey",
+        "Projects/River transects",
+        "Resources/Knowledge",
+        "Resources/Research",
+        "Resources/Explorations",
+        "Resources/Inspiration",
+        "Resources/Literature",
+        "Resources/Survey maps",
+        "Resources/Watershed"
+      ],
+      "notes": 16,
+      "additionalFolderNotes": 2,
+      "attachedPhysicalCount": 1,
+      "twoResourceIdentities": true,
+      "emptyScope": true,
+      "projectInventoryIndependent": true,
+      "scopedOathMinutes": 1,
+      "returnFocus": true
+    },
+    "restrictions": [
+      {
+        "fulfilled": false,
+        "gates": {
+          "statistics": "Library-wide Statistics are unavailable during an active Oath.",
+          "external": "Finish or break the active Oath before opening an external shortcut.",
+          "attached": "Resources/Research/Field attachments/Field protocol.md",
+          "outside": "This item is outside your active Oath."
+        },
+        "guardKeptOath": true
+      },
+      {
+        "fulfilled": true,
+        "gates": {
+          "statistics": "Library-wide Statistics are unavailable during an active Oath.",
+          "external": "Finish or break the active Oath before opening an external shortcut.",
+          "attached": "Resources/Research/Field attachments/Field protocol.md",
+          "outside": "This item is outside your active Oath."
+        },
+        "guardKeptOath": true
+      }
+    ],
+    "pendingInventoryDenial": "Library-wide Statistics are unavailable during an active Oath.",
+    "switching": {
+      "destination": "Second library",
+      "returned": "Field library",
+      "emptyLibrary": true
+    }
+  },
+  "rendererErrors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "8077ba88e776fd9bb76c063edb8b55100025ace0ad68aab1bf5d9786c58a91c3",
+    "app.css": "bf897eea9558293aaee043e491ca6bbe9ad85b337c9210fa16b7cf8997699fd2",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

@@ -2,6 +2,18 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Phase 7.6 · Settings, History and Statistics
+
+D9 is implemented for Product review. Its ordinary destination list contains Appearance, Editing, Workspaces, Tasks, Files & Data, Shortcuts, Music, Device overrides and History. Statistics opens its dedicated window. [Production gallery and verification](phase-7/implementation-7-6/README.md)
+
+| Convention | Production application |
+| --- | --- |
+| D9, working windows, INPUT | A persistent text sidebar and vertical rule frame a separately scrolling page. Each setting pairs an identified native control with its label and description. Narrow pages put the control below its description. Both Classic themes use their approved system typeface. |
+| D9, preference ownership | Valid ordinary controls commit individually to the portable library. A rejected write restores the committed value and offers Retry. Restore defaults names its scope before applying it. Files keeps its per-workspace session override. |
+| D9, management | Categories, artwork, associations, cover sets, website lists and keyboard reassignment have explicit local transactions. Device overrides take precedence over library bindings. Installed application launchers belong to the device. Switching libraries goes through the document and Oath guards. |
+| D9, History | Tasks, Plans, Oaths and Activity retain their stored records, scope, chronological order, disclosures and paging. The original pledge and captured file identity are preserved alongside permitted current routes. An active or fulfilled-but-continuing Oath restricts History. |
+| D9, Statistics | The footerless viewer identifies the scope and period of each metric. Physical note inventory counts additional Resources, including separately present Research and Literature, once per physical document. Statistics requires unrestricted library access. |
+
 ## Phase 7.5 · Progress reports
 
 Product approved D3, the report implementation and its reference dimensions. The report date uses a dedicated typography role. [Final renderer evidence](phase-7/implementation-7-5/README.md#final-product-approval)

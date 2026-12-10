@@ -16,6 +16,7 @@ import './tasks/tasks.css';
 import './capture/capture.css';
 import './plan/plan.css';
 import './progress/progress.css';
+import './settings/settings.css';
 import './ui/panel-expansion.css';
 
 import { recoveryView } from './workspace/recovery.js';

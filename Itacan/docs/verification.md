@@ -2,7 +2,13 @@
 
 **Phase 6 is formally closed.** Product accepted the final presentation revision `e2843fea5e85050982c206a4c0ec7e9b652834ee`. The closure record indexes the batch-specific production checks, screenshots and normal-launcher comparisons and distinguishes the controlled Agenda proof from everyday functionality. [Phase 6 evidence, source correspondence and qualifications](phase-6/README.md)
 
+## Phase 7.6 Settings, History and Statistics
+
+The offline production review exercised all ordinary preference families, scoped defaults, transactional management, a failed write and retry, process restart, a fresh device profile, archived and moved History sources and all five Statistics ranges. Both active and fulfilled-but-continuing Oaths blocked Statistics, including an inventory read crossing the signing boundary. Thirty-four screenshots and the reversible trial cover both Classic themes. The historical navigation-close timeout recurred after the local configuration operations. [Settings gallery, measurements and qualifications](phase-7/implementation-7-6/README.md)
+
 ## Phase 7.5 Progress reports
+
+Product approved the final presentation and reference dimensions. The report-specific date role and independent zero/unset/reflection behavior passed the focused two-theme review at `c342d84`. [Final verification](phase-7/implementation-7-5/README.md#final-product-approval)
 
 The production editor, viewer, conditional offers, historical snapshots, archived occurrences, count and intensity updates, and active and continuing Oath scopes passed the focused offline renderer review. The evidence includes sixteen matched screenshots and a reversible geometry trial. The production build, all 81 domain and foundation tests and the existing offline desktop workflow passed. [Report review and qualifications](phase-7/implementation-7-5/README.md)
 

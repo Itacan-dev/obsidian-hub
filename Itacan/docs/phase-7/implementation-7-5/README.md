@@ -4,7 +4,7 @@
 
 Product approved the report editor, viewer, offer behavior and reference dimensions. The final refinement promotes the right-aligned date and keeps the reflection editable at zero. In both Classic themes the date measured 16 px at weight 700 and ended flush with its title region. A reversible local trial reached 21 px. All five ratings toggled to unset with the reflection intact. Cancel preserved the saved row. Explicit Save persisted zero, an unrated reflection and finally removal of the emptied row. Historical evidence matched throughout the edit and the date chooser opened the requested day. [Light viewer](refinement/light-viewer.png) · [Dark viewer](refinement/dark-viewer.png) · [Light zero rating](refinement/light-zero.png) · [Dark zero rating](refinement/dark-zero.png) · [Measurements](refinement/results.json) · [Focused driver](refinement/review.mjs)
 
-The following implementation record and its original screenshots describe the preceding review candidate.
+The following implementation record, sixteen original screenshots and original workflow driver describe commit `3f5f896`. The final four captures and focused driver above describe `c342d84`.
 
 **Ready for Product review.** Creating, editing and reading a Progress Report now share the workspace identity, rating and recorded-work presentation. Editing an earlier day changes the authored rating or reflection while preserving its saved evidence. The Phase 7.4 final approval is recorded separately at `f9f6e2b`. [D3 specification](../../phase-5/reconciliation/product-specification.md#d3-progress-report-creationeditview) · [Consumer audit](../consumer-audit.md#progress-report-creation-editing-and-viewing) · [Convention registry](../../ui-conventions.md#phase-75--progress-reports)
 

@@ -60,7 +60,7 @@ async function chooseTheme(){
   await click('Settings',page);
   for(const [field,value] of [['Theme','Classic Dark'],['Density','Compact'],['Text size','Large']])
     await dlg().getByLabel(field,{exact:true}).selectOption({label:value});
-  await click('Save settings');
+  await click('Close dialog');
 }
 async function closeWindow(){await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].close());}
 async function makeOath(ids,minutes){
@@ -189,7 +189,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   const ended=await disk();assert.equal(ended.oathHistory[0].activeMs,60000);
   assert.equal(ended.history.filter(p=>p.reason==='Never activated').length,1);
   await click('Settings',page);await click('History');await click('Oaths');await dlg().locator('.history-records summary').first().click();await shot('oath-history');
-  await click('Cancel');
+  await click('Close dialog');
   // A second enrollment exercises deliberate window close all the way to process exit.
   await click('Planner',page);
   const activeCard=dlg().locator('article.plan-card').filter({hasText:'Active Plan'});

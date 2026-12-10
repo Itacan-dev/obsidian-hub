@@ -346,7 +346,7 @@ try {
   assert.ok(await dialog().locator('.progress-row').count()>0);
   await measure('openStatistics',async()=>{await db('Statistics').click();await dialog().getByText('Work distribution').waitFor();});
   await db('7 days').click();await dialog().getByLabel('Statistics workspace').selectOption('Projects/Experiment');
-  await dialog().getByText(/3 pts/).first().waitFor();await db('Close dialog').click();await db('Cancel').click();
+  await dialog().getByText(/3 pts/).first().waitFor();await db('Close dialog').click();await db('Close dialog').click();
   await btn('Workspace').click();await page.locator('.workspace .progress-panel h2').waitFor();
   await btn('Last File').click(); const active=page.locator('.selected-pane');
   // A deliberate return to read a document is eligible even without another edit.
@@ -494,7 +494,7 @@ try {
   if (!await btn('Home').isDisabled()) await btn('Home').click();
   await btn('Settings').click();await db('Editing').click();
   await dialog().getByLabel('Saving',{exact:true}).selectOption('manual');
-  await db('Save settings').click();
+  await db('Close dialog').click();
   await btn('Forest survey').click();
   await page.getByRole('combobox',{name:'Search this project'}).fill('Undo after remount');
   await page.getByRole('option',{name:/Session.md.*Undo after remount/}).click();

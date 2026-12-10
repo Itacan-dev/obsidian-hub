@@ -43,7 +43,7 @@ try {
       await button('Settings').click();
       for (const [label,value] of Object.entries({Theme:theme,'Accent colour':accent,Density:density,'Text size':textSize}))
         await page.getByLabel(label,{exact:true}).selectOption(value);
-      await button('Save settings').click();
+      await button('Close dialog').click();
       await button('New project').click();
       await page.mouse.move(0,0);
       await page.evaluate(()=>document.fonts.ready);
@@ -67,7 +67,7 @@ try {
   await page.getByLabel('Motion',{exact:true}).selectOption('Reduced');
   await button('Editing').click();
   await page.getByLabel('Reading width',{exact:true}).selectOption('Narrow');
-  await button('Save settings').click();
+  await button('Close dialog').click();
   await page.getByRole('dialog').waitFor({state:'detached'});
   await closeApp();
   await writeFile(path.join(library,'Resources/Research/Field log.md'),'# Field log\n\nTwo readings recorded.');
@@ -89,7 +89,7 @@ try {
       await button('Settings').click();
       await button('Editing').click();
       await page.getByLabel('Reading width',{exact:true}).selectOption(width);
-      await button('Save settings').click();
+      await button('Close dialog').click();
       await page.getByRole('dialog').waitFor({state:'detached'});
     }
     assert.equal(await title.evaluate(node=>getComputedStyle(node).maxWidth),pixels);

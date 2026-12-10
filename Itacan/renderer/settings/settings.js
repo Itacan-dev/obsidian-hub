@@ -2,15 +2,13 @@ import { bindAppearance } from '../ui/appearance.js';
 import preferences from '../../contracts/preferences.cjs';
 import { el, button, report } from '../ui/elements.js';
 import { showDialog,confirmAction } from '../ui/dialog.js';
-import { field } from '../ui/field.js';
+import { checkTarget } from '../ui/field.js';
 import { projectCategorySettings } from '../home/categories.js';
-import { pickPath } from '../ui/forms.js';
+import { checkBindings,editBindings,editCovers,editWebsites } from './management.js';
 import { hasTaskWorkspaceGroups } from '../tasks/task-presentation.js';
 import { historyPage } from './history.js';
 
-const {defaults,choices,shortcuts,periods,coverArt} = preferences;
-const appearance = {theme:'Theme',accent:'Accent colour',textSize:'Text size',density:'Density',motion:'Motion',readingWidth:'Reading width',
-  editorMode:'Default document mode',saveMode:'Saving'};
+const {defaults,choices,shortcuts,coverArt} = preferences;
 const applyAppearance = bindAppearance(document.documentElement);
 applyAppearance(defaults);
 let coverTimer;
@@ -18,12 +16,12 @@ let devicePreferences={};
 let loadingDevice;
 function loadDevice() {
   loadingDevice ||= window.itacan.readDevicePreferences().then(values=>{devicePreferences=values;})
-    .catch(error=>{loadingDevice=null;report(error);});
+    .catch(error=>{loadingDevice=null;throw error;});
   return loadingDevice;
 }
 export function applyPreferences(values,session) {
   applyAppearance(values);
-  if(session)void loadDevice();
+  if(session)void loadDevice().catch(report);
   const root = document.documentElement;
   const now = new Date();
   const hour = now.getHours();
@@ -71,231 +69,270 @@ export function matchCommand(event, settings) {
   return null;
 }
 
+const pages={
+  Appearance:'Choose the look and spacing of this library.',
+  Editing:'Set how documents open, read and save.',
+  Workspaces:'Organize Projects and manage their categories.',
+  Tasks:'Choose how open tasks are grouped on dashboards.',
+  'Files & Data':'Manage the Files preview and the current library.',
+  Shortcuts:'Manage keyboard commands and website shortcuts for this library.',
+  Music:'Play audio stored in your Projects and Resources.',
+  'Device overrides':'Manage keyboard overrides and application launchers on this device.',
+  History:'Browse recorded tasks, Plan occurrences, Oaths and activity.'
+};
+const preferenceRows={
+  theme:['Theme','Choose the appearance of the interface.'],
+  accent:['Accent colour','Applies to selected controls and principal actions.'],
+  textSize:['Text size','Scales interface and document text.'],
+  density:['Density','Adjusts the spacing between related controls.'],
+  motion:['Motion','Follow your system preference or reduce movement.'],
+  editorMode:['Default document mode','Used when opening a document without a saved mode.'],
+  saveMode:['Saving','Automatic saving writes after a short pause.'],
+  readingWidth:['Reading width','Sets the maximum line width of document prose.'],
+  projectSort:['Project sorting','Custom preserves your order within each Project status.'],
+  homeTaskGrouping:['Home task grouping','Workspace grouping requires open tasks in multiple workspaces.'],
+  workspaceTaskGrouping:['Workspace task grouping','Shared by Project and Resource dashboards.'],
+  filesPreviewOpen:['Show preview in expanded Files','Each workspace can override this default for the current session.'],
+  musicEnabled:['Local music player','Allow playback from the library playlist.']
+};
+const ordinaryDefaults={...defaults,musicEnabled:false};
+
 export async function settingsDialog(ctx,initial='Appearance') {
-  await loadDevice();
-  const localBindings={...devicePreferences.shortcuts};
-  const values = structuredClone({...defaults,...ctx.settings.preferences()});
-  const body = el('div','settings-panel');
-  const sections = el('nav','actions'); sections.setAttribute('aria-label','Settings sections');
-  const panel = el('section','settings-fields');
-  body.append(sections,panel);
-  const tabs = ['Appearance','Editing','Workspaces','Tasks','Files & Data','Shortcuts','Music','Device overrides','History'];
-  const controls = new Map();
-  let page = initial;
-  let switching = false;
-  let displayWrite;
-  for (const name of tabs) {
-    const control = button(name,()=>show(name),{appearance:'quiet'});
-    controls.set(name,control); sections.append(control);
+  // A damaged device file must not prevent use of the portable settings or library switch.
+  await loadDevice().catch(()=>{});
+  const body=el('div','settings-panel');
+  const nav=el('nav','settings-navigation');nav.setAttribute('aria-label','Settings sections');
+  const panel=el('section','settings-page');panel.tabIndex=-1;
+  body.append(nav,panel);
+  const controls=new Map(),fields=new Map(),pending=new Map(),failures=new Map();
+  let page,section,switching=false,tail=Promise.resolve();
+  const prefs=()=>ctx.settings.preferences();
+  const restricted=()=>ctx.oaths.current()?.status==='active';
+
+  // Serialize changes in interaction order. Only the latest request for a field may reconcile its UI.
+  function write(changes) {
+    const operation=tail.then(()=>ctx.settings.save(changes));
+    tail=operation.catch(()=>{});
+    return operation;
+  }
+  function displayValue(key){return pending.get(key)?.value ?? prefs()[key] ?? ordinaryDefaults[key];}
+  function refreshField(key){
+    const entry=fields.get(key);
+    if(!entry)return;
+    const value=displayValue(key);
+    if(entry.input.type==='checkbox')entry.input.checked=value;
+    else entry.input.value=key==='musicEnabled'?(value?'Enabled':'Off'):value;
+    const failed=failures.get(key);
+    entry.error.hidden=!failed;
+    entry.message.textContent=failed?.message || '';
+  }
+  async function change(key,value){
+    const request={value};
+    pending.set(key,request);failures.delete(key);refreshField(key);
+    try {await write({[key]:value});}
+    catch(error){
+      if(pending.get(key)===request)failures.set(key,{value,message:preferenceRows[key][0]+' could not be saved. '+error.message});
+    } finally {
+      if(pending.get(key)===request){pending.delete(key);refreshField(key);}
+    }
+  }
+
+  function group(title) {
+    section=el('section','settings-section');
+    section.append(el('h4','type-section',title));panel.append(section);
+  }
+  function row(label,description,control) {
+    const line=el('div','setting-row'),copy=el('div','setting-copy'),title=el('strong','type-control',label);
+    copy.append(title);
+    if(description){
+      const detail=el('p','muted type-support',description);
+      detail.id='setting-'+crypto.randomUUID();copy.append(detail);
+      if(control.matches('input,select'))control.setAttribute('aria-describedby',detail.id);
+    }
+    if(control.matches('input,select')){
+      const id='input-'+crypto.randomUUID(),labelNode=el('label','type-control',label);
+      labelNode.htmlFor=id;control.id=id;title.replaceWith(labelNode);
+    }
+    line.append(copy,control.type==='checkbox'?checkTarget(control):control);
+    section.append(line);
+    return line;
+  }
+  function preference(key,options=choices[key]) {
+    const [label,description]=preferenceRows[key];
+    const input=el(options?'select':'input',options?'text-input':'');input.setAttribute('aria-label',label);
+    if(options)for(const value of options)input.add(new Option(value,value));
+    else input.type='checkbox';
+    input.onchange=()=>void change(key,input.type==='checkbox'?input.checked:key==='musicEnabled'?input.value==='Enabled':input.value);
+    const line=row(label,description,input);
+    const error=el('div','setting-error'),message=el('span','setting-error-message');
+    message.setAttribute('role','alert');
+    error.append(message,button('Retry',()=>{input.focus({preventScroll:true});return change(key,failures.get(key).value);}));
+    line.append(error);fields.set(key,{input,error,message});refreshField(key);
+    return input;
+  }
+  function resetButton(keys,description,apply){
+    const reset=button('Restore defaults',async()=>{
+      if(!await confirmAction('Restore '+page+' defaults?',description,'Restore defaults'))return;
+      await tail;
+      if(apply)await apply();
+      else {
+        await write(Object.fromEntries(keys.map(key=>[key,ordinaryDefaults[key]])));
+        for(const key of keys){failures.delete(key);refreshField(key);}
+      }
+      const error=body.closest('form')?.querySelector(':scope > .form-error');
+      if(error)error.textContent='';
+    },{appearance:'quiet'});
+    panel.append(reset);
+  }
+  function keyboard(local){
+    group(local?'Keyboard overrides':'Keyboard shortcuts');
+    const portable=()=>prefs().shortcuts || {};
+    const save=async draft=>{
+      await loadDevice();
+      checkBindings(local?portable():draft,local?draft:devicePreferences.shortcuts || {});
+      if(local)devicePreferences=await window.itacan.saveDevicePreferences({shortcuts:draft});
+      else await write({shortcuts:draft});
+    };
+    const manage=button(local?'Edit overrides':'Edit bindings',async()=>{
+      await loadDevice();
+      if(await editBindings(local,portable(),devicePreferences.shortcuts || {},eventBinding,save))refresh();
+    });
+    row(local?'Device bindings':'Library bindings',local?'An override takes precedence over the portable binding.':'Bindings travel with the library.',manage);
+    const values=new Map();
+    for(const [key,[label]] of Object.entries(shortcuts)){
+      const value=el('kbd','binding-value');row(label,'',value);values.set(key,value);
+    }
+    function refresh(){
+      for(const [key,element] of values){
+        const portableKey=portable()[key] || shortcuts[key][1];
+        if(local && !loadingDevice)element.textContent='Unavailable';
+        else element.textContent=local?(devicePreferences.shortcuts?.[key] || 'Library · '+portableKey):portableKey;
+      }
+    }
+    refresh();
+    return async()=>{await save({});refresh();};
+  }
+  function websites(){
+    group('Website shortcuts');
+    const edit=button('Manage websites',async()=>{if(await editWebsites(ctx,write))draw();});
+    row('Saved websites','Open a saved address in the system browser.',edit);
+    const links=el('div','settings-websites');section.append(links);
+    function draw(){
+      links.replaceChildren();
+      for(const site of prefs().websites || [])links.append(button(site.label,()=>window.itacan.openWebLink(site.url),{appearance:'quiet'}));
+    }
+    draw();
+  }
+  function applications(){
+    group('Local applications');
+    const list=el('div','settings-apps');
+    const choose=button('Choose application',async()=>draw(await window.itacan.chooseDeviceApp()));
+    row('Installed applications','Save an application on this device to launch it from here.',choose);section.append(list);
+    function draw(apps){
+      list.replaceChildren();
+      for(const app of apps){
+        const line=el('div','section-heading');
+        const remove=button('Remove',async()=>{
+          if(await confirmAction('Remove application shortcut?',app.label+' will be removed from this device’s launcher list.','Remove',{destructive:true})){
+            draw(await window.itacan.removeDeviceApp(app.id));choose.focus();
+          }
+        },{appearance:'destructive-entry'});
+        remove.setAttribute('aria-label','Remove '+app.label);
+        line.append(button(app.label,()=>window.itacan.launchDeviceApp(app.id)),remove);list.append(line);
+      }
+      if(!apps.length)list.append(el('p','muted','No applications configured.'));
+    }
+    return window.itacan.listDeviceApps().then(draw);
+  }
+  async function switchLibrary(){
+    const dialog=body.closest('dialog'),form=body.closest('form'),trigger=document.activeElement;
+    switching=true;form.inert=true;
+    try{await tail;if(await ctx.chooseLibrary())dialog.close();}
+    finally{switching=false;form.inert=false;if(dialog.open)trigger.focus({preventScroll:true});}
+  }
+  async function leaveForSource(open){
+    await tail;
+    const opened=await open();
+    if(opened)body.closest('dialog')?.close();
+    return opened;
+  }
+  function show(name){
+    page=name;fields.clear();panel.replaceChildren();panel.scrollTop=0;
+    for(const [key,control] of controls){
+      if(key===page)control.setAttribute('aria-current','page');
+      else control.removeAttribute('aria-current');
+    }
+    const heading=el('h3','type-panel',name);
+    heading.id='settings-page-'+crypto.randomUUID();panel.setAttribute('aria-labelledby',heading.id);
+    const intro=el('header','settings-page-heading');intro.append(heading,el('p','muted',pages[name]));panel.append(intro);
+    if(name==='Appearance'){
+      group('Colour');preference('theme');preference('accent');
+      group('Type and spacing');row('Interface font','The Classic themes use the platform interface family.',el('span','type-support','System sans serif'));
+      preference('textSize');preference('density');preference('motion');
+      group('Home covers');row('Time of day','Set the artwork and position for each part of the day.',button('Edit covers',()=>editCovers(ctx,write)));
+      resetButton(['theme','accent','textSize','density','motion'],'Restore Classic Light, theme-default accent, Standard text, Comfortable density and System motion. Your Home covers are kept.');
+    } else if(name==='Editing'){
+      group('Documents');preference('editorMode');preference('saveMode');preference('readingWidth');
+      resetButton(['editorMode','saveMode','readingWidth'],'Restore Read mode, automatic saving and Standard reading width.');
+    } else if(name==='Workspaces'){
+      group('Project order');preference('projectSort');panel.append(projectCategorySettings(ctx));
+      resetButton(['projectSort'],'Restore Custom Project sorting. Categories, folders, artwork and Project order are kept.');
+    } else if(name==='Tasks'){
+      group('Dashboard grouping');
+      const eligible=hasTaskWorkspaceGroups(ctx),saved=displayValue('homeTaskGrouping');
+      const home=preference('homeTaskGrouping',eligible || saved==='Workspace'?choices.homeTaskGrouping:choices.workspaceTaskGrouping);
+      if(!eligible && saved==='Workspace')home.querySelector('option[value="Workspace"]').disabled=true;
+      preference('workspaceTaskGrouping');
+      resetButton(['homeTaskGrouping','workspaceTaskGrouping'],'Restore No grouping on Home and all workspace dashboards.');
+    } else if(name==='Files & Data'){
+      group('Files');preference('filesPreviewOpen');
+      group('Library');row('Current library',ctx.library.name,button('Switch library',switchLibrary));
+      resetButton(['filesPreviewOpen'],'Show the preview by default in expanded Files. Existing workspace session choices are kept.');
+    } else if(name==='Music'){
+      group('Playback');preference('musicEnabled',['Off','Enabled']);section.append(ctx.musicControl);
+      resetButton(['musicEnabled'],'Turn off the local music player. The playlist and volume are kept.');
+    } else if(name==='Shortcuts'){
+      const reset=keyboard(false);websites();resetButton([],'Restore the six library keyboard bindings. Websites and device overrides are kept.',reset);
+    } else if(name==='Device overrides'){
+      const reset=keyboard(true);const loaded=applications();
+      resetButton([],'Clear this device’s keyboard overrides. Library bindings and local application launchers are kept.',reset);
+      return loaded;
+    } else if(name==='History')historyPage(panel,ctx,leaveForSource);
+  }
+  for(const name of Object.keys(pages)){
+    const control=button(name,()=>show(name),{appearance:'quiet'});
+    controls.set(name,control);nav.append(control);
   }
   const stats=button('Statistics',async()=>{
-    if(ctx.oaths.current()?.status==='active')throw Error('Library-wide Statistics are unavailable during an active Oath.');
+    if(restricted())throw Error('Library-wide Statistics are unavailable during an active Oath.');
     const {statistics}=await import('../progress/statistics.js');
     return statistics(ctx);
   },{appearance:'quiet'});
-  stats.hidden=ctx.oaths.current()?.status==='active';
-  sections.append(stats);
-  const draft=()=>JSON.stringify([values,localBindings]);
-  const initialDraft=draft();
-  async function leaveForSource(open) {
-    if (draft()!==initialDraft && !await confirmAction('Discard unsaved Settings edits?','Opening this history source closes Settings.','Discard and open',{destructive:true})) return false;
-    const opened=await open();
-    if (opened) body.closest('dialog')?.close();
-    return opened;
+  nav.append(stats);
+  nav.onkeydown=event=>{
+    const visible=[...nav.children].filter(b=>!b.hidden),at=visible.indexOf(event.target);
+    if(at<0)return;
+    const index={ArrowDown:(at+1)%visible.length,ArrowUp:(at+visible.length-1)%visible.length,Home:0,End:visible.length-1}[event.key];
+    if(index!==undefined){event.preventDefault();visible[index].focus();}
+  };
+  const scope=()=>restricted()?JSON.stringify(ctx.oathOwners()):'';
+  let previous=scope();
+  function permissions(){
+    stats.hidden=restricted();
+    const next=scope();
+    if(next!==previous && page==='History')show(page);
+    previous=next;
   }
-  function preference(key) {
-    const input = field(panel,appearance[key],'select',values[key],choices[key]);
-    input.onchange = () => { values[key] = input.value; };
-  }
-  async function saveDisplay(changes) {
-    if (displayWrite) await displayWrite;
-    body.inert = true;
-    try {
-      displayWrite = ctx.settings.save(changes);
-      await displayWrite;
-      const error = body.closest('form')?.querySelector('.form-error');
-      if (error) error.textContent = '';
-    } finally {
-      displayWrite = null;
-      body.inert = false;
-    }
-  }
-  function displayChoice(key,label,options=choices[key]) {
-    const saved=()=>ctx.settings.preferences()[key] ?? defaults[key];
-    const selected=()=>options.includes(saved()) ? saved() : defaults[key];
-    const input=field(panel,label,'select',selected(),options);
-    input.onchange=async()=>{
-      try { await saveDisplay({[key]:input.value}); }
-      catch(error){ input.value=selected(); report(error); }
-      if (input.isConnected && !body.closest('form').inert) input.focus({preventScroll:true});
-    };
-    return input;
-  }
-  function covers() {
-    const host = el('details');
-    host.append(el('summary','','Home covers'));
-    for (const period of periods) {
-      const cover = values.covers?.[period] || {art:'horizon',path:'',position:47};
-      const edit=changes=>{(values.covers ||= {})[period]=Object.assign(cover,changes);};
-      const group = el('fieldset','settings-cover');
-      group.append(el('legend','',period));
-      const art = field(group,'Bundled image','select',cover.art,coverArt);
-      art.onchange = () => edit({art:art.value});
-      const file = el('span','muted',cover.path || 'Using bundled image');
-      const choose = button('Choose library image',async()=>{
-        const path = await pickPath(ctx,'Choose library image','image','');
-        if (!path) return;
-        if (!/\.(png|jpe?g|webp|gif|avif)$/i.test(path)) throw Error('Choose a PNG, JPEG, WebP, GIF or AVIF image.');
-        edit({path});file.textContent=path;
-      });
-      group.append(file,choose,button('Use bundled image',()=>{edit({path:''});file.textContent='Using bundled image';}));
-      const position = field(group,'Vertical position (%)','number',cover.position);
-      position.min='0'; position.max='100';
-      position.oninput = () => edit({position:Number(position.value)});
-      host.append(group);
-    }
-    panel.append(host);
-  }
-  function bindings(local=false) {
-    const help=el('p','muted',local?'An override takes precedence on this device. Press Backspace to use the library binding again.':'Select a binding and press its new key combination.');
-    help.id='binding-help-'+crypto.randomUUID();
-    panel.append(el('h3','type-section',local?'Device keyboard overrides':'Keyboard shortcuts'),help);
-    for (const [name,[label,standard]] of Object.entries(shortcuts)) {
-      const input = field(panel,local?label+' override':label,'text',local?localBindings[name] || '':values.shortcuts?.[name] || standard);
-      if (local)input.placeholder=values.shortcuts?.[name] || standard;
-      input.readOnly = true;
-      input.setAttribute('aria-describedby',help.id);
-      input.onkeydown = event => {
-        if (event.key === 'Escape' || event.key === 'Tab' && !event.ctrlKey && !event.metaKey && !event.altKey) return;
-        event.preventDefault();
-        if(local && event.key==='Backspace'){delete localBindings[name];input.value='';return;}
-        const binding = eventBinding(event);
-        if (binding) { (local ? localBindings : (values.shortcuts ||= {}))[name] = binding; input.value = binding; }
-      };
-    }
-  }
-  function websites() {
-    const sites = values.websites || [];
-    panel.append(el('h3','type-section','Website shortcuts'));
-    const list = el('div','settings-fields');
-    panel.append(list,button('Add website',()=>{values.websites=sites;sites.push({label:'',url:''});render();list.lastElementChild.querySelector('input').focus();}));
-    function render() {
-      list.replaceChildren();
-      for (const [i,site] of sites.entries()) {
-        const row=el('div','settings-link');
-        const label=field(row,'Name','text',site.label), address=field(row,'Address','url',site.url);
-        label.oninput=()=>{site.label=label.value;};address.oninput=()=>{site.url=address.value;};
-        const saved=ctx.settings.preferences()?.websites?.find(item=>item.url===site.url);
-        if (saved) row.append(button('Open '+saved.label,()=>window.itacan.openWebLink(saved.url)));
-        row.append(button('Remove',()=>{sites.splice(i,1);render();}));list.append(row);
-      }
-    }
-    render();
-  }
-  async function show(name) {
-    page = name;
-    restore.hidden=name==='History';
-    for (const [key,control] of controls) control.setAttribute('aria-pressed',String(key===page));
-    panel.replaceChildren();
-    if (name === 'Appearance') {
-      panel.append(el('h3','type-section','Library appearance'));
-      for (const key of ['theme','accent','textSize','density','motion']) preference(key);
-      covers();
-    } else if (name === 'Editing') {
-      for (const key of ['editorMode','saveMode','readingWidth']) preference(key);
-      panel.append(el('p','muted','Automatic saving writes after a short pause. If a file changes outside Itacan, recover your draft or save a copy.'));
-    } else if (name === 'Workspaces') {
-      displayChoice('projectSort','Project sorting');
-      panel.append(el('p','muted','Saved immediately in this library. Custom keeps your order within each Project status.'));
-      panel.append(projectCategorySettings(ctx));
-    } else if (name === 'Tasks') {
-      const eligible=hasTaskWorkspaceGroups(ctx);
-      const savedWorkspace=ctx.settings.taskGrouping() === 'Workspace';
-      const homeModes=eligible || savedWorkspace ? choices.homeTaskGrouping : choices.workspaceTaskGrouping;
-      const homeGrouping=displayChoice('homeTaskGrouping','Home task grouping',homeModes);
-      if (!eligible) {
-        if (savedWorkspace) homeGrouping.querySelector('option[value="Workspace"]').disabled=true;
-        panel.append(el('p','muted','Workspace grouping applies when Home has open tasks in multiple workspaces.'));
-      }
-      displayChoice('workspaceTaskGrouping','Workspace task grouping');
-      panel.append(el('p','muted','All Project and Resource dashboards share this setting. Both choices save immediately in this library.'));
-    } else if (name === 'Files & Data') {
-      const preview = field(panel,'Show preview in expanded Files','checkbox');
-      const saved = () => ctx.settings.preferences().filesPreviewOpen ?? defaults.filesPreviewOpen;
-      preview.checked = saved();
-      preview.onchange = async () => {
-        try { await saveDisplay({filesPreviewOpen:preview.checked}); }
-        catch(error) { preview.checked=saved(); report(error); }
-        if (preview.isConnected && !body.closest('form').inert) preview.focus({preventScroll:true});
-      };
-      panel.append(el('p','muted','Saved immediately for this library. A choice in the Files menu applies to that workspace for this session.'));
-      const change = button('Switch library',async()=>{
-        const dialog = body.closest('dialog'), form = body.closest('form');
-        switching = true;
-        form.inert = true;
-        try {
-          if (await ctx.chooseLibrary()) dialog.close();
-        } finally {
-          switching = false;
-          form.inert = false;
-          if (dialog.open) change.focus();
-        }
-      });
-      panel.append(el('p','',ctx.library.name),change);
-    } else if (name === 'Shortcuts') {
-      bindings(); websites();
-    } else if (name === 'Music') {
-      const enabled=field(panel,'Local music player','select',values.musicEnabled?'Enabled':'Off',['Off','Enabled']);
-      enabled.onchange=()=>{values.musicEnabled=enabled.value==='Enabled';};
-      panel.append(el('p','muted','Enable Music to play local audio from Projects and Resources.'),ctx.musicControl);
-    } else if (name === 'History') {
-      historyPage(panel,ctx,leaveForSource);
-    } else if (name === 'Device overrides') {
-      bindings(true);
-      panel.append(el('h3','type-section','Local applications'),el('p','muted','Application bindings are saved immediately on this device.'));
-      const list = el('div','settings-fields');
-      panel.append(list,button('Choose application',async()=>render(await window.itacan.chooseDeviceApp())));
-      function render(rows) {
-        list.replaceChildren();
-        for (const app of rows) {
-          const row=el('div','section-heading');
-          row.append(button(app.label,()=>window.itacan.launchDeviceApp(app.id)),button('Remove',async()=>render(await window.itacan.removeDeviceApp(app.id))));list.append(row);
-        }
-        if (!rows.length) list.append(el('p','empty','No applications configured.'));
-      }
-      render(await window.itacan.listDeviceApps());
-    }
-  }
-  const restore=button('Restore defaults',async()=>{
-      if (page==='Workspaces') {
-        await saveDisplay({projectSort:defaults.projectSort});
-      } else if (page==='Tasks') {
-        await saveDisplay({homeTaskGrouping:defaults.homeTaskGrouping,workspaceTaskGrouping:defaults.workspaceTaskGrouping});
-      } else if (page==='Files & Data') {
-        await saveDisplay({filesPreviewOpen:defaults.filesPreviewOpen});
-      } else if (page==='Device overrides') {
-        for (const key of Object.keys(localBindings)) delete localBindings[key];
-      } else Object.assign(values,defaults,{shortcuts:{},covers:{},websites:[],musicEnabled:false});
-      await show(page);
-    },{appearance:'quiet'});
-  await show(initial);
-  return showDialog({title:'Settings',symbol:'windowSettings',content:body,beforeClose:async()=>{
-    if (switching) throw Error('Finish choosing a library first.');
-    await displayWrite;
-  },footerControls:[restore],actions:[{label:'Cancel',value:null},{label:'Save settings',primary:true,run:async()=>{
-    const used=new Set();
-    for(const [name,[,standard]] of Object.entries(shortcuts)){
-      const binding=localBindings[name] || values.shortcuts?.[name] || standard;
-      const normalized=binding.replace(/^Mod\+/,mac?'Cmd+':'Ctrl+');
-      if(used.has(normalized))throw Error('Shortcut already assigned: '+binding+'. Review library and device shortcuts.');
-      used.add(normalized);
-    }
-    // Dashboard controls commit individually. A later form submission must retain their current values.
-    const otherPreferences={...values};
-    for (const key of ['projectSort','homeTaskGrouping','workspaceTaskGrouping','filesPreviewOpen']) delete otherPreferences[key];
-    await ctx.settings.save(otherPreferences);
-    if (JSON.stringify(localBindings)!==JSON.stringify(devicePreferences.shortcuts || {}))
-      devicePreferences=await window.itacan.saveDevicePreferences({shortcuts:localBindings});
-    applyPreferences(ctx.settings.preferences(),ctx.library.session);
-  }}]});
+  permissions();await show(Object.hasOwn(pages,initial)?initial:'Appearance');
+  controls.get(page).setAttribute('autofocus','');
+  document.addEventListener('itacan-work-updated',permissions);
+  try{
+    return await showDialog({title:'Settings',description:'Customize how Itacan looks and behaves.',symbol:'windowSettings',content:body,
+      beforeClose:async()=>{
+        if(switching)throw Error('Finish choosing a library first.');
+        const saving=[...pending.keys()];
+        await tail;
+        return !saving.some(key=>failures.has(key));
+      }});
+  }finally{document.removeEventListener('itacan-work-updated',permissions);}
 }
