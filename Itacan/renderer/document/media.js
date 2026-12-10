@@ -1,6 +1,6 @@
 import {button,el,report} from '../ui/elements.js';
 
-export function mediaView(record,position) {
+export function mediaView(record,position,sourceURL) {
   const pdf=record.kind==='pdf';
   const root=el('section','document-pane panel');
   const toolbar=el('header','document-tools media-tools');
@@ -15,7 +15,7 @@ export function mediaView(record,position) {
   let pdfDocument,loading,worker,port,library,renderTask,disposed=false,serial=0,loadId=0,etag;
   let scrollX=position.scrollX||0,scrollY=position.scrollY||0;
   let revision=0;
-  const url=new URL('itacan://app/media/'+record.path.split('/').map(encodeURIComponent).join('/'));
+  const url=new URL(sourceURL || 'itacan://app/media/'+record.path.split('/').map(encodeURIComponent).join('/'));
   url.searchParams.set('library',record.session);
   const previous=button('Previous page',()=>turn(page-1)),next=button('Next page',()=>turn(page+1));
   function turn(number) {
@@ -29,7 +29,7 @@ export function mediaView(record,position) {
   const larger=button('+',()=>magnify(Math.min(4,(zoom||1)*1.25)));
   smaller.setAttribute('aria-label','Zoom out');larger.setAttribute('aria-label','Zoom in');
   function magnify(value){scrollX=area.scrollLeft;scrollY=area.scrollTop;zoom=value;return render();}
-  toolbar.append(title);
+  if(!sourceURL)toolbar.append(title);
   if(pdf)toolbar.append(previous,pageInput,pageCount,next);
   toolbar.append(smaller,fit,larger);root.append(toolbar,area);
   function restore(){area.scrollLeft=scrollX;area.scrollTop=scrollY;}

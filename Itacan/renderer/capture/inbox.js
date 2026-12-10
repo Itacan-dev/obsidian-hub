@@ -1,149 +1,218 @@
-import {choiceGroup} from '../ui/choice.js';
-import { el, button, report } from '../ui/elements.js';
-import { field } from '../ui/field.js';
-import { showDialog, confirmAction } from '../ui/dialog.js';
-import { menu, menuTrigger, bindContext } from '../ui/menu.js';
-import { fileAttachments, fileCapturedText } from './actions.js';
+import {el,button,icon,quietIconCommand} from '../ui/elements.js';
+import {field} from '../ui/field.js';
+import {showDialog,confirmAction} from '../ui/dialog.js';
+import {menu,menuTrigger,bindContext} from '../ui/menu.js';
+import {fileAttachments,fileCapturedText} from './actions.js';
+import {attachmentRow,captureSymbol,captureTiles} from './presentation.js';
 
 export function inbox(ctx) {
-  const body = el('div','inbox');
-  const aside = el('aside','inbox-sidebar');
-  const toolbar = el('div','actions');
-  const list = el('div','inbox-list');
-  const detail = el('section','inbox-detail');
-  detail.setAttribute('aria-label','Item details');
-  const selected = new Set();
-  let filter = 'All', sort = ctx.inbox.sort(), anchor, edit, editedId, busy = false, emptySelection = false;
+  const body=el('div','inbox'),toolbar=el('div','inbox-toolbar');
+  const search=el('input','text-input');search.type='search';search.placeholder='Search Inbox…';search.setAttribute('aria-label','Search Inbox');
+  const summary=el('div','inbox-selection'),status=el('span','muted');
+  status.setAttribute('role','status');
+  const columns=el('div','inbox-columns'),list=el('section','inbox-list'),detail=el('section','inbox-detail');
+  list.setAttribute('aria-label','Captured items');detail.setAttribute('aria-label','Item details');
+  const selected=new Set(),drafts=new Map();
+  let filter='All',sort=ctx.inbox.sort(),anchor,busy=false;
+  const textOf=i=>drafts.get(i.id)?.text ?? i.text ?? '';
+  const matches=()=>{const query=search.value.toLowerCase();return ctx.inbox.list().filter(i=>(i.name || textOf(i)).toLowerCase().includes(query));};
   function visible() {
-    const items = ctx.inbox.list().filter(i => filter==='All' || (filter==='Files')===!!i.name);
-    if (sort==='Type') items.sort((a,b) => Number(!!a.name)-Number(!!b.name));
-    else items.sort((a,b) => (sort==='Oldest' ? 1 : -1)*a.created.localeCompare(b.created));
+    const items=matches().filter(i=>filter==='All' || (filter==='Files')===!!i.name);
+    if(sort==='Type')items.sort((a,b)=>Number(!!a.name)-Number(!!b.name));
+    else items.sort((a,b)=>(sort==='Oldest'?1:-1)*(a.created || '').localeCompare(b.created || ''));
     return items;
   }
-  async function flush() {
-    const item = ctx.inbox.list().find(i => i.id===editedId);
-    if (item && edit && item.text !== edit.value) await ctx.inbox.edit({id:item.id,text:edit.value});
-  }
-  async function act(fn) {
-    if (busy) return;
-    const opener=document.activeElement;
-    const detailCommand=detail.contains(opener) && opener.closest('button');
-    const originalSelection=detailCommand && [...selected];
-    const rowId=list.contains(opener) && opener.closest('.inbox-row')?.dataset.id;
-    busy = true; body.inert = true;
-    try {
-      await flush();
-      try { await fn(); } finally { render(); }
-    } finally {
-      busy = false; body.inert = false;
-      // Processing rebuilds the list and details. Restore the invoker or the surviving selection.
-      const dialog=body.closest('dialog[open]');
-      if ((detailCommand || rowId) && dialog && (document.activeElement===document.body || document.activeElement===dialog)) {
-        const same=detailCommand && originalSelection.length===selected.size && originalSelection.every(id=>selected.has(id));
-        const command=same && [...detail.querySelectorAll('button:enabled')].find(b=>b.textContent===detailCommand.textContent);
-        const row=rowId && list.querySelector('[data-id="'+CSS.escape(rowId)+'"]');
-        (command || row || list.querySelector('[aria-pressed=true]') || filterGroup.element.querySelector('[aria-pressed=true]'))?.focus({preventScroll:true});
-      }
-    }
-  }
-  const sortButton = menuTrigger(button('Sort by',() => menu(sortButton,['Newest','Oldest','Type'].map(label => ({
-    checked:sort===label,
-    label:({Newest:'Newest first',Oldest:'Oldest first',Type:'Item type'})[label],
-    run:async () => {
-      try { await act(async () => { await ctx.inbox.setSort({sort:label}); sort = label; }); }
-      finally {
-        const dialog=body.closest('dialog[open]');
-        if (dialog && (document.activeElement===document.body || document.activeElement===dialog))
-          sortButton.focus({preventScroll:true});
-      }
-    }
-  })),{name:'Inbox sort order',fallback:()=>filterGroup.element.querySelector('[aria-pressed=true]')})));
-  const filterGroup=choiceGroup('Filter items',label=>act(()=>{
-    filter=label; emptySelection=false; selected.clear(); anchor=null;
+  const eligible=()=>visible().filter(i=>selected.has(i.id));
+  const rowFor=id=>[...list.children].find(r=>r.dataset.id===id);
+  const titleOf=i=>i.name || textOf(i).split('\n')[0] || 'Text';
+  const sortNames={Newest:'Newest first',Oldest:'Oldest first',Type:'Item type'};
+  const filterButton=menuTrigger(quietIconCommand('Filter items','filterCaptures',()=>{
+    const all=matches(),files=all.filter(i=>i.name).length;
+    menu(filterButton,[['All',all.length],['Texts',all.length-files],['Files',files]].map(([type,count])=>({
+      label:type+' ('+count+')',checked:filter===type,run(){filter=type;render(true);}
+    })),{name:'Filter items'});
   }));
-  toolbar.append(filterGroup.element,sortButton); aside.append(toolbar,list); body.append(aside,detail);
-  function select(item,event) {
-    const items = visible();
-    return act(() => {
-      const multi = event.ctrlKey || event.metaKey, range = event.shiftKey && anchor;
-      if (!multi && !range) selected.clear();
-      const origin = items.find(i => i.id===anchor);
-      if ((multi || range) && selected.size && !!origin?.name !== !!item.name) return;
-      if (range && origin) {
-        const start = items.indexOf(origin), end = items.indexOf(item);
-        if (!multi) selected.clear();
-        for (const i of items.slice(Math.min(start,end),Math.max(start,end)+1)) if (!!i.name===!!item.name) selected.add(i.id);
-      } else {
-        if (multi && selected.has(item.id)) selected.delete(item.id); else selected.add(item.id);
-        anchor = item.id;
-      }
-      emptySelection = !selected.size;
-    }).then(() => [...list.children].find(row => row.dataset.id===item.id)?.focus());
+  const sortButton=menuTrigger(quietIconCommand('Sort by','sortCaptures',()=>menu(sortButton,Object.entries(sortNames).map(([key,label])=>({
+    label,checked:sort===key,run:()=>act(async()=>{await ctx.inbox.setSort({sort:key});sort=key;})
+  })),{name:'Inbox sort order'})));
+  const clear=button('Clear selection',()=>{selected.clear();anchor=null;render();search.focus();},{appearance:'quiet'});
+  summary.append(status,clear);toolbar.append(search,filterButton,sortButton);columns.append(list,detail);body.append(toolbar,summary,columns);
+  search.oninput=()=>render(true);
+
+  async function saveEdits(ids) {
+    for(const id of ids) {
+      if(!drafts.has(id))continue;
+      const {text}=drafts.get(id);
+      if(ctx.inbox.list().some(i=>i.id===id && i.text!==text))await ctx.inbox.edit({id,text});
+      if(drafts.get(id)?.text===text)drafts.delete(id);
+    }
   }
-  function render() {
-    const listTop=list.scrollTop;
-    edit = null; editedId = null;
-    list.replaceChildren(); detail.replaceChildren();
-    const items = visible();
-    const counts = [ctx.inbox.list().length,ctx.inbox.list().filter(i=>!i.name).length,ctx.inbox.list().filter(i=>i.name).length];
-    filterGroup.update(['All','Texts','Files'].map((id,i)=>({id,label:id+' ('+counts[i]+')'})),filter);
-    for (const id of selected) if (!items.some(i => i.id===id)) selected.delete(id);
-    if (!emptySelection && !selected.size && items.length) { selected.add(items[0].id); anchor=items[0].id; }
-    for (const [index,item] of items.entries()) {
-      const row = el('button','inbox-row',item.name || item.text.split('\n')[0]);
-      row.setAttribute('aria-label',row.textContent);
-      row.append(el('small','muted',new Date(item.created).toLocaleString()));
-      row.dataset.id=item.id; row.setAttribute('aria-pressed',String(selected.has(item.id)));
-      row.onclick=e=>select(item,e).catch(report);
-      bindContext(row,async event=>{
-        if(!selected.has(item.id))await select(item,{});
-        const current=[...list.children].find(b=>b.dataset.id===item.id);
-        const commands=[...detail.querySelectorAll('.capture-destinations button,.inbox-delete')];
-        if(current && selected.has(item.id)) menu(current,commands.map(b=>({label:b.textContent,disabled:b.disabled,run:()=>b.click()})),{
-          name:current.getAttribute('aria-label')+' actions',event,
-          resolveFocus:()=>list.querySelector('[data-id="'+CSS.escape(item.id)+'"]'),fallback:()=>sortButton
+  async function act(operation) {
+    if(busy)return;
+    const opener=document.activeElement,wasInDetail=detail.contains(opener);
+    const command=opener?.getAttribute('aria-label') || opener?.textContent,rowId=opener?.closest('.inbox-row')?.dataset.id;
+    busy=true;body.inert=true;
+    try {await operation();}
+    finally {
+      busy=false;body.inert=false;
+      const hadSelection=selected.size>0;
+      prune();
+      if(hadSelection && !selected.size && visible().length)selected.add(visible()[0].id);
+      render();
+      if(body.closest('dialog[open]') && (!opener?.isConnected || !body.contains(document.activeElement))) {
+        const equivalent=wasInDetail && [...detail.querySelectorAll('button:enabled,textarea')].find(b=>(b.getAttribute('aria-label') || b.textContent)===command);
+        (equivalent || rowFor(rowId) || (body.contains(opener) && opener) || list.querySelector('[aria-pressed=true]') || search).focus({preventScroll:true});
+      }
+    }
+  }
+  function prune() {
+    const live=new Set(ctx.inbox.list().map(i=>i.id));
+    for(const id of selected)if(!live.has(id))selected.delete(id);
+    for(const id of drafts.keys())if(!live.has(id))drafts.delete(id);
+    if(!live.has(anchor))anchor=null;
+  }
+  function select(item,event) {
+    const items=visible(),multi=event.ctrlKey || event.metaKey;
+    const origin=items.find(i=>i.id===anchor) || items.find(i=>selected.has(i.id));
+    const range=event.shiftKey && origin;
+    if((multi || range) && ctx.inbox.list().some(i=>selected.has(i.id) && !!i.name!==!!item.name))return;
+    if(range) {
+      if(!multi)for(const i of items)selected.delete(i.id);
+      const a=items.indexOf(origin),b=items.findIndex(i=>i.id===item.id);
+      for(const i of items.slice(Math.min(a,b),Math.max(a,b)+1))if(!!i.name===!!item.name)selected.add(i.id);
+    } else {
+      if(!multi)selected.clear();
+      if(multi && selected.has(item.id))selected.delete(item.id);else selected.add(item.id);
+      anchor=item.id;
+    }
+    render(!item.name);rowFor(item.id)?.focus();
+  }
+  function renderList(items) {
+    const top=list.scrollTop,focused=list.contains(document.activeElement) && document.activeElement.dataset.id;
+    const rows=items.map((item,index)=>{
+      const row=el('button','inbox-row');row.type='button';row.dataset.id=item.id;
+      const name=titleOf(item);row.setAttribute('aria-label',name);row.setAttribute('aria-pressed',String(selected.has(item.id)));
+      const date=new Date(item.created);
+      const stamp=el('time','muted',Number.isFinite(date.getTime())?date.toLocaleString():'Time unavailable');
+      if(item.created)stamp.dateTime=item.created;
+      stamp.id='capture-time-'+item.id;row.setAttribute('aria-describedby',stamp.id);
+      const title=el('span','inbox-item-title',name);title.title=name;
+      row.append(icon(captureSymbol(item.name)),title,stamp);
+      row.onclick=e=>select(item,e);
+      bindContext(row,event=>{
+        if(!selected.has(item.id))select(item,{});
+        const current=rowFor(item.id),commands=[...detail.querySelectorAll('.capture-destinations button,.inbox-delete')];
+        if(current && commands.length)menu(current,commands.map(b=>({label:b.textContent,disabled:b.disabled,run:()=>b.click()})),{
+          name:current.getAttribute('aria-label')+' actions',event,resolveFocus:()=>rowFor(item.id),fallback:()=>search
         });
       });
       row.onkeydown=e=>{
-        if(e.key==='Escape' && selected.size>1){e.preventDefault();e.stopPropagation();select(item,{}).catch(report);return;}
-        if (e.key==='Delete') {e.preventDefault();detail.querySelector('.inbox-delete')?.click();return;}
-        if (!['ArrowUp','ArrowDown','Home','End'].includes(e.key)) return;
+        if(e.key==='Escape' && selected.size>1){e.preventDefault();e.stopPropagation();select(item,{});return;}
+        if(e.key==='Delete'){e.preventDefault();if(selected.has(item.id))detail.querySelector('.inbox-delete')?.click();return;}
+        const multi=e.ctrlKey || e.metaKey;
+        if(e.key===' ' && multi){e.preventDefault();select(item,e);return;}
+        if(!['ArrowUp','ArrowDown','Home','End'].includes(e.key))return;
         e.preventDefault();
-        const n=e.key==='Home'?0:e.key==='End'?items.length-1:index+(e.key==='ArrowUp'?-1:1);
-        if(items[n]) select(items[n],e).catch(report);
+        const next=items[e.key==='Home'?0:e.key==='End'?items.length-1:index+(e.key==='ArrowUp'?-1:1)];
+        if(next){if(multi && !e.shiftKey)rowFor(next.id)?.focus();else select(next,e);}
       };
-      list.append(row);
-    }
-    list.scrollTop=listTop;
-    const picks = items.filter(i=>selected.has(i.id));
-    if (!picks.length) { detail.append(el('p','empty',items.length?'Select an item to organize.':'No captures to show.')); return; }
-    const first=picks[0], bulk=picks.length>1;
-    detail.append(el('h3','type-section',bulk ? picks.length+(first.name?' files selected':' texts selected') : first.name ? 'File' : 'Text'));
-    if (bulk) {
-      if (first.name) for (const item of picks) detail.append(button('Deselect '+(item.name||item.text.split('\n')[0]),() => select(item,{ctrlKey:true})));
-    } else if (first.name) {
-      detail.append(el('p','',first.name));
-    } else {
-      edit=field(detail,'Captured text','textarea',first.text); editedId=first.id;
-    }
-    const actions=el('div','capture-destinations actions');
-    if (first.name) actions.append(button(bulk?'Add files to…':'Add file to…',() => act(() => fileAttachments(ctx,picks,false))));
-    else for(const [kind,label] of [['task','Create task…'],['note',bulk?'Create notes…':'Create note…'],['append','Add to note…']]){
-      const text = bulk ? ({task:'Create '+picks.length+' tasks…',note:'Create '+picks.length+' notes…',append:'Add '+picks.length+' texts to note…'})[kind] : label;
-      actions.append(button(text,() => act(() => fileCapturedText(ctx,kind,picks.map(p=>ctx.inbox.list().find(i=>i.id===p.id))))));
-    }
-    const remove=button('Delete',() => act(async () => {
-      if (!await confirmAction('Remove captures?',picks.map(i=>i.name || i.text).join('\n'),'Remove',{destructive:true})) return;
-      for(const p of picks) {
-        if(p.name) await fileAttachments(ctx,[p],false,true);
-        else await ctx.inbox.remove({id:p.id});
-      }
-    }),{appearance:'destructive-entry',variant:'inbox-delete'});
-    const clear=button('Clear selection',()=>act(()=>{selected.clear();emptySelection=true;anchor=null;}));
-    detail.append(actions,bulk?clear:remove);
+      return row;
+    });
+    list.replaceChildren(...(rows.length?rows:[el('p','empty','No matching items.')]));
+    if(focused)rowFor(focused)?.focus({preventScroll:true});
+    list.scrollTop=top;
   }
+  function render(keepMatchingDetail=false) {
+    const items=visible(),picks=items.filter(i=>selected.has(i.id)),hidden=selected.size-picks.length;
+    renderList(items);
+    status.textContent=selected.size?selected.size+' selected'+(hidden?' · '+hidden+' hidden':''):'No selection';
+    clear.disabled=!selected.size;
+    filterButton.title='Filter items · '+filter;filterButton.dataset.filtered=String(filter!=='All');
+    filterButton.setAttribute('aria-description',filter);sortButton.title='Sort by · '+sortNames[sort];
+    const previous=detail.dataset.ids,ids=JSON.stringify(picks.map(i=>i.id));
+    if(keepMatchingDetail && picks.length && ids===previous)return;
+    const oldEditor=detail.querySelector('textarea'),oldDraft=oldEditor && drafts.get(oldEditor.dataset.id);
+    if(oldDraft)oldDraft.position=[oldEditor.selectionStart,oldEditor.selectionEnd,oldEditor.scrollTop];
+    const top=previous===ids?detail.scrollTop:0;
+    detail.dataset.ids=ids;detail.replaceChildren();
+    if(!picks.length){detail.append(el('p','empty',hidden?'No selected items are visible.':items.length?'Select an item to organize.':'No captures to show.'));return;}
+    const first=picks[0],bulk=picks.length>1;
+    detail.append(el('h3','type-section',bulk?picks.length+(first.name?' files selected':' texts selected'):first.name?'File':'Text'));
+    if(first.name) {
+      const available=new Set(),pending=new Set(picks.map(i=>i.id));
+      const actions=el('div','actions capture-destinations');
+      const file=button('Add file to…',()=>act(()=>fileAttachments(ctx,eligible().filter(i=>available.has(i.id)),false)));
+      file.disabled=true;
+      for(const item of picks)detail.append(attachmentRow(ctx,item,{open:!bulk,remove:bulk?()=>select(item,{ctrlKey:true}):undefined,
+        onAvailable(canFile){
+          pending.delete(item.id);
+          if(canFile)available.add(item.id);else available.delete(item.id);
+          const count=available.size;
+          file.disabled=!!pending.size || !count;
+          file.textContent=bulk && count?'Add '+count+(count===1?' file':' files')+' to…':bulk?'Add files to…':'Add file to…';
+        }
+      }));
+      actions.append(file);detail.append(actions);
+    } else {
+      const ready=picks.filter(i=>textOf(i).trim());
+      const tiles=captureTiles(ready.length || 1,kind=>act(async()=>{
+        const ids=eligible().filter(i=>textOf(i).trim()).map(i=>i.id);
+        if(!ids.length)return;
+        await saveEdits(ids);
+        const live=ctx.inbox.list(),records=ids.map(id=>live.find(i=>i.id===id));
+        if(records.some(i=>!i))throw Error('A selected capture is no longer available.');
+        await fileCapturedText(ctx,kind,records);
+      }));
+      for(const control of tiles.children)control.disabled=!ready.length;
+      if(!bulk){
+        const edit=field(detail,'Captured text','textarea',textOf(first));
+        edit.dataset.id=first.id;
+        const position=drafts.get(first.id)?.position;
+        if(position){edit.setSelectionRange(position[0],position[1]);edit.scrollTop=position[2];}
+        edit.oninput=()=>{
+          if(edit.value===first.text)drafts.delete(first.id);else drafts.set(first.id,{text:edit.value});
+          for(const control of tiles.children)control.disabled=!edit.value.trim();
+          // Keep the text editor and its caret mounted while the query still matches.
+          if(edit.value.toLowerCase().includes(search.value.toLowerCase())){
+            const row=rowFor(first.id),name=titleOf(first),title=row.querySelector('.inbox-item-title');
+            row.setAttribute('aria-label',name);title.textContent=title.title=name;
+          } else {render();search.focus();}
+        };
+      }
+      if(bulk && ready.length<picks.length)detail.append(el('small','muted','Only selected items with text can be filed.'));
+      detail.append(tiles);
+    }
+    if(!bulk){
+      const commands=el('div','inbox-management');
+      commands.append(button('Delete',()=>act(async()=>{
+        if(!eligible().some(i=>i.id===first.id))return;
+        if(!await confirmAction('Remove captures?',first.name || textOf(first),'Remove',{destructive:true}))return;
+        if(first.name)await fileAttachments(ctx,[first],false,true);else await ctx.inbox.remove({id:first.id});
+      }),{appearance:'destructive-entry',variant:'inbox-delete'}));
+      detail.append(commands);
+    }
+    detail.scrollTop=top;
+  }
+  const initial=visible()[0];if(initial){selected.add(initial.id);anchor=initial.id;}
   render();
+  const changed=()=>{
+    if(busy)return;
+    prune();
+    const editor=detail.querySelector('textarea'),focused=editor && editor===document.activeElement;
+    const start=editor?.selectionStart,end=editor?.selectionEnd;
+    render();
+    if(focused){const next=detail.querySelector('textarea');next?.focus({preventScroll:true});next?.setSelectionRange(start,end);}
+  };
+  document.addEventListener('itacan-work-updated',changed);
   return showDialog({title:'Inbox',symbol:'windowInbox',description:'Saved items awaiting organisation',content:body,wide:true,
-    beforeClose:async()=>{if(busy) throw Error('Finish the current Inbox action first.'); await flush();},
-    actions:[{label:'Close',value:true}]});
+    beforeClose:async()=>{
+      if(busy)throw Error('Finish the current Inbox action first.');
+      busy=true;
+      try {await saveEdits([...drafts.keys()]);}
+      catch(error){
+        const id=drafts.keys().next().value;
+        search.value='';filter='All';selected.clear();selected.add(id);anchor=id;render();
+        requestAnimationFrame(()=>detail.querySelector('textarea')?.focus());throw error;
+      } finally {busy=false;}
+    },actions:[{label:'Close',value:true}]}).finally(()=>document.removeEventListener('itacan-work-updated',changed));
 }

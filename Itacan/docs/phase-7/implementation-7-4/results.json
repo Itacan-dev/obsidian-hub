@@ -1,0 +1,1400 @@
+{
+  "screens": {
+    "light-quick-text": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        320,
+        211.5,
+        560,
+        427
+      ],
+      "list": null,
+      "detail": null,
+      "wholeRows": null,
+      "editorVisible": null,
+      "textarea": [
+        341,
+        321.8,
+        518,
+        90
+      ],
+      "tiles": [
+        [
+          167,
+          66
+        ],
+        [
+          167,
+          66
+        ],
+        [
+          167,
+          66
+        ]
+      ],
+      "choose": [
+        341,
+        508.5,
+        518,
+        44
+      ],
+      "footer": [
+        337,
+        568.5,
+        526,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-quick-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        320,
+        211.5,
+        560,
+        427
+      ],
+      "list": null,
+      "detail": null,
+      "wholeRows": null,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "choose": [
+        341,
+        508.5,
+        518,
+        44
+      ],
+      "footer": [
+        337,
+        568.5,
+        526,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-text": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": 102,
+      "textarea": [
+        593.1,
+        353.7,
+        466.9,
+        101.5
+      ],
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-texts": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-search": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 1,
+      "editorVisible": 102,
+      "textarea": [
+        593.1,
+        353.7,
+        466.9,
+        101.5
+      ],
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-hidden": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 0,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-file": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-inbox-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Light",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-stack": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": [
+        33,
+        261.9,
+        554,
+        115.4
+      ],
+      "detail": [
+        33,
+        393.3,
+        554,
+        177.5
+      ],
+      "wholeRows": 1,
+      "editorVisible": 101,
+      "textarea": [
+        46,
+        463.3,
+        513,
+        101.5
+      ],
+      "tiles": [
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-back-list": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": [
+        33,
+        261.9,
+        554,
+        308.9
+      ],
+      "detail": null,
+      "wholeRows": 4,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "light-back-detail": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": null,
+      "detail": [
+        33,
+        261.9,
+        554,
+        308.9
+      ],
+      "wholeRows": null,
+      "editorVisible": 102,
+      "textarea": [
+        46,
+        332,
+        513,
+        101.5
+      ],
+      "tiles": [
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-quick-text": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        320,
+        211.5,
+        560,
+        427
+      ],
+      "list": null,
+      "detail": null,
+      "wholeRows": null,
+      "editorVisible": null,
+      "textarea": [
+        341,
+        321.8,
+        518,
+        90
+      ],
+      "tiles": [
+        [
+          167,
+          66
+        ],
+        [
+          167,
+          66
+        ],
+        [
+          167,
+          66
+        ]
+      ],
+      "choose": [
+        341,
+        508.5,
+        518,
+        44
+      ],
+      "footer": [
+        337,
+        568.5,
+        526,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-quick-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        320,
+        211.5,
+        560,
+        427
+      ],
+      "list": null,
+      "detail": null,
+      "wholeRows": null,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "choose": [
+        341,
+        508.5,
+        518,
+        44
+      ],
+      "footer": [
+        337,
+        568.5,
+        526,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-text": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": 102,
+      "textarea": [
+        593.1,
+        353.7,
+        466.9,
+        101.5
+      ],
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-texts": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-search": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 1,
+      "editorVisible": 102,
+      "textarea": [
+        593.1,
+        353.7,
+        466.9,
+        101.5
+      ],
+      "tiles": [
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ],
+        [
+          150,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-hidden": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 0,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-file": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-inbox-files": {
+      "viewport": [
+        1200,
+        850
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        110,
+        75,
+        980,
+        700
+      ],
+      "list": [
+        127,
+        283.6,
+        437.1,
+        405.4
+      ],
+      "detail": [
+        580.1,
+        283.6,
+        492.9,
+        405.4
+      ],
+      "wholeRows": 6,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [],
+      "choose": null,
+      "footer": [
+        127,
+        705,
+        946,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-stack": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": [
+        33,
+        261.9,
+        554,
+        115.4
+      ],
+      "detail": [
+        33,
+        393.3,
+        554,
+        177.5
+      ],
+      "wholeRows": 1,
+      "editorVisible": 101,
+      "textarea": [
+        46,
+        463.3,
+        513,
+        101.5
+      ],
+      "tiles": [
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-back-list": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": [
+        33,
+        261.9,
+        554,
+        308.9
+      ],
+      "detail": null,
+      "wholeRows": 4,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "dark-back-detail": {
+      "viewport": [
+        620,
+        710
+      ],
+      "theme": "Classic Dark",
+      "window": [
+        16,
+        53.3,
+        588,
+        603.5
+      ],
+      "list": null,
+      "detail": [
+        33,
+        261.9,
+        554,
+        308.9
+      ],
+      "wholeRows": null,
+      "editorVisible": 102,
+      "textarea": [
+        46,
+        332,
+        513,
+        101.5
+      ],
+      "tiles": [
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ],
+        [
+          166,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        586.8,
+        554,
+        53
+      ],
+      "overflow": 0
+    },
+    "large-stack": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "list": [
+        33,
+        264,
+        414,
+        81.7
+      ],
+      "detail": [
+        33,
+        361.8,
+        414,
+        125.8
+      ],
+      "wholeRows": 1,
+      "editorVisible": 51,
+      "textarea": [
+        46,
+        436.8,
+        373,
+        114.9
+      ],
+      "tiles": [
+        [
+          119,
+          66
+        ],
+        [
+          119,
+          66
+        ],
+        [
+          119,
+          66
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        503.5,
+        414,
+        53
+      ],
+      "overflow": 0
+    },
+    "extra-large-stack": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "list": [
+        33,
+        273.9,
+        414,
+        77.4
+      ],
+      "detail": [
+        33,
+        367.3,
+        414,
+        119.1
+      ],
+      "wholeRows": 1,
+      "editorVisible": 39,
+      "textarea": [
+        46,
+        447.3,
+        373,
+        128.4
+      ],
+      "tiles": [
+        [
+          119,
+          84
+        ],
+        [
+          119,
+          84
+        ],
+        [
+          119,
+          84
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "overflow": 0
+    },
+    "extra-large-back-list": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "list": [
+        33,
+        273.9,
+        414,
+        212.5
+      ],
+      "detail": null,
+      "wholeRows": 3,
+      "editorVisible": null,
+      "textarea": null,
+      "tiles": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "overflow": 0
+    },
+    "extra-large-back-detail": {
+      "viewport": [
+        480,
+        620
+      ],
+      "theme": "Classic Light",
+      "window": [
+        16,
+        46.5,
+        448,
+        527
+      ],
+      "list": null,
+      "detail": [
+        33,
+        273.9,
+        414,
+        212.5
+      ],
+      "wholeRows": null,
+      "editorVisible": 128,
+      "textarea": [
+        46,
+        353.9,
+        373,
+        128.4
+      ],
+      "tiles": [
+        [
+          119,
+          84
+        ],
+        [
+          119,
+          84
+        ],
+        [
+          119,
+          84
+        ]
+      ],
+      "choose": null,
+      "footer": [
+        33,
+        502.5,
+        414,
+        54
+      ],
+      "overflow": 0
+    }
+  },
+  "timestamps": {
+    "light-standard": {
+      "rows": 23,
+      "minHeight": 58.09375,
+      "minClearance": 9.796875,
+      "titleGap": 4
+    },
+    "dark-standard": {
+      "rows": 23,
+      "minHeight": 58.09375,
+      "minClearance": 9.796875,
+      "titleGap": 4
+    },
+    "Large": {
+      "rows": 23,
+      "minHeight": 63.015625,
+      "minClearance": 10.03125,
+      "titleGap": 4
+    },
+    "Extra large": {
+      "rows": 23,
+      "minHeight": 67.984375,
+      "minClearance": 10.28125,
+      "titleGap": 4
+    },
+    "Standard Comfortable 1440": {
+      "rows": 23,
+      "minHeight": 58.09375,
+      "minClearance": 9.796875,
+      "titleGap": 4
+    },
+    "Standard Compact 1440": {
+      "rows": 23,
+      "minHeight": 50.09375,
+      "minClearance": 5.796875,
+      "titleGap": 4
+    },
+    "Large Compact 1440": {
+      "rows": 23,
+      "minHeight": 55.015625,
+      "minClearance": 6.03125,
+      "titleGap": 4
+    },
+    "Extra large Compact 1440": {
+      "rows": 23,
+      "minHeight": 59.984375,
+      "minClearance": 6.28125,
+      "titleGap": 4
+    }
+  },
+  "checks": {
+    "light-comparison": {
+      "selection": [
+        "63b4ec5d-7eae-47f5-ba22-69c49ac31441"
+      ],
+      "draftLength": 375,
+      "restoredScroll": 960,
+      "detailScroll": 15,
+      "textScroll": 25,
+      "caret": 270,
+      "keyboardBulk": 2
+    },
+    "dark-comparison": {
+      "selection": [
+        "63b4ec5d-7eae-47f5-ba22-69c49ac31441"
+      ],
+      "draftLength": 375,
+      "restoredScroll": 960,
+      "detailScroll": 15,
+      "textScroll": 25,
+      "caret": 270,
+      "keyboardBulk": 2
+    },
+    "extra-large-comparison": {
+      "selection": [
+        "63b4ec5d-7eae-47f5-ba22-69c49ac31441"
+      ],
+      "draftLength": 375,
+      "restoredScroll": 1152,
+      "detailScroll": 15,
+      "textScroll": 25,
+      "caret": 270,
+      "keyboardBulk": 2
+    },
+    "attachments": {
+      "opened": [
+        "Bank photograph.jpg",
+        "Instrument sheet.pdf",
+        "Field notes.md",
+        "Gauge summary.txt"
+      ],
+      "unsupportedFiling": "Station index.csv",
+      "relocatedOriginals": true,
+      "legacySize": true,
+      "statuses": [
+        200,
+        404,
+        404,
+        404
+      ],
+      "missingRecheck": true,
+      "eligibleFileSubset": 1,
+      "missingDeletedAfterConfirmation": true
+    },
+    "quick": {
+      "generated": [
+        "Quick Add — 2026-12-05 10-00.md",
+        "Quick Add — 2026-12-05 10-00 2.md"
+      ],
+      "filePaste": 1,
+      "fileDrop": 2,
+      "stagedDiscard": true,
+      "draftReopened": true
+    },
+    "filing": {
+      "hiddenStayedSelected": true,
+      "editedHiddenCaptureSurvived": true,
+      "explicitCollisionPreserved": true,
+      "partialCommitted": "Projects/River transects/Gauge readings.md",
+      "retry": "Resources/Research/Field records/Trace the winter channel.md",
+      "duplicateOnRetry": false,
+      "sortPersisted": true,
+      "partialFileRetry": true,
+      "invalidEditRecovered": true,
+      "bulkTasks": {
+        "count": 2,
+        "owner": "Projects/River transects",
+        "physicalLocation": "Resources/Research/Field records"
+      }
+    },
+    "append": {
+      "externalConflictPreserved": true,
+      "dirtyBufferCommitted": true,
+      "observedDiskAndEditor": true
+    },
+    "oath": [
+      {
+        "fulfilled": false,
+        "storedOpenStatus": 403,
+        "parentDenied": true,
+        "permittedAttachedFolder": "Resources/Research/Field records",
+        "committed": false
+      },
+      {
+        "fulfilled": true,
+        "storedOpenStatus": 403,
+        "parentDenied": true,
+        "permittedAttachedFolder": "Resources/Research/Field records",
+        "committed": true
+      }
+    ]
+  },
+  "rendererErrors": [],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "a486387a4230c7c89ec4be8e3e584f447b29ebf55024cbe0490514791bfa9b41",
+    "app.css": "a010f63f4cc52d88295236a4ddd68355d32c4ab5620638c6c299f9803291867e",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  }
+}

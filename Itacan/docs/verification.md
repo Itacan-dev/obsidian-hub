@@ -2,6 +2,14 @@
 
 **Phase 6 is formally closed.** Product accepted the final presentation revision `e2843fea5e85050982c206a4c0ec7e9b652834ee`. The closure record indexes the batch-specific production checks, screenshots and normal-launcher comparisons and distinguishes the controlled Agenda proof from everyday functionality. [Phase 6 evidence, source correspondence and qualifications](phase-6/README.md)
 
+## Phase 7.4 Quick Add and Inbox
+
+The production Electron review covers both Classic themes, full-row timestamp containment, ID-based search and selection, staged versus stored attachment operations, partial filing and retry, dirty-buffer append, and both continuing Oath states. The narrow comparison uses the same production list, processing controls and local edit for both arrangements. [Review and measurements](phase-7/implementation-7-4/README.md)
+
+## Phase 7.3 Destinations and task editing
+
+Product approved the final presentation, the 680 × 680 px destination reference and the 560 px task editor. The original task, destination, recovery and permission results and their accessibility qualifications continue to apply. The compact Plan horizontal scrollbar is recorded for later responsive verification. [Final Phase 7.3 approval and evidence](phase-7/implementation-7-3/refinement/README.md)
+
 ## Phase 7.2 Desk and editor
 
 The built Electron desk was exercised with attached Research documents, shared editing and undo, independent scrolling, both media viewers and both active Oath states. The rail comparison used the actual prototype controller on the mounted desk and restored the production controls. The record includes saved layouts, Classic Light and Dark captures at ordinary and constrained widths, focused regressions and retained qualifications. [Desk review and renderer evidence](phase-7/implementation-7-2/README.md)
@@ -44,7 +52,7 @@ The Home release replay covers continuous Workspaces and the replacing Tasks bod
 
 The ordinary Windows launcher served the same entry assets as the verified production build and completed the Workspaces → Tasks → compact keyboard sequence. All 34 domain and foundation tests, 120 laboratory appearance combinations, deterministic Preset saving and the commitments replay passed. [Launcher identity](phase-5/implementation-5-4/launcher.json)
 
-The matched Phase 5.2 and 5.3 Inbox releases each clipped the timestamp by 8 px. The reconstruction record assigns this inherited row sizing issue to D7. [Bounded Inbox comparison](phase-5/implementation-5-4/inbox.md)
+The matched Phase 5.2 and 5.3 Inbox releases each clipped the timestamp by 8 px. The D7 reconstruction gives both lines intrinsic height and verifies the timestamp text range in both densities at all three text sizes. [Bounded baseline comparison](phase-5/implementation-5-4/inbox.md) · [D7 measurements](phase-7/implementation-7-4/results.json)
 
 ## Phase 5.3 working-window chrome · 5 December 2026
 

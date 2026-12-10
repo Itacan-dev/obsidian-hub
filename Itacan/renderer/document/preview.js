@@ -16,7 +16,7 @@ export function localURL(value, note) {
 
 md.renderer.rules.image = (tokens, index, options, env, renderer) => {
   const token = tokens[index];
-  const target = localURL(token.attrGet('src'), env.note);
+  const target = env.note && localURL(token.attrGet('src'), env.note);
   if (!target) return md.utils.escapeHtml(token.content);
   target.searchParams.set('library', env.session);
   token.attrSet('src', target.href);
@@ -30,6 +30,12 @@ md.renderer.rules.heading_open = (tokens, index, options, env, renderer) => {
   tokens[index].attrSet('id', 'heading-' + slug + (count ? '-' + count : ''));
   return renderer.renderToken(tokens, index, options);
 };
+
+// An unfiled Markdown capture has no workspace-relative image or link base.
+export function renderCapturedMarkdown(container,text) {
+  container.innerHTML=md.render(text,{headings:new Map()});
+  for(const link of container.querySelectorAll('a[href]'))link.replaceWith(...link.childNodes);
+}
 
 export function renderPreview(container, text, note, session, openNote, onError) {
   container.innerHTML = md.render(text, { note, session, headings: new Map() });

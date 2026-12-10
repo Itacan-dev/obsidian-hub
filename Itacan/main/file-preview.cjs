@@ -13,8 +13,14 @@ async function readContent(library, relative) {
   const type = ext === '.bmp' ? 'image/bmp' : imageTypes[ext];
   if (!type && ext !== '.md' && ext !== '.txt') return {status:'unsupported'};
   const limit = type ? imageLimit : textLimit;
-  if (stat.size > limit) return {status:'oversized'};
+  const result=await readMeasuredFile(file,stat,limit);
+  if(result.status!=='ready')return result;
+  return type ? {status:'image',type,bytes:result.bytes} :
+    {status:'text',text:new TextDecoder('utf-8',{fatal:true}).decode(result.bytes)};
+}
 
+async function readMeasuredFile(file,stat,limit) {
+  if(stat.size>limit)return {status:'oversized'};
   const handle = await fs.open(file, 'r');
   try {
     const opened = await handle.stat();
@@ -30,8 +36,7 @@ async function readContent(library, relative) {
     const after = await handle.stat();
     if (after.size > limit) return {status:'oversized'};
     if (after.size !== opened.size || after.mtimeMs !== opened.mtimeMs) return {status:'unreadable'};
-    if (type) return {status:'image',type,bytes};
-    return {status:'text',text:new TextDecoder('utf-8',{fatal:true}).decode(bytes)};
+    return {status:'ready',bytes};
   } finally {
     await handle.close();
   }
@@ -49,4 +54,4 @@ async function readFilePreview(library, relative, permitted) {
   return permitted() ? result : {status:'restricted'};
 }
 
-module.exports = {readFilePreview};
+module.exports = {readFilePreview,readMeasuredFile,imageLimit,textLimit};

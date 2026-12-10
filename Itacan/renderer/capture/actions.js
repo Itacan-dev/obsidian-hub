@@ -60,8 +60,13 @@ export async function fileCapturedText(ctx,kind,items,quick = false) {
         for (const item of items) {
           if (completed.has(item)) continue;
           const name=quick?'Quick Add — '+stamp:bulk?suggested(item.text):title.value.trim();
-          const {state}=await window.itacan.fileText(session,{id:item.id,quick,text:item.text,folder:path,name});
-          completed.add(item); ctx.install(state,'capture');
+          try {
+            const {state}=await window.itacan.fileText(session,{id:item.id,quick,text:item.text,folder:path,name});
+            completed.add(item);ctx.install(state,'capture');
+          } catch(error) {
+            if(completed.size)throw Error(completed.size+' of '+items.length+' notes filed. '+error.message);
+            throw error;
+          }
         }
       }
     }
@@ -72,7 +77,12 @@ export async function fileAttachments(ctx,items,staged,remove = false) {
   const session=ctx.library.session,remaining=new Set(items);
   async function file(parent) {
     for (const item of remaining) {
-      ctx.install(await window.itacan.resolveAttachment(session,item.id,parent,staged),'capture');
+      try {ctx.install(await window.itacan.resolveAttachment(session,item.id,parent,staged),'capture');}
+      catch(error){
+        const done=items.length-remaining.size;
+        if(done && parent)throw Error(done+' of '+items.length+' attachments filed. '+error.message);
+        throw error;
+      }
       remaining.delete(item);
     }
   }

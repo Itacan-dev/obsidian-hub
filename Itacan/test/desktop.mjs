@@ -247,7 +247,9 @@ try {
   await db('Create task…').click(); await db('Cancel').click(); assert.equal(await draft.inputValue(),'Collect sample');
   await page.keyboard.press('Escape'); await btn('Quick Add').click(); assert.equal(await draft.inputValue(),'Collect sample');
   await capture('Collect sample'); await capture('Local abstract'); await db('Close dialog').click();
-  await btn('Inbox').click(); await db('Texts (2)').click(); await db('Sort by').click(); await page.getByRole('menuitemradio',{name:'Oldest first',exact:true}).click();
+  await btn('Inbox').click(); await db('Filter items').click();
+  await page.getByRole('menuitemradio',{name:'Texts (2)',exact:true}).click();
+  await db('Sort by').click(); await page.getByRole('menuitemradio',{name:'Oldest first',exact:true}).click();
   await db('Collect sample').click(); await db('Create task…').click(); await db('Add task').click();
   await dialog().getByLabel('Captured text').fill('Edited abstract');
   await db('Create note…').click(); await pickWorkspace('Experiment'); await nameDialog('Abstract','Create note');
@@ -269,7 +271,8 @@ try {
   await db('Choose files').waitFor();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Dropped.txt'),'utf8'),'dropped bytes');
   await db('Close dialog').click();
-  await btn('Inbox').click(); await db('Files (1)').click(); await db('Add file to…').click();
+  await btn('Inbox').click(); await db('Filter items').click();
+  await page.getByRole('menuitemradio',{name:'Files (1)',exact:true}).click(); await db('Add file to…').click();
   await pickWorkspace('Experiment'); await db('Add file').click(); await dialog().getByText('No captures to show.').waitFor(); await db('Close').click();
   assert.equal(await readFile(path.join(fresh,'Projects/Experiment/Dataset.pdf'),'utf8'),'sample bytes');
   await btn('Home').click();

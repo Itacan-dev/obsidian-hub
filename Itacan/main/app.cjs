@@ -6,6 +6,7 @@ const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const { LibrarySearch } = require('./search.cjs');
 const { readFilePreview } = require('./file-preview.cjs');
+const { captureResponse } = require('./capture-attachment.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
 const { oathAllows, oathOwners, historicalOathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
 const { allowsLayout } = require('../contracts/oath-layout.cjs');
@@ -31,6 +32,7 @@ const { LibraryWork } = require('./work.cjs');
 const { createItem, saveDocument, copyItem, moveItem, importFiles, captureFiles, resolveAttachment, fileText } = require('./files.cjs');
 let library;
 let work;
+let scopeGeneration = 0;
 let win;
 let closeRequested = false;
 let closeApproved = false;
@@ -39,6 +41,10 @@ let startupMessage = '';
 async function serve(request) {
   try {
     const url = new URL(request.url);
+    if(url.hostname==='app' && url.pathname.startsWith('/capture/')){
+      const generation=scopeGeneration;
+      return await captureResponse(request,url,library,()=>generation===scopeGeneration?work:null,csp);
+    }
     let relative = decodeURIComponent(url.pathname.slice(1));
     const media = url.hostname === 'media' || (url.hostname === 'app' && relative.startsWith('media/'));
     if (media && url.hostname === 'app') relative = relative.slice(6);
@@ -157,7 +163,6 @@ async function start() {
   const drafts = new DeviceDrafts(app.getPath('userData'));
   let recoverySession;
   let deadlineTimer, lastScope, oathFullscreen = false, beforeFullscreen = false;
-  let scopeGeneration = 0;
   function refreshClock(state) {
     clearTimeout(deadlineTimer);
     const oath = state.oath;

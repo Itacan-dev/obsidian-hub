@@ -4,6 +4,19 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust Quick Add and Inbox
+
+| Relationship | Edit point and check |
+| --- | --- |
+| Window envelopes | In `renderer/ui/shared.css`, `.dialog:has(.capture-form)` requests 560 × 427 px and `.dialog:has(.inbox)` requests 980 × 700 px. The shared dialog constrains both to the viewport and owns the header and footer rules. The read-only attachment window has its own envelope in capture CSS. |
+| Text and tiles | In `renderer/capture/capture.css`, `--capture-input-height` sets the 90 px Quick Add starting height. `--capture-tile-height` sets the shared 66 px minimum. Three equal grid tracks allow labels to wrap. The full-width file command has a 44 px minimum. |
+| Attachment rows | `--capture-thumbnail` sets the 40 px image or type-icon cell. The remaining name/size cell wraps around its trailing named control. The semantic file-type mappings are in `captureSymbol` and the shared icon catalogue. Check the stage-removal and bulk-deselection names separately. |
+| Ordinary Inbox | `--inbox-list-fraction` and `--inbox-detail-fraction` allocate .47 and .53 of the available track space. The provisional ordinary minima are `--inbox-list-min` (240 px) and `--inbox-detail-min` (300 px). `--form-group-gap` separates the columns. Their shared grid row fixes both outer edges. `--capture-frame` controls their rectangular boundary. |
+| Timestamp and processing actions | `.inbox-row` places the title and time on separate intrinsic rows. Adjust `--list-row-padding` at its density owner, or the feature's title-to-time gap locally. Check the timestamp text range in all three text sizes. `.inbox-management` owns the internal Delete separator. The outer Close separator belongs to the window footer. |
+| Constrained comparison | The provisional production stack begins at 680 px and allocates .65 to 1 after the gap. The Back trial decorates the same production regions only in the verification driver. Compare the same pending edit and selected IDs before choosing the narrow presentation. |
+
+[Capture CSS](../renderer/capture/capture.css) · [Production measurements and captures](phase-7/implementation-7-4/README.md)
+
 ### Adjust destination windows and the live task editor
 
 | Relationship | Edit point and check |
@@ -242,7 +255,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Workspace Files menu, sort headings or rows | `workspace/workspace.js` supplies the actions, `workspace/workspace.css` owns the listing, and `ui/panel-header.js` constructs the header. |
 | Note width, reading typography or editor toolbar | `document/document.css` for appearance and `document/document.js` for placement and behavior. |
 | Task editor fields, recurrence controls, filters or task rows | `tasks/task-editor.js` owns the draft and fields. `tasks/task-face.js` supplies shared row anatomy. `tasks/tasks.js` owns ordinary execution and lists. `tasks/tasks.css` owns their geometry. |
-| Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the dialogs. Both use `capture/actions.js` for destinations and `capture/capture.css` for layout. |
+| Quick Add and Inbox | `capture/capture.js` and `capture/inbox.js` own the windows. Both use `capture/presentation.js` for tiles and attachment rows, `capture/actions.js` for filing and `capture/capture.css` for layout. |
 | Plan entries, notes, order and history | `plan/plan.js`, `plan/picker.js` and `plan/plan.css`. |
 | Progress on Home or a workspace | `ui/shared.css` owns dashboard tracks. `workspace/workspace.css` places Files, Tasks and Progress directly on those tracks. `progress/heatmap.js` and `progress/heatmap.css` own cells and keyboard movement. `progress/panel.js` and `progress/progress.css` own year navigation and report-list placement. |
 | Daily report and Statistics windows | `progress/report.js` and `progress/statistics.js` build their contents. Change card spacing, chart heights and Statistics columns in `progress/progress.css`. Adjust the outer windows in `ui/shared.css`. Rating descriptions live beside the rating controls. |
@@ -280,7 +293,7 @@ Create a repeated command with `button(label, action, {appearance, variant, symb
 | Hover and momentary press | Edit the appropriate `:hover:enabled` or `:active:enabled` rule. Each has a separate declaration. Active follows hover so a held pointer gets the active treatment. Ordinary and quiet share tint and interactive text. The filled families override both. A selected control uses its `aria-pressed` rule at rest. |
 | Focus and disabled | Global `:focus-visible` supplies the inset ring. Principal and filled destructive map its colour to the foreground on the fill. The existing `button:disabled` rule controls opacity and cursor. Exercise native disabled controls and the pending Preset workflow after editing. |
 | Modal peer allocation | In `allocateFooter()`, `renderer/ui/dialog.js`, adjust when the group supplies `--footer-peer-width`. The two fit tests use total intrinsic width and widest width multiplied by the visible peer count, after gaps and the leading control. The CSS fallback is `max-content`. To trial intrinsic allocation for every footer, set the peer selector's `inline-size` to `max-content`. Restore `var(--footer-peer-width,max-content)` afterward. |
-| Individual command group | Edit `.capture-editor .capture-destinations` in `renderer/capture/capture.css` for Quick Add columns. The optional `leadingControl` keeps Clear separate in the footer. The `#capture-bar` flex container in shared CSS wraps whole commands. Navigation, document tools and file tools remain scoped to their existing groups. |
+| Individual command group | Edit `.capture-tiles` in `renderer/capture/capture.css` for the equal Quick Add and Inbox action columns. The optional `leadingControl` keeps Clear separate in the Quick Add footer. The `#capture-bar` flex container in shared CSS wraps whole commands. Navigation, document tools and file tools retain their own group geometry. |
 
 All shared appearance and footer CSS selectors in this table live in [shared.css](../renderer/ui/shared.css). Use the existing semantic colours in [themes.css](../renderer/ui/themes.css). Size, inset, radius, icon viewport and stroke have their [spacing](#adjust-spacing-and-sizing), [iconography](phase-4e/implementation-review/README.md) and [boundary](phase-4d/implementation-review/README.md) owners. The [exception table](phase-4f/implementation-review/README.md#scoped-dimensions-and-content) locates the specialized targets.
 
@@ -314,7 +327,7 @@ Run `npm run design-lab`, open **Components → Selection** and change the theme
 | Selected row stripe | Adjust the shared inset shadow on selected file rows, result options and pressed Inbox rows in `renderer/ui/shared.css`. Their feature styles own their surfaces. | Check a Ctrl-selected pair, the focused Inbox row and a result with input focus. |
 | Framed pending pick | In `renderer/plan/plan.css`, adjust the inset on an enabled pressed Plan option. Scope supporting ink to the item. The picker supplies New, In plan and the accessible description. | Check a wrapped title, its owner and status, a disabled member and an independently focused target. |
 | Connected seam and corners | In `renderer/ui/shared.css`, the preceding face removes its inline-end edge and compensates with padding. The following face owns inline-start. The active border and selected predecessor rule use `--accent-indicator`. | Measure both touching edges with first, middle and last active. Compare the independent connected-search seam. |
-| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics uses its window header, History its Settings page, Plan its picker row and Inbox its sidebar toolbar. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
+| Group width | Adjust the containing layout. The Home header flex item is in `renderer/home/home.css`. Statistics uses its window header, History its Settings page and Plan its picker row. D7 moved Inbox filtering into its cross-column toolbar menu. | Test count growth and both directions of focus at 380 px. Compare dashboard scrolling and modal footer allocation. |
 
 Document navigation and Markdown mode switches have different source owners in `renderer/workspace/desk.js` and `renderer/document/document.js`. Settings navigation, score controls, music tracks, completion, commitments and native checked inputs retain their scoped rules. See the [migration inventory and rendered trials](phase-4h/implementation-review/README.md).
 

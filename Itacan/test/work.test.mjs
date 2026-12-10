@@ -6,6 +6,7 @@ import os from 'node:os';
 import storage from '../main/library.cjs';
 import work from '../main/work.cjs';
 import files from '../main/files.cjs';
+import {captureResponse} from '../main/capture-attachment.cjs';
 import {taskInWorkspace} from '../contracts/workspace.cjs';
 import {oathReview} from '../contracts/oath-scope.cjs';
 
@@ -215,6 +216,31 @@ test('filing collisions retain Inbox originals, successful filing persists', asy
   assert.deepEqual((await store.transaction()).inbox, []);
   assert.equal(await fs.readFile(path.join(root, 'Resources/Knowledge/Sample.pdf'), 'utf8'), 'bytes');
   assert.equal(await fs.readFile(source, 'utf8'), 'bytes');
+});
+
+test('stored capture reads respect the text preview boundary and discard bytes after a session or scope change',async t=>{
+  const {library,store}=await fixture(t);
+  const state=await files.captureFiles(store,[
+    {name:'Reading.md',bytes:Buffer.from('# Reading')},
+    {name:'Large.txt',bytes:Buffer.alloc(512*1024+1)}
+  ]);
+  let current=store;
+  function read(name,method='GET'){
+    const item=state.inbox.find(i=>i.name===name);
+    const url=new URL('itacan://app/capture/inbox/'+item.id+'?library='+library.session);
+    return captureResponse({method},url,library,()=>current,"default-src 'none'");
+  }
+  assert.equal(await (await read('Reading.md')).text(),'# Reading');
+  const pending=read('Reading.md');
+  current=null;
+  const revoked=await pending;
+  assert.equal(revoked.status,403);
+  assert.equal((await revoked.arrayBuffer()).byteLength,0);
+  current=store;
+  const metadata=await read('Large.txt','HEAD');
+  assert.equal(metadata.headers.get('X-Itacan-Preview'),'oversized');
+  assert.equal(metadata.headers.get('Content-Length'),String(512*1024+1));
+  assert.equal((await read('Large.txt')).status,413);
 });
 
 test('a failed first write removes only the partially created note', async t => {

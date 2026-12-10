@@ -1,5 +1,6 @@
 import { el, button, report } from '../ui/elements.js';
 import { showDialog } from '../ui/dialog.js';
+import { captureTiles, attachmentRow } from './presentation.js';
 import { fileCapturedText, fileAttachments } from './actions.js';
 export { inbox } from './inbox.js';
 
@@ -9,7 +10,9 @@ export function quickAdd(ctx) {
   const input = el('textarea','text-input'); input.setAttribute('aria-label','Capture text');
   input.value=ctx.capture.text(); editor.append(input);
   input.placeholder = 'Start typing…';
-  const actions = el('div','actions capture-destinations');
+  const actions=captureTiles(1,kind=>run(async ()=>{
+    if(await fileCapturedText(ctx,kind,[{text:input.value}],true))input.value='';
+  }));
   const files = el('div','capture-files');
   const feedback = el('small','muted'); feedback.setAttribute('role','status');
   let busy = false;
@@ -23,7 +26,10 @@ export function quickAdd(ctx) {
     if (busy) return;
     busy = true; body.inert = true;
     try { await checkpoint(); await operation(); }
-    finally { busy = false; body.inert = false; sync(); if (!records().length) input.focus(); }
+    finally {
+      busy=false;body.inert=false;sync();
+      if(body.isConnected)(records().length?choose:input).focus({preventScroll:true});
+    }
   }
   const choose = button('Choose files',() => run(async () => {
     const next = await window.itacan.captureFiles(ctx.library.session);
@@ -38,23 +44,15 @@ export function quickAdd(ctx) {
     await ctx.capture.send({text:input.value});
     input.value = ''; feedback.textContent = 'Sent to Inbox.';
   }),{appearance:'primary'});
-  for (const [kind,label] of [['task','Create task…'],['note','Create note…'],['append','Add to note…']]) {
-    actions.append(button(label,() => run(async () => {
-      if (await fileCapturedText(ctx,kind,[{text:input.value}],true)) input.value = '';
-    }),{symbol:kind==='task'?'add':kind==='note'?'createNote':'appendToNote'}));
-  }
   function sync() {
     const attached = records().length > 0, text = !!input.value.trim();
     editor.hidden = attached; files.hidden = !attached; place.hidden = !attached;
     choose.textContent = attached ? 'Choose more files' : 'Choose files'; choose.disabled = text;
     clear.disabled = !attached && !input.value; send.disabled = !attached && !text;
     for (const b of actions.children) b.disabled = !text;
-    files.replaceChildren();
-    for (const item of records()) {
-      const row = el('div','section-heading');
-      row.append(el('span','',item.name),button('Remove '+item.name,() => run(() => fileAttachments(ctx,[item],true,true))));
-      files.append(row);
-    }
+    files.replaceChildren(...records().map(item=>attachmentRow(ctx,item,{
+      staged:true,remove:()=>run(()=>fileAttachments(ctx,[item],true,true))
+    })));
   }
   input.oninput = () => { feedback.textContent = ''; sync(); clearTimeout(saveTimer); saveTimer=setTimeout(()=>checkpoint().catch(report),300); };
   input.onkeydown = e => { if (e.key==='Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); if (!send.disabled) send.click(); } };
@@ -77,9 +75,11 @@ export function quickAdd(ctx) {
     run(async () => ctx.install(await window.itacan.stageFiles(ctx.library.session,incoming),'capture')).catch(report);
   };
   editor.append(actions); body.append(editor,files,choose,feedback); sync();
+  const changed=()=>{if(!busy && records().length)sync();};
+  document.addEventListener('itacan-work-updated',changed);
   return showDialog({title:'Quick Add',symbol:'windowQuickAdd',description:'Write down a thought, or choose files',content:body,wide:true,actions:[],leadingControl:clear,footerControls:[place,send],
     beforeClose:async () => {
       if (busy) throw Error('Finish the current capture action first.');
       await checkpoint();
-    }});
+    }}).finally(()=>document.removeEventListener('itacan-work-updated',changed));
 }

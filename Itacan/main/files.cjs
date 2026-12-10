@@ -139,7 +139,7 @@ async function captureFiles(work, paths, text = '', stage = false) {
         const dest = path.join(folder, id + '-' + name);
         await copyDroppedFile(source,dest);
         copies.push(dest);
-        target.unshift({ id, name, created: new Date().toISOString() });
+        target.unshift({ id, name, size:(await fs.stat(dest)).size, created: new Date().toISOString() });
       }
       if (text.trim()) data.inbox.unshift({ id: randomUUID(), text, created: new Date().toISOString() });
     } catch (error) { await cleanup(); throw error; }
@@ -155,7 +155,12 @@ async function resolveAttachment(work, id, parent, staged = false) {
     if (!item?.name) throw Error('Attachment unavailable.');
     const folder = await privateFolder(work.library, 'Inbox attachments');
     source = path.join(folder, validName(item.id) + '-' + validName(item.name));
-    if (!(await fs.lstat(source)).isFile()) throw Error('Invalid attachment.');
+    const stat=await fs.lstat(source).catch(error=>{
+      if(error.code!=='ENOENT')throw error;
+      if(parent)throw Error('Stored copy unavailable. Restore the attachment and try again.');
+    });
+    if (stat && !stat.isFile()) throw Error('Invalid attachment.');
+    if(!stat)source=null;
     records.splice(records.indexOf(item),1);
     let dest;
     if (parent) {
@@ -169,7 +174,7 @@ async function resolveAttachment(work, id, parent, staged = false) {
     };
   });
   const state = await work.transaction();
-  await fs.unlink(source).catch(() => { }); // A leftover staging copy is harmless.
+  if(source)await fs.unlink(source).catch(() => { }); // A leftover staging copy is harmless.
   return state;
 }
 // Resolve Inbox text only after its destination has committed. Roll back that write if
