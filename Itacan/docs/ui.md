@@ -57,6 +57,8 @@ The desk previews the drag until release. An open release saves the adjusted wid
 
 ### Adjust Project and Resource cards
 
+For **Project status alignment**, edit `.home-section.panel > .section-heading` in [home.css](../renderer/home/home.css). The three tracks are `minmax(max-content, 1fr) minmax(0, max-content) minmax(0, 1fr)`. The first protects Projects, the middle centers the joined status group when space permits, and the last balances the first. The direct `.segmented-controls` child has zero minimum inline size and zero starting margin. Under pressure it scrolls horizontally. The nested Resources heading uses the shared flex layout and trailing disclosure. Check compact and expanded Workspaces with Extra large text.
+
 The shared dashboard derives both tracks from the card budget. Edit `--project-card-growth` or `--resource-card-height` at the layout owner when changing a design height. Inspect Home, a full Project and a full Resource with the same viewport and density. Check both compact rows with Resources closed. [Dashboard geometry](../renderer/ui/shared.css) · [Measured adjustments](phase-6/implementation-6-1/README.md)
 
 | What to adjust | Local edit point |
@@ -114,7 +116,8 @@ All six main headings use the same source. The root values below are CSS pixels 
 
 | What to adjust | Source value or operation | What to measure |
 | --- | --- | --- |
-| Identity and hit area | In `icon-names.mjs`, change the semantic `panelCalendar`, `panelPlan`, `panelTasks`, `panelWorkspaces`, `panelProgress` or `panelFiles` mapping. `--panel-identity-icon-size` starts at the 16 px command glyph. A trailing button uses the ordinary 36 px command floor. | Compare the decorated heading, the native button target and its accessible name independently. [Catalogue assignments](../renderer/ui/icon-names.mjs) |
+| Identity and hit area | In `icon-names.mjs`, edit the relevant panel intent. `--panel-identity-icon-size` sets the 18 px glyph independently of the scalable panel title. A trailing button uses the ordinary 36 px command floor. | Compare the decorated heading, the native button target and its accessible name independently. [Catalogue assignments](../renderer/ui/icon-names.mjs) |
+| Trailing actions | In [shared.css](../renderer/ui/shared.css), `--panel-action-gap` sets the 0 px separation between button boxes. `--panel-action-edge-offset` derives 8 px from the 14 px inset minus the 6 px top clearance. The negative inline-end margin on `.panel-actions` leaves 6 px inside the frame. | Change the action gap independently of the 8 px identity gap. Check a creation and expansion pair, then the collapse control and a stacked header. |
 | Alignment and collision | `--panel-inset` is 14 px, `--panel-header-top` is 6 px, `--panel-header-min` is 36 px and `--panel-header-gap` starts at 8 px. The second row uses the existing 4 px spacing step. | Scroll Calendar away from today. Resize its panel or increase text size. The center stays on the header midpoint and drops intact below the first row when needed. Tasks and Files use just the two edges. |
 | Rule thickness | `--panel-rule-thickness`, initially the 1 px separator primitive | Change to `4px`. The rule grows 3 px and the body gives up that space. |
 | Rule length | `--panel-rule-inset`, initially 14 px from the inside of each frame edge | Change to `28px`. Each endpoint moves inward 14 px. Header controls stay on their original edges. |
@@ -152,7 +155,7 @@ Start at **Working-window envelopes** in shared CSS. An omitted `--dialog-height
 
 | What to change | Edit and verify |
 | --- | --- |
-| Identity | Choose the semantic `symbol` in the feature. Choose its official name in the [mapping](../renderer/ui/icon-names.mjs). `--dialog-identity-icon-size` is 32 px, `--dialog-identity-gap` 12 px and `--dialog-subtitle-gap` 4 px. The header uses the window, support and metadata type roles. The close target has its own 28 px minimum. Check a short title, a title with a date and Statistics with its filters. |
+| Identity | Choose the semantic `symbol` in the feature. Choose its official name in the [mapping](../renderer/ui/icon-names.mjs). In [shared.css](../renderer/ui/shared.css), `--dialog-identity-icon-size` is 44 px, `--dialog-identity-gap` 12 px and `--dialog-subtitle-gap` 4 px. The header uses the window, support and metadata type roles. The close target has its own 28 px minimum. Check a short title, a title with a date and Statistics with its filters. |
 | Line length | `--dialog-inline-inset` is 16 px from the inside of the frame on both sides. The header rule and footer border span that entire width, even with one short action. Try 28 px on the dialog. Both ends move 12 px and its outer width stays put. |
 | Header and footer edges | Each of `--dialog-header-rule-` and `--dialog-footer-rule-` has three suffixes, `thickness`, `above` and `below`. Both start with a 1 px stroke and 16 px Comfortable or 12 px Compact on either side. Edit the one property for the desired edge. Measure header-to-rule, rule-to-body, body/error-to-footer and footer-rule-to-buttons. Panel and row rules have their own owners. |
 | Content-driven dimensions | The ordinary width is 415 px for Name and short confirmations. The wide fallback is 680 px. Named widths include Task 560, Report 720, report workspace chooser 740 and Statistics 980. Omit a height for intrinsic growth. Add report entries and inspect its footer at the cap. Statistics has a scrolling region under its filters and no footer. |
@@ -200,7 +203,7 @@ Use the root Compact mapping for a density decision. A future approved aesthetic
 
 ### Adjust typography
 
-1. For a new family or a primitive size, use [foundations.css](../renderer/ui/foundations.css). This file bundles the offline faces, defines the platform and monospace stacks, and sets the 15/17/19 px preference root. At Standard, `--size-16: calc(16rem / 15)` resolves to 16 px.
+1. For a family or primitive size, use [foundations.css](../renderer/ui/foundations.css). The seven sizes are 12, 13, 14, 16, 18, 22 and 26 px at Standard. The panel title uses `--size-18: calc(18rem / 15)`. At the 15/17/19 px preference roots it measures 18/20.4/22.8 px. Its `--type-panel` role uses the title weight and display family with 1.25 leading. Card titles retain `--size-16`.
 2. For a shared UI role, edit its **font shorthand** in the first root block of [themes.css](../renderer/ui/themes.css). Its three parts are weight, size/unitless leading, and family. For example, edit `--type-panel` to alter dashboard and rail titles. Edit `--type-card` separately for collection and report cards. The Forest selector supplies candidate-specific family and weight aliases. Override a role in a named theme block for a deliberate theme departure. The shared tracking default is `--type-tracking`.
 3. Use the semantic selectors in [shared.css](../renderer/ui/shared.css). A command built by `button` gets control typography. A button opening an item can use `appearance:'quiet', variant:'type-body'`. Its containing feature owns wrapping, alignment and available width. Captions and input values already have separate mappings.
 4. For **documents**, edit `--doc-base` or its derived roles in [document.css](../renderer/document/document.css). For a different prose family set `--prose-family` in the theme. Reading width has its own property. Keep PDF transforms, math and syntax rules local.
@@ -277,6 +280,8 @@ Launch `npm run design-lab` from `Itacan/` and open Components. In Electron DevT
 The [lab check](../test/design-lab.desktop.mjs) edited the loaded rule once per value and read computed values from both consumers before, during and after restoration. The [current laboratory run](phase-4d/implementation-review/lab-delivery.log) records the results.
 
 ## Adjust iconography
+
+The six panel assignments in [icon-names.mjs](../renderer/ui/icon-names.mjs) are Calendar → `calendar`, Plan → `clipboard-list`, Tasks → `list-todo`, Workspaces → `folders`, Progress → `clipboard-check` and Files → `files`. The Planner window independently uses `windowPlanner: 'clipboard-list'` and the bar uses `logProgress: 'clipboard-check'`. Files and Workspaces share `panelPlan` for direct membership. The Files mark has its own [16 px sizing rule](#adjust-dashboard-files).
 
 Edit the four properties in [foundations.css](../renderer/ui/foundations.css) to change a family. Ordinary commands use `--icon-command-size` (16px), compact commands use `--icon-compact-command-size` (14px), object identities use `--icon-object-size` (17px), and custom disclosure uses `--icon-disclosure-size` (14px). Edit `--icon-stroke-width` (2 drawing units) to change shared drawing weight. [Shared CSS](../renderer/ui/shared.css) applies each size to both axes and scales the stroke with the viewport.
 

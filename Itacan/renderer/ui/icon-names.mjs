@@ -1,12 +1,12 @@
 // Choose an official Lucide kebab-case name independently for each intent.
 export const iconNames = {
   // Dashboard panels
-  panelCalendar: 'calendar-days',
-  panelPlan: 'goal',
+  panelCalendar: 'calendar',
+  panelPlan: 'clipboard-list',
   panelTasks: 'list-todo',
-  panelWorkspaces: 'folder-kanban',
-  panelProgress: 'rocket',
-  panelFiles: 'folder-tree',
+  panelWorkspaces: 'folders',
+  panelProgress: 'clipboard-check',
+  panelFiles: 'files',
   expandPanel: 'maximize-2',
   collapsePanel: 'minimize-2',
 
@@ -14,14 +14,14 @@ export const iconNames = {
   oath: 'shield-user',
   quickAdd: 'zap',
   inbox: 'inbox',
-  logProgress: 'clipboard-pen',
+  logProgress: 'clipboard-check',
   settings: 'settings',
 
   // Working windows
   windowTask: 'list-todo',
   windowName: 'file-pen',
   windowOath: 'shield-user',
-  windowPlanner: 'goal',
+  windowPlanner: 'clipboard-list',
   windowPlanPicker: 'list-plus',
   windowProject: 'folder-plus',
   windowProjectCategory: 'folder-kanban',

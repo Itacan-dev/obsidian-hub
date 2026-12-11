@@ -11,7 +11,7 @@
   --list-row-padding: var(--s2);
   --separator-clearance: var(--s4);
   --dialog-inline-inset: var(--s4);
-  --dialog-identity-icon-size: var(--s6);
+  --dialog-identity-icon-size: 44px;
   --dialog-identity-gap: var(--s3);
   --dialog-subtitle-gap: var(--s1);
   --dialog-header-rule-thickness: var(--separator-width);
@@ -27,8 +27,10 @@
   --panel-inset: 14px;
   --panel-header-top: 6px;
   --panel-header-min: 36px;
+  --panel-action-edge-offset: calc(var(--panel-inset) - var(--panel-header-top));
   --panel-header-gap: var(--s2);
-  --panel-identity-icon-size: var(--icon-command-size);
+  --panel-action-gap: 0px;
+  --panel-identity-icon-size: 18px;
   --panel-rule-thickness: var(--separator-width);
   --panel-rule-inset: var(--panel-inset);
   --panel-rule-above: var(--s1);
@@ -306,7 +308,11 @@ h1, h2, h3, p { margin: 0; }
 }
 .panel-identity,.panel-actions {display:flex; align-items:center; inline-size:max-content; gap:var(--panel-header-gap);}
 .panel-identity {justify-self:start;}
-.panel-actions {justify-self:end;}
+.panel-actions {
+    justify-self: end;
+    gap: var(--panel-action-gap);
+    margin-inline-end: calc(-1 * var(--panel-action-edge-offset));
+}
 .panel-actions .button {min-inline-size:var(--command-min); padding-inline:var(--s1);}
 .panel-center {inline-size:max-content; justify-self:center;}
 .panel-header-row:has(> .panel-center:not([hidden])) {display:grid; grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);}

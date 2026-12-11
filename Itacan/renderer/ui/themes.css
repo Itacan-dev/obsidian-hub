@@ -11,7 +11,7 @@
   --type-tracking: normal;
   --type-page: var(--title-weight) var(--size-26)/1.2 var(--display);
   --type-window: var(--title-weight) var(--size-22)/1.25 var(--display);
-  --type-panel: var(--title-weight) var(--size-16)/1.25 var(--display);
+  --type-panel: var(--title-weight) var(--size-18)/1.25 var(--display);
   --type-card: var(--card-weight) var(--size-16)/1.25 var(--body);
   --type-section: var(--semibold) var(--size-14)/1.35 var(--body);
   --type-body: var(--regular) var(--size-14)/1.45 var(--body);

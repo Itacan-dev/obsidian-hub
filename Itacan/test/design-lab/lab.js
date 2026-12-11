@@ -117,7 +117,7 @@ statistics.append(ramp);
 const type=specimen(foundations,'Typography');
 type.parentElement.id='type-specimen';
 const sizes=el('div','primitive-sizes');
-for (const size of [12,13,14,16,22,26]) {
+for (const size of [12,13,14,16,18,22,26]) {
   const sample=el('span','',String(size));
   sample.style.fontSize='var(--size-'+size+')';
   sizes.append(sample);

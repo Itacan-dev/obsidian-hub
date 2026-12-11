@@ -10,12 +10,12 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 
 | Intent | Lucide 1.90.0 name | Current consumers |
 | --- | --- | --- |
-| `panelCalendar` | `calendar-days` | Calendar panel heading |
-| `panelPlan` | `goal` | Plan header and switch strip, active Plan marker, Home card membership and Oath selected-work section |
+| `panelCalendar` | `calendar` | Calendar panel heading |
+| `panelPlan` | `clipboard-list` | Plan header and switch strip, active Plan marker, Home cards, Files and desk membership, Oath selected-work section |
 | `panelTasks` | `list-todo` | Tasks header and switch strip, desk Tasks rail |
-| `panelWorkspaces` | `folder-kanban` | Workspaces panel header and switch strip |
-| `panelProgress` | `rocket` | Progress panel header and switch strip |
-| `panelFiles` | `folder-tree` | Files header and workspace switch strip |
+| `panelWorkspaces` | `folders` | Workspaces panel header and switch strip |
+| `panelProgress` | `clipboard-check` | Progress panel header and switch strip |
+| `panelFiles` | `files` | Files header and workspace switch strip |
 | `expandPanel` | `maximize-2` | Shared panel-header trailing control on expandable dashboard panels |
 | `collapsePanel` | `minimize-2` | Shared panel-header trailing control on expandable dashboard panels |
 
@@ -26,7 +26,7 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | `oath` | `shield-user` | Corresponding Oath, Quick Add, Inbox, Log progress or Settings command on the idle bottom bar |
 | `quickAdd` | `zap` | Corresponding Oath, Quick Add, Inbox, Log progress or Settings command on the idle bottom bar |
 | `inbox` | `inbox` | Corresponding Oath, Quick Add, Inbox, Log progress or Settings command on the idle bottom bar |
-| `logProgress` | `clipboard-pen` | Corresponding Oath, Quick Add, Inbox, Log progress or Settings command on the idle bottom bar |
+| `logProgress` | `clipboard-check` | Log progress command on the idle bottom bar |
 | `settings` | `settings` | Corresponding Oath, Quick Add, Inbox, Log progress or Settings command on the idle bottom bar |
 
 ## Working windows
@@ -36,7 +36,7 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | `windowTask` | `list-todo` | Add and Edit task windows |
 | `windowName` | `file-pen` | Shared Name prompt |
 | `windowOath` | `shield-user` | Make, review and inspect an Oath |
-| `windowPlanner` | `goal` | Planner |
+| `windowPlanner` | `clipboard-list` | Planner |
 | `windowPlanPicker` | `list-plus` | Add to Plan and Relink file |
 | `windowProject` | `folder-plus` | Create project |
 | `windowProjectCategory` | `folder-kanban` | Project category editor and Change project category |

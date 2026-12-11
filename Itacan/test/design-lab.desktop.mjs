@@ -68,7 +68,9 @@ try {
       const specimen=page.locator('#type-specimen');
       const sizes=await specimen.locator('.primitive-sizes span').evaluateAll(nodes=>nodes.map(n=>parseFloat(getComputedStyle(n).fontSize)));
       const multiplier=[15,17,19][index]/15;
-      assert.ok(sizes.every((v,i)=>Math.abs(v-[12,13,14,16,22,26][i]*multiplier)<0.01));
+      const primitives=[12,13,14,16,18,22,26];
+      assert.equal(sizes.length,primitives.length);
+      assert.ok(sizes.every((v,i)=>Math.abs(v-primitives[i]*multiplier)<0.01));
       const mapping=await page.evaluate(exerciseTitleMappings,{panel:'#type-specimen .type-panel',card:'#type-specimen .type-card'});
       assert.deepEqual(mapping.panel,['23px',mapping.before[1]]);
       assert.deepEqual(mapping.card,[mapping.before[0],'21px']);

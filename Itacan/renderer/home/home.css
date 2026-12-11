@@ -23,8 +23,19 @@
   --project-text-block:11px;
 }
 .project-grid, .resource-grid { display:grid; overflow:auto hidden; align-content:start; gap:var(--s4); padding:var(--gallery-clearance); }
-.home-section.panel > .section-heading {margin-block-end:var(--s2);}
-.home-section > header > .segmented-controls {flex:0 1 auto; margin-inline-start:auto;}
+.home-section.panel > .section-heading {
+    margin-block-end: var(--s2);
+    display: grid;
+    grid-template-columns:
+        minmax(max-content, 1fr)
+        minmax(0, max-content)
+        minmax(0, 1fr);
+}
+
+.home-section.panel > .section-heading > .segmented-controls {
+    min-inline-size: 0;
+    margin-inline-start: 0;
+}
 .project-grid { grid-auto-flow:column; grid-auto-columns:max(var(--project-column-min), calc((100% - 2 * var(--s4)) / 3)); grid-template-rows:var(--project-card-height); block-size:calc(var(--project-card-height) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance)); }
 .resources-hidden .project-grid {grid-template-rows:repeat(2,var(--project-card-height)); block-size:calc(2 * var(--project-card-height) + var(--s4) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance));}
 .project-grid:has(.empty) {grid-auto-columns:100%;}

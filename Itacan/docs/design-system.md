@@ -88,9 +88,11 @@ For a visible center, the single-row width required is its natural width plus tw
 
 The shared header owns its inset horizontal rule and the clearance to the body. The Files browser starts at that seam. Its tree divider and row separators retain their own geometry. The existing card-driven tracks accommodated the measured header cost on all three dashboards. Product approved the Phase 5.1 shell and idle bar. Product subsequently approved the 376 / 460 px reference tracks at the Phase 6.3c review. [Measurements and screenshots](phase-5/implementation-5-2/README.md) · [Adjustment guide](ui.md#adjust-dashboard-panel-headers)
 
-Product approved the Phase 5.2 header appearance, semantic mappings, separator dimensions and responsive behavior on 5 December 2026. [Decision register](phase-5/decisions.md)
+The post-Phase 7 calibration extends the [Phase 5.2 decision](phase-5/decisions.md). Foundations supply the new 18 px type step and the theme assigns it to the panel role. Shared CSS owns the independent 18 px identity glyph, 0 px action gap and trailing offset derived from the inset and top clearance. Identity spacing and rule geometry retain their own values. The Project status group belongs to the inner Workspaces heading in Home CSS, where a three-track grid protects the label and centers the choices as space permits. Resources keeps its separate trailing disclosure. [Panel controls](ui.md#adjust-dashboard-panel-headers) · [Project status](ui.md#adjust-project-and-resource-cards)
 
 ## Phase 5.3 working-window chrome
+
+The shared window role now uses a 44 px identity and 12 px gap. The text, close target and separators retain independent owners. [Current adjustments](ui.md#adjust-working-windows)
 
 `showDialog` creates one native named dialog and form. Features supply a title, an optional semantic icon and description, contextual metadata or interactive header controls, body and actions. Progress supplies a semantic date on the title line. Statistics keeps its filters in the header and dismisses through the close control or Escape. Some confirmations need only a title, explanation and actions. The factory mounts the header rule when there is a body and mounts the action footer when a command exists. Both edges span the inset content width. [Shared dialog](../renderer/ui/dialog.js) · [Icon catalogue](../renderer/ui/elements.js)
 

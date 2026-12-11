@@ -127,11 +127,11 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 | B1 · UI-PANEL / ICON / TYPO | A decorated panel heading occupies the leading edge. An optional control is centered on the entire row. At actual collision it moves intact to its own centered row. The same DOM nodes retain focus and the first line retains its minimum height. An absent center takes no track. |
 | B2 · BUTTON / MENU | Quiet, named creation precedes expansion when the corresponding operations exist. Tasks and Progress open their real editors. The Plan plus enters Planner's creation flow for today, including when a Plan already occupies the active slot. Files opens the shared command menu with folder-specific permissions. |
 | B2.1 · SPACE / BORDER | Every compact main header owns one rule. Thickness, inset, clearance above and clearance below have independent owners. The outer dashboard frame, desk, window and list separators keep their own rules. [Manual controls](ui.md#adjust-dashboard-panel-headers) |
-| B3 · UI-CHOICE | Workspaces is the main identity. Projects and Resources use text section headings. Project status choices and the Resource disclosure align to their respective trailing edges. The existing named Project creation operation remains accessible until the category-aware replacement exists. |
+| B3 · UI-CHOICE | Workspaces owns the main identity and category-aware Project creation. The post-Phase 7 Project status group centers when space permits and scrolls inside the available middle track at narrow widths. This supersedes its earlier trailing alignment. Resources retains its trailing disclosure. [Adjustment owner](ui.md#adjust-project-and-resource-cards) |
 
 ## Phase 5.3 working windows
 
-**Product approved Phase 5.3 on 5 December 2026.** Retain the single native dialog architecture, 32 px identity glyphs, 12 px icon gap and existing separator clearances. The previously provisional picker and Settings dimensions remain provisional. [Specification](phase-5/reconciliation/product-specification.md#d1-common-anatomy-and-sizing) · [Production review](phase-5/implementation-5-3/README.md)
+**Product approved Phase 5.3 on 5 December 2026.** The post-Phase 7 calibration replaces the original 32 px identity glyph with 44 px in the shared dialog. Retain the 12 px gap and existing separator clearances. Phase 7.6 approved the Settings request at 980 × 780 px. [Specification](phase-5/reconciliation/product-specification.md#d1-common-anatomy-and-sizing) · [Original production review](phase-5/implementation-5-3/README.md)
 
 | Convention | Owner and application |
 | --- | --- |
@@ -253,7 +253,7 @@ The Phase 4B implementation brief approves the rules and initial values below. T
 | ID | Approved rule | Owner and verification |
 |---|---|---|
 | TYPO-01 | Centralize offline faces, family stacks, available weights and primitive sizes. Classic uses the platform UI sans stack. Forest retains its bundled families. | [Foundations](../renderer/ui/foundations.css), [observed glyph faces](phase-4b/implementation/production/light/type.json). |
-| TYPO-02 | Map six explicit sizes through nine shared UI roles. Both Classic schemes share one mapping. Themes can override type independently of accent and component implementation. | [Theme mappings](../renderer/ui/themes.css), [lab checks](../test/design-lab.desktop.mjs). |
+| TYPO-02 | Map seven primitive sizes through nine shared UI roles. The post-Phase 7 panel title uses the new scalable 18 px step with 1.25 leading. Cards retain 16 px at Standard. Both Classic schemes share one mapping. | [Theme mappings](../renderer/ui/themes.css), [lab checks](../test/design-lab.desktop.mjs). |
 | TYPO-03 | Page, window, panel, card and section titles each have an edit point. Retain heading semantics. | [Shared role consumers](../renderer/ui/shared.css), [independent panel and card edits](phase-4b/implementation/lab/type-samples.json). |
 | TYPO-04 | Give actionable content its content role, commands and field captions their control role, entered values their body role, and auxiliary information its supporting or metadata role. | [Shared controls](../renderer/ui/shared.css), [calendar](../renderer/home/calendar.js), [production role checks](../test/typography-review.mjs). |
 | TYPO-05 | Scale text and unitless leading at 1, 17/15 and 19/15. Use local wrapping, focus disclosure and independent scrolling where content grows. | [Root preferences](../renderer/ui/foundations.css), [breakpoint and menu measurements](phase-4b/implementation/production/light/type.json). |
