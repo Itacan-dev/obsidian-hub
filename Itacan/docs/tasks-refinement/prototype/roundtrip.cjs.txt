@@ -1,0 +1,27 @@
+    const archive=byText(ht+' .home-task-text','Archive field notes');
+    const inPlan=async action=>{events.push({action,visibleInTasks:await evaluate('('+q(ht+' .hub-task-in-plan')+').innerText'),activePlan:await evaluate('('+q(hp)+').innerText')});write()};
+    await snap('initial',ht);await inPlan('Before Add to plan');
+    await hit(archive,'right');await hit(byText('.menu-item','Add to plan'));await delay(400);await snap('added',ht);await inPlan('After Add to plan');
+    await hit(q(hp+' .hub-plan-note-pencil'));await delay(500);await trace('Edit active Plan');await snap('planner','.modal',false);
+    const remover=q('.modal [data-plan-control="remove"][aria-label*="Archive field notes"]');
+    if(await exists(remover)){
+      await evaluate('('+remover+').scrollIntoView({block:"center"});void 0');await delay(200);
+      await hover(remover);await focus(remover);await snap('remove-button','.modal',false);
+      await hit(remover);await delay(500);await trace('Remove Archive field notes in active Plan');await snap('after-remove','.modal',false);
+    }
+    for(let i=0;i<2&&await exists(q('.modal'));i++)await esc();
+    await delay(500);await snap('closed',ht);await inPlan('Home after closing Planner');
+    await hit(edit);await hit(q(modal+' .hub-task-add-step'));await call('Input.insertText',{text:'Cross-check the canopy sample'});await key('Enter','Enter',13);await delay(350);
+    await trace('Enter new fourth step');await snap('fourth-step',modal,false);
+    const removeFourth=q(modal+' [aria-label="Remove step 4"]');
+    if(await exists(removeFourth)){await hover(removeFourth);await hit(removeFourth);await trace('Remove fourth step');await snap('three-steps',modal,false)}
+    await hit(byText('.hub-task-dialog-actions button','Cancel'));
+    await hit(archive);await hit(q('[data-task-property="due"]'));
+    const fieldDate=q(modal+' input[aria-label="Due date"]');
+    if(await exists(fieldDate)){
+      events.push({action:'Native date input and change events',value:await evaluate('(()=>{const n=('+fieldDate+');const old=n.value;n.value=window.__tasksSample.date(5);for(const type of ["input","change"])n.dispatchEvent(new Event(type,{bubbles:true}));return [old,n.value]})()')});write();
+      await hit(byText(modal+' button','Apply'));await snap('changed-date',modal,false);await hit(byText('.hub-task-dialog-actions button','Save'));await delay(750);await trace('Save untimed date');
+      if(!await exists(q(modal))){await snap('after-save',ht);await hit(archive);await snap('date-reopened',modal,false);await trace('Reopened Archive field notes')}
+    }
+    write();
+}

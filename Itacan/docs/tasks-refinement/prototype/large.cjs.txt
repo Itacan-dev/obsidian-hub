@@ -1,0 +1,19 @@
+    await snap('home',ht);
+    await resize(620,710);await delay(1450);await snap('home-narrow',ht);
+    await hit(steps);await snap('steps-narrow',ht);
+    await hit(edit);await snap('edit-narrow',modal,false);
+    await hit(q('[data-task-property="due"]'));await snap('due-narrow',modal,false);await esc();if(await exists(q(modal)))await esc();
+    await hit(expand);await delay(550);await snap('home-expanded-narrow',ht);
+    await resize(1440,940);await delay(600);await hit(collapse);await delay(500);await snap('before-toggle',ht);
+    await hit(q(ht+' [aria-label="Complete task: Archive field notes"]'));await delay(700);await trace('Toggle Archive field notes');await snap('after-toggle',ht);
+    const reveal=byText(ht+' .hub-task-group-toggle','completed');if(await exists(reveal)&&await evaluate('('+reveal+').getAttribute("aria-expanded")!=="true"'))await hit(reveal);
+    await snap('completed',ht);
+    await hit(expand);await delay(500);
+    const pathButton=q(ht+' .hub-full-location');
+    if(await exists(pathButton)){
+      await evaluate('('+pathButton+').scrollIntoView({block:"center"});void 0');await delay(350);
+      events.push({action:'Path target',value:await evaluate('('+pathButton+').outerHTML.slice(0,320)')});
+      await hit(pathButton);await delay(1100);await trace('Click visible expanded path');
+    }
+    write();
+}

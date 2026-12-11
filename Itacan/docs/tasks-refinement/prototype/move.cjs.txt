@@ -1,0 +1,18 @@
+    await snap('initial',ht);
+    await hit(edit);
+    await focus(q(modal+' [aria-label="Reorder step 1"]'));
+    for (const type of ['keyDown','keyUp'])await call('Input.dispatchKeyEvent',{type,modifiers:1,key:'ArrowDown',code:'ArrowDown',windowsVirtualKeyCode:40});
+    await trace('Alt+ArrowDown on first step');
+    await hit(q('.hub-task-location-trigger'));
+    await hit(byText('.hub-task-location-breadcrumbs button','Fieldwork'));await snap('folder','.hub-task-location-dialog',false);
+    await hit(byText('.hub-task-location-dialog button','Select location'));await snap('draft',modal,false);
+    await hit(byText('.hub-task-dialog-actions button','Save'));await delay(900);await trace('Save location and step order');await snap('saved',ht);
+    if(await exists(q(modal)))await esc();
+    if(await evaluate('('+steps+').getAttribute("aria-expanded")!=="true"'))await hit(steps);await snap('steps',ht);
+    const first=q(ht+' [aria-label="Complete Step: Check the field log"]');if(await exists(first)){await hit(first);await trace('Reopen first completed step');await snap('reopened',ht)}
+    await hit(steps);await trace('Collapse steps');
+    await hit(byText(ht+' .home-task-text','Archive field notes'),'right');await trace('Context for unplanned task');
+    const add=byText('.menu-item','Add to plan');if(await exists(add)){await hit(add);await trace('Add to plan');
+      if(await exists(q('.modal')))await snap('plan-picker','.modal',false);else await snap('in-plan',ht)}
+    write();
+}

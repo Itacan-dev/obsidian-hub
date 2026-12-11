@@ -1,0 +1,2633 @@
+{
+  "mode": "pointer",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "3d697ec50f0e097db9cd0795d382767789579e63e8e7b19a75908602a9668890",
+    "app.css": "ead7a3bff26c5147aa1814dca1ec35cc68d266970882541ef345f5ce3ab9792b",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": {
+    "pointer-check": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "surface": {
+        "box": [
+          0,
+          0,
+          400.66,
+          88.8
+        ],
+        "font": "system-ui, \"Segoe UI\", sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "leading": "20.3px",
+        "color": "rgb(34, 34, 34)",
+        "background": "rgba(0, 0, 0, 0)",
+        "decoration": "none",
+        "padding": "8px 0px 8px 12px",
+        "gap": "normal",
+        "radius": "0px",
+        "border": "0px none rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px",
+        "accent": "rgb(130, 84, 232)",
+        "appearance": "none",
+        "overflow": "visible",
+        "scrollRange": [
+          0,
+          0
+        ]
+      },
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "parts": {},
+      "groups": [],
+      "tasks": [
+        {
+          "name": "Compare canopy readings",
+          "box": [
+            0,
+            0,
+            400.66,
+            88.8
+          ],
+          "priority": "Must do",
+          "disclosed": true,
+          "checked": false,
+          "path": "Forest survey / Fieldwork / Canopy.md",
+          "date": "Overdue 9 Dec",
+          "count": "1 of 3 steps",
+          "row": {
+            "box": [
+              0,
+              0,
+              400.66,
+              88.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "8px 0px 8px 12px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "title": {
+            "box": [
+              44,
+              8,
+              163.92,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "nameBox": {
+            "box": [
+              44,
+              8,
+              270,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "4px",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "target": {
+            "box": [
+              12,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "check": {
+            "box": [
+              17.5,
+              13.5,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "importance": {
+            "box": [
+              0,
+              8,
+              3,
+              32
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgb(159, 48, 59)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "2px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "location": {
+            "box": [
+              44,
+              32,
+              213.95,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "crumb": {
+            "box": [
+              117.67,
+              40.8,
+              9.59,
+              9.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "due": {
+            "box": [
+              322,
+              8,
+              78.66,
+              18.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "dateText": {
+            "box": [
+              322,
+              10,
+              78.66,
+              16.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "info": {
+            "box": [
+              211.92,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "13px",
+            "weight": "600",
+            "leading": "18.2px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "box": [
+              44,
+              56,
+              73.88,
+              24.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "4px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepTarget": {
+            "box": [
+              65,
+              80.8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepCheck": {
+            "box": [
+              70.5,
+              86.3,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "firstStep": {
+            "box": [
+              97,
+              80.8,
+              115.41,
+              24.3
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "line-through",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "secondStep": {
+            "box": [
+              97,
+              105.09,
+              303.66,
+              44.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "guide": "1px solid rgb(226, 226, 226)"
+        }
+      ]
+    },
+    "pointer-title": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "surface": {
+        "box": [
+          0,
+          0,
+          400.66,
+          88.8
+        ],
+        "font": "system-ui, \"Segoe UI\", sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "leading": "20.3px",
+        "color": "rgb(34, 34, 34)",
+        "background": "rgba(0, 0, 0, 0)",
+        "decoration": "none",
+        "padding": "8px 0px 8px 12px",
+        "gap": "normal",
+        "radius": "0px",
+        "border": "0px none rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px",
+        "accent": "rgb(130, 84, 232)",
+        "appearance": "none",
+        "overflow": "visible",
+        "scrollRange": [
+          0,
+          0
+        ]
+      },
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "parts": {},
+      "groups": [],
+      "tasks": [
+        {
+          "name": "Compare canopy readings",
+          "box": [
+            0,
+            0,
+            400.66,
+            88.8
+          ],
+          "priority": "Must do",
+          "disclosed": true,
+          "checked": false,
+          "path": "Forest survey / Fieldwork / Canopy.md",
+          "date": "Overdue 9 Dec",
+          "count": "1 of 3 steps",
+          "row": {
+            "box": [
+              0,
+              0,
+              400.66,
+              88.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "8px 0px 8px 12px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "title": {
+            "box": [
+              44,
+              8,
+              163.92,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(101, 64, 189)",
+            "background": "rgb(239, 235, 250)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(101, 64, 189) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "nameBox": {
+            "box": [
+              44,
+              8,
+              270,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "4px",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "target": {
+            "box": [
+              12,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "check": {
+            "box": [
+              17.5,
+              13.5,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "importance": {
+            "box": [
+              0,
+              8,
+              3,
+              32
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgb(159, 48, 59)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "2px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "location": {
+            "box": [
+              44,
+              32,
+              213.95,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "crumb": {
+            "box": [
+              117.67,
+              40.8,
+              9.59,
+              9.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "due": {
+            "box": [
+              322,
+              8,
+              78.66,
+              18.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "dateText": {
+            "box": [
+              322,
+              10,
+              78.66,
+              16.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "info": {
+            "box": [
+              211.92,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "13px",
+            "weight": "600",
+            "leading": "18.2px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "box": [
+              44,
+              56,
+              73.88,
+              24.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "4px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepTarget": {
+            "box": [
+              65,
+              80.8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepCheck": {
+            "box": [
+              70.5,
+              86.3,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "firstStep": {
+            "box": [
+              97,
+              80.8,
+              115.41,
+              24.3
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "line-through",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "secondStep": {
+            "box": [
+              97,
+              105.09,
+              303.66,
+              44.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "guide": "1px solid rgb(226, 226, 226)"
+        }
+      ]
+    },
+    "key-title": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "surface": {
+        "box": [
+          0,
+          0,
+          400.66,
+          88.8
+        ],
+        "font": "system-ui, \"Segoe UI\", sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "leading": "20.3px",
+        "color": "rgb(34, 34, 34)",
+        "background": "rgba(0, 0, 0, 0)",
+        "decoration": "none",
+        "padding": "8px 0px 8px 12px",
+        "gap": "normal",
+        "radius": "0px",
+        "border": "0px none rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px",
+        "accent": "rgb(130, 84, 232)",
+        "appearance": "none",
+        "overflow": "visible",
+        "scrollRange": [
+          0,
+          0
+        ]
+      },
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "parts": {},
+      "groups": [],
+      "tasks": [
+        {
+          "name": "Compare canopy readings",
+          "box": [
+            0,
+            0,
+            400.66,
+            88.8
+          ],
+          "priority": "Must do",
+          "disclosed": true,
+          "checked": false,
+          "path": "Forest survey / Fieldwork / Canopy.md",
+          "date": "Overdue 9 Dec",
+          "count": "1 of 3 steps",
+          "row": {
+            "box": [
+              0,
+              0,
+              400.66,
+              88.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "8px 0px 8px 12px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "title": {
+            "box": [
+              44,
+              8,
+              163.92,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(104, 67, 188) solid 2px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "nameBox": {
+            "box": [
+              44,
+              8,
+              270,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "4px",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "target": {
+            "box": [
+              12,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "check": {
+            "box": [
+              17.5,
+              13.5,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "importance": {
+            "box": [
+              0,
+              8,
+              3,
+              32
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgb(159, 48, 59)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "2px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "location": {
+            "box": [
+              44,
+              32,
+              213.95,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "crumb": {
+            "box": [
+              117.67,
+              40.8,
+              9.59,
+              9.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "due": {
+            "box": [
+              322,
+              8,
+              78.66,
+              18.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "dateText": {
+            "box": [
+              322,
+              10,
+              78.66,
+              16.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "info": {
+            "box": [
+              211.92,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "13px",
+            "weight": "600",
+            "leading": "18.2px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "box": [
+              44,
+              56,
+              73.88,
+              24.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "4px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepTarget": {
+            "box": [
+              65,
+              80.8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepCheck": {
+            "box": [
+              70.5,
+              86.3,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "firstStep": {
+            "box": [
+              97,
+              80.8,
+              115.41,
+              24.3
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "line-through",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "secondStep": {
+            "box": [
+              97,
+              105.09,
+              303.66,
+              44.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "guide": "1px solid rgb(226, 226, 226)"
+        }
+      ]
+    },
+    "key-check": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "surface": {
+        "box": [
+          0,
+          0,
+          400.66,
+          88.8
+        ],
+        "font": "system-ui, \"Segoe UI\", sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "leading": "20.3px",
+        "color": "rgb(34, 34, 34)",
+        "background": "rgba(0, 0, 0, 0)",
+        "decoration": "none",
+        "padding": "8px 0px 8px 12px",
+        "gap": "normal",
+        "radius": "0px",
+        "border": "0px none rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px",
+        "accent": "rgb(130, 84, 232)",
+        "appearance": "none",
+        "overflow": "visible",
+        "scrollRange": [
+          0,
+          0
+        ]
+      },
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "parts": {},
+      "groups": [],
+      "tasks": [
+        {
+          "name": "Compare canopy readings",
+          "box": [
+            0,
+            0,
+            400.66,
+            88.8
+          ],
+          "priority": "Must do",
+          "disclosed": true,
+          "checked": false,
+          "path": "Forest survey / Fieldwork / Canopy.md",
+          "date": "Overdue 9 Dec",
+          "count": "1 of 3 steps",
+          "row": {
+            "box": [
+              0,
+              0,
+              400.66,
+              88.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "8px 0px 8px 12px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "title": {
+            "box": [
+              44,
+              8,
+              163.92,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "nameBox": {
+            "box": [
+              44,
+              8,
+              270,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "4px",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "target": {
+            "box": [
+              12,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(104, 67, 188) solid 2px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "check": {
+            "box": [
+              17.5,
+              13.5,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "importance": {
+            "box": [
+              0,
+              8,
+              3,
+              32
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgb(159, 48, 59)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "2px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "location": {
+            "box": [
+              44,
+              32,
+              213.95,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "crumb": {
+            "box": [
+              117.67,
+              40.8,
+              9.59,
+              9.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "due": {
+            "box": [
+              322,
+              8,
+              78.66,
+              18.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "dateText": {
+            "box": [
+              322,
+              10,
+              78.66,
+              16.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "info": {
+            "box": [
+              211.92,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "13px",
+            "weight": "600",
+            "leading": "18.2px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "box": [
+              44,
+              56,
+              73.88,
+              24.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "4px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepTarget": {
+            "box": [
+              65,
+              80.8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepCheck": {
+            "box": [
+              70.5,
+              86.3,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "firstStep": {
+            "box": [
+              97,
+              80.8,
+              115.41,
+              24.3
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "line-through",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "secondStep": {
+            "box": [
+              97,
+              105.09,
+              303.66,
+              44.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "guide": "1px solid rgb(226, 226, 226)"
+        }
+      ]
+    },
+    "pointer-step": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "surface": {
+        "box": [
+          0,
+          0,
+          400.66,
+          181.98
+        ],
+        "font": "system-ui, \"Segoe UI\", sans-serif",
+        "size": "14px",
+        "weight": "400",
+        "leading": "20.3px",
+        "color": "rgb(34, 34, 34)",
+        "background": "rgba(0, 0, 0, 0)",
+        "decoration": "none",
+        "padding": "8px 0px 8px 12px",
+        "gap": "normal",
+        "radius": "0px",
+        "border": "0px none rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px",
+        "accent": "rgb(130, 84, 232)",
+        "appearance": "none",
+        "overflow": "visible",
+        "scrollRange": [
+          0,
+          0
+        ]
+      },
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "parts": {},
+      "groups": [],
+      "tasks": [
+        {
+          "name": "Compare canopy readings",
+          "box": [
+            0,
+            0,
+            400.66,
+            181.98
+          ],
+          "priority": "Must do",
+          "disclosed": true,
+          "checked": false,
+          "path": "Forest survey / Fieldwork / Canopy.md",
+          "date": "Overdue 9 Dec",
+          "count": "1 of 3 steps",
+          "row": {
+            "box": [
+              0,
+              0,
+              400.66,
+              181.98
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "8px 0px 8px 12px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "title": {
+            "box": [
+              44,
+              8,
+              163.92,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "nameBox": {
+            "box": [
+              44,
+              8,
+              270,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "4px",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "target": {
+            "box": [
+              12,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "check": {
+            "box": [
+              17.5,
+              13.5,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "importance": {
+            "box": [
+              0,
+              8,
+              3,
+              32
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgb(159, 48, 59)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "2px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "location": {
+            "box": [
+              44,
+              32,
+              213.95,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "crumb": {
+            "box": [
+              117.67,
+              40.8,
+              9.59,
+              9.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "hidden",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "due": {
+            "box": [
+              322,
+              8,
+              78.66,
+              18.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "dateText": {
+            "box": [
+              322,
+              10,
+              78.66,
+              16.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(159, 48, 59)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(159, 48, 59)",
+            "outline": "rgb(159, 48, 59) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "info": {
+            "box": [
+              211.92,
+              8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "13px",
+            "weight": "600",
+            "leading": "18.2px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "8px",
+            "radius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "summary": {
+            "box": [
+              44,
+              56,
+              73.88,
+              24.8
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "12px",
+            "weight": "400",
+            "leading": "16.8px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "4px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "steps": {
+            "box": [
+              56,
+              80.8,
+              344.66,
+              93.19
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px 0px 0px 8px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepTarget": {
+            "box": [
+              65,
+              80.8,
+              24,
+              24
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "stepCheck": {
+            "box": [
+              70.5,
+              86.3,
+              13,
+              13
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "auto",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "firstStep": {
+            "box": [
+              97,
+              80.8,
+              115.41,
+              24.3
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(102, 102, 102)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "line-through",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(102, 102, 102)",
+            "outline": "rgb(102, 102, 102) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "secondStep": {
+            "box": [
+              97,
+              105.09,
+              303.66,
+              44.59
+            ],
+            "font": "system-ui, \"Segoe UI\", sans-serif",
+            "size": "14px",
+            "weight": "400",
+            "leading": "20.3px",
+            "color": "rgb(34, 34, 34)",
+            "background": "rgba(0, 0, 0, 0)",
+            "decoration": "none",
+            "padding": "2px 0px",
+            "gap": "normal",
+            "radius": "0px",
+            "border": "0px none rgb(34, 34, 34)",
+            "outline": "rgb(34, 34, 34) none 3px",
+            "accent": "rgb(130, 84, 232)",
+            "appearance": "none",
+            "overflow": "visible",
+            "scrollRange": [
+              0,
+              0
+            ]
+          },
+          "guide": "1px solid rgb(226, 226, 226)"
+        }
+      ]
+    }
+  },
+  "behavior": {
+    "pointer-check": {
+      "before": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          979.828125,
+          524.53125,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      },
+      "after": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          979.828125,
+          524.53125,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      }
+    },
+    "pointer-title": {
+      "before": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          1006.328125,
+          519.03125,
+          163.921875,
+          24
+        ],
+        "background": "rgb(239, 235, 250)",
+        "color": "rgb(101, 64, 189)",
+        "outline": "rgb(101, 64, 189) none 3px"
+      },
+      "after": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          1006.328125,
+          519.03125,
+          163.921875,
+          24
+        ],
+        "background": "rgb(239, 235, 250)",
+        "color": "rgb(101, 64, 189)",
+        "outline": "rgb(101, 64, 189) none 3px"
+      }
+    },
+    "key-title": {
+      "before": {
+        "foreground": true,
+        "hover": false,
+        "focus": true,
+        "box": [
+          1006.328125,
+          519.03125,
+          163.921875,
+          24
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(104, 67, 188) solid 2px"
+      },
+      "after": {
+        "foreground": true,
+        "hover": false,
+        "focus": true,
+        "box": [
+          1006.328125,
+          519.03125,
+          163.921875,
+          24
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(104, 67, 188) solid 2px"
+      }
+    },
+    "key-check": {
+      "before": {
+        "foreground": true,
+        "hover": false,
+        "focus": true,
+        "box": [
+          979.828125,
+          524.53125,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      },
+      "after": {
+        "foreground": true,
+        "hover": false,
+        "focus": true,
+        "box": [
+          979.828125,
+          524.53125,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      }
+    },
+    "pointer-step": {
+      "before": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          1032.828125,
+          621.625,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      },
+      "after": {
+        "foreground": true,
+        "hover": true,
+        "focus": false,
+        "box": [
+          1032.828125,
+          621.625,
+          13,
+          13
+        ],
+        "background": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "outline": "rgb(34, 34, 34) none 3px"
+      }
+    }
+  },
+  "pageErrors": []
+}

@@ -1,0 +1,14 @@
+const v=app.vault,field=projectRoot+'/Fieldwork',long=field+'/Long-term monitoring at the northern boundary';
+    await v.createFolder(long);
+    await v.create(field+'/Canopy.md','# Canopy\n\nField observations for the comparison.');
+    await v.create(long+'/Observations of the northern canopy.md','# Survey');
+    const date=n=>window.moment().add(n,'days').format('YYYY-MM-DD');
+    const loc=(p,k='note')=>L.locationReference(owner,projectRoot,p,k).id;
+    const anchor={text:'Compare canopy readings',necessity:'must',description:'Compare morning and evening readings before sending the summary.',fromDate:date(-4),fromTime:'08:30',dueDate:date(-1),dueTime:'16:00',steps:[{text:'Check the field log',completed:true},{text:'Compare the northern and southern stations before preparing the final summary',completed:false},{text:'Record findings',completed:false}]};
+    const linked=await runtime.createTask({...anchor,nativeLocation:loc(field+'/Canopy.md')});
+    await runtime.createTask({text:'Check the sample labels',necessity:'should',dueDate:date(0),nativeLocation:loc(field,'folder')});
+    await runtime.createTask({text:'Archive field notes',dueDate:date(1)});
+    await runtime.createTask({text:'Summarize seasonal changes in the northern canopy and compare the results with last year’s observations',nativeLocation:loc(long+'/Observations of the northern canopy.md')});
+    await runtime.createTask({text:'Prepare the field kit',necessity:'must',completed:true});
+    await runtime.createTask({text:'Visit the observation station',fromDate:date(4),dueDate:date(7)});
+    window.__tasksSample={anchor,loc,L,date};

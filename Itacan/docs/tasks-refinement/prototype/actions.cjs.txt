@@ -1,0 +1,35 @@
+    await snap('initial',ht);
+    await hover(edit);await snap('title-hover',ht,false);
+    const description=q(ht+' .hub-task-description-indicator');
+    await hover(description);await hit(description);await delay(400);await snap('description',ht,false);await away();
+    await hit(edit);await trace('Click title');await hit(q('[data-task-property="necessity"]'));await hit(byText('.hub-task-property-option','Should do'));
+    await hit(byText(modal+' button','Done'));await snap('draft',modal,false);
+    await hit(q('[data-task-property="due"]'));await hit(q('[aria-label="Clear due date"]'));await hit(byText(modal+' button','Apply'));
+    await hit(byText('.hub-task-dialog-actions button','Save'));await delay(1000);await trace('Save Should do after clearing the dated endpoint');
+    if(await exists(q(modal))){
+      await snap('date-error',modal,false);await hit(byText('.hub-task-dialog-actions button','Cancel'));
+      await hit(edit);await hit(q('[data-task-property="necessity"]'));await hit(byText('.hub-task-property-option','Should do'));await hit(byText(modal+' button','Done'));
+      await hit(q('[data-task-property="due"]'));await hit(q('[aria-label="Clear due date time"]'));await hit(q('[aria-label="Clear due date"]'));await hit(byText(modal+' button','Apply'));
+      await hit(byText('.hub-task-dialog-actions button','Save'));await delay(1000);await trace('Save Should do after clearing time first and then date');
+      if(await exists(q(modal))){
+        await hit(byText('.hub-task-dialog-actions button','Cancel'));await hit(edit);await hit(q('[data-task-property="necessity"]'));await hit(byText('.hub-task-property-option','Should do'));await hit(byText(modal+' button','Done'));
+        await hit(byText('.hub-task-dialog-actions button','Save'));await delay(1000);await trace('Save Should do only');
+      }
+    }
+    await snap('saved',ht);
+    await hit(edit);await snap('reopened',modal,false);
+    await hit(q('.hub-task-location-trigger'));await trace('Open location');await snap('location','.modal-container:last-of-type .modal, .modal',false);
+    for(let i=0;i<3 && await evaluate("!!document.querySelector('.modal-container')");i++)await esc();
+    await hit(q(ht+' [aria-label="Group by"]'));await hit(byText('.menu-item','Due date'));await snap('due-grouping',ht);
+    await hit(expand);await snap('due-grouping-expanded',ht);await hit(collapse);
+    const go=async resource=>{await evaluate("(async()=>{await window.hubOpenHome();await window.hubOpenResourceFull("+JSON.stringify(resource)+",document.querySelector('.home-dashboard'))})()");await delay(1100);await waitFor('!!('+q(pt)+')')};
+    await go('study');await snap('empty',pt);
+    await go(fixture.resource);await snap('before',pt);
+    for(const text of ['Compare sources','Review the published measurements']){
+      const box=q(pt+' [aria-label="Complete task: '+text+'"]');if(await exists(box)){await hit(box);await delay(650);await trace('Complete '+text)}
+    }
+    await snap('all-completed',pt);const reveal=byText(pt+' .hub-task-group-toggle','completed');if(await exists(reveal)&&await evaluate('('+reveal+').getAttribute("aria-expanded")!=="true"'))await hit(reveal);
+    await snap('all-shown',pt);
+    const done=q(pt+' .project-task-checkbox:checked');if(await exists(done)){await hit(done);await delay(700);await snap('reopened-task',pt)}
+    write();
+}

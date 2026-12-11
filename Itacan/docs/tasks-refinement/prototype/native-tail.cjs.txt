@@ -1,0 +1,132 @@
+    const out=process.env.SPACING_REPORT, measurements={},events=[];
+    const write=()=>fs.writeFileSync(path.join(out,'observations.json'),JSON.stringify({measurements,events},null,2));
+    const q=s=>'[...document.querySelectorAll('+JSON.stringify(s)+')].find(n=>n.checkVisibility()&&n.getBoundingClientRect().width)';
+    const resize=(width,height)=>call('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:false});
+    const esc=async()=>{await key('Escape','Escape',27);await delay(200)};
+    const byText=(s,t)=>'[...document.querySelectorAll('+JSON.stringify(s)+')].find(n=>n.checkVisibility()&&n.innerText.includes('+JSON.stringify(t)+'))';
+    const exists=x=>evaluate('!!('+x+')');
+    async function hit(x,button='left',count=1){
+      await waitFor('!!('+x+')');await evaluate('('+x+').scrollIntoView({block:"nearest",inline:"nearest"});void 0');await delay(100);
+      await nativeClick(x,{button,count});await delay(300);
+    }
+    const hover=async x=>{
+      const point=await evaluate('(()=>{const b=('+x+').getBoundingClientRect();return {x:b.x+b.width/2,y:b.y+b.height/2}})()');
+      await call('Input.dispatchMouseEvent',{type:'mouseMoved',...point});await delay(280);
+    };
+    const away=()=>call('Input.dispatchMouseEvent',{type:'mouseMoved',x:10,y:15});
+    const focus=x=>evaluate('('+x+').focus();void 0');
+    async function trace(action){
+      await delay(120);
+      events.push({action,...await evaluate("({focus:document.activeElement?.outerHTML.slice(0,160),file:app.workspace.getActiveFile()?.path,menu:[...document.querySelectorAll('.menu .menu-item-title')].filter(n=>n.checkVisibility()).map(n=>n.innerText),dialog:document.querySelector('.modal')?.innerText,steps:document.querySelector('.home-upcoming .hub-task-step-progress')?.innerText})")});write();
+    }
+    function inspect(panel){
+      const rect=n=>{const r=n?.getBoundingClientRect();return r&&[r.x,r.y,r.width,r.height].map(v=>Math.round(v*100)/100)};
+      const label=n=>[n.tagName,n.className,n.getAttribute('aria-label')||n.dataset.taskProperty||n.getAttribute('title')].filter(Boolean).join(' ');
+      const visible=n=>n.checkVisibility()&&n.getBoundingClientRect().width>0;
+      const props='display padding borderTop borderLeft margin gap fontFamily fontSize fontWeight lineHeight color textDecorationLine backgroundColor borderBottom borderRadius outline boxShadow gridTemplateColumns alignItems cursor opacity overflowX overflowY'.split(' ');
+      function info(n){
+        const c=getComputedStyle(n),style=Object.fromEntries(props.map(p=>[p,c[p]]));
+        const pseudo=p=>{const k=getComputedStyle(n,p);if(k.content!=='none') return [k.width,k.height,k.backgroundColor,k.content,k.borderBottom,k.maskSize,k.top,k.left,k.transform]};
+        return {rect:rect(n),...style,before:pseudo('::before'),after:pseudo('::after'),disabled:n.disabled,checked:n.checked,hover:n.matches(':hover'),focus:n.matches(':focus-visible')};
+      }
+      const children=[...panel.querySelectorAll('*')].filter(n=>visible(n)&&!n.closest('svg')&&n.tagName!=='BR');
+      const elements=[panel,...children];
+      const parts={};
+      for(const n of elements){
+        const k=n.className||n.tagName;
+        if(n.matches("input:checked"))parts[k+" checked"]=info(n);if(!parts[k]&&(k.includes('task')||k.includes('plan')||k.includes('full-location')||n.matches('input,textarea,button,select,time,.hub-route-label,.hub-route-separator,.is-overdue,.home-upcoming,.panel-heading,.project-tasks')))parts[k]=info(n);
+      }
+      const rows=children.filter(n=>n.dataset.taskId||n.matches('.hub-task-step-item,.project-task-row,.home-task-row,.hub-planned-task-row,.hub-task-group-toggle,.hub-task-step-list,.hub-task-steps-toggle'));
+      return {viewport:[innerWidth,innerHeight],file:app.workspace.getActiveFile()?.path,theme:document.body.classList.contains('theme-dark')?'dark':'light',base:getComputedStyle(document.body).getPropertyValue('--font-text-size'),rect:rect(panel),text:panel.innerText.slice(0,1600),focus:document.activeElement?.outerHTML.slice(0,150),parts,rows:rows.map(n=>({label:label(n),text:n.innerText,rect:rect(n),children:[...n.querySelectorAll('input,button,[role=button],.hub-task-necessity-bar,.hub-task-step-text,.home-task-location,.project-task-location,.hub-task-dates')].filter(visible).map(t=>[label(t),rect(t),t.checked,t.disabled])})),controls:children.filter(n=>n.matches('button,input,textarea,select,[role=button],[data-task-property]')).slice(0,60).map(n=>[label(n),rect(n),n.innerText?.slice(0,60),n.disabled,n.getAttribute('aria-expanded')])};
+    }
+    async function snap(name,selector,center=true){
+      const x=q(selector);
+      await waitFor('!!('+x+')');
+      if(center){await evaluate('('+x+').scrollIntoView({block:"center",inline:"nearest"});void 0');await away()}
+      if(await exists(q('.notice'))){await evaluate("document.querySelectorAll('.notice').forEach(n=>n.click());void 0");await delay(280)}
+      await delay(230);
+      measurements[name]=await evaluate('('+inspect.toString()+')('+x+')');write();
+      const {data}=await call('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(data,'base64'));
+    }
+    const project='Projects/Forest survey',field=project+'/Fieldwork',file=field+'/Canopy.md',projectPage=project+'/Forest survey.md';
+    const ht='.home-upcoming:not(.hub-expansion-slot)',hp='.home-glance:not(.hub-expansion-slot)',pt='.project-tasks:not(.hub-expansion-slot)',modal='.modal.hub-task-live-dialog',collapse=q('.hub-expansion-collapse');
+    const edit=q(ht+' .home-task-text'),check=q(ht+' .home-task-checkbox');
+    const steps=q(ht+' .hub-task-steps-toggle'),expand=q('[aria-label="Expand Tasks"]');
+    await resize(1440,940);
+    for(let i=0;i<3 && await evaluate("!!document.querySelector('.modal-container')");i++)await esc();
+    await delay(600);
+    const fixture=await evaluate('('+async function(){
+      const v=app.vault,w=app.plugins.plugins['hub-project-menu'].projectWizard;
+      const r=window.hubGetResourceTypes().find(x=>x.name==='Research'),root=r.root;
+      const {L,anchor,date}=window.__tasksSample;
+      await v.createFolder(root+'/Papers');await v.create(root+'/Papers/Canopy.md','# Research\n\nField observations.');
+      const hubfile=v.getAbstractFileByPath('Projects/Forest survey/Forest survey.md');
+      await w.syncResourceFolders();const shared=w.getResourceFolders().find(x=>x.path===root+'/Papers');
+      await w.setProjectResourceFolders(hubfile,[shared.id]);
+      await v.modify(hubfile,(await v.read(hubfile))+'\n'+String.fromCharCode(96).repeat(3)+'dataviewjs\nawait dv.view("System/Dashboards/Project")\n'+String.fromCharCode(96).repeat(3)+'\n');
+      const host=app.plugins.plugins['hub-project-menu'].nativeTaskHost;await host.refreshInventory();
+      const owner={type:'resource',id:r.id},runtime=host.runtime(owner);
+      await runtime.createTask({...anchor,text:'Review the published measurements',dueDate:date(2),nativeLocation:L.locationReference(owner,root,root+'/Papers/Canopy.md','note').id});
+      await runtime.createTask({text:'Compare sources',necessity:'should'});
+      return {root,resource:r.id,shared:shared.path,day:date(0)};
+    }+')()');events.push(fixture);write();
+    await delay(2600);
+    await snap('home',ht);
+    await snap('plan',hp);
+    await hit(steps);await snap('home-steps',ht);
+    await hover(check);await snap('check-hover',ht,false);
+    await focus(expand);await away();await key("Tab","Tab",9);await trace("Tab after Expand Tasks");await snap("check-focus",ht,false);await key('Tab','Tab',9);await trace('Tab after checkbox');await away();await snap('title-focus',ht,false);
+    await key('Enter','Enter',13);await trace('Enter on title');if(!await exists(q(modal))){await hit(edit);await trace('Fallback mouse click title')}await snap('edit',modal,false);
+    const prop=p=>q('[data-task-property="'+p+'"]');
+    for(const p of ['necessity','due','start','description','recurrence']){
+      if(!await exists(prop(p)))continue;
+      await hit(prop(p));
+      if(p==='necessity'){await hit(byText('.hub-task-property-option','Should do'));await trace('Choose Should do before Done')}
+      await snap('edit-'+p,modal,false);
+    }
+    await esc();if(await exists(q(modal)))await hit(byText(modal+' button','Cancel'));
+    await trace('Escape');
+    await hit(q(ht+' [aria-label="Add task"]'));await snap('add',modal,false);await esc();
+    await hit(q(ht+' .hub-task-description-indicator'));await trace('Click description');if(await exists(q('.modal')))await esc();
+    await hit(q(ht+' .home-task-location'));await trace('Click compact path');if(await exists(q('.modal')))await esc();
+    await hit(edit,'right');await trace('Right click task');if(await exists(q('.menu')))await esc();
+    const into=async (x,block='center')=>{await evaluate('('+x+').scrollIntoView({block:"'+block+'",inline:"nearest"});void 0');await away();await delay(200)};
+    const longTitle=byText(ht+' .home-task-text','Summarize seasonal');
+    await into(longTitle);await snap('home-long',ht);
+    for(const title of ['future','completed']){
+      const x=byText(ht+' .hub-task-group-toggle',title);await hit(x);
+    }
+    await into(q(ht+' .home-task-checkbox:checked'));await snap('home-checked',ht);
+    await into(edit);await snap('home-top',ht);await hit(q(ht+' [aria-label="Group by"]'));await trace('Group by menu');await hit(byText('.menu-item','Workspace'));await snap('home-grouped',ht);
+    await hit(expand);await snap('home-expanded',ht);
+    for(const title of ['future','completed']){
+      const button=byText(ht+' .hub-task-group-toggle',title);
+      if(await exists(button)&&await evaluate('('+button+').getAttribute("aria-expanded")!=="true"'))await hit(button);
+    }
+    if(await exists(q(ht+' input:checked.project-task-checkbox')))await into(q(ht+' input:checked.project-task-checkbox'));await snap('home-expanded-all',ht);
+    await hit(steps);await snap('home-expanded-steps',ht);
+    await hit(q(ht+' [aria-label="Group by"]'));await hit(byText('.menu-item','No grouping'));await snap('home-expanded-mixed',ht);
+    await hit(collapse);await hit(q('[aria-label="Expand Plan"]'));await snap('plan-expanded',hp);
+    await hit(collapse);
+    const buttonByText=(s,t)=>byText(s+' button',t);
+    await hit(buttonByText(hp,'Planner'));await snap('planner','.modal',false);await esc();
+    const textSize=async n=>{events.push({action:'Set Obsidian font size',n,value:await evaluate('(async()=>{app.vault.setConfig("baseFontSize",'+n+');app.updateFontSize?.('+n+');return [app.vault.getConfig("baseFontSize"),typeof app.updateFontSize]})()')});write();await delay(400)};
+    await textSize(19);await resize(620,710);await delay(1450);await into(q(ht));await snap('home-narrow',ht);
+    await hit(expand);await delay(550);await into(q(ht));await snap('home-expanded-narrow',ht);await hit(collapse);await delay(500);await into(edit);await hit(edit);await snap('edit-narrow',modal,false);await esc();
+    await resize(1440,940);await textSize(16);await delay(950);
+    const tree=p=>q('.hub-explorer-tree-row[data-path="'+p+'"]'),entry=p=>q('.hub-explorer-detail-row[data-path="'+p+'"]');
+    await evaluate('app.workspace.getLeaf(false).openFile(app.vault.getAbstractFileByPath('+JSON.stringify(projectPage)+'),{state:{mode:"preview"}})');
+    await waitFor('!!('+tree(project)+')');await delay(900);
+    await snap('project',pt);await hit(expand);await snap('project-expanded',pt);await hit(collapse);
+    await hit(tree(field));await hit(entry(file),'left',2);
+    await waitFor('!!('+q('.hub-project-rail .hub-workspace-explorer')+')');await delay(600);await snap('desk','.hub-project-rail');
+    await evaluate("window.hubOpenWorkspace(document.querySelector('.hub-project-rail'))");
+    await waitFor('!!('+tree(project)+')');
+    await evaluate("(async()=>{await window.hubOpenHome();await window.hubOpenResourceFull("+JSON.stringify(fixture.resource)+",document.querySelector('.home-dashboard'))})()");
+    await waitFor('!!('+tree(fixture.root)+')');await delay(800);await snap('resource',pt);await hit(expand);await snap('resource-expanded',pt);await hit(collapse);
+    await evaluate("window.hubOpenHome()");await waitFor('!!('+steps+')');await delay(900);
+    if(await evaluate('('+steps+').getAttribute("aria-expanded")!=="true"'))await hit(steps);
+    await hit(q(ht+' [aria-label="Complete Step: Record findings"]'));await trace('Toggle Record findings');await delay(400);await snap('step-change',ht);
+    await hit(expand);const pathButton=q(ht+' .hub-full-location');if(await exists(pathButton)){await hit(pathButton);await delay(650);await trace('Activate expanded path');}
+    write();
+}
