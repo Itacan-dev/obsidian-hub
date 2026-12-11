@@ -1,5 +1,7 @@
 # Itacan verification
 
+**Tasks T0 · 49D.** [Audit, verification and eight renderer captures](tasks-refinement/t0/README.md) cover the four retained editor commands, Calendar projections, independent occurrences, evidence and commitments. Original recurrence tests, editor measurements and successor observations below refer to their historical builds. Earlier regression qualifications remain open.
+
 **Post-Phase 7 consolidation.** The combined production revision is `833cdffee9f88e98544a0a47d2961482abb42afa`. It includes the official offline catalogue, manual calibration, annual Progress and the three approved Files batches. The closure records the new integration checks, matching F3 receipts and retained historical qualifications. [Combined verification](post-phase-7/README.md)
 
 **Phase 7 is formally closed.** The accepted production revision is `941fa10701a6496a365b839e9ee59d34d4c03d26`. The documentation-only closure reuses the recorded batch checks and preserves the incomplete navigation result. [Closure and qualifications](phase-7/closure.md)

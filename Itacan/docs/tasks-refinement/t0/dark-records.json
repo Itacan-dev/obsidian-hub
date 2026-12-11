@@ -1,0 +1,1028 @@
+{
+  "theme": "Classic Dark",
+  "viewport": {
+    "width": 1440,
+    "height": 940
+  },
+  "screenshots": [
+    "dark-tasks.png",
+    "dark-calendar.png",
+    "dark-add.png",
+    "dark-edit.png"
+  ],
+  "ids": {
+    "bound": "606894e9-45e6-4221-84a9-5218d84113c9",
+    "late": "2a12675e-a6a9-4d3a-a3a3-cd79c085e481",
+    "first": "882e6e35-1f24-44c4-8366-13019dc298fb",
+    "next": "cd483031-d6ac-4c02-beab-56406ddc890d",
+    "future": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+    "outside": "665befc3-ed01-468d-b686-f6f319af2c13"
+  },
+  "build": {
+    "served": {
+      "app.js": "089d133a760dc6c2d3f28e23b21f951b801bc69cf0665bd2d767888e43dd4ee5",
+      "app.css": "ead7a3bff26c5147aa1814dca1ec35cc68d266970882541ef345f5ce3ab9792b",
+      "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+    },
+    "electron": "45.4.1",
+    "zoom": 1
+  },
+  "before": {
+    "tasks": [
+      {
+        "id": "606894e9-45e6-4221-84a9-5218d84113c9",
+        "title": "Compare survey methods",
+        "owner": "Projects/Forest survey",
+        "location": "Resources/Research/Papers/Methods.md",
+        "description": "",
+        "start": "",
+        "due": "2026-12-10",
+        "startTime": "",
+        "dueTime": "16:30",
+        "importance": "Must do",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "2a12675e-a6a9-4d3a-a3a3-cd79c085e481",
+        "title": "Check the sample labels",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "2026-12-09",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "Should do",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "882e6e35-1f24-44c4-8366-13019dc298fb",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "2026-12-01",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": true
+          }
+        ],
+        "done": true,
+        "until": "2026-12-02",
+        "untilTime": "11:05",
+        "planned": "2026-12-04",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": "cd483031-d6ac-4c02-beab-56406ddc890d"
+      },
+      {
+        "id": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "2026-12-08",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": false
+          }
+        ],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+        "title": "Visit the northern station",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "2026-12-11",
+        "due": "2026-12-12",
+        "startTime": "08:15",
+        "dueTime": "17:00",
+        "importance": "",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-12",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "665befc3-ed01-468d-b686-f6f319af2c13",
+        "title": "Organize research notes",
+        "owner": "Resources/Research",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [],
+        "done": false
+      }
+    ],
+    "activity": [
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "step",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb",
+        "step": "Log the level",
+        "stepId": "a411f5c3-8e23-4918-8827-16eb188cd883"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb"
+      },
+      {
+        "day": "2026-12-12",
+        "at": "2026-12-11T23:10:55.588Z",
+        "action": "project-created",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Forest survey"
+      }
+    ],
+    "reports": [
+      {
+        "day": "2026-12-10",
+        "owner": "Projects/Forest survey",
+        "created": "2026-12-10T09:00:00.000Z",
+        "evidence": [
+          {
+            "at": "2026-12-10T09:00:00.000Z",
+            "action": "step",
+            "path": "Projects/Forest survey",
+            "title": "Read the rain gauge",
+            "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb",
+            "step": "Log the level",
+            "stepId": "a411f5c3-8e23-4918-8827-16eb188cd883"
+          },
+          {
+            "at": "2026-12-10T09:00:00.000Z",
+            "action": "task",
+            "path": "Projects/Forest survey",
+            "title": "Read the rain gauge",
+            "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb"
+          }
+        ],
+        "score": 2,
+        "summary": "First reading recorded.",
+        "updated": "2026-12-10T09:00:00.000Z"
+      }
+    ],
+    "history": [],
+    "plan": {
+      "id": "2c44a094-9e4e-44c0-a260-ff52362e4216",
+      "assignedAt": "2026-12-10T09:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-12-10",
+      "revision": 0,
+      "note": "Review the survey",
+      "entries": [
+        {
+          "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+          "kind": "task",
+          "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+          "label": "Compare survey methods"
+        }
+      ],
+      "started": "2026-12-10T09:00:00.000Z",
+      "activeDay": "2026-12-10",
+      "activationZone": "Europe/Stockholm",
+      "endsAt": "2026-12-10T23:00:00.000Z"
+    },
+    "scheduledPlans": [
+      {
+        "id": "d7f4d198-70bb-429d-8dfe-0291aa3c8624",
+        "assignedAt": "2026-12-11T09:00:00.000Z",
+        "timeZone": "Europe/Stockholm",
+        "day": "2026-12-11",
+        "revision": 0,
+        "note": "Next visit",
+        "entries": [
+          {
+            "id": "66a8f68a-91a3-4997-9dd9-e2b48be69d41",
+            "kind": "task",
+            "ref": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+            "label": "Visit the northern station"
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    [
+      "In Plan",
+      "606894e9-45e6-4221-84a9-5218d84113c9"
+    ],
+    [
+      "Open",
+      "2a12675e-a6a9-4d3a-a3a3-cd79c085e481",
+      "cd483031-d6ac-4c02-beab-56406ddc890d",
+      "665befc3-ed01-468d-b686-f6f319af2c13"
+    ],
+    [
+      "Future",
+      "3765c90b-23c5-45eb-8255-6456cb0c381c"
+    ],
+    [
+      "Completed",
+      "882e6e35-1f24-44c4-8366-13019dc298fb"
+    ]
+  ],
+  "calendar": [
+    {
+      "key": "cd483031-d6ac-4c02-beab-56406ddc890dStart",
+      "text": "Start · Read the rain gauge",
+      "day": "Tue, Dec 8"
+    },
+    {
+      "key": "2a12675e-a6a9-4d3a-a3a3-cd79c085e481Due",
+      "text": "Due · Check the sample labels",
+      "day": "Wed, Dec 9"
+    },
+    {
+      "key": "606894e9-45e6-4221-84a9-5218d84113c9Due",
+      "text": "Due · 16:30 · Compare survey methods",
+      "day": "Thu, Dec 10"
+    },
+    {
+      "key": "3765c90b-23c5-45eb-8255-6456cb0c381cStart",
+      "text": "Start · 08:15 · Visit the northern station",
+      "day": "Fri, Dec 11"
+    },
+    {
+      "key": "3765c90b-23c5-45eb-8255-6456cb0c381cDue",
+      "text": "Due · 17:00 · Visit the northern station",
+      "day": "Sat, Dec 12"
+    }
+  ],
+  "addCommands": [
+    "Add start date",
+    "Add due date",
+    "Set importance",
+    "Add description"
+  ],
+  "addedAfterRetry": {
+    "id": "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+    "title": "Prepare a transect map",
+    "owner": "Projects/Forest survey",
+    "location": "",
+    "description": "Mark both northern plots.",
+    "start": "2026-12-11",
+    "due": "2026-12-12",
+    "startTime": "09:15",
+    "dueTime": "14:30",
+    "importance": "Must do",
+    "steps": [
+      {
+        "id": "30409ca5-4251-43b5-87fe-799ea5d6b5a5",
+        "text": "Check the scale",
+        "done": false
+      }
+    ],
+    "done": false
+  },
+  "editCommands": [
+    "Change start date",
+    "Change due date",
+    "Change importance",
+    "Edit description"
+  ],
+  "edited": {
+    "id": "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+    "title": "Prepare a transect map key",
+    "owner": "Projects/Forest survey",
+    "location": "",
+    "description": "Mark both northern plots.",
+    "start": "",
+    "due": "",
+    "startTime": "",
+    "dueTime": "",
+    "importance": "Must do",
+    "steps": [
+      {
+        "id": "30409ca5-4251-43b5-87fe-799ea5d6b5a5",
+        "text": "Check the scale",
+        "done": false
+      }
+    ],
+    "done": false
+  },
+  "taskOrder": [
+    "606894e9-45e6-4221-84a9-5218d84113c9",
+    "2a12675e-a6a9-4d3a-a3a3-cd79c085e481",
+    "882e6e35-1f24-44c4-8366-13019dc298fb",
+    "cd483031-d6ac-4c02-beab-56406ddc890d",
+    "3765c90b-23c5-45eb-8255-6456cb0c381c",
+    "665befc3-ed01-468d-b686-f6f319af2c13",
+    "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+    "e6b29520-8216-4016-bc70-22e5e5e9b389",
+    "65e6e829-43c1-4303-abba-14f9c796095f"
+  ],
+  "occurrence": [
+    {
+      "task": {
+        "id": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "Use the new gauge.",
+        "start": "2026-12-08",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": false
+          }
+        ],
+        "done": true,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      "total": 7,
+      "events": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey",
+          "title": "Read the rain gauge",
+          "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d"
+        }
+      ]
+    },
+    {
+      "task": {
+        "id": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "Use the new gauge.",
+        "start": "2026-12-08",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": false
+          }
+        ],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      "total": 7,
+      "events": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey",
+          "title": "Read the rain gauge",
+          "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d",
+          "reopened": true,
+          "reopenedOn": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "task": {
+        "id": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "Use the new gauge.",
+        "start": "2026-12-08",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": false
+          }
+        ],
+        "done": true,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      "total": 7,
+      "events": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey",
+          "title": "Read the rain gauge",
+          "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d"
+        },
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey",
+          "title": "Read the rain gauge",
+          "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d",
+          "reopened": true,
+          "reopenedOn": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "id": "e6b29520-8216-4016-bc70-22e5e5e9b389",
+      "title": "Review the field kit",
+      "owner": "Projects/Forest survey",
+      "location": "",
+      "description": "",
+      "start": "",
+      "due": "",
+      "startTime": "",
+      "dueTime": "",
+      "importance": "",
+      "steps": [],
+      "done": false
+    },
+    {
+      "id": "65e6e829-43c1-4303-abba-14f9c796095f",
+      "title": "Index the reference maps",
+      "owner": "Projects/Forest survey",
+      "location": "",
+      "description": "",
+      "start": "",
+      "due": "",
+      "startTime": "",
+      "dueTime": "",
+      "importance": "",
+      "steps": [],
+      "done": false
+    }
+  ],
+  "attached": {
+    "path": "Resources/Research/Papers/Methods.md",
+    "owner": "Projects/Forest survey"
+  },
+  "fileRelevance": [
+    "indirect",
+    "absent",
+    "indirect"
+  ],
+  "after": {
+    "tasks": [
+      {
+        "id": "606894e9-45e6-4221-84a9-5218d84113c9",
+        "title": "Compare survey methods",
+        "owner": "Projects/Forest survey",
+        "location": "Resources/Research/Papers/Methods.md",
+        "description": "",
+        "start": "",
+        "due": "2026-12-10",
+        "startTime": "",
+        "dueTime": "16:30",
+        "importance": "Must do",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "2a12675e-a6a9-4d3a-a3a3-cd79c085e481",
+        "title": "Check the sample labels",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "2026-12-09",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "Should do",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "882e6e35-1f24-44c4-8366-13019dc298fb",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "2026-12-01",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": true
+          }
+        ],
+        "done": true,
+        "until": "2026-12-02",
+        "untilTime": "11:05",
+        "planned": "2026-12-04",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": "cd483031-d6ac-4c02-beab-56406ddc890d"
+      },
+      {
+        "id": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "title": "Read the rain gauge",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "Use the new gauge.",
+        "start": "2026-12-08",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [
+          {
+            "id": "a411f5c3-8e23-4918-8827-16eb188cd883",
+            "text": "Log the level",
+            "done": false
+          }
+        ],
+        "done": true,
+        "until": "2026-12-09",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+        "title": "Visit the northern station",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "2026-12-11",
+        "due": "2026-12-12",
+        "startTime": "08:15",
+        "dueTime": "17:00",
+        "importance": "",
+        "steps": [],
+        "done": false,
+        "until": "2026-12-12",
+        "untilTime": "11:05",
+        "planned": "2026-12-11",
+        "plannedTime": "13:10",
+        "repeat": "weekly",
+        "interval": 1,
+        "successor": null
+      },
+      {
+        "id": "665befc3-ed01-468d-b686-f6f319af2c13",
+        "title": "Organize research notes",
+        "owner": "Resources/Research",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [],
+        "done": false
+      },
+      {
+        "id": "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+        "title": "Prepare a transect map key",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "Mark both northern plots.",
+        "start": "",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "Must do",
+        "steps": [
+          {
+            "id": "30409ca5-4251-43b5-87fe-799ea5d6b5a5",
+            "text": "Check the scale",
+            "done": false
+          }
+        ],
+        "done": false
+      },
+      {
+        "id": "e6b29520-8216-4016-bc70-22e5e5e9b389",
+        "title": "Review the field kit",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [],
+        "done": false
+      },
+      {
+        "id": "65e6e829-43c1-4303-abba-14f9c796095f",
+        "title": "Index the reference maps",
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "description": "",
+        "start": "",
+        "due": "",
+        "startTime": "",
+        "dueTime": "",
+        "importance": "",
+        "steps": [],
+        "done": false
+      }
+    ],
+    "activity": [
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Resources/Research/Papers/Methods.md",
+        "title": "Compare survey methods",
+        "taskId": "606894e9-45e6-4221-84a9-5218d84113c9",
+        "reopened": true,
+        "reopenedOn": "2026-12-10"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "cd483031-d6ac-4c02-beab-56406ddc890d",
+        "reopened": true,
+        "reopenedOn": "2026-12-10"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Prepare a transect map key",
+        "taskId": "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+        "reopened": true,
+        "reopenedOn": "2026-12-10"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "step",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Prepare a transect map key",
+        "taskId": "25bd2aa1-e228-495d-9a1c-f0fc630b37dd",
+        "step": "Check the scale",
+        "stepId": "30409ca5-4251-43b5-87fe-799ea5d6b5a5",
+        "reopened": true,
+        "reopenedOn": "2026-12-10"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "step",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb",
+        "step": "Log the level",
+        "stepId": "a411f5c3-8e23-4918-8827-16eb188cd883"
+      },
+      {
+        "day": "2026-12-10",
+        "at": "2026-12-10T09:00:00.000Z",
+        "action": "task",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Read the rain gauge",
+        "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb"
+      },
+      {
+        "day": "2026-12-12",
+        "at": "2026-12-11T23:10:55.588Z",
+        "action": "project-created",
+        "owner": "Projects/Forest survey",
+        "path": "Projects/Forest survey",
+        "title": "Forest survey"
+      }
+    ],
+    "reports": [
+      {
+        "day": "2026-12-10",
+        "owner": "Projects/Forest survey",
+        "created": "2026-12-10T09:00:00.000Z",
+        "evidence": [
+          {
+            "at": "2026-12-10T09:00:00.000Z",
+            "action": "step",
+            "path": "Projects/Forest survey",
+            "title": "Read the rain gauge",
+            "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb",
+            "step": "Log the level",
+            "stepId": "a411f5c3-8e23-4918-8827-16eb188cd883"
+          },
+          {
+            "at": "2026-12-10T09:00:00.000Z",
+            "action": "task",
+            "path": "Projects/Forest survey",
+            "title": "Read the rain gauge",
+            "taskId": "882e6e35-1f24-44c4-8366-13019dc298fb"
+          }
+        ],
+        "score": 2,
+        "summary": "First reading recorded.",
+        "updated": "2026-12-10T09:00:00.000Z"
+      }
+    ],
+    "history": [],
+    "plan": {
+      "id": "2c44a094-9e4e-44c0-a260-ff52362e4216",
+      "assignedAt": "2026-12-10T09:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-12-10",
+      "revision": 0,
+      "note": "Review the survey",
+      "entries": [
+        {
+          "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+          "kind": "task",
+          "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+          "label": "Compare survey methods"
+        }
+      ],
+      "started": "2026-12-10T09:00:00.000Z",
+      "activeDay": "2026-12-10",
+      "activationZone": "Europe/Stockholm",
+      "endsAt": "2026-12-10T23:00:00.000Z"
+    },
+    "scheduledPlans": [
+      {
+        "id": "d7f4d198-70bb-429d-8dfe-0291aa3c8624",
+        "assignedAt": "2026-12-11T09:00:00.000Z",
+        "timeZone": "Europe/Stockholm",
+        "day": "2026-12-11",
+        "revision": 0,
+        "note": "Next visit",
+        "entries": [
+          {
+            "id": "66a8f68a-91a3-4997-9dd9-e2b48be69d41",
+            "kind": "task",
+            "ref": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+            "label": "Visit the northern station"
+          }
+        ]
+      }
+    ]
+  },
+  "restarts": 2,
+  "permissions": [
+    {
+      "fulfilled": false,
+      "status": "active",
+      "errors": [
+        "This task is selected for an Oath. End that commitment before deleting it.",
+        "Choose a task in the active Oath workspace."
+      ],
+      "pledgedEntries": [
+        {
+          "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+          "kind": "task",
+          "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+          "label": "Compare survey methods",
+          "owner": "Projects/Forest survey"
+        }
+      ]
+    },
+    {
+      "fulfilled": true,
+      "status": "active",
+      "errors": [
+        "This task is selected for an Oath. End that commitment before deleting it.",
+        "Choose a task in the active Oath workspace."
+      ],
+      "pledgedEntries": [
+        {
+          "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+          "kind": "task",
+          "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+          "label": "Compare survey methods",
+          "owner": "Projects/Forest survey"
+        }
+      ]
+    }
+  ],
+  "handoff": {
+    "plan": {
+      "id": "d7f4d198-70bb-429d-8dfe-0291aa3c8624",
+      "assignedAt": "2026-12-11T09:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-12-11",
+      "revision": 1,
+      "note": "Next visit",
+      "entries": [
+        {
+          "id": "66a8f68a-91a3-4997-9dd9-e2b48be69d41",
+          "kind": "task",
+          "ref": "3765c90b-23c5-45eb-8255-6456cb0c381c",
+          "label": "Visit the northern station"
+        }
+      ],
+      "started": "2026-12-11T09:00:01.000Z",
+      "activeDay": "2026-12-11",
+      "activationZone": "Europe/Stockholm",
+      "endsAt": "2026-12-11T23:00:00.000Z"
+    },
+    "history": [
+      {
+        "id": "2c44a094-9e4e-44c0-a260-ff52362e4216",
+        "assignedAt": "2026-12-10T09:00:00.000Z",
+        "timeZone": "Europe/Stockholm",
+        "day": "2026-12-10",
+        "revision": 0,
+        "note": "Review the survey",
+        "entries": [
+          {
+            "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+            "kind": "task",
+            "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+            "label": "Compare survey methods",
+            "route": "Resources/Research/Papers/Methods.md"
+          }
+        ],
+        "started": "2026-12-10T09:00:00.000Z",
+        "activeDay": "2026-12-10",
+        "activationZone": "Europe/Stockholm",
+        "endsAt": "2026-12-10T23:00:00.000Z",
+        "occurrenceId": "775ad49e-be6e-4017-8417-29ad1533067d",
+        "reason": "Day ended",
+        "finished": "2026-12-10T23:00:00.000Z",
+        "recordedAt": "2026-12-11T09:00:01.000Z"
+      }
+    ],
+    "oathHistory": [
+      {
+        "id": "79f6d52a-4a90-4259-b887-f93fa0c24cc7",
+        "model": "plan-time",
+        "mode": "regular",
+        "status": "fulfilled",
+        "condition": "duration",
+        "pledgePlanId": "2c44a094-9e4e-44c0-a260-ff52362e4216",
+        "planId": "2c44a094-9e4e-44c0-a260-ff52362e4216",
+        "pledgedEntries": [
+          {
+            "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+            "kind": "task",
+            "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+            "label": "Compare survey methods",
+            "owner": "Projects/Forest survey"
+          }
+        ],
+        "originalOwner": "Projects/Forest survey",
+        "pledgePlanNote": "Review the survey",
+        "pledgePlanStart": "2026-12-10T09:00:00.000Z",
+        "pledgedScopes": [
+          {
+            "owner": "Projects/Forest survey",
+            "folders": [
+              "Resources/Research/Papers"
+            ]
+          }
+        ],
+        "minutes": 1,
+        "startedAt": "2026-12-10T09:00:00.000Z",
+        "startsAt": "2026-12-10T09:00:00.000Z",
+        "endsAt": "2026-12-10T09:01:00.000Z",
+        "day": "2026-12-10",
+        "timeZone": "Europe/Stockholm",
+        "owners": [
+          "Projects/Forest survey"
+        ],
+        "files": [],
+        "taskIds": [
+          "606894e9-45e6-4221-84a9-5218d84113c9"
+        ],
+        "owner": "Projects/Forest survey",
+        "focusEntries": [
+          {
+            "id": "35c59cb2-2735-4c73-9862-7bbe5262c651",
+            "kind": "task",
+            "ref": "606894e9-45e6-4221-84a9-5218d84113c9",
+            "label": "Compare survey methods",
+            "owner": "Projects/Forest survey"
+          }
+        ],
+        "fulfilledAt": "2026-12-10T09:01:00.000Z",
+        "fulfillmentObservedAt": "2026-12-10T09:01:01.000Z",
+        "endedAt": "2026-12-10T09:01:01.000Z",
+        "activeMs": 60000
+      }
+    ]
+  }
+}

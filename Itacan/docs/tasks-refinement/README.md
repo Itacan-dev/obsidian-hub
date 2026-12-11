@@ -1,6 +1,10 @@
-# Tasks · comparative investigation for Product review
+# Tasks · investigation and refinement
 
-**Decision required.** Start with the [numbered register](decisions.md), questions **1–14**. The first review can settle the everyday row without deciding every interaction or editor detail. The [proposed sequence](strategy.md) also awaits approval. This investigation changes no production code, approved convention or Git revision.
+[T0 implementation, data audit and Product review](t0/README.md) · [Classic Light records](t0/light-records.json) · [Classic Dark records](t0/dark-records.json)
+
+**Product discussion complete.** The [approved decisions](decisions.md) and [four-batch strategy](strategy.md) supersede earlier recommendations. Only T0 is commissioned. The investigation below, including its drivers, records, screenshots and source line references, describes the published pre-T0 baseline. Use that revision when reproducing those historical observations.
+
+## Original investigation
 
 ## Findings that should shape the review
 

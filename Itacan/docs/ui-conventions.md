@@ -2,11 +2,21 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Tasks · Product decisions and T0
+
+Product approved the [four batches](tasks-refinement/strategy.md) and [final selections](tasks-refinement/decisions.md). T0 implements 49D and awaits review. Later presentation decisions are recorded only.
+
+| Scope | Current rule and owner |
+|---|---|
+| 49D · D8, INPUT, ICON | [Add and Edit](../renderer/tasks/task-editor.js) expose Start date, Due date, importance and description below the live card. Keep contextual labels, optional native times, validation, draft-only changes and single submission. Retire the repeat intent. The complete Lucide catalogue remains available. |
+| 49D · E5–E7, Calendar | [Task presentation](../renderer/tasks/task-presentation.js) and [ordinary Calendar](../renderer/home/calendar.js) use only Start and Due. Retire Until, Planned, Window ended and task recurrence. Every stored occurrence stands alone. No automatic date or Plan conversion. Keep workspace and commitment authority, real deadlines, Future and Completed. [Tests and renderer evidence](tasks-refinement/t0/README.md) |
+| Pending adoption | T1 owns shared row and checklist presentation. T2 owns collections, executing Plan and passive candidates, including 24D and 45.1B. T3 owns editor refinement and reusable date/time controls under 41D. Existing importance stripes, native pairs and other retained conventions continue through T0. |
+
 ## Post-Phase 7 reference values
 
 Product approved and closed F1–F3, including the visual presentation and reported verification at `4d9f76a`. All 28 decisions are implemented. Keep the one-third compact tree and the expanded 25% tree and 32% preview. The 16 px direct glyph or 7 px dot sits at the trailing edge with 4 px leading clearance and 0 px extra end inset. Full timestamps cost filename space on narrow screens and the marker sits close to Created. Product retained both treatments. [Final decisions](files-refinement/decisions.md) · [Consolidated evidence](post-phase-7/README.md)
 
-The owner's manual calibration supersedes earlier reference values in these scopes. ICON-01/02/06 use the complete pinned Lucide 1.90.0 catalogue, 83 semantic assignments and separate 18 px panel and 44 px window identities. B1 and TYPO-02/03 use a scalable 18 px panel title. B2 extends SPACE-02 with a 0 px gap between trailing button boxes and a derived 8 px offset, giving 6 px inner edge clearance. B3 centers Project status where space permits. C6 uses the width-driven annual plot with a 9 px floor, uncapped default, 1 px cell gap and 16 px list clearance. [Current mappings](icon-refinement/intents.md) · [Manual guide](ui.md)
+The owner's manual calibration supersedes earlier reference values in these scopes. ICON-01/02/06 use the complete pinned Lucide 1.90.0 catalogue, 82 semantic assignments after T0 and separate 18 px panel and 44 px window identities. B1 and TYPO-02/03 use a scalable 18 px panel title. B2 extends SPACE-02 with a 0 px gap between trailing button boxes and a derived 8 px offset, giving 6 px inner edge clearance. B3 centers Project status where space permits. C6 uses the width-driven annual plot with a 9 px floor, uncapped default, 1 px cell gap and 16 px list clearance. [Current mappings](icon-refinement/intents.md) · [Manual guide](ui.md)
 
 ## Files and document desk folder trees
 
