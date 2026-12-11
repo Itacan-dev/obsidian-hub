@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Phase 7.6 · Settings, History and Statistics
 
-D9 is implemented for Product review. Its ordinary destination list contains Appearance, Editing, Workspaces, Tasks, Files & Data, Shortcuts, Music, Device overrides and History. Statistics opens its dedicated window. [Production gallery and verification](phase-7/implementation-7-6/README.md)
+Product approved D9, including text-only vertical navigation at every supported width, the 980 × 780 px Settings request with a 190 px sidebar and the 980 × 680 px Statistics window. Its ordinary destination list contains Appearance, Editing, Workspaces, Tasks, Files & Data, Shortcuts, Music, Device overrides and History. Statistics opens its dedicated window. [Production gallery and verification](phase-7/implementation-7-6/README.md)
 
 | Convention | Production application |
 | --- | --- |
