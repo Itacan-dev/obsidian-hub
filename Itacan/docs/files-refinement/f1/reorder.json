@@ -1,0 +1,76 @@
+{
+  "section": "reorder",
+  "checks": [
+    {
+      "name": "Hover reveals trailing handle and gives the width back at rest",
+      "details": {
+        "idleWidth": 178.328125,
+        "activeWidth": 154.328125,
+        "handle": {
+          "x": 215.328125,
+          "y": 547.03125,
+          "width": 24,
+          "height": 32
+        }
+      }
+    },
+    {
+      "name": "Keyboard reorder, failed filesystem replacement, rollback and successful retry",
+      "details": {
+        "before": [
+          "Projects/Forest survey/Empty",
+          "Projects/Forest survey/Fieldwork",
+          "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "Projects/Forest survey/Reading room"
+        ],
+        "after": [
+          "Projects/Forest survey/Fieldwork",
+          "Projects/Forest survey/Empty",
+          "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "Projects/Forest survey/Reading room"
+        ],
+        "failedWriteRevision": 8
+      }
+    },
+    {
+      "name": "Pointer cancellation and drop, persisted order after returning and physical directory identity",
+      "details": true
+    }
+  ],
+  "screens": {},
+  "pointerEvents": [
+    {
+      "type": "dragstart",
+      "row": "Projects/Forest survey/Empty",
+      "types": []
+    },
+    {
+      "type": "dragend",
+      "row": "Projects/Forest survey/Empty",
+      "types": [
+        "application/x-itacan-order"
+      ]
+    },
+    {
+      "type": "dragstart",
+      "row": "Projects/Forest survey/Empty",
+      "types": []
+    },
+    {
+      "type": "drop",
+      "row": "Projects/Forest survey/Fieldwork",
+      "types": [
+        "application/x-itacan-order"
+      ]
+    },
+    {
+      "type": "dragend",
+      "row": "Projects/Forest survey/Empty",
+      "types": [
+        "application/x-itacan-order"
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "completed": true
+}

@@ -2,6 +2,10 @@
 
 Use the intent to find the entry in [icon-names.mjs](../../renderer/ui/icon-names.mjs). Each row can be changed independently. Panel headings and switching strips derive their intent from the panel name. File and folder rows can derive theirs from the entry kind. The Iconography specimen also mounts a subset of production controls. [Manual guide](../ui.md#adjust-iconography)
 
+## Shared Files tree
+
+The shared dashboard and desk tree also exposes seven independently editable object intents. Their initial drawings are `treeFolderClosed` → `folder`, `treeFolderOpen` → `folder-open`, `treeMarkdown` → `notebook-text`, `treeImage` → `file-image`, `treePdf` → `file-type`, `treeTable` → `file-spreadsheet` and `treeFile` → `file`. [Tree adjustment guide](../ui.md#adjust-the-shared-folder-tree)
+
 ## Dashboard panels
 
 | Intent | Lucide 1.90.0 name | Current consumers |

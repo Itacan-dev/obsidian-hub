@@ -1,0 +1,41 @@
+{
+  "savedLayout": {
+    "coldLastFile": true,
+    "restoredPresetAfterChangingDisclosureAndWidth": true,
+    "workspace": "Projects/River transects",
+    "document": "Resources/Research/Field records/Reference table.md",
+    "expanded": [
+      "Resources/Research/Field records"
+    ],
+    "railWidth": 234
+  },
+  "permissions": [
+    {
+      "stage": "active",
+      "owner": "Projects/River transects",
+      "doorway": "Resources/Research/Field records",
+      "opened": "Resources/Research/Field records/Reference table.md",
+      "attachedListed": true,
+      "privateListingDenied": true,
+      "privateDocumentDenied": true,
+      "privatePresetHidden": true,
+      "privateTabAbsent": true,
+      "duplicateAddToPlanDisabled": true,
+      "allowedPresetAvailable": true
+    },
+    {
+      "stage": "fulfilled and continuing",
+      "owner": "Projects/River transects",
+      "doorway": "Resources/Research/Field records",
+      "opened": "Resources/Research/Field records/Reference table.md",
+      "attachedListed": true,
+      "privateListingDenied": true,
+      "privateDocumentDenied": true,
+      "privatePresetHidden": true,
+      "privateTabAbsent": true,
+      "duplicateAddToPlanDisabled": true,
+      "allowedPresetAvailable": true
+    }
+  ],
+  "rendererErrors": []
+}

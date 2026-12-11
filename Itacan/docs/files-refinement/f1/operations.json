@@ -1,0 +1,24 @@
+{
+  "section": "operations",
+  "checks": [
+    {
+      "name": "Creating a note retained dashboard leaf status. Creating a folder, moving it from the list and the tree label, and deleting it updated both parents.",
+      "details": true
+    },
+    {
+      "name": "Document-only folder is a dashboard leaf and an expandable desk branch",
+      "details": true
+    },
+    {
+      "name": "Workspace reopening re-enumerates external additions and removals",
+      "details": true
+    },
+    {
+      "name": "Detaching one same-name doorway preserves its physical contents and the other attachment",
+      "details": true
+    }
+  ],
+  "screens": {},
+  "pageErrors": [],
+  "completed": true
+}

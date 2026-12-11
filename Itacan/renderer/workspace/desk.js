@@ -76,7 +76,6 @@ export async function deskView(ctx, anchor) {
     await ctx.showDesk();
   },async (files,parent)=>{
     ctx.install(await window.itacan.importFiles(ctx.library.session,parent,files),'files');
-    await explorer.refresh();
   });
   function locateWorkspace() {
     const pane=current(), file=pane.file;
@@ -105,6 +104,7 @@ export async function deskView(ctx, anchor) {
       const reorderFolders=()=>ctx.workspaces.saveExplorer({
         expanded:[],folder,...ctx.workspaces.explorer(folder),path:folder,order
       });
+      explorer?.dispose();
       explorer=fileTree(ctx,folder,{expanded:layout.expanded,fileDrag:railDrag,folderOrder:order,reorderFolders,
         activeFile:()=>current().file,changed:remember});
       tree = explorer.root;
@@ -119,9 +119,7 @@ export async function deskView(ctx, anchor) {
       if (pane===current()) part.tabs.setAttribute('aria-description','Active pane');
       else part.tabs.removeAttribute('aria-description');
     }
-    for (const btn of tree?.querySelectorAll('[data-path]') || []) {
-      if (btn.dataset.path===current().file) btn.setAttribute('aria-current','page'); else btn.removeAttribute('aria-current');
-    }
+    explorer.setSelected(current().file);
     ctx.noteBreadcrumb(current().file);
   }
   function activate(pane,file) {
@@ -421,7 +419,7 @@ export async function deskView(ctx, anchor) {
   grid.append(rail,divider,panes,railToggle); root.append(grid);
   await syncDesk(anchor);
   return {
-    root, navigationHost, syncDesk, snapshot,
+    root, navigationHost, syncDesk, snapshot, refreshTree:()=>explorer.refresh(),
     closeTab:()=>closeTabs(current(),[current().file]),
     cycleTab:async step=>{
       const pane=current(), count=pane.tabs.length;
@@ -431,9 +429,10 @@ export async function deskView(ctx, anchor) {
     },
     refresh(group,action,id) {
       if (!group || group==='workspace' || group==='oath') showContext();
+      if (!group || group==='files' || group==='oath') void explorer?.refresh().catch(report);
       if (!group || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
     }, save: () => documents.open.get(current().file)?.save().catch(report),
     mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },
-    dispose: () => { railSize.disconnect();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
+    dispose: () => { railSize.disconnect();explorer?.dispose();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
   };
 }

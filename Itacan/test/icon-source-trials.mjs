@@ -70,6 +70,8 @@ try{
   checks.diagnostic=all.diagnostic;
   const previous=execFileSync('git',['show','422b9de263e3a0a9898e23c488028f3944e72f1d:Itacan/renderer/ui/elements.js'],{encoding:'utf8'});
   const roles=Object.fromEntries([...previous.matchAll(/^  (\w+): \['[^']+',\s*'([^']+)'\]/gm)].map(m=>[m[1],m[2]]));
+  for (const intent of ['treeFolderClosed','treeFolderOpen','treeMarkdown','treeImage','treePdf','treeTable','treeFile'])
+    roles[intent]='object';
   assert.deepEqual(Object.keys(all.rows).sort(),Object.keys(roles).sort());
   for(const [intent,row] of Object.entries(all.rows)){
     assert.equal(row.role,roles[intent],intent);assert.deepEqual(row.geometry,icons[key(iconNames[intent])],intent);

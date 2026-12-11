@@ -1,0 +1,1877 @@
+{
+  "screens": {
+    "matched-project-light-expanded-preview": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "geometry": {
+        "panel": {
+          "box": [
+            32,
+            47.03,
+            1361,
+            848
+          ],
+          "text": "FilesForest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLon",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "8px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(246, 246, 246)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "header": {
+          "box": [
+            33,
+            54.03,
+            1359,
+            45.5
+          ],
+          "text": "Files",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "1359px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "separator": {
+          "box": [
+            47,
+            94.53,
+            1331,
+            1
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(128, 128, 128)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "body": {
+          "box": [
+            33,
+            99.53,
+            1359,
+            794.5
+          ],
+          "text": "Forest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLong-ter",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "339.75px 584.375px 434.875px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "tree": {
+          "box": [
+            33,
+            99.53,
+            339.75,
+            794.5
+          ],
+          "text": "Forest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLong-ter",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "339.75px",
+            "backgroundColor": "rgb(246, 246, 246)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "treeScroll": {
+          "box": [
+            33,
+            143.53,
+            339.75,
+            750.5
+          ],
+          "text": "Empty↕Fieldwork↕SeasonsAutumnObservationsLong-term monitoring ",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "root": {
+          "box": [
+            33,
+            99.53,
+            339.75,
+            44
+          ],
+          "text": "Forest survey",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "4px 8px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "line": {
+          "box": [
+            33,
+            143.53,
+            324.75,
+            37.3
+          ],
+          "text": "Empty↕",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "selectedTree": {
+          "box": [
+            60,
+            292.72,
+            297.75,
+            37.3
+          ],
+          "text": "Observations",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(239, 235, 250)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "toggle": {
+          "box": [
+            33,
+            143.67,
+            36,
+            36
+          ],
+          "text": "",
+          "scroll": [
+            1,
+            0
+          ],
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "lineHeight": "18.2px",
+            "padding": "6px 12px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "folder": {
+          "box": [
+            69,
+            144.17,
+            252.75,
+            35
+          ],
+          "text": "Empty",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "7px 12px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "folderGlyph": {
+          "box": [
+            81,
+            153.17,
+            17,
+            17
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "2px"
+          }
+        },
+        "children": {
+          "box": [
+            33,
+            180.83,
+            324.75,
+            0
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px 0px 0px 8px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "crumbs": {
+          "box": [
+            373.75,
+            99.53,
+            583.38,
+            44
+          ],
+          "text": "FieldworkSeasonsAutumnObservations",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "4px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "listPane": {
+          "box": [
+            372.75,
+            99.53,
+            584.38,
+            794.5
+          ],
+          "text": "FieldworkSeasonsAutumnObservationsNameModifiedCreatedCanopy.jp",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "583.375px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "head": {
+          "box": [
+            373.75,
+            143.53,
+            583.38,
+            36
+          ],
+          "text": "NameModifiedCreated",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "nameHeader": {
+          "box": [
+            381.75,
+            143.53,
+            277.73,
+            36
+          ],
+          "text": "Name",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "lineHeight": "18.2px",
+            "padding": "6px 4px",
+            "gap": "4px",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "list": {
+          "box": [
+            373.75,
+            179.53,
+            583.38,
+            714.5
+          ],
+          "text": "Canopy.jpg11/27/202612/11/2026Long-term canopy observations an",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "row": {
+          "box": [
+            373.75,
+            179.53,
+            568.38,
+            37.3
+          ],
+          "text": "Canopy.jpg11/27/202612/11/2026",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "selectedRow": {
+          "box": [
+            373.75,
+            216.83,
+            568.38,
+            37.3
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(101, 64, 189)",
+            "boxShadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "name": {
+          "box": [
+            381.75,
+            187.53,
+            277.73,
+            20.3
+          ],
+          "text": "Canopy.jpg",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "date": {
+          "box": [
+            663.48,
+            189.28,
+            133.31,
+            16.8
+          ],
+          "text": "11/27/2026",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16.8px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(102, 102, 102)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "preview": {
+          "box": [
+            957.13,
+            99.53,
+            434.88,
+            794.5
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "433.875px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewHeading": {
+          "box": [
+            958.13,
+            99.53,
+            433.88,
+            44
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "padding": "4px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewBody": {
+          "box": [
+            958.13,
+            143.53,
+            433.88,
+            750.5
+          ],
+          "text": "# Seasonal comparison\nDetailed monitoring notes.",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px 12px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewText": {
+          "box": [
+            970.13,
+            151.53,
+            394.88,
+            40.59
+          ],
+          "text": "# Seasonal comparison\nDetailed monitoring notes.",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(34, 34, 34)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        }
+      },
+      "treeDetails": [
+        {
+          "label": "Forest survey",
+          "path": "Projects/Forest survey",
+          "x": 33,
+          "width": 339.75,
+          "height": 44,
+          "current": false,
+          "tip": "Forest survey"
+        },
+        {
+          "label": "Empty",
+          "path": "Projects/Forest survey/Empty",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Empty"
+        },
+        {
+          "label": "Fieldwork",
+          "path": "Projects/Forest survey/Fieldwork",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Fieldwork"
+        },
+        {
+          "label": "Seasons",
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "x": 78,
+          "width": 279.75,
+          "height": 35,
+          "current": false,
+          "tip": "Seasons"
+        },
+        {
+          "label": "Autumn",
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "x": 87,
+          "width": 270.75,
+          "height": 35,
+          "current": false,
+          "tip": "Autumn"
+        },
+        {
+          "label": "Observations",
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "x": 96,
+          "width": 261.75,
+          "height": 35,
+          "current": true,
+          "tip": "Observations"
+        },
+        {
+          "label": "Long-term monitoring at the northern boundary",
+          "path": "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Long-term monitoring at the northern boundary"
+        },
+        {
+          "label": "Research / Papers",
+          "path": "Resources/Research/Papers",
+          "x": 69,
+          "width": 288.75,
+          "height": 35,
+          "current": false,
+          "tip": "Research / Papers"
+        }
+      ],
+      "route": [
+        {
+          "text": "",
+          "label": "Return to Forest survey",
+          "current": null,
+          "width": 43
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Fieldwork",
+          "label": null,
+          "current": null,
+          "width": 83.25
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Seasons",
+          "label": null,
+          "current": null,
+          "width": 73.33
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Autumn",
+          "label": null,
+          "current": null,
+          "width": 73.7
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Observations",
+          "label": null,
+          "current": "location",
+          "width": 103.72
+        }
+      ]
+    },
+    "matched-project-dark-expanded-preview": {
+      "viewport": [
+        1440,
+        940
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "geometry": {
+        "panel": {
+          "box": [
+            32,
+            47.03,
+            1361,
+            848
+          ],
+          "text": "FilesForest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLon",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "8px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(40, 40, 40)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "header": {
+          "box": [
+            33,
+            54.03,
+            1359,
+            45.5
+          ],
+          "text": "Files",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "1359px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "separator": {
+          "box": [
+            47,
+            94.53,
+            1331,
+            1
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(128, 128, 128)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "body": {
+          "box": [
+            33,
+            99.53,
+            1359,
+            794.5
+          ],
+          "text": "Forest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLong-ter",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "339.75px 584.375px 434.875px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "tree": {
+          "box": [
+            33,
+            99.53,
+            339.75,
+            794.5
+          ],
+          "text": "Forest surveyEmpty↕Fieldwork↕SeasonsAutumnObservationsLong-ter",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "339.75px",
+            "backgroundColor": "rgb(40, 40, 40)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "treeScroll": {
+          "box": [
+            33,
+            143.53,
+            339.75,
+            750.5
+          ],
+          "text": "Empty↕Fieldwork↕SeasonsAutumnObservationsLong-term monitoring ",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "root": {
+          "box": [
+            33,
+            99.53,
+            339.75,
+            44
+          ],
+          "text": "Forest survey",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "4px 8px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(48, 48, 48)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "line": {
+          "box": [
+            33,
+            143.53,
+            324.75,
+            37.3
+          ],
+          "text": "Empty↕",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "selectedTree": {
+          "box": [
+            60,
+            292.72,
+            297.75,
+            37.3
+          ],
+          "text": "Observations",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgb(48, 44, 56)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "rgb(173, 136, 255) 2px 0px 0px 0px inset",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "toggle": {
+          "box": [
+            33,
+            143.67,
+            36,
+            36
+          ],
+          "text": "",
+          "scroll": [
+            1,
+            0
+          ],
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "lineHeight": "18.2px",
+            "padding": "6px 12px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "folder": {
+          "box": [
+            69,
+            144.17,
+            252.75,
+            35
+          ],
+          "text": "Empty",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "7px 12px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "folderGlyph": {
+          "box": [
+            81,
+            153.17,
+            17,
+            17
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "2px"
+          }
+        },
+        "children": {
+          "box": [
+            33,
+            180.83,
+            324.75,
+            0
+          ],
+          "text": "",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px 0px 0px 8px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "crumbs": {
+          "box": [
+            373.75,
+            99.53,
+            583.38,
+            44
+          ],
+          "text": "FieldworkSeasonsAutumnObservations",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "4px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "listPane": {
+          "box": [
+            372.75,
+            99.53,
+            584.38,
+            794.5
+          ],
+          "text": "FieldworkSeasonsAutumnObservationsNameModifiedCreatedCanopy.jp",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "583.375px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "head": {
+          "box": [
+            373.75,
+            143.53,
+            583.38,
+            36
+          ],
+          "text": "NameModifiedCreated",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "nameHeader": {
+          "box": [
+            381.75,
+            143.53,
+            277.73,
+            36
+          ],
+          "text": "Name",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "13px",
+            "fontWeight": "600",
+            "lineHeight": "18.2px",
+            "padding": "6px 4px",
+            "gap": "4px",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "6px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "list": {
+          "box": [
+            373.75,
+            179.53,
+            583.38,
+            714.5
+          ],
+          "text": "Canopy.jpg11/27/202612/11/2026Long-term canopy observations an",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "row": {
+          "box": [
+            373.75,
+            179.53,
+            568.38,
+            37.3
+          ],
+          "text": "Canopy.jpg11/27/202612/11/2026",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "selectedRow": {
+          "box": [
+            373.75,
+            216.83,
+            568.38,
+            37.3
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "1px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "277.734px 133.312px 133.312px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(195, 167, 255)",
+            "boxShadow": "rgb(173, 136, 255) 2px 0px 0px 0px inset",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "name": {
+          "box": [
+            381.75,
+            187.53,
+            277.73,
+            20.3
+          ],
+          "text": "Canopy.jpg",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "8px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "date": {
+          "box": [
+            663.48,
+            189.28,
+            133.31,
+            16.8
+          ],
+          "text": "11/27/2026",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "12px",
+            "fontWeight": "400",
+            "lineHeight": "16.8px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(160, 160, 160)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "preview": {
+          "box": [
+            957.13,
+            99.53,
+            434.88,
+            794.5
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "1px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "433.875px",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "hidden",
+            "overflowY": "hidden",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewHeading": {
+          "box": [
+            958.13,
+            99.53,
+            433.88,
+            44
+          ],
+          "text": "Long-term canopy observations and seasonal changes at the nort",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "16px",
+            "fontWeight": "700",
+            "lineHeight": "20px",
+            "padding": "4px 8px",
+            "gap": "4px",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewBody": {
+          "box": [
+            958.13,
+            143.53,
+            433.88,
+            750.5
+          ],
+          "text": "# Seasonal comparison\nDetailed monitoring notes.",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "8px 12px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "auto",
+            "overflowY": "auto",
+            "strokeWidth": "1px"
+          }
+        },
+        "previewText": {
+          "box": [
+            970.13,
+            151.53,
+            394.88,
+            40.59
+          ],
+          "text": "# Seasonal comparison\nDetailed monitoring notes.",
+          "scroll": [
+            0,
+            0
+          ],
+          "style": {
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20.3px",
+            "padding": "0px",
+            "gap": "normal",
+            "borderInlineStartWidth": "0px",
+            "borderBottomWidth": "0px",
+            "borderRadius": "0px",
+            "gridTemplateColumns": "none",
+            "backgroundColor": "rgba(0, 0, 0, 0)",
+            "color": "rgb(224, 224, 224)",
+            "boxShadow": "none",
+            "overflowX": "visible",
+            "overflowY": "visible",
+            "strokeWidth": "1px"
+          }
+        }
+      },
+      "treeDetails": [
+        {
+          "label": "Forest survey",
+          "path": "Projects/Forest survey",
+          "x": 33,
+          "width": 339.75,
+          "height": 44,
+          "current": false,
+          "tip": "Forest survey"
+        },
+        {
+          "label": "Empty",
+          "path": "Projects/Forest survey/Empty",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Empty"
+        },
+        {
+          "label": "Fieldwork",
+          "path": "Projects/Forest survey/Fieldwork",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Fieldwork"
+        },
+        {
+          "label": "Seasons",
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "x": 78,
+          "width": 279.75,
+          "height": 35,
+          "current": false,
+          "tip": "Seasons"
+        },
+        {
+          "label": "Autumn",
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "x": 87,
+          "width": 270.75,
+          "height": 35,
+          "current": false,
+          "tip": "Autumn"
+        },
+        {
+          "label": "Observations",
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "x": 96,
+          "width": 261.75,
+          "height": 35,
+          "current": true,
+          "tip": "Observations"
+        },
+        {
+          "label": "Long-term monitoring at the northern boundary",
+          "path": "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "x": 69,
+          "width": 252.75,
+          "height": 35,
+          "current": false,
+          "tip": "Long-term monitoring at the northern boundary"
+        },
+        {
+          "label": "Research / Papers",
+          "path": "Resources/Research/Papers",
+          "x": 69,
+          "width": 288.75,
+          "height": 35,
+          "current": false,
+          "tip": "Research / Papers"
+        }
+      ],
+      "route": [
+        {
+          "text": "",
+          "label": "Return to Forest survey",
+          "current": null,
+          "width": 43
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Fieldwork",
+          "label": null,
+          "current": null,
+          "width": 83.25
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Seasons",
+          "label": null,
+          "current": null,
+          "width": 73.33
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Autumn",
+          "label": null,
+          "current": null,
+          "width": 73.7
+        },
+        {
+          "text": "",
+          "label": null,
+          "current": null,
+          "width": 14
+        },
+        {
+          "text": "Observations",
+          "label": null,
+          "current": "location",
+          "width": 103.72
+        }
+      ]
+    }
+  },
+  "trace": [
+    {
+      "action": "light matched selected Markdown",
+      "route": "Fieldwork\nSeasons\nAutumn\nObservations",
+      "current": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+      "selected": [
+        "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md"
+      ],
+      "expanded": [
+        "Projects/Forest survey/Fieldwork",
+        "Projects/Forest survey/Fieldwork/Seasons",
+        "Projects/Forest survey/Fieldwork/Seasons/Autumn"
+      ],
+      "focus": "Long-term canopy observations and seasonal changes at the northern boundary.md\n12/11/2026\n12/11/2026",
+      "inlinePreview": "Long-term canopy observations and seasonal changes at the northern boundary.md"
+    },
+    {
+      "action": "dark matched selected Markdown",
+      "route": "Fieldwork\nSeasons\nAutumn\nObservations",
+      "current": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+      "selected": [
+        "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md"
+      ],
+      "expanded": [
+        "Projects/Forest survey/Fieldwork",
+        "Projects/Forest survey/Fieldwork/Seasons",
+        "Projects/Forest survey/Fieldwork/Seasons/Autumn"
+      ],
+      "focus": "Long-term canopy observations and seasonal changes at the northern boundary.md\n12/11/2026\n12/11/2026",
+      "inlinePreview": "Long-term canopy observations and seasonal changes at the northern boundary.md"
+    }
+  ],
+  "errors": []
+}

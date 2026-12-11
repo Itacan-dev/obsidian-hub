@@ -1,0 +1,37 @@
+{
+  "section": "navigation",
+  "checks": [
+    {
+      "name": "Tab, Shift+Tab, arrows, Home, End and Enter separate focus, disclosure and navigation",
+      "details": true
+    },
+    {
+      "name": "Explicit list and breadcrumb navigation reveal the chain, preserve unrelated disclosure and allow deliberate collapse",
+      "details": true
+    },
+    {
+      "name": "Physical attached doorways, distinct same-name origins and detach-only menu",
+      "details": {
+        "origins": [
+          "· Research",
+          "· Research / Methods"
+        ]
+      }
+    },
+    {
+      "name": "Cancel in nested destructive confirmation restores the tree row",
+      "details": true
+    },
+    {
+      "name": "Compact and expanded Files retain route",
+      "details": true
+    },
+    {
+      "name": "Desk keyboard activates the full Markdown path in the current document pane",
+      "details": true
+    }
+  ],
+  "screens": {},
+  "pageErrors": [],
+  "completed": true
+}

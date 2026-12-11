@@ -2,6 +2,10 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Files and document desk folder trees
+
+Product approved a shared 32 px row and 24 px disclosure lane as scoped BUTTON-04/07 exceptions. The complete row owns the hover, current tint and keyboard outline. Within these two trees, this revises the stripe treatment of SEL-04 and distinguishes open and closed branches under ICON-01–06. A known leaf reserves the same disclosure space. Focus, current location and contents selection have separate meanings. The workspace root remains an independently actionable heading. [Product register](files-refinement/decisions.md) · [Adjustment guide](ui.md#adjust-the-shared-folder-tree) · [F1 verification](files-refinement/f1/README.md)
+
 ## Phase 7.6 · Settings, History and Statistics
 
 Product approved D9, including text-only vertical navigation at every supported width, the 980 × 780 px Settings request with a 190 px sidebar and the 980 × 680 px Statistics window. Its ordinary destination list contains Appearance, Editing, Workspaces, Tasks, Files & Data, Shortcuts, Music, Device overrides and History. Statistics opens its dedicated window. [Production gallery and verification](phase-7/implementation-7-6/README.md)

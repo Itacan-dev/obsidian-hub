@@ -18,6 +18,12 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 These rules apply across the standalone renderer. Their implementation references are the registry owners and the current service map. Verify them at change review by tracing an adjustment from its documented owner through representative consumers, and by running the checks for the affected workflow. The [registry](ui-conventions.md) records individual exceptions.
 
+## Dashboard and desk folder tree
+
+Both surfaces construct their tree through `fileTree` in `renderer/workspace/tree.js`. It owns disclosure, traversal, visible row focus, display-order interaction and ancestor reveal. The dashboard supplies a folder-only navigation context, explorer persistence and its existing folder actions. The desk supplies its document activation, layout disclosure, current file and independent rail allocation. Both use the Project's attached-folder doorways and the existing permission checks. Physical moves still go through the file operation owner. [Tree](../renderer/workspace/tree.js) · [Dashboard](../renderer/workspace/workspace.js) · [Desk](../renderer/workspace/desk.js)
+
+The tree derives its browsing label, attachment qualifier and file family from the physical entry. Stored paths, editor identity and operations continue to use the physical path. Semantic drawings are chosen in the official Lucide catalogue and use the existing object and disclosure roles. Pane allocations, contents and preview remain with their current dashboard owners. [Identity rules](../renderer/workspace/tree-identity.js) · [Manual adjustment guide](ui.md#adjust-the-shared-folder-tree) · [Decision register](files-refinement/decisions.md)
+
 ## Settings and record browsing in Phase 7.6
 
 The shared dialog owns the header, focus trap and dismissal. Settings owns the sidebar, page and native preference controls. A field submits one patch to the existing settings command. A per-window promise queue orders writes, and the field reconciles to the latest authoritative value on completion. Updating a control preserves its DOM node, page and scroll position. Appearance still uses the Phase 4 theme mappings. The Files preview keeps its override on the current document session. [Settings](../renderer/settings/settings.js) · [Window and row dimensions](ui.md#adjust-settings-history-and-statistics) · [Persistence domains](architecture.md)

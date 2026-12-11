@@ -89,7 +89,7 @@ export function homeView(library, ctx) {
   const { chooseLibrary } = ctx;
   const openFolder = async path => {
     const saved = ctx.workspaces.explorer(path)?.folder || path;
-    if (await ctx.openFolder(saved,{workspace:path}) === false && saved !== path) {
+    if (await ctx.openFolder(saved,{workspace:path,reveal:false}) === false && saved !== path) {
       await ctx.openFolder(path,{workspace:path});
       report('The last folder is unavailable: '+saved);
     }

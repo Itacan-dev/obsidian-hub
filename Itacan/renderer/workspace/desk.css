@@ -22,9 +22,7 @@
 .rail-file-tools .button {flex:none;justify-content:center;}
 .rail-create:not(:empty) {display:grid;gap:var(--s1);padding-block:var(--s1);}
 .rail-create strong {overflow-wrap:anywhere;}
-.desk-rail .tree-rows [data-path] {width:100%;padding-inline-start:var(--s2);}
-.desk-rail .tree-rows [aria-current=page] {box-shadow:inset 2px 0 var(--accent-indicator);color:var(--accent-text);}
-.desk-rail .tree-rows .button:focus-visible .tree-label,.rail-heading .button:focus-visible .tree-label {white-space:normal;overflow-wrap:anywhere;}
+.rail-heading .button:focus-visible .tree-label {white-space:normal;overflow-wrap:anywhere;}
 .panes { display:flex; min-width:0; min-height:0; gap:0; overflow:auto; }
 .pane { position:relative;display:grid; grid-template-rows:auto minmax(0,1fr); min-height:0; min-width:170px; flex:1; }
 .tabs { display:flex; align-items:start; min-width:0; height:40px; overflow-x:auto; gap:var(--s1); padding:2px; }
@@ -71,8 +69,6 @@
 .closed-rail .panes .tabs {padding-left:32px;}
 @container rail (max-width:340px) {
   .rail-heading {padding-inline:26px;}
-  .desk-rail .tree-line :is([data-toggle],[data-reorder]) {width:var(--command-compact-min);min-width:var(--command-compact-min);padding-inline:0;justify-content:center;}
-  .desk-rail .tree-line [data-folder] {padding-inline:var(--s1);gap:var(--s1);}
   .rail-navigation:has(.rail-library) {display:flex;flex-direction:column;align-items:center;gap:2px;}
   .rail-navigation .rail-library {position:static;max-width:100%;}
   .rail-navigation #routes {grid-auto-flow:row;grid-template-columns:repeat(2,minmax(0,1fr));}

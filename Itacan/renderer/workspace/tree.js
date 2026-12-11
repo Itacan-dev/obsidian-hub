@@ -1,7 +1,9 @@
-import { el, button, report, quietIconCommand } from '../ui/elements.js';
-import { inSavedOrder,reorderRows,reorderHandle } from '../ui/reorder.js';
+import { el, button, icon, report, quietIconCommand } from '../ui/elements.js';
+import { inSavedOrder,reorderRows } from '../ui/reorder.js';
 import { onContext } from '../ui/menu.js';
-import { workspaceName } from './context.js';
+import { workspaceName, relativeFolders } from './context.js';
+import { fileFamily, treeLabels } from './tree-identity.js';
+import { treeNavigation } from './tree-navigation.js';
 import { addToCurrentPlan } from '../plan/plan-actions.js';
 
 export function filePlanCommand(ctx, entries, label) {
@@ -17,36 +19,74 @@ export function placements(ctx, entry, workspace) {
     {label:'New tab',run:()=>open('tab')},{label:'Right split',run:()=>open('split')},{label:'Split below',run:()=>open('below')}
   ]}];
 }
-export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], selected, changed=()=>{}, activeFile, folderMenu, fileDrag, folderOrder, reorderFolders, select=foldersOnly ? ctx.openFolder : null} = {}) {
+export function fileTree(ctx, workspace, {
+  foldersOnly=false, expanded=[], selected, changed=()=>{}, activeFile, folderMenu,
+  fileDrag, folderOrder=[], reorderFolders, select=foldersOnly ? ctx.openFolder : null,
+  label=workspaceName(workspace)+' files'
+} = {}) {
   const rail = el('aside','file-tree panel');
   const filter = el('input','text-input');
-  filter.type = 'search'; filter.placeholder = 'Search files…'; filter.setAttribute('aria-label','Search workspace files');
+  filter.type = 'search';
+  filter.placeholder = 'Search files…';
+  filter.setAttribute('aria-label','Search workspace files');
   const tree = el('div','tree-rows');
-  function treeButton(name,run,symbol,appearance='quiet'){
-    const control=button('',run,{appearance,variant:'type-body',symbol});
-    control.append(el('span','tree-label',name));
-    control.title=name;
-    return control;
-  }
-  const header = treeButton(workspaceName(workspace),()=>ctx.openFolder(workspace,{workspace}),'folder',foldersOnly?'':'quiet');
+  tree.setAttribute('role','tree');
+  tree.setAttribute('aria-label',label);
+  const header = button('',()=>ctx.openFolder(workspace,{workspace}),{
+    appearance:foldersOnly ? '' : 'quiet', variant:'type-body', symbol:'folder'
+  });
+  header.append(el('span','tree-label',workspaceName(workspace)));
+  header.title = workspaceName(workspace);
   header.dataset.folder = workspace;
   fileDrag?.target(header,workspace);
   rail.append(header);
-  let generation = 0;
+
   const editor = el('div','rail-create');
+  const fallback = () => foldersOnly ? header : filter;
+  const searchDisclosure = new Map();
+  const treeId = crypto.randomUUID();
+  const session = ctx.library.session;
+  let generation = 0, groupId = 0, disposed = false;
+  const available = () => !disposed && ctx.library?.session===session && ctx.allowsPath(workspace);
+  let writing = Promise.resolve();
+  function persist(values, update, save) {
+    // Disclosure and order share one saved explorer record. A failed operation
+    // restores its own array before a later request can modify either one.
+    const action = writing.then(async () => {
+      if (!available()) return;
+      const before = values.slice();
+      if (update(values)===false) return;
+      const requested = values.slice();
+      try { await save(); }
+      catch (error) {
+        // A refresh may have installed a newer durable record during the write.
+        if (values.length===requested.length && values.every((path,i)=>path===requested[i])) {
+          values.splice(0,values.length,...before);
+        }
+        throw error;
+      }
+    });
+    writing = action.catch(()=>{});
+    return action;
+  }
   function createAt(kind,parent,origin) {
     const label=kind==='note'?'Note name':'Folder name';
     const input=el('input','text-input'); input.placeholder=label; input.setAttribute('aria-label',label);
     function finish(){
       editor.replaceChildren();
-      (origin?.isConnected ? origin : filter).focus({preventScroll:true});
+      (origin?.isConnected ? origin : fallback()).focus({preventScroll:true});
     }
     const commit=button('Create',async()=>{
       const name=input.value.trim();
       if (!name) return input.focus();
-      await window.itacan.create(ctx.library.session,parent,name,kind);
-      if (parent!==workspace && !expanded.includes(parent)) {expanded.push(parent);await changed();}
-      filter.value=''; finish(); await render();
+      await window.itacan.create(session,parent,name,kind);
+      if (!available()) return;
+      filter.value=''; searchDisclosure.clear(); finish();
+      try {
+        if (parent!==workspace && !expanded.includes(parent)) {
+          await persist(expanded,items=>{ if (!items.includes(parent)) items.push(parent); },changed);
+        }
+      } finally { await render(); }
     });
     input.onkeydown=e=>{
       if(e.key==='Enter') {e.preventDefault();commit.click();}
@@ -56,105 +96,251 @@ export function fileTree(ctx, workspace, {foldersOnly=false, expanded=[], select
     input.focus();
   }
   function bindFolder(control,path) {
-    const options={name:path+' actions',resolveFocus:()=>rail.querySelector('[data-folder="'+CSS.escape(path)+'"]'),fallback:()=>filter};
-    if (folderMenu) onContext(control,()=>folderMenu(path),options);
+    if (folderMenu) onContext(control,()=>folderMenu(path),menuOptions(path));
     else onContext(control,()=>[
       {label:'New note',run:()=>createAt('note',path,control)},
       {label:'New folder',run:()=>createAt('folder',path,control)},
-      {label:'Open workspace',run:()=>ctx.openFolder(path,{workspace})}
-    ],options);
+      {label:'Open workspace',run:()=>ctx.openFolder(path,{workspace,reveal:true})}
+    ],menuOptions(path));
   }
+  function menuOptions(name) {
+    return {name:name+' actions',resolveFocus:()=>navigation.current(),fallback};
+  }
+  const navigation = treeNavigation(tree,row=>{
+    const folder = row.querySelector('[data-folder]')?.dataset.folder;
+    const file = row.querySelector('button[data-path]');
+    if (folder) Promise.resolve(select ? select(folder) : ctx.openFolder(folder,{workspace,reveal:true})).catch(report);
+    else if (file) file.click();
+    else row.dispatchEvent(new KeyboardEvent('keydown',{key:'F10',shiftKey:true,bubbles:true}));
+  },(row,index,rows)=>moveRoot(row,index,rows,true).catch(report),fallback);
   bindFolder(header,workspace);
   if (!foldersOnly) {
     const tools=el('div','rail-file-tools');
     const create=quietIconCommand('New folder','createFolder',()=>createAt('folder',workspace,create));
     tools.append(filter,create);rail.append(tools,editor);
-    rail.setAttribute('aria-label',workspaceName(workspace)+' files');
+    rail.setAttribute('aria-label',label);
   }
   rail.append(tree);
-  async function populate(parent, path, query, ticket) {
-    const entries = await window.itacan.entries(ctx.library.session,path);
-    if (path === workspace) {
-      for (const target of ctx.workspaces.attachments(workspace)) {
-        const resource = workspaceName(target.split('/').slice(0,2).join('/'));
-        entries.push({name:resource+' / '+target.split('/').slice(2).join('/'), path:target, kind:'folder', shared:true});
-      }
-    }
-    if (ticket !== generation) return;
-    for (const entry of path===workspace && folderOrder ? inSavedOrder(entries,folderOrder) : entries) {
-      if (entry.kind === 'folder') {
-        const group = el('div','tree-group');
-        const line = el('div','tree-line');
-        const nested = el('div','tree-children');
-        const open = expanded.includes(entry.path) || !!query;
-        const toggle = button('', async () => {
-          const index = expanded.indexOf(entry.path);
-          if (index >= 0) expanded.splice(index,1); else expanded.push(entry.path);
-          await changed(); await render();
-        },{appearance:'quiet',variant:'icon-command',symbol:open ? 'discloseOpen' : 'discloseClosed'});
-        toggle.setAttribute('aria-label',(open ? 'Collapse ' : 'Expand ')+entry.name);
-        toggle.dataset.toggle = entry.path;
-        toggle.setAttribute('aria-expanded',String(open));
-        const folder = treeButton(entry.name,() => select ? select(entry.path) : toggle.click(),'folder');
-        bindFolder(folder,entry.path); fileDrag?.target(folder,entry.path);
-        if (!entry.shared) fileDrag?.source(folder,()=>[entry.path]);
-        folder.dataset.folder = entry.path;
-        line.append(toggle,folder);
-        if(path===workspace && reorderFolders && !query && !entry.shared) {
-          line.dataset.root=entry.path;
-          line.append(reorderHandle('Reorder '+entry.name));
-        }
-        group.append(line,nested); parent.append(group);
-        if (open) {
-          try {
-            await populate(nested,entry.path,query && !entry.name.toLowerCase().includes(query) ? query : '',ticket);
-          } catch (error) {
-            if (!entry.shared) throw error;
-            nested.append(el('p','empty','Resource folder unavailable. Reconnect its files or detach it from this Project.'));
-          }
-          if (query && !nested.children.length && !entry.name.toLowerCase().includes(query)) group.remove();
-        }
-      } else if (!foldersOnly && entry.name.toLowerCase().includes(query) && (entry.kind === 'note' || entry.openable)) {
-        const b = treeButton(entry.name,() => ctx.openNote(entry.path,undefined,'','replace',workspace),entry.kind);
-        b.dataset.path = entry.path;
-        if (entry.path===activeFile?.()) b.setAttribute('aria-current','page');
-        fileDrag?.source(b,()=>[entry.path]);
-        b.onauxclick=e=>{if(e.button===1){e.preventDefault();ctx.openNote(entry.path,undefined,'','split',workspace).catch(report);}};
-        onContext(b,() => [...placements(ctx,entry,workspace),filePlanCommand(ctx,[entry],'Add to Plan')],{name:entry.name+' actions',resolveFocus:()=>tree.querySelector('[data-path="'+CSS.escape(entry.path)+'"]'),fallback:()=>filter});
-        parent.append(b);
-      }
-    }
+
+  function makeRow(entry,identity,depth,doorway) {
+    const group = el('div','tree-group');
+    group.setAttribute('role','none');
+    const row = el('div','tree-line');
+    row.setAttribute('role','treeitem');
+    row.setAttribute('aria-level',String(depth+1));
+    row.setAttribute('aria-label',[identity.name,identity.origin].filter(Boolean).join(' · '));
+    row.setAttribute('aria-description',identity.description);
+    row.style.setProperty('--tree-depth',depth);
+    row.dataset.treePath = entry.path;
+    if (doorway) row.dataset.doorway = doorway;
+    row.tabIndex = -1;
+    group.append(row);
+    return {group,row};
   }
+  function entryControl(identity,symbol,run) {
+    const control = run ? button('',run,{appearance:'quiet',variant:'type-body',symbol}) :
+      el('span','type-body');
+    if (!run) control.append(icon(symbol));
+    control.classList.add('tree-entry');
+    if (run) control.tabIndex = -1;
+    control.title = identity.description;
+    const caption = el('span','tree-caption');
+    caption.append(el('span','tree-label',identity.name));
+    if (identity.origin) caption.append(el('span','tree-origin',' · '+identity.origin));
+    control.append(caption);
+    return control;
+  }
+  function emptySlot() {
+    const slot = el('span','tree-disclosure-space');
+    slot.setAttribute('aria-hidden','true');
+    return slot;
+  }
+  function documentRow(entry,identity,depth,doorway) {
+    const {group,row} = makeRow(entry,identity,depth,doorway);
+    const opens = entry.kind==='note' || entry.openable;
+    const open = placement => ctx.openNote(entry.path,undefined,'',placement,workspace);
+    const control = entryControl(identity,fileFamily(entry.name),opens ? ()=>open('replace') : null);
+    control.dataset.path = entry.path;
+    if (opens) control.setAttribute('aria-label',entry.name);
+    fileDrag?.source(control,()=>[entry.path]);
+    if (opens) {
+      control.onauxclick=e=>{if(e.button===1){e.preventDefault();open('split').catch(report);}};
+      onContext(row,()=>[...placements(ctx,entry,workspace),filePlanCommand(ctx,[entry],'Add to Plan')],menuOptions(entry.name));
+    } else {
+      row.setAttribute('aria-description',identity.description+'. Use the context menu for file actions.');
+      onContext(row,()=>[
+        {label:'Show in system explorer',run:()=>window.itacan.revealItem(session,entry.path)},
+        {label:'Copy path',run:()=>window.itacan.copyPaths(session,[entry.path])}
+      ],menuOptions(entry.name));
+    }
+    row.append(emptySlot(),control);
+    return group;
+  }
+  async function toggle(path,open,search) {
+    if (search) {
+      searchDisclosure.set(path,!open);
+    } else {
+      await persist(expanded,items=>{
+        const at=items.indexOf(path);
+        if (open && at>=0) items.splice(at,1);
+        if (!open && at<0) items.push(path);
+      },changed);
+    }
+    await render();
+  }
+  function folderRow(entry,identity,depth,doorway,branch,open,search) {
+    const {group,row} = makeRow(entry,identity,depth,doorway);
+    let disclosure;
+    if (branch) {
+      disclosure = button('',()=>toggle(entry.path,open,search),{
+        appearance:'quiet',variant:'icon-command',symbol:open?'discloseOpen':'discloseClosed'
+      });
+      disclosure.tabIndex = -1;
+      disclosure.dataset.toggle = entry.path;
+      disclosure.setAttribute('aria-label',(open ? 'Collapse ' : 'Expand ')+identity.name);
+      disclosure.setAttribute('aria-expanded',String(open));
+      row.setAttribute('aria-expanded',String(open));
+    }
+    function navigate() {
+      if (select) return select(entry.path);
+      if (disclosure) return disclosure.click();
+      return ctx.openFolder(entry.path,{workspace,reveal:true});
+    }
+    const control = entryControl(identity,open ? 'treeFolderOpen' : 'treeFolderClosed',navigate);
+    control.dataset.folder = entry.path;
+    bindFolder(row,entry.path);
+    fileDrag?.target(control,entry.path);
+    if (!entry.shared) fileDrag?.source(control,()=>[entry.path]);
+    row.append(disclosure || emptySlot(),control);
+    if (!depth && reorderFolders && !search && !entry.shared) {
+      row.dataset.root = entry.path;
+      row.setAttribute('aria-keyshortcuts','Alt+ArrowUp Alt+ArrowDown');
+      const handle = el('span','button quiet icon-command','↕');
+      handle.draggable = true;
+      handle.dataset.reorder = '';
+      handle.title = 'Drag to reorder, or press Alt+Up or Alt+Down on this row';
+      handle.setAttribute('aria-hidden','true');
+      row.append(handle);
+    }
+    let nested;
+    if (open) {
+      nested = el('div','tree-children');
+      nested.setAttribute('role','group');
+      nested.style.setProperty('--tree-depth',depth);
+      nested.id = treeId+'-'+(++groupId);
+      row.setAttribute('aria-owns',nested.id);
+      group.append(nested);
+    }
+    return {group,nested};
+  }
+  const eligible = entry => ctx.allowsPath(entry.path) && (!foldersOnly || entry.kind==='folder');
   async function render() {
-    const ticket = ++generation, fragment = document.createDocumentFragment();
-    await populate(fragment,workspace,filter.value.trim().toLowerCase(),ticket);
-    if (ticket === generation) {
-      const focused = tree.contains(document.activeElement) ? document.activeElement : null;
-      tree.replaceChildren(fragment);
-      if (foldersOnly) setSelected(selected);
-      if (focused) {
-        const controls = [...tree.querySelectorAll('button')];
-        const replacement = controls.find(b => focused.dataset.folder ? b.dataset.folder === focused.dataset.folder :
-          focused.dataset.path ? b.dataset.path === focused.dataset.path : b.dataset.toggle === focused.dataset.toggle);
-        replacement?.focus({preventScroll:true});
+    const ticket = ++generation;
+    if (!available()) return;
+    const stale = ()=>ticket!==generation || !available();
+    const search = filter.value.trim().toLowerCase();
+    const attachments = ctx.workspaces.attachments(workspace);
+    let physical;
+    try { physical = await window.itacan.entries(session,workspace); }
+    catch (error) { if (stale()) return; throw error; }
+    const entries = physical.concat(
+      attachments.map(path=>({path,name:workspaceName(path),kind:'folder',shared:true}))
+    ).filter(eligible);
+    // Inspect only the direct entries of each visible folder. Reuse that same
+    // listing to draw its children. Only an explicit rail search walks closed branches.
+    async function populate(parent,siblings,depth,query,doorway) {
+      const labels = treeLabels(siblings);
+      for (const entry of siblings) {
+        if (stale()) return;
+        // The rail has always supported searching an attachment by its Resource
+        // and relative path as well as by the folder's own name.
+        const searchable = entry.shared ? entry.path.split('/').slice(1).join('/').replace('/',' / ') : entry.name;
+        const matches = !query || searchable.toLowerCase().includes(query);
+        if (entry.kind !== 'folder') {
+          if (matches) parent.append(documentRow(entry,labels.get(entry),depth,doorway));
+          continue;
+        }
+        let children, unavailable;
+        try { children = (await window.itacan.entries(session,entry.path)).filter(eligible); }
+        catch (error) { unavailable = error; }
+        if (stale()) return;
+        const branch = !!unavailable || children.length>0;
+        const forced = !!query;
+        const open = branch && (searchDisclosure.get(entry.path) ?? (forced || expanded.includes(entry.path)));
+        const origin = entry.shared ? entry.path : doorway;
+        const {group,nested} = folderRow(entry,labels.get(entry),depth,origin,branch,open,search);
+        // Keep matching ancestors in search results even when manually collapsed.
+        const target = nested || (forced && !matches ? document.createDocumentFragment() : null);
+        if (target && children) await populate(target,children,depth+1,matches ? '' : query,origin);
+        if (nested && unavailable) {
+          nested.append(el('p','empty',entry.shared ? 'Resource folder unavailable. Reconnect its files or detach it from this Project.' :
+            'Folder unavailable. '+unavailable.message));
+        }
+        if (matches || target?.childElementCount || unavailable) parent.append(group);
       }
     }
+    const fragment = document.createDocumentFragment();
+    await populate(fragment,inSavedOrder(entries,folderOrder),0,search,'');
+    if (stale()) return;
+    const now = ctx.workspaces.attachments(workspace);
+    if (now.length !== attachments.length || now.some((path,i)=>path!==attachments[i])) return;
+    markCurrent(fragment);
+    navigation.replace(fragment);
   }
-  if(reorderFolders) reorderRows(tree,'[data-root]',async (row,index,rows)=>{
-    const order=rows.map(r=>r.dataset.root);
-    order.splice(index,0,order.splice(rows.indexOf(row),1)[0]);
-    folderOrder.splice(0,folderOrder.length,...order);
-    await reorderFolders();await render();
-    tree.querySelector('[data-root="'+CSS.escape(row.dataset.root)+'"] [data-reorder]')?.focus({preventScroll:true});
-  });
-  filter.oninput = () => render().catch(report);
-  void render().catch(report);
-  function setSelected(path) {
-    selected = path;
-    for (const control of rail.querySelectorAll('[data-folder]')) {
-      if (control.dataset.folder === path) control.setAttribute('aria-current','location');
-      else control.removeAttribute('aria-current');
+  function markCurrent(container) {
+    const path = foldersOnly ? selected : activeFile?.();
+    const kind = foldersOnly ? 'location' : 'page';
+    const doorway = relativeFolders(workspace,path || workspace,ctx.workspaces.attachments(workspace))[0]?.path;
+    for (const row of container.querySelectorAll('[role=treeitem]')) {
+      const control = row.querySelector('.tree-entry');
+      const current = row.dataset.treePath===path && (!row.dataset.doorway || row.dataset.doorway===doorway);
+      for (const target of [row,control]) {
+        if (current) target.setAttribute('aria-current',kind);
+        else target.removeAttribute('aria-current');
+      }
     }
+    if (foldersOnly && selected===workspace) header.setAttribute('aria-current','location');
+    else header.removeAttribute('aria-current');
   }
-  return {root:rail, header, refresh:render, setSelected};
+  async function moveRoot(row,index,rows,keyboard=false) {
+    const source = row.dataset.root, anchor = rows[index].dataset.root;
+    const direction = Math.sign(index-rows.indexOf(row));
+    try {
+      await persist(folderOrder,items=>{
+        const roots = [...tree.querySelectorAll('[data-root]')].map(item=>({path:item.dataset.root}));
+        const order = inSavedOrder(roots,items).map(item=>item.path);
+        const from = order.indexOf(source);
+        if (from<0) return false;
+        order.splice(from,1);
+        // Keyboard gestures request one step. A drop retains the before/after
+        // relation to its destination even if a preceding write just completed.
+        let to = from+direction;
+        if (!keyboard) {
+          const target = order.indexOf(anchor);
+          if (target<0) return false;
+          to = target+Number(direction>0);
+        }
+        if (to<0 || to>order.length || to===from) return false;
+        order.splice(to,0,source);
+        items.splice(0,items.length,...order);
+      },reorderFolders);
+    }
+    finally { await render(); }
+  }
+  if (reorderFolders) reorderRows(tree,'[data-root]',moveRoot);
+  async function reveal(path) {
+    const ancestors = relativeFolders(workspace,path,ctx.workspaces.attachments(workspace)).slice(0,-1);
+    if (ancestors.every(item=>expanded.includes(item.path))) return;
+    await persist(expanded,items=>{
+      for (const ancestor of ancestors) if (!items.includes(ancestor.path)) items.push(ancestor.path);
+    },changed);
+    await render();
+  }
+  filter.oninput = () => {searchDisclosure.clear();render().catch(report);};
+  void render().catch(report);
+  return {
+    root:rail,header,refresh:render,reveal,setSelected(path){selected=path;markCurrent(tree);},
+    clear(){++generation;navigation.replace(document.createDocumentFragment());},
+    dispose(){disposed=true;++generation;}
+  };
 }

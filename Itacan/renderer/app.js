@@ -95,7 +95,7 @@ const ctx = {
     else ctx.install(next, group, action, data.id);
     return next;
   }, () => state),
-  openFolder: (path, options = {}) => navigate({ kind: 'folder', path, ...options }),
+  openFolder: (path, options = {}) => navigate({kind:'folder',path,reveal:true,...options}),
   openNote: (path, editing, anchor = '', placement = 'replace', workspace) => navigate({ kind: 'note', path, editing, anchor, placement, workspace }),
   snapshot: () => screen?.snapshot?.() || ctx.layout,
   chooseLibrary: () => navigate({ kind: 'choose' }),
@@ -153,7 +153,7 @@ const workspaceButton = button('Workspace', () => {
   if (mode === 'folder') return;
   const desk = ctx.layout;
   const folder = mode === 'desk' ? desk?.folder : state?.lastFolder;
-  return folder ? ctx.openFolder(folder,{workspace:mode==='desk'?desk?.workspace:state.lastWorkspace}) : report('Open a Project or Resource first.');
+  return folder ? ctx.openFolder(folder,{workspace:mode==='desk'?desk?.workspace:state.lastWorkspace,reveal:false}) : report('Open a Project or Resource first.');
 });
 function lastDesk() {
   if (mode === 'folder') return state?.workspaceLayouts?.[screen?.owner];
@@ -379,6 +379,10 @@ function scheduleDay(){
   setTimeout(()=>{checkDay().catch(report);scheduleDay();},next-Date.now()+100);
 }
 scheduleDay();
-window.addEventListener('focus',()=>{ checkDay().catch(report); documents?.revalidate().catch(report); });
+window.addEventListener('focus',()=>{
+  checkDay().catch(report);
+  documents?.revalidate().catch(report);
+  if (!navigating && !recovering && !document.querySelector('dialog[open]')) screen?.refreshTree?.().catch(report);
+});
 document.addEventListener('close',()=>checkDay().catch(report),true);
 void ctx.refresh();

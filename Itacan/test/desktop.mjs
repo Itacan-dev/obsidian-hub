@@ -390,7 +390,7 @@ try {
   for(const name of ['Papers','Drafts']) {await createFile('New folder');await renameItem(name);}
   const folderControl=name=>page.locator('.tree-rows').getByRole('button',{name,exact:true});
   await folderControl('Papers').hover();
-  await folderControl('Reorder Papers').dragTo(folderControl('Drafts'),{targetPosition:{x:12,y:2}});
+  await page.locator('[data-root="Projects/Interaction lab/Papers"] [data-reorder]').dragTo(folderControl('Drafts'),{targetPosition:{x:12,y:2}});
   await page.waitForFunction(()=>document.querySelector('.tree-rows [data-root]')?.dataset.root.endsWith('/Papers'));
   for(const name of ['One','Two'])await writeFile(path.join(labPath,'Drafts',name+'.md'),name);
   await row('Drafts').dblclick();await row('One.md').click();await row('Two.md').click({modifiers:['Control']});

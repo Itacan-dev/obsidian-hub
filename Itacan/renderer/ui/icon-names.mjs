@@ -42,6 +42,15 @@ export const iconNames = {
   capturedTable: 'table',
   capturedPdf: 'file-type',
 
+  // Browsing tree (dashboard Files and the document desk)
+  treeFolderClosed: 'folder',
+  treeFolderOpen: 'folder-open',
+  treeMarkdown: 'notebook-text',
+  treeImage: 'file-image',
+  treePdf: 'file-type',
+  treeTable: 'file-spreadsheet',
+  treeFile: 'file',
+
   // Navigation and disclosure
   openItem: 'arrow-right',
   pathSeparator: 'chevron-right',

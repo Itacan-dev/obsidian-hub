@@ -14,7 +14,7 @@ import { relativeFolders, workspaceName } from './context.js';
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
-  const go = (path,options={}) => ctx.openFolder(path,{workspace:owner,...options});
+  const go = (path,options={}) => ctx.openFolder(path,{workspace:owner,reveal:false,...options});
   const root = el('section','workspace dashboard view-width');
   const isProject = owner.startsWith('Projects/');
   const cover = el('div','dashboard-cover workspace-cover');
@@ -106,15 +106,16 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     const name = path.split('/').at(-1), parent = path.split('/').slice(0,-1).join('/');
     const note = entries.find(e=>e.path===path)?.kind==='note';
     const input = el('input','text-input');
-    input.value = note ? name.slice(0,-3) : name;
+    input.value = name;
     input.setAttribute('aria-label','Item name');
-    row.before(input); row.hidden = true; input.focus(); input.select();
+    row.before(input); row.hidden = true; input.focus();
+    input.setSelectionRange(0,note ? name.length-3 : name.length);
     let finished = false;
     async function finish(cancel) {
       if (finished) return;
       finished = true;
       const value = input.value.trim();
-      const next = value && note && !/\.md$/i.test(value) ? value+'.md' : value;
+      const next = value && note && !/\.md$/i.test(value) ? value+name.slice(-3) : value;
       if (!cancel && next && next!==name) {
         try {
           await ctx.changeFile(path,parent,next);
@@ -210,7 +211,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       {label:'Cut',run:()=>clip(paths,true)},{label:'Copy',run:()=>clip(paths,false)},
       {label:paths.length===1?'Copy path':'Copy paths',run:()=>window.itacan.copyPaths(library.session,paths)}];
   }
-  const open = entry => entry.kind === 'folder' ? go(entry.path) :
+  const open = entry => entry.kind === 'folder' ? go(entry.path,{reveal:true}) :
     (entry.kind === 'note' || entry.openable) && ctx.openNote(entry.path,undefined,'','replace',owner);
   function sync() {
     for (const row of list.querySelectorAll('.file-row')) row.setAttribute('aria-selected',String(selected.has(row.dataset.path)));
@@ -266,8 +267,17 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     name:'Folder contents actions',fallback:()=>list
   });
   files.onkeydown=e=>{
-    if (e.target.closest('input') || !(tree.root.contains(e.target) || content.contains(e.target))) return;
+    if (e.defaultPrevented || e.target.closest('input')) return;
     const mod=e.ctrlKey || e.metaKey, key=e.key.toLowerCase();
+    if (tree.root.contains(e.target)) {
+      const path=e.target.closest('[data-tree-path]')?.dataset.treePath || owner;
+      if (mod && e.shiftKey && key==='n') create('folder',path).catch(report);
+      else if (mod && key==='v') paste(path).catch(report);
+      else return;
+      e.preventDefault();
+      return;
+    }
+    if (!content.contains(e.target)) return;
     if (mod && key==='a') { for(const entry of entries) selected.add(entry.path); sync(); }
     else if (mod && (key==='x' || key==='c') && selected.size) clip(selected,key==='x');
     else if (mod && key==='v') paste(folder).catch(report);
@@ -375,7 +385,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       else {
         location.append(home);
         for(const {label,path:target} of relativeFolders(owner,folder,ctx.workspaces.attachments(owner))) {
-          const item=button(label,()=>go(target),{appearance:'quiet'});
+          const item=button(label,()=>go(target,{reveal:true}),{appearance:'quiet'});
           if(target===folder)item.setAttribute('aria-current','location');
           location.append(icon('discloseClosed'),item);
         }
@@ -394,16 +404,17 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     render();
     if(prior && chosenFile()===prior.path && prior.mtime!==entries.find(entry=>entry.path===prior.path)?.mtime)preview.refresh(true);
     list.scrollTop=changed?0:top;
+    if (changed || options.reveal) await tree.reveal(folder).catch(report);
   }
   await openFolder(folder,route);
-  return {root,owner,openFolder,refresh(group, action, id) {
+  return {root,owner,openFolder,refreshTree:tree.refresh,refresh(group, action, id) {
     if(group==='settings')layoutPanes();
     const nextAssociations=JSON.stringify(ctx.workspaces.attachments(owner)),nextScope=scopeKey();
     const associationChanged=associations!==nextAssociations,scopeChanged=scope!==nextScope;
     associations=nextAssociations;scope=nextScope;
     if(!permitted(folder)){
       ++folderRequest;entries=[];selected.clear();list.replaceChildren();location.replaceChildren();
-      tree.root.querySelector('.tree-rows').replaceChildren();
+      tree.clear();
       preview.refresh(true);
       if(ctx.allowsPath(owner) && folder!==owner){
         folder=owner;
@@ -411,14 +422,13 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       }
     }else{
       preview.refresh(scopeChanged || associationChanged || group==='files' && !!id && id===chosenFile());
-      if(associationChanged){
-        tree.root.querySelector('.tree-rows').replaceChildren();
+      if(associationChanged || scopeChanged || group==='files' || !group){
         void tree.refresh().catch(report);
       }
     }
     progress.refresh(group);
     if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'settings' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
-  },dispose(){++folderRequest;expansion.dispose();preview.dispose();regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();},mounted(options, lostFocus) {
+  },dispose(){++folderRequest;tree.dispose();expansion.dispose();preview.dispose();regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();},mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
     else if (lostFocus) (location.querySelector('[aria-current]') || tree.header).focus({preventScroll:true});

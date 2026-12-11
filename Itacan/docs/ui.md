@@ -4,6 +4,20 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust the shared folder tree
+
+Edit `.tree-rows` in `renderer/workspace/workspace.css`. Check the compact and expanded dashboard and the desk rail at its 170 px minimum. The pane grid and desk divider have separate adjustment paths.
+
+| Relationship | Adjustment |
+| --- | --- |
+| Row rhythm and disclosure | `--tree-row-height` sets the 32 px minimum. `--tree-disclosure-width` sets the 24 px target and the equal-width empty slot. Text can grow the row. |
+| Hierarchy | `--tree-indent` sets the 16 px ordinary step. `--tree-indent-constrained` sets the 12 px step in the 224 px tree-width container query. `--tree-row-inset` shifts the first disclosure and the corresponding guides together. |
+| Label | `--tree-label-inset` sets the label control padding. `--tree-name-gap` sets the 6 px object-to-name distance. |
+| Guides and state | `--tree-guide-width` and `--tree-guide-color` control the vertical lines. `--tree-row-radius`, `--tree-hover` and `--tree-current` set the common surface. Keyboard focus uses the existing 2 px outline. |
+| Drawings | Edit `treeFolderClosed`, `treeFolderOpen`, `treeMarkdown`, `treeImage`, `treePdf`, `treeTable` or `treeFile` in `renderer/ui/icon-names.mjs`. These use the 17 px object role. The 14 px chevrons retain the disclosure role. |
+
+[Production CSS](../renderer/workspace/workspace.css) · [File identity](../renderer/workspace/tree-identity.js) · [Measured renderer trials](files-refinement/f1/README.md)
+
 ### Adjust Quick Add and Inbox
 
 | Relationship | Edit point and check |
@@ -36,7 +50,7 @@ Change a value at its listed owner and reopen the same disposable task to compar
 | Full, custom and minimum rail width | In `renderer/workspace/desk.css`, `--full-rail` and the 1100 px media query set the responsive ceiling. `--desk-rail-min` sets the open floor. The measurement element supplies CSS-pixel bounds to `desk.js` for pointer and keyboard input. The separate 170 px document reserve and pane minimum protect the paper. |
 | Drag to close and reopen | Set three CSS-pixel values on `.desk-grid` in `renderer/workspace/desk.css`. The open floor is `--desk-rail-min` (170 px). The pointer closes the rail at or below `--desk-rail-collapse` (140 px) and reopens it at or above `--desk-rail-reopen` (160 px). Keep collapse below reopen and reopen at or below the open floor. Between thresholds the rail keeps its current visibility. The same 5 px divider remains available at the closed edge. |
 | Keyboard, toggle and saved layouts | On the divider, Left reduces to half width and then closes. Home closes. Right reopens at the saved preference or restores full width when already open. End or a double-click on the open divider resets to responsive full width. Enter or Space on the toggle preserves the preference. Right-click the toggle or press Shift+F10 for Presets while closed. |
-| Rail interior and tree | In `desk.css`, `.desk-rail` sets the 12 px inset, `.rail-panels` sets the 7:3 tracks, radius and density gap, and `.rail-task-heading` and `.rail-file-tools` own their local rules. The 340 px rail container query adapts navigation and disclosure/reorder targets. Shared folder-label truncation and child indentation live in `workspace.css`. Check a long attached folder name under keyboard focus. |
+| Rail interior and tree | In `desk.css`, `.desk-rail` sets the 12 px inset, `.rail-panels` sets the 7:3 tracks, radius and density gap, and `.rail-task-heading` and `.rail-file-tools` own their local rules. The 340 px rail query adapts navigation. The tree's own width query, disclosure and reorder targets, labels and indentation live in `workspace.css`. Check a long attached folder name under keyboard focus. |
 | Tabs, splits and document controls | `.tabs` and `.document-tab` in `desk.css` own strip height, maximum label width and the current face. `splits.js` applies each saved split share. In `document.css`, `.document-tools` wraps its command groups and the 36 em **pane** query gives the path its own line. Reading measure, prose and source type remain under the document mappings. Check a narrow split as well as a single pane. |
 
 The desk previews the drag until release. An open release saves the adjusted width. A closed release saves visibility and retains the starting preference, including the responsive default. Escape and pointer cancellation discard the preview. Narrowing the viewport caps the displayed width. Last File and Presets store the preference in `layout.railWidth` and visibility in `layout.railClosed`. [Desk gesture](../renderer/workspace/desk.js) · [Adjustment checks](phase-7/implementation-7-2/README.md#final-rail-gesture)
@@ -297,7 +311,7 @@ Paths in the following table are relative to `renderer/` except for the applicat
 | Fields, file destination pickers and confirmation prompts | `ui/field.js` builds the shared labeled native input, select or textarea. `ui/forms.js` owns the library-aware picker. `ui/dialog.js` owns `confirmAction` and its native dialog shell. |
 | Navigation bar or capture footer | `index.html` and the `navigation` function in `app.js`. |
 
-The agenda lives in `home/calendar.js`. Workspace owns the folder tree’s default fraction and pane minima. Double-click either explorer divider to restore its responsive default. For reading width, choose the stored value in Settings. The shared appearance binding sets `data-reading-width` and `document/document.css` maps it to the width of prose children and editor content. Maximized startup and the native View menu live in the application’s `main/app.cjs`.
+The agenda lives in `home/calendar.js`. Workspace owns the dashboard explorer's pane shares, minima and visual separators. On the desk, double-click the rail divider to restore its responsive default. For reading width, choose the stored value in Settings. The shared appearance binding sets `data-reading-width` and `document/document.css` maps it to the width of prose children and editor content. Maximized startup and the native View menu live in the application’s `main/app.cjs`.
 
 ## Adding a control
 
