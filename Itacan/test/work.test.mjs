@@ -168,34 +168,42 @@ test('capture resolution, repeated completion and later task edits preserve fini
   assert.equal((await new work.LibraryWork(library).transaction()).history[0].entries[0].label, 'Survey');
 });
 
-for(const version of [1,2]) test('v'+version+' former occurrences remain independent through load, edit, attach and completion', async t=>{
+test('Start and Due validate independently of discarded input and cannot overwrite a newer draft',async t=>{
+  const {store}=await fixture(t);
+  const save=data=>store.command('task','save',data);
+  const draft={owner:'Resources/Research',title:'Observe',start:'2026-03-03',startTime:'08:15',due:'2026-03-03',dueTime:'16:00'};
+  await assert.rejects(save({...draft,due:'2026-03-02'}),/precede/);
+  await assert.rejects(save({...draft,dueTime:'08:14'}),/precede/);
+  await assert.rejects(save({...draft,due:''}),/needs a date/);
+  await assert.rejects(save({...draft,start:''}),/needs a date/);
+  const [task]=(await save(draft)).tasks;
+  const cleared={...task,expected:task,start:'',startTime:'',due:'',dueTime:''};
+  const {tasks}=await save({...cleared,until:'2025-01-02',planned:'2025-01-01',repeat:'weekly',interval:2});
+  assert.deepEqual(tasks,[{...task,start:'',startTime:'',due:'',dueTime:''}]);
+  await assert.rejects(save(cleared),/task changed/);
+});
+
+test('completing and reopening a task affects only its ID, even with stale repeat data and shared step IDs', async t=>{
   const {store,library}=await fixture(t);
   const owner='Resources/Research',file=await library.create(owner,'Observation','note');
-  const old={until:'2025-01-02',untilTime:'11:00',planned:'2025-01-01',plannedTime:'13:10',repeat:'weekly',interval:2};
-  const first={id:'first',owner,title:'Observe',steps:[{id:'a',text:'Read',done:true}],done:true,successor:'next',...old};
-  const next={id:'next',owner,title:'Observe',steps:[{id:'b',text:'Read',done:false}],done:false,...old};
-  const raw=JSON.stringify({version,tasks:[first,next],inbox:[],plan:null,scheduledPlans:version===2?[]:undefined,history:[],presets:[],lastLayout:null});
-  await fs.writeFile(store.file,raw);
-  const reload=()=>new work.LibraryWork(library).transaction();
-  for(let i=0;i<2;i++) assert.deepEqual((await reload()).tasks,[first,next]);
-  assert.equal(await fs.readFile(store.file,'utf8'),raw);
-  const command=(action,args)=>store.command('task',action,{id:next.id,...args});
-  await assert.rejects(command('save',{...next,start:'2026-03-03',due:'2026-03-02'}),/precede/);
-  await assert.rejects(command('save',{...next,dueTime:'12:00'}),/needs a date/);
-  const fields={title:'Observe again',start:'2026-03-03',startTime:'08:15',due:'2026-03-03',dueTime:'16:00',importance:'Must do'};
-  await command('save',{...next,expected:next,...fields,repeat:'daily',until:'',planned:'',successor:'first'});
-  await assert.rejects(command('save',{...next,expected:next}),/task changed/);
+  const task={owner,title:'Observe',steps:[{text:'Read',id:'step',done:false}]};
+  await store.transaction(state=>{
+    state.tasks.push({...task,id:'first',done:true,successor:'next'},
+      {...structuredClone(task),id:'next',done:false,repeat:'weekly',interval:2});
+  });
+  const command=(action,args)=>store.command('task',action,{id:'next',...args});
   await command('attach',{owner,location:file});
   for(const done of [true,false,true,true]){
-    await command('step',{stepId:'b',done});
-    const state=await command('complete',{done});
-    assert.deepEqual(state.tasks,[first,{...next,...fields,location:file,description:'',done,steps:[{...next.steps[0],done}]}]);
+    await command('step',{stepId:'step',done});
+    const {tasks}=await command('complete',{done});
+    assert.deepEqual(tasks.map(t=>[t.id,t.done,t.steps[0].done]),[['first',true,false],['next',done,done]]);
+    assert.equal(tasks[1].location,file);
   }
-  const saved=await reload();
-  assert.equal(saved.tasks.length,2);
-  assert.deepEqual(saved.tasks[0],first);
-  assert.equal(saved.activity.filter(e=>e.action==='task' && e.taskId===next.id).length,2);
-  assert.equal(saved.activity.filter(e=>e.action==='step' && e.stepId==='b').length,2);
+  const {activity}=await new work.LibraryWork(library).transaction();
+  for(const action of ['task','step']){
+    const events=activity.filter(e=>e.action===action && e.taskId==='next');
+    assert.deepEqual(events.map(e=>!!e.reopened),[false,true]);
+  }
 });
 
 test('only Start and Due affect task dates, sorting and the next refresh outside commitments',()=>{

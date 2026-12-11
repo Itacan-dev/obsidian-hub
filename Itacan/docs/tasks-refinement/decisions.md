@@ -22,6 +22,10 @@ Product approved the [four-batch sequence](strategy.md) and the selections below
 - **45.1B · Execution.** Both compact and expanded executing Plan use the collection indicator in place of individual importance bars. The editor and passive Add to Plan candidates retain importance. This qualifies 5A, 6B, 7A, 44A and 45A and supersedes the earlier compact Plan stripe decision. No change to stored importance or commitment permissions.
 - **49D · Functionality.** Permanently remove both additional date/time pairs, the exclusively Until-based Window ended partition, repeat configuration, indicators and automatic successor generation. Preserve all existing occurrences as independent tasks, evidence and links. Keep dedicated Plans, Planner, Files relevance and Oaths. No conversion. **12A** loses its extra date stack, leaving Start/Due and range readability under **11B/34B**. **27B** now applies to Future and Completed only. **26B** keeps real due information. **38A, 40B and 41D** apply to the retained editor and four commands. **49D** replaces all recurrence presentation options. References to four date pairs, eligibility windows and successor generation in historical trials and proposed tests are superseded.
 
+### Development data · 12 December 2026
+
+Product clarified that standalone libraries, tasks, commitments and historical records are development data. Disposable standalone data may be reset if necessary. Older formats have no compatibility guarantee. The identity and evidence checks in T0 exercise correctness of retained operations on actual records. They impose no requirement to persist discontinued properties or support old formats. Introduce no migration, adapter or compatibility branch solely for that purpose. Keep Obsidian prototype content untouched.
+
 ## Original comparative register
 
 The original options and bold recommendations are retained for comparison. Read the approval table above for the chosen option. Dimensions use CSS pixels at Standard unless specified.
