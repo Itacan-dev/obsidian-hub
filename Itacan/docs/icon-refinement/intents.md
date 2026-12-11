@@ -119,5 +119,5 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | `deselectInboxAttachment` | `x` | Attachment presentation in Quick Add or Inbox respectively |
 | `sortFiles` | `arrow-up-down` | Sort sample in the Iconography specimen. Production Files uses directional column marks |
 | `currentSort` | `check` | Checked choice in the shared sort menu |
-| `sortAscending` | `arrow-up` | Active Files column heading |
-| `sortDescending` | `arrow-down` | Active Files column heading |
+| `sortAscending` | `chevron-up` | Active Files column heading |
+| `sortDescending` | `chevron-down` | Active Files column heading |

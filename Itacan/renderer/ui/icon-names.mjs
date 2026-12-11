@@ -98,6 +98,6 @@ export const iconNames = {
   deselectInboxAttachment: 'x',
   sortFiles: 'arrow-up-down',
   currentSort: 'check',
-  sortAscending: 'arrow-up',
-  sortDescending: 'arrow-down',
+  sortAscending: 'chevron-up',
+  sortDescending: 'chevron-down',
 };

@@ -8,9 +8,22 @@ import { pickPath } from '../ui/forms.js';
 import { askName, confirmAction } from '../ui/dialog.js';
 import { contextSearch } from '../ui/context-search.js';
 import { filePlanCommand, fileTree, placements } from './tree.js';
+import { fileFamily, treeLabels } from './tree-identity.js';
 import { fileDrag } from './file-drag.js';
 import { filePreview } from './file-preview.js';
 import { relativeFolders, workspaceName } from './context.js';
+
+const fileDate=new Intl.DateTimeFormat(undefined,{calendar:'gregory',day:'2-digit',month:'short',year:'numeric',
+  hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const preciseDate=new Intl.DateTimeFormat(undefined,{dateStyle:'long',timeStyle:'long'});
+function timestamp(value) {
+  const cell=el('small','muted');
+  if (!Number.isFinite(value)) {cell.textContent='—';return cell;}
+  const parts=Object.fromEntries(fileDate.formatToParts(value).map(part=>[part.type,part.value]));
+  cell.textContent=parts.day+' '+parts.month+' '+parts.year+', '+parts.hour+':'+parts.minute;
+  cell.title=preciseDate.format(value);
+  return cell;
+}
 
 export async function workspaceView(library, folder, ctx, route = {}) {
   const owner = ctx.workspaces.contextFor(folder,route.workspace);
@@ -45,12 +58,14 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const belongs=path=>[owner,...ctx.workspaces.attachments(owner)].some(base=>path===base || path.startsWith(base+'/'));
   const permitted=path=>belongs(path) && ctx.allowsPath(path);
   const chosenFile=()=>!changingFolder && selected.size===1 ? entries.find(entry=>selected.has(entry.path) && entry.kind!=='folder')?.path : undefined;
-  const preview=filePreview(ctx,library.session,owner,chosenFile,permitted,layoutPanes);
+  const preview=filePreview(ctx,library.session,owner,()=>({path:chosenFile(),count:changingFolder?0:selected.size}),permitted,layoutPanes);
   function layoutPanes(){
+    if(!browser.clientWidth)return;
+    const gutter=(list.offsetWidth-list.clientWidth)+'px';
+    if(browser.style.getPropertyValue('--files-list-gutter')!==gutter)browser.style.setProperty('--files-list-gutter',gutter);
     const style=getComputedStyle(browser), em=parseFloat(style.fontSize);
-    if(!browser.clientWidth || !em)return;
     const min=part=>parseFloat(style.getPropertyValue('--files-'+part+'-min-em'))*em;
-    const pair=min('tree')+min('list');
+    const pair=min('tree')+parseFloat(style.getPropertyValue('--files-contents-min'));
     browser.dataset.layout=browser.clientWidth<pair?'stacked':
       !preview.pane.hidden && browser.clientWidth<pair+min('preview')?'preview-below':'columns';
   }
@@ -221,13 +236,21 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     list.replaceChildren();
     entries.sort((a,b) => Number(b.kind==='folder')-Number(a.kind==='folder') || direction * (sort==='name' ?
       a.name.localeCompare(b.name,undefined,{numeric:true}) : a[sort]-b[sort]));
+    const labels=treeLabels(entries);
     for (const [index,entry] of entries.entries()) {
       const row = el('button','file-row');
       row.setAttribute('role','option'); row.dataset.path = entry.path;
+      row.setAttribute('aria-label',entry.name);
+      const identity=labels.get(entry);
       const name=el('span','file-name');
-      name.append(icon(entry.kind),el('span','',entry.name));
-      name.title=entry.name;row.append(name);
-      for (const key of ['mtime','ctime']) row.append(el('small','muted',entry[key] ? new Date(entry[key]).toLocaleDateString() : '—'));
+      const label=el('span','',identity.name);
+      if (identity.name!==entry.name) label.append(el('span','file-suffix',entry.name.slice(identity.name.length)));
+      name.append(icon(entry.kind==='folder'?'folder':fileFamily(entry.name)),label);
+      name.title=identity.description;
+      const modified=timestamp(entry.mtime),created=timestamp(entry.ctime);
+      row.append(name,modified,created);
+      row.setAttribute('aria-description',entry.kind==='folder'?entry.path:
+        entry.path+'. Modified '+modified.title+'. Created '+created.title+'.');
       drag.source(row,()=>{
         if(!selected.has(entry.path)){selected.clear();selected.add(entry.path);anchor=index;sync();}
         return [...selected];
@@ -342,7 +365,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
     {name:'Progress',root:progress.root,header:progress.header,replacement:progress.replacement,setExpanded:progress.setExpanded}
   ]);
-  let folderRequest=0;
+  let folderRequest=0, revealRoute=false;
   let associations=JSON.stringify(ctx.workspaces.attachments(owner));
   function scopeKey(){
     const oath=ctx.oaths.current();
@@ -377,6 +400,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     if (options.selected) selected.add(options.selected);
     anchor = null;
     if (changed || !location.childElementCount) {
+      revealRoute=true;
       const home=button('',()=>go(owner),{appearance:'quiet',symbol:'folder'});
       home.title='Return to '+workspaceName(owner);
       home.setAttribute('aria-label',home.title);
@@ -387,7 +411,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
         for(const {label,path:target} of relativeFolders(owner,folder,ctx.workspaces.attachments(owner))) {
           const item=button(label,()=>go(target,{reveal:true}),{appearance:'quiet'});
           if(target===folder)item.setAttribute('aria-current','location');
-          location.append(icon('discloseClosed'),item);
+          location.append(icon('pathSeparator'),item);
         }
       }
     }
@@ -432,5 +456,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
     else if (lostFocus) (location.querySelector('[aria-current]') || tree.header).focus({preventScroll:true});
+    if(revealRoute || options.reveal) location.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'end',container:'nearest'});
+    revealRoute=false;
   }};
 }

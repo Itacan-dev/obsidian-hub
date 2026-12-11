@@ -338,8 +338,8 @@ h1, h2, h3, p { margin: 0; }
 .dashboard-date, .agenda-day > strong, .agenda-day .button, .progress-years, .file-row small { font-variant-numeric:tabular-nums; }
 .divider { width:8px; align-self:stretch; cursor:col-resize; touch-action:none; border-inline-start:var(--divider-stroke-width) solid var(--line); }
 .divider:hover,.divider:focus-visible { background:var(--tint); }
-[aria-selected=true]:where(.file-row,.search-results *) {background:var(--tint);color:var(--accent-text);}
-:is(.file-row,.search-results [role=option])[aria-selected=true], .inbox-row[aria-pressed=true] {
+[aria-selected=true]:where(.search-results *) {background:var(--tint);color:var(--accent-text);}
+.search-results [role=option][aria-selected=true], .inbox-row[aria-pressed=true] {
   box-shadow:inset 2px 0 var(--accent-indicator);
 }
 .dialog .actions,.section-heading { flex-wrap:wrap; }

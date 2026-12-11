@@ -6,7 +6,7 @@ const overridesBySession=new WeakMap();
 const messages={
   missing:'File unavailable.',unreadable:'Could not read this file.',
   restricted:'This file is unavailable during the Oath.',
-  oversized:'This file is too large to preview.',unsupported:'Preview is unavailable for this file type.'
+  oversized:'This file is too large to preview.',unsupported:'Preview unavailable for this file.'
 };
 
 function previewBody(ctx,session,permitted) {
@@ -28,12 +28,13 @@ function previewBody(ctx,session,permitted) {
     note.setAttribute('role','status');
     body.replaceChildren(note);
   }
-  async function render(path,force){
+  async function render(path,force,count=0){
     const allowed=!path || permitted(path);
-    if(!force && displayed?.path===path && displayed?.allowed===allowed)return;
+    if(!force && displayed?.path===path && displayed?.allowed===allowed && displayed?.count===count)return;
     clear();
-    displayed={path,allowed};
+    displayed={path,allowed,count};
     body.scrollTop=0;
+    if(count>1){message('multiple',count+' items selected. Select one file to preview.');return;}
     if(!path){message('empty','Select a file to preview.');return;}
     if(!allowed){message('restricted',messages.restricted);return;}
     const ticket=generation;
@@ -76,17 +77,29 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
   pane.append(heading,inline.body);
   pane.hidden=true;
   let expanded=false,modal;
+  function fitFilename(){
+    if(filename.clientWidth && filename.scrollWidth>filename.clientWidth) {
+      heading.tabIndex=0;
+      heading.dataset.fullName=filename.textContent;
+    } else {
+      heading.removeAttribute('tabindex');
+      delete heading.dataset.fullName;
+    }
+  }
+  const headingSize=new ResizeObserver(fitFilename);
+  headingSize.observe(filename);
   function refresh(force=false){
     const visible=expanded && enabled();
     if(pane.hidden===visible){
       pane.hidden=!visible;
       layout();
     }
-    const path=visible && selection();
-    const title=path && permitted(path) ? path.split('/').at(-1) : 'Preview';
-    filename.textContent=title;
+    const {path,count}=selection();
+    const title=visible && path && permitted(path) ? path.split('/').at(-1) : 'Preview';
+    if(filename.textContent!==title)filename.textContent=title;
     filename.title=title;
-    if(visible)void inline.render(path,force);
+    fitFilename();
+    if(visible)void inline.render(path,force,count);
     else inline.clear();
     if(modal)void modal.reader.render(modal.path,force);
   }
@@ -100,7 +113,7 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
       await answer;
     } finally {reader.clear();if(modal?.reader===reader)modal=null;}
   }
-  function command(path=selection()){
+  function command(path=selection().path){
     if(!expanded)return {label:'Preview file',disabled:!path || !permitted(path),run:()=>show(path)};
     return {label:enabled()?'Hide file preview':'Show file preview',run:()=>{
       overrides.set(owner,!enabled());refresh();
@@ -121,5 +134,5 @@ export function filePreview(ctx,session,owner,selection,permitted,layout) {
       modal=null;
     }
   }
-  return {pane,refresh,command,setExpanded,invalidate,dispose:invalidate};
+  return {pane,refresh,command,setExpanded,invalidate,dispose(){headingSize.disconnect();invalidate();}};
 }

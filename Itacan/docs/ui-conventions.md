@@ -4,7 +4,15 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Files and document desk folder trees
 
+F1 received final Product approval at `32548dc`, including hierarchical keyboard navigation, disclosure and its geometry. Retain 16 px ordinary and 12 px constrained indentation, a 14 px disclosure glyph, a 17 px object glyph and a 6 px icon-to-name gap. The guides and rounded states keep their F1 calibration. [F1 approval and evidence](files-refinement/f1/README.md)
+
 Product approved a shared 32 px row and 24 px disclosure lane as scoped BUTTON-04/07 exceptions. The complete row owns the hover, current tint and keyboard outline. Within these two trees, this revises the stripe treatment of SEL-04 and distinguishes open and closed branches under ICON-01–06. A known leaf reserves the same disclosure space. Focus, current location and contents selection have separate meanings. The workspace root remains an independently actionable heading. [Product register](files-refinement/decisions.md) · [Adjustment guide](ui.md#adjust-the-shared-folder-tree) · [F1 verification](files-refinement/f1/README.md)
+
+## Dashboard Files explorer
+
+F2 implements the approved explorer decisions for Project and Resource. The complete explorer aligns with the main panel rule and ends inside the lower frame. An independently adjustable rule joins the actionable workspace identity, relative route and preview heading. The responsive grid uses the available width after insets and the space needed by the two date columns. The compact tree share stays at 25% pending Product's comparison with one-third. Expanded Files retains the 25% tree and 32% preview references. [Decision register](files-refinement/decisions.md) · [Measured width comparison](files-refinement/f2/README.md#compact-tree-decision)
+
+The contents list adopts the tree's file-family identities and browsing names. Physical filenames remain available to keyboard and pointer users. Regular-weight names and subdued sort headings sit above faintly ruled rows. Table selection uses the scoped SEL-04 exception approved under 10C. One tinted surface keeps ordinary text and icon colours, with a separate 2 px keyboard focus outline. The established search and Inbox selection conventions still apply there. The preview identifies a single file by its physical name and gives explicit empty, unsupported and multiple-selection feedback. [Manual adjustments](ui.md#adjust-dashboard-files) · [Production review](files-refinement/f2/README.md)
 
 ## Phase 7.6 · Settings, History and Statistics
 

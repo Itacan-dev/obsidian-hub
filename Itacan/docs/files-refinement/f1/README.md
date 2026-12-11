@@ -1,5 +1,7 @@
 # F1 · Shared folder tree
 
+**Product approved F1 at `32548dc51a0df326d8c66cc653d9cb4b22cc8fea`.** Approval covers the shared dashboard and desk tree, its hierarchy, disclosure, keyboard behavior and verification. Retain the 32 px row, 16 / 12 px indentation, 24 px disclosure target, 14 px disclosure glyph, 17 px object glyph, 6 px icon-to-name gap, guides, rounded corners and state treatments. The measurements and qualifications below remain the F1 record.
+
 The Project and Resource Files panels and the document desk now use the reconstructed production tree. The dashboard navigates folders. The desk also identifies documents, opens supported files in their logical workspace and keeps unsupported files available for Copy path and Show in system explorer. The attachment name comes first and its Resource origin follows. Where two attachments share a name and a Resource, the qualifier includes their distinguishing ancestry. [Product register](../decisions.md) · [Architecture](../../design-system.md#dashboard-and-desk-folder-tree) · [Adjustment guide](../../ui.md#adjust-the-shared-folder-tree)
 
 ## Renderer comparison
