@@ -28,15 +28,9 @@ interface TaskInput {
   done?: boolean
   start?: string
   due?: string
-  until?: string
-  planned?: string
   startTime?: string
   dueTime?: string
-  untilTime?: string
-  plannedTime?: string
   importance?: '' | 'Must do' | 'Should do'
-  repeat?: '' | 'daily' | 'weekly'
-  interval?: number
   captureId?: string
   quick?: boolean
   steps?: { id?: string, text: string, done: boolean, originalIndex?: number }[]

@@ -32,11 +32,7 @@ export function taskDates(task,now) {
     }
   }else if(future) dateLines.push('Starts '+dateLabel(task.start,task.startTime,now));
   else if(task.due) dateLines.push((overdue?'Overdue ':'Due ')+dateLabel(task.due,task.dueTime,now,{relative:true}));
-  // These two independent fields are supported by standalone, including existing libraries.
-  for(const [key,label] of [['until','Until'],['planned','Planned']]){
-    if(task[key]) dateLines.push(label+' '+dateLabel(task[key],task[key+'Time'],now,{relative:true}));
-  }
-  const full=[['start','Start'],['due',overdue?'Due (overdue)':'Due'],['until','Until'],['planned','Planned']]
+  const full=[['start','Start'],['due',overdue?'Due (overdue)':'Due']]
     .filter(([key])=>task[key]).map(([key,label])=>label+' '+[task[key],task[key+'Time']].filter(Boolean).join(' '));
   return {dateLines,full:full.join(' · '),overdue};
 }
@@ -70,7 +66,6 @@ function partition(task,priorities,now){
   if(priorities.plan.has(task.id)) return 'In Plan';
   if(priorities.selected.has(task.id)) return 'Oath';
   if(instant(task.start,task.startTime)>now) return 'Future';
-  if(instant(task.until,task.untilTime,true)<now) return 'Window ended';
   return 'Open';
 }
 function eligibleTasks(ctx,owner,priorities){
@@ -104,10 +99,10 @@ export function panelTaskGroups(ctx,owner,mode,projectOrder,now,priorities) {
   const tomorrow=new Date(now);tomorrow.setHours(24,0,0,0);
   const todayKey=dayStamp(now),tomorrowKey=dayStamp(tomorrow);
   let nextChange=tomorrow.getTime();
-  const fixed=new Map(['In Plan','Oath','Open','Future','Window ended','Completed'].map(name=>[name,[]]));
+  const fixed=new Map(['In Plan','Oath','Open','Future','Completed'].map(name=>[name,[]]));
   for(const task of items){
     fixed.get(partition(task,priorities,now)).push(task);
-    if(!task.done) for(const [day,time,end] of [[task.start,task.startTime,false],[task.due,task.dueTime,true],[task.until,task.untilTime,true]]){
+    if(!task.done) for(const [day,time,end] of [[task.start,task.startTime,false],[task.due,task.dueTime,true]]){
       const at=instant(day,time,end)+(end?1:0);
       if(at>now) nextChange=Math.min(nextChange,at);
     }
@@ -117,13 +112,12 @@ export function panelTaskGroups(ctx,owner,mode,projectOrder,now,priorities) {
   fixed.get('Oath').sort(suggested);
   fixed.get('Open').sort(suggested);
   fixed.get('Future').sort((a,b)=>a.start.localeCompare(b.start) || suggested(a,b));
-  fixed.get('Window ended').sort(suggested);
   const ordinary=fixed.get('Open'),groups=[];
   const byWorkspace=mode==='Workspace' && !owner && new Set(ordinary.map(t=>t.owner).filter(Boolean)).size>1;
   for(const [name,tasks] of fixed){
     if(!tasks.length) continue;
     if(name!=='Open' || (!byWorkspace && mode!=='Due date')){
-      groups.push({key:name,label:name,tasks,disclosure:['Future','Window ended','Completed'].includes(name)});
+      groups.push({key:name,label:name,tasks,disclosure:['Future','Completed'].includes(name)});
       continue;
     }
     const subgroups=new Map();

@@ -98,11 +98,12 @@ test('Project roadmaps follow a rename independently of the daily Plan',async t=
   assert.equal(state.roadmaps['Projects/Survey'][0].taskIds[0],task.id);
   assert.equal(state.roadmaps['Projects/Survey'][1].achieved,true);
 });
-test('desired completion creates one successor and preserves scheduling date offsets',async t=>{
+test('new tasks ignore obsolete scheduling, recurrence and successor inputs even when saved complete',async t=>{
   const {state,library,owner}=await setup(t);
-  const task=await taskAction(state,'save',{owner,title:'Observe',start:'2026-11-03',due:'2026-11-07',until:'2026-11-05',planned:'2026-11-04',repeat:'weekly'},library);
+  const removed={until:'2025-11-05',untilTime:'99:10',planned:'invalid',plannedTime:'10:00',repeat:'weekly',interval:-1,successor:'other'};
+  const task=await taskAction(state,'save',{owner,title:'Observe',start:'2026-11-03',startTime:'08:15',due:'2026-11-07',dueTime:'10:30',done:true,...removed},library);
   for(let i=0;i<2;i++)await taskAction(state,'complete',{id:task.id,done:true},library);
-  const next=state.tasks.find(t=>t.id===task.successor);
-  assert.equal(next.until,'2026-11-12');assert.equal(next.planned,'2026-11-11');
-  assert.equal(state.tasks.filter(t=>t.title==='Observe').length,2);
+  for(const key of Object.keys(removed)) assert.equal(Object.hasOwn(task,key),false,key);
+  assert.deepEqual([task.start,task.startTime,task.due,task.dueTime,task.done],['2026-11-03','08:15','2026-11-07','10:30',true]);
+  assert.equal(state.tasks.filter(t=>t.title==='Observe').length,1);
 });

@@ -249,7 +249,7 @@ field(fields,'Reflection','textarea','Paired readings are ready for review.');
 const locked=field(fields,'Archived identifier','text','FS-012');locked.disabled=true;
 
 const filter=field(fields,'Filter notes','search');filter.placeholder='Search by name';
-const interval=field(fields,'Repeat interval','number','1');interval.min=1;interval.max=366;interval.step=1;
+const minutes=field(fields,'Custom minutes','number','1');minutes.min=1;minutes.max=60;minutes.step=1;
 const pair=el('div','task-dates');fields.append(pair);
 const date=field(pair,'Start date','date');
 const time=field(pair,'Start time','time');time.disabled=true;

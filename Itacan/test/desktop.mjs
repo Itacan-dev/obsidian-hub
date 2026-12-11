@@ -237,7 +237,7 @@ try {
   assert.deepEqual(await bounds('dialog[open] footer'),taskActions);
   await db('Add due date').click(); await page.locator('input[type=date]:visible').fill('2028-06-11');
   await screenshot('task-properties');
-  await db('Repeat task').click(); await page.getByLabel('Repeat frequency').selectOption('weekly');
+  assert.equal(await dialog().locator('.task-property').count(),4);
   await db('Set importance').click(); await db('Must do').click();
   await db('Add task').click(); await btn('Review results').waitFor();
   await measure('openQuickAdd',async()=>{await btn('Quick Add').click();await page.getByLabel('Capture text').waitFor();});

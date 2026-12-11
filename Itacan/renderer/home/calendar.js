@@ -91,7 +91,7 @@ function taskCalendar(ctx) {
     schedule.clear();
     for (const task of ctx.tasks.list()) {
       if (task.done || !ctx.allowsTask(task)) continue;
-      for (const [day, time, label] of [[task.start, task.startTime, 'Start'], [task.planned, task.plannedTime, 'Planned'], [task.until, task.untilTime, 'Until'], [task.due, task.dueTime, 'Due']]) {
+      for (const [day, time, label] of [[task.start, task.startTime, 'Start'], [task.due, task.dueTime, 'Due']]) {
         if (!day) continue;
         if (!schedule.has(day)) schedule.set(day, []);
         schedule.get(day).push({task, time, label});

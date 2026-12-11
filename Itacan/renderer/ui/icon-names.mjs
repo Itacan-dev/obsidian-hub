@@ -68,7 +68,6 @@ export const iconNames = {
   importance: 'flag',
   description: 'text-align-start',
   taskDescription: 'info',
-  recurrence: 'repeat',
   taskConfigured: 'check',
   removeTaskStep: 'x',
 

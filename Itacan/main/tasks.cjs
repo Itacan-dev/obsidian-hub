@@ -26,15 +26,8 @@ async function saveTask(state, values, library) {
   const title = values.title.trim();
   if (!title) throw Error('Give the task a title.');
   const start = date(values.start), due = date(values.due);
-  const until = date(values.until), planned = date(values.planned);
-  const untilTime = time(values.untilTime,until), plannedTime = time(values.plannedTime,planned);
   const startTime = time(values.startTime, start), dueTime = time(values.dueTime, due);
   if (start && due && start + (startTime || '00:00') > due + (dueTime || '23:59')) throw Error('Start must precede the due date.');
-  if (start && until && start + (startTime || '00:00') > until + (untilTime || '23:59')) throw Error('The work window must end after its start.');
-  const repeat = values.repeat || '';
-  const interval = Number(values.interval || 1);
-  if (!['', 'daily', 'weekly'].includes(repeat) || repeat && (!(start || due) || startTime || dueTime ||
-    !Number.isInteger(interval) || interval < 1 || interval > 366)) throw Error('Repeating tasks need a date, a whole interval from 1 to 366, and no time.');
   if (!['', 'Should do', 'Must do'].includes(values.importance || '')) throw Error('Unknown importance.');
   const old = values.id ? findTask(state, values.id) : null;
   if (old && state.oath?.taskIds.includes(old.id) &&
@@ -43,16 +36,17 @@ async function saveTask(state, values, library) {
   }
   const task = {
     id: old?.id || randomUUID(), title, owner, location, description: String(values.description || ''),
-    start, due, startTime, dueTime, until, untilTime, planned, plannedTime, importance: values.importance || '', repeat, interval,
+    start, due, startTime, dueTime, importance: values.importance || '',
     steps: (values.steps || []).map((step, index) => {
       const existing=old?.steps?.find(s=>s.id && s.id===step.id);
       const legacy=!values.expected && old?.steps?.[index];
       const id=existing?.id || (legacy?.text===step.text && legacy.id) || randomUUID();
       return {id, text:step.text.trim(), done:!!step.done};
     }).filter(step => step.text),
-    done: old?.done || false, successor: old?.successor || null
+    done: old?.done || false
   };
   if (old) {
+    // Merge only supported fields. Older metadata and links stay inert on the stored record.
     Object.assign(old, task);
     if (old.missingOwner && owner) delete old.missingOwner;
     if (old.missingLocation && (location || values.expected?.missingLocation && !values.missingLocation)) delete old.missingLocation;
@@ -69,22 +63,7 @@ function findTask(state, id) {
 function setCompleted(state, id, done) {
   const task = findTask(state, id);
   if (typeof done !== 'boolean') throw Error('Choose a completion state.');
-  if (task.done === done) return;
   task.done = done;
-  if (!task.done || !task.repeat || task.successor) return;
-  const next = structuredClone(task);
-  next.id = randomUUID();
-  next.done = false;
-  for (const step of next.steps) step.done = false;
-  const offset = task.interval * (task.repeat === 'weekly' ? 7 : 1);
-  for (const field of ['start', 'due','until','planned']) {
-    if (!next[field]) continue;
-    const day = new Date(next[field] + 'T00:00:00Z');
-    day.setUTCDate(day.getUTCDate() + offset);
-    next[field] = day.toISOString().slice(0, 10);
-  }
-  task.successor = next.id;
-  state.tasks.push(next);
 }
 async function taskAction(state, action, data, library) {
   const current = data.id && findTask(state,data.id);

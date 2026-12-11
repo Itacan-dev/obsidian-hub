@@ -109,7 +109,7 @@ export async function reviewIcons({page,fs,path,out,theme,btn,db,dlg,close,task,
     if(review && theme==='dark'){await btn('Statistics').click();await trial('statistics close',db('Close dialog'));await close();}
     await btn(task).first().click();await db('Start date').waitFor();await snap('task');const property=db('Start date');
     await capture('calendar',property);await trial('property',property);await capture('closed',property,1);await trial('disclosure',property,1);
-    await capture('flag',db('Set importance'));await capture('repeat',db('Repeat task'));await capture('description',db('Description'));
+    await capture('flag',db('Set importance'));await capture('description',db('Description'));
     const dismiss=db('Close dialog');await capture('dismiss',dismiss);await trial('dismiss',dismiss);
     await property.press('Enter');assert.equal(await property.getAttribute('aria-expanded'),'true');await snap('expanded');await capture('open',property,1);
     if(!baseline)assert.equal(state.open.intent,'discloseOpen');

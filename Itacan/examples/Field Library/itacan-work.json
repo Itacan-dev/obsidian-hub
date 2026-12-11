@@ -11,13 +11,7 @@
       "due": "",
       "startTime": "",
       "dueTime": "",
-      "until": "",
-      "untilTime": "",
-      "planned": "",
-      "plannedTime": "",
       "importance": "",
-      "repeat": "",
-      "interval": 1,
       "steps": [
         {
           "id": "6c87721a-89b6-4ef5-9b90-024484ede5e7",
@@ -30,8 +24,7 @@
           "done": true
         }
       ],
-      "done": true,
-      "successor": null
+      "done": true
     }
   ],
   "inbox": [

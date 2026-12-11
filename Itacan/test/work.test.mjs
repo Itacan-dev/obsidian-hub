@@ -9,6 +9,7 @@ import files from '../main/files.cjs';
 import {captureResponse} from '../main/capture-attachment.cjs';
 import {taskInWorkspace} from '../contracts/workspace.cjs';
 import {oathReview} from '../contracts/oath-scope.cjs';
+import {panelTaskGroups,taskDates,taskPriorities} from '../renderer/tasks/task-presentation.js';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'itacan-work-'));
@@ -147,12 +148,12 @@ test('a captured Project task retains its owner through changes inside its attac
   assert.equal(state.tasks[0].location,other+'/Revised.md');
 });
 
-test('recurring capture task has one successor and finished Plan labels survive later edits', async t => {
+test('capture resolution, repeated completion and later task edits preserve finished Plan labels', async t => {
   const { store, library } = await fixture(t);
   const capture = (await store.command('inbox', 'add', { text: 'Survey' })).inbox[0];
   const data = {
     captureId: capture.id, title: capture.text, owner: 'Resources/Research', due: '2026-03-29',
-    interval: 2, repeat: 'weekly', steps: [{ text: 'Read', done: true }]
+    steps: [{ text: 'Read', done: true }]
   };
   const state = await store.command('task', 'save', data);
   assert.equal(state.inbox.length, 0);
@@ -161,12 +162,56 @@ test('recurring capture task has one successor and finished Plan labels survive 
   const {plan}=await store.command('plan','start',{newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items:[{kind:'task',ref:id}]});
   for (let i = 0; i < 3; i++) await store.command('task', 'toggle', { id });
   const finished = await store.command('plan','finish',{planId:plan.id,expectedRevision:plan.revision,operationId:crypto.randomUUID()});
-  assert.equal(finished.tasks.length, 2);
-  assert.equal(finished.tasks[1].due, '2026-04-12');
-  assert.equal(finished.tasks[1].steps[0].done, false);
+  assert.deepEqual(finished.tasks,[{...state.tasks[0],done:true}]);
   assert.equal(finished.history[0].entries[0].done, true);
   await store.command('task', 'save', { ...data, captureId: null, id, title: 'Changed' });
   assert.equal((await new work.LibraryWork(library).transaction()).history[0].entries[0].label, 'Survey');
+});
+
+for(const version of [1,2]) test('v'+version+' former occurrences remain independent through load, edit, attach and completion', async t=>{
+  const {store,library}=await fixture(t);
+  const owner='Resources/Research',file=await library.create(owner,'Observation','note');
+  const old={until:'2025-01-02',untilTime:'11:00',planned:'2025-01-01',plannedTime:'13:10',repeat:'weekly',interval:2};
+  const first={id:'first',owner,title:'Observe',steps:[{id:'a',text:'Read',done:true}],done:true,successor:'next',...old};
+  const next={id:'next',owner,title:'Observe',steps:[{id:'b',text:'Read',done:false}],done:false,...old};
+  const raw=JSON.stringify({version,tasks:[first,next],inbox:[],plan:null,scheduledPlans:version===2?[]:undefined,history:[],presets:[],lastLayout:null});
+  await fs.writeFile(store.file,raw);
+  const reload=()=>new work.LibraryWork(library).transaction();
+  for(let i=0;i<2;i++) assert.deepEqual((await reload()).tasks,[first,next]);
+  assert.equal(await fs.readFile(store.file,'utf8'),raw);
+  const command=(action,args)=>store.command('task',action,{id:next.id,...args});
+  await assert.rejects(command('save',{...next,start:'2026-03-03',due:'2026-03-02'}),/precede/);
+  await assert.rejects(command('save',{...next,dueTime:'12:00'}),/needs a date/);
+  const fields={title:'Observe again',start:'2026-03-03',startTime:'08:15',due:'2026-03-03',dueTime:'16:00',importance:'Must do'};
+  await command('save',{...next,expected:next,...fields,repeat:'daily',until:'',planned:'',successor:'first'});
+  await assert.rejects(command('save',{...next,expected:next}),/task changed/);
+  await command('attach',{owner,location:file});
+  for(const done of [true,false,true,true]){
+    await command('step',{stepId:'b',done});
+    const state=await command('complete',{done});
+    assert.deepEqual(state.tasks,[first,{...next,...fields,location:file,description:'',done,steps:[{...next.steps[0],done}]}]);
+  }
+  const saved=await reload();
+  assert.equal(saved.tasks.length,2);
+  assert.deepEqual(saved.tasks[0],first);
+  assert.equal(saved.activity.filter(e=>e.action==='task' && e.taskId===next.id).length,2);
+  assert.equal(saved.activity.filter(e=>e.action==='step' && e.stepId==='b').length,2);
+});
+
+test('only Start and Due affect task dates, sorting and the next refresh outside commitments',()=>{
+  const now=new Date('2026-12-10T10:00:00');
+  const old={until:'2026-12-09',planned:'2026-12-10',plannedTime:'10:15',repeat:'daily'};
+  const tasks=[{id:'plain'},{id:'must',importance:'Must do',until:'2026-12-10',untilTime:'10:05'},
+    {id:'late',due:'2026-12-09'},{id:'future',start:'2026-12-10',startTime:'12:00'},
+    {id:'complete',done:true},{id:'selected'},{id:'bound'}].map(t=>({...old,...t}));
+  const ctx={tasks:{list:()=>tasks},workspaces:{status:()=>'Active'},
+    plans:{current:()=>({entries:[{kind:'task',ref:'selected'}]})},oaths:{current:()=>({status:'fulfilled',taskIds:['bound']})}};
+  const {groups,nextChange}=panelTaskGroups(ctx,null,'No grouping',null,now,taskPriorities(ctx));
+  assert.deepEqual(groups.map(g=>[g.key,...g.tasks.map(t=>t.id)]),[
+    ['In Plan','selected'],['Oath','bound'],['Open','late','must','plain'],['Future','future'],['Completed','complete']]);
+  assert.equal(nextChange,+new Date('2026-12-10T12:00:00'));
+  assert.deepEqual(taskDates(tasks[0],now),{dateLines:[],full:'',overdue:false});
+  assert.equal(taskDates(tasks[2],now).full,'Due (overdue) 2026-12-09');
 });
 
 test('folder moves repair nested task, Plan and named layout references', async t => {
@@ -282,7 +327,7 @@ test('daily ratings, reflections and report evidence survive later task and file
   let {revision}=await library.readNote(file);
   revision=await files.saveDocument(store,file,'Second',revision);
   await files.saveDocument(store,file,'Third',revision);
-  let state=await store.command('task','save',{owner,title:'Record finding',due:day,repeat:'daily',done:true,steps:[{text:'Observe',done:true}]});
+  let state=await store.command('task','save',{owner,title:'Record finding',due:day,done:true,steps:[{text:'Observe',done:true}]});
   const task=state.tasks[0];
   assert.equal(state.activity.filter(e=>e.action==='edited').length,1);
   assert.equal(state.activity.find(e=>e.action==='task').taskId,task.id);

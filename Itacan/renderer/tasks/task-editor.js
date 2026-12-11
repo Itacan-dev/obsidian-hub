@@ -62,7 +62,7 @@ function taskProperties(task,refresh) {
     close(false);group.append(trigger,fields);root.append(group);
     return fields;
   }
-  for(const [key,label] of [['start','Start date'],['due','Due date'],['until','Until date'],['planned','Planned date']]) {
+  for(const [key,label] of [['start','Start date'],['due','Due date']]) {
     const section=property(key,'setDate','Add '+label.toLowerCase(),'Change '+label.toLowerCase());
     const pair=el('div','task-dates');section.append(pair);
     const date=field(pair,label,'date',task[key] || '');
@@ -97,19 +97,7 @@ function taskProperties(task,refresh) {
   const description=field(property('description','description','Add description','Edit description'),
     'Description','textarea',task.description || '');
   description.oninput=()=>{task.description=description.value;changed();};
-  const recurrence=property('repeat','recurrence','Repeat task','Change recurrence');
-  const frequency=field(recurrence,'Repeat frequency','select',task.repeat || '',['','daily','weekly']);
-  const interval=field(recurrence,'Repeat interval','number',task.interval || 1);
-  interval.min=1;interval.max=366;interval.step=1;interval.required=true;
-  function changeRepeat() {
-    task.repeat=frequency.value;
-    if(task.repeat && interval.validity.valid)task.interval=interval.valueAsNumber;
-    changed();
-  }
-  frequency.onchange=changeRepeat;interval.oninput=changeRepeat;
   function changed() {
-    interval.disabled=!task.repeat;
-    recurrence.parentElement.hidden=!(task.start || task.due || task.repeat);
     for(const paint of indicators)paint();
     refresh();
   }
