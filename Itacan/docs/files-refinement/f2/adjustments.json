@@ -1,0 +1,636 @@
+{
+  "section": "adjustments",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "ffb37aa0b27d2d65dee70fae2af06816544d59bcffa6826862c5d9ab729886be",
+    "app.css": "73ef7d904c4134daf0d518268d70752dd213e8ce5bbb70ec7491d3652353aedf",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "trial": {
+    "before": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "scheme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "layout": "columns",
+      "tracks": "376px 460px",
+      "panel": [
+        32,
+        459.03,
+        1361,
+        848
+      ],
+      "headerRule": [
+        47,
+        506.53,
+        1331,
+        1
+      ],
+      "browser": [
+        47,
+        511.53,
+        1331,
+        780.5
+      ],
+      "insets": [
+        15,
+        15,
+        15
+      ],
+      "panes": [
+        [
+          47,
+          511.53,
+          332.75,
+          780.5
+        ],
+        [
+          379.75,
+          511.53,
+          572.34,
+          780.5
+        ],
+        [
+          952.09,
+          511.53,
+          425.91,
+          780.5
+        ]
+      ],
+      "treeContent": [
+        47,
+        556.53,
+        317.75,
+        32
+      ],
+      "listMin": "364px",
+      "panesDetail": [
+        {
+          "heading": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "body": [
+            47,
+            556.53,
+            332.75,
+            735.5
+          ],
+          "ruleBottom": 552.53,
+          "rule": "1px solid rgb(226, 226, 226)",
+          "divider": "0px none rgb(34, 34, 34)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        },
+        {
+          "heading": [
+            380.75,
+            511.53,
+            571.34,
+            36
+          ],
+          "body": [
+            380.75,
+            556.53,
+            571.34,
+            735.5
+          ],
+          "ruleBottom": 552.53,
+          "rule": "1px solid rgb(226, 226, 226)",
+          "divider": "1px solid rgb(226, 226, 226)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        },
+        {
+          "heading": [
+            953.09,
+            511.53,
+            424.91,
+            36
+          ],
+          "body": [
+            953.09,
+            556.53,
+            424.91,
+            735.5
+          ],
+          "ruleBottom": 552.53,
+          "rule": "1px solid rgb(226, 226, 226)",
+          "divider": "1px solid rgb(226, 226, 226)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        }
+      ],
+      "sort": [
+        {
+          "key": "name",
+          "box": [
+            388.75,
+            556.53,
+            292.34,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        },
+        {
+          "key": "mtime",
+          "box": [
+            685.09,
+            556.53,
+            120,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        },
+        {
+          "key": "ctime",
+          "box": [
+            809.09,
+            556.53,
+            120,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        }
+      ],
+      "row": {
+        "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+        "box": [
+          380.75,
+          629.83,
+          556.34,
+          37.3
+        ],
+        "columns": [
+          [
+            388.75,
+            637.83,
+            292.34,
+            20.3
+          ],
+          [
+            685.09,
+            639.58,
+            120,
+            16.8
+          ],
+          [
+            809.09,
+            639.58,
+            120,
+            16.8
+          ]
+        ],
+        "label": "Long-term canopy observations and seasonal changes at the northern boundary",
+        "fullTextWidth": 495.5,
+        "availableName": 267.34,
+        "nameFont": "400",
+        "glyph": [
+          388.75,
+          639.47,
+          17,
+          17
+        ],
+        "objectInk": "rgb(102, 102, 102)",
+        "dateFont": "12px",
+        "modified": "11 Dec 2026, 14:51",
+        "ink": "rgb(34, 34, 34)",
+        "background": "color(srgb 0.509804 0.329412 0.909804 / 0.15)",
+        "shadow": "none",
+        "rule": "1px solid color(srgb 0.886275 0.886275 0.886275 / 0.55)",
+        "radius": "6px"
+      },
+      "heading": [
+        "Long-term canopy observations and seasonal changes at the northern boundary.md",
+        [
+          953.09,
+          511.53,
+          424.91,
+          36
+        ],
+        0,
+        631,
+        409
+      ],
+      "breadcrumbs": {
+        "text": "Fieldwork\nSeasons\nAutumn\nObservations",
+        "positions": [
+          0,
+          571,
+          571
+        ],
+        "current": "Observations"
+      },
+      "treeLabels": [
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "4",
+          "available": 210.75,
+          "caption": 80.95,
+          "primary": [
+            81,
+            81
+          ],
+          "origin": null
+        },
+        {
+          "path": "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "level": "1",
+          "available": 258.75,
+          "caption": 258.75,
+          "primary": [
+            259,
+            299
+          ],
+          "origin": null
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "1",
+          "available": 258.75,
+          "caption": 258.75,
+          "primary": [
+            41,
+            41
+          ],
+          "origin": [
+            214,
+            214
+          ]
+        },
+        {
+          "path": "Resources/Research/Methods/Papers",
+          "level": "1",
+          "available": 258.75,
+          "caption": 258.75,
+          "primary": [
+            41,
+            41
+          ],
+          "origin": [
+            214,
+            214
+          ]
+        }
+      ],
+      "tableOverflow": 0,
+      "gutter": 15,
+      "outerOverflow": 0
+    },
+    "trial": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "scheme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "layout": "columns",
+      "tracks": "376px 460px",
+      "panel": [
+        32,
+        459.03,
+        1361,
+        848
+      ],
+      "headerRule": [
+        47,
+        506.53,
+        1331,
+        1
+      ],
+      "browser": [
+        59,
+        511.53,
+        1307,
+        769.5
+      ],
+      "insets": [
+        27,
+        27,
+        26
+      ],
+      "panes": [
+        [
+          59,
+          511.53,
+          365.95,
+          769.5
+        ],
+        [
+          424.95,
+          511.53,
+          588.17,
+          769.5
+        ],
+        [
+          1013.13,
+          511.53,
+          352.88,
+          769.5
+        ]
+      ],
+      "treeContent": [
+        59,
+        570.53,
+        350.95,
+        32
+      ],
+      "listMin": "406px",
+      "panesDetail": [
+        {
+          "heading": [
+            59,
+            511.53,
+            365.95,
+            36
+          ],
+          "body": [
+            59,
+            570.53,
+            365.95,
+            710.5
+          ],
+          "ruleBottom": 559.53,
+          "rule": "3px solid rgb(85, 97, 105)",
+          "divider": "0px none rgb(34, 34, 34)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        },
+        {
+          "heading": [
+            427.95,
+            511.53,
+            585.17,
+            36
+          ],
+          "body": [
+            427.95,
+            570.53,
+            585.17,
+            710.5
+          ],
+          "ruleBottom": 559.53,
+          "rule": "3px solid rgb(85, 97, 105)",
+          "divider": "3px solid rgb(71, 79, 83)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        },
+        {
+          "heading": [
+            1016.13,
+            511.53,
+            349.88,
+            36
+          ],
+          "body": [
+            1016.13,
+            570.53,
+            349.88,
+            710.5
+          ],
+          "ruleBottom": 559.53,
+          "rule": "3px solid rgb(85, 97, 105)",
+          "divider": "3px solid rgb(71, 79, 83)",
+          "topDivider": "0px none rgb(34, 34, 34)"
+        }
+      ],
+      "sort": [
+        {
+          "key": "name",
+          "box": [
+            435.95,
+            570.53,
+            266.17,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        },
+        {
+          "key": "mtime",
+          "box": [
+            706.13,
+            570.53,
+            140,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        },
+        {
+          "key": "ctime",
+          "box": [
+            850.13,
+            570.53,
+            140,
+            36
+          ],
+          "font": "400",
+          "ink": "rgb(102, 102, 102)"
+        }
+      ],
+      "row": {
+        "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+        "box": [
+          427.95,
+          656.83,
+          570.17,
+          50.3
+        ],
+        "columns": [
+          [
+            435.95,
+            670.83,
+            266.17,
+            20.3
+          ],
+          [
+            706.13,
+            672.58,
+            140,
+            16.8
+          ],
+          [
+            850.13,
+            672.58,
+            140,
+            16.8
+          ]
+        ],
+        "label": "Long-term canopy observations and seasonal changes at the northern boundary",
+        "fullTextWidth": 495.5,
+        "availableName": 241.17,
+        "nameFont": "400",
+        "glyph": [
+          435.95,
+          672.47,
+          17,
+          17
+        ],
+        "objectInk": "rgb(102, 102, 102)",
+        "dateFont": "12px",
+        "modified": "11 Dec 2026, 14:51",
+        "ink": "rgb(34, 34, 34)",
+        "background": "rgb(101, 109, 112)",
+        "shadow": "none",
+        "rule": "2px solid rgb(111, 119, 122)",
+        "radius": "6px"
+      },
+      "heading": [
+        "Long-term canopy observations and seasonal changes at the northern boundary.md",
+        [
+          1016.13,
+          511.53,
+          349.88,
+          36
+        ],
+        0,
+        631,
+        334
+      ],
+      "breadcrumbs": {
+        "text": "Fieldwork\nSeasons\nAutumn\nObservations",
+        "positions": [
+          0,
+          585,
+          585
+        ],
+        "current": "Observations"
+      },
+      "treeLabels": [
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "4",
+          "available": 243.95,
+          "caption": 80.95,
+          "primary": [
+            81,
+            81
+          ],
+          "origin": null
+        },
+        {
+          "path": "Projects/Forest survey/Long-term monitoring at the northern boundary",
+          "level": "1",
+          "available": 291.95,
+          "caption": 291.95,
+          "primary": [
+            292,
+            299
+          ],
+          "origin": null
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "1",
+          "available": 291.95,
+          "caption": 291.95,
+          "primary": [
+            41,
+            41
+          ],
+          "origin": [
+            247,
+            247
+          ]
+        },
+        {
+          "path": "Resources/Research/Methods/Papers",
+          "level": "1",
+          "available": 291.95,
+          "caption": 291.95,
+          "primary": [
+            41,
+            41
+          ],
+          "origin": [
+            247,
+            247
+          ]
+        }
+      ],
+      "tableOverflow": 0,
+      "gutter": 15,
+      "outerOverflow": 0
+    },
+    "locals": {
+      "crumbGap": "9px",
+      "crumbPadding": "6px",
+      "headFont": "15px",
+      "previewBlock": "16px",
+      "previewInline": "20px"
+    }
+  },
+  "tiers": {
+    "before": "preview-below",
+    "adjusted": "stacked",
+    "restored": "preview-below"
+  },
+  "resource": {
+    "original": [
+      [
+        47,
+        511.53,
+        332.75,
+        780.5
+      ],
+      [
+        379.75,
+        511.53,
+        572.34,
+        780.5
+      ],
+      [
+        952.09,
+        511.53,
+        425.91,
+        780.5
+      ]
+    ],
+    "trial": [
+      [
+        59,
+        511.53,
+        365.95,
+        769.5
+      ],
+      [
+        424.95,
+        511.53,
+        588.17,
+        769.5
+      ],
+      [
+        1013.13,
+        511.53,
+        352.88,
+        769.5
+      ]
+    ],
+    "restored": [
+      [
+        47,
+        511.53,
+        332.75,
+        780.5
+      ],
+      [
+        379.75,
+        511.53,
+        572.34,
+        780.5
+      ],
+      [
+        952.09,
+        511.53,
+        425.91,
+        780.5
+      ]
+    ]
+  },
+  "pageErrors": []
+}

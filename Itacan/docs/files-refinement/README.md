@@ -1,6 +1,6 @@
 # Files panel · comparative Product review
 
-Product subsequently approved the 28 choices in the [decision register](decisions.md). The [F1 implementation and renderer review](f1/README.md) records the shared dashboard and desk tree. The following comparison preserves the two renderers at investigation time.
+Product approved the 28 choices and the completed F1 tree. The F2 review covers the dashboard explorer, its two compact width alternatives and the current production screenshots. The comparison below preserves both renderers at investigation time. [Decision register](decisions.md) · [F1 approval and evidence](f1/README.md) · [F2 Product review](f2/README.md)
 
 **Recommendation. Start with the folder tree and the reading order inside the explorer.** Keep the standalone creation/expansion header, the actionable workspace identity, the relative route and the logical Project context for attached files. The largest differences in the prototype are inside that frame: leaf folders leave a quiet, aligned disclosure slot; vertical guides explain depth; a folder has one hover/selection surface; its icon shows disclosure state. These differences remain visible at matched widths even though the two renderers already use the same 14 px chevrons and 17 px object icons.
 

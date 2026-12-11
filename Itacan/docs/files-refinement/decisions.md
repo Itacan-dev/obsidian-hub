@@ -4,6 +4,8 @@
 
 Product approved all 28 choices. The table records the dispositions that govern implementation. The comparative investigation and its earlier recommendations follow for historical reference.
 
+F1 received final Product approval at `32548dc`. F2 implements 1B–4A, the contents-list part of 10C, and 16B–26B for review. Decision 2B keeps the production compact share at 25% until Product selects between the matched alternatives. F3 retains Plan indicators and document-desk return selection. [F1 approval](f1/README.md) · [F2 measurements and comparisons](f2/README.md)
+
 | Decision | Approved treatment | Batch |
 | --- | --- | --- |
 | 1B | Inset the explorer to the shared panel inset. | F2 |

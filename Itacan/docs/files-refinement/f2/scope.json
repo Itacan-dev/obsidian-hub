@@ -1,0 +1,37 @@
+{
+  "section": "scope",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "ffb37aa0b27d2d65dee70fae2af06816544d59bcffa6826862c5d9ab729886be",
+    "app.css": "73ef7d904c4134daf0d518268d70752dd213e8ce5bbb70ec7491d3652353aedf",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "preferences": {
+    "perLibrary": true,
+    "sessionOverride": true
+  },
+  "permissions": [
+    {
+      "stage": "Active",
+      "access": [
+        "text",
+        "text",
+        "restricted"
+      ],
+      "duplicateDisabled": true,
+      "eligibleUnlistedNote": true
+    },
+    {
+      "stage": "Fulfilled and continuing",
+      "access": [
+        "text",
+        "text",
+        "restricted"
+      ],
+      "duplicateDisabled": true,
+      "eligibleUnlistedNote": true
+    }
+  ],
+  "privatePreviewDisposed": true,
+  "pageErrors": []
+}

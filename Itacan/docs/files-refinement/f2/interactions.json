@@ -1,0 +1,132 @@
+{
+  "section": "interactions",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "ffb37aa0b27d2d65dee70fae2af06816544d59bcffa6826862c5d9ab729886be",
+    "app.css": "73ef7d904c4134daf0d518268d70752dd213e8ce5bbb70ec7491d3652353aedf",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "list": {
+    "orders": [
+      "name descending",
+      "name ascending",
+      "mtime descending",
+      "mtime ascending",
+      "ctime descending",
+      "ctime ascending"
+    ],
+    "originalRootOrder": [
+      "Projects/Forest survey/Empty",
+      "Projects/Forest survey/Fieldwork",
+      "Projects/Forest survey/Long-term monitoring at the northern boundary",
+      "Projects/Forest survey/Reading room"
+    ],
+    "reordered": [
+      "Projects/Forest survey/Fieldwork",
+      "Projects/Forest survey/Empty",
+      "Projects/Forest survey/Long-term monitoring at the northern boundary",
+      "Projects/Forest survey/Reading room"
+    ],
+    "families": {
+      "Long-term canopy observations and seasonal changes at the northern boundary.md": {
+        "intent": "treeMarkdown",
+        "status": "text"
+      },
+      "Canopy.jpg": {
+        "intent": "treeImage",
+        "status": "image"
+      },
+      "Sampling protocol.pdf": {
+        "intent": "treePdf",
+        "status": "unsupported"
+      },
+      "Readings.csv": {
+        "intent": "treeTable",
+        "status": "unsupported"
+      }
+    },
+    "minutePrecision": [
+      "11 Dec 2026, 14:51",
+      "11 Dec 2026, 08:09"
+    ],
+    "stablePreviewAllocation": [
+      332.75,
+      572.34,
+      425.91
+    ],
+    "heldReadReplacedByCount": 2,
+    "rangeCount": 5,
+    "rootCreationGuard": true,
+    "fullInlineRename": true,
+    "createdAndRenamed": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Field sample.md",
+    "copiedThenMoved": "Projects/Forest survey/Reading room/Field sample.md"
+  },
+  "routesAndNeighbors": {
+    "revealed": {
+      "scroll": 433,
+      "max": 441,
+      "currentEnd": 573.828125,
+      "routeEnd": 574
+    },
+    "doorways": [
+      {
+        "path": "Resources/Research/Papers/Reference notes.md",
+        "route": "Research / Papers",
+        "origin": "· Research"
+      },
+      {
+        "path": "Resources/Research/Methods/Papers/Reference notes.md",
+        "route": "Research / Methods / Papers",
+        "origin": "· Research / Methods"
+      }
+    ],
+    "desk": {
+      "role": "treeitem",
+      "height": 32,
+      "glyph": 17,
+      "intent": "treeMarkdown",
+      "filesVariable": ""
+    },
+    "picker": {
+      "border": "1px",
+      "padding": "8px"
+    },
+    "searchShadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset",
+    "inboxShadow": "rgb(120, 80, 203) 2px 0px 0px 0px inset"
+  },
+  "scrollAndMotion": {
+    "fullCollisionName": "Station.md",
+    "otherFile": "treeFile",
+    "folderDates": "dashes",
+    "independentScroll": [
+      [
+        100,
+        0,
+        0
+      ],
+      [
+        100,
+        130,
+        0
+      ],
+      [
+        100,
+        130,
+        160
+      ]
+    ],
+    "interrupted": {
+      "animations": 4,
+      "closing": true,
+      "sameTree": true,
+      "sameList": true
+    },
+    "afterReopening": [
+      100,
+      130,
+      0
+    ],
+    "restoredFocus": "Expand Files"
+  },
+  "pageErrors": []
+}
