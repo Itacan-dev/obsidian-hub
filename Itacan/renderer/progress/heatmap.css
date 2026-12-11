@@ -7,8 +7,8 @@
   --progress-summary-clearance:var(--s3);
   --progress-today-stroke:2px;
   --annual-square-min:9px;
-  --annual-square-max:20px;
-  --annual-square-gap:2px;
+  --annual-square-max:none; /* Set a length to cap the width-driven square. */
+  --annual-square-gap:1px;
 }
 .heatmap {min-inline-size:0;}
 .heat-days {display:grid;grid-auto-flow:column;}
@@ -26,6 +26,7 @@
   --label-gap:var(--s2);
   container-type:inline-size;display:grid;grid-template-columns:var(--weekday-width) max-content;
   gap:var(--s1) var(--label-gap);overflow-x:auto;overflow-y:hidden;padding-block:var(--s1);
+  justify-content: safe center;
 }
 .heatmap[data-period="annual"] > * {
   --square-side:clamp(var(--annual-square-min),

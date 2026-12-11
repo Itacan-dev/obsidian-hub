@@ -1,7 +1,7 @@
 .progress-panel {overflow:hidden;}
 .progress-body {min-inline-size:0;min-block-size:0;flex:1;display:grid;gap:var(--progress-summary-clearance);}
 .progress-body[data-presentation="rolling"] {grid-template-rows:minmax(0,1fr) auto;}
-.progress-body[data-presentation="annual"] {grid-template-rows:auto minmax(0,1fr);gap:var(--related-gap);}
+.progress-body[data-presentation="annual"] {grid-template-rows:auto minmax(0,1fr);gap:var(--s4);}
 .progress-plot {min-inline-size:0;min-block-size:0;}
 .progress-body[data-presentation="rolling"] .progress-plot {container-type:size;display:grid;place-items:var(--progress-grid-align);}
 .progress-summary {text-align:center;}
