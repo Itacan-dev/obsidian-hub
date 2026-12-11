@@ -4,12 +4,12 @@
 
 Product approved all 28 choices. The table records the dispositions that govern implementation. The comparative investigation and its earlier recommendations follow for historical reference.
 
-F1 received final Product approval at `32548dc`. F2 implements 1B–4A, the contents-list part of 10C, and 16B–26B for review. Decision 2B keeps the production compact share at 25% until Product selects between the matched alternatives. F3 retains Plan indicators and document-desk return selection. [F1 approval](f1/README.md) · [F2 measurements and comparisons](f2/README.md)
+Product approved F1 at `32548dc` and F2 at `d1dcd07`, including 1B–4A, the contents-list part of 10C and 16B–26B. The chosen compact share is one third on both dashboards. F3 delivers 27C and 28B for final Product review. [F1 approval](f1/README.md) · [F2 approval and measurements](f2/README.md) · [F3 implementation and evidence](f3/README.md)
 
 | Decision | Approved treatment | Batch |
 | --- | --- | --- |
 | 1B | Inset the explorer to the shared panel inset. | F2 |
-| 2B | Compare compact tree widths of 25% and approximately one third reversibly. Retain the expanded proportions. | F2 |
+| 2B | Adopt one third for the compact tree on both dashboards after the matched 25% trial. Expanded tree and preview retain independent 25% and 32% shares. | F2 final choice, applied in F3 |
 | 3B | Place an internal horizontal separator below the aligned pane headings. | F2 |
 | 4A | Keep responsive stacking and access to all three sort headings. | F2 |
 | 5C | Remove individual tree rules. Use a 32 px ordinary row, with room for enlarged text, focused disclosure and editing. | F1 |
@@ -29,7 +29,7 @@ F1 received final Product approval at `32548dc`. F2 implements 1B–4A, the cont
 | 19B | Hide only the Markdown suffix in browsing rows, disambiguate collisions and preserve the complete physical name for operations and descriptions. | F1 tree, F2 table |
 | 20B | Unfocused browsing labels may ellipsize. Reveal the full identity locally on keyboard focus. | F1 tree, F2 table |
 | 21B | Allocate bounded metadata columns to their content and give remaining space to Name. | F2 |
-| 22B | Present file dates with time and keep full timestamps accessible. | F2 |
+| 22B | Present file dates with time and keep full timestamps accessible. Product observed the filename cost at constrained widths and deferred any more compact timestamp treatment. | F2 |
 | 23B | Use subdued headings, sorting chevrons and faint table separators. | F2 |
 | 24A | Keep tree order independent of contents sorting. | F1 preservation, F2 |
 | 25B | Keep the stationary preview heading with the filename or Preview fallback and full-name access. | F2 |

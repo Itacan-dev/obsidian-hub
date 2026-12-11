@@ -7,7 +7,7 @@ import { mediaView } from '../document/media.js';
 import { documentView } from '../document/document.js';
 import {fileDrag,fileDragType} from './file-drag.js';
 import {paneDrop} from './pane-drop.js';
-import { fileTree } from './tree.js';
+import { explorerScope, fileTree } from './tree.js';
 import { taskPanel } from '../tasks/tasks.js';
 import { settingsDialog } from '../settings/settings.js';
 import { presetMenu } from './presets.js';
@@ -54,7 +54,7 @@ export async function deskView(ctx, anchor) {
   navigationHost.append(librarySettings);
   const panels = el('div','rail-panels');
   rail.append(railHeading,navigationHost,panels);
-  let tree, tasks, explorer, workspace, attachments;
+  let tree, tasks, explorer, workspace, attachments,scope=explorerScope(ctx);
   function saveView(pane,part) {
     const views=pane.views ||= {};
     views[part.file]={...views[part.file],...part.view.snapshot()};
@@ -92,7 +92,7 @@ export async function deskView(ctx, anchor) {
     const folder=locateWorkspace();
     if(!folder)return;
     const associations=JSON.stringify(ctx.workspaces.attachments(folder));
-    if (folder !== workspace || associations!==attachments) {
+    if (folder !== workspace) {
       workspace = folder;
       attachments=associations;
       if (!layout.expanded) {
@@ -110,9 +110,11 @@ export async function deskView(ctx, anchor) {
       tree = explorer.root;
       tasks?.dispose();
       tasks = taskPanel(ctx,folder,()=>current().file);
-      explorer.header.setAttribute('aria-description',(folder.startsWith('Projects/')?'Project':'Resource')+' · Open workspace');
       railHeading.replaceChildren(explorer.header);
       panels.replaceChildren(tree,tasks.root);
+    }else if(associations!==attachments){
+      attachments=associations;
+      void Promise.all([explorer.refresh(),explorer.refreshPlan()]).catch(report);
     }
     for (const [pane, part] of hosts) {
       part.host.classList.toggle('selected-pane',pane===current());
@@ -419,7 +421,8 @@ export async function deskView(ctx, anchor) {
   grid.append(rail,divider,panes,railToggle); root.append(grid);
   await syncDesk(anchor);
   return {
-    root, navigationHost, syncDesk, snapshot, refreshTree:()=>explorer.refresh(),
+    root, navigationHost, syncDesk, snapshot, refreshTree:()=>Promise.all([explorer.refresh(),explorer.refreshPlan()]),
+    get currentDocument(){return hosts.get(current())?.view ? current().file : undefined;},
     closeTab:()=>closeTabs(current(),[current().file]),
     cycleTab:async step=>{
       const pane=current(), count=pane.tabs.length;
@@ -428,8 +431,11 @@ export async function deskView(ctx, anchor) {
       await remember();await ctx.showDesk();
     },
     refresh(group,action,id) {
+      const nextScope=explorerScope(ctx),scopeChanged=scope!==nextScope;
+      scope=nextScope;
       if (!group || group==='workspace' || group==='oath') showContext();
-      if (!group || group==='files' || group==='oath') void explorer?.refresh().catch(report);
+      if (group==='files' || scopeChanged) void explorer?.refresh().catch(report);
+      if (!group || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
       if (!group || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
     }, save: () => documents.open.get(current().file)?.save().catch(report),
     mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },

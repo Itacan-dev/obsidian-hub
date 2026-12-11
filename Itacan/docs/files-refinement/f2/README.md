@@ -1,6 +1,6 @@
 # F2 · Dashboard Files explorer
 
-F2 is ready for Product review on `refinement/official-lucide`, following F1 approval at `32548dc`. Project and Research use the same inset explorer, aligned workspace, route and preview headings, bounded date columns and revised contents rows. The compact tree share remains 25%. The remaining visual decision is whether the additional room for the tree justifies giving up filename width. [Decisions](../decisions.md) · [Architecture](../../design-system.md#dashboard-files-explorer) · [Manual adjustment guide](../../ui.md#adjust-dashboard-files)
+Product approved F2's visual presentation, architecture and reported functional verification at review candidate `d1dcd07f8f4cf88f1c35b444740bc431e42f9d81`. Product chose the tested **one-third compact tree** for both Project and Resource. Expanded Files keeps its 25% tree and 32% preview. The full timestamps take considerable filename space at constrained widths. A later presentation review may revisit them under 22B. The comparison below records the original 25% baseline and the trial that became the reference. [Decisions](../decisions.md) · [Architecture](../../design-system.md#dashboard-files-explorer) · [Manual adjustment guide](../../ui.md#adjust-dashboard-files)
 
 The F2 implementation is `16fe16aeba6df49bdc6eade5ab7a07f8e2504971`. Its renderer evidence was captured from the ordinary checkout with the owner's local icon, typography and spacing adjustments present. Those existing edits remain separate from the F2 commits.
 

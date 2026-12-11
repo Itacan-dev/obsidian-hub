@@ -1,6 +1,7 @@
 import scope from '../contracts/workspace.cjs';
 import oathScope from '../contracts/oath-scope.cjs';
 import preferences from '../contracts/preferences.cjs';
+import relevance from '../contracts/plan-relevance.cjs';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
 /** @template Result
@@ -71,6 +72,7 @@ export function workOperations(dispatch,getState) {
     plans: {
       dated: () => getState()?.version === 2,
       current: () => getState()?.plan,
+      workspaceTiers: () => relevance.workspacePlanTiers(getState()),
       scheduled: () => getState()?.scheduledPlans || [],
       history: () => getState()?.history || [],
       finishedPreviewId: () => getState()?.finishedPreview,

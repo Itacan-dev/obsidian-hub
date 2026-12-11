@@ -149,11 +149,19 @@ tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAd
 }),quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
 const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());
+function deskWorkspaceRoute() {
+  const desk=ctx.layout,pane=desk?.panes[desk.active];
+  if(!pane)return;
+  const workspace=pane.views?.[pane.file]?.workspace || desk.workspace;
+  if(!workspace || !allowed(workspace))return;
+  const saved=desk.folder;
+  const path=ctx.workspaces.contextFor(saved,workspace)===workspace && allowed(saved) ? saved : workspace;
+  return {path,workspace,fromDesk:true,returnFile:screen?.currentDocument,reveal:false};
+}
 const workspaceButton = button('Workspace', () => {
   if (mode === 'folder') return;
-  const desk = ctx.layout;
-  const folder = mode === 'desk' ? desk?.folder : state?.lastFolder;
-  return folder ? ctx.openFolder(folder,{workspace:mode==='desk'?desk?.workspace:state.lastWorkspace,reveal:false}) : report('Open a Project or Resource first.');
+  const route=mode==='desk'?deskWorkspaceRoute():{path:state?.lastFolder,workspace:state?.lastWorkspace,reveal:false};
+  return route?.path ? ctx.openFolder(route.path,route) : report('Open a Project or Resource first.');
 });
 function lastDesk() {
   if (mode === 'folder') return state?.workspaceLayouts?.[screen?.owner];
@@ -168,11 +176,10 @@ const presets = menuTrigger(button('Presets', () => presetMenu(ctx, presets, mod
 bar.querySelector('#routes').append(homeButton, workspaceButton, fileButton, presets);
 function navigation(kind) {
   mode = kind;
-  const desk = ctx.layout;
   const dashboard = kind === 'home' || kind === 'folder';
   for (const [control, current, available] of [
     [homeButton, kind === 'home', state?.oath?.status !== 'active' || state.oath.model==='plan-time'],
-    [workspaceButton, kind === 'folder', (kind === 'desk' ? desk?.folder : state?.lastFolder) && allowed(kind === 'desk' ? desk.folder : state.lastFolder)],
+    [workspaceButton, kind === 'folder', kind==='desk'?!!deskWorkspaceRoute():state?.lastFolder && allowed(state.lastFolder)],
     [fileButton, kind === 'desk', lastDesk()?.panes[lastDesk().active]?.file && oathLayouts.allowsLayout(state,lastDesk())]
   ]) {
     control.disabled = !available || current && !dashboard;
@@ -191,6 +198,12 @@ async function navigate(route) {
   const previousFocus = document.activeElement;
   frame.inert = true;
   try {
+    if(mode==='desk' && route.kind==='folder' && !route.fromDesk){
+      const desk=deskWorkspaceRoute();
+      if(desk && ctx.workspaces.contextFor(route.path,route.workspace)===desk.workspace){
+        Object.assign(route,{fromDesk:true,returnFile:desk.returnFile,workspace:desk.workspace});
+      }
+    }
     document.querySelector('#message').hidden = true;
     if (state?.oath?.model==='plan-time' && route.path && !allowed(route.path)) {
       throw Error('This item is outside the active Oath.');
@@ -244,6 +257,11 @@ async function navigate(route) {
       route = { kind: 'home' };
       next = homeView(library, ctx);
     } else if (route.kind === 'folder') {
+      if(route.fromDesk){
+        state=await api.work(library.session);
+        if(!allowed(route.workspace))throw Error('This workspace is outside the active Oath.');
+        if(!allowed(route.path) || ctx.workspaces.contextFor(route.path,route.workspace)!==route.workspace)route.path=route.workspace;
+      }
       const owner = ctx.workspaces.contextFor(route.path,route.workspace);
       route.workspace = owner;
       if (screen?.owner === owner) {
@@ -251,7 +269,7 @@ async function navigate(route) {
         await screen.openFolder(route.path, route);
         next = screen;
       } else {
-        state=await api.work(library.session);
+        if(!route.fromDesk)state=await api.work(library.session);
         next = await workspaceView(library, route.path, ctx, route);
       }
     }
@@ -318,7 +336,7 @@ async function navigate(route) {
     if (route.kind!=='home') ctx.observeWorkspace(route.path);
     navigation(route.kind === 'note' ? 'desk' : route.kind);
     frame.inert = false;
-    if (sameScreen && previousFocus?.isConnected) previousFocus.focus({preventScroll:true});
+    if ((sameScreen || route.fromDesk && previousFocus===workspaceButton) && previousFocus?.isConnected) previousFocus.focus({preventScroll:true});
     else view.focus({preventScroll:true});
     next.mounted?.(route, sameScreen && !previousFocus?.isConnected);
     return true;

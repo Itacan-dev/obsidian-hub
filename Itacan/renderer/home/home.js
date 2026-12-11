@@ -17,23 +17,10 @@ import { resourceImage } from '../workspace/artwork.js';
 import { contextSearch } from '../ui/context-search.js';
 import { onContext } from '../ui/menu.js';
 import { attachFolder } from '../workspace/shared-folders.js';
+import { planMarker } from '../plan/marker.js';
 
 const byName=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
 
-function planTiers(ctx){
-  const tiers=new Map();
-  for(const entry of ctx.plans.current()?.entries || []){
-    if(entry.missing)continue;
-    if(entry.kind==='workspace'){tiers.set(entry.ref,0);continue;}
-    let owner;
-    if(entry.kind==='task'){
-      const task=ctx.tasks.find(entry.ref);
-      if(task && !task.done)owner=task.owner;
-    }else owner=entry.ref.split('/').slice(0,2).join('/');
-    if(owner && !tiers.has(owner))tiers.set(owner,1);
-  }
-  return tiers;
-}
 function libraryGuide() {
   const body = el('section','settings-fields');
   body.append(el('h3','type-section','Open or create'),el('p','','Choose an empty folder to start, or choose the folder containing itacan-library.json to open existing work. Projects hold your own work. Resources hold material you can reuse in Projects.'),
@@ -71,11 +58,8 @@ function cardState(tile,tier,ctx){
   face.querySelector('.card-plan-marker')?.remove();
   face.querySelector('.card-oath-state')?.remove();
   if(tier<2){
-    const text=tier===0?'Explicitly included in the active Plan':'Contains work included in the active Plan';
-    const marker=el('span','card-plan-marker');
-    marker.title=text;marker.setAttribute('aria-hidden','true');
-    if(tier===0)marker.append(icon('panelPlan'));
-    face.append(marker);description.push(text);
+    const marker=planMarker(tier===0?'direct':'indirect','card-plan-marker');
+    face.append(marker);description.push(marker.title);
   }
   if(oath && ctx.oathOwners().includes(tile.dataset.path) && ['active','rest'].includes(oath.status)){
     const text=oath.status==='rest'?'Oath rest':'Oathbound';
@@ -133,7 +117,7 @@ export function homeView(library, ctx) {
     projectGrid.scrollTo({left:0,top:0,behavior:'instant'});
     renderProjects();
   });
-  let tiers=planTiers(ctx);
+  let tiers=ctx.plans.workspaceTiers();
   const tier=path=>tiers.get(path) ?? 2;
   function sortedProjects(value){
     let items=inSavedOrder(library.projects.filter(p=>ctx.workspaces.status(p.path)===value),ctx.workspaces.projectOrder(value));
@@ -300,7 +284,7 @@ export function homeView(library, ctx) {
   return { root, mounted:calendar.goToToday, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
     progress.refresh(group);
     if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
-      tiers=planTiers(ctx);
+      tiers=ctx.plans.workspaceTiers();
       renderProjects();
       for(const tile of grid.children)cardState(tile,tier(tile.dataset.path),ctx);
       for(const control of extraButtons)control.disabled=!ctx.allowsPath(control.dataset.path);

@@ -20,6 +20,11 @@ function validName(value) {
   return value;
 }
 
+async function confirmReadableFile(file) {
+  const handle=await fs.open(file,'r');
+  await handle.close();
+}
+
 async function writableFile(file, data, mode) {
   const handle = await fs.open(file, 'wx', mode);
   try {
@@ -237,4 +242,4 @@ class Library {
   }
 }
 
-module.exports = { openLibrary, atomicReplace, imageTypes, validName, researchRoot, formerResearchRoot };
+module.exports = { openLibrary, atomicReplace, confirmReadableFile, imageTypes, validName, researchRoot, formerResearchRoot };

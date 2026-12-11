@@ -12,6 +12,7 @@ function droppedFiles(files) {
 contextBridge.exposeInMainWorld('itacan', {
   statisticsNotes: id => call('statistics-notes',id),
   work: id => call('work-read', id),
+  explorerPlanRelevance: (id,workspace) => call('explorer-plan-relevance',id,workspace),
   ...Object.fromEntries(['task','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox'].map(
     group=>[group,(id,action,data)=>call(group+'-operation',id,action,data)])),
   search:(id,request)=>call('search',id,request),
@@ -21,7 +22,7 @@ contextBridge.exposeInMainWorld('itacan', {
     return ()=>ipcRenderer.removeListener('search-matches',listener);
   },
   cancelSearch:(id,token)=>call('cancel-search',id,token),
-  documentPath:(id,file)=>call('document-path',id,file),
+  documentPath:(id,file,requireReadable=false)=>call('document-path',id,file,requireReadable),
   documentLink:(id,file)=>call('document-link',id,file),
   getDraft:(id,file)=>call('get-draft',id,file),
   putDraft:(id,file,draft)=>call('put-draft',id,file,draft),

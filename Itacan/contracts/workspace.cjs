@@ -19,4 +19,4 @@ function taskInWorkspace(state, owner, task) {
 function documentKind(path) {
   return /\.md$/i.test(path)?'note':/\.pdf$/i.test(path)?'pdf':'image';
 }
-module.exports = {includesPath,workspaceIncludes,workspaceContext,taskInWorkspace,documentKind};
+module.exports = {includesPath,physicalWorkspace,workspaceIncludes,workspaceContext,taskInWorkspace,documentKind};

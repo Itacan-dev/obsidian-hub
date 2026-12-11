@@ -1,7 +1,7 @@
 const { app, BrowserWindow, dialog, ipcMain, clipboard, Menu, nativeTheme, protocol, session, shell, powerMonitor } = require('electron');
 const fs = require('node:fs/promises');
 const path = require('node:path');
-const { openLibrary, atomicReplace, imageTypes } = require('./library.cjs');
+const { openLibrary, atomicReplace, confirmReadableFile, imageTypes } = require('./library.cjs');
 const { managedArtwork, artworkPath } = require('./category-artwork.cjs');
 
 const { LibrarySearch } = require('./search.cjs');
@@ -28,6 +28,7 @@ const publicDir = fromSource ? path.join(app.getAppPath(), 'build/app/public') :
 const types = { ...imageTypes, '.js': 'text/javascript', '.mjs':'text/javascript', '.bcmap':'application/octet-stream', '.pfb':'application/octet-stream', '.wasm':'application/wasm', '.bin':'application/octet-stream', '.icc':'application/octet-stream', '.otf':'font/otf', '.css': 'text/css', '.html': 'text/html', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf' };
 const csp = "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: itacan://image itacan://media; media-src 'self' itacan://audio; worker-src 'self'; font-src 'self' blob:; connect-src 'self' itacan://media; base-uri 'none'; form-action 'none'; frame-src 'none'";
 const { statisticsNotes } = require('./progress.cjs');
+const { explorerPlanRelevance } = require('./plan-relevance.cjs');
 const { LibraryWork } = require('./work.cjs');
 const { createItem, saveDocument, copyItem, moveItem, importFiles, captureFiles, resolveAttachment, fileText } = require('./files.cjs');
 let library;
@@ -272,9 +273,11 @@ async function start() {
     return target;
   });
   handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft));
-  handle('document-path',async (id,file)=>{
+  handle('document-path',async (id,file,requireReadable)=>{
     const selected = checked(id,file);
-    return selected.relativePath(await selected.documentPath(file));
+    const resolved=await selected.documentPath(file);
+    if(requireReadable)await confirmReadableFile(resolved);
+    return checked(id,file).relativePath(resolved);
   });
   handle('statistics-notes',async id=>{
     function permittedLibrary() {
@@ -322,6 +325,11 @@ async function start() {
   handle('file-text', (id, data) => fileText(currentWork(id), data));
   handle('resolve-attachment', (id, capture, parent, staged) => resolveAttachment(currentWork(id), capture, parent, staged));
   handle('entries', (id, folder, times) => readableSource(id,folder).entries(folder,2,times));
+  handle('explorer-plan-relevance',async(id,workspace)=>{
+    const selected=checked(id,workspace),generation=scopeGeneration;
+    const markers=await explorerPlanRelevance(visibleWork(work.latest),selected,workspace);
+    return library===selected && generation===scopeGeneration ? markers : [];
+  });
   handle('create', (id, parent, name, kind, text) => createItem(currentWork(id), parent, name, kind, text));
   handle('read-note', (id, file) => readableSource(id,file).readNote(file));
   handle('resolve-layout', (id, layout) => {

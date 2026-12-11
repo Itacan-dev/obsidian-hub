@@ -5,6 +5,12 @@ import { workspaceName, relativeFolders } from './context.js';
 import { fileFamily, treeLabels } from './tree-identity.js';
 import { treeNavigation } from './tree-navigation.js';
 import { addToCurrentPlan } from '../plan/plan-actions.js';
+import { paintExplorerMarker } from '../plan/marker.js';
+
+export function explorerScope(ctx) {
+  const oath=ctx.oaths.current();
+  return oath?.status==='active' ? JSON.stringify([oath.id,ctx.oathRoots(),oath.files]) : '';
+}
 
 export function filePlanCommand(ctx, entries, label) {
   const active=ctx.plans.current();
@@ -21,7 +27,7 @@ export function placements(ctx, entry, workspace) {
 }
 export function fileTree(ctx, workspace, {
   foldersOnly=false, expanded=[], selected, changed=()=>{}, activeFile, folderMenu,
-  fileDrag, folderOrder=[], reorderFolders, select=foldersOnly ? ctx.openFolder : null,
+  fileDrag, folderOrder=[], reorderFolders, onPlanChange, select=foldersOnly ? ctx.openFolder : null,
   label=workspaceName(workspace)+' files'
 } = {}) {
   const rail = el('aside','file-tree panel');
@@ -38,6 +44,7 @@ export function fileTree(ctx, workspace, {
   header.append(el('span','tree-label',workspaceName(workspace)));
   header.title = workspaceName(workspace);
   header.dataset.folder = workspace;
+  if(!foldersOnly)header.setAttribute('aria-description',(workspace.startsWith('Projects/')?'Project':'Resource')+' · Open workspace');
   fileDrag?.target(header,workspace);
   rail.append(header);
 
@@ -48,6 +55,25 @@ export function fileTree(ctx, workspace, {
   const session = ctx.library.session;
   let generation = 0, groupId = 0, disposed = false;
   const available = () => !disposed && ctx.library?.session===session && ctx.allowsPath(workspace);
+  let planLevels=new Map(),planRequest=0;
+  function paintPlan(container){
+    paintExplorerMarker(header,planLevels.get(workspace));
+    for(const row of container.querySelectorAll('[data-tree-path]')){
+      paintExplorerMarker(row,planLevels.get(row.dataset.treePath));
+    }
+  }
+  async function refreshPlan(){
+    const ticket=++planRequest;
+    let markers=[];
+    if(available() && ctx.plans.current()?.entries.length){
+      try {markers=await window.itacan.explorerPlanRelevance(session,workspace);}
+      catch(error){if(ticket===planRequest && available())report(error);}
+    }
+    if(ticket!==planRequest || disposed || ctx.library?.session!==session)return;
+    planLevels=new Map(available()?markers:[]);
+    paintPlan(tree);
+    onPlanChange?.(planLevels);
+  }
   let writing = Promise.resolve();
   function persist(values, update, save) {
     // Disclosure and order share one saved explorer record. A failed operation
@@ -285,6 +311,7 @@ export function fileTree(ctx, workspace, {
     const now = ctx.workspaces.attachments(workspace);
     if (now.length !== attachments.length || now.some((path,i)=>path!==attachments[i])) return;
     markCurrent(fragment);
+    paintPlan(fragment);
     navigation.replace(fragment);
   }
   function markCurrent(container) {
@@ -338,8 +365,9 @@ export function fileTree(ctx, workspace, {
   }
   filter.oninput = () => {searchDisclosure.clear();render().catch(report);};
   void render().catch(report);
+  void refreshPlan().catch(report);
   return {
-    root:rail,header,refresh:render,reveal,setSelected(path){selected=path;markCurrent(tree);},
+    root:rail,header,refresh:render,refreshPlan,reveal,setSelected(path){selected=path;markCurrent(tree);},
     clear(){++generation;navigation.replace(document.createDocumentFragment());},
     dispose(){disposed=true;++generation;}
   };
