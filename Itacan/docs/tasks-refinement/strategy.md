@@ -1,4 +1,17 @@
-# A proposed three-batch refinement
+# Approved four-batch Tasks strategy
+
+The [Product register](decisions.md) governs scope. Only T0 is authorized for production work in this review.
+
+| Batch | Boundary and dependency |
+|---|---|
+| **T0 · Task functionality simplification** | Apply 49D across the writer, editor, collections, Calendar and projections. Prove older records, current tasks, commitment scope and evidence before changing presentation. |
+| **T1 · Shared task anatomy, checklist, interactions and responsive layout** | Use the retained model. Coordinate control alignment, hierarchy and the 170/204 px rail case. Verify actual task, step and draft controls without changing desk geometry. |
+| **T2 · Tasks panel, Plan, grouping and passive representations** | Apply collection spacing and group breaks to the T1 face, then 24D and 45.1B to the appropriate collections. Verify ordinary and executing contexts, picker identity, continuing permissions and historical snapshots independently. |
+| **T3 · Task editor and reusable date/time anatomy** | Adopt 41D for Start and Due only. Keep the existing live draft, Save/Add transaction, validation, cancellation, failure recovery and one scroll region. |
+
+The earlier strategy below records the investigation reasoning. The approved sequence supersedes its ordering, scope and unselected options. In particular omit extra date stacks, repeat rules and Window ended tests from later anatomy work. T0 owns regression checks for their absence.
+
+## Original three-batch proposal
 
 **For Product discussion only.** The [49 decisions](decisions.md) and this sequence each require approval. The evidence supports one coordinated live-row change, a distinct panel and projection pass and an editor pass. There is one independently reproducible defect. If Product wants only that repair, scope it to the narrow case in #34 and the fit behavior in #11 without adopting the other recommendations.
 

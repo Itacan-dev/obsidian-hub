@@ -1,6 +1,30 @@
 # Tasks · Product decision register
 
-**Open for discussion. No option below has been approved or applied.** Reply by number and letter, a group at a time if useful. Bold names the suggested option. First resolve 1–14 against the [paired panels](comparisons/panels.png), then check the consequences in Steps and the editor. All sizes below are CSS px at Standard unless specified. Trial values are proposals. Every image shows the current applications.
+## Final Product decisions · 11 December 2026
+
+Product approved the [four-batch sequence](strategy.md) and the selections below. Only **T0** is commissioned for implementation now. This register takes precedence over the original recommendations, including their suggested trials. The comparative measurements, images and alternatives below describe the pre-T0 baseline.
+
+| Batch | Approved | Application |
+|---|---|---|
+| T0 | **49D** | Remove Until, Planned and recurring tasks. Keep the two retained endpoints, order, access and recorded work. |
+| T1 | **1B, 2A, 3B, 4B, 5A, 6B, 7A, 8A, 9A** | 16 px parent check in the existing 24 target with native shape and first-line alignment. Trial the approved +40 copy start. Keep a capped stripe, use stronger theme-specific non-text tones, retain completed styling and existing body/metadata roles. |
+| T1 | **10B, 11B, 12A, 13B, 14B** | Trailing description, local fit fallback and a readable route with destination priority. Restore the scoped 1 px sibling rule. See 49D for the limit on 12A. |
+| T1 | **15B, 16B, 17B, 18C, 19B, 21A** | Parent-axis disclosure, shared chevron and wider target, shallower guide, circular step checks and supporting type. Preserve mounted disclosure. 18C is a step-only exception to native parent paint with keyboard, contrast and forced-colour checks. |
+| T1 | **29C, 30B, 31B, 32A, 33B, 34B, 44A** | Hover preview plus explicit inline disclosure, edit via unused title-track space, subtle row hover, whole-route navigation, scoped pending guards, narrow desk fit and shared identity across live faces. |
+| T2 | **22A, 23B, 24D, 25A, 26B, 27B, 28B** | Retain header and body insets. Use 6/4 list padding, the group treatment below, one group boundary, reduced repeated metadata, consistent disclosure chevrons and a centered readable expanded width. |
+| T2 | **45A, 45.1B, 46B, 47B, 48A** | Keep compact spacing and omissions, suppress executing Plan stripes as specified below, omit redundant expanded membership, show passive importance on current candidates and keep Planner source access without inline completion. |
+| T3 | **20B, 35A, 36A, 37A, 38A, 39A, 40B, 41D, 42B, 43A** | Contextual reorder/remove with reserved space and a non-hover alternative, existing window identity and card, aligned live input, free entry order, clearer location cue, 32 px command trial, date/time anatomy below, multiline step readback and one body scroll. |
+
+### Superseding instructions
+
+- **24D · In Plan.** Use one continuous accent-coloured collection indicator matching ordinary importance stripe width. Suppress individual red/yellow marks inside the In Plan group. Keep importance values, ordering and editing. Restore per-task indicators in ordinary collections.
+- **41D · Date and time.** Establish the reusable control first in Add/Edit task. Lead with calendar or clock, place the value in the middle, and show a quiet trailing × when populated. Removing a time keeps its date. Removing a date clears both. Preserve native picker and accessibility behavior wherever possible. Update the draft immediately with only Add task or Save committing it. No local Apply, Cancel, Done or separate Clear buttons beneath specifications.
+- **45.1B · Execution.** Both compact and expanded executing Plan use the collection indicator in place of individual importance bars. The editor and passive Add to Plan candidates retain importance. This qualifies 5A, 6B, 7A, 44A and 45A and supersedes the earlier compact Plan stripe decision. No change to stored importance or commitment permissions.
+- **49D · Functionality.** Permanently remove both additional date/time pairs, the exclusively Until-based Window ended partition, repeat configuration, indicators and automatic successor generation. Preserve all existing occurrences as independent tasks, evidence and links. Keep dedicated Plans, Planner, Files relevance and Oaths. No conversion. **12A** loses its extra date stack, leaving Start/Due and range readability under **11B/34B**. **27B** now applies to Future and Completed only. **26B** keeps real due information. **38A, 40B and 41D** apply to the retained editor and four commands. **49D** replaces all recurrence presentation options. References to four date pairs, eligibility windows and successor generation in historical trials and proposed tests are superseded.
+
+## Original comparative register
+
+The original options and bold recommendations are retained for comparison. Read the approval table above for the chosen option. Dimensions use CSS pixels at Standard unless specified.
 
 [Measurements and matched views](README.md) · [Prototype paths](prototype-source.md) · [Standalone owners and prior approvals](standalone-owners.md) · [Suggested sequence](strategy.md)
 
