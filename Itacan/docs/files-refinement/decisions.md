@@ -2,9 +2,11 @@
 
 ## Product decision register
 
-Product approved all 28 choices. The table records the dispositions that govern implementation. The comparative investigation and its earlier recommendations follow for historical reference.
+**All 28 decisions are implemented, approved and closed.** The final column identifies the implementing batch. The comparative investigation and its earlier recommendations follow for historical reference.
 
-Product approved F1 at `32548dc` and F2 at `d1dcd07`, including 1B–4A, the contents-list part of 10C and 16B–26B. The chosen compact share is one third on both dashboards. F3 delivers 27C and 28B for final Product review. [F1 approval](f1/README.md) · [F2 approval and measurements](f2/README.md) · [F3 implementation and evidence](f3/README.md)
+Product approved F1 at `32548dc`, F2 at `d1dcd07` and F3 at `4d9f76a`. F3 applies the final 2B choice and completes 27C and 28B. The shared tree and contents revise SEL-04 locally. The disclosure target is a scoped BUTTON-04/07 exception. The dashboard keeps visual dividers and the desk retains independent rail sizing. [F1 approval](f1/README.md) · [F2 approval and measurements](f2/README.md) · [F3 approval and evidence](f3/README.md)
+
+Product retained the icons and their placement. Full timestamps consume substantial filename space at constrained widths (22B), and the contents marker sits close to Created (27C). Both observations are non-blocking. [Reference values and qualifications](../post-phase-7/README.md)
 
 | Decision | Approved treatment | Batch |
 | --- | --- | --- |
@@ -16,8 +18,8 @@ Product approved F1 at `32548dc` and F2 at `d1dcd07`, including 1B–4A, the con
 | 6B | Indent contents by 16 px per level, tighten in narrow trees and align each guide under its parent disclosure. | F1 |
 | 7B | Give known leaves an inert disclosure slot. Determine eligible children for the consuming tree and distinguish an unreadable branch. | F1 |
 | 8B | Use independent official open/closed folder drawings according to disclosure. Keep the table's folder drawing closed. | F1 |
-| 9B | Use a 24 × 32 px disclosure target, 14 px disclosure and 17 px object glyphs, and an initial 6 px icon-to-name gap. | F1 |
-| 10C | One rounded surface, neutral hover, restrained current tint, ordinary text and object colours, no stripe, and a distinct 2 px keyboard focus outline. Correct selected-file background precedence in F2. | F1 tree, F2 table |
+| 9B | Use a 24 × 32 px disclosure target, 14 px disclosure and 17 px object glyphs, and a 6 px icon-to-name gap. | F1 |
+| 10C | One rounded surface, neutral hover, restrained current tint, ordinary text and object colours, no stripe, and a distinct 2 px keyboard focus outline. The selected-file background takes precedence over hover. | F1 tree, F2 table |
 | 11B | Reveal the trailing root display-order handle on hover or focus. Preserve pointer and keyboard ordering, persistence, rollback and focus. | F1 |
 | 12B | Name attached folders first, then show muted Resource origin. Disambiguate with ancestry and retain the complete physical path and logical Project doorway. | F1 |
 | 13B | Reveal only necessary ancestors on explicit navigation. Preserve other branches, deliberate collapse and scroll. | F1 |

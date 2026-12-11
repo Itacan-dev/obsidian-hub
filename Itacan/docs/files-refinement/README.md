@@ -1,6 +1,8 @@
 # Files panel · comparative Product review
 
-Product approved the 28 decisions, the F1 tree and the F2 dashboard explorer. Both compact dashboards now use the tested one-third tree. F3 implements active Plan indicators and desk return selection and awaits final Product review. The comparison below preserves both renderers at investigation time. [Decision register](decisions.md) · [F1 approval and evidence](f1/README.md) · [F2 approval and width comparison](f2/README.md) · [F3 renderer gallery and results](f3/README.md)
+**F1, F2 and F3 are closed.** Product approved the implementations, visual presentation and reported verification for all 28 decisions. Project and Resource use a one-third compact tree, a 25% expanded tree and a 32% expanded preview. The final indicators and return selection are approved at `4d9f76a`. The comparison below preserves both renderers at investigation time. [Final register](decisions.md) · [F1 approval and evidence](f1/README.md) · [F2 approval and width comparison](f2/README.md) · [F3 approval and renderer gallery](f3/README.md) · [Consolidated baseline](../post-phase-7/README.md)
+
+## Original investigation
 
 **Recommendation. Start with the folder tree and the reading order inside the explorer.** Keep the standalone creation/expansion header, the actionable workspace identity, the relative route and the logical Project context for attached files. The largest differences in the prototype are inside that frame: leaf folders leave a quiet, aligned disclosure slot; vertical guides explain depth; a folder has one hover/selection surface; its icon shows disclosure state. These differences remain visible at matched widths even though the two renderers already use the same 14 px chevrons and 17 px object icons.
 

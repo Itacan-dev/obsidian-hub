@@ -2,6 +2,12 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Post-Phase 7 reference values
+
+Product approved and closed F1–F3, including the visual presentation and reported verification at `4d9f76a`. All 28 decisions are implemented. Keep the one-third compact tree and the expanded 25% tree and 32% preview. The 16 px direct glyph or 7 px dot sits at the trailing edge with 4 px leading clearance and 0 px extra end inset. Full timestamps cost filename space on narrow screens and the marker sits close to Created. Product retained both treatments. [Final decisions](files-refinement/decisions.md) · [Consolidated evidence](post-phase-7/README.md)
+
+The owner's manual calibration supersedes earlier reference values in these scopes. ICON-01/02/06 use the complete pinned Lucide 1.90.0 catalogue, 83 semantic assignments and separate 18 px panel and 44 px window identities. B1 and TYPO-02/03 use a scalable 18 px panel title. B2 extends SPACE-02 with a 0 px gap between trailing button boxes and a derived 8 px offset, giving 6 px inner edge clearance. B3 centers Project status where space permits. C6 uses the width-driven annual plot with a 9 px floor, uncapped default, 1 px cell gap and 16 px list clearance. [Current mappings](icon-refinement/intents.md) · [Manual guide](ui.md)
+
 ## Files and document desk folder trees
 
 F1 received final Product approval at `32548dc`, including hierarchical keyboard navigation, disclosure and its geometry. Retain 16 px ordinary and 12 px constrained indentation, a 14 px disclosure glyph, a 17 px object glyph and a 6 px icon-to-name gap. The guides and rounded states keep their F1 calibration. [F1 approval and evidence](files-refinement/f1/README.md)
@@ -120,7 +126,7 @@ Library switching uses Settings → Files & Data. Individual attachments use the
 
 ## Phase 5.2 dashboard panel headers
 
-**Product approved the implementation on 5 December 2026.** Retain the current panel-header appearance, six semantic icon mappings, separator dimensions and responsive behavior on Home, Project and Resource. Product subsequently approved the 376 / 460 px reference tracks in Phase 6.3c. [Command matrix, screenshots and measurements](phase-5/implementation-5-2/README.md)
+**Product approved the implementation on 5 December 2026.** The original header construction, separator dimensions and responsive behavior apply on Home, Project and Resource. The post-Phase 7 values above govern typography, icon assignments and action placement. Product approved the 376 / 460 px reference tracks in Phase 6.3c. [Command matrix, screenshots and measurements](phase-5/implementation-5-2/README.md)
 
 | Convention | Current application |
 | --- | --- |

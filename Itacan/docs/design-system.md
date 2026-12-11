@@ -26,6 +26,8 @@ The tree derives its browsing label, attachment qualifier and file family from t
 
 ## Dashboard Files explorer
 
+The [closed Files decisions](files-refinement/decisions.md) set one third for the compact tree and 25% / 32% for the expanded tree and preview. The three inputs share the dashboard explorer owner. The 27C marker sits on the trailing edge of the identity or tree row and inside the final date cell of a contents row. It keeps both date columns aligned with their headings. [Reference dimensions](ui.md#adjust-dashboard-files)
+
 Project and Resource share the explorer in `workspaceView`. Its CSS subgrid aligns each visible pane's identity, rule and body. When a pane moves below the others it takes its heading and rule with it. The contents region uses one column declaration for headings and rows. Its horizontal viewport includes the sort controls and list together. The list owns vertical scrolling and supplies its actual scrollbar gutter to the headings and pane minimum. The existing resize observer reads the computed minimum and selects the layout. The desk retains its own rail sizing. [Explorer layout](../renderer/workspace/workspace.css) · [Responsive owner and selection](../renderer/workspace/workspace.js)
 
 The contents view uses the same physical-entry classification and collision handling as the tree. Sorting, activation, operations and permissions continue to take physical entries. The logical workspace owns the breadcrumb root and the session preview override. A selection of several items invalidates the previous preview request and displays its count. The existing preview reader still owns bounded reads, permission checks, image URLs and cleanup. An overflowing heading reveals the filename on keyboard focus within its own pane. [Browsing identities](../renderer/workspace/tree-identity.js) · [Reader and heading](../renderer/workspace/file-preview.js) · [Manual adjustment paths](ui.md#adjust-dashboard-files)
@@ -89,6 +91,10 @@ For a visible center, the single-row width required is its natural width plus tw
 The shared header owns its inset horizontal rule and the clearance to the body. The Files browser starts at that seam. Its tree divider and row separators retain their own geometry. The existing card-driven tracks accommodated the measured header cost on all three dashboards. Product approved the Phase 5.1 shell and idle bar. Product subsequently approved the 376 / 460 px reference tracks at the Phase 6.3c review. [Measurements and screenshots](phase-5/implementation-5-2/README.md) · [Adjustment guide](ui.md#adjust-dashboard-panel-headers)
 
 The post-Phase 7 calibration extends the [Phase 5.2 decision](phase-5/decisions.md). Foundations supply the new 18 px type step and the theme assigns it to the panel role. Shared CSS owns the independent 18 px identity glyph, 0 px action gap and trailing offset derived from the inset and top clearance. Identity spacing and rule geometry retain their own values. The Project status group belongs to the inner Workspaces heading in Home CSS, where a three-track grid protects the label and centers the choices as space permits. Resources keeps its separate trailing disclosure. [Panel controls](ui.md#adjust-dashboard-panel-headers) · [Project status](ui.md#adjust-project-and-resource-cards)
+
+## Annual Progress sizing
+
+All three dashboards use the same seven-row grid. [Heatmap CSS](../renderer/progress/heatmap.css) divides the content width remaining after weekday labels and gaps by the actual week count. Its square has a 9 px floor, a removable maximum and 1 px gaps. Safe centering includes labels and falls back to the start at overflow. [Progress CSS](../renderer/progress/progress.css) gives the annual plot its natural height, then `--s4` clearance and the balance to the independently scrolling reports. The rolling 30-day view retains its separate size calculation. [Measurements](annual-progress/README.md)
 
 ## Phase 5.3 working-window chrome
 
