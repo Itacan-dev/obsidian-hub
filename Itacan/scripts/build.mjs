@@ -1,5 +1,14 @@
 import { build } from 'esbuild';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
+import { iconNames } from '../renderer/ui/icon-names.mjs';
+
+// Catch a typo even when its feature is closed, before replacing the previous build.
+const iconModules = new Set(await readdir('node_modules/lucide/dist/esm/icons'));
+for (const [intent, name] of Object.entries(iconNames)) {
+  if (name === 'index' || !iconModules.has(name + '.mjs')) {
+    throw new Error('Unavailable Lucide icon "' + name + '" for "' + intent + '". Check renderer/ui/icon-names.mjs against the installed lucide version.');
+  }
+}
 
 const out = 'build/app';
 await rm(out, { recursive: true, force: true });

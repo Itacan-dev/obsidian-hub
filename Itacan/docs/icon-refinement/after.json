@@ -1,0 +1,14 @@
+{
+  "sizes": {
+    "total": 9981930,
+    "rendererJs": 2466322,
+    "css": 115807,
+    "notices": 55782
+  },
+  "homeReadyMs": [
+    357,
+    307,
+    287
+  ],
+  "medianMs": 307
+}

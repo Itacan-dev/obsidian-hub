@@ -1,0 +1,209 @@
+{
+  "themes": {
+    "light": {
+      "settings": [
+        "dismissWindow",
+        "windowSettings"
+      ],
+      "home": [
+        "add",
+        "discloseClosed",
+        "discloseOpen",
+        "expandPanel",
+        "inbox",
+        "logProgress",
+        "nextPeriod",
+        "oath",
+        "panelCalendar",
+        "panelPlan",
+        "panelProgress",
+        "panelTasks",
+        "panelWorkspaces",
+        "previousPeriod",
+        "quickAdd",
+        "settings",
+        "taskDescription"
+      ],
+      "bottom-bar": [
+        "inbox",
+        "logProgress",
+        "oath",
+        "quickAdd",
+        "settings"
+      ],
+      "quick-add": [
+        "appendToNote",
+        "captureTask",
+        "chooseCaptureFiles",
+        "createNote",
+        "dismissWindow",
+        "fileAttachments",
+        "windowQuickAdd"
+      ],
+      "workspace": [
+        "add",
+        "expandPanel",
+        "file",
+        "folder",
+        "inbox",
+        "logProgress",
+        "nextPeriod",
+        "note",
+        "oath",
+        "panelFiles",
+        "panelProgress",
+        "panelTasks",
+        "previousPeriod",
+        "quickAdd",
+        "settings",
+        "sortAscending",
+        "taskDescription"
+      ],
+      "desk": [
+        "add",
+        "closeDocument",
+        "createFolder",
+        "file",
+        "folder",
+        "hideRail",
+        "inbox",
+        "logProgress",
+        "note",
+        "oath",
+        "panelTasks",
+        "quickAdd",
+        "settings",
+        "taskDescription"
+      ],
+      "commandMeasurement": {
+        "glyph": 16,
+        "target": 36,
+        "gap": "8px",
+        "weight": "2px",
+        "colourMatches": true,
+        "centred": true
+      },
+      "lab": [
+        "add",
+        "appendToNote",
+        "closeDocument",
+        "createFolder",
+        "createNote",
+        "discloseClosed",
+        "discloseOpen",
+        "dismissWindow",
+        "file",
+        "folder",
+        "hideRail",
+        "note",
+        "openItem",
+        "previousPeriod",
+        "showRail",
+        "sortFiles"
+      ]
+    },
+    "dark": {
+      "settings": [
+        "dismissWindow",
+        "windowSettings"
+      ],
+      "home": [
+        "add",
+        "discloseClosed",
+        "discloseOpen",
+        "expandPanel",
+        "inbox",
+        "logProgress",
+        "nextPeriod",
+        "oath",
+        "panelCalendar",
+        "panelPlan",
+        "panelProgress",
+        "panelTasks",
+        "panelWorkspaces",
+        "previousPeriod",
+        "quickAdd",
+        "settings",
+        "taskDescription"
+      ],
+      "bottom-bar": [
+        "inbox",
+        "logProgress",
+        "oath",
+        "quickAdd",
+        "settings"
+      ],
+      "quick-add": [
+        "appendToNote",
+        "captureTask",
+        "chooseCaptureFiles",
+        "createNote",
+        "dismissWindow",
+        "fileAttachments",
+        "windowQuickAdd"
+      ],
+      "workspace": [
+        "add",
+        "expandPanel",
+        "file",
+        "folder",
+        "inbox",
+        "logProgress",
+        "nextPeriod",
+        "note",
+        "oath",
+        "panelFiles",
+        "panelProgress",
+        "panelTasks",
+        "previousPeriod",
+        "quickAdd",
+        "settings",
+        "sortAscending",
+        "taskDescription"
+      ],
+      "desk": [
+        "add",
+        "closeDocument",
+        "createFolder",
+        "file",
+        "folder",
+        "hideRail",
+        "inbox",
+        "logProgress",
+        "note",
+        "oath",
+        "panelTasks",
+        "quickAdd",
+        "settings",
+        "taskDescription"
+      ],
+      "commandMeasurement": {
+        "glyph": 16,
+        "target": 36,
+        "gap": "8px",
+        "weight": "2px",
+        "colourMatches": true,
+        "centred": true
+      },
+      "lab": [
+        "add",
+        "appendToNote",
+        "closeDocument",
+        "createFolder",
+        "createNote",
+        "discloseClosed",
+        "discloseOpen",
+        "dismissWindow",
+        "file",
+        "folder",
+        "hideRail",
+        "note",
+        "openItem",
+        "previousPeriod",
+        "showRail",
+        "sortFiles"
+      ]
+    }
+  },
+  "errors": []
+}

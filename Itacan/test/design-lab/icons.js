@@ -28,13 +28,13 @@ export function showIcons(host) {
     cell.append(el('strong','',intent),control,output);
     grid.append(cell);
     metrics.push(()=>{
-      const svg=control.querySelector('svg'), path=svg.firstElementChild, g=svg.getBoundingClientRect(),t=control.getBoundingClientRect();
+      const svg=control.querySelector('svg'), g=svg.getBoundingClientRect(),t=control.getBoundingClientRect();
       if(!g.width)return;
-      const shape=path.getBBox(),m=path.getScreenCTM(), scale=Math.hypot(m.a,m.b);
-      const cs=getComputedStyle(control), units=parseFloat(getComputedStyle(path).strokeWidth);
+      const shape=svg.getBBox(),m=svg.getScreenCTM(), scale=Math.hypot(m.a,m.b);
+      const cs=getComputedStyle(control), units=parseFloat(getComputedStyle(svg).strokeWidth);
       const range=new Range(); range.selectNodeContents(control.lastChild);
       const gap=text?' · gap '+(range.getBoundingClientRect().left-g.right).toFixed(1):'';
-      output.textContent=svg.dataset.iconRole+' · SVG '+g.width+' · path '+(shape.width*scale).toFixed(1)+' × '+(shape.height*scale).toFixed(1)+' · stroke '+units+' → '+(units*scale).toFixed(2)+' px · target '+t.width.toFixed(1)+' × '+t.height.toFixed(1)+gap;
+      output.textContent=svg.dataset.iconRole+' · SVG '+g.width+' · drawing '+(shape.width*scale).toFixed(1)+' × '+(shape.height*scale).toFixed(1)+' · stroke '+units+' → '+(units*scale).toFixed(2)+' px · target '+t.width.toFixed(1)+' × '+t.height.toFixed(1)+gap;
       for(const side of ['Top','Right','Bottom','Left'])control.style.setProperty('--slot-'+side.toLowerCase(),cs['padding'+side]);
     });
   }
@@ -42,7 +42,7 @@ export function showIcons(host) {
   section.append(grid,button('Inspect destructive confirmation',()=>confirmAction('Discard sample?', 'Synthetic icon specimen.', 'Discard',{destructive:true})));
   const captures=el('details'), image=el('img');
   image.src='icon-consumers.png';image.alt='Production captures of document tab, file tree, task properties and Quick Add tiles in Classic Dark.';
-  captures.append(el('summary','','Production component captures · Classic Dark'),image);
+  captures.append(el('summary','','Historical Phase 4E captures · Classic Dark'),image);
   section.append(captures);host.append(section);
   const observer=new ResizeObserver(()=>metrics.forEach(measure=>measure()));
   for(const control of grid.querySelectorAll('button,svg'))observer.observe(control);

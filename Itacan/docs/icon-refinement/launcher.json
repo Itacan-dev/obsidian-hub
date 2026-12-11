@@ -1,0 +1,18 @@
+{
+  "launcher": "Open Itacan.cmd",
+  "freshProfile": true,
+  "offlineHome": true,
+  "externalRequests": [],
+  "licenseIncluded": true,
+  "served": {
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "app.js": "c3ecb70099b21ee857161f7a7e4e5a7da913a6c638f8dc357a808c91cebd3324",
+    "app.css": "bf897eea9558293aaee043e491ca6bbe9ad85b337c9210fa16b7cf8997699fd2",
+    "chunks/chunk-P4FQVD6K.js": "13519625e1a05d4d22cf01e7640c0c81c52168177cc8d75e27e4fbc0bf2e1124",
+    "chunks/chunk-XBT2YOK4.js": "f141cfd08d3a8be2e3d7cada87a54117fcc455ea97e9dc42de89494c94b77d6b",
+    "chunks/chunk-AVR7YIHT.js": "4002122eda49db6367a58465be5bc67a13cfb0f3f7247e51777dff134636fb18",
+    "chunks/chunk-DCANE7XH.js": "9dbaaa1b267ebd74b96fc498735a78d76804f1e96e532871291c937cf83694e7",
+    "chunks/chunk-OBTEUX5S.js": "4f216d6eb587774c01f32b2a57b8f29120714467b57cbd10cf39f777540f19f3"
+  },
+  "matchingBuildFiles": 16
+}

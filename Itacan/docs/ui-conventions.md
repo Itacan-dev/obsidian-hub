@@ -176,12 +176,12 @@ On 3 December 2026, product confirmed final visual approval after reviewing all 
 
 | ID | Owner and rule | Verification |
 | --- | --- | --- |
-| ICON-01 | The local catalogue and intent mapping in [elements.js](../renderer/ui/elements.js) resolve each application glyph to one validated drawing and semantic role. | Mapping and path substitutions exercise independent operations sharing a drawing. |
+| ICON-01 | Features request a semantic intent. [icon-names.mjs](../renderer/ui/icon-names.mjs) assigns its official Lucide name. The [factory](../renderer/ui/elements.js) applies its independent size role and renders the complete local definition. | Verify the official geometry, name resolution, target and role. [Post-Phase 7 evidence](icon-refinement/README.md) |
 | ICON-02 | [Foundations](../renderer/ui/foundations.css) own ordinary 16, compact 14, object 17 and disclosure 14 px and the 2-unit stroke. [Shared CSS](../renderer/ui/shared.css) applies proportional stroke, currentColor, round caps/joins and no fill on a 24-unit grid. | Measure the SVG viewport and transformed stroke separately in all preference combinations. |
 | ICON-03 | The command or row owns the target, alignment and gaps. File tools, dialog and tab close, rail, calendar navigation, checkbox and resize regions retain their component geometry. | Check actual bounds, 8 px ordinary gap and centered 14 px cross inside the 24 px tab control. |
 | ICON-04 | Glyphs inherit component paint. Card arrows use supporting text. Existing domain and focus roles retain their owners. | Classic appearance and contrast matrix, default and Blue accent, real commands. |
 | ICON-05 | The interactive owner supplies its name, state, keyboard behavior and tooltip where applicable. Redundant SVG is hidden from the accessibility tree. Geometry stays fixed across preferences. | Actual AX snapshots, expanded/collapsed, disabled, focus, period and rail transitions. |
-| ICON-06 | Maintainers edit each family, weight, mapping or path once. Native, editor, artwork, chart and deferred typographic exceptions remain documented with the implementation. | Seven reversible trials, isolated laboratory and mounted consumers. |
+| ICON-06 | Select any icon in the pinned vanilla Lucide catalogue by editing one mapping value. This supersedes editing locally drawn paths under ICON-01 and ICON-06. Shared weight, role dimensions and scoped exceptions retain their owners. | [Adjustment workflow](ui.md#adjust-iconography) · [Consumer index](icon-refinement/intents.md) · [Reversible substitutions](icon-refinement/trials.json) |
 
 ## Approved boundary geometry
 

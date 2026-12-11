@@ -87,4 +87,6 @@ These checks cover representative Windows Electron rendering and Chromium access
 
 ## Repeat the implementation checks
 
+The following commands describe the Phase 4E source and its local drawings as preserved in Git history. For the current official Lucide catalogue, use the [post-Phase 7 verification record](../../icon-refinement/README.md).
+
 From the repository root, run `npm run build`, then `node docs/baselines/0.4.0-internal.1/capture.mjs docs/phase-4e/implementation-review --icons` and `node test/icon-source-trials.mjs`. The latter runs isolated temporary builds. The retained before measurements and native-scale source crops come from the pre-change renderer using the same fixture. To repeat that side with a saved old bundle, set `ITACAN_ICON_APP` to its canonical absolute directory and `ITACAN_ICON_TRIAL` to `before` for the capture invocation. Rebuild the comparison and consumer crops with `python docs/phase-4e/implementation-review/sheets.py`. Run `npm run test:design-lab` for the appearance matrix. Setting `ITACAN_ICON_EVIDENCE` to the review directory also records the two laboratory screenshots.

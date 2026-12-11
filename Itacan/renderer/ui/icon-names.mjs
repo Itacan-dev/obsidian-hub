@@ -1,0 +1,94 @@
+// Choose an official Lucide kebab-case name independently for each intent.
+export const iconNames = {
+  // Dashboard panels
+  panelCalendar: 'calendar-days',
+  panelPlan: 'goal',
+  panelTasks: 'list-todo',
+  panelWorkspaces: 'folder-kanban',
+  panelProgress: 'rocket',
+  panelFiles: 'folder-tree',
+  expandPanel: 'maximize-2',
+  collapsePanel: 'minimize-2',
+
+  // Bottom-bar actions
+  oath: 'shield-user',
+  quickAdd: 'zap',
+  inbox: 'inbox',
+  logProgress: 'clipboard-pen',
+  settings: 'settings',
+
+  // Working windows
+  windowTask: 'list-todo',
+  windowName: 'file-pen',
+  windowOath: 'shield-user',
+  windowPlanner: 'goal',
+  windowPlanPicker: 'list-plus',
+  windowProject: 'folder-plus',
+  windowProjectCategory: 'folder-kanban',
+  windowInbox: 'inbox',
+  windowStatistics: 'chart-no-axes-column',
+  windowQuickAdd: 'zap',
+  windowLocation: 'folder',
+  windowFilePreview: 'file',
+  windowReport: 'clipboard-check',
+  windowSettings: 'settings',
+  dismissWindow: 'x',
+
+  // File and folder identities
+  folder: 'folder',
+  note: 'file-text',
+  file: 'file',
+  capturedImage: 'image',
+  capturedTable: 'table',
+  capturedPdf: 'file-type',
+
+  // Navigation and disclosure
+  openItem: 'arrow-right',
+  pathSeparator: 'chevron-right',
+  previousPeriod: 'chevron-left',
+  nextPeriod: 'chevron-right',
+  discloseClosed: 'chevron-right',
+  discloseOpen: 'chevron-down',
+  backToItems: 'chevron-left',
+  closeDocument: 'x',
+  showRail: 'panel-left-open',
+  hideRail: 'panel-left-close',
+
+  // Task properties and actions
+  setDate: 'calendar',
+  importance: 'flag',
+  description: 'text-align-start',
+  taskDescription: 'info',
+  recurrence: 'repeat',
+  taskConfigured: 'check',
+  removeTaskStep: 'x',
+
+  // Plans and Oaths
+  planFinished: 'check',
+  planHistory: 'calendar-days',
+  planScheduled: 'timer',
+  deletePlan: 'trash',
+  removePlanItem: 'x',
+  editPlan: 'file-pen',
+  oathDuration: 'timer',
+  oathConditions: 'shield-user',
+  oathEnding: 'check',
+  oathDeclaration: 'scroll',
+
+  // File, capture and list commands
+  add: 'plus',
+  createNote: 'file-plus',
+  createFolder: 'folder-plus',
+  appendToNote: 'file-pen',
+  chooseCaptureFiles: 'paperclip',
+  fileAttachments: 'folder-input',
+  filterCaptures: 'funnel',
+  sortCaptures: 'arrow-up-down',
+  captureTask: 'list-todo',
+  discardStagedAttachment: 'x',
+  deselectInboxAttachment: 'x',
+  sortFiles: 'arrow-up-down',
+  currentSort: 'check',
+  sortAscending: 'arrow-up',
+  sortDescending: 'arrow-down',
+};

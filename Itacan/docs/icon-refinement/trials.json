@@ -1,0 +1,18 @@
+{
+  "canonicalDefinitions": 2181,
+  "diagnostic": "Unavailable Lucide icon \"absent-itacan-test\" for \"quickAdd\". Check renderer/ui/icon-names.mjs against the installed lucide version.",
+  "intents": 76,
+  "invalidBuild": "Rejected noncanonical maximize2 before replacing the build",
+  "swaps": {
+    "quickAdd": "bird",
+    "panelPlan": "atom",
+    "panelCalendar": "person-cycling"
+  },
+  "unaffected": "windowQuickAdd",
+  "restored": [
+    "quickAdd",
+    "panelPlan",
+    "panelCalendar",
+    "windowQuickAdd"
+  ]
+}
