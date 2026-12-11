@@ -1,0 +1,21 @@
+{
+  "section": "handoff",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "3d697ec50f0e097db9cd0795d382767789579e63e8e7b19a75908602a9668890",
+    "app.css": "ead7a3bff26c5147aa1814dca1ec35cc68d266970882541ef345f5ce3ab9792b",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "planGlyph": "clipboard-list",
+  "coverage": {
+    "activePrivateDenied": true,
+    "continuingPrivateDenied": true,
+    "continuedPlan": "920a2332-615f-4256-b6bf-676cd2d57a1c",
+    "updatedPlan": "1b8d5a17-fdaf-4a31-adaa-089a001af3df",
+    "retainedPledge": true,
+    "restrictedDeskDisposed": true,
+    "staleSelectionAbsent": true,
+    "newFileDirect": true
+  },
+  "pageErrors": []
+}

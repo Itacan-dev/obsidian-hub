@@ -1,0 +1,3403 @@
+{
+  "section": "visual",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "3d697ec50f0e097db9cd0795d382767789579e63e8e7b19a75908602a9668890",
+    "app.css": "ead7a3bff26c5147aa1814dca1ec35cc68d266970882541ef345f5ce3ab9792b",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "planGlyph": "clipboard-list",
+  "calibration": {
+    "light": {
+      "reference": {
+        "icon": 16,
+        "dot": 7,
+        "gap": 4,
+        "endInset": 0,
+        "dateClear": 4.015625,
+        "clearRowWidth": 566.234375,
+        "clearMarkers": 0,
+        "rowHeights": [
+          37.296875,
+          37.296875,
+          37.296875
+        ],
+        "dateWidths": [
+          120,
+          120
+        ],
+        "treeRow": 32,
+        "treeWidth": 291.09375
+      },
+      "trial": {
+        "icon": 20,
+        "dot": 9,
+        "gap": 8,
+        "endInset": 4,
+        "dateClear": 27.765625,
+        "clearRowWidth": 566.234375,
+        "clearMarkers": 0,
+        "rowHeights": [
+          50.59375,
+          50.59375,
+          37.296875
+        ],
+        "dateWidths": [
+          120,
+          120
+        ],
+        "treeRow": 32,
+        "treeWidth": 291.09375
+      },
+      "accessibility": {
+        "Long-term canopy observations and seasonal changes at the northern boundary.md": {
+          "role": "option",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        "Survey notes.md": {
+          "role": "option",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      }
+    },
+    "dark": {
+      "reference": {
+        "icon": 16,
+        "dot": 7,
+        "gap": 4,
+        "endInset": 0,
+        "dateClear": 4.015625,
+        "clearRowWidth": 566.234375,
+        "clearMarkers": 0,
+        "rowHeights": [
+          37.296875,
+          37.296875,
+          37.296875
+        ],
+        "dateWidths": [
+          120,
+          120
+        ],
+        "treeRow": 32,
+        "treeWidth": 291.09375
+      },
+      "trial": {
+        "icon": 20,
+        "dot": 9,
+        "gap": 8,
+        "endInset": 4,
+        "dateClear": 27.765625,
+        "clearRowWidth": 566.234375,
+        "clearMarkers": 0,
+        "rowHeights": [
+          50.59375,
+          50.59375,
+          37.296875
+        ],
+        "dateWidths": [
+          120,
+          120
+        ],
+        "treeRow": 32,
+        "treeWidth": 291.09375
+      },
+      "accessibility": {
+        "Long-term canopy observations and seasonal changes at the northern boundary.md": {
+          "role": "option",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        "Survey notes.md": {
+          "role": "option",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      }
+    }
+  },
+  "tableOverflow": {
+    "light": 66,
+    "dark": 66
+  },
+  "screens": {
+    "light-hover-reorder": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            288.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            741.22,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            755.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-project-compact": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            741.22,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            755.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-project-expanded": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            741.72,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            756.36,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-focused-file": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            77.89
+          ],
+          "marker": [
+            913.09,
+            660.27,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            782.31,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            796.95,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-attachment": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            592.53,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            607.17,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-desk": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "panes": null,
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            192.38,
+            16,
+            179.25,
+            36
+          ],
+          "marker": [
+            342.63,
+            26,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Project · Open workspace. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            21,
+            196.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            208.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            21,
+            292.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            304.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            21,
+            324.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            336.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers/Field protocol.md. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            21,
+            356.3,
+            507,
+            32
+          ],
+          "marker": [
+            508,
+            364.3,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Resources/Research/Papers/Reference notes.md. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-returned": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            592.03,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            606.67,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-resource-compact": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Resources/Research",
+          "level": "indirect",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            323.09,
+            525.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            592.03,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            606.67,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-resource-expanded": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Light",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Resources/Research",
+          "level": "indirect",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            364.75,
+            526.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            592.53,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            607.17,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-constrained": {
+      "viewport": [
+        460,
+        1400
+      ],
+      "theme": "Classic Light",
+      "layout": "stacked",
+      "width": 383,
+      "panes": [
+        383,
+        383,
+        383
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            31,
+            464.36,
+            383,
+            36
+          ],
+          "marker": [
+            390,
+            474.36,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            31,
+            541.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            553.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            31,
+            573.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            585.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            31,
+            605.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            617.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            31,
+            637.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            649.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            31,
+            733.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            745.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            31,
+            810.36,
+            434.39,
+            291.73
+          ],
+          "marker": [
+            441.39,
+            947.72,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            31,
+            1187.47,
+            434.39,
+            42.69
+          ],
+          "marker": [
+            450.39,
+            1204.81,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "light-constrained-markers": {
+      "viewport": [
+        460,
+        1400
+      ],
+      "theme": "Classic Light",
+      "layout": "stacked",
+      "width": 383,
+      "panes": [
+        383,
+        383,
+        383
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            31,
+            464.36,
+            383,
+            36
+          ],
+          "marker": [
+            390,
+            474.36,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            31,
+            541.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            553.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            31,
+            573.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            585.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            31,
+            605.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            617.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            31,
+            637.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            649.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            31,
+            733.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            745.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            -35,
+            810.36,
+            434.39,
+            42.69
+          ],
+          "marker": [
+            375.39,
+            823.2,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(101, 64, 189)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            -35,
+            938.42,
+            434.39,
+            60.41
+          ],
+          "marker": [
+            384.39,
+            964.63,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(120, 80, 203)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-hover-reorder": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            288.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            741.22,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            755.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-project-compact": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            741.22,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            755.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-project-expanded": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            741.72,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            756.36,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-focused-file": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            77.89
+          ],
+          "marker": [
+            913.09,
+            660.27,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            782.31,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            796.95,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-attachment": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            355.75,
+            521.53,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            601.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            633.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            665.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            793.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            592.53,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            607.17,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-desk": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "panes": null,
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            192.38,
+            16,
+            179.25,
+            36
+          ],
+          "marker": [
+            342.63,
+            26,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Project · Open workspace. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            21,
+            196.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            208.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            21,
+            292.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            304.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            21,
+            324.3,
+            507,
+            32
+          ],
+          "marker": [
+            517,
+            336.8,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers/Field protocol.md. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            21,
+            356.3,
+            507,
+            32
+          ],
+          "marker": [
+            508,
+            364.3,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Resources/Research/Papers/Reference notes.md. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-returned": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            314.09,
+            521.03,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            47,
+            588.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            600.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            47,
+            620.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            632.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            47,
+            652.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            664.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            780.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            792.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            592.03,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            606.67,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-resource-compact": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 873.328125,
+      "panes": [
+        291.09,
+        582.23
+      ],
+      "markers": [
+        {
+          "path": "Resources/Research",
+          "level": "indirect",
+          "row": [
+            47,
+            511.03,
+            291.09,
+            36
+          ],
+          "marker": [
+            323.09,
+            525.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            684.03,
+            276.09,
+            32
+          ],
+          "marker": [
+            312.09,
+            696.53,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            339.09,
+            592.03,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            890.33,
+            606.67,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            339.09,
+            629.33,
+            566.23,
+            37.3
+          ],
+          "marker": [
+            881.33,
+            639.47,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-resource-expanded": {
+      "viewport": [
+        1440,
+        1440
+      ],
+      "theme": "Classic Dark",
+      "layout": "columns",
+      "width": 1331,
+      "panes": [
+        332.75,
+        572.34,
+        425.91
+      ],
+      "markers": [
+        {
+          "path": "Resources/Research",
+          "level": "indirect",
+          "row": [
+            47,
+            511.53,
+            332.75,
+            36
+          ],
+          "marker": [
+            364.75,
+            526.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            47,
+            684.53,
+            317.75,
+            32
+          ],
+          "marker": [
+            353.75,
+            697.03,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Field protocol.md",
+          "level": "indirect",
+          "row": [
+            380.75,
+            592.53,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            922.09,
+            607.17,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers/Field protocol.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers/Reference notes.md",
+          "level": "direct",
+          "row": [
+            380.75,
+            629.83,
+            556.34,
+            37.3
+          ],
+          "marker": [
+            913.09,
+            639.97,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Resources/Research/Papers/Reference notes.md. Modified December 11, 2026 at 8:51:34 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-constrained": {
+      "viewport": [
+        460,
+        1400
+      ],
+      "theme": "Classic Dark",
+      "layout": "stacked",
+      "width": 383,
+      "panes": [
+        383,
+        383,
+        383
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            31,
+            464.36,
+            383,
+            36
+          ],
+          "marker": [
+            390,
+            474.36,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            31,
+            541.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            553.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            31,
+            573.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            585.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            31,
+            605.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            617.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            31,
+            637.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            649.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            31,
+            733.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            745.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            31,
+            810.36,
+            434.39,
+            291.73
+          ],
+          "marker": [
+            441.39,
+            947.72,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            31,
+            1187.47,
+            434.39,
+            42.69
+          ],
+          "marker": [
+            450.39,
+            1204.81,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    },
+    "dark-constrained-markers": {
+      "viewport": [
+        460,
+        1400
+      ],
+      "theme": "Classic Dark",
+      "layout": "stacked",
+      "width": 383,
+      "panes": [
+        383,
+        383,
+        383
+      ],
+      "markers": [
+        {
+          "path": "Projects/Forest survey",
+          "level": "direct",
+          "row": [
+            31,
+            464.36,
+            383,
+            36
+          ],
+          "marker": [
+            390,
+            474.36,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork",
+          "level": "indirect",
+          "row": [
+            31,
+            541.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            553.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons",
+          "level": "indirect",
+          "row": [
+            31,
+            573.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            585.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn",
+          "level": "indirect",
+          "row": [
+            31,
+            605.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            617.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations",
+          "level": "indirect",
+          "row": [
+            31,
+            637.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            649.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations. Contains work included in the active Plan"
+        },
+        {
+          "path": "Resources/Research/Papers",
+          "level": "indirect",
+          "row": [
+            31,
+            733.36,
+            368,
+            32
+          ],
+          "marker": [
+            388,
+            745.86,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Resources/Research/Papers. Contains work included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md",
+          "level": "direct",
+          "row": [
+            -35,
+            810.36,
+            434.39,
+            42.69
+          ],
+          "marker": [
+            375.39,
+            823.2,
+            16,
+            16
+          ],
+          "glyph": "panelPlan",
+          "color": "rgb(195, 167, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Long-term canopy observations and seasonal changes at the northern boundary.md. Modified December 11, 2026 at 2:51:26 PM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Explicitly included in the active Plan"
+        },
+        {
+          "path": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md",
+          "level": "indirect",
+          "row": [
+            -35,
+            938.42,
+            434.39,
+            60.41
+          ],
+          "marker": [
+            384.39,
+            964.63,
+            7,
+            7
+          ],
+          "glyph": "dot",
+          "color": "rgb(173, 136, 255)",
+          "description": "Projects/Forest survey/Fieldwork/Seasons/Autumn/Observations/Survey notes.md. Modified December 11, 2026 at 8:09:26 AM GMT+1. Created December 11, 2026 at 8:51:34 PM GMT+1. Contains work included in the active Plan"
+        }
+      ],
+      "outerOverflow": 0
+    }
+  },
+  "pageErrors": []
+}
