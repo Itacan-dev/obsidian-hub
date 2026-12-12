@@ -57,6 +57,8 @@
   --success: #276441;
   --priority-should: #775207;
   --priority-must: #9f303b;
+  --task-indicator-should: #b07d00;
+  --task-indicator-must: #e93147;
   --danger: #9b3140;
   --danger-hover: #7e2534;
   --on-danger: #ffffff;
@@ -91,6 +93,8 @@
   --success: #91d7aa;
   --priority-should: #eec080;
   --priority-must: #ffadb5;
+  --task-indicator-should: #ffd24a;
+  --task-indicator-must: #fb464c;
   --danger: #ffadb5;
   --danger-hover: #ffc3c8;
   --on-danger: #321016;

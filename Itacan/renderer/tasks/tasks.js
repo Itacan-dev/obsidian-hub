@@ -8,15 +8,50 @@ import {chooseTaskLocation,taskEditor} from './task-editor.js';
 import {panelTaskGroups,taskPriorities} from './task-presentation.js';
 export {taskEditor};
 
+// Tasks and the executing Plan can mount the same task and replace its controls
+// while a write is pending. Keep the guard only for the lifetime of that write.
+const completing=new Map();
+function showCompletion(row,task,request){
+  if(request)row.setAttribute('aria-busy','true');
+  else row.removeAttribute('aria-busy');
+  row.querySelectorAll('input[type=checkbox]').forEach((box,i)=>{
+    if(request)box.setAttribute('aria-disabled','true');
+    else box.removeAttribute('aria-disabled');
+    const item=i===0?task:task.steps[i-1];
+    const target=request && (i===0 ? request.index===undefined :
+      request.stepId ? item?.id===request.stepId : request.index===i-1);
+    box.checked=target?request.done:!!item?.done;
+  });
+}
+
 export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group,compactPlan=false}={}) {
-  const check=taskCheck((task.done?'Reopen ':'Complete ')+task.title,task.done);
-  let toggling = false;
-  check.onclick = event => { if (toggling) event.preventDefault(); };
-  check.onchange = async () => {
-    toggling = true;
-    try { await ctx.tasks.setCompleted({id:task.id,done:check.checked}); afterChange(); }
-    catch (e) { check.checked = task.done; report(e); } finally { toggling = false; }
-  };
+  const session=ctx.library.session,key=session+':'+task.id;
+  function syncCompletion(){
+    if(ctx.library?.session!==session)return;
+    const current=ctx.tasks.find(task.id) || task;
+    for(const copy of document.querySelectorAll('.task-row[data-id="'+CSS.escape(task.id)+'"]'))
+      showCompletion(copy,current,completing.get(key));
+  }
+  function liveCheck(label,item,index){
+    const box=taskCheck(label,item.done);
+    // Keep focus on the native control, including activation through its label.
+    box.onclick=event=>{if(completing.has(key))event.preventDefault();};
+    box.onchange=async()=>{
+      if(completing.has(key))return;
+      const request={id:task.id,done:box.checked,expected:task};
+      if(index!==undefined)Object.assign(request,{index,stepId:item.id});
+      completing.set(key,request);
+      try{
+        syncCompletion();
+        if(index===undefined)await ctx.tasks.setCompleted(request);
+        else await ctx.tasks.setStepCompleted(request);
+        if(ctx.library?.session===session)afterChange();
+      }catch(error){report(error);}
+      finally{completing.delete(key);syncCompletion();}
+    };
+    return box;
+  }
+  const check=liveCheck((task.done?'Reopen ':'Complete ')+task.title,task);
   const title=button(task.title,edit,{appearance:'quiet',variant:'type-body'});
   const {row,meta:metadata}=taskFace(task,{title,check,owner,now,compactPlan,openLocation});
   row.dataset.id=task.id;
@@ -84,15 +119,12 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     const {root,list,count}=taskChecklist();
     count(task.steps);
     task.steps.forEach((step,index) => {
-      const box=taskCheck(step.text,step.done);
-      box.onchange=async()=>{
-        try { await ctx.tasks.setStepCompleted({id:task.id,index,stepId:step.id,done:box.checked}); afterChange(); }
-        catch(error){ box.checked=step.done; report(error); }
-      };
+      const box=liveCheck(step.text,step,index);
       list.append(taskStep(box,el('span','task-step-text',step.text)));
     });
     row.append(root);
   }
+  if(completing.has(key))showCompletion(row,task,completing.get(key));
   return row;
 }
 // Retain the open details and keyboard control when a task is edited in either panel.
@@ -104,7 +136,7 @@ export function replaceTaskRow(ctx,task,previous,active = document.activeElement
     if (matching) matching.open = true;
   }
   if(previous.querySelector('.task-description-toggle[aria-expanded=true]')) row.querySelector('.task-description-toggle')?.click();
-  const controls = 'input, button, summary';
+  const controls = 'input, button, summary, .task-row-location[tabindex]';
   const index = [...previous.querySelectorAll(controls)].indexOf(active);
   previous.replaceWith(row);
   return {row, focus:row.querySelectorAll(controls)[index]};

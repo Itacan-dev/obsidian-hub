@@ -246,6 +246,9 @@ export function planPanel(ctx) {
     }
     const focus=document.activeElement,within=body.contains(focus);
     const focusedKey=focus?.closest('[data-plan-key]')?.dataset.planKey;
+    // Parent labels change on completion and two steps can have the same text.
+    const focusedTask=within && focus.closest('.task-row[data-id]');
+    const checkIndex=focusedTask?[...focusedTask.querySelectorAll('input')].indexOf(focus):-1;
     const label=focus?.getAttribute('aria-label') || focus?.textContent;
     const positions=[...body.querySelectorAll('.scroll-body,[data-panel-scroll]')].map(n=>n.scrollTop);
     rememberTasks();
@@ -254,7 +257,8 @@ export function planPanel(ctx) {
     body.querySelectorAll('.scroll-body,[data-panel-scroll]').forEach((n,i)=>{n.scrollTop=positions[i] || 0;});
     if(within && !focus.isConnected && !document.querySelector('dialog[open]')){
       const card=focusedKey && body.querySelector('[data-plan-key="'+CSS.escape(focusedKey)+'"]');
-      const control=[...(card || body).querySelectorAll('button,input,summary')].find(n=>(n.getAttribute('aria-label') || n.textContent)===label);
+      const check=checkIndex>=0 && (card || body).querySelector('.task-row[data-id="'+CSS.escape(focusedTask.dataset.id)+'"]')?.querySelectorAll('input')[checkIndex];
+      const control=check || [...(card || body).querySelectorAll('button,input,summary')].find(n=>(n.getAttribute('aria-label') || n.textContent)===label);
       (control || header.root.querySelector('.panel-actions button:not([hidden])'))?.focus({preventScroll:true});
     }
   }

@@ -83,6 +83,8 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | `importance` | `flag` | Corresponding property in Add and Edit task |
 | `description` | `text-align-start` | Corresponding property in Add and Edit task |
 | `taskDescription` | `info` | Shared task-row description toggle |
+| `taskStepOpen` | `circle` | Unchecked checklist input, executing and draft |
+| `taskStepDone` | `circle-check` | Checked checklist input, executing and draft |
 | `taskConfigured` | `check` | Configured task property and task activity in report evidence |
 | `removeTaskStep` | `x` | Remove a step in Add and Edit task |
 

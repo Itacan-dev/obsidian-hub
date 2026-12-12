@@ -64,8 +64,8 @@ export interface OperationInputs {
   }
   task: {
     save: TaskInput & { expected?: TaskInput }
-    complete: Id & { done: boolean }
-    step: Id & ({ index: number, stepId?: string } | { stepId: string, index?: number }) & { done: boolean }
+    complete: Id & { done: boolean, expected?: TaskInput }
+    step: Id & ({ index: number, stepId?: string } | { stepId: string, index?: number }) & { done: boolean, expected?: TaskInput }
     attach: Id & { owner: string, location?: string, expected?: TaskInput }
     delete: Id & { expected?: TaskInput }
     captures: { ids: string[], path: string, owner?: string }

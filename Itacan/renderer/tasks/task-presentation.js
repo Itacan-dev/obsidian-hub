@@ -47,7 +47,8 @@ export function taskRoute(task,context) {
   const parts=owner?[workspaceName(owner),...route]:route;
   const missing=task.missingOwner || task.missingLocation;
   const visible=missing?['Location unavailable']:owner && context===owner?route:parts;
-  const compact=visible.length>3?[visible[0],'…',...visible.slice(-2)]:visible;
+  const origin=physical && physical!==owner && visible[0]===parts[0] ? 2 : 1;
+  const compact=visible.length>origin+2?[...visible.slice(0,origin),'…',...visible.slice(-2)]:visible;
   return {segments:compact,full:[missing?'Location unavailable':'',parts.join(' / ')].filter(Boolean).join(' · ')};
 }
 

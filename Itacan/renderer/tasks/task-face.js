@@ -2,6 +2,38 @@ import {el,button,icon} from '../ui/elements.js';
 import {checkTarget} from '../ui/field.js';
 import {taskDates,taskRoute} from './task-presentation.js';
 
+// Only the hovered action owns a preview. The full description stays inline
+// for explicit activation, including keyboard and touch.
+function descriptionPreview(info,description){
+  info.addEventListener('pointerenter',event=>{
+    if(event.pointerType!=='mouse' || !description.hidden)return;
+    const listeners=new AbortController();
+    const listen={capture:true,signal:listeners.signal};
+    const preview=el('div','task-description-preview multiline');
+    preview.popover='manual';
+    preview.setAttribute('aria-hidden','true');
+    const timer=setTimeout(()=>{
+      if(!info.isConnected || !info.matches(':hover') || !description.hidden)return dismiss();
+      preview.textContent=description.textContent;
+      info.after(preview);
+      preview.showPopover();
+      const box=info.getBoundingClientRect(),size=preview.getBoundingClientRect();
+      preview.style.left=Math.max(0,Math.min(box.right-size.width,innerWidth-size.width))+'px';
+      preview.style.top=(box.bottom+size.height<=innerHeight?box.bottom:Math.max(0,box.top-size.height))+'px';
+    },350);
+    function dismiss(){
+      clearTimeout(timer);
+      listeners.abort();
+      preview.remove();
+    }
+    info.addEventListener('pointerleave',dismiss,{signal:listeners.signal});
+    info.addEventListener('click',dismiss,listen);
+    for(const type of ['scroll','resize','blur','pointerdown','keydown','itacan-work-updated']){
+      window.addEventListener(type,dismiss,listen);
+    }
+  });
+}
+
 // The caller owns title editing, navigation and writes. The face owns their placement.
 export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=false,editLocation,openLocation}) {
   const row=el('div','task-row'),entry=el('div','task-row-title'),heading=el('div','task-heading-text');
@@ -18,8 +50,9 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
     description.hidden=!description.hidden;
     info.setAttribute('aria-expanded',String(!description.hidden));
   },{appearance:'quiet',variant:'task-description-toggle',symbol:'taskDescription'});
-  info.title='Read task description';info.setAttribute('aria-label',info.title);
+  info.setAttribute('aria-label','Read task description');
   info.setAttribute('aria-expanded','false');
+  descriptionPreview(info,description);
   const action=editLocation || (task.location && openLocation);
   const source=action?button('',action,{appearance:'quiet',variant:'type-meta'}):el('small','muted');
   source.classList.add('task-row-location');
@@ -28,13 +61,17 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
     const segments=route.segments.length?route.segments:editLocation?[task.owner?.split('/').at(-1) || 'Choose workspace']:[];
     source.replaceChildren();
     if(editLocation)source.append(icon('folder'));
-    for (const [i,name] of segments.entries()){
-      if(i)source.append(icon('discloseClosed'));
-      source.append(el('span','task-route-part',name));
+    if(segments.length>1){
+      const prefix=el('span','task-route-prefix');
+      for(const name of segments.slice(0,-1)){
+        prefix.append(el('span','task-route-part',name),icon('discloseClosed'));
+      }
+      source.append(prefix);
     }
+    if(segments.length)source.append(el('span','task-route-part',segments.at(-1)));
     source.title=route.full;source.setAttribute('aria-description',route.full);
     if(action) source.setAttribute('aria-label',editLocation?'Task location':'Location');
-    else {source.setAttribute('role','note');source.setAttribute('aria-label',route.full);}
+    else {source.setAttribute('role','note');source.setAttribute('aria-label',route.full);source.tabIndex=0;}
     if(segments.length){if(meta.firstChild!==source)meta.prepend(source);}
     else source.remove();
   }
@@ -50,11 +87,11 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
     if(dates.dateLines.length){
       date.replaceChildren(...dates.dateLines.map((line,i)=>el('span',!i && dates.overdue?'is-overdue':'',line)));
       date.title=dates.full;date.setAttribute('aria-label',dates.full);
-      if(!date.parentNode)entry.append(date);
+      if(!date.parentNode)entry.insertBefore(date,info.parentNode?info:null);
     }else date.remove();
     if(task.description?.trim()){
       description.textContent=task.description;
-      if(!info.parentNode){heading.append(info);meta.after(description);}
+      if(!info.parentNode){entry.append(info);meta.after(description);}
     }else {
       description.hidden=true;info.setAttribute('aria-expanded','false');description.remove();info.remove();
     }
@@ -71,9 +108,13 @@ export function taskCheck(label,checked) {
 
 export function taskChecklist() {
   const root=el('details','task-row-steps'),summary=el('summary'),list=el('div','task-step-list');
+  const progress=el('span');
+  progress.setAttribute('aria-live','polite');
+  summary.append(icon('discloseClosed'),icon('discloseOpen'),progress);
   root.append(summary,list);
   function count(steps) {
-    summary.textContent=steps.length ? steps.filter(s=>s.done).length+' of '+steps.length+(steps.length===1?' step':' steps') : 'Add steps';
+    const label=steps.length ? steps.filter(s=>s.done).length+' of '+steps.length+(steps.length===1?' step':' steps') : 'Add steps';
+    if(progress.textContent!==label)progress.textContent=label;
   }
   return {root,summary,list,count};
 }
@@ -81,7 +122,9 @@ export function taskChecklist() {
 export function taskStep(check,text,{handle,remove}={}) {
   const row=el(handle?'div':'label',handle?'task-step':'');
   if(handle)row.append(handle);
-  row.append(checkTarget(check,handle?'label':'span'),text);
+  const target=checkTarget(check,handle?'label':'span');
+  target.append(icon('taskStepOpen'),icon('taskStepDone'));
+  row.append(target,text);
   if(remove)row.append(remove);
   return row;
 }
