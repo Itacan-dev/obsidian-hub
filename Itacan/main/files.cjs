@@ -6,6 +6,7 @@ const { recordActivity } = require('./progress.cjs');
 const { moveWithJournal, prepareFiling, digest } = require('./recovery.cjs');
 const { rewriteRefs } = require('./work.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
+const {workspaceIncludes,canAddToFolder,physicalWorkspace,includesPath} = require('../contracts/workspace.cjs');
 
 function checkScope(state, ...paths) {
   if (paths.some(file => !oathAllows(state,file))) throw Error('This item is outside the active Oath.');
@@ -95,9 +96,26 @@ async function copyDroppedFile(source,destination) {
   catch(error){await file.close();await fs.unlink(destination);throw error;}
   await file.close();
 }
-async function importFiles(work,parent,files) {
+async function checkDestination(work,state,parent,kind,{workspace,file}) {
+  if (typeof workspace!=='string' || physicalWorkspace(workspace)!==workspace ||
+      !workspaceIncludes(state,workspace,parent))
+    throw Error('This folder is no longer available through the selected workspace.');
+  checkScope(state,workspace,parent);
+  if (!canAddToFolder(workspace,parent,kind)) throw Error('Choose a folder inside the workspace.');
+  // An attached folder can still exist after the Project disappears.
+  if (!includesPath(workspace,parent) &&
+      !(await fs.stat(await work.library.resolve(workspace,2))).isDirectory())
+    throw Error('This workspace is no longer available.');
+  if (file) {
+    checkScope(state,file);
+    if (file.slice(0,file.lastIndexOf('/'))!==parent || !(await fs.stat(await work.library.resolve(file))).isFile())
+      throw Error('The active document is no longer in this folder.');
+  }
+}
+async function importFiles(work,parent,files,context) {
   return work.transaction(async state=>{
     checkScope(state,parent);
+    if (context) await checkDestination(work,state,parent,'import',context);
     const folder=await work.library.resolve(parent,2), copied=[];
     const rollback=()=>Promise.all(copied.map(file=>fs.unlink(file)));
     try {
@@ -108,6 +126,7 @@ async function importFiles(work,parent,files) {
         for(;;) {
           const candidate=counter===1?name:stem+' ('+counter+')'+ext;
           const destination=path.join(folder,candidate);
+          context?.authorize();
           try {await copyDroppedFile(source,destination);}
           catch(error){if(error.code==='EEXIST'){counter++;continue;}throw error;}
           copied.push(destination);
@@ -222,12 +241,14 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
   });
   return { state:await work.transaction(), saved };
 }
-async function createItem(work,parent,name,kind,text,copySource) {
+async function createItem(work,parent,name,kind,text,copySource,context) {
   if (typeof parent === 'string' && parent.toLowerCase() === 'projects') throw Error('Choose a category in Create project.');
   let created;
   await work.transaction(async state => {
     checkScope(state,parent);
     if (copySource) checkScope(state,copySource);
+    else if (context) await checkDestination(work,state,parent,kind,context);
+    context?.authorize();
     created = await work.library.create(parent,name,kind,text);
     if (kind !== 'note') return;
     recordActivity(state,'created',created);

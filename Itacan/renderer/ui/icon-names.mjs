@@ -9,6 +9,8 @@ export const iconNames = {
   panelFiles: 'files',
   expandPanel: 'maximize-2',
   collapsePanel: 'minimize-2',
+  expandVertically: 'arrows-from-axis-dashed-horizontal',
+  restoreVertically: 'arrows-to-axis-dashed-horizontal',
 
   // Bottom-bar actions
   oath: 'shield-user',

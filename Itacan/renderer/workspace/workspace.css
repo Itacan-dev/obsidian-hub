@@ -149,7 +149,7 @@
   content:"";width:var(--files-plan-dot-size);height:var(--files-plan-dot-size);border-radius:50%;background:var(--accent-indicator);
 }
 .file-row small:has(> .explorer-plan-marker) {display:flex;align-items:center;justify-content:space-between;}
-.file-tree > .button > .tree-label,.rail-heading .tree-label {flex:1;text-align:start;}
+.file-tree > .button > .tree-label {flex:1;text-align:start;}
 .tree-line > [data-reorder] {order:1;}
 @keyframes files-preview-in {from {opacity:0;} to {opacity:1;}}
 @keyframes files-preview-out {from {opacity:1;} to {opacity:0;}}
@@ -174,7 +174,7 @@
 .file-list {min-height:0; overflow:auto; scrollbar-gutter:stable;}
 .file-tree > :not(.tree-rows) {flex:none;}
 .file-tree {display:flex;flex-direction:column;padding:var(--s2);min-height:0;overflow:auto;}
-.file-tree .button { display:flex; max-width:100%; justify-content:flex-start; overflow:hidden; text-overflow:ellipsis; border:0; }
+.file-tree > .button,.file-tree .tree-rows .button { display:flex; max-width:100%; justify-content:flex-start; overflow:hidden; text-overflow:ellipsis; border:0; }
 .tree-label {min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 
 /* The dashboard and document rail share these values. The pane owns its width;

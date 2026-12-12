@@ -1,4 +1,5 @@
 import { el, button, icon, report, dashboardDate } from '../ui/elements.js';
+import workspacePaths from '../../contracts/workspace.cjs';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {panelExpansion} from '../ui/panel-expansion.js';
 import { menu, menuTrigger, onContext } from '../ui/menu.js';
@@ -93,9 +94,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       }
     } finally {await go(next,{refreshTree:true,retainSelection:true});}
   },async (files,parent)=>{
-    ctx.install(await window.itacan.importFiles(library.session,parent,files),'files');
+    ctx.install(await window.itacan.importFiles(library.session,parent,files,owner),'files');
     await go(folder,{refreshTree:true,retainSelection:true});
-  },parent=>parent!==owner);
+  },parent=>workspacePaths.canAddToFolder(owner,parent,'import'));
   drag.target(list,()=>folder);
   let planLevels=new Map();
   function updateListPlan(levels){
@@ -105,7 +106,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const tree = fileTree(ctx,owner,{foldersOnly:true,expanded,selected:folder,select:go,changed:saveView,folderMenu,fileDrag:drag,
     folderOrder:order,reorderFolders:saveView,onPlanChange:updateListPlan});
   async function create(kind, parent = folder) {
-    if(creating || kind==='note' && parent===owner) return;
+    if(creating || !workspacePaths.canAddToFolder(owner,parent,kind)) return;
     creating=true;
     createButton.setAttribute('aria-busy','true');
     const origin=folder;
@@ -115,7 +116,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       const names = new Set(existing.map(item => item.name));
       let name = base, counter = 1;
       while (names.has(name+(kind==='note'?'.md':''))) name = base+' ('+(++counter)+')';
-      const path = await window.itacan.create(library.session,parent,name,kind);
+      const path = await window.itacan.create(library.session,parent,name,kind,undefined,undefined,{workspace:owner});
       if(root.isConnected && folder===origin) await go(parent,{rename:path,selected:path,refreshTree:true});
     } finally {
       creating=false;
@@ -203,7 +204,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   function creationItems(path){
     return [
-      {label:'New note',disabled:creating || path===owner,run:()=>create('note',path)},
+      {label:'New note',disabled:creating || !workspacePaths.canAddToFolder(owner,path,'note'),run:()=>create('note',path)},
       {label:'New folder',disabled:creating,run:()=>create('folder',path)}
     ];
   }

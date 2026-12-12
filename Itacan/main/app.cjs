@@ -325,7 +325,8 @@ async function start() {
     const store = currentWork(id);
     return selected.canceled ? null : captureFiles(store, selected.filePaths, '', true);
   });
-  handle('import-files',(id,parent,files)=>importFiles(currentWork(id),parent,files));
+  handle('import-files',(id,parent,files,workspace)=>
+    importFiles(currentWork(id),parent,files,{workspace,authorize:()=>current(id)}));
   handle('stage-files', (id, files) => captureFiles(currentWork(id), files, '', true));
   handle('file-text', (id, data) => fileText(currentWork(id), data));
   handle('resolve-attachment', (id, capture, parent, staged) => resolveAttachment(currentWork(id), capture, parent, staged));
@@ -335,7 +336,8 @@ async function start() {
     const markers=await explorerPlanRelevance(visibleWork(work.latest),selected,workspace);
     return library===selected && generation===scopeGeneration ? markers : [];
   });
-  handle('create', (id, parent, name, kind, text, source) => createItem(currentWork(id), parent, name, kind, text, source));
+  handle('create', (id, parent, name, kind, text, source, destination) =>
+    createItem(currentWork(id),parent,name,kind,text,source,{...destination,authorize:()=>current(id)}));
   handle('read-note', async (id,file) => {
     const record=await readableSource(id,file).readNote(file);
     readableSource(id,file);

@@ -9,7 +9,7 @@ import {fileDrag,fileDragType} from './file-drag.js';
 import {paneDrop} from './pane-drop.js';
 import { explorerScope, fileTree } from './tree.js';
 import { taskPanel } from '../tasks/tasks.js';
-import { settingsDialog } from '../settings/settings.js';
+import { railPanels } from './rail-panels.js';
 import { presetMenu } from './presets.js';
 import workspacePaths from '../../contracts/workspace.cjs';
 
@@ -48,13 +48,10 @@ export async function deskView(ctx, anchor) {
   rail.setAttribute('aria-label','Workspace rail');
   const railHeading = el('header','rail-heading');
   const navigationHost = el('div','rail-navigation');
-  const librarySettings = button('Library',()=>settingsDialog(ctx,'Files & Data'),{appearance:'quiet',variant:'rail-library'});
-  librarySettings.setAttribute('aria-label','Library settings');
-  librarySettings.title='Library settings';
-  navigationHost.append(librarySettings);
+  const content = el('div','rail-content');
   const panels = el('div','rail-panels');
-  rail.append(railHeading,navigationHost,panels);
-  let tree, tasks, explorer, workspace, attachments,scope=explorerScope(ctx);
+  rail.append(railHeading,content);
+  let region,tasks,explorer,workspace,attachments,scope=explorerScope(ctx);
   function saveView(pane,part) {
     const views=pane.views ||= {};
     views[part.file]={...views[part.file],...part.view.snapshot()};
@@ -75,8 +72,8 @@ export async function deskView(ctx, anchor) {
     for(const path of paths) await ctx.changeFile(path,parent,path.split('/').at(-1));
     await ctx.showDesk();
   },async (files,parent)=>{
-    ctx.install(await window.itacan.importFiles(ctx.library.session,parent,files),'files');
-  });
+    ctx.install(await window.itacan.importFiles(ctx.library.session,parent,files,workspace),'files');
+  },parent=>workspacePaths.canAddToFolder(workspace,parent,'import'));
   function locateWorkspace() {
     const pane=current(), file=pane.file;
     const folder = file ? ctx.workspaces.contextFor(file,pane.views?.[file]?.workspace || layout.workspace) : layout.workspace;
@@ -93,6 +90,7 @@ export async function deskView(ctx, anchor) {
     if(!folder)return;
     const associations=JSON.stringify(ctx.workspaces.attachments(folder));
     if (folder !== workspace) {
+      if (workspace && associations!==attachments) explorer.clear();
       workspace = folder;
       attachments=associations;
       if (!layout.expanded) {
@@ -106,14 +104,16 @@ export async function deskView(ctx, anchor) {
       });
       explorer?.dispose();
       explorer=fileTree(ctx,folder,{expanded:layout.expanded,fileDrag:railDrag,folderOrder:order,reorderFolders,
-        activeFile:()=>current().file,changed:remember});
-      tree = explorer.root;
+        activeFile:()=>current().file,changed:remember,onFilterChange:()=>region.filterChanged()});
       tasks?.dispose();
       tasks = taskPanel(ctx,folder,()=>current().file);
-      railHeading.replaceChildren(explorer.header);
-      panels.replaceChildren(tree,tasks.root);
+      railHeading.replaceChildren(explorer.header,el('p','context-label',folder.startsWith('Projects/')?'Project':'Resource'));
+      content.replaceChildren(navigationHost,explorer.filter,panels);
+      region=railPanels(panels,explorer,tasks);
     }else if(associations!==attachments){
       attachments=associations;
+      explorer.clear();
+      region.forget();
       void Promise.all([explorer.refresh(),explorer.refreshPlan()]).catch(report);
     }
     for (const [pane, part] of hosts) {
@@ -433,10 +433,14 @@ export async function deskView(ctx, anchor) {
     refresh(group,action,id) {
       const nextScope=explorerScope(ctx),scopeChanged=scope!==nextScope;
       scope=nextScope;
-      if (!group || group==='workspace' || group==='oath') showContext();
+      if (scopeChanged) {
+        explorer?.clear();
+        region?.forget();
+      }
+      if (!group || group==='workspace' || group==='oath' || scopeChanged) showContext();
       if (group==='files' || scopeChanged) void explorer?.refresh().catch(report);
-      if (!group || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
-      if (!group || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
+      if (!group || scopeChanged || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
+      if (!group || scopeChanged || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
     }, save: () => documents.open.get(current().file)?.save().catch(report),
     mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },
     dispose: () => { railSize.disconnect();explorer?.dispose();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }

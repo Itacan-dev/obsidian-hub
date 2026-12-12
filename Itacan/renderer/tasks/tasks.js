@@ -1,4 +1,4 @@
-import { el, button, icon, report } from '../ui/elements.js';
+import { el, button, report } from '../ui/elements.js';
 import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {addToCurrentPlan} from '../plan/plan-actions.js';
 import { confirmAction } from '../ui/dialog.js';
@@ -156,14 +156,8 @@ export function taskPanel(ctx,owner,source,projectOrder) {
     return taskEditor(ctx,path ? {owner:ctx.workspaces.contextFor(path,owner),location:path} : {owner},undefined,owner);
   }
   const create=panelCreate('Add task',addTask);
-  const header=source ? null : panelHeader('Tasks',{create});
-  const heading=header?.root || el('header','rail-task-heading');
-  if(source) {
-    const title=el('h2','type-panel');
-    title.append(icon('panelTasks'),document.createTextNode('Tasks'));
-    heading.append(title,create);
-  }
-  const list = el('div','task-list scroll-body'); root.append(heading,list);
+  const header=panelHeader('Tasks',{create});
+  const list = el('div','task-list scroll-body'); root.append(header.root,list);
   const disclosures = new Map();
   const empty = el('p','empty','No tasks to do.');
   function mountCollection(presentation){
