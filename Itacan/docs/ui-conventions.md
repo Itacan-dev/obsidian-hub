@@ -2,7 +2,7 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
-## Native Calendar · Product scope approved
+## Native Calendar · CAL-1 through CAL-4 approved
 
 Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.md#cal-1--product-approval). CAL-2 adopts W3A, W3.1A and O1C for [Add event, Edit event and Event details](../renderer/calendar/event-editor.js). Product approved the [window calibration, mode conversion and captions](calendar-refinement/decisions.md#cal-2--product-approval) at `dbd730f`. [Manual adjustment paths](ui.md#adjust-the-native-event-window)
 
@@ -15,7 +15,7 @@ Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.
 | CAL-3 · O1C, O2A | Full event inspection remains available. Disable New event while bound. Resolve history by occurrence, withhold restricted tasks and withhold restricted Plan detail, including sibling cards and Oath choices. Only the Oath owner reconciles handoffs. |
 | CAL-4 · X1B–X6A | The [month navigator](../renderer/home/month-navigator.js) uses the Agenda's authorized groups, civil days, shared buttons and Lucide period chevrons. The existing Calendar header and expansion host retain all destinations and motion. The compact panel exposes only the Agenda. |
 
-The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-3 replaces the Task-only weeks and externally selected Agenda with one native view. Product approved its [Agenda geometry, wording and routing limits](calendar-refinement/decisions.md#cal-3--product-approval) at `27b688b` after reviewing 28 captures. [Manual adjustments](ui.md#adjust-calendar-and-progress). The [CAL-4 measurements and interaction details](calendar-refinement/decisions.md#cal-4--awaiting-product-review) await Product review.
+The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-3 replaces the Task-only weeks and externally selected Agenda with one native view. Product approved its [Agenda geometry, wording and routing limits](calendar-refinement/decisions.md#cal-3--product-approval) at `27b688b` after reviewing 28 captures. [Manual adjustments](ui.md#adjust-calendar-and-progress). Product approved the [CAL-4 calibration, navigation and keyboard contract](calendar-refinement/decisions.md#cal-4--product-approval) at `6d4ebc4` after reviewing all 18 captures.
 
 ## Tasks · T0–T3 approved
 

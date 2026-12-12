@@ -1,6 +1,6 @@
 # Native Calendar · approved Product specification
 
-All 30 decisions below are final for this initiative. They take precedence over the proposals in the [original investigation](investigation/Calendar.md). Approval of scope is separate from the [review of each implementation batch](README.md).
+All 30 Product decisions are **approved, implemented and closed** across [CAL-1 through CAL-4](README.md). The approved interpretations and calibrations below govern the final application. The [original investigation](investigation/Calendar.md) and review reports retain their original scope.
 
 ## Responsibilities
 
@@ -23,14 +23,14 @@ All 30 decisions below are final for this initiative. They take precedence over 
 | ID | Approved decision |
 | --- | --- |
 | **T1A** | Calendar projects Due deadlines only. Start remains a task eligibility property. |
-| **T2A** | Show all permitted unfinished deadlines on their actual dates, independently of workspace status. Overdue deadlines remain on their assigned dates. Completion removes the deadline; reopening restores it. |
+| **T2A** | Show all permitted unfinished deadlines on their actual dates, independently of workspace status. Overdue deadlines remain on their assigned dates. Completion removes the deadline. Reopening restores it. |
 
 ## Plans
 
 | ID | Approved decision |
 | --- | --- |
-| **P1C** | Retain past, active and future Plan appointments. |
-| **P1.1A** | Include legitimately recorded immediately started Plans, not only Plans explicitly scheduled in advance. |
+| **P1C** | Retain past, active and future Plan appointments at their assigned starts. Actual activation and recorded outcomes remain distinct. A captured occurrence has its own identity even when a live appointment retains the same Plan ID. |
+| **P1.1A** | Include legitimately recorded immediately started Plans and advance schedules. Omit uncommitted drafts and provisional Plans. |
 | **P2A** | Use the first meaningful line of the Plan note, with Scheduled Plan as the fallback when no usable note exists. Do not introduce a dedicated Plan title. |
 
 ## Oaths
@@ -46,7 +46,7 @@ All 30 decisions below are final for this initiative. They take precedence over 
 | --- | --- |
 | **G1A** | Device-local chronology. Absolute timed events and Plan appointments are projected into the current device time zone. All-day dates and task dates retain their civil semantics. |
 | **G2A** | Known times sort together chronologically, followed by date-only entries and continuations. A timed span shows its actual starting time on its first occupied day and a continuation on subsequent occupied days. Use alphabetical titles and stable identity for remaining ties. |
-| **G3A** | Occupied days plus Today. Preserve established relative date-heading conventions and browsing in both directions. |
+| **G3A** | Occupied days plus Today, with the single temporary X3A exception. Preserve established relative date-heading conventions and browsing in both directions. |
 | **G4A** | Start from Today and move only as much as necessary to expose the next two upcoming commitments, falling back to one when necessary. Preserve the existing Agenda continuity and return-position principles. |
 
 ## Compact Calendar
@@ -54,7 +54,7 @@ All 30 decisions below are final for this initiative. They take precedence over 
 | ID | Approved decision |
 | --- | --- |
 | **C1B** | Use the existing semantic Lucide entity icons, neutral at rest, with exceptional status wording where necessary. Retain the quiet single-line Agenda presentation. |
-| **C2A** | One row action opens the authoritative editor or record. No inline task completion, independent Plan execution or drag rescheduling. |
+| **C2A** | One row action opens the permitted owner workflow. Timing-only appointments withhold Planner details. Applicable pending and deferred appointments use the Oath interface. No inline task completion, independent Plan execution or drag rescheduling. |
 
 ## Creation and editing
 
@@ -70,7 +70,7 @@ All 30 decisions below are final for this initiative. They take precedence over 
 | ID | Approved decision |
 | --- | --- |
 | **X1B** | Continuous expanded Agenda with a month navigator. |
-| **X2A** | Selecting a date jumps within the continuous Agenda rather than filtering it. |
+| **X2A** | Selecting a date jumps within the continuous Agenda. Earlier and later groups stay available and creation defaults stay unchanged. |
 | **X3A** | Explicit selection of an empty date temporarily reveals that date with No entries. No stored placeholder record. |
 | **X4A** | The navigator follows Agenda scrolling, while month arrows allow independent browsing until date selection or renewed Agenda navigation. |
 | **X5A** | One neutral occupancy dot per date containing authorized Calendar entries. |
@@ -101,7 +101,7 @@ Product approved [CAL-2](cal-2/README.md) at review candidate `dbd730f`, includi
 
 ## CAL-3 · Product approval
 
-The native Agenda now uses A1A, T1A–T2A, P1C–P2A, G1A–G4A, C1B–C2A and W1A–W2A in ordinary Home. O1C and O2A continue through fulfillment. New event opens the approved CAL-2 window. The shared menu retains the Planner and task workflows. Calendar is the first of five expanded Home destinations. The larger continuous list is the intermediate expanded presentation. X1B–X6A remain reserved for CAL-4.
+The native Agenda now uses A1A, T1A–T2A, P1C–P2A, G1A–G4A, C1B–C2A and W1A–W2A in ordinary Home. O1C and O2A continue through fulfillment. New event opens the approved CAL-2 window. The shared menu retains the Planner and task workflows. Calendar is the first of five expanded Home destinations. CAL-3 established the continuous expanded list. CAL-4 adds the month navigator to that same list.
 
 Product approved [CAL-3](cal-3/README.md) at `27b688b`, including implementation `bc2d02bda435aca8d1991d36374c67fb43e6d191`, reported verification and all proposed calibrations after reviewing [all 28 embedded captures](cal-3/gallery.html).
 
@@ -111,16 +111,16 @@ Product approved [CAL-3](cal-3/README.md) at `27b688b`, including implementation
 - Accept timing-only inspection without access to unauthorized Planner details. Applicable pending and deferred rows enter the existing Oath interface.
 - Carry forward the [verification qualifications](cal-3/verification.md), including the intermittent document-tab reordering timeout. Successful reruns do not establish permanent resolution.
 
-## CAL-4 · Awaiting Product review
+## CAL-4 · Product approval
 
-The [expanded Calendar](cal-4/README.md) implements X1B–X6A on the approved CAL-3 Agenda. Its measured settings and interaction details below are **proposals**. Review the [original captures](cal-4/gallery.html) and [verification](cal-4/verification.md) before deciding.
+Product approved X1B–X6A at review candidate `6d4ebc4ed3f4e672235583b6e1c4f774a4665195`, including implementation `bfd42456d7955963fa9981fd447eab2060226e12`, visual presentation, [keyboard contract](cal-4/README.md#keyboard-contract) and [reported verification](cal-4/verification.md), after reviewing [all 18 captures](cal-4/gallery.html).
 
-- **Presentation.** Center the navigator, divider and Agenda together. Use 24 px on each side of the rule. Keep the approved 720 px Agenda cap and the shared header independent. Start weeks on Monday, format month and weekday names locally, leave adjacent dates blank and reserve six week rows.
-- **Targets.** Start with 36 px dates at Standard, grow with text, use 4 px gaps and one neutral 4 px dot for a nonempty authorized group. Outline Today. Fill the viewed date, including when both coincide. Keep the inset keyboard ring.
+- **Presentation.** Center the navigator, divider and Agenda together. Use 24 px on each side of the 1 px divider. Keep the approved 720 px Agenda cap and the shared header independent. Start weeks on Monday, format month and weekday names locally, leave adjacent dates blank and reserve six week rows.
+- **Targets.** At Standard use 14 px for the month heading, 12 px for weekdays and 36 px for dates. Date targets grow with text. Keep 36 px month commands, 4 px gaps and one neutral 4 px dot for a nonempty authorized group. Outline Today. Fill the viewed date, including when both coincide. Keep the inset keyboard ring.
 - **Navigation.** Follow the leading Agenda day. Retain an independently browsed month through restoration and refresh until date activation, a new Agenda scroll or Back to today. Offer the latter during expanded independent browsing even at the calculated default. Keep focus separate from activation. Retain the one temporary empty day until its anchor changes, it acquires a record, a new jump replaces it or Calendar resets.
 - **Fit.** Reserve 22 body em of usable Agenda width plus the actual gutter. Stack below the measured combined width. Start the stacked navigator closed, remember its disclosure for the Home visit and limit its open height to half the content.
 
-CAL-3 approval was recorded in `16682ed`. The [adjustment guide](../ui.md#adjust-calendar-and-progress) identifies each owner. Closure requires a separate Product decision.
+The [manual adjustment paths](../ui.md#adjust-calendar-and-progress) and [temporary day and browsing rules](cal-4/README.md#navigation-and-continuity) are approved. Month dimensions and the observed 648, 705 and 778 px content thresholds derive from the active typography, layout and scrollbar. Keep them as measurements. The two reversible trials remain comparison evidence.
 
 ## Authority and prior decisions
 

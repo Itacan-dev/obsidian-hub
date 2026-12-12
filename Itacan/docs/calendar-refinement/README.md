@@ -1,6 +1,6 @@
 # Native Calendar · approved implementation strategy
 
-**CAL-4 is ready for Product review.** [Expanded month navigator](cal-4/README.md) · [Self-contained renderer gallery](cal-4/gallery.html) · [Verification](cal-4/verification.md) · [Calibration proposals](decisions.md#cal-4--awaiting-product-review)
+**CAL-4 received Product approval at `6d4ebc4` after review of all 18 captures.** [Approved calibration and keyboard contract](decisions.md#cal-4--product-approval) · [Original review](cal-4/README.md) · [Offline gallery](cal-4/gallery.html) · [Verification](cal-4/verification.md)
 
 **CAL-3 received Product approval at `27b688b`, including all 28 captures.** [Approved implementation](cal-3/README.md) · [Portable renderer gallery](cal-3/gallery.html) · [Measured verification](cal-3/renderer.json)
 
@@ -16,9 +16,9 @@ The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`
 | --- | --- | --- |
 | CAL-1 | Native events and temporal foundations | Library operations, civil and absolute time, permissions and a read-only unified projection. Retain both existing Calendar presentations. Stop for Product review. |
 | CAL-2 | Native event editor | Shared Add/Edit and inspection, temporal controls, offset choices and confirmed deletion. Separate Product review. |
-| CAL-3 | Unified Calendar and production cutover | Chronological Agenda, owner routing, refresh, plus menu and continuous expansion. Retire Calendar Start rows. Separate Product review. |
+| After the four batches | Consolidation and publication | Authorized following CAL-4 approval. |
 | CAL-4 | Expanded month navigator | Jump and browsing rules, temporary empty dates, authorized occupancy and responsive layout. Separate Product review. |
-| After the four batches | Consolidation and publication | Await separate authorization after review. |
+Product approved all four batches. External integration, synchronization and Phase 8 remain outside this work.
 
 Stop at CAL-4. Closure, consolidation and publication require separate Product authorization. External integration, synchronization and Phase 8 remain outside this work.
 
