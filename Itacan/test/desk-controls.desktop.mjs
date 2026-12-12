@@ -152,6 +152,11 @@ async function longCase(){
   await click('Live Preview');await dirty('Draft');await measure('dirtyLive');
   await page.keyboard.press('Control+s');await status('Saved');
   await click('Read');await button('Read').press('Shift+Tab');
+  const more=loc('.document-tools .document-menu');
+  if(await more.count()) {
+    assert.ok(await more.evaluate(n=>n===document.activeElement));
+    await more.press('Shift+Tab');
+  }
   await measure('pathFocus');await capture('path','Keyboard disclosure · full path');
   assert.ok(await loc('.note-name').evaluate(n=>n.matches(':focus-visible')&&n.textContent===n.title&&n.clientWidth>=n.scrollWidth));
   await button('Read').focus();
@@ -228,6 +233,8 @@ async function corrected(){
   await denyNextSave();await click('Save',markdown);await status('Save failed');
   await loc('#message').click();await verifyTabSequence(markdown);
   await measure('controlledSaveFailure',3);
+  assert.equal(await loc('.document-tab [data-state=error]').count(),1);
+  assert.match(await loc('.document-tab [data-state=error]').getAttribute('title'),/Save failed/);
   await capture('failure','Rejected save · keyboard focus on retry in a narrow pane');
   await page.keyboard.press('Enter');await status('Saved');
   const target=path.join(root,file);

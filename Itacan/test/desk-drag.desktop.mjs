@@ -1,5 +1,5 @@
 // Run from Itacan after build. Supply a fresh directory under the long TEMP path.
-// node test/desk-drag.desktop.mjs prefix|observe|overflow <count> <out> [--before]
+// node test/desk-drag.desktop.mjs prefix|observe|overflow <count> <out> [--before] [--directions]
 import {readFileSync,writeFileSync,mkdirSync,realpathSync,existsSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {tmpdir} from 'node:os';
@@ -9,6 +9,7 @@ import assert from 'node:assert/strict';
 const [, ,mode,count,dir]=process.argv;
 assert.ok(['prefix','observe','overflow'].includes(mode)&&/^[1-9]\d?$/.test(count)&&dir);
 const out=path.resolve(dir),trial=mode==='overflow'?'overflow':'prefix';
+const directions=process.argv.includes('--directions');
 const relative=path.relative(realpathSync(tmpdir()),out);
 assert.ok(relative&&!path.isAbsolute(relative)&&!relative.startsWith('..'));
 mkdirSync(out,{recursive:true});
@@ -55,7 +56,7 @@ function observe(){
 }
 
 // Run as a continuation of the archived driver's common desktop setup.
-async function overflow({page,assert,library,path,writeFile,readFile,select,btn,row,title,context,rail,errors,remoteRequests},observer){
+async function overflow({page,assert,library,path,writeFile,readFile,select,btn,row,title,context,rail,errors,remoteRequests},observer,directions){
   const first='Companion.md',names=Array.from({length:9},(_,i)=>'Call '+i+'.md');
   const directory=path.join(library,'Projects/Forest survey');
   for(const name of names)await writeFile(path.join(directory,name),'Field notes');
@@ -79,7 +80,8 @@ async function overflow({page,assert,library,path,writeFile,readFile,select,btn,
     const geometry=await panes.evaluateAll(nodes=>nodes.map(node=>{
       const strip=node.firstChild,tab=strip.querySelector('[aria-pressed=true]').parentElement;
       const rect=el=>{const box=el.getBoundingClientRect();return [box.left,box.right]};
-      return {order:[...strip.querySelectorAll('[data-path]')].map(b=>b.textContent),
+      const {x,y,width,height}=node.getBoundingClientRect();
+      return {bounds:[x,y,width,height],order:[...strip.querySelectorAll('[data-path]')].map(b=>b.textContent),
         current:node.matches('.selected-pane'),selected:tab.firstChild.textContent,
         scroll:strip.scrollLeft,visible:rect(strip),tab:rect(tab),close:rect(tab.lastChild)};
     }));
@@ -106,6 +108,18 @@ async function overflow({page,assert,library,path,writeFile,readFile,select,btn,
   await selected(names[0]);
   const [leading]=await snapshot('leading reorder after deliberate browsing');
   assert.deepEqual(leading.order.slice(0,2),[names[0],first]);
+  if(directions){
+    // Drag from the selected title to the second half of a later tab.
+    const dest=tab(left,names[1]),width=(await dest.boundingBox()).width;
+    await tab(left,names[0]).dragTo(dest,{targetPosition:{x:Math.floor(width)-3,y:10}});
+    await page.waitForFunction(name=>document.querySelector('.tabs').firstChild.dataset.file.endsWith('/'+name),first);
+    await selected(names[0]);
+    const [forward]=await snapshot('forward reorder');
+    assert.deepEqual(forward.order.slice(0,3),[first,names[1],names[0]]);
+    await tab(left,names[0]).dragTo(tab(left,first),before);
+    await page.waitForFunction(name=>document.querySelector('.tabs').firstChild.dataset.file.endsWith('/'+name),names[0]);
+    await selected(names[0]);await snapshot('backward reorder');
+  }
   await page.keyboard.press('Control+Shift+Tab');
   await selected(names.at(-1));
   assert.ok((await snapshot('cycle to last'))[0].scroll>0);
@@ -125,6 +139,21 @@ async function overflow({page,assert,library,path,writeFile,readFile,select,btn,
   await snapshot('close moved tab');
   await page.keyboard.press('Control+w');await selected(names.at(-3));
   await snapshot('close split');
+  if(directions){
+    for (const [edge,index,x,y,side] of [
+      ['bottom',-3,.5,.9,1],['left',-4,.1,.5,0],['top',-5,.5,.14,0]
+    ]) {
+      const area=await left.boundingBox();
+      await tab(left,names.at(index)).dragTo(left,{targetPosition:{x:Math.floor(area.width*x),y:Math.floor(area.height*y)}});
+      await selected(names.at(index),2);
+      const split=await snapshot(edge+' edge split');
+      assert.ok(split[side].current);
+      const axis=edge==='left'?0:1;
+      assert.ok(split[0].bounds[axis]<split[1].bounds[axis]);
+      await panes.nth(side).locator('.tab-close').click();
+      await selected(names.at(index-1));await snapshot('close '+edge+' by button');
+    }
+  }
   const events=await page.evaluate(()=>window.dragEvidence);
   console.log(JSON.stringify({kind:'overflow',events,snapshots,errors,remoteRequests}));
 }
@@ -140,7 +169,7 @@ const error=`)
     .replace('...desktop.slice(178,219),','...desktop.slice(178,219),detail,');
 }
 if(mode==='overflow'){
-  writeFileSync(path.join(out,'overflow.js'),`await (${overflow})({page,assert,library,path,writeFile,readFile,select,btn,row,title,context,rail,errors,remoteRequests},${observe});
+  writeFileSync(path.join(out,'overflow.js'),`await (${overflow})({page,assert,library,path,writeFile,readFile,select,btn,row,title,context,rail,errors,remoteRequests},${observe},${directions});
     console.log(JSON.stringify({kind:'overflowPassed'}));`);
   driver=driver.replace('events:window.trace','events:window.dragEvidence');
 }
@@ -168,7 +197,7 @@ for(const {status,results} of trials){
     for(const s of detail.snapshots)for(const p of s.geometry)assert.ok(p.fits,s.step+' '+p.tab);
   }
   const starts=events.map((e,i)=>e.event==='dragstart'?i:-1).filter(i=>i>=0);
-  assert.equal(starts.length,mode==='overflow'?4:3);
+  assert.equal(starts.length,mode==='overflow'?(directions?9:4):3);
   for(const start of starts){
     const press=events.slice(0,start).findLast(e=>e.event==='pointerdown');
     const drag=events.slice(start),drop=drag.find(e=>e.event==='drop'),data=drag.find(e=>e.event==='drag data');

@@ -70,6 +70,8 @@ The main task operation compares an existing editor's opening snapshot with the 
 
 ## Desk composition in Phase 7.2
 
+[Document presentation under review](document-desk-refinement/dd-2b/README.md) applies a scoped convention at the document boundary. Each pane has a local selection on the paper surface. A single accent rule identifies the current command pane and keyboard focus identifies a specific command. The sidebar and dashboard retain the ordinary panel model. Use the existing paper, panel, line, text, accent and feedback roles. A centered divider stroke and a wider interactive track serve separate purposes. The shared document location and contextual actions precede direct Markdown or viewer controls. Preserve text scaling independently of density. [Registry](ui-conventions.md#phase-72--document-desk) · [Local adjustment paths](ui.md#adjust-document-continuity)
+
 The desk mounts the shared file tree and ordinary task collection inside its own resizable rail. The [Phase 7.2 review](phase-7/implementation-7-2/README.md) establishes the width, divider and saved preference. [DD-1](document-desk-refinement/dd-1/README.md) gives the sidebar a static workspace heading and an explicit Root row. Both ordinary bodies consume the shared `panelHeader` and `panelCreate`. The sidebar alone lets the command group wrap intact, keeps a minimum browsable height and expands one mounted body immediately under the filter. Dashboard tracks and the animated expansion host stay with the dashboards. [Adjustment guide](ui.md#adjust-the-document-desk-sidebar) · [EX-RAIL](ui-conventions.md#document-desk-sidebar)
 
 ## Phase 5.1 dashboard allocation

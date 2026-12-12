@@ -29,8 +29,47 @@ const tab=(name,index)=>button(name,pane(index).locator('.tabs'));
 const item=name=>page.getByRole('menuitem',{name,exact:true});
 const state=async()=>JSON.parse(await readFile(path.join(library,'itacan-work.json'),'utf8'));
 const stored=async(name,index=0)=>(await state()).lastLayout.panes[index].views[project+name];
+// Delay a real, authorized document-path reply at the IPC boundary in this
+// disposable process. The application and its preload stay unchanged.
+const holdAction=process.argv.includes('--hold-action');
+async function entry(){
+  if(!holdAction)return path.resolve('build/app');
+  const file=path.join(temp,'reply.cjs');
+  env.MEDIA_APP=path.resolve('build/app');
+  await writeFile(file,`const {app,ipcMain}=require('electron');
+app.setAppPath(process.env.MEDIA_APP);
+const handle=ipcMain.handle.bind(ipcMain);
+ipcMain.handle=(channel,run)=>channel!=='document-path'?handle(channel,run):handle(channel,async(...args)=>{
+  const reply=await run(...args);
+  if(!reply.error&&globalThis.holdAction){
+    globalThis.holdAction=false;
+    await new Promise(resolve=>globalThis.releaseAction=resolve);
+  }
+  return reply;
+});
+require(process.env.MEDIA_APP+'/main/app.cjs');`);
+  return file;
+}
+async function startReveal(){
+  if(!holdAction)return;
+  await app.evaluate(()=>{delete globalThis.releaseAction;globalThis.holdAction=true;});
+  await loc('.document-menu').click();await item('Reveal in Workspace').click();
+  const end=Date.now()+5000;
+  while(!await app.evaluate(()=>!!globalThis.releaseAction)){
+    if(Date.now()>end)assert.fail('Expected a held document action');
+    await idle();
+  }
+}
+async function finishReveal(condition){
+  if(!holdAction)return;
+  await app.evaluate(()=>globalThis.releaseAction());
+  await loc('#message').filter({hasText:'This document is unavailable'}).waitFor();
+  assert.equal(await loc('.workspace,.document-menu,.tabs [data-path]').count(),0);
+  log('Reveal rejected after '+condition,{notice:await loc('#message').innerText()});
+  await loc('#message').click();
+}
 async function start(width,height){
-  app=await _electron.launch({executablePath:electron,env,args:['--user-data-dir='+profile,path.resolve('build/app')]});
+  app=await _electron.launch({executablePath:electron,env,args:['--user-data-dir='+profile,await entry()]});
   page=await app.firstWindow();page.setDefaultTimeout(9000);
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))errors.push(req.url());});
@@ -173,11 +212,11 @@ async function detachUnderOath(){
   await tab('Visit.md').waitFor();
   const session=await sessionId();
   assert.equal(await call('documentPath',session,shared,true),shared);
-  await hold('Restricted.pdf');
+  await hold('Restricted.pdf');await startReveal();
   assert.equal(await loc('.rail-heading h1').innerText(),'Review');
   await call('workspace',session,'detach',{project:owner,folder});
   await notifyWork(session);
-  await loc('.desk').waitFor({state:'detached'});
+  await loc('.desk').waitFor({state:'detached'});await finishReveal('Oath detachment');
   await release();
   assert.equal(await loc('.media-area,.document-tab').count(),0);
   assert.doesNotMatch(await loc('body').innerText(),/Restricted\.pdf|Sampling methods/);
@@ -317,12 +356,13 @@ async function extended(image){
   log('Geometry clamps overflowing PDF after sidebar hide',{exact,clamped,restored:await metrics()});
   await button('Show workspace rail').click();
   await select(jpg);await hold(pdf);
+  await startReveal();
   const fresh=path.join(temp,'new-library');await mkdir(fresh);await seedScope(fresh);
   await app.evaluate(({dialog},selected)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[selected]});},fresh);
   await button('Settings').click();
   const dialog=loc('dialog[open]');
   await button('Files & Data',dialog).click();await button('Switch library',dialog).click();
-  await button('Planner').waitFor();await release();
+  await button('Planner').waitFor();await finishReveal('Library replacement');await release();
   assert.equal(await loc('.media-area,.document-tab').count(),0);
   assert.doesNotMatch(await loc('body').innerText(),/Sampling\.pdf|canopy\.jpg|Sampling methods/);
   log('Held PDF response released after Library replacement',{oldMediaVisible:false});

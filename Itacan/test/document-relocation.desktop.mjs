@@ -217,6 +217,12 @@ test('clean note moves between folders and Last File reopens it',async t=>{
   await desk.restart();await desk.click('Last File');await desk.status('Saved');
   assert.equal(await desk.editor().innerText(),'A');
   assert.deepEqual(await desk.tabs(),[filed]);
+  await desk.page.locator('.document-menu').click();
+  await desk.page.getByRole('menuitem',{name:'Reveal in Workspace',exact:true}).click();
+  const selected=desk.page.locator('.file-row[aria-selected=true]');
+  await selected.waitFor();
+  assert.equal(await selected.getAttribute('data-path'),filed);
+  log({step:'Reveal after managed move',path:filed});
 });
 
 test('moving a folder with an open document preserves the Manual draft and undo',async t=>{

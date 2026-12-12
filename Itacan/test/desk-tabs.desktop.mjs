@@ -80,7 +80,7 @@ ipcMain.handle=(channel,run)=>channel!=='save-note'?handle(channel,run):handle(c
 require(process.env.TABS_APP+'/main/app.cjs');`);
   return entry;
 }
-async function pending(editor){
+async function holdSave(editor){
   await app.evaluate(()=>{globalThis.holdSave=true;});
   await editor.press('Control+s');
   const deadline=Date.now()+7000;
@@ -88,6 +88,9 @@ async function pending(editor){
     if(Date.now()>deadline)assert.fail('Expected a held reply');
     await frame();
   }
+}
+async function pending(editor){
+  await holdSave(editor);
   const disk=()=>fs.readFile(path.join(library,last),'utf8');
   assert.equal(await disk(),'Edited across two views');
   await editor.fill('Written during the held reply');
@@ -103,6 +106,23 @@ async function pending(editor){
   await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.textContent==='Saved'));
   assert.equal(await disk(),'Written during the held reply');
   await measure('newer Manual draft explicitly saved');
+  if(!process.argv.includes('--reveal'))return;
+  await editor.fill('Reveal during Manual save');
+  await app.evaluate(()=>{delete globalThis.releaseSave;});
+  await holdSave(editor);
+  await editor.fill('Newer draft during Reveal');
+  await loc('.selected-pane .document-menu').click();await item('Reveal in Workspace').click();
+  const selected=loc('.workspace .file-row[aria-selected=true]');
+  await selected.waitFor();assert.equal(await selected.getAttribute('data-path'),last);
+  assert.equal(await disk(),'Reveal during Manual save');
+  await app.evaluate(()=>globalThis.releaseSave());
+  await button('Last File').click();await ready([last,last]);
+  assert.equal(await editor.innerText(),'Newer draft during Reveal');
+  assert.equal(await disk(),'Reveal during Manual save');
+  await measure('Reveal during held Manual reply retained newer draft');
+  await editor.press('Control+s');
+  await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.textContent==='Saved'));
+  assert.equal(await disk(),'Newer draft during Reveal');
 }
 async function interactions(both){
   assert.deepEqual(both.map(v=>v.current),[false,true]);

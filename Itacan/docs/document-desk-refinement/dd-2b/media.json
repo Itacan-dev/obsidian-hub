@@ -1,0 +1,285 @@
+{
+  "appHash": "84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531",
+  "cssHash": "21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+  "trace": [
+    {
+      "event": "Sampling.pdf tab return",
+      "initial": {
+        "page": 2,
+        "fit": "195% · Fit",
+        "scrollX": 0,
+        "scrollY": 0,
+        "extent": [586, 410],
+        "limit": [0, 0]
+      },
+      "snapshot": {
+        "workspace": "Projects/Forest survey",
+        "page": 2,
+        "zoom": 1.953125,
+        "scrollX": 0,
+        "scrollY": 0
+      },
+      "returned": {
+        "page": 2,
+        "fit": "195% · Fit",
+        "scrollX": 0,
+        "scrollY": 0,
+        "extent": [586, 410],
+        "limit": [0, 0]
+      }
+    },
+    {
+      "event": "Home → Last File",
+      "initial": {
+        "page": 2,
+        "fit": "195% · Fit",
+        "scrollX": 0,
+        "scrollY": 0,
+        "extent": [586, 410],
+        "limit": [0, 0]
+      },
+      "restored": {
+        "page": 2,
+        "fit": "195% · Fit",
+        "scrollX": 0,
+        "scrollY": 0,
+        "extent": [586, 410],
+        "limit": [0, 0]
+      }
+    },
+    {
+      "event": "canopy.jpg tab return",
+      "initial": {
+        "page": 1,
+        "fit": "305% · Fit",
+        "scrollX": 126,
+        "scrollY": 118,
+        "extent": [2197, 1230],
+        "limit": [1668, 653]
+      },
+      "snapshot": {
+        "workspace": "Projects/Forest survey",
+        "page": 1,
+        "zoom": 3.0517578125,
+        "scrollX": 126,
+        "scrollY": 118
+      },
+      "returned": {
+        "page": 1,
+        "fit": "305% · Fit",
+        "scrollX": 126,
+        "scrollY": 118,
+        "extent": [2197, 1230],
+        "limit": [1668, 653]
+      }
+    },
+    {
+      "event": "Manual draft through media tab and older Preset",
+      "draft": "Unsaved observation between media tabs",
+      "diskBeforeExplicitSave": "Second tab"
+    },
+    {
+      "event": "Delayed current image HEAD and PDF GET completed",
+      "loadedImage": {
+        "page": 1,
+        "fit": "381% · Fit",
+        "scrollX": 237,
+        "scrollY": 261,
+        "extent": [2747, 1537],
+        "limit": [2218, 960]
+      },
+      "loadedPdf": {
+        "page": 2,
+        "fit": "381% · Fit",
+        "scrollX": 183,
+        "scrollY": 139,
+        "extent": [1144, 801],
+        "limit": [615, 224]
+      }
+    },
+    {
+      "event": "Consecutive switches and held responses across PDF replacement and Home",
+      "later": {
+        "page": 1,
+        "fit": "381% · Fit",
+        "scrollX": 237,
+        "scrollY": 261,
+        "extent": [2747, 1537],
+        "limit": [2218, 960]
+      },
+      "pdfView": {
+        "page": 2,
+        "fit": "381% · Fit",
+        "scrollX": 183,
+        "scrollY": 139,
+        "extent": [1144, 801],
+        "limit": [615, 224]
+      },
+      "duringPdf": {
+        "workspace": "Projects/Forest survey",
+        "page": 2,
+        "zoom": 3.814697265625,
+        "scrollX": 183,
+        "scrollY": 139
+      },
+      "duringImage": {
+        "workspace": "Projects/Forest survey",
+        "page": 1,
+        "zoom": 3.814697265625,
+        "scrollX": 237,
+        "scrollY": 261
+      }
+    },
+    {
+      "event": "Independent JPEG positions after split and resize",
+      "left": {
+        "page": 1,
+        "fit": "381% · Fit",
+        "scrollX": 237,
+        "scrollY": 261,
+        "extent": [2747, 1537],
+        "limit": [2486, 1006]
+      },
+      "right": {
+        "page": 1,
+        "fit": "156% · Fit",
+        "scrollX": 39,
+        "scrollY": 7,
+        "extent": [1125, 630],
+        "limit": [896, 89]
+      }
+    },
+    {
+      "event": "Moved PDF and independent duplicate restored from Preset",
+      "saved": [
+        {
+          "page": 2,
+          "fit": "381% · Fit",
+          "scrollX": 183,
+          "scrollY": 139,
+          "extent": [1144, 801],
+          "limit": [915, 657]
+        },
+        {
+          "page": 2,
+          "fit": "125% · Fit",
+          "scrollX": 0,
+          "scrollY": 0,
+          "extent": [375, 263],
+          "limit": [146, 109]
+        }
+      ],
+      "restored": [
+        {
+          "page": 2,
+          "fit": "381% · Fit",
+          "scrollX": 183,
+          "scrollY": 139,
+          "extent": [1144, 801],
+          "limit": [915, 657]
+        },
+        {
+          "page": 2,
+          "fit": "125% · Fit",
+          "scrollX": 0,
+          "scrollY": 0,
+          "extent": [375, 263],
+          "limit": [146, 109]
+        }
+      ]
+    },
+    {
+      "event": "Older named Preset overrides latest transient JPEG",
+      "image": {
+        "page": 1,
+        "fit": "305% · Fit",
+        "scrollX": 126,
+        "scrollY": 118,
+        "extent": [2197, 1230],
+        "limit": [1668, 653]
+      },
+      "later": {
+        "page": 1,
+        "fit": "381% · Fit",
+        "scrollX": 237,
+        "scrollY": 261,
+        "extent": [2747, 1537],
+        "limit": [2218, 960]
+      },
+      "restored": {
+        "page": 1,
+        "fit": "305% · Fit",
+        "scrollX": 126,
+        "scrollY": 118,
+        "extent": [2197, 1230],
+        "limit": [1668, 653]
+      }
+    },
+    {
+      "event": "Close pending JPEG, fresh reopen and normal Windows restart",
+      "prior": {
+        "page": 1,
+        "fit": "244% · Fit",
+        "scrollX": 133,
+        "scrollY": 89,
+        "extent": [1758, 984],
+        "limit": [1229, 407]
+      },
+      "restored": {
+        "page": 1,
+        "fit": "244% · Fit",
+        "scrollX": 133,
+        "scrollY": 89,
+        "extent": [1758, 984],
+        "limit": [1229, 407]
+      }
+    },
+    {
+      "event": "Geometry clamps overflowing PDF after sidebar hide",
+      "exact": {
+        "page": 2,
+        "fit": "381% · Fit",
+        "scrollX": 447,
+        "scrollY": 159,
+        "extent": [1144, 801],
+        "limit": [615, 224]
+      },
+      "clamped": {
+        "page": 2,
+        "fit": "381% · Fit",
+        "scrollX": 134,
+        "scrollY": 159,
+        "extent": [1144, 801],
+        "limit": [134, 224]
+      },
+      "restored": {
+        "page": 2,
+        "fit": "381% · Fit",
+        "scrollX": 134,
+        "scrollY": 159,
+        "extent": [1144, 801],
+        "limit": [134, 224]
+      }
+    },
+    {
+      "event": "Reveal rejected after Library replacement",
+      "notice": "This document is unavailable in the current workspace."
+    },
+    {
+      "event": "Held PDF response released after Library replacement",
+      "oldMediaVisible": false
+    },
+    {
+      "event": "Reveal rejected after Oath detachment",
+      "notice": "This document is unavailable in the current workspace."
+    },
+    {
+      "event": "Held attached Resource PDF invalidated under active Oath",
+      "owner": "Projects/Review",
+      "shared": "Resources/Research/Field material/Restricted.pdf",
+      "detached": true,
+      "mediaStatus": 403
+    }
+  ],
+  "errors": []
+}

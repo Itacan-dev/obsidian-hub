@@ -1,0 +1,657 @@
+[
+  {
+    "key": "desk0",
+    "source": "presentation/before/desk.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Three Markdown tabs",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "0fe7140a6bc111fff5bf23c71afa712d797e32daf78ee7216ec09a01400ceebe",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "pair0",
+    "source": "presentation/before/pair.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Side by side · right pane current",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "615618698343a0fc856f3306526bd3f424dd740300abf52a808ac5a45267621f",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "stack0",
+    "source": "presentation/before/stack.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Stacked · upper pane current",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "1954d74005325169f79e79dbf1844c4ddeb3989e8b4f46e5b05fe517df9de9a4",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "nested0",
+    "source": "presentation/before/nested.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Nested · two views of Boundary conditions",
+    "conditions": "Classic Dark · Standard · Comfortable · Standard reading width",
+    "sha256": "99e63c75d6844793d67e426561da32f78f2d7775517925025ebaefd0a935de13",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "viewers0",
+    "source": "presentation/before/viewers.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Sampling.pdf and canopy.jpg",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "b9140ffd800a38e1f1dfd3ed952eb76cb770eca33dcc3b0128a49b4ad565b02a",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "shared0",
+    "source": "presentation/before/shared.png",
+    "build": "Approved · ab944dc",
+    "revision": "ab944dc70bdb9527fd96402a10b4f20130ad94ae",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Observations · Project and attached Resource",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "92371ae73c53e37d8763c50928675735c949bc61de0f8d348acfe1aadecb99dd",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "desk",
+    "source": "final/presentation/desk.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Three Markdown tabs",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "d6b9882bbb85f6b5eb746ca9df92954aeca6d7fe49132b45f8d66a31ed352b34",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/desk.png",
+      "matched/width-baseline.png",
+      "matched/trailing-baseline.png"
+    ]
+  },
+  {
+    "key": "pair",
+    "source": "final/presentation/pair.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Side by side · right pane current",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "851afa5d4f60e86c55096fe191293cdeaf828f2b6924225268d7012974100d2b",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/pair.png",
+      "matched/accent-baseline.png",
+      "matched/seam-baseline.png"
+    ]
+  },
+  {
+    "key": "stack",
+    "source": "final/presentation/stack.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Stacked · upper pane current",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "4a24d3cdaaac173403d8077f8534360a3138e8f1bfdf7a3a00e9d2a876d6e03c",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/stack.png"
+    ]
+  },
+  {
+    "key": "nested",
+    "source": "final/presentation/nested.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Nested · two views of Boundary conditions",
+    "conditions": "Classic Dark · Standard · Comfortable · Standard reading width",
+    "sha256": "94133c780acfd5f92efc42cd7cff3d9ff62acd0348964b782afbda54ad69c969",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/nested.png"
+    ]
+  },
+  {
+    "key": "viewers",
+    "source": "final/presentation/viewers.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Sampling.pdf and canopy.jpg",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "ae32f956ef1a6d0dae428f8336660968bc553b2b817dc9999a428fb7cd63a673",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/viewers.png"
+    ]
+  },
+  {
+    "key": "shared",
+    "source": "final/presentation/shared.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Observations · Project and attached Resource",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "3b6b2e0e3475364e1cda3df3652120732ad40060892eeaba0c4d78ff98662827",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/shared.png"
+    ]
+  },
+  {
+    "key": "width",
+    "source": "final/presentation/width.png",
+    "build": "Temporary CSS · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "Trial · Equal-width tabs · 15 em trial",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width · temporary style on the compiled renderer",
+    "sha256": "ffe591ee0ca8ffca3191b20767641e47840b4d40b5440b84337b932b1fe57b8f",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/width.png"
+    ]
+  },
+  {
+    "key": "trailing",
+    "source": "final/presentation/trailing.png",
+    "build": "Temporary CSS · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "Trial · Document menu at the far end of the toolbar",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width · temporary style on the compiled renderer",
+    "sha256": "598a0049983257282ac7b538109fc280e34f0c34b9779f7c395701d0642c841e",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/trailing.png"
+    ]
+  },
+  {
+    "key": "accent",
+    "source": "final/presentation/accent.png",
+    "build": "Temporary CSS · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "Trial · Leading current accent and outlined tab shoulders",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width · temporary style on the compiled renderer",
+    "sha256": "1309ab08ad0a68a9808cbf371c74492e14306319cec1b59a6db919f36068ec3f",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/accent.png"
+    ]
+  },
+  {
+    "key": "seam",
+    "source": "final/presentation/seam.png",
+    "build": "Temporary CSS · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "Trial · Higher-contrast separator with the same hit area",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width · temporary style on the compiled renderer",
+    "sha256": "d1a75f43b4f26e04daa4bcc87a73e4e031454735225c4c3a25103e9d7d916d59",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/seam.png"
+    ]
+  },
+  {
+    "key": "frames",
+    "source": "final/presentation/frames.png",
+    "build": "Temporary CSS · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "Trial · Individually framed media commands",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width · temporary style on the compiled renderer",
+    "sha256": "73e75a0b2056f361bf3ede19969b27eb7fada5fe79ee792b6e5cdd802da16929",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/frames.png"
+    ]
+  },
+  {
+    "key": "switch",
+    "source": "final/presentation/switch.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Nested · first pane becomes current",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "d9b76ba2abfb518c4c5f5f4abdbc8605031bb895ad270780e4351eaad06eabad",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/switch.png"
+    ]
+  },
+  {
+    "key": "resized",
+    "source": "final/presentation/resized.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Nested · customized shares and divider focus",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "7c3a7291d40e6c5c0545e5bace2e3715fe13de4962a5bb3b9d631b161d3d360d",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/resized.png"
+    ]
+  },
+  {
+    "key": "xl",
+    "source": "final/presentation/xl.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Extra large · Classic Light · Compact",
+    "conditions": "Classic Light · Extra large · Compact · Standard reading width",
+    "sha256": "35fda76613c15c4c4dccb9cd475c8f273e5844d473b8f591598256ed28e8c4fd",
+    "width": 1060,
+    "height": 742,
+    "identical": [
+      "matched/xl.png"
+    ]
+  },
+  {
+    "key": "dark",
+    "source": "final/presentation/dark.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Large · Classic Dark · Comfortable",
+    "conditions": "Classic Dark · Large · Comfortable · Standard reading width",
+    "sha256": "1e86e300ee9eed57b77fcdee77e0170ae1937cfeb356c435095c89f1bc8d7944",
+    "width": 1060,
+    "height": 742,
+    "identical": [
+      "matched/dark.png"
+    ]
+  },
+  {
+    "key": "hover",
+    "source": "final/presentation/hover.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Hovered inactive tab · Close revealed",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "27d1ee98886b3e90db71397f6512799da46fa2106d55658b63646aed24632ebb",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/hover.png"
+    ]
+  },
+  {
+    "key": "focus",
+    "source": "final/presentation/focus.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Keyboard focus on a long inactive tab",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "cf9fae095b63f8d23d90cc47685ca7f627508ec1c3219e789ce1c381117a3db2",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/focus.png"
+    ]
+  },
+  {
+    "key": "focusclose",
+    "source": "final/presentation/focusclose.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Close with keyboard focus",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "599e6bb769c7e84f200f596b1428e1c74300fa0238ae140c0c43d1291240a765",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/focusclose.png"
+    ]
+  },
+  {
+    "key": "types",
+    "source": "final/presentation/types.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · A Markdown name colliding with an image",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "adb52d069570ab47f2983c1c3f6100eea13981d0225da94de2da92a72d4f46e6",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/types.png"
+    ]
+  },
+  {
+    "key": "arrange",
+    "source": "final/presentation/arrange.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Tab context menu · arrangement",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "ed4e8f1c8f591c0a17bd9d6ee824b1f48541de30fc31ec686d1f0496b91b4a0a",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/arrange.png"
+    ]
+  },
+  {
+    "key": "dirty",
+    "source": "final/presentation/dirty.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Manual draft · title and Close unchanged",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "cfa968a7dfac8d6f7e44fe528a4d47f0a19e12510459462ad5ca1c9cf8a2936a",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/dirty.png"
+    ]
+  },
+  {
+    "key": "background",
+    "source": "final/presentation/background.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Unsaved note in a background tab",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "e637a89fdd927fa1daf418444527f5eb7376d4fa9d81b28581f1399adc613893",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/background.png"
+    ]
+  },
+  {
+    "key": "menu",
+    "source": "final/presentation/menu.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Document menu · attached Resource",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "7de29b815857d2943dee55a220b8eaa6eb04af4ddf23fbce26fd0bb910327e51",
+    "width": 1440,
+    "height": 930,
+    "identical": [
+      "matched/menu.png"
+    ]
+  },
+  {
+    "key": "revealed",
+    "source": "final/presentation/revealed.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Physical Resource folder selected through Forest survey",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "a3dc5250e2ffd8a653d8b65365014bdfb78d941469e6f4bcba1526220017304c",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "smallmenu",
+    "source": "final/presentation/smallmenu.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Document menu · narrow split",
+    "conditions": "Classic Light · Standard · Comfortable · Standard reading width",
+    "sha256": "45117788f6ff58c4d854f43bf15a5bf9a408245e778199e6ff8576ee01c8dd5a",
+    "width": 850,
+    "height": 620,
+    "identical": [
+      "matched/smallmenu.png"
+    ]
+  },
+  {
+    "key": "framesbase",
+    "source": "matched/frames-baseline.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Page and zoom groups immediately before trial",
+    "conditions": "Classic Light · Standard · Comfortable · second mount · Fit",
+    "sha256": "db20c4ddc97c84f29e8b4f8b5fda6e569cdcf78e5a76de5eeb9330f5c8bdcf31",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "P07",
+    "source": "P07.png",
+    "build": "Hub + Obsidian 1.15.1",
+    "revision": "62d2c63627e53040ea492696ad6f7e91fd237659",
+    "identity": "Investigation · Hub 1.1.0 / Obsidian 1.15.1 / Electron 39.8.3 · repository baseline shown",
+    "title": "Prototype · P07 · Three tabs · light",
+    "conditions": "Host Light · Spanish host · DPR 1 · The selected tab stays visually joined to the document. The other titles are quieter and a long name truncates.",
+    "sha256": "f38657fb6667b28ad675620dbfd78dd1b9543950eb0dddfaf27d184bf18c2349",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "P13",
+    "source": "P13.png",
+    "build": "Hub + Obsidian 1.15.1",
+    "revision": "62d2c63627e53040ea492696ad6f7e91fd237659",
+    "identity": "Investigation · Hub 1.1.0 / Obsidian 1.15.1 / Electron 39.8.3 · repository baseline shown",
+    "title": "Prototype · P13 · Nested split · repeated note",
+    "conditions": "Host Dark · Spanish host · DPR 1 · Boundary conditions is open on the left and lower right. The dashboard remains one structural leaf.",
+    "sha256": "5bb14245de972feff2d08f1b2c1b92532d965d32b5fe7eef9414843d18aff3de",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "P22",
+    "source": "P22.png",
+    "build": "Hub + Obsidian 1.15.1",
+    "revision": "62d2c63627e53040ea492696ad6f7e91fd237659",
+    "identity": "Investigation · Hub 1.1.0 / Obsidian 1.15.1 / Electron 39.8.3 · repository baseline shown",
+    "title": "Prototype · P22 · PDF and image · adjacent groups",
+    "conditions": "Host Light · Spanish host · DPR 1 · The same Sampling PDF and canopy JPEG used by standalone. The native tab icons distinguish formats. Only the PDF has page and zoom controls.",
+    "sha256": "ec5a0cb14f93226c26aa19725602bbedfc1d5f6f7a247db4cbf9782bef4daf56",
+    "width": 1440,
+    "height": 930
+  },
+  {
+    "key": "mixed0",
+    "source": "mixed1.png",
+    "build": "Approved · 7db3575",
+    "revision": "7db35759681a332c0aff469225757d4094056b7c",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · PDF, image and long note · nested split",
+    "conditions": "Classic Light · Standard · Comfortable · original DD-2A gallery · controls/after/mixed.png",
+    "sha256": "c58899e024f884730b540b5732e759e1e09edc595359738b9370a3c95adb6073",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "preset0",
+    "source": "preset1.png",
+    "build": "Approved · 7db3575",
+    "revision": "7db35759681a332c0aff469225757d4094056b7c",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · Many · Preset and Last File",
+    "conditions": "Classic Light · Standard · Comfortable · original DD-2A gallery · tabs/after/preset.png and tabs/after/last.png",
+    "sha256": "48766e66a56833955105e3b9d48f267e0d41dcccb94c48c93f84225de1501a56",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "sidebar0",
+    "source": "sidebar1.png",
+    "build": "Approved · 7db3575",
+    "revision": "7db35759681a332c0aff469225757d4094056b7c",
+    "identity": "Windows Electron 45.4.1 · app.js be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7 · app.css afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "title": "DD-2A · same sidebar and document",
+    "conditions": "Classic Light · Standard · Comfortable · original DD-2A gallery · sidebar/ordinary.png",
+    "sha256": "605cb4dc3cb3307a53ab55b3370e2a9a0e1dae67fb6f90c76c12c3c1975de77f",
+    "width": 1360,
+    "height": 900
+  },
+  {
+    "key": "long",
+    "source": "final/controls/long.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Long physical path · Read",
+    "conditions": "Classic Light · Standard · Comfortable",
+    "sha256": "e1f363c63af2177181f966c5cd849e0fb94c3826563a649b0e9d287d166de7b7",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "path",
+    "source": "final/controls/path.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Keyboard disclosure · full path",
+    "conditions": "Classic Light · Standard · Comfortable",
+    "sha256": "5419feab129135d3573964492d5663c474b60c0e06286cc8b12d46d23af8552f",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "mixed",
+    "source": "final/controls/mixed.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · PDF, image and long note · nested split",
+    "conditions": "Classic Light · Standard · Comfortable",
+    "sha256": "3b1cfe14aacdb66c8ba7b776be72110163b3b9684f76e2cd9d3dd5f63292cecc",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "large",
+    "source": "final/controls/large.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Extra large · Compact · short nested panes",
+    "conditions": "Classic Dark · Extra large · Compact",
+    "sha256": "714da4d0b6e4aae9a62a3e07544ba52fb71dcd6f51530b975ae98007c74c5de3",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "failure",
+    "source": "final/controls/failure.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Controlled refusal · retry visible",
+    "conditions": "Classic Dark · Extra large · Compact",
+    "sha256": "4a4144bf6792cd39a2f7d9ee0085d2213b8078f90843d7eb6a98a6842d56ce1d",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "media",
+    "source": "final/controls/media.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Nested 170 px PDF · last zoom control in keyboard focus",
+    "conditions": "Classic Dark · Extra large · Compact",
+    "sha256": "620bad86d5672acdd350755f009ef64517bdbaea2e2aa43d9f60d2d633f85405",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "pdfreturn",
+    "source": "final/media/pdf-return.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Sampling.pdf · after tab return",
+    "conditions": "Classic Light · Standard · Comfortable · loaded after tab switch",
+    "sha256": "0c3f1a83160587766ee62f577a688750e4c3da96e3a9d20ce420ff32811f1d4a",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "imagereturn",
+    "source": "final/media/image-return.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · canopy.jpg · after tab return",
+    "conditions": "Classic Light · Standard · Comfortable · loaded after tab switch",
+    "sha256": "4e5d1137ac0f314d85e1316d558554cb0f9c02e92ac41089b9432058dc0f71bc",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "preset",
+    "source": "final/tabs/preset.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Crowded Preset and Last File",
+    "conditions": "Classic Light · Standard · Comfortable · twelve tabs",
+    "sha256": "7776c69a81fbc97715178458df2505414fd48df4e3ce87a8147524b3390da0f6",
+    "width": 1060,
+    "height": 742,
+    "identical": [
+      "final/tabs/last.png"
+    ]
+  },
+  {
+    "key": "sidebar1",
+    "source": "final/sidebar/ordinary.png",
+    "build": "Recommended · d7399bb",
+    "revision": "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e",
+    "identity": "Windows Electron 45.4.1 · app.js 84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531 · app.css 21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "title": "DD-2B · Approved sidebar composition",
+    "conditions": "Classic Light · Standard · Comfortable",
+    "sha256": "15c25390faae8fb94a42fcbb6790af4a67d2e9eaf493e2f3230e584fefa76b94",
+    "width": 1360,
+    "height": 900
+  }
+]
