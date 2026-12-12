@@ -226,6 +226,12 @@ export async function deskView(ctx, anchor) {
     if(from===to && !edge && from.tabs.indexOf(file)===index)return;
     if(!from)file=(await documents.get(file)).path;
     snapshot();
+    // Resolve a Files drop before replacing its destination with an empty pane.
+    const source=to.file===file ? to : current();
+    const prefs=from ? from.views?.[file] : {
+      workspace:ctx.workspaces.contextFor(file,workspace),
+      editing:edge && source.file===file ? viewMode(source,file) : ctx.newDocumentMode
+    };
     if(edge) {
       const next={tabs:[],file:'',edit:false};
       const before=edge==='left' || edge==='top';
@@ -237,10 +243,6 @@ export async function deskView(ctx, anchor) {
       to.tabs.splice(to.tabs.indexOf(file),1);
       to.tabs.splice(index,0,file);
     } else {
-      const prefs=from ? from.views?.[file] : {
-        workspace:ctx.workspaces.contextFor(file,workspace),
-        editing:to.file===file ? viewMode(to,file) : ctx.newDocumentMode
-      };
       if(from)removeTab(from,file);
       if (!to.tabs.includes(file)) {
         to.tabs.splice(index,0,file);
