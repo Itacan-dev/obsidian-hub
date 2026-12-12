@@ -1,0 +1,93 @@
+# Native Calendar · approved Product specification
+
+All 30 decisions below are final for this initiative. They take precedence over the proposals in the [original investigation](investigation/Calendar.md). Approval of scope is separate from the [review of each implementation batch](README.md).
+
+## Responsibilities
+
+| ID | Approved decision |
+| --- | --- |
+| **A1A** | One native Calendar on Home, with an expanded interface. |
+| **A2A** | Allow overlapping commitments and equal times across entity types. Preserve existing Plan assignment restrictions. No new conflict-validation mechanism. |
+
+## Native events
+
+| ID | Approved decision |
+| --- | --- |
+| **E1A** | Independent library-level events with stable identity, required title, required temporal range, optional Location and Description. No required or optional workspace association in this initiative. |
+| **E2A** | Timed events represent positive absolute intervals, retaining entry-zone information. All-day events represent civil date ranges. Support overnight and multi-day events. |
+| **E3A** | Retain elapsed events. Allow ordinary creation, editing and confirmed deletion, including past events. No event completion state, cancellation archive or automatic Progress evidence. |
+| **E4A** | Individual events only. Defer recurrence, reminders, invitations, attendees, multiple calendars, availability management and conferencing integrations. |
+
+## Tasks
+
+| ID | Approved decision |
+| --- | --- |
+| **T1A** | Calendar projects Due deadlines only. Start remains a task eligibility property. |
+| **T2A** | Show all permitted unfinished deadlines on their actual dates, independently of workspace status. Overdue deadlines remain on their assigned dates. Completion removes the deadline; reopening restores it. |
+
+## Plans
+
+| ID | Approved decision |
+| --- | --- |
+| **P1C** | Retain past, active and future Plan appointments. |
+| **P1.1A** | Include legitimately recorded immediately started Plans, not only Plans explicitly scheduled in advance. |
+| **P2A** | Use the first meaningful line of the Plan note, with Scheduled Plan as the fallback when no usable note exists. Do not introduce a dedicated Plan title. |
+
+## Oaths
+
+| ID | Approved decision |
+| --- | --- |
+| **O1C** | Native events remain fully identifiable and inspectable during an Oath but cannot be created, edited or deleted. Apply the same restrictions after fulfillment while the user remains Oathbound. |
+| **O2A** | Preserve existing Task and Plan access rules. Calendar must not bypass or independently redefine their permissions. |
+
+## Chronology
+
+| ID | Approved decision |
+| --- | --- |
+| **G1A** | Device-local chronology. Absolute timed events and Plan appointments are projected into the current device time zone. All-day dates and task dates retain their civil semantics. |
+| **G2A** | Known times sort together chronologically, followed by date-only entries and continuations. A timed span shows its actual starting time on its first occupied day and a continuation on subsequent occupied days. Use alphabetical titles and stable identity for remaining ties. |
+| **G3A** | Occupied days plus Today. Preserve established relative date-heading conventions and browsing in both directions. |
+| **G4A** | Start from Today and move only as much as necessary to expose the next two upcoming commitments, falling back to one when necessary. Preserve the existing Agenda continuity and return-position principles. |
+
+## Compact Calendar
+
+| ID | Approved decision |
+| --- | --- |
+| **C1B** | Use the existing semantic Lucide entity icons, neutral at rest, with exceptional status wording where necessary. Retain the quiet single-line Agenda presentation. |
+| **C2A** | One row action opens the authoritative editor or record. No inline task completion, independent Plan execution or drag rescheduling. |
+
+## Creation and editing
+
+| ID | Approved decision |
+| --- | --- |
+| **W1A** | The plus menu offers New event, New Plan and New task in that order. Creation defaults to Today independently of browsing position, with ordinary Task defaults retained. |
+| **W2A** | Reuse existing Task and Plan creation workflows. Open the existing Add task window with Due expanded initially but not required or automatically assigned. |
+| **W3A** | Dedicated shared Add/Edit event interface, using the existing working-window architecture, temporary draft, native date/time fields and one authoritative submission. Read-only inspection during Oaths. |
+| **W3.1A** | New events initially have both dates set to Today, timed mode selected and both times empty. |
+
+## Expanded Calendar
+
+| ID | Approved decision |
+| --- | --- |
+| **X1B** | Continuous expanded Agenda with a month navigator. |
+| **X2A** | Selecting a date jumps within the continuous Agenda rather than filtering it. |
+| **X3A** | Explicit selection of an empty date temporarily reveals that date with No entries. No stored placeholder record. |
+| **X4A** | The navigator follows Agenda scrolling, while month arrows allow independent browsing until date selection or renewed Agenda navigation. |
+| **X5A** | One neutral occupancy dot per date containing authorized Calendar entries. |
+| **X6A** | Side-by-side navigator and Agenda when space permits, with a collapsible navigator above the Agenda at narrow widths. Compact Calendar remains Agenda-only. |
+
+## Future compatibility
+
+| ID | Approved decision |
+| --- | --- |
+| **F1A** | Independent native Calendar with clean future integration boundaries. Google Calendar integration, external synchronization and provider-specific functionality remain outside this initiative. |
+
+## Authority and prior decisions
+
+- **B2, C5 and CAL-01–03.** A1A, W1A, W3A and F1A replace the external-only scope and the rule excluding a Calendar plus. Calendar owns its library events and combines authorized projections from independent owners. No external connection is necessary.
+- **CAL-08–15.** C1B and C2A replace passive rows with one owner-directed action. G2A restores the actual clock on the first day of a timed span. Retain the single-line hierarchy, aligned time lane, separators, elapsed styling, sticky headings and keyboard access to full titles.
+- **49D and 41D.** T1A ends the ordinary Calendar Start projection at CAL-3. Start and Due stay in Tasks with existing eligibility, native controls and completion behavior. W2A expands the Due property for Calendar creation. W3A adopts the shared pair in the event window. No Task or Plan record is copied into Calendar.
+- **P1C, P1.1A and O1C.** Keep recorded Plan appointments after activation. Preserve the difference between assignment, activation and captured history. During an active or continuing Oath retain full event inspection and enforce read-only access. These replace the investigation’s scheduled-only and Busy proposals. R1–R5, D4 and D5 still govern Plan and Oath transitions, access and recovery.
+- **C0, C5 and MOTION-04.** X1B–X6A replace Agenda-only expansion with a month navigator beside the same continuous Agenda. Keep the approved panel budget, header collision handling, return and browsing anchors, shared expansion host, focus, interruption and reduced motion. The month is a navigator. No Week or Month mode switch is approved.
+
+Earlier records retain their historical scope. See the [reconciled specification](../phase-5/reconciliation/product-specification.md), [6.2 approval](../phase-6/implementation-6-2/README.md), [6.3 lifecycle](../phase-6/plan-oath-lifecycle.md), [Tasks closure](../tasks-refinement/closure/README.md) and [UI conventions](../ui-conventions.md).

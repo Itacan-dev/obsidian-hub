@@ -2,6 +2,10 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
+## Native Calendar · Product scope approved
+
+The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-1 supplies data and chronology only. Keep the current Home task Calendar and controlled Agenda until CAL-3. T1A changes Calendar projection to Due alone at cutover. Tasks retains Start and Due. W3A authorizes the shared 41D fields for the event editor in CAL-2. C1B and C2A retain the quiet Agenda with entity icons and one permitted action. X1B–X6A add a month navigator alongside the continuous expanded Agenda in CAL-4.
+
 ## Tasks · T0–T3 approved
 
 Product approved the [four batches](tasks-refinement/strategy.md), [final selections and calibration](tasks-refinement/decisions.md), T0 implementation and verification at `54d05af`, T1 at `faf8cf3`, T2 at `d0176cd` and T3 at `bc764d4`. [Production evidence](tasks-refinement/t1/README.md) · [Adjustments](ui.md#adjust-the-tasks-list)

@@ -1,0 +1,19 @@
+# Native Calendar · approved implementation strategy
+
+[Final Product register](decisions.md) · [Original standalone investigation and alternatives](investigation/Calendar.md)
+
+The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`. Its recommendations document the discussion. The final register governs implementation.
+
+| Sequence | Scope | Review boundary |
+| --- | --- | --- |
+| CAL-1 | Native events and temporal foundations | Library operations, civil and absolute time, permissions and a read-only unified projection. Retain both existing Calendar presentations. Stop for Product review. |
+| CAL-2 | Native event editor | Shared Add/Edit and inspection, temporal controls, offset choices and confirmed deletion. Separate Product review. |
+| CAL-3 | Unified Calendar and production cutover | Chronological Agenda, owner routing, refresh, plus menu and continuous expansion. Retire Calendar Start rows. Separate Product review. |
+| CAL-4 | Expanded month navigator | Jump and browsing rules, temporary empty dates, authorized occupancy and responsive layout. Separate Product review. |
+| After the four batches | Consolidation and publication | Await separate authorization after review. |
+
+The first batch alone is commissioned for implementation. Google services, provider synchronization, advanced scheduling and Phase 8 remain outside this work.
+
+## Preserved baseline
+
+The original Markdown references 18 standalone application captures. Verification records cover [ordinary task Calendar](investigation/captures/ordinary-checks.json), [controlled Agenda](investigation/captures/agenda-checks.json) and [Oath handoff](investigation/captures/oath-checks.json). The original clocks, disposable profile paths and build identities describe those runs. The embedded HTML duplicate and unreferenced full-window captures were omitted. These are pre-implementation observations.
