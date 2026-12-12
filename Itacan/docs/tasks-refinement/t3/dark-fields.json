@@ -1,0 +1,674 @@
+{
+  "mode": "fields",
+  "theme": "Classic Dark",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "dark-add.png",
+    "dark-empty-start.png",
+    "dark-date-only.png",
+    "dark-start.png",
+    "dark-remove-hover.png",
+    "dark-remove-key.png",
+    "dark-trial-fields.png",
+    "dark-pair-Standard-441.png",
+    "dark-pair-Large-441.png",
+    "dark-pair-Extra-700.png",
+    "dark-pair-Extra-441.png",
+    "dark-pair-Extra-440.png"
+  ],
+  "behavior": {
+    "metrics": [
+      {
+        "type": "date",
+        "width": 231.5,
+        "height": 36,
+        "y": 497.09375,
+        "space": 165.5,
+        "icon": [
+          16,
+          9
+        ],
+        "remove": [
+          24,
+          24,
+          5,
+          14
+        ],
+        "font": "14px",
+        "overflow": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "time",
+        "width": 231.5,
+        "height": 36,
+        "y": 497.09375,
+        "space": 165.5,
+        "icon": [
+          16,
+          9
+        ],
+        "remove": [
+          24,
+          24,
+          5,
+          14
+        ],
+        "font": "14px",
+        "overflow": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "icons": [
+      [
+        "datePicker",
+        null,
+        "true"
+      ],
+      [
+        "removeFieldValue",
+        null,
+        "true"
+      ],
+      [
+        "timePicker",
+        null,
+        "true"
+      ],
+      [
+        "removeFieldValue",
+        null,
+        "true"
+      ]
+    ],
+    "disabled": [
+      "rgb(160, 160, 160)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(160, 160, 160) none 3px",
+      "0.5"
+    ],
+    "rest": [
+      "rgb(160, 160, 160)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(160, 160, 160) none 3px",
+      "1"
+    ],
+    "hover": [
+      "rgb(195, 167, 255)",
+      "rgb(48, 44, 56)",
+      "rgb(195, 167, 255) none 3px",
+      "1"
+    ],
+    "focus": [
+      "rgb(160, 160, 160)",
+      "rgba(0, 0, 0, 0)",
+      "rgb(187, 160, 255) solid 2px",
+      "1"
+    ],
+    "trial": [
+      {
+        "type": "date",
+        "width": 231.5,
+        "height": 44,
+        "y": 493.09375,
+        "space": 145.5,
+        "icon": [
+          18,
+          12
+        ],
+        "remove": [
+          28,
+          28,
+          7,
+          16
+        ],
+        "font": "14px",
+        "overflow": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "type": "time",
+        "width": 231.5,
+        "height": 44,
+        "y": 493.09375,
+        "space": 145.5,
+        "icon": [
+          18,
+          12
+        ],
+        "remove": [
+          28,
+          28,
+          7,
+          16
+        ],
+        "font": "14px",
+        "overflow": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "activation": [
+      {
+        "type": "date",
+        "mode": "icon",
+        "open": true,
+        "escape": true
+      },
+      {
+        "type": "date",
+        "mode": "keyboard",
+        "open": true,
+        "escape": true
+      },
+      {
+        "type": "time",
+        "mode": "icon",
+        "open": true,
+        "escape": true
+      },
+      {
+        "type": "time",
+        "mode": "keyboard",
+        "open": true,
+        "escape": true
+      }
+    ],
+    "sizes": [
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "w": 700,
+        "values": [
+          {
+            "type": "date",
+            "width": 231.5,
+            "height": 36,
+            "y": 397.09375,
+            "space": 165.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 231.5,
+            "height": 36,
+            "y": 397.09375,
+            "space": 165.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "w": 441,
+        "values": [
+          {
+            "type": "date",
+            "width": 156,
+            "height": 36,
+            "y": 397.09375,
+            "space": 90,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 156,
+            "height": 36,
+            "y": 397.09375,
+            "space": 90,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "w": 440,
+        "values": [
+          {
+            "type": "date",
+            "width": 323,
+            "height": 36,
+            "y": 360,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 323,
+            "height": 36,
+            "y": 434.1875,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "14px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "w": 700,
+        "values": [
+          {
+            "type": "date",
+            "width": 233.5,
+            "height": 36,
+            "y": 398.796875,
+            "space": 167.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 233.5,
+            "height": 36,
+            "y": 398.796875,
+            "space": 167.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "w": 441,
+        "values": [
+          {
+            "type": "date",
+            "width": 324,
+            "height": 36,
+            "y": 373,
+            "space": 258,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 324,
+            "height": 36,
+            "y": 445.625,
+            "space": 258,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "w": 440,
+        "values": [
+          {
+            "type": "date",
+            "width": 323,
+            "height": 36,
+            "y": 373,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 323,
+            "height": 36,
+            "y": 445.625,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "15.8667px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "w": 700,
+        "values": [
+          {
+            "type": "date",
+            "width": 231.5,
+            "height": 37.703125,
+            "y": 400,
+            "space": 165.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 231.5,
+            "height": 37.703125,
+            "y": 400,
+            "space": 165.5,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "w": 441,
+        "values": [
+          {
+            "type": "date",
+            "width": 324,
+            "height": 37.703125,
+            "y": 371.265625,
+            "space": 258,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 324,
+            "height": 37.703125,
+            "y": 452.015625,
+            "space": 258,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "w": 440,
+        "values": [
+          {
+            "type": "date",
+            "width": 323,
+            "height": 37.703125,
+            "y": 371.265625,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "type": "time",
+            "width": 323,
+            "height": 37.703125,
+            "y": 452.015625,
+            "space": 257,
+            "icon": [
+              16,
+              9
+            ],
+            "remove": [
+              24,
+              24,
+              5,
+              14
+            ],
+            "font": "17.7333px",
+            "overflow": [
+              0,
+              0,
+              0
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

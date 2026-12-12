@@ -1,0 +1,81 @@
+{
+  "mode": "probe",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-prior-36.png",
+    "light-prior-pair.png"
+  ],
+  "behavior": {
+    "reference": [
+      36,
+      36,
+      36,
+      36
+    ],
+    "cases": [
+      {
+        "name": "date",
+        "support": [
+          "function",
+          true,
+          true
+        ],
+        "base": {
+          "open": true,
+          "focus": true,
+          "value": "2026-12-15"
+        },
+        "leading": {
+          "open": true,
+          "focus": true,
+          "value": "2026-12-15"
+        },
+        "native": {
+          "open": true,
+          "focus": true,
+          "value": "2026-12-15"
+        },
+        "showPicker": {
+          "open": true,
+          "focus": true,
+          "value": "2026-12-15"
+        }
+      },
+      {
+        "name": "time",
+        "support": [
+          "function",
+          true,
+          true
+        ],
+        "base": {
+          "open": true,
+          "focus": true,
+          "value": "16:30"
+        },
+        "leading": {
+          "open": true,
+          "focus": true,
+          "value": "16:30"
+        },
+        "native": {
+          "open": true,
+          "focus": true,
+          "value": "16:30"
+        },
+        "showPicker": {
+          "open": true,
+          "focus": true,
+          "value": "16:30"
+        }
+      }
+    ]
+  }
+}

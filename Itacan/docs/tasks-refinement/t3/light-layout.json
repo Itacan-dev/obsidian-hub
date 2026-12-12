@@ -1,0 +1,584 @@
+{
+  "mode": "layout",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-trial-36.png",
+    "light-rest.png",
+    "light-title.png",
+    "light-trial-card.png",
+    "light-confirm.png",
+    "light-long-dates.png",
+    "light-long-top.png",
+    "light-long-middle.png",
+    "light-long-invalid.png"
+  ],
+  "behavior": {
+    "empty": {
+      "window": [
+        560,
+        428
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        102
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          457
+        ],
+        [
+          "Add due date",
+          32,
+          457
+        ],
+        [
+          "Set importance",
+          32,
+          457
+        ],
+        [
+          "Add description",
+          32,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 24,
+        "line": "20.3px",
+        "frame": "rgb(104, 67, 188)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": null,
+      "footer": [
+        [
+          85.890625,
+          36
+        ],
+        [
+          85.890625,
+          36
+        ]
+      ]
+    },
+    "previous": {
+      "window": [
+        560,
+        444
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        102
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          36,
+          457
+        ],
+        [
+          "Add due date",
+          36,
+          457
+        ],
+        [
+          "Set importance",
+          36,
+          457
+        ],
+        [
+          "Add description",
+          36,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 24,
+        "line": "20.3px",
+        "frame": "rgb(104, 67, 188)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": null,
+      "footer": [
+        [
+          85.890625,
+          36
+        ],
+        [
+          85.890625,
+          36
+        ]
+      ]
+    },
+    "ordinary": {
+      "x": 41,
+      "font": "14px",
+      "weight": "400"
+    },
+    "focus": {
+      "window": [
+        560,
+        561.5625
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        235.5625
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          457
+        ],
+        [
+          "Change due date",
+          32,
+          457
+        ],
+        [
+          "Change importance",
+          32,
+          457
+        ],
+        [
+          "Edit description",
+          32,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 24,
+        "line": "20.3px",
+        "frame": "rgb(104, 67, 188)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": [
+        24,
+        "4px",
+        84
+      ],
+      "footer": [
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ]
+      ]
+    },
+    "rest": {
+      "window": [
+        560,
+        561.5625
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        235.5625
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          457
+        ],
+        [
+          "Change due date",
+          32,
+          457
+        ],
+        [
+          "Change importance",
+          32,
+          457
+        ],
+        [
+          "Edit description",
+          32,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 24,
+        "line": "20.3px",
+        "frame": "rgba(0, 0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": [
+        24,
+        "4px",
+        84
+      ],
+      "footer": [
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ]
+      ]
+    },
+    "wrapped": {
+      "window": [
+        560,
+        580.15625
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        254.15625
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          457
+        ],
+        [
+          "Change due date",
+          32,
+          457
+        ],
+        [
+          "Change importance",
+          32,
+          457
+        ],
+        [
+          "Edit description",
+          32,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 42.59375,
+        "line": "20.3px",
+        "frame": "rgb(104, 67, 188)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": [
+        24,
+        "4px",
+        84
+      ],
+      "footer": [
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ]
+      ]
+    },
+    "trial": {
+      "window": [
+        560,
+        608.453125
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "20px",
+        274.453125
+      ],
+      "command": [
+        "13px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          457
+        ],
+        [
+          "Change due date",
+          32,
+          457
+        ],
+        [
+          "Change importance",
+          32,
+          457
+        ],
+        [
+          "Edit description",
+          32,
+          457
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "14px",
+        "weight": "400",
+        "height": 62.890625,
+        "line": "20.3px",
+        "frame": "rgb(104, 67, 188)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": [
+        24,
+        "8px",
+        92
+      ],
+      "footer": [
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ],
+        [
+          99.546875,
+          36
+        ]
+      ]
+    },
+    "lower": {
+      "head": [
+        70.5,
+        114.5
+      ],
+      "footer": [
+        469.453125,
+        519.5
+      ],
+      "body": [
+        139.5,
+        457.453125
+      ],
+      "top": 811,
+      "height": 1129,
+      "overflow": 0,
+      "extraScrollers": [],
+      "focus": [
+        347.453125,
+        385.15625
+      ]
+    },
+    "top": {
+      "head": [
+        70.5,
+        114.5
+      ],
+      "footer": [
+        469.453125,
+        519.5
+      ],
+      "body": [
+        139.5,
+        457.453125
+      ],
+      "top": 0,
+      "height": 1129,
+      "overflow": 0,
+      "extraScrollers": [],
+      "focus": [
+        152.5,
+        180.203125
+      ]
+    },
+    "middle": {
+      "head": [
+        70.5,
+        114.5
+      ],
+      "footer": [
+        469.453125,
+        519.5
+      ],
+      "body": [
+        139.5,
+        457.453125
+      ],
+      "top": 317,
+      "height": 1129,
+      "overflow": 0,
+      "extraScrollers": [],
+      "focus": [
+        261.109375,
+        314.859375
+      ]
+    },
+    "large": {
+      "window": [
+        408,
+        493
+      ],
+      "icon": 44,
+      "card": [
+        "1px",
+        "8px",
+        "8px",
+        "12px",
+        831.15625
+      ],
+      "command": [
+        "16.4667px",
+        "600",
+        16
+      ],
+      "commands": [
+        [
+          "Add start date",
+          32,
+          33
+        ],
+        [
+          "Change due date",
+          32,
+          33
+        ],
+        [
+          "Change importance",
+          32,
+          33
+        ],
+        [
+          "Edit description",
+          32,
+          33
+        ]
+      ],
+      "title": {
+        "x": 41,
+        "font": "17.7333px",
+        "weight": "400",
+        "height": 27.703125,
+        "line": "25.7133px",
+        "frame": "rgba(0, 0, 0, 0)",
+        "background": "rgba(0, 0, 0, 0)"
+      },
+      "step": [
+        24,
+        "4px",
+        84
+      ],
+      "footer": [
+        [
+          117,
+          37.046875
+        ],
+        [
+          117,
+          37.046875
+        ],
+        [
+          117,
+          37.046875
+        ]
+      ]
+    },
+    "invalid": {
+      "head": [
+        70.5,
+        114.5
+      ],
+      "footer": [
+        469.453125,
+        519.5
+      ],
+      "body": [
+        139.5,
+        457.453125
+      ],
+      "top": 0,
+      "height": 1129,
+      "overflow": 0,
+      "extraScrollers": [],
+      "focus": [
+        370.984375,
+        400.859375
+      ]
+    }
+  }
+}

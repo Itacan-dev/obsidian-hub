@@ -1,0 +1,80 @@
+import assert from 'node:assert/strict';
+
+export async function dates(h){
+  const {result,page,editor,button,action,label,prop,shot,stable,state}=h;
+  const proof=result.behavior,initial=await state();
+  const date=label('Start date'),time=label('Start time'),due=label('Due date'),end=label('Due time');
+  const removeDate=action('Remove start date'),removeTime=action('Remove start time');
+  const focus=n=>n.evaluate(e=>document.activeElement===e);
+  const invalid=n=>n.evaluate(e=>e.validity.badInput);
+  const live=editor.locator('.task-row-date');
+  const before=async()=>{
+    assert.ok(await editor.isVisible());assert.equal(await page.locator('input:open').count(),0);
+    const saved=await state();assert.deepEqual(saved.tasks,initial.tasks);assert.deepEqual(saved.activity,initial.activity);
+  };
+  await button('Add task').press('Enter');
+  await label('Title').fill('Revisit the sampling sites');
+  await prop('Add start date').press('Enter');
+  assert.ok(await time.isDisabled());assert.equal(await removeDate.count(),0);
+  for(const key of ['ArrowLeft','ArrowLeft','1','2'])await date.press(key);
+  assert.ok(await invalid(date));await prop('Set importance').click();
+  await action('Should do').press('Space');
+  await action('Add task').click();await date.waitFor();
+  assert.ok(await invalid(date) && await focus(date));
+  await shot('incomplete-date',editor);await before();
+  await removeDate.press('Space');assert.ok(!await invalid(date) && await focus(date));
+  await date.fill('2026-12-11');await time.fill('14:20');
+  proof.pickers=[];
+  for(const [input,key] of [[date,'ArrowRight'],[time,'ArrowDown']]){
+    const before=await input.inputValue();
+    const box=await input.locator('..').locator(':scope > .icon').boundingBox();
+    await page.mouse.click(box.x+box.width/2,box.y+box.height/2);
+    await page.waitForFunction(()=>!!document.querySelector('input:open'));
+    // The native popup receives keyboard focus after the page reports :open.
+    await page.waitForTimeout(300);
+    await page.keyboard.press(key);await page.keyboard.press('Enter');
+    await page.waitForFunction(()=>!document.querySelector('input:open'));await stable();
+    const picked=await input.inputValue();
+    await input.focus();await page.keyboard.press('ArrowUp');const typed=await input.inputValue();
+    proof.pickers.push({input:await input.getAttribute('type'),before,picked,typed});
+    assert.notEqual(picked,before);assert.notEqual(typed,picked);await shot('picked-'+await input.getAttribute('type'),editor);
+  }
+  await date.fill('2026-12-12');await time.fill('14:20');
+  await time.press('Backspace');assert.ok(await invalid(time));
+  await prop('Add description').click();await label('Description').fill('Keep the notes.');
+  await action('Add task').click();await time.waitFor();assert.ok(await invalid(time) && await focus(time));
+  await shot('incomplete-time',editor);
+  await removeTime.press('Enter');assert.ok(await focus(time) && !await invalid(time));
+  assert.equal(await date.inputValue(),'2026-12-12');assert.equal(await time.inputValue(),'');
+  assert.equal(await live.innerText(),'Starts 12 Dec');
+  await before();await shot('time-removed',editor);
+  await time.fill('14:20');await removeDate.click();
+  assert.ok(await focus(date) && await time.isDisabled());
+  assert.deepEqual([await date.inputValue(),await time.inputValue()],['','']);
+  assert.equal(await live.count(),0);assert.equal(await editor.locator('.date-time-control .button:visible').count(),0);
+  await before();await shot('date-removed',editor);
+  await date.fill('2026-12-12');await time.fill('14:20');
+  await date.press('Backspace');assert.ok(await invalid(date));
+  await removeTime.click();
+  proof.partialFace=await live.innerText();assert.equal(proof.partialFace,'Starts 12 Dec');
+  await removeDate.press('Enter');assert.ok(!await invalid(date));assert.equal(await live.count(),0);
+  await date.fill('2026-12-12');await time.fill('14:20');await date.fill('');
+  assert.ok(await time.isDisabled());assert.equal(await time.inputValue(),'');assert.equal(await live.count(),0);
+  await date.fill('2026-12-12');await time.fill('14:20');
+  await prop('Add due date').press('ArrowDown');await shot('empty-due',editor);
+  await due.fill('2026-12-11');await action('Add task').click();
+  await editor.getByText(/Start must precede/).waitFor();await before();
+  await due.fill('2026-12-12');await end.fill('09:20');await action('Add task').click();await stable();
+  await editor.getByText(/Start must precede/).waitFor();await before();await shot('reversed',editor);
+  await end.fill('17:30');
+  await action('Cancel').press('Enter');await editor.waitFor({state:'detached'});
+  await button('Add task').press('Enter');
+  await prop('Add due date').press('Enter');await due.fill('2026-12-12');await end.fill('17:30');await shot('due-configured',editor);
+  await action('Remove due time').click();assert.equal(await due.inputValue(),'2026-12-12');
+  await end.fill('17:30');await action('Remove due date').press('Space');assert.ok(await end.isDisabled() && await focus(due));
+  assert.equal(await end.inputValue(),'');await before();
+  await page.keyboard.press('Escape');assert.ok(await focus(prop('Add due date')));
+  await page.keyboard.press('Escape');await editor.waitFor({state:'detached'});
+  assert.deepEqual((await state()).tasks,initial.tasks);
+  proof.validation={badDateRevealed:true,badTimeRevealed:true,reversedDays:true,reversedTimes:true,clearFocused:true,cancelled:true};
+}

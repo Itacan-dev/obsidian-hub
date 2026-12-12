@@ -1,8 +1,8 @@
 # Tasks · investigation and refinement
 
-[T2 review, expanded widths and evidence](t2/README.md) · [T1 approval and comparisons](t1/README.md) · [T0 implementation and approval](t0/README.md) · [T0 Classic Light](t0/light-records.json) · [T0 Classic Dark](t0/dark-records.json)
+[T3 editor review and measurements](t3/README.md) · [T3 screenshot index](t3/gallery.md) · [T2 review, expanded widths and evidence](t2/README.md) · [T1 approval and comparisons](t1/README.md) · [T0 implementation and approval](t0/README.md) · [T0 Classic Light](t0/light-records.json) · [T0 Classic Dark](t0/dark-records.json)
 
-**Product discussion complete.** The [approved decisions](decisions.md) and [four-batch strategy](strategy.md) supersede earlier recommendations. Product approved T0, T1 and T2, including the 880 px expanded maximum at `d0176cd`. The investigation below, including its drivers, records, screenshots and source line references, describes the published pre-T0 baseline. Use that revision when reproducing those historical observations.
+**Product discussion complete.** The [approved decisions](decisions.md) and [four-batch strategy](strategy.md) supersede earlier recommendations. Product approved T0, T1 and T2, including the 880 px expanded maximum at `d0176cd`. The T3 implementation at `41ecf24` awaits Product review. The investigation below, including its drivers, records, screenshots and source line references, describes the published pre-T0 baseline. Use that revision when reproducing those historical observations.
 
 ## Original investigation
 

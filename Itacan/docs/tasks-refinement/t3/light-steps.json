@@ -1,0 +1,306 @@
+{
+  "mode": "steps",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-edit.png",
+    "light-step-hover.png",
+    "light-step-key.png",
+    "light-step-touch.png",
+    "light-step-drag.png",
+    "light-step-remove.png",
+    "light-step-new.png",
+    "light-read-home.png",
+    "light-read-desk.png",
+    "light-read-plan.png",
+    "light-edit-in-plan.png"
+  ],
+  "behavior": {
+    "rest": [
+      [
+        [
+          526,
+          382.640625,
+          24,
+          24
+        ],
+        [
+          554,
+          382.21875,
+          373,
+          24.84375
+        ]
+      ],
+      [
+        [
+          526,
+          420.90625,
+          24,
+          24
+        ],
+        [
+          554,
+          411.0625,
+          373,
+          43.6875
+        ]
+      ],
+      [
+        [
+          526,
+          459.171875,
+          24,
+          24
+        ],
+        [
+          554,
+          458.75,
+          373,
+          24.84375
+        ]
+      ]
+    ],
+    "steps": [
+      {
+        "check": [
+          526,
+          382.640625,
+          24,
+          24
+        ],
+        "glyph": [
+          "taskStepDone",
+          530,
+          386.640625,
+          16,
+          16
+        ],
+        "text": [
+          554,
+          382.21875,
+          373,
+          24.84375
+        ],
+        "controls": [
+          0,
+          0
+        ]
+      },
+      {
+        "check": [
+          526,
+          420.90625,
+          24,
+          24
+        ],
+        "glyph": [
+          "taskStepOpen",
+          530,
+          424.90625,
+          16,
+          16
+        ],
+        "text": [
+          554,
+          411.0625,
+          373,
+          43.6875
+        ],
+        "controls": [
+          0,
+          0
+        ]
+      },
+      {
+        "check": [
+          526,
+          459.171875,
+          24,
+          24
+        ],
+        "glyph": [
+          "taskStepOpen",
+          530,
+          463.171875,
+          16,
+          16
+        ],
+        "text": [
+          554,
+          458.75,
+          373,
+          24.84375
+        ],
+        "controls": [
+          0,
+          0
+        ]
+      }
+    ],
+    "hover": [
+      [
+        [
+          526,
+          382.640625,
+          24,
+          24
+        ],
+        [
+          554,
+          382.21875,
+          373,
+          24.84375
+        ]
+      ],
+      [
+        [
+          526,
+          420.90625,
+          24,
+          24
+        ],
+        [
+          554,
+          411.0625,
+          373,
+          43.6875
+        ]
+      ],
+      [
+        [
+          526,
+          459.171875,
+          24,
+          24
+        ],
+        [
+          554,
+          458.75,
+          373,
+          24.84375
+        ]
+      ]
+    ],
+    "keyboard": [
+      [
+        [
+          526,
+          382.640625,
+          24,
+          24
+        ],
+        [
+          554,
+          382.21875,
+          373,
+          24.84375
+        ]
+      ],
+      [
+        [
+          526,
+          420.90625,
+          24,
+          24
+        ],
+        [
+          554,
+          411.0625,
+          373,
+          43.6875
+        ]
+      ],
+      [
+        [
+          526,
+          459.171875,
+          24,
+          24
+        ],
+        [
+          554,
+          458.75,
+          373,
+          24.84375
+        ]
+      ]
+    ],
+    "touch": [
+      false,
+      true
+    ],
+    "pointer": [
+      "Record findings",
+      "Check the field log",
+      "Compare the northern and southern stations before preparing the final summary"
+    ],
+    "keyboardOrder": [
+      "Compare the northern and southern stations before preparing the final summary",
+      "Check the field log",
+      "Record findings"
+    ],
+    "identities": {
+      "before": [
+        {
+          "id": "a09ae222-08c6-490e-8116-33815ac66116",
+          "text": "Check the field log",
+          "done": true
+        },
+        {
+          "id": "c2886ce0-7a30-495b-8a74-f3d44cfb7eb5",
+          "text": "Compare the northern and southern stations before preparing the final summary",
+          "done": false
+        },
+        {
+          "id": "4217ce5e-567f-4614-806e-d07f422986fc",
+          "text": "Record findings",
+          "done": false
+        }
+      ],
+      "after": [
+        {
+          "id": "bf7f6e64-1315-4aff-b18e-e348d10ba14a",
+          "text": "Observe the canopy\nRecord the results",
+          "done": true
+        },
+        {
+          "id": "c2886ce0-7a30-495b-8a74-f3d44cfb7eb5",
+          "text": "Compare the northern and southern stations before preparing the final summary",
+          "done": false
+        },
+        {
+          "id": "4217ce5e-567f-4614-806e-d07f422986fc",
+          "text": "Record findings",
+          "done": false
+        }
+      ]
+    },
+    "read-home": {
+      "whiteSpace": "pre-wrap",
+      "decoration": "line-through",
+      "lines": 2,
+      "width": 115,
+      "lineHeight": "18.85px"
+    },
+    "read-desk": {
+      "whiteSpace": "pre-wrap",
+      "decoration": "line-through",
+      "lines": 2,
+      "width": 115,
+      "lineHeight": "18.85px"
+    },
+    "read-plan": {
+      "whiteSpace": "pre-wrap",
+      "decoration": "line-through",
+      "lines": 2,
+      "width": 115,
+      "lineHeight": "18.85px"
+    }
+  }
+}

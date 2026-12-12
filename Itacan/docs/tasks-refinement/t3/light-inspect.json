@@ -1,0 +1,977 @@
+{
+  "mode": "inspect",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-inspect-empty.png",
+    "light-inspect-rem.png",
+    "light-inspect-base.png",
+    "light-inspect-tight.png"
+  ],
+  "behavior": {
+    "cases": [
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 370,
+            "available": 257,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 444.1875,
+            "available": 257,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 156,
+            "y": 407.09375,
+            "available": 90,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 156,
+            "y": 407.09375,
+            "available": 90,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 165.5,
+            "y": 407.09375,
+            "available": 99.5,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 165.5,
+            "y": 407.09375,
+            "available": 99.5,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 175.5,
+            "y": 407.09375,
+            "available": 109.5,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 175.5,
+            "y": 407.09375,
+            "available": 109.5,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 185.5,
+            "y": 407.09375,
+            "available": 119.5,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 185.5,
+            "y": 407.09375,
+            "available": 119.5,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 201.5,
+            "y": 407.09375,
+            "available": 135.5,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 201.5,
+            "y": 407.09375,
+            "available": 135.5,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 231.5,
+            "y": 407.09375,
+            "available": 165.5,
+            "needed": 84.671875
+          },
+          {
+            "name": "Start time",
+            "width": 231.5,
+            "y": 407.09375,
+            "available": 165.5,
+            "needed": 46.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 370,
+            "available": 257,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 444.1875,
+            "available": 257,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 156,
+            "y": 407.09375,
+            "available": 90,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 156,
+            "y": 407.09375,
+            "available": 90,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 165.5,
+            "y": 407.09375,
+            "available": 99.5,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 165.5,
+            "y": 407.09375,
+            "available": 99.5,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 175.5,
+            "y": 407.09375,
+            "available": 109.5,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 175.5,
+            "y": 407.09375,
+            "available": 109.5,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 185.5,
+            "y": 407.09375,
+            "available": 119.5,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 185.5,
+            "y": 407.09375,
+            "available": 119.5,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 201.5,
+            "y": 407.09375,
+            "available": 135.5,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 201.5,
+            "y": 407.09375,
+            "available": 135.5,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 231.5,
+            "y": 407.09375,
+            "available": 165.5,
+            "needed": 77.3125
+          },
+          {
+            "name": "Start time",
+            "width": 231.5,
+            "y": 407.09375,
+            "available": 165.5,
+            "needed": 63.5
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 372.484375,
+            "available": 257,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 445.109375,
+            "available": 257,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 324,
+            "y": 372.484375,
+            "available": 258,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 324,
+            "y": 445.109375,
+            "available": 258,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 167.5,
+            "y": 408.796875,
+            "available": 101.5,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 167.5,
+            "y": 408.796875,
+            "available": 101.5,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 177.5,
+            "y": 408.796875,
+            "available": 111.5,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 177.5,
+            "y": 408.796875,
+            "available": 111.5,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 187.5,
+            "y": 408.796875,
+            "available": 121.5,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 187.5,
+            "y": 408.796875,
+            "available": 121.5,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 203.5,
+            "y": 408.796875,
+            "available": 137.5,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 203.5,
+            "y": 408.796875,
+            "available": 137.5,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": false,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 233.5,
+            "y": 408.796875,
+            "available": 167.5,
+            "needed": 95.09375
+          },
+          {
+            "name": "Start time",
+            "width": 233.5,
+            "y": 408.796875,
+            "available": 167.5,
+            "needed": 51.875
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 383,
+            "available": 257,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 455.625,
+            "available": 257,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 324,
+            "y": 383,
+            "available": 258,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 324,
+            "y": 455.625,
+            "available": 258,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 167.5,
+            "y": 408.796875,
+            "available": 101.5,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 167.5,
+            "y": 408.796875,
+            "available": 101.5,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 177.5,
+            "y": 408.796875,
+            "available": 111.5,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 177.5,
+            "y": 408.796875,
+            "available": 111.5,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 187.5,
+            "y": 408.796875,
+            "available": 121.5,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 187.5,
+            "y": 408.796875,
+            "available": 121.5,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 203.5,
+            "y": 408.796875,
+            "available": 137.5,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 203.5,
+            "y": 408.796875,
+            "available": 137.5,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Large",
+        "density": "Compact",
+        "filled": true,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 233.5,
+            "y": 408.796875,
+            "available": 167.5,
+            "needed": 86.796875
+          },
+          {
+            "name": "Start time",
+            "width": 233.5,
+            "y": 408.796875,
+            "available": 167.5,
+            "needed": 71.15625
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 369.625,
+            "available": 257,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 450.375,
+            "available": 257,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 324,
+            "y": 369.625,
+            "available": 258,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 324,
+            "y": 450.375,
+            "available": 258,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 343,
+            "y": 369.625,
+            "available": 277,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 343,
+            "y": 450.375,
+            "available": 277,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 363,
+            "y": 369.625,
+            "available": 297,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 363,
+            "y": 450.375,
+            "available": 297,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 185.5,
+            "y": 410,
+            "available": 119.5,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 185.5,
+            "y": 410,
+            "available": 119.5,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 201.5,
+            "y": 410,
+            "available": 135.5,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 201.5,
+            "y": 410,
+            "available": 135.5,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": false,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 231.5,
+            "y": 410,
+            "available": 165.5,
+            "needed": 105.609375
+          },
+          {
+            "name": "Start time",
+            "width": 231.5,
+            "y": 410,
+            "available": 165.5,
+            "needed": 57.28125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 440,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 323,
+            "y": 381.265625,
+            "available": 257,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 323,
+            "y": 462.015625,
+            "available": 257,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 441,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 324,
+            "y": 381.265625,
+            "available": 258,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 324,
+            "y": 462.015625,
+            "available": 258,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 460,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 343,
+            "y": 381.265625,
+            "available": 277,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 343,
+            "y": 462.015625,
+            "available": 277,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 480,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 363,
+            "y": 381.265625,
+            "available": 297,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 363,
+            "y": 462.015625,
+            "available": 297,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 500,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 185.5,
+            "y": 410,
+            "available": 119.5,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 185.5,
+            "y": 410,
+            "available": 119.5,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 532,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 201.5,
+            "y": 410,
+            "available": 135.5,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 201.5,
+            "y": 410,
+            "available": 135.5,
+            "needed": 78.828125
+          }
+        ]
+      },
+      {
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "filled": true,
+        "width": 620,
+        "metrics": [
+          {
+            "name": "Start date",
+            "width": 231.5,
+            "y": 410,
+            "available": 165.5,
+            "needed": 96.328125
+          },
+          {
+            "name": "Start time",
+            "width": 231.5,
+            "y": 410,
+            "available": 165.5,
+            "needed": 78.828125
+          }
+        ]
+      }
+    ],
+    "empty": [
+      {
+        "name": "Start date",
+        "width": 156,
+        "y": 410,
+        "available": 90,
+        "needed": 105.609375
+      },
+      {
+        "name": "Start time",
+        "width": 156,
+        "y": 410,
+        "available": 90,
+        "needed": 57.28125
+      }
+    ],
+    "filled": [
+      {
+        "name": "Start date",
+        "width": 156,
+        "y": 421.640625,
+        "available": 90,
+        "needed": 96.328125
+      },
+      {
+        "name": "Start time",
+        "width": 156,
+        "y": 421.640625,
+        "available": 90,
+        "needed": 78.828125
+      }
+    ]
+  }
+}

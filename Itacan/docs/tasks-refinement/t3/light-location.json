@@ -1,0 +1,25 @@
+{
+  "mode": "location",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-route-hover.png",
+    "light-route-key.png",
+    "light-missing.png"
+  ],
+  "behavior": {
+    "long": "Change task location · Forest survey / Fieldwork / Northern station / Seasonal measurements / Archived comparison of late autumn canopy photographs.md",
+    "missing": "Change task location · Location unavailable · Forest survey / Research / Papers / Methods.md",
+    "repaired": {
+      "owner": "Projects/Forest survey",
+      "location": "",
+      "unchangedResource": "Resources/Research/Papers/Methods.md"
+    }
+  }
+}
