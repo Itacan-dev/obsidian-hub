@@ -3,6 +3,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const { atomicReplace } = require('./library.cjs');
 const { taskAction } = require('./tasks.cjs');
+const { eventAction } = require('./events.cjs');
 const { saveReports, recordTaskChanges, moveProgress } = require('./progress.cjs');
 const { today, expired, finish, planAction, reconcilePlans, nextPlanBoundary } = require('./plan.cjs');
 
@@ -10,7 +11,7 @@ const { setPlaylist, rewriteMusicRefs } = require('./music.cjs');
 const { protectFormat, protectWorkFormat } = require('./library-format.cjs');
 const { validateStoredWork } = require('./work-format.cjs');
 const { workspaceContext } = require('../contracts/workspace.cjs');
-const { oathAllows } = require('../contracts/oath-scope.cjs');
+const { oathAllows, oathAllowsEventChanges } = require('../contracts/oath-scope.cjs');
 const { recoverMove, serialize } = require('./recovery.cjs');
 const {migrateResearchFolder} = require('./research-resource.cjs');
 const { oathAction, advanceOath, refreshOathSources, moveOath } = require('./oath.cjs');
@@ -23,7 +24,7 @@ const { categoryAction, rewriteCategoryRefs } = require('./project-categories.cj
 const { captureAction, inboxAction, fileCapturesAsTasks } = require('./capture-state.cjs');
 
 function empty() {
-  return { version: 2, tasks: [], inbox: [], plan: null, scheduledPlans: [], history: [], presets: [], lastLayout: null };
+  return { version: 2, tasks: [], events: [], inbox: [], plan: null, scheduledPlans: [], history: [], presets: [], lastLayout: null };
 }
 function rewriteRefs(state, from, to) {
   const renamedWorkspace=!!to && from.split('/').length===2 && to.split('/').length===2;
@@ -150,6 +151,7 @@ class LibraryWork {
       const raw = await fs.readFile(this.file, 'utf8');
       const state = JSON.parse(raw);
       validateStoredWork(state);
+      state.events ??= [];
       state.history ??= [];
       state.presets ??= [];
       return { raw, state };
@@ -272,6 +274,9 @@ class LibraryWork {
     if (!data || typeof data !== 'object' || Array.isArray(data)) throw Error('Invalid operation arguments.');
     return this.transaction(async (state,raw,now) => {
       switch (group) {
+        case 'event':
+          if (!oathAllowsEventChanges(state)) throw Error('Events are read-only during an active Oath.');
+          return runOnce(state,group,action,data,()=>eventAction(state,action,data));
         case 'category': return categoryAction(state,raw,action,data,this.library);
         case 'workspace':
           if (action === 'relink-document') {

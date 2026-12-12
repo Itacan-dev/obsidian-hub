@@ -22,6 +22,26 @@ function oathAllowsTask(state, task) {
   return oath?.status !== 'active' || oathOwners(oath).some(owner => taskInWorkspace(state, owner, task));
 }
 
+// Event inspection remains available. Fulfillment alone does not release scope.
+function oathAllowsEventChanges(state) {
+  return !!state && state.oath?.status !== 'active';
+}
+
+// Planner retains the appointment during an Oath. Calendar can name it only
+// when every referenced item is within scope, even on a filtered work read.
+function oathPlanAccess(state,plan) {
+  if (state.oath?.status!=='active') return 'full';
+  if (plan.finished) return 'hidden';
+  for (const entry of plan.entries) {
+    if (entry.missing) return 'timing';
+    if (entry.kind==='task') {
+      const task=state.tasks.find(t=>t.id===entry.ref);
+      if (!task || !oathAllowsTask(state,task)) return 'timing';
+    } else if (!oathAllows(state,entry.ref)) return 'timing';
+  }
+  return 'full';
+}
+
 // A task can move or be renamed without editing the Plan that references it.
 function oathReview(state,plan,entryIds) {
   const selected=new Set(entryIds);
@@ -35,4 +55,4 @@ function oathReview(state,plan,entryIds) {
   return {items,workspaces};
 }
 
-module.exports = {oathOwners, historicalOathOwners, oathAllows, oathAllowsTask, oathReview};
+module.exports = {oathOwners, historicalOathOwners, oathAllows, oathAllowsTask, oathAllowsEventChanges, oathPlanAccess, oathReview};

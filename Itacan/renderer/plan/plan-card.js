@@ -1,3 +1,4 @@
+import planTimeContract from '../../contracts/plan-time.cjs';
 import {el,button,icon,quietIconCommand} from '../ui/elements.js';
 import {taskDates,taskRoute} from '../tasks/task-presentation.js';
 import {renderTaskRoute,taskHeading,taskIndicator} from '../tasks/task-face.js';
@@ -27,8 +28,7 @@ export function planInterval(plan) {
   return [plan.day,plan.started && 'Activated '+when(plan.started),plan.finished && 'Ended '+when(plan.finished)].filter(Boolean).join(' · ');
 }
 
-// A rescheduled Plan can have a live assignment and several independent interval cards.
-export const planKey=p=>p.occurrenceId || (p.finished?p.id+'@'+p.finished:p.id);
+export const {planKey}=planTimeContract;
 export const planDays=p=>[...new Set([p.visitDay || p.day,p.finished && p.activeDay].filter(Boolean))];
 export function plansOnDay(records,day) {
   const start=p=>(p.finished && p.activeDay===day && p.day!==day ? p.started : p.assignedAt) || p.started || '';

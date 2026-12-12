@@ -6,6 +6,7 @@ const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov',
 function instant(day,time,endOfDay=false) {
   return day ? new Date(day+'T'+(time || (endOfDay?'23:59:59.999':'00:00'))).getTime() : NaN;
 }
+export {instant as taskInstant};
 
 function dateLabel(day,time,now,{relative=false,year=false}={}) {
   const date=new Date(day+'T00:00'), tomorrow=new Date(now);

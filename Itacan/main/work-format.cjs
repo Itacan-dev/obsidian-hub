@@ -1,6 +1,7 @@
 const {choices} = require('../contracts/preferences.cjs');
 const {managedArtwork} = require('./category-artwork.cjs');
 const {civilDay} = require('../contracts/plan-time.cjs');
+const {validEvent} = require('./events.cjs');
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const text = value => typeof value === 'string';
 const strings = value => Array.isArray(value) && value.every(text);
@@ -84,6 +85,7 @@ function validateStoredWork(state) {
       state.oath.status === 'rest' && (!timestamp(state.oath.restUntil) || !state.oath.rests.length))) invalid('Oath');
   const capture = item => record(item) && text(item.id) && (text(item.text) || text(item.name));
   const lists = {
+    events: validEvent,
     tasks: item => record(item) && text(item.id) && text(item.title) && text(item.owner) && Array.isArray(item.steps) &&
       item.steps.every(step => record(step) && text(step.text)),
     inbox: capture, quickFiles: capture,
@@ -97,6 +99,7 @@ function validateStoredWork(state) {
   for (const [field,valid] of Object.entries(lists)) {
     if (state[field] !== undefined && (!Array.isArray(state[field]) || !state[field].every(valid))) invalid(field);
   }
+  if (state.events && new Set(state.events.map(event=>event.id)).size!==state.events.length) invalid('duplicate event IDs');
   const maps = {workspaceLayouts:validLayout, explorers:explorer, sharedFolders:strings, projectOrder:strings};
   for (const [field,valid] of Object.entries(maps)) {
     if (state[field] !== undefined && (!record(state[field]) || !Object.values(state[field]).every(valid))) invalid(field);

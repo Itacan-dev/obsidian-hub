@@ -7,6 +7,12 @@ type PlanTarget = { planId?: string, expectedRevision?: number, operationId?: st
 type PlanEntry = { kind: 'task' | 'note' | 'file' | 'workspace', ref: string }
 type PlanStart = { assignedAt: string, timeZone: string, day: string, localTime: string }
 type NewPlan = { newId: string, operationId: string, items: PlanEntry[], note: string }
+type EventPoint = { day: string, time: string, instant?: string }
+type EventInput = { operationId: string, title: string, location?: string, description?: string } & (
+  { allDay: true, startDay: string, endDay: string } |
+  { allDay: false, timeZone?: string, start: EventPoint, end: EventPoint }
+)
+type EventTarget = Id & { expectedRevision: number }
 type Split = string | { axis: 'row' | 'column', share: number, first: Split, second: Split }
 
 interface Layout {
@@ -56,6 +62,11 @@ interface Preferences {
 }
 
 export interface OperationInputs {
+  event: {
+    create: EventInput
+    edit: EventInput & EventTarget
+    delete: EventTarget & { operationId: string }
+  }
   category: {
     save: { id?: string, name: string, folders: string[], artwork?: null | {name: string, bytes: Uint8Array} }
     delete: Id

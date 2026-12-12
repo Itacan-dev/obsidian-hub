@@ -300,7 +300,7 @@ async function start() {
       throw error;
     }
   });
-  for (const group of ['task','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox']) {
+  for (const group of ['task','event','workspace','category','oath','roadmap','music','settings','progress','layout','plan','capture','inbox']) {
     handle(group+'-operation',(id,action,data)=>currentWork(id).command(group,action,data));
   }
   handle('move-item', async (id, from, parent, name, trash) => {

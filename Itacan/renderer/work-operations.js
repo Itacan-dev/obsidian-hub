@@ -2,6 +2,7 @@ import scope from '../contracts/workspace.cjs';
 import oathScope from '../contracts/oath-scope.cjs';
 import preferences from '../contracts/preferences.cjs';
 import relevance from '../contracts/plan-relevance.cjs';
+import {calendarProjection} from './home/calendar-projection.js';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
 /** @template Result
@@ -17,6 +18,17 @@ export function workOperations(dispatch,getState) {
    */
   const operation = (group,action) => data => dispatch(group,action,data);
   return {
+    calendar: {
+      project: now => calendarProjection(getState(),now)
+    },
+    events: {
+      list: () => getState()?.events || [],
+      find: id => getState()?.events?.find(event=>event.id===id),
+      canChange: () => oathScope.oathAllowsEventChanges(getState()),
+      create: operation('event','create'),
+      edit: operation('event','edit'),
+      remove: operation('event','delete')
+    },
     tasks: {
       list: () => getState()?.tasks || [],
       find: id => getState()?.tasks?.find(task => task.id === id),

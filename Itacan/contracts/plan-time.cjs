@@ -34,4 +34,6 @@ function localInstants(day, clock, timeZone) {
   }
   return instants.sort();
 }
-module.exports = {civilDay, localInstants};
+// A rescheduled Plan can have a live assignment and independent historical intervals.
+const planKey=p=>p.occurrenceId || (p.finished?p.id+'@'+p.finished:p.id);
+module.exports = {civilDay, localInstants, partsAt, planKey};
