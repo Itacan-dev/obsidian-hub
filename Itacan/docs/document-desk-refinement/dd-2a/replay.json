@@ -1,0 +1,2328 @@
+{
+  "source": "docs/document-desk-refinement/investigation/evidence/navigation/evidence/",
+  "driver": "run.mjs with output directory redirected to temporary storage. check.js and overflow.js unchanged. Each row is the corresponding renderer result.",
+  "before": {
+    "check": [
+      {
+        "kind": "long",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 672, 480.59375, 1045],
+        "tools": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          373,
+          17,
+          0,
+          656,
+          489.59375,
+          862.484375
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            870.484375,
+            917.765625
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            921.765625,
+            1012.421875
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            1016.421875,
+            1057.078125
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            1065.078125,
+            1096.65625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1100.65625,
+            1145.921875
+          ]
+        ],
+        "body": [672, 617, 0, 657, 481.59375, 1153.921875]
+      },
+      {
+        "kind": "dirty",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 672, 480.59375, 1045],
+        "tools": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          312,
+          17,
+          0,
+          656,
+          489.59375,
+          801.78125
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            809.78125,
+            857.0625
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            861.0625,
+            951.71875
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            955.71875,
+            996.375
+          ],
+          [
+            "Unsaved changes",
+            92,
+            17,
+            0,
+            92,
+            1004.375,
+            1096.65625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1100.65625,
+            1145.921875
+          ]
+        ],
+        "body": [0, 0, 0, 0, 0, 0]
+      },
+      {
+        "kind": "pathFocus",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 75, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          546,
+          34,
+          0,
+          546,
+          489.59375,
+          1036
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            489.59375,
+            536.875
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            540.875,
+            631.53125
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            635.53125,
+            676.1875
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 580, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "readFocus",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 672, 480.59375, 1045],
+        "tools": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          373,
+          17,
+          0,
+          656,
+          489.59375,
+          862.484375
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            870.484375,
+            917.765625
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            921.765625,
+            1012.421875
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            1016.421875,
+            1057.078125
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            1065.078125,
+            1096.65625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1100.65625,
+            1145.921875
+          ]
+        ],
+        "body": [672, 617, 0, 657, 481.59375, 1153.921875]
+      },
+      {
+        "kind": "longNarrow",
+        "viewport": [850, 620],
+        "rail": [408, 575, 0, 408, 0, 408],
+        "pane": [422, 535, 0, 672, 413, 835],
+        "tools": [672, 58, 0, 672, 414, 1086.328125],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          656,
+          17,
+          0,
+          656,
+          422,
+          1078.328125
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            997.484375,
+            1029.0625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1033.0625,
+            1078.328125
+          ]
+        ],
+        "body": [672, 475, 0, 657, 414, 1086.328125]
+      },
+      {
+        "kind": "dirtyNarrow",
+        "viewport": [850, 620],
+        "rail": [408, 575, 0, 408, 0, 408],
+        "pane": [422, 535, 0, 672, 413, 835],
+        "tools": [672, 58, 0, 672, 414, 1086.328125],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          656,
+          17,
+          0,
+          656,
+          422,
+          1078.328125
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Unsaved changes",
+            92,
+            17,
+            0,
+            92,
+            936.78125,
+            1029.0625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1033.0625,
+            1078.328125
+          ]
+        ],
+        "body": [0, 0, 0, 0, 0, 0]
+      },
+      {
+        "kind": "longMin",
+        "viewport": [664, 415],
+        "rail": [408, 370, 0, 408, 0, 408],
+        "pane": [236, 330, 0, 672, 413, 649],
+        "tools": [672, 58, 0, 672, 414, 1086.328125],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          656,
+          17,
+          0,
+          656,
+          422,
+          1078.328125
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            997.484375,
+            1029.0625
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            1033.0625,
+            1078.328125
+          ]
+        ],
+        "body": [672, 270, 0, 657, 414, 1086.328125]
+      },
+      {
+        "kind": "short",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Companion",
+          263,
+          17,
+          0,
+          263,
+          489.59375,
+          752.5625
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            760.5625,
+            807.84375
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            811.84375,
+            902.5
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            906.5,
+            947.15625
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 617, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "shortMin",
+        "viewport": [664, 415],
+        "rail": [408, 370, 0, 408, 0, 408],
+        "pane": [236, 330, 0, 234, 413, 649],
+        "tools": [234, 90, 0, 234, 414, 648],
+        "heading": [
+          "Projects / Forest survey / Companion",
+          218,
+          17,
+          0,
+          218,
+          422,
+          640
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            559.15625,
+            590.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            594.734375,
+            640
+          ]
+        ],
+        "body": [234, 238, 0, 219, 414, 648]
+      },
+      {
+        "kind": "imageZoom",
+        "zoom": "canopy.jpg−305% · Fit+",
+        "size": 2197,
+        "scroll": [126, 118]
+      },
+      {
+        "kind": "returnImage",
+        "zoom": "canopy.jpg−Fit+",
+        "size": 542,
+        "scroll": [0, 0]
+      },
+      {
+        "kind": "errors",
+        "errors": [],
+        "remoteRequests": []
+      }
+    ],
+    "overflow": [
+      {
+        "kind": "live",
+        "order": [
+          "Companion."
+        ],
+        "strip": [564, 40, 0, 564, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 482.59375, 615.234375],
+        "current": "Companion.",
+        "focus": "<div spellcheck=\"true\" autocorrect=\"off\" autocapitalize=\"off\" writingsuggestions=\"false\" translate=\"",
+        "label": [107, 29, 0, 107, 483.59375, 590.234375],
+        "mode": "Live Preview",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "sameNoteRailClick",
+        "order": [
+          "Companion."
+        ],
+        "strip": [564, 40, 0, 564, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 482.59375, 615.234375],
+        "current": "Companion.",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Companion\" aria-description=\"Proje",
+        "label": [107, 29, 0, 107, 483.59375, 590.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "overflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 40, 2376, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 803.234375, 1055.234375],
+        "current": "Study 10 O",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [226, 29, 0, 621, 804.234375, 1030.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "cycleForward",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 40, 3, 2953, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 479.59375, 612.234375],
+        "current": "Companion.",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [107, 29, 0, 107, 480.59375, 587.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "cycleBack",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 40, 2376, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 803.234375, 1055.234375],
+        "current": "Study 10 O",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [226, 29, 0, 621, 804.234375, 1030.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "focus",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 102, 2376, 2953, 480.59375, 1045],
+        "tab": [252, 83, 0, 250, 803.234375, 1055.234375],
+        "current": "Study 10 O",
+        "focus": "<button class=\"button\" type=\"button\" data-path=\"Projects/Forest survey/Study 10 Overwintered Norway ",
+        "label": [226, 81, 0, 226, 804.234375, 1030.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "normal",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 595, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "menu",
+        "items": [
+          "Close tab",
+          "Close pane",
+          "Split right",
+          "Split below",
+          "Move tab earlier"
+        ]
+      },
+      {
+        "kind": "ordered",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 50, 2376, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 547.234375, 799.234375],
+        "current": "Study 10 O",
+        "focus": "<button class=\"button\" type=\"button\" data-path=\"Projects/Forest survey/Study 10 Overwintered Norway ",
+        "label": [226, 29, 0, 621, 548.234375, 774.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "restoreOverflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 40, 0, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 2923.234375, 3175.234375],
+        "current": "Study 10 O",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 621, 2924.234375, 3150.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "lastOverflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 40, 0, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 2923.234375, 3175.234375],
+        "current": "Study 10 O",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 621, 2924.234375, 3150.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [672, 38, 0, 672, 481.59375, 1153.921875],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 672, 480.59375, 1045]
+      },
+      {
+        "kind": "closedOne",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 40, 2120, 2697, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 803.234375, 1055.234375],
+        "current": "Study 9 Ov",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 616, 804.234375, 1030.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [666, 38, 0, 666, 481.59375, 1147.453125],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 666, 480.59375, 1045]
+      },
+      {
+        "kind": "closedFinal",
+        "lastEnabled": false,
+        "errors": [],
+        "remoteRequests": []
+      }
+    ]
+  },
+  "after": {
+    "check": [
+      {
+        "kind": "long",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          263,
+          17,
+          0,
+          263,
+          489.59375,
+          752.5625
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            760.5625,
+            807.84375
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            811.84375,
+            902.5
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            906.5,
+            947.15625
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 617, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "dirty",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          202,
+          17,
+          0,
+          202,
+          489.59375,
+          691.859375
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            699.859375,
+            747.140625
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            751.140625,
+            841.796875
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            845.796875,
+            886.453125
+          ],
+          [
+            "Unsaved changes",
+            92,
+            17,
+            0,
+            92,
+            894.453125,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [0, 0, 0, 0, 0, 0]
+      },
+      {
+        "kind": "pathFocus",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 75, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          546,
+          34,
+          0,
+          546,
+          489.59375,
+          1036
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            489.59375,
+            536.875
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            540.875,
+            631.53125
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            635.53125,
+            676.1875
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 580, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "readFocus",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          263,
+          17,
+          0,
+          263,
+          489.59375,
+          752.5625
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            760.5625,
+            807.84375
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            811.84375,
+            902.5
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            906.5,
+            947.15625
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 617, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "longNarrow",
+        "viewport": [850, 620],
+        "rail": [408, 575, 0, 408, 0, 408],
+        "pane": [422, 535, 0, 420, 413, 835],
+        "tools": [420, 58, 0, 420, 414, 834],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          404,
+          17,
+          0,
+          404,
+          422,
+          826
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            745.15625,
+            776.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            780.734375,
+            826
+          ]
+        ],
+        "body": [420, 475, 0, 405, 414, 834]
+      },
+      {
+        "kind": "dirtyNarrow",
+        "viewport": [850, 620],
+        "rail": [408, 575, 0, 408, 0, 408],
+        "pane": [422, 535, 0, 420, 413, 835],
+        "tools": [420, 58, 0, 420, 414, 834],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          404,
+          17,
+          0,
+          404,
+          422,
+          826
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Unsaved changes",
+            92,
+            17,
+            0,
+            92,
+            684.453125,
+            776.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            780.734375,
+            826
+          ]
+        ],
+        "body": [0, 0, 0, 0, 0, 0]
+      },
+      {
+        "kind": "longMin",
+        "viewport": [664, 415],
+        "rail": [408, 370, 0, 408, 0, 408],
+        "pane": [236, 330, 0, 234, 413, 649],
+        "tools": [234, 90, 0, 234, 414, 648],
+        "heading": [
+          "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          218,
+          17,
+          0,
+          218,
+          422,
+          640
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            559.15625,
+            590.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            594.734375,
+            640
+          ]
+        ],
+        "body": [234, 238, 0, 219, 414, 648]
+      },
+      {
+        "kind": "short",
+        "viewport": [1060, 742],
+        "rail": [476, 697, 0, 476, 0, 475.59375],
+        "pane": [564, 657, 0, 562, 480.59375, 1045],
+        "tools": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": [
+          "Projects / Forest survey / Companion",
+          263,
+          17,
+          0,
+          263,
+          489.59375,
+          752.5625
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            760.5625,
+            807.84375
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            811.84375,
+            902.5
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            906.5,
+            947.15625
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            955.15625,
+            986.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            990.734375,
+            1036
+          ]
+        ],
+        "body": [562, 617, 0, 547, 481.59375, 1044]
+      },
+      {
+        "kind": "shortMin",
+        "viewport": [664, 415],
+        "rail": [408, 370, 0, 408, 0, 408],
+        "pane": [236, 330, 0, 234, 413, 649],
+        "tools": [234, 90, 0, 234, 414, 648],
+        "heading": [
+          "Projects / Forest survey / Companion",
+          218,
+          17,
+          0,
+          218,
+          422,
+          640
+        ],
+        "actions": [
+          [
+            "Read",
+            47,
+            28,
+            0,
+            45,
+            422,
+            469.28125
+          ],
+          [
+            "Live Preview",
+            91,
+            28,
+            0,
+            89,
+            473.28125,
+            563.9375
+          ],
+          [
+            "Edit",
+            41,
+            28,
+            0,
+            39,
+            567.9375,
+            608.59375
+          ],
+          [
+            "Saved",
+            32,
+            17,
+            0,
+            32,
+            559.15625,
+            590.734375
+          ],
+          [
+            "Save",
+            45,
+            28,
+            0,
+            43,
+            594.734375,
+            640
+          ]
+        ],
+        "body": [234, 238, 0, 219, 414, 648]
+      },
+      {
+        "kind": "imageZoom",
+        "zoom": "canopy.jpg−305% · Fit+",
+        "size": 2197,
+        "scroll": [126, 118]
+      },
+      {
+        "kind": "returnImage",
+        "zoom": "canopy.jpg−305% · Fit+",
+        "size": 2197,
+        "scroll": [126, 118]
+      },
+      {
+        "kind": "errors",
+        "errors": [],
+        "remoteRequests": []
+      }
+    ],
+    "overflow": [
+      {
+        "kind": "live",
+        "order": [
+          "Companion."
+        ],
+        "strip": [564, 40, 0, 564, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 482.59375, 615.234375],
+        "current": "Companion.",
+        "focus": "<div spellcheck=\"true\" autocorrect=\"off\" autocapitalize=\"off\" writingsuggestions=\"false\" translate=\"",
+        "label": [107, 29, 0, 107, 483.59375, 590.234375],
+        "mode": "Live Preview",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "sameNoteRailClick",
+        "order": [
+          "Companion."
+        ],
+        "strip": [564, 40, 0, 564, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 482.59375, 615.234375],
+        "current": "Companion.",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Companion\" aria-description=\"Proje",
+        "label": [107, 29, 0, 107, 483.59375, 590.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 657, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "overflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 50, 2389, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 10 O",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [226, 29, 0, 621, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "cycleForward",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 50, 0, 2953, 480.59375, 1045],
+        "tab": [133, 31, 0, 131, 482.59375, 615.234375],
+        "current": "Companion.",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [107, 29, 0, 107, 483.59375, 590.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "cycleBack",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 50, 2389, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 10 O",
+        "focus": "<div class=\"tree-line\" role=\"treeitem\" aria-level=\"1\" aria-label=\"Study 10 Overwintered Norway spruc",
+        "label": [226, 29, 0, 621, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "focus",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov",
+          "Study 10 O"
+        ],
+        "strip": [564, 102, 2389, 2953, 480.59375, 1045],
+        "tab": [252, 83, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 10 O",
+        "focus": "<button class=\"button\" type=\"button\" data-path=\"Projects/Forest survey/Study 10 Overwintered Norway ",
+        "label": [226, 81, 0, 226, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "normal",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 595, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "menu",
+        "items": [
+          "Close tab",
+          "Close pane",
+          "Split right",
+          "Split below",
+          "Move tab earlier"
+        ]
+      },
+      {
+        "kind": "ordered",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 50, 2389, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 534.234375, 786.234375],
+        "current": "Study 10 O",
+        "focus": "<button class=\"button\" type=\"button\" data-path=\"Projects/Forest survey/Study 10 Overwintered Norway ",
+        "label": [226, 29, 0, 621, 535.234375, 761.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "restoreOverflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 50, 2133, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 10 O",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 621, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "lastOverflow",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 10 O",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 50, 2133, 2953, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 10 O",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 621, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "closedOne",
+        "order": [
+          "Companion.",
+          "Study 0 Ov",
+          "Study 1 Ov",
+          "Study 2 Ov",
+          "Study 3 Ov",
+          "Study 4 Ov",
+          "Study 5 Ov",
+          "Study 6 Ov",
+          "Study 7 Ov",
+          "Study 8 Ov",
+          "Study 9 Ov"
+        ],
+        "strip": [564, 50, 2133, 2697, 480.59375, 1045],
+        "tab": [252, 31, 0, 250, 790.234375, 1042.234375],
+        "current": "Study 9 Ov",
+        "focus": "<main id=\"view\" tabindex=\"-1\"><section class=\"desk\"><div class=\"desk-grid\"><div class=\"rail-measure\"",
+        "label": [226, 29, 0, 616, 791.234375, 1017.234375],
+        "mode": "Read",
+        "style": {
+          "fontFamily": "system-ui, \"Segoe UI\", sans-serif",
+          "fontWeight": "600",
+          "fontSize": "13px",
+          "lineHeight": "18.2px",
+          "padding": "4px 8px",
+          "minHeight": "29px",
+          "whiteSpace": "nowrap",
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "0px none rgb(101, 64, 189)",
+          "color": "rgb(101, 64, 189)"
+        },
+        "wrapper": {
+          "backgroundColor": "rgb(239, 235, 250)",
+          "border": "1px solid rgb(120, 80, 203)",
+          "borderRadius": "6px"
+        },
+        "stripStyles": {
+          "gap": "4px",
+          "padding": "2px",
+          "overflow": "auto"
+        },
+        "inactive": {
+          "backgroundColor": "rgb(255, 255, 255)",
+          "border": "1px solid rgb(226, 226, 226)",
+          "borderRadius": "6px"
+        },
+        "toolBox": [562, 38, 0, 562, 481.59375, 1044],
+        "heading": {
+          "fontSize": "12px",
+          "fontWeight": "400",
+          "color": "rgb(102, 102, 102)"
+        },
+        "content": [564, 647, 0, 562, 480.59375, 1045]
+      },
+      {
+        "kind": "closedFinal",
+        "lastEnabled": false,
+        "errors": [],
+        "remoteRequests": []
+      }
+    ]
+  }
+}

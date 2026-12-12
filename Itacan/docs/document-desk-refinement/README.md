@@ -1,6 +1,8 @@
 # Document Desk refinement
 
-**[DD-1 · Product approved](dd-1/approval.md)** at `b773c31` · [Sidebar implementation](dd-1/README.md) · Production `77f2ee4` · [Offline comparison gallery](dd-1/Gallery.html) · [Measured layouts and routes](dd-1/observations.json) · [Build and checks](dd-1/verification.json) · [Windows launcher](dd-1/launcher.json) · [Adjustment guide](../ui.md#adjust-the-document-desk-sidebar). Only DD-2A is commissioned.
+**[DD-2A · Awaiting Product review](dd-2a/README.md)** · Production `7db3575` · [Offline comparisons](dd-2a/Gallery.html) · [Original scenarios](dd-2a/replay.json) · [Controls](dd-2a/controls.json) · [Tabs](dd-2a/tabs.json) · [Media](dd-2a/media.json) · [Native drag trials](dd-2a/drag.json) · [Verification](dd-2a/verification.json) · [Manual guide](../ui.md#adjust-document-continuity). The historical drag-start failures remain unexplained. Work stops here.
+
+**[DD-1 · Product approved](dd-1/approval.md)** at `b773c31` · [Sidebar implementation](dd-1/README.md) · Production `77f2ee4` · [Offline comparison gallery](dd-1/Gallery.html) · [Measured layouts and routes](dd-1/observations.json) · [Build and checks](dd-1/verification.json) · [Windows launcher](dd-1/launcher.json) · [Adjustment guide](../ui.md#adjust-the-document-desk-sidebar).
 
 **[DD-0B · Product approved](dd-0b/approval.md)** at `e71d668`. [File-operation integrity](dd-0b/README.md) · Production `8a87419`. [Windows trials](dd-0b/identity/after.json) · [Interruption decisions](dd-0b/recovery/README.md) · [Draft protection](dd-0b/drafts/README.md) · [Compiled relocation](dd-0b/renderer/README.md) · [Oath boundaries](dd-0b/scope/README.md) · [Verification](dd-0b/verification.json). A1B is approved in full. Approval recorded in `41e0ad4`.
 

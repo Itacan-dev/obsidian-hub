@@ -1,0 +1,739 @@
+{
+  "before": {
+    "before": true,
+    "trace": [
+      {
+        "event": "startup Last File",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 0,
+            "view": [482.59375, 1044.59375, 0, 25],
+            "strip": [480.59375, 1045, 0, 40],
+            "box": [2923.234375, 3175.234375, 2, 33],
+            "close": [3150.234375, 3174.234375, 5.5, 29.5],
+            "visible": false
+          }
+        ]
+      },
+      {
+        "event": "Preset",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 0,
+            "view": [482.59375, 1044.59375, 0, 25],
+            "strip": [480.59375, 1045, 0, 40],
+            "box": [2923.234375, 3175.234375, 2, 33],
+            "close": [3150.234375, 3174.234375, 5.5, 29.5],
+            "visible": false
+          }
+        ]
+      },
+      {
+        "event": "Home to Last File",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 0,
+            "view": [482.59375, 1044.59375, 0, 25],
+            "strip": [480.59375, 1045, 0, 40],
+            "box": [2923.234375, 3175.234375, 2, 33],
+            "close": [3150.234375, 3174.234375, 5.5, 29.5],
+            "visible": false
+          }
+        ]
+      },
+      {
+        "event": "cycle forward",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2376,
+            "view": [482.59375, 1029.59375, 0, 25],
+            "strip": [480.59375, 1045, 0, 40],
+            "box": [803.234375, 1055.234375, -1, 30],
+            "close": [1030.234375, 1054.234375, 2.5, 26.5],
+            "visible": false
+          }
+        ]
+      },
+      {
+        "event": "cycle backward",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2376,
+            "view": [482.59375, 1029.59375, 0, 25],
+            "strip": [480.59375, 1045, 0, 40],
+            "box": [547.234375, 799.234375, -1, 30],
+            "close": [774.234375, 798.234375, 2.5, 26.5],
+            "visible": false
+          }
+        ]
+      },
+      {
+        "event": "two panes",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 0,
+            "view": [482.59375, 760.59375, 0, 25],
+            "strip": [480.59375, 760.296875, 0, 40],
+            "box": [2764.328125, 2998.671875, 2, 33],
+            "close": [2973.671875, 2997.671875, 5.5, 29.5],
+            "visible": false
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 0,
+            "view": [767.296875, 1045.296875, 0, 25],
+            "strip": [765.296875, 1045, 0, 40],
+            "box": [3049.03125, 3283.375, 2, 33],
+            "close": [3258.375, 3282.375, 5.5, 29.5],
+            "visible": false
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "after": {
+    "before": false,
+    "trace": [
+      {
+        "event": "startup Last File",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2133,
+            "view": [482.59375, 1044.59375, 0, 35],
+            "strip": [480.59375, 1045, 0, 50],
+            "box": [790.234375, 1042.234375, 2, 33],
+            "close": [1017.234375, 1041.234375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Preset",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2133,
+            "view": [482.59375, 1044.59375, 0, 35],
+            "strip": [480.59375, 1045, 0, 50],
+            "box": [790.234375, 1042.234375, 2, 33],
+            "close": [1017.234375, 1041.234375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Home to Last File",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2133,
+            "view": [482.59375, 1044.59375, 0, 35],
+            "strip": [480.59375, 1045, 0, 50],
+            "box": [790.234375, 1042.234375, 2, 33],
+            "close": [1017.234375, 1041.234375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "cycle forward",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2389,
+            "view": [482.59375, 1044.59375, 0, 35],
+            "strip": [480.59375, 1045, 0, 50],
+            "box": [790.234375, 1042.234375, 2, 33],
+            "close": [1017.234375, 1041.234375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "cycle backward",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2389,
+            "view": [482.59375, 1044.59375, 0, 35],
+            "strip": [480.59375, 1045, 0, 50],
+            "box": [534.234375, 786.234375, 2, 33],
+            "close": [761.234375, 785.234375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "two panes",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2241,
+            "view": [482.59375, 760.59375, 0, 35],
+            "strip": [480.59375, 760.296875, 0, 50],
+            "box": [523.328125, 757.671875, 2, 33],
+            "close": [732.671875, 756.671875, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2241,
+            "view": [767.296875, 1045.296875, 0, 35],
+            "strip": [765.296875, 1045, 0, 50],
+            "box": [808.03125, 1042.375, 2, 33],
+            "close": [1017.375, 1041.375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "text size grows without pane resize",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2265,
+            "view": [482.59375, 760.59375, 0, 37],
+            "strip": [480.59375, 760.296875, 0, 52.046875],
+            "box": [523.453125, 757.796875, 2, 35.046875],
+            "close": [732.796875, 756.796875, 6.515625, 30.515625],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2265,
+            "view": [767.296875, 1045.296875, 0, 37],
+            "strip": [765.296875, 1045, 0, 52.046875],
+            "box": [808.15625, 1042.5, 2, 35.046875],
+            "close": [1017.5, 1041.5, 6.515625, 30.515625],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "text size returns",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2265,
+            "view": [482.59375, 760.59375, 0, 35],
+            "strip": [480.59375, 760.296875, 0, 50],
+            "box": [499.328125, 733.671875, 2, 33],
+            "close": [708.671875, 732.671875, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2265,
+            "view": [767.296875, 1045.296875, 0, 35],
+            "strip": [765.296875, 1045, 0, 50],
+            "box": [784.03125, 1018.375, 2, 33],
+            "close": [993.375, 1017.375, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "other pane browsed while cycling",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 0,
+            "view": [482.59375, 760.59375, 0, 35],
+            "strip": [480.59375, 760.296875, 0, 50],
+            "box": [2764.328125, 2998.671875, 2, 33],
+            "close": [2973.671875, 2997.671875, 5.5, 29.5],
+            "visible": false
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2478,
+            "view": [767.296875, 1045.296875, 0, 35],
+            "strip": [765.296875, 1045, 0, 50],
+            "box": [809.375, 1043.71875, 2, 33],
+            "close": [1018.71875, 1042.71875, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "narrow panes, editor retained",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 1660,
+            "view": [415, 612, 0, 35],
+            "strip": [413, 611.5, 0, 50],
+            "box": [415.453125, 580.765625, 2, 33],
+            "close": [555.765625, 579.765625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 1660,
+            "view": [618.5, 815.5, 0, 35],
+            "strip": [616.5, 815, 0, 50],
+            "box": [618.953125, 784.265625, 2, 33],
+            "close": [759.265625, 783.265625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "resize wider",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2331,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.140625, 1223.140625, 2, 33],
+            "close": [1198.140625, 1222.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "closed rail",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [32, 610, 0, 35],
+            "strip": [0, 610, 0, 50],
+            "box": [141.640625, 393.640625, 2, 33],
+            "close": [368.640625, 392.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2331,
+            "view": [647, 1225, 0, 35],
+            "strip": [615, 1225, 0, 50],
+            "box": [756.640625, 1008.640625, 2, 33],
+            "close": [983.640625, 1007.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "reopened rail",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2331,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.140625, 1223.140625, 2, 33],
+            "close": [1198.140625, 1222.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "half width rail",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [249, 734, 0, 35],
+            "strip": [247, 733.5, 0, 50],
+            "box": [358.640625, 610.640625, 2, 33],
+            "close": [585.640625, 609.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2331,
+            "view": [740.5, 1225.5, 0, 35],
+            "strip": [738.5, 1225, 0, 50],
+            "box": [850.140625, 1102.140625, 2, 33],
+            "close": [1077.140625, 1101.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "full width rail",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2331,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.140625, 1223.140625, 2, 33],
+            "close": [1198.140625, 1222.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "split resize",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 870, 0, 35],
+            "strip": [489, 870.484375, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2347,
+            "view": [877.484375, 1225.484375, 0, 35],
+            "strip": [875.484375, 1225, 0, 50],
+            "box": [971.125, 1223.125, 2, 33],
+            "close": [1198.125, 1222.125, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "close while another view retains draft",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 870, 0, 35],
+            "strip": [489, 870.484375, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2347,
+            "view": [877.484375, 1225.484375, 0, 35],
+            "strip": [875.484375, 1225, 0, 50],
+            "box": [971.125, 1223.125, 2, 33],
+            "close": [1198.125, 1222.125, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "dirty Preset return",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 1961,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [970.640625, 1222.640625, 2, 33],
+            "close": [1197.640625, 1221.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Files reactivation",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 1961,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [970.640625, 1222.640625, 2, 33],
+            "close": [1197.640625, 1221.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Files activation offscreen",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Companion.md",
+            "current": true,
+            "scroll": 0,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [491, 623.640625, 2, 33],
+            "close": [598.640625, 622.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Files back",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 1961,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [970.640625, 1222.640625, 2, 33],
+            "close": [1197.640625, 1221.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "pointer selection",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 0 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 100,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [527.640625, 779.640625, 2, 33],
+            "close": [754.640625, 778.640625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "new file at end",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Weather.md",
+            "current": true,
+            "scroll": 2334,
+            "view": [491, 1225, 0, 35],
+            "strip": [489, 1225, 0, 50],
+            "box": [1109.640625, 1222.96875, 2, 33],
+            "close": [1197.96875, 1221.96875, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "right split",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Weather.md",
+            "current": true,
+            "scroll": 2704,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [739.640625, 852.96875, 2, 33],
+            "close": [827.96875, 851.96875, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Weather.md",
+            "current": false,
+            "scroll": 0,
+            "view": [861.5, 1225.5, 0, 40],
+            "strip": [859.5, 1225, 0, 40],
+            "box": [861.5, 974.828125, 2, 33],
+            "close": [949.828125, 973.828125, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "move into existing view",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2587,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Weather.md",
+            "current": true,
+            "scroll": 0,
+            "view": [861.5, 1225.5, 0, 40],
+            "strip": [859.5, 1225, 0, 40],
+            "box": [861.5, 974.828125, 2, 33],
+            "close": [949.828125, 973.828125, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "move across panes",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 7,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.828125, 1223.828125, 2, 33],
+            "close": [1198.828125, 1222.828125, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "nested split",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 7,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.828125, 1223.828125, 2, 33],
+            "close": [1198.828125, 1222.828125, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 0,
+            "view": [861.5, 1225.5, 380, 420],
+            "strip": [859.5, 1225, 380, 420],
+            "box": [861.5, 1113.5, 382, 413],
+            "close": [1088.5, 1112.5, 385.5, 409.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "Manual save held while cycling",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 9 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2587,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [971.140625, 1223.140625, 2, 33],
+            "close": [1198.140625, 1222.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      },
+      {
+        "event": "newer Manual draft explicitly saved",
+        "readings": [
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": false,
+            "scroll": 2331,
+            "view": [491, 855, 0, 35],
+            "strip": [489, 854.5, 0, 50],
+            "box": [600.640625, 852.640625, 2, 33],
+            "close": [827.640625, 851.640625, 5.5, 29.5],
+            "visible": true
+          },
+          {
+            "selected": "Projects/Forest survey/Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+            "current": true,
+            "scroll": 2440,
+            "view": [861.5, 1225.5, 0, 35],
+            "strip": [859.5, 1225, 0, 50],
+            "box": [862.140625, 1114.140625, 2, 33],
+            "close": [1089.140625, 1113.140625, 5.5, 29.5],
+            "visible": true
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+}

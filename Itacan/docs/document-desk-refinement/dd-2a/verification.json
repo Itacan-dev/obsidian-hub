@@ -1,0 +1,356 @@
+{
+  "baseline": "b773c31478a06a8ab455f20fdc8a6fbca59ea72c",
+  "approval": "739f3f63c7c42ea9f93b1c6950111bf2e39c514b",
+  "production": "7db35759681a332c0aff469225757d4094056b7c",
+  "trees": {
+    "main": "d41ff136cd8cb542252f078d12bb006c1915c412",
+    "renderer": "6de2c1b4c21dcc0be83775cbbd9a2a7260552dcc",
+    "contracts": "d0655f24450cc78d706f61bbfecca5111ec8e248"
+  },
+  "platform": "win32",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "build": "npm.cmd run build",
+  "sourceCounts": {
+    "main": 28,
+    "contracts": 9,
+    "esbuild": 82
+  },
+  "ids": {
+    "main/app.cjs": "a37ab0d89cde62dcc38d2cb4d368fe39ddc2df7ca42d35a500303a87f1196385",
+    "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+    "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+    "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+    "main/files.cjs": "4ad4299527818a41f63391d38699218a4438fb3c93209d7e540e39dc3e9619cd",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+    "main/preload.cjs": "256584a2308f182211fab36bcc876873a5e125d3dce8a2738560a98101b3322c",
+    "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "public/app.js": "be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7",
+    "public/app.css": "afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "public/chunks/desk-ZSUKNG5P.js": "1bfbcee44e06830415d98a86f0fe3ab2d997991abb99e148c2ae24b1d12ba36a",
+    "public/chunks/chunk-AHBH6KLP.js": "783244ce34641477abc568651699a7febdfeae4acefc33f49660f0c64d71046f",
+    "contracts/workspace.cjs": "9df15c8d7bd3311cebe2c9d3eb58763c1aad0e2af78fe18007431f5226b59050"
+  },
+  "served": 9,
+  "paths": "Evidence destinations shown relative to the disposable run root under the long-form Windows TEMP directory.",
+  "checks": [
+    {
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 11425
+    },
+    {
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 975
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2615
+    },
+    {
+      "command": "node test/desk-controls.desktop.mjs --evidence controls/after",
+      "exit": 0,
+      "ms": 4409
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 16013
+    },
+    {
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 4832
+    },
+    {
+      "command": "node test/document-failures.desktop.mjs",
+      "exit": 0,
+      "ms": 8010
+    },
+    {
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 20978
+    },
+    {
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 12456
+    },
+    {
+      "command": "node test/desk-media.desktop.mjs --evidence media/after",
+      "exit": 0,
+      "ms": 9640
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 5986
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence oath",
+      "exit": 0,
+      "ms": 2577
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13676
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 1892
+    },
+    {
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 3890
+    },
+    {
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 16294
+    },
+    {
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 31699
+    },
+    {
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1622
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs --evidence sidebar",
+      "exit": 0,
+      "ms": 20002
+    },
+    {
+      "command": "node test/desk-tabs.desktop.mjs --evidence tabs/after",
+      "exit": 0,
+      "ms": 2794
+    }
+  ],
+  "results": {
+    "tests": 149,
+    "lab": 120,
+    "saving": 11,
+    "failures": 50,
+    "authorization": 25,
+    "relocation": 6,
+    "scope": 13,
+    "presetSave": 1
+  },
+  "renameBack": [
+    {
+      "n": 1,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/16888498603885336/1797113386178776500",
+      "moved": "953688907/16888498603885336/1797113386178776500",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/16607023627174685/1797113386350160900",
+      "moved": "953688907/16607023627174685/1797113386252782900",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/17451448557306616/1797113386505116100",
+      "moved": "953688907/17451448557306616/1797113386505116100",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/20266198324413200/1797113386554135700",
+      "moved": "953688907/20266198324413200/1797113386554135700",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/18858823440859931/1797113386710005200",
+      "moved": "953688907/18858823440859931/1797113386616169600",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/19421773394281243/1797113386851764500",
+      "moved": "953688907/19421773394281243/1797113386851764500",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/22236523161387792/1797113386899523000",
+      "moved": "953688907/22236523161387792/1797113386899523000",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/21392098231255832/1797113387054775700",
+      "moved": "953688907/21392098231255832/1797113386961027500",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/21955048184677144/1797113387210013200",
+      "moved": "953688907/21955048184677144/1797113387210013200",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 4,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 1500,
+      "id": "953688907/24206847998362384/1797113387351342400",
+      "moved": "953688907/24206847998362384/1797113387260089900",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 5,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 18000,
+      "id": "953688907/23362423068230424/1797113389018035900",
+      "moved": "953688907/23362423068230424/1797113389018035900",
+      "result": "ok",
+      "reopen": "ok"
+    }
+  ],
+  "sidebar": {
+    "matchesApprovedRecords": 25,
+    "samples": [
+      {
+        "event": "Home",
+        "headers": [
+          [
+            "Calendar",
+            [33, 466.03125, 417, 45],
+            [47, 506.03125, 389, 1],
+            [372, 466.03125, 36, 36],
+            [408, 466.03125, 36, 36]
+          ],
+          [
+            "Plan",
+            [464, 466.03125, 417, 45],
+            [478, 506.03125, 389, 1],
+            [803, 466.03125, 36, 36],
+            [839, 466.03125, 36, 36]
+          ],
+          [
+            "Tasks",
+            [895, 466.03125, 417, 45],
+            [909, 506.03125, 389, 1],
+            [1234, 466.03125, 36, 36],
+            [1270, 466.03125, 36, 36]
+          ],
+          [
+            "Workspaces",
+            [33, 854.03125, 848, 45],
+            [47, 894.03125, 820, 1],
+            [803, 854.03125, 36, 36],
+            [839, 854.03125, 36, 36]
+          ],
+          [
+            "Progress",
+            [895, 854.03125, 417, 45],
+            [909, 894.03125, 389, 1],
+            [1234, 854.03125, 36, 36],
+            [1270, 854.03125, 36, 36]
+          ]
+        ]
+      },
+      {
+        "event": "ordinary",
+        "rail": {
+          "x": 0,
+          "y": 0,
+          "width": 532,
+          "height": 855
+        },
+        "panels": [469.484375, 201.21875]
+      },
+      {
+        "event": "Workspace",
+        "headers": [
+          [
+            "Files",
+            [33, 466.03125, 848, 45],
+            [47, 506.03125, 820, 1],
+            [803, 466.03125, 36, 36],
+            [839, 466.03125, 36, 36]
+          ],
+          [
+            "Tasks",
+            [895, 466.03125, 417, 45],
+            [909, 506.03125, 389, 1],
+            [1234, 466.03125, 36, 36],
+            [1270, 466.03125, 36, 36]
+          ],
+          [
+            "Progress",
+            [895, 854.03125, 417, 45],
+            [909, 894.03125, 389, 1],
+            [1234, 854.03125, 36, 36],
+            [1270, 854.03125, 36, 36]
+          ]
+        ]
+      }
+    ],
+    "oath": [
+      {
+        "event": "Active and continuing Oath, attached creation, handoff while Tasks hidden and creation open, release"
+      },
+      {
+        "event": "Library replacement and stale-session denial"
+      }
+    ]
+  },
+  "targeted": {
+    "controls": "PASS 37 observations, 9 captures afb84649eaa44e4240215ec3ef246549c1e85ad7976622b6b58d8365649357d5",
+    "tabs": "PASS DD-2A 29 observations",
+    "media": "PASS after 13 4",
+    "sidebar": "PASS 25 records 24 captures be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7",
+    "oath": "PASS 2 records 1 captures be2fa5dbe2ce5cb6a7b97cc78765d75f3177c418a64c1c51a52b9e8d02b451f7"
+  }
+}

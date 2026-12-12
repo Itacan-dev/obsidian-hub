@@ -1,0 +1,263 @@
+[
+  {
+    "key": "preset0",
+    "source": "tabs/before/preset.png",
+    "build": "b773c31",
+    "title": "DD-1 · Many · Preset and Last File",
+    "sha256": "9e541cec56ed5dab4e9e8d5c3f51f403e5036d2665b8077ec2495a85a6767690",
+    "width": 1060,
+    "height": 742,
+    "identical": [
+      "tabs/before/last.png"
+    ]
+  },
+  {
+    "key": "pair0",
+    "source": "tabs/before/pair.png",
+    "build": "b773c31",
+    "title": "DD-1 · Independent selections in two panes",
+    "sha256": "8df3f8133574c7775e318a3481a5adaaf0f72c2e12b10da05960636737abc1e5",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "pdfleave",
+    "source": "media/before/pdf-leave.png",
+    "build": "b773c31 + 7db3575",
+    "title": "Both builds · PDF before departure",
+    "sha256": "98b26f1cd88cb936205fdba4f907cf510116644b6eda5db35114378bc651a99b",
+    "width": 1320,
+    "height": 768,
+    "identical": [
+      "media/after/pdf-leave.png"
+    ]
+  },
+  {
+    "key": "pdfreturn0",
+    "source": "media/before/pdf-return.png",
+    "build": "b773c31",
+    "title": "DD-1 · Sampling.pdf · after tab return",
+    "sha256": "0e094c75a0b8d01214a23919ff471cfc404a4c00ef47027ed551e08d15a72bb3",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "imageleave0",
+    "source": "media/before/image-leave.png",
+    "build": "b773c31",
+    "title": "DD-1 · canopy.jpg · before leaving",
+    "sha256": "9725cd8af982bb5e114158768a116e4a1940bdf29c29d6fdaec4358a57d96830",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "imagereturn0",
+    "source": "media/before/image-return.png",
+    "build": "b773c31",
+    "title": "DD-1 · canopy.jpg · after tab return",
+    "sha256": "1df14d0e7575abfe3d9b8fe02884fdb31f2a0b6cc7516bad12cf455418f32676",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "long0",
+    "source": "controls/before/long.png",
+    "build": "b773c31",
+    "title": "DD-1 · Long physical path · Read",
+    "sha256": "f3de6cb105a308f2984c721b3fce5cf2b586216a24a03614ecac52d4792aa597",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "dirty0",
+    "source": "controls/before/dirty.png",
+    "build": "b773c31",
+    "title": "DD-1 · Unsaved long note · Edit",
+    "sha256": "4f5564a6d1fd4b82aae02a562d7fd2179330dd9f08498700df1e998790b72ec6",
+    "width": 850,
+    "height": 620
+  },
+  {
+    "key": "mixed0",
+    "source": "controls/before/mixed.png",
+    "build": "b773c31",
+    "title": "DD-1 · PDF, image and long note · nested split",
+    "sha256": "832d17633acf8b7b5d72dbafd3eded0f7f9f7b7ffe8d360fdd58daaed435bb1f",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "large0",
+    "source": "controls/before/large.png",
+    "build": "b773c31",
+    "title": "DD-1 · Extra large · Compact · short nested panes",
+    "sha256": "7ae1bae0df33774a3d02abba89d282883daf0399ff04f7f0aa1451793598e0cd",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "preset1",
+    "source": "tabs/after/preset.png",
+    "build": "7db3575",
+    "title": "DD-2A · Many · Preset and Last File",
+    "sha256": "48766e66a56833955105e3b9d48f267e0d41dcccb94c48c93f84225de1501a56",
+    "width": 1060,
+    "height": 742,
+    "identical": [
+      "tabs/after/last.png"
+    ]
+  },
+  {
+    "key": "pair1",
+    "source": "tabs/after/pair.png",
+    "build": "7db3575",
+    "title": "DD-2A · Independent selections in two panes",
+    "sha256": "f1f97b3440478bfe793f90829aaaf196e4082074adc749cf565fe303c12e424b",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "minimum1",
+    "source": "tabs/after/minimum.png",
+    "build": "7db3575",
+    "title": "DD-2A · Narrow panes · one shared unsaved edit",
+    "sha256": "64792179f89f2bd14ead1fdaba9dbeda4da6a373bfbc16f2517a19efc2a54452",
+    "width": 830,
+    "height": 660
+  },
+  {
+    "key": "nested1",
+    "source": "tabs/after/nested.png",
+    "build": "7db3575",
+    "title": "DD-2A · Nested split after moving tabs",
+    "sha256": "63ade6282a15850aafd349d861a7197e623a95fa883456ebdcb295d3971fc4c3",
+    "width": 1240,
+    "height": 800
+  },
+  {
+    "key": "pdfreturn1",
+    "source": "media/after/pdf-return.png",
+    "build": "7db3575",
+    "title": "DD-2A · Sampling.pdf · after tab return",
+    "sha256": "dce322d55ee97eaeb06802e24ca2f4f9f6edd99b89c2b439ba2e2c36177467ad",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "imageleave1",
+    "source": "media/after/image-leave.png",
+    "build": "7db3575",
+    "title": "DD-2A · canopy.jpg · before leaving",
+    "sha256": "00afcf7e7094e4585c336fe63447842800b13b7f5eae4374e6a0fdda164f4f20",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "imagereturn1",
+    "source": "media/after/image-return.png",
+    "build": "7db3575",
+    "title": "DD-2A · canopy.jpg · after tab return",
+    "sha256": "e590f5963a37053c3d134123765239f8405199af23d0ed7632082f1925798da2",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "long1",
+    "source": "controls/after/long.png",
+    "build": "7db3575",
+    "title": "DD-2A · Long physical path · Read",
+    "sha256": "56a699a59f0aba85324fe0f2833f9a20df0df87b0c42b3f5e9ea81187ecbe8ac",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "path1",
+    "source": "controls/after/path.png",
+    "build": "7db3575",
+    "title": "DD-2A · Keyboard disclosure · full path",
+    "sha256": "043760e53dfa6172c7f39081cf0fae7d79174b3f29f28421871623d29eb546fd",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "dirty1",
+    "source": "controls/after/dirty.png",
+    "build": "7db3575",
+    "title": "DD-2A · Unsaved long note · Edit",
+    "sha256": "40b43b5a512c939402424863aa45067df19de3350a9aa67cfc7d7b44e2ae6412",
+    "width": 850,
+    "height": 620
+  },
+  {
+    "key": "mixed1",
+    "source": "controls/after/mixed.png",
+    "build": "7db3575",
+    "title": "DD-2A · PDF, image and long note · nested split",
+    "sha256": "c58899e024f884730b540b5732e759e1e09edc595359738b9370a3c95adb6073",
+    "width": 1320,
+    "height": 768
+  },
+  {
+    "key": "large1",
+    "source": "controls/after/large.png",
+    "build": "7db3575",
+    "title": "DD-2A · Extra large · Compact · short nested panes",
+    "sha256": "918ff6a896b067917b5afde35cd78a917b28950e76f8048fe510181a084c3403",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "failure1",
+    "source": "controls/after/failure.png",
+    "build": "7db3575",
+    "title": "DD-2A · Rejected save · keyboard focus on retry in a narrow pane",
+    "sha256": "c97303cd609adb70ed80d801e62edb8f15dda44333a845b964895b3a228ec4c5",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "media1",
+    "source": "controls/after/media.png",
+    "build": "7db3575",
+    "title": "DD-2A · Nested 170 px PDF · last zoom control in keyboard focus",
+    "sha256": "49d232fa706bee4abea968160f3000be416a12e1c001fda650a6620c7c17f952",
+    "width": 664,
+    "height": 415
+  },
+  {
+    "key": "attached1",
+    "source": "controls/after/attached.png",
+    "build": "7db3575",
+    "title": "DD-2A · Resource note through the Forest survey Project",
+    "sha256": "6513365cc5fbc3eb051bd7d67f5fe73fcd57779db246488027ba60bfbf609827",
+    "width": 900,
+    "height": 620
+  },
+  {
+    "key": "history",
+    "source": "original-N06.png",
+    "build": "62d2c63",
+    "title": "Investigation N06 · selected tab outside strip",
+    "sha256": "d1f16287681fb1c0208f585e0020de5c8f7bc3330955cf2222a9d9aa32b3a15f",
+    "width": 1060,
+    "height": 742
+  },
+  {
+    "key": "sidebar0",
+    "source": "approved-sidebar.png",
+    "build": "77f2ee4",
+    "title": "DD-1 · approved sidebar",
+    "sha256": "605cb4dc3cb3307a53ab55b3370e2a9a0e1dae67fb6f90c76c12c3c1975de77f",
+    "width": 1360,
+    "height": 900
+  },
+  {
+    "key": "sidebar1",
+    "source": "sidebar/ordinary.png",
+    "build": "7db3575",
+    "title": "DD-2A · same sidebar and document",
+    "sha256": "605cb4dc3cb3307a53ab55b3370e2a9a0e1dae67fb6f90c76c12c3c1975de77f",
+    "width": 1360,
+    "height": 900
+  }
+]

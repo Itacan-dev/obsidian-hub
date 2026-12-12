@@ -88,6 +88,19 @@ Change a value at its listed owner and reopen the same disposable task to compar
 
 The desk previews the drag until release. An open release saves the adjusted width. A closed release saves visibility and retains the starting preference, including the responsive default. Escape and pointer cancellation discard the preview. Narrowing the viewport caps the displayed width. Last File and Presets store the preference in `layout.railWidth` and visibility in `layout.railClosed`. [Desk gesture](../renderer/workspace/desk.js) · [Adjustment checks](phase-7/implementation-7-2/README.md#final-rail-gesture)
 
+### Adjust document continuity
+
+[DD-2A review build](document-desk-refinement/dd-2a/README.md) · [Compare the compiled views](document-desk-refinement/dd-2a/Gallery.html). These are functional constraints. The presentation decisions for DD-2B remain separate.
+
+| Adjustment | Owner and check |
+| --- | --- |
+| Markdown location and available width | [document.js](../renderer/document/document.js) builds the focusable heading from `.note-path` and `.note-leaf`. In [document.css](../renderer/document/document.css) preserve the zero minimum of the pane column, the leaf's priority and the full title on focus. Check both long and short names at 236 px. |
+| Direct controls in short splits | In the same stylesheet adjust `.document-pane` row sizing and `.document-tools` wrapping and scrolling together. Leave the body up to two minimum command heights as a floor, capped at half the available height. Test a 170 × 142.5 px pane at Extra large, including keyboard retry, conflict actions, page and zoom. Keep media actions in [media.js](../renderer/document/media.js). |
+| Tab and Close visibility | In [desk.css](../renderer/workspace/desk.css) keep `.tabs` tall enough for the native scrollbar, and the `.pane` row bounded for wrapped keyboard labels. [desk.js](../renderer/workspace/desk.js) measures the whole `.document-tab` in `revealTab`, including the reserved strip inset for the closed rail. Check both panes of a crowded Preset, then scroll away and edit. |
+| Returning to a document | Follow `navigate` in [app.js](../renderer/app.js), then `snapshot`, `syncDesk` and `arrange` in the desk. In the viewer, check placement after image load and PDF sizing and before a slower paint completes. Compare tab return with a deliberately earlier named Preset. Check a second view of the same file independently. |
+
+Keep the pane minima in [desk.css](../renderer/workspace/desk.css), the shares in [splits.js](../renderer/workspace/splits.js) and the approved rail allocation unchanged when tuning document controls.
+
 ### Adjust the Document Desk sidebar
 
 DD-1 uses the [approved sidebar scope](document-desk-refinement/decisions.md). Product approved [these calibrations](document-desk-refinement/dd-1/approval.md) at `b773c31`, including the constrained scrolling trade-offs. Start in [renderer/workspace/desk.css](../renderer/workspace/desk.css) for the sidebar layout and [desk.js](../renderer/workspace/desk.js) for composition. Compare the same file at full, half and minimum width in [the offline gallery](document-desk-refinement/dd-1/Gallery.html).
