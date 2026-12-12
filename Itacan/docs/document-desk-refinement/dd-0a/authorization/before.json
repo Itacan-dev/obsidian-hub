@@ -1,0 +1,136 @@
+{
+  "identities": {
+    "public/app.js": "1356e89a502c70c92e2aef7099e28b1df954dbac207b1c0eae903ea0a48ff2ed",
+    "main/app.cjs": "7ecf942be76f15f3f29f576a5516bb46c1f6234a45ea082e08a7ae7d4d9bab68",
+    "main/drafts.cjs": "f2862848b5f1e750860bce312b768c77a3c956142afc27414b3ad857b672f9e7",
+    "main/files.cjs": "2711e61fd4f4bf81a0db20ccb7b836b7dc24fe02da695e3dac04d1dd7230eea5",
+    "main/library.cjs": "ddcf1adb68aa29c1499f832e228a028562f987db68638809ed7fd589ab9e762d"
+  },
+  "trace": [
+    {
+      "event": "replace",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "final tab",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "pane",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "Home and Workspace Last File, then Preset",
+      "retained": "dirty Alpha",
+      "excluded": "Cancel, then Discard",
+      "bravo": "B"
+    },
+    {
+      "event": "managed fresh rename",
+      "collision": "An item already has that name.",
+      "deleted": false,
+      "disk": "A",
+      "recovery": "dirty Alpha",
+      "oldDraft": null
+    },
+    {
+      "event": "ordinary close while reply pending",
+      "choice": "Cancel",
+      "disk": "dirty Alpha",
+      "recovery": "latest Alpha"
+    },
+    {
+      "event": "draft read held across session change",
+      "refused": false
+    },
+    {
+      "event": "failed",
+      "scenario": "guards",
+      "reason": "AssertionError"
+    },
+    {
+      "event": "active",
+      "file": "Projects/Other/Outside.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "fulfilled and continuing",
+      "file": "Projects/Other/Outside.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "held automatic reply",
+      "disk": "committed before handoff",
+      "draft": "private draft after handoff"
+    },
+    {
+      "event": "restricted after held reply",
+      "attempts": [
+        [
+          "Projects/Laboratory/Alpha.md",
+          "active edit"
+        ],
+        [
+          "Projects/Laboratory/Alpha.md",
+          "committed before handoff"
+        ],
+        [
+          "Projects/Laboratory/Alpha.md",
+          "private draft after handoff"
+        ]
+      ],
+      "owners": [
+        "Projects/Other"
+      ],
+      "editorMounted": false
+    },
+    {
+      "event": "failed",
+      "scenario": "handoff",
+      "reason": "AssertionError"
+    },
+    {
+      "event": "involuntary contraction",
+      "file": "Projects/Laboratory/Alpha.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "restricted close after backup failure",
+      "exitCode": 0,
+      "disk": "A",
+      "draft": null
+    },
+    {
+      "event": "failed",
+      "scenario": "backup",
+      "reason": "AssertionError"
+    }
+  ]
+}

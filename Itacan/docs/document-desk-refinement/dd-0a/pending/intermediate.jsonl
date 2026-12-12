@@ -1,0 +1,4 @@
+{"step":"clean undo with AB reply held","editors":["A"],"disk":"A","draft":"AB","base":"559aead08264","revision":"559aead08264","held":"put-draft","writes":[],"issuedFrom":[],"status":["Saved"]}
+{"step":"reopened after clean undo","editors":["AB"],"disk":"A","draft":"AB","base":"559aead08264","revision":"559aead08264","held":"put-draft","writes":[],"issuedFrom":[],"status":["Recovered draft"]}
+{"step":"new draft before old reply check","editors":["ABC"],"disk":"A","draft":"ABC","base":"559aead08264","revision":"559aead08264","held":"put-draft","writes":[],"issuedFrom":[],"status":["Recovered draft"]}
+{"step":"new draft after old reply","editors":["ABC"],"disk":"A","draft":null,"base":null,"revision":"559aead08264","held":null,"writes":[],"issuedFrom":[],"status":["Recovered draft"]}

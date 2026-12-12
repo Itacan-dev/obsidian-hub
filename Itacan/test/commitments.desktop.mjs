@@ -40,7 +40,7 @@ try {
   await dlg().getByLabel('Resource',{exact:true}).selectOption('Research');
   await db('Papers').click();await db('Attach folder').click();
   await btn('Measurements').click();
-  await btn('Research / Papers').click();
+  await btn('Papers · Research').click();
   await btn('Quick Add').click();
   await dlg().getByLabel('Capture text').fill('Calibrate instrument');
   await db('Create task…').click();await db('Task location').click();

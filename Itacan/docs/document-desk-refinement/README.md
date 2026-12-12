@@ -1,5 +1,7 @@
 # Document Desk refinement
 
+**DD-0A · Awaiting Product review.** [Document saving correctness](dd-0a/README.md) · [Pending and interrupted writes](dd-0a/pending/README.md) · [Failures and exact verification](dd-0a/failures/README.md) · [Authorization and close](dd-0a/authorization/README.md). Production `9869543`. DD-0B remains unstarted.
+
 **12 December 2026 · Product approved 14 decisions and seven implementation batches.** Published baseline `62d2c63627e53040ea492696ad6f7e91fd237659`. Work proceeds in the ordinary checkout on `implementation/document-desk-refinement`. Only DD-0A is commissioned. Further batches require separate direction. Consolidation and publication require separate Product authorization.
 
 - [Approved decisions](decisions.md) · [Approved sequence and boundaries](strategy.md)

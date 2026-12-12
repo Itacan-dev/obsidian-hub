@@ -41,6 +41,9 @@ async function launch(profile,library,sample=false) {
   await button('Research').waitFor();
 }
 async function quit() {
+  // A click can return with the Save preset dialog still persisting or a
+  // restored layout still mounting. The ordinary close guard rejects both.
+  await page.waitForFunction(()=>!document.querySelector('dialog[open]') && !document.querySelector('#application').inert);
   await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows()[0].close());
   const close=button('Close without reporting');
   if (await close.waitFor({timeout:1800}).then(()=>true,()=>false)) await close.click();
@@ -114,7 +117,7 @@ try {
   assert.equal(await results.getByRole('option',{name:/Scope check private workshop/}).count(),0);
   assert.equal(await page.getByLabel('Search scope').count(),0);
   await page.getByRole('combobox',{name:'Search this project'}).press('Escape');
-  await button('Research / Papers').click();
+  await button('Papers · Research').click();
   await row('Methods.md').click({button:'right'});
   await item('Move').click();
   for (const name of ['Research','Papers','Archive','Choose']) await choose(name).click();

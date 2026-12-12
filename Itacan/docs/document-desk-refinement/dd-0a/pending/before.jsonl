@@ -1,0 +1,20 @@
+{"step":"initial","editors":["A"],"disk":"A","draft":null,"base":null,"revision":"559aead08264","held":null,"writes":[],"issuedFrom":[],"status":["Saved"]}
+{"step":"replaced","editors":["AB"],"disk":"AB","draft":"AB","base":"559aead08264","revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…"]}
+{"step":"undo — settle","editors":["A"],"disk":"AB","draft":null,"base":null,"revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…"]}
+{"step":"acknowledged — settle","editors":["A"],"disk":"AB","draft":"A","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Unsaved changes"]}
+{"step":"after debounce","editors":["A"],"disk":"AB","draft":"A","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Unsaved changes"]}
+{"step":"undo — before reply","editors":["A"],"disk":"AB","draft":null,"base":null,"revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…"]}
+{"step":"restart — before reply","editors":["AB"],"disk":"AB","draft":null,"base":null,"revision":"38164fbd1760","held":null,"writes":[],"issuedFrom":[],"status":["Saved"]}
+{"step":"undo — after reply","editors":["A"],"disk":"AB","draft":null,"base":null,"revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…"]}
+{"step":"acknowledged — after reply","editors":["A"],"disk":"AB","draft":"A","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Unsaved changes"]}
+{"step":"restart — after reply","editors":["A"],"disk":"AB","draft":"A","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":[],"issuedFrom":[],"status":["Recovered draft"]}
+{"step":"preference change — after reply","editors":["A"],"disk":"AB","draft":"A","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":[],"issuedFrom":[],"status":["Recovered draft"]}
+{"step":"shared edits and repeated save","editors":["ABCDé","ABCDé"],"disk":"AB","draft":"ABCDé","base":"559aead08264","revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…","Saving…"]}
+{"step":"serialized result","editors":["ABCDé","ABCDé"],"disk":"ABCDé","draft":null,"base":null,"revision":"0d1a0d7cd248","held":null,"writes":["AB","ABCDé"],"issuedFrom":["559aead08264","38164fbd1760"],"status":["Saved","Saved"]}
+{"step":"manual before debounce","editors":["AB"],"disk":"AB","draft":null,"base":null,"revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saved"]}
+{"step":"automatic to manual during write","editors":["ABC"],"disk":"ABC","draft":null,"base":null,"revision":"b5d4045c3f46","held":null,"writes":["AB","ABC"],"issuedFrom":["559aead08264","38164fbd1760"],"status":["Saved"]}
+{"step":"manual to automatic during write","editors":["ABC"],"disk":"AB","draft":"ABC","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Unsaved changes"]}
+{"step":"background and current after rapid changes","disk":["A","Z"],"writes":[],"drafts":["ABC","ZY"]}
+{"step":"after late clear","editors":["ABC"],"disk":"AB","draft":"ABC","base":"38164fbd1760","revision":"38164fbd1760","held":null,"writes":["AB"],"issuedFrom":["559aead08264"],"status":["Unsaved changes"]}
+{"step":"read while pending","editors":[],"disk":"AB","draft":"ABC","base":"559aead08264","revision":"38164fbd1760","held":"save-note","writes":["AB"],"issuedFrom":["559aead08264"],"status":["Saving…"]}
+{"step":"back to edit","editors":["ABC"],"disk":"ABC","draft":null,"base":null,"revision":"b5d4045c3f46","held":null,"writes":["AB","ABC"],"issuedFrom":["559aead08264","38164fbd1760"],"status":["Saved"]}

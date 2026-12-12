@@ -1,0 +1,143 @@
+{
+  "production": "98695434aac26352da67962e92eaa125d237b016",
+  "trees": {
+    "renderer": "c5cb145e90a790f32e2707e407d4e0a44ff906c5",
+    "main": "288ac851a12397baaa59138ed639afd2ba75df63",
+    "contracts": "1b58b23a5de6cbca4c4d84ae97d1f049cca1a7cb"
+  },
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "platform": "win32",
+  "sourceCounts": {
+    "main": 28,
+    "contracts": 9,
+    "esbuild": 81
+  },
+  "sha256": {
+    "main/app.cjs": "2cfeac94e16620b09bb49302f66a2b091fae4a2eda6e705fec4aa265c77a1d9b",
+    "main/drafts.cjs": "2f12387f68a0d8769cb2df98703650a50d7c6688c27e2a78bbc0c1f51ec76ef9",
+    "main/files.cjs": "23f6b7fb385e1f7d76f8347b5daa7ac1de58426918a18522cf03a036f2a6e02d",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+    "main/preload.cjs": "c74e1d388f4ca901fbbc1d7a9f0e6e97f593857ebc663cc3e1224b316d8a2cda",
+    "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "public/app.js": "6f13aa8c7a3d320a2469cefc915c958b421d1ab26a270e4541ee2e699ee9b37b",
+    "public/app.css": "7278be92c1bd68f78be1e3ff2cc734cd2ed8c6188c35774e9af5283e9e848b3d"
+  },
+  "runs": [
+    {
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 3520,
+      "passed": 105
+    },
+    {
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 15450,
+      "combinations": 120
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 2529
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 20580
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 3318
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 15011
+    },
+    {
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 5054
+    },
+    {
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 2619
+    },
+    {
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 1231
+    },
+    {
+      "command": "node test/document-authorization.desktop.mjs --evidence",
+      "exit": 0,
+      "ms": 12240,
+      "checkpoints": 25
+    },
+    {
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 36757,
+      "passed": 11,
+      "checkpoints": 25
+    },
+    {
+      "command": "node test/document-failures.desktop.mjs docs/document-desk-refinement/dd-0a/failures/after.jsonl",
+      "exit": 0,
+      "ms": 9137,
+      "checkpoints": 50
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 1,
+      "ms": 10916,
+      "fixture": "updated Files label only",
+      "outcome": "Timed out at first close, before later navigation assertions"
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 1,
+      "ms": 11020,
+      "fixture": "updated Files label only",
+      "outcome": "Timed out at first close, before later navigation assertions"
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 1,
+      "ms": 11533,
+      "fixture": "updated Files label only",
+      "outcome": "Timed out at first close, before later navigation assertions"
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 7874,
+      "fixture": "updated Files label and await interactive state before quit"
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 7437,
+      "fixture": "updated Files label and await interactive state before quit"
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 7572,
+      "fixture": "updated Files label and await interactive state before quit"
+    }
+  ],
+  "navigationProbe": {
+    "method": "Separate instrumented replay sampled the open dialog text and application inert state when issuing close. This replay completed.",
+    "observation": [
+      "At close request [ 'Save preset\\nName\\nCancel\\nSave', false ]",
+      "At close request [ undefined, true ]",
+      "At close request [ undefined, false ]",
+      "At close request [ undefined, false ]",
+      "At close request [ undefined, true ]"
+    ]
+  }
+}
