@@ -1,0 +1,105 @@
+{
+  "mode": "draft",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [],
+  "behavior": {
+    "attached": "Change task location · Forest survey / Research / Papers / Methods.md",
+    "choices": [
+      {
+        "name": "None",
+        "widths": [
+          158.328125,
+          158.328125,
+          158.328125
+        ]
+      },
+      {
+        "name": "Should do",
+        "widths": [
+          158.328125,
+          158.328125,
+          158.328125
+        ]
+      },
+      {
+        "name": "Must do",
+        "widths": [
+          158.328125,
+          158.328125,
+          158.328125
+        ]
+      }
+    ],
+    "added": {
+      "id": "9950d0a7-afab-4cad-9849-4b5f5251b3c0",
+      "title": "Compare field methods",
+      "owner": "Projects/Forest survey",
+      "location": "Resources/Research/Papers/Methods.md",
+      "description": "Use the marked gauge.",
+      "start": "2026-12-11",
+      "due": "2026-12-12",
+      "startTime": "09:15",
+      "dueTime": "14:30",
+      "importance": "Must do",
+      "steps": [
+        {
+          "id": "53c39bf5-24c4-4804-b9ce-dcc3ab704807",
+          "text": "Review the north plot",
+          "done": false
+        }
+      ],
+      "done": false
+    },
+    "events": [
+      "Start · 09:15 · Compare field methods",
+      "Due · 14:30 · Compare field methods"
+    ],
+    "edited": {
+      "id": "9950d0a7-afab-4cad-9849-4b5f5251b3c0",
+      "title": "Compare field methods",
+      "owner": "Projects/Forest survey",
+      "location": "Resources/Research/Papers/Methods.md",
+      "description": "",
+      "start": "2026-12-11",
+      "due": "",
+      "startTime": "",
+      "dueTime": "",
+      "importance": "Must do",
+      "steps": [
+        {
+          "id": "53c39bf5-24c4-4804-b9ce-dcc3ab704807",
+          "text": "Review the north plot",
+          "done": false
+        }
+      ],
+      "done": false
+    },
+    "open": {
+      "id": "9950d0a7-afab-4cad-9849-4b5f5251b3c0",
+      "title": "Compare field methods",
+      "owner": "Projects/Forest survey",
+      "location": "Resources/Research/Papers/Methods.md",
+      "description": "",
+      "start": "",
+      "due": "",
+      "startTime": "",
+      "dueTime": "",
+      "importance": "Must do",
+      "steps": [
+        {
+          "id": "53c39bf5-24c4-4804-b9ce-dcc3ab704807",
+          "text": "Review the north plot",
+          "done": false
+        }
+      ],
+      "done": false
+    }
+  }
+}

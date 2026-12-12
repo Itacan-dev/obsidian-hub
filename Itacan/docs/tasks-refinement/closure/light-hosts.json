@@ -1,0 +1,533 @@
+{
+  "mode": "hosts",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [],
+  "behavior": {
+    "hosts": {
+      "home": {
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "presentation": "compact",
+        "width": 401,
+        "channel": 401,
+        "overflow": 0,
+        "padding": [
+          6
+        ],
+        "pairs": 7,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "c5c10829-a8ab-4b64-a13a-ee5075ec937e",
+            "a8de465a-498a-48b9-85fb-0e5a32db4129",
+            "43d55c7f-8ac2-4c2b-a7a0-598814084966",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "ec21c76e-5e14-46b0-be77-37f45b9d5afa",
+            "f49fd8b4-6ba5-4102-9a9b-85406b58bdf0",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86",
+            "5c6f226b-b855-4e4d-97f3-36737b650e96"
+          ],
+          [
+            "Future",
+            "515b7b69-6186-4209-b989-ea2d924fb8fa"
+          ],
+          [
+            "Completed",
+            "8aa0eeb8-0120-48d8-975e-6f78b1d21791"
+          ]
+        ]
+      },
+      "home-expanded": {
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "presentation": "expanded",
+        "width": 880,
+        "channel": 1316,
+        "overflow": 0,
+        "padding": [
+          6
+        ],
+        "pairs": 7,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "c5c10829-a8ab-4b64-a13a-ee5075ec937e",
+            "a8de465a-498a-48b9-85fb-0e5a32db4129",
+            "43d55c7f-8ac2-4c2b-a7a0-598814084966",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "ec21c76e-5e14-46b0-be77-37f45b9d5afa",
+            "f49fd8b4-6ba5-4102-9a9b-85406b58bdf0",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86",
+            "5c6f226b-b855-4e4d-97f3-36737b650e96"
+          ],
+          [
+            "Future",
+            "515b7b69-6186-4209-b989-ea2d924fb8fa"
+          ],
+          [
+            "Completed",
+            "8aa0eeb8-0120-48d8-975e-6f78b1d21791"
+          ]
+        ]
+      },
+      "home-compact": {
+        "density": "Compact",
+        "textSize": "Standard",
+        "presentation": "compact",
+        "width": 403,
+        "channel": 403,
+        "overflow": 0,
+        "padding": [
+          4
+        ],
+        "pairs": 7,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "c5c10829-a8ab-4b64-a13a-ee5075ec937e",
+            "a8de465a-498a-48b9-85fb-0e5a32db4129",
+            "43d55c7f-8ac2-4c2b-a7a0-598814084966",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "ec21c76e-5e14-46b0-be77-37f45b9d5afa",
+            "f49fd8b4-6ba5-4102-9a9b-85406b58bdf0",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86",
+            "5c6f226b-b855-4e4d-97f3-36737b650e96"
+          ],
+          [
+            "Future",
+            "515b7b69-6186-4209-b989-ea2d924fb8fa"
+          ],
+          [
+            "Completed",
+            "8aa0eeb8-0120-48d8-975e-6f78b1d21791"
+          ]
+        ]
+      },
+      "project": {
+        "density": "Compact",
+        "textSize": "Standard",
+        "presentation": "compact",
+        "width": 403,
+        "channel": 403,
+        "overflow": 0,
+        "padding": [
+          4
+        ],
+        "pairs": 7,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "c5c10829-a8ab-4b64-a13a-ee5075ec937e",
+            "a8de465a-498a-48b9-85fb-0e5a32db4129",
+            "43d55c7f-8ac2-4c2b-a7a0-598814084966",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "ec21c76e-5e14-46b0-be77-37f45b9d5afa",
+            "f49fd8b4-6ba5-4102-9a9b-85406b58bdf0",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86",
+            "5c6f226b-b855-4e4d-97f3-36737b650e96"
+          ],
+          [
+            "Future",
+            "515b7b69-6186-4209-b989-ea2d924fb8fa"
+          ],
+          [
+            "Completed",
+            "8aa0eeb8-0120-48d8-975e-6f78b1d21791"
+          ]
+        ]
+      },
+      "project-expanded": {
+        "density": "Compact",
+        "textSize": "Standard",
+        "presentation": "expanded",
+        "width": 880,
+        "channel": 1316,
+        "overflow": 0,
+        "padding": [
+          4
+        ],
+        "pairs": 7,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "c5c10829-a8ab-4b64-a13a-ee5075ec937e",
+            "a8de465a-498a-48b9-85fb-0e5a32db4129",
+            "43d55c7f-8ac2-4c2b-a7a0-598814084966",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "ec21c76e-5e14-46b0-be77-37f45b9d5afa",
+            "f49fd8b4-6ba5-4102-9a9b-85406b58bdf0",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86",
+            "5c6f226b-b855-4e4d-97f3-36737b650e96"
+          ],
+          [
+            "Future",
+            "515b7b69-6186-4209-b989-ea2d924fb8fa"
+          ],
+          [
+            "Completed",
+            "8aa0eeb8-0120-48d8-975e-6f78b1d21791"
+          ]
+        ]
+      },
+      "resource": {
+        "density": "Compact",
+        "textSize": "Standard",
+        "presentation": "compact",
+        "width": 403,
+        "channel": 403,
+        "overflow": 0,
+        "padding": [
+          4
+        ],
+        "pairs": 1,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86"
+          ]
+        ]
+      },
+      "resource-expanded": {
+        "density": "Compact",
+        "textSize": "Standard",
+        "presentation": "expanded",
+        "width": 880,
+        "channel": 1316,
+        "overflow": 0,
+        "padding": [
+          4
+        ],
+        "pairs": 1,
+        "violations": [],
+        "groups": [
+          [
+            "Open",
+            "20c7c678-ed7b-4221-8546-f808c053708f",
+            "1482f38a-11e3-42a8-a151-e03b2abacf86"
+          ]
+        ]
+      }
+    },
+    "routes": [
+      {
+        "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+        "full": "Forest survey / Fieldwork / Canopy.md",
+        "owner": "Projects/Forest survey"
+      },
+      {
+        "path": "Resources/Research/Papers/Methods.md",
+        "full": "Forest survey / Research / Papers / Methods.md",
+        "owner": "Projects/Forest survey"
+      }
+    ],
+    "desk": [
+      {
+        "width": 170,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 97,
+        "title": 97,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 222,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 149,
+        "title": 149,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 223,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 150,
+        "title": 86,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 372,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 299,
+        "title": 235,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 373,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 300,
+        "title": 149.34375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      },
+      {
+        "width": 564,
+        "textSize": "Standard",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 15,
+        "content": 491,
+        "title": 340.34375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      },
+      {
+        "width": 170,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 97,
+        "title": 97,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 242,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 169,
+        "title": 169,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 243,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 170,
+        "title": 106,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 412,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 339,
+        "title": 275,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 413,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 340,
+        "title": 178.859375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      },
+      {
+        "width": 564,
+        "textSize": "Large",
+        "density": "Compact",
+        "padding": [
+          4
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 17,
+        "content": 491,
+        "title": 329.859375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      },
+      {
+        "width": 170,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 97,
+        "title": 97,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 262,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 189,
+        "title": 189,
+        "titleUnder": true,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 263,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 190,
+        "title": 126,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 452,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 379,
+        "title": 315,
+        "titleUnder": false,
+        "dateUnder": true,
+        "overlap": false
+      },
+      {
+        "width": 453,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 380,
+        "title": 208.375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      },
+      {
+        "width": 564,
+        "textSize": "Extra large",
+        "density": "Comfortable",
+        "padding": [
+          6
+        ],
+        "pairs": 6,
+        "overflow": 0,
+        "rem": 19,
+        "content": 491,
+        "title": 319.375,
+        "titleUnder": false,
+        "dateUnder": false,
+        "overlap": false
+      }
+    ],
+    "relevance": [
+      "indirect",
+      "absent",
+      "indirect"
+    ]
+  }
+}

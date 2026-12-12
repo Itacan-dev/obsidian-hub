@@ -1,5 +1,7 @@
 # Itacan verification
 
+**Tasks · T0–T3 closed.** [Final production identity and focused verification](tasks-refinement/closure/README.md) cover the ordinary Windows launcher, production build, 87 domain and foundation tests, 120 laboratory combinations and five renderer checks. The [approved register](tasks-refinement/decisions.md) governs all 49 original decisions and 45.1. The individual records below describe their own revisions.
+
 **Tasks T3 · Approved at `bc764d4`.** [Task editor, native field and persistence results](tasks-refinement/t3/README.md) cover `41ecf24`, 87 domain tests, 120 laboratory appearance combinations and 19 final Electron runs. [Capture index](tasks-refinement/t3/gallery.md) separates 147 final-build captures including trials from two T2 references. Product retained the local 32 px property minimum. Native popup activation and keyboard selection were exercised. Narrator, physical touch, other locales and the earlier regression qualifications remain open.
 
 **Tasks T2 · Approved.** [Collection, Plan and passive selection evidence](tasks-refinement/t2/README.md) covers the production build at `0d3947f`, 87 domain tests, 13 disposable Electron runs and 81 captures. All four 6/4 spacing comparisons matched the approved T1 trials byte for byte. Product approved `d0176cd`, including the 880 px maximum. Product approved [T1](tasks-refinement/t1/README.md) at `faf8cf3` and [T0](tasks-refinement/t0/README.md) at `54d05af`. Earlier qualifications remain in force.

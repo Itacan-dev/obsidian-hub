@@ -1,0 +1,114 @@
+{
+  "mode": "pending",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [],
+  "behavior": {
+    "taskFailure": {
+      "requested": [
+        true,
+        true,
+        false
+      ],
+      "afterConflicts": [
+        true,
+        true,
+        false
+      ],
+      "rollback": [
+        false,
+        false,
+        false
+      ],
+      "focusRestored": true,
+      "disclosuresOpen": true,
+      "diskAndEventsUnchanged": true
+    },
+    "stepFailure": {
+      "requested": [
+        false,
+        false,
+        true
+      ],
+      "afterConflicts": [
+        false,
+        false,
+        true
+      ],
+      "rollback": [
+        false,
+        false,
+        false
+      ],
+      "focusRestored": true,
+      "disclosuresOpen": true,
+      "diskAndEventsUnchanged": true
+    },
+    "concurrent": {
+      "step": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "step",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+          "title": "Compare canopy readings",
+          "taskId": "6632e0ac-87a2-4b34-90d5-1cf5368f3aeb",
+          "step": "Compare the northern and southern stations before preparing the final summary",
+          "stepId": "099c4f7b-6953-4700-b864-06aa1085bc84"
+        }
+      ],
+      "otherTask": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey/Fieldwork",
+          "title": "Check the sample labels",
+          "taskId": "b68885b3-4997-4ea9-85c9-0cac643731b9"
+        }
+      ],
+      "focus": "Completed"
+    },
+    "reopened": {
+      "task": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "task",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+          "title": "Compare canopy readings",
+          "taskId": "6632e0ac-87a2-4b34-90d5-1cf5368f3aeb",
+          "reopened": true,
+          "reopenedOn": "2026-12-10"
+        }
+      ],
+      "step": [
+        {
+          "day": "2026-12-10",
+          "at": "2026-12-10T09:00:00.000Z",
+          "action": "step",
+          "owner": "Projects/Forest survey",
+          "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+          "title": "Compare canopy readings",
+          "taskId": "6632e0ac-87a2-4b34-90d5-1cf5368f3aeb",
+          "step": "Compare the northern and southern stations before preparing the final summary",
+          "stepId": "099c4f7b-6953-4700-b864-06aa1085bc84",
+          "reopened": true,
+          "reopenedOn": "2026-12-10"
+        }
+      ],
+      "samePlan": true,
+      "focusRestored": true,
+      "disclosuresOpen": true
+    }
+  }
+}
