@@ -1,0 +1,14 @@
+.event-form {
+  display:grid;grid-template-columns:minmax(0,1fr);align-content:start;
+  gap:var(--form-group-gap);overflow-wrap:anywhere;
+}
+.event-form .event-all-day {
+  display:flex;align-items:center;flex-direction:row-reverse;justify-self:start;cursor:pointer;
+}
+.event-form .field {min-width:0;}
+.event-details {
+  display:grid;grid-template-columns:minmax(0,1fr);row-gap:var(--field-label-gap);
+  margin:0;user-select:text;
+}
+.event-details dt:not(:first-child) {margin-block-start:var(--s2);}
+.event-details dd {margin:0;white-space:pre-wrap;}

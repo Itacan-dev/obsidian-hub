@@ -56,3 +56,20 @@ export function dateTimeField(parent, label, type, value = '') {
   refresh();
   return {input, refresh};
 }
+
+// Only a repeated local time needs a choice. The caller owns the zone,
+// valid instants and whether an earlier selection still applies.
+export function offsetOptions(select,instants,timeZone,selected) {
+  select.replaceChildren();
+  for (const instant of instants) {
+    const label=new Intl.DateTimeFormat(undefined,{timeZone,timeZoneName:'longOffset',hour:'2-digit',minute:'2-digit'}).format(new Date(instant));
+    select.add(new Option(label,instant));
+  }
+  if (instants.includes(selected)) select.value=selected;
+  else if (instants.length>1) {
+    select.add(new Option('Choose an offset',''),0);
+    select.value='';
+  }
+  select.parentElement.hidden=instants.length<2;
+  return select.value;
+}

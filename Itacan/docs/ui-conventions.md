@@ -4,6 +4,13 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Native Calendar · Product scope approved
 
+Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.md#cal-1--product-approval). CAL-2 adopts W3A, W3.1A and O1C for [Add event, Edit event and Event details](../renderer/calendar/event-editor.js). The 560 px event envelope, property arrangement, mode conversion and action captions await renderer review. [Manual adjustment paths](ui.md#adjust-the-native-event-window)
+
+| Scope | Owner and behavior |
+| --- | --- |
+| 41D · INPUT-01–06, ICON, BUTTON | Event Start and End become the second use of [dateTimeField](../renderer/ui/field.js). Shared CSS owns the two native lanes and responsive tracks. Keep the original Task thresholds and Planner inputs. Planner and event endpoints share only the offset option population and existing time conversion. |
+| W3A · SPACE, BORDER, TYPO, BUTTON | The [shared dialog](../renderer/ui/dialog.js) supplies the window, identity, rules, stationary edges, footer peers, errors and destructive confirmation. An optional abort signal withdraws an invalidated visit and any pending confirmation. The event editor supplies the full-width form, native All day checkbox, one scrolling body, draft, permissions and submission. No new theme or control variant. |
+
 The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-1 supplies data and chronology only. Keep the current Home task Calendar and controlled Agenda until CAL-3. T1A changes Calendar projection to Due alone at cutover. Tasks retains Start and Due. W3A authorizes the shared 41D fields for the event editor in CAL-2. C1B and C2A retain the quiet Agenda with entity icons and one permitted action. X1B–X6A add a month navigator alongside the continuous expanded Agenda in CAL-4.
 
 ## Tasks · T0–T3 approved
@@ -24,8 +31,8 @@ Product approved the [four batches](tasks-refinement/strategy.md), [final select
 | T3 · 20B, 42B / INPUT-06, ICON, BUTTON | Editor-only handle and remove slots keep their space. Reveal for fine hover, row focus or drag. Keep them visible without dependable hover. Executing step labels preserve authored newlines as literal text. Keep the 24 px native targets and 16 px Lucide step glyphs. |
 | T3 · 35A–39A, 43A / D8, E5–E7, INPUT-04 | Add and Edit share the 44 px task identity, 560 px request, framed live face, aligned content-sized title and one scrolling body. The folder route describes the change action and opens the destination picker. Draft in any order and validate on submission. Keep one Add task or Save transaction. |
 | T3 · 40B / SPACE-03, BUTTON | Keep the approved **32 px local minimum** for the four property commands. Keep 13 px semibold control type at Standard, icons, marks, chevrons and intrinsic growth. Global buttons, fields and footer peers retain their existing sizes. |
-| T3 · 41D / INPUT-05, ICON, BUTTON, TIP | [Native date/time field](../renderer/ui/field.js) places an official calendar or clock over the leading native picker, followed by editable native segments and a separate quiet × for populated or partial fields. Time removal keeps its date. Date removal clears both. Adopt only for Start and Due in Add/Edit task. [Adjustment paths](ui.md#adjust-native-date-and-time-fields) |
-| Final approval | All four batches and 50 selections are closed. [T3 evidence](tasks-refinement/t3/README.md) supports the 36 px native fields with 16 px picker glyphs, 14 px removal glyphs and two 24 px targets. Preserve responsive stacking, including earlier stacking for enlarged text. Keep this adoption local to the task editor. |
+| T3 · 41D / INPUT-05, ICON, BUTTON, TIP | [Native date/time field](../renderer/ui/field.js) places an official calendar or clock over the leading native picker, followed by editable native segments and a separate quiet × for populated or partial fields. Time removal keeps its date. Date removal clears both. Initial consumers were Task Start and Due. [Adjustment paths](ui.md#adjust-native-date-and-time-fields) |
+| Final approval | All four batches and 50 selections are closed. [T3 evidence](tasks-refinement/t3/README.md) supports the 36 px native fields with 16 px picker glyphs, 14 px removal glyphs and two 24 px targets. Preserve responsive stacking, including earlier stacking for enlarged text. W3A extends the original adoption to events only. |
 
 ## Post-Phase 7 reference values
 

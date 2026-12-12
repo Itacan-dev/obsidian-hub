@@ -1,6 +1,3 @@
-/* Keep the 440px stack below. Enlarged native segments can run out of
-   space sooner, especially the empty date with both icon lanes reserved. */
-.task-dates {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.25em),1fr));gap:var(--related-gap);}
 :root {
   --task-row-separator-width:1px;
   --task-row-separator-color:var(--line);

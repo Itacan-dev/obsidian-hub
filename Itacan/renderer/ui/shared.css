@@ -154,6 +154,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .dialog:has(.task-location-picker) {--dialog-width:680px;}
 .dialog:has(.task-form) {--dialog-width:560px;}
+.dialog:has(.event-form) {--dialog-width:560px;}
 .dialog:has(.daily-plan:not(.historical-plan)) {--dialog-height:554px;}
 .dialog:has(.plan-picker) {--dialog-height:680px;}
 .dialog:has(.planner-body) {--dialog-width:760px;--dialog-height:650px;}
@@ -223,11 +224,24 @@ h1, h2, h3, p { margin: 0; }
 }
 .field :where(input:not([type=checkbox]),select), .text-input {min-height:var(--command-min);}
 .field textarea { min-height:78px; resize:vertical; }
-.date-time-field {
-  --date-time-height:var(--command-min);
+/* Allow each native editor its segments and both icon lanes. Enlarged text
+   and a narrow body can require a stack before a viewport breakpoint. */
+.date-time-pair, .date-time-field {
   --date-time-inset:var(--s1);
   --date-time-gap:var(--s1);
   --date-time-target:var(--command-compact-min);
+  --date-time-padding:calc(var(--date-time-inset) + var(--date-time-target) + var(--date-time-gap));
+}
+.date-time-pair, .task-dates {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--date-time-track,10.25em)),1fr));
+  gap:var(--related-gap);
+}
+.date-time-pair {
+  /* The widest empty native date needs just over 6 em before the two fixed lanes. */
+  --date-time-track:calc(6.25em + 2 * (var(--date-time-padding) + var(--control-frame-width)));
+}
+.date-time-field {
+  --date-time-height:var(--command-min);
   min-inline-size:0;
 }
 .date-time-control {
@@ -236,7 +250,7 @@ h1, h2, h3, p { margin: 0; }
 }
 .date-time-control input {
   position:relative;min-height:var(--date-time-height);padding-block:var(--s1);
-  padding-inline:calc(var(--date-time-inset) + var(--date-time-target) + var(--date-time-gap));
+  padding-inline:var(--date-time-padding);
   font-variant-numeric:tabular-nums;
 }
 /* Reposition the real Chromium picker target under the non-interactive Lucide glyph. */

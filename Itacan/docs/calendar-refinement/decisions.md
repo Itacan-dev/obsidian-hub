@@ -89,6 +89,10 @@ Product approved [CAL-1](cal-1/README.md) at review candidate `7f6379c`, includi
 - **O2A and P2A.** During an Oath, a live Plan containing a missing, filtered or restricted work reference receives a neutral Scheduled Plan representation. A note-only Plan remains identifiable under the existing Plan permission model.
 - **T2A, G2A and G4A.** An unfinished date-only deadline remains eligible as an upcoming commitment throughout its due day, positioned below known times.
 
+## CAL-2 · Review scope
+
+E1A–E4A, O1C, W3A and W3.1A govern the shared Add event, Edit event and Event details visit. CAL-2 extends the approved 41D native fields to Start and End. Planner retains its existing temporal inputs. The [event window calibration](../ui.md#adjust-the-native-event-window) and the conversion of displayed dates on an All day toggle await Product review. The 30 decisions above remain in force. Production entry points belong to CAL-3.
+
 ## Authority and prior decisions
 
 - **B2, C5 and CAL-01–03.** A1A, W1A, W3A and F1A replace the external-only scope and the rule excluding a Calendar plus. Calendar owns its library events and combines authorized projections from independent owners. No external connection is necessary.

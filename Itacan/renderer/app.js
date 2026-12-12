@@ -13,6 +13,7 @@ import './workspace/workspace.css';
 import './workspace/desk.css';
 import './document/document.css';
 import './tasks/tasks.css';
+import './calendar/event-editor.css';
 import './capture/capture.css';
 import './plan/plan.css';
 import './progress/progress.css';

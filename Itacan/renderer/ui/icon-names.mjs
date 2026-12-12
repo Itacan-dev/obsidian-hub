@@ -19,6 +19,7 @@ export const iconNames = {
 
   // Working windows
   windowTask: 'list-todo',
+  windowEvent: 'calendar',
   windowName: 'file-pen',
   windowOath: 'shield-user',
   windowPlanner: 'clipboard-list',

@@ -34,6 +34,7 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | Intent | Lucide 1.90.0 name | Current consumers |
 | --- | --- | --- |
 | `windowTask` | `list-todo` | Add and Edit task windows |
+| `windowEvent` | `calendar` | Add event, Edit event and Event details |
 | `windowName` | `file-pen` | Shared Name prompt |
 | `windowOath` | `shield-user` | Make, review and inspect an Oath |
 | `windowPlanner` | `clipboard-list` | Planner |
@@ -79,8 +80,8 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 
 | Intent | Lucide 1.90.0 name | Current consumers |
 | --- | --- | --- |
-| `datePicker` | `calendar` | Native date field, initially task Start and Due |
-| `timePicker` | `clock` | Native time field, initially task Start and Due |
+| `datePicker` | `calendar` | Native date field for Task Start and Due and event Start and End |
+| `timePicker` | `clock` | Native time field for Task Start and Due and event Start and End |
 | `removeFieldValue` | `x` | Compact removal command for one native date/time field |
 | `setDate` | `calendar` | Task Start and Due commands, Plan timestamp and Progress Report date |
 | `importance` | `flag` | Corresponding property in Add and Edit task |

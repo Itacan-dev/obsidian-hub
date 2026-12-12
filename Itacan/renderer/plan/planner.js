@@ -1,6 +1,6 @@
 import clock from '../../contracts/plan-time.cjs';
 import {el,button,quietIconCommand,report} from '../ui/elements.js';
-import {field} from '../ui/field.js';
+import {field,offsetOptions} from '../ui/field.js';
 import {showDialog,confirmAction} from '../ui/dialog.js';
 import {reorderRows,reorderHandle} from '../ui/reorder.js';
 import {planCard,planItem,planTime,planInterval,planKey,planDays,plansOnDay} from './plan-card.js';
@@ -116,16 +116,7 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
     const fold=field(lane,'Clock offset','select','',[]);
     function options() {
       const instants=values.day && values.localTime?clock.localInstants(values.day,values.localTime,values.timeZone):[];
-      fold.replaceChildren();
-      for(const instant of instants) {
-        const label=new Intl.DateTimeFormat(undefined,{timeZone:values.timeZone,timeZoneName:'longOffset',hour:'2-digit',minute:'2-digit'}).format(new Date(instant));
-        fold.add(new Option(label,instant));
-      }
-      if(instants.includes(values.assignedAt)) fold.value=values.assignedAt;
-      if(instants.length>1 && !instants.includes(values.assignedAt)) {
-        fold.add(new Option('Choose an offset',''),0);fold.value='';
-      }
-      fold.parentElement.hidden=instants.length<2;values.assignedAt=fold.value;
+      values.assignedAt=offsetOptions(fold,instants,values.timeZone,values.assignedAt);
     }
     function update() {
       values.day=d.value;values.localTime=t.value;values.assignedAt='';

@@ -35,7 +35,8 @@ function allocateFooter(footer, leading) {
 }
 
 // Native dialog supplies focus trapping, Escape and focus return. Each caller owns its fields.
-export function showDialog({ title, symbol, description, metadata, headerControls, content, actions = [], footerControls = [], leadingControl, wide = false, beforeClose }) {
+export function showDialog({ title, symbol, description, metadata, headerControls, content, actions = [], footerControls = [], leadingControl, wide = false, beforeClose, signal }) {
+  if (signal?.aborted) return Promise.resolve(null);
   const dialog = el('dialog', wide ? 'dialog wide' : 'dialog');
   dialog.dismissForExit = async () => { await submit({value:null}); return !dialog.open; };
   const heading = el('h2', '', title);
@@ -126,6 +127,11 @@ export function showDialog({ title, symbol, description, metadata, headerControl
   dialog.addEventListener('cancel', event => { event.preventDefault(); void submit({ value: null }); });
   dialog.addEventListener('close', () => { dialog.remove(); resolve(null); }, { once: true });
   dialog.showModal();
+  if (signal) {
+    const withdraw = () => dialog.close();
+    signal.addEventListener('abort',withdraw,{once:true});
+    dialog.addEventListener('close',()=>signal.removeEventListener('abort',withdraw),{once:true});
+  }
   allocateFooter(footer, leadingControl);
   const first = [...(content?.querySelectorAll('input:enabled, textarea:enabled, select:enabled') || [])].find(control => control.getClientRects().length);
   // A destructive confirmation opens on its cancellation action.
@@ -135,8 +141,8 @@ export function showDialog({ title, symbol, description, metadata, headerControl
   return answer;
 }
 
-export function confirmAction(title, description, label, {destructive = false} = {}) {
-  return showDialog({ title, description, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, appearance: destructive ? 'destructive-confirmation' : 'primary' }] });
+export function confirmAction(title, description, label, {destructive = false, signal} = {}) {
+  return showDialog({ title, description, signal, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, appearance: destructive ? 'destructive-confirmation' : 'primary' }] });
 }
 
 export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit) {

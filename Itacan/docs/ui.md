@@ -4,6 +4,20 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust the native event window
+
+CAL-2 uses one [event editor](../renderer/calendar/event-editor.js) for Add event, Edit event and Event details. The following calibration is proposed for review. Exercise it with the [controlled Electron check](../test/calendar-editor.desktop.mjs). Ordinary Calendar navigation is unchanged.
+
+| Adjustment | Owner and check |
+| --- | --- |
+| Width and height | In **Working-window envelopes** in [shared.css](../renderer/ui/shared.css), change only `.dialog:has(.event-form)` for the 560 px width. Content sets the height up to the shared viewport limit. Keep the form and stationary edges in [showDialog](../renderer/ui/dialog.js). |
+| Header identity and rules | `windowEvent` chooses the official Lucide calendar in [icon-names.mjs](../renderer/ui/icon-names.mjs). [elements.js](../renderer/ui/elements.js) maps it to the window role. The shared 44 px size, identity gap, typography, 12 px corners and two full-width separators follow [working windows](#adjust-working-windows). |
+| Body and property order | [event-editor.css](../renderer/calendar/event-editor.css) sets the single `.event-form` grid and its `--form-group-gap`. Change `eventFields` and `endpoint` for reading order, date dependencies, zone and inclusive-end hints. `.event-all-day` lays out the native checkbox and label. [field.js](../renderer/ui/field.js) and shared CSS own target size, label gap and focus. |
+| Native fields and pair stacking | Use the [41D controls](#adjust-native-date-and-time-fields). Adjust the empty-segment allowance on `.date-time-pair` in shared CSS. Both fixed lanes include the native field padding and frame. Verify actual segment widths before and after the threshold. `offsetOptions` only populates the native select. Each endpoint owns its selected instant. |
+| Description | `description.rows` in `eventFields` requests three rows. The shared `.field textarea` minimum, vertical resizing and type remain in effect. Test long input at Extra large and keep the footer stationary. |
+| Inspection | `details` builds a labelled, keyboard-scrollable region and definition list. `.event-details` owns its spacing, selection and preserved line breaks. Keep wrapping for long unbroken text. Compare a repeated hour with an inclusive all-day range. |
+| Actions | The event action list supplies contextual Delete, Cancel and Save, or Cancel and Add event. Inspection has Close alone. Keep [allocateFooter and confirmAction](../renderer/ui/dialog.js) and the existing destructive entry and confirmation appearances. Test the narrowest peer widths and focus after cancelling deletion. |
+
 ### Adjust the shared folder tree
 
 Edit `.tree-rows` in `renderer/workspace/workspace.css`. Check the compact and expanded dashboard and the desk rail at its 170 px minimum. The pane grid and desk divider have separate adjustment paths.
@@ -48,7 +62,7 @@ Product approved 560 px Quick Add width, 90 px starting text height, 66 px tile 
 
 #### Adjust native date and time fields
 
-[dateTimeField](../renderer/ui/field.js) is the reusable 41D owner. Its first consumers are the two task editor pairs. Change both field types in [shared.css](../renderer/ui/shared.css) together. Keep the label associated with the input and the quiet removal button outside that label.
+[dateTimeField](../renderer/ui/field.js) is the reusable 41D owner for Task Start and Due and event Start and End. Change both field types in [shared.css](../renderer/ui/shared.css) together. Keep the label associated with the input and the quiet removal button outside that label.
 
 | Relationship | Owner and check |
 | --- | --- |
@@ -56,9 +70,9 @@ Product approved 560 px Quick Add width, 90 px starting text height, 66 px tile 
 | Leading picker | `datePicker` and `timePicker` in [icon-names.mjs](../renderer/ui/icon-names.mjs) select Lucide calendar and clock. `.date-time-control > .icon` centers `--icon-command-size` (16 px) over the real transparent `::-webkit-calendar-picker-indicator`. Keep `pointer-events:none` on the glyph. The target follows the shared inset and target size. |
 | Trailing removal | `removeFieldValue` selects Lucide x. [elements.js](../renderer/ui/elements.js) maps it to `compact-command`, using `--icon-compact-command-size` (14 px). `.date-time-control .button` uses the same target and derived edge as the picker. For field-only icon trials override the two size variables on `.date-time-field`. Their shared defaults live in [foundations.css](../renderer/ui/foundations.css). Keep targets at least 24 px and within the field. |
 | States | `.field` supplies `--field`, `--ink`, `--control-line` and `--control-radius`. `.date-time-control` uses `--muted` at rest, `--accent-text` for an enabled hovered, focused or open picker and a dimmed disabled glyph. The trailing quiet command inherits `--tint` and `--accent-text` on hover, `--focus-ring` for keyboard focus and disabled opacity. Verify both themes. Removal returns focus to the input. |
-| Pair tracks | [tasks.css](../renderer/tasks/tasks.css) sets `.task-dates` gap to `--related-gap` and always stacks at viewport widths ≤440 px. Above that, `auto-fit` requires 10.25 em per field, bounded by the available width. This preserves Standard side by side at 441 px and lets enlarged text stack earlier. After changing icon, target or text dimensions check the whole native year and time segments, both empty and full. A zero input scroll delta alone can miss clipping. |
+| Pair tracks | [shared.css](../renderer/ui/shared.css) owns the auto-fit grid and `--related-gap` for both consumers. Task pairs retain their 10.25 em minimum and [tasks.css](../renderer/tasks/tasks.css) still stacks them at ≤440 px. Event pairs use `--date-time-track` on `.date-time-pair`, reserving 6.25 em for the empty segments plus `--date-time-padding` and the control border on both sides. Test the native editor viewport against its inner segment wrapper. A zero input scroll delta can miss clipping. |
 
-Removing a time leaves the date. Removing a date clears and disables its time. Changes remain local until Add task or Save. [T3 comparison, controls and evidence](tasks-refinement/t3/README.md)
+Removing a time leaves the date. Removing a date clears and disables its time. Changes remain local until Add or Save. [T3 comparison, controls and evidence](tasks-refinement/t3/README.md) · [Event window](#adjust-the-native-event-window)
 
 Change a value at its listed owner and reopen the same disposable task to compare. [Historical T0 windows](tasks-refinement/t0/README.md) · [Earlier 7.3 measurements](phase-7/implementation-7-3/README.md#renderer-measurements-and-captures) · [Shared window CSS](../renderer/ui/shared.css) · [Task CSS](../renderer/tasks/tasks.css)
 

@@ -100,6 +100,8 @@ All three dashboards use the same seven-row grid. [Heatmap CSS](../renderer/prog
 
 ## Phase 5.3 working-window chrome
 
+The [CAL-2 event window](ui.md#adjust-the-native-event-window) adopts the same envelope and native fields. The optional dialog signal withdraws a visit and its own confirmation when the library or effective permissions change. The feature supplies that signal. [Shared fields](../renderer/ui/field.js) populate offset choices for Planner and event endpoints. Each consumer owns validation and its local edit state. The [controlled renderer check](../test/calendar-editor.desktop.mjs) exercises both consumers and the Task field baseline.
+
 The shared window role now uses a 44 px identity and 12 px gap. The text, close target and separators retain independent owners. [Current adjustments](ui.md#adjust-working-windows)
 
 `showDialog` creates one native named dialog and form. Features supply a title, an optional semantic icon and description, contextual metadata or interactive header controls, body and actions. Progress supplies a semantic date on the title line. Statistics keeps its filters in the header and dismisses through the close control or Escape. Some confirmations need only a title, explanation and actions. The factory mounts the header rule when there is a body and mounts the action footer when a command exists. Both edges span the inset content width. [Shared dialog](../renderer/ui/dialog.js) · [Icon catalogue](../renderer/ui/elements.js)

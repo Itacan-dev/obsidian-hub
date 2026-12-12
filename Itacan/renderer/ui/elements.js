@@ -48,6 +48,7 @@ const iconRoles = {
   previousPeriod: 'compact-command',
   nextPeriod: 'compact-command',
   windowTask: 'window',
+  windowEvent: 'window',
   windowName: 'window',
   windowOath: 'window',
   windowPlanner: 'window',
