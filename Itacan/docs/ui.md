@@ -90,7 +90,7 @@ The desk previews the drag until release. An open release saves the adjusted wid
 
 ### Adjust the Document Desk sidebar
 
-DD-1 uses the [approved sidebar scope](document-desk-refinement/decisions.md). The following values describe the [candidate](document-desk-refinement/dd-1/README.md). Product review of the visual treatment is open. Start in [renderer/workspace/desk.css](../renderer/workspace/desk.css) for the sidebar layout and [desk.js](../renderer/workspace/desk.js) for composition. Compare the same file at full, half and minimum width in [the offline gallery](document-desk-refinement/dd-1/Gallery.html).
+DD-1 uses the [approved sidebar scope](document-desk-refinement/decisions.md). Product approved [these calibrations](document-desk-refinement/dd-1/approval.md) at `b773c31`, including the constrained scrolling trade-offs. Start in [renderer/workspace/desk.css](../renderer/workspace/desk.css) for the sidebar layout and [desk.js](../renderer/workspace/desk.js) for composition. Compare the same file at full, half and minimum width in [the offline gallery](document-desk-refinement/dd-1/Gallery.html).
 
 | What to adjust | Authoritative source and check |
 | --- | --- |
