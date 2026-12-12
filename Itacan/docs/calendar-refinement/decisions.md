@@ -99,11 +99,17 @@ Product approved [CAL-2](cal-2/README.md) at review candidate `dbd730f`, includi
 - Preserve both displayed dates on an All day toggle. A timed end at midnight excludes that day. Switching to All day includes the displayed end date. Retain clock values temporarily for a reversible toggle in the same draft.
 - Retain full read-only Event details during active and fulfilled-but-continuing Oaths and the [documented adjustment paths](../ui.md#adjust-the-native-event-window).
 
-## CAL-3 · implementation under review
+## CAL-3 · Product approval
 
 The native Agenda now uses A1A, T1A–T2A, P1C–P2A, G1A–G4A, C1B–C2A and W1A–W2A in ordinary Home. O1C and O2A continue through fulfillment. New event opens the approved CAL-2 window. The shared menu retains the Planner and task workflows. Calendar is the first of five expanded Home destinations. The larger continuous list is the intermediate expanded presentation. X1B–X6A remain reserved for CAL-4.
 
-[Review the renderer calibrations](cal-3/README.md) before treating geometry, status wording or the timing-only interaction as approved. A restricted live appointment keeps its neutral label. Its existing Oath workflow is reachable when applicable. Other timing-only rows have no Planner route.
+Product approved [CAL-3](cal-3/README.md) at `27b688b`, including implementation `bc2d02bda435aca8d1991d36374c67fb43e6d191`, reported verification and all proposed calibrations after reviewing [all 28 embedded captures](cal-3/gallery.html).
+
+- Retain the derived Standard row measurements of 36.30 px Comfortable and 28.30 px Compact, 14 px title and 13 px status. Keep the existing day headings and separators, 17 px semantic Lucide icons, 6ch time lane and 8 px gaps reducing to 4 px under constraint.
+- The centered 720 px expanded maximum applies to the Agenda alone. The month navigator has its own space. Keep the [manual adjustment paths](../ui.md#adjust-calendar-and-progress).
+- Retain muted elapsed events and historical Plans, accent Active status and semantic overdue treatment. Keep All day, the dash for untimed deadlines and timed continuations, Continued and actual recorded Plan outcomes.
+- Accept timing-only inspection without access to unauthorized Planner details. Applicable pending and deferred rows enter the existing Oath interface.
+- Carry forward the [verification qualifications](cal-3/verification.md), including the intermittent document-tab reordering timeout. Successful reruns do not establish permanent resolution.
 
 ## Authority and prior decisions
 

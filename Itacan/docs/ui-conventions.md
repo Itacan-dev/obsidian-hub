@@ -14,7 +14,7 @@ Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.
 | CAL-3 · W1A, W2A, MENU, ICON | [Calendar](../renderer/home/calendar.js) supplies New event, New Plan and New task to the existing menu via its optional semantic symbol. Rows and commands reuse `panelCalendar`, `panelPlan` and `panelTasks`. The scoped size uses the existing object token. Only Calendar opens Add task with Due expanded. |
 | CAL-3 · O1C, O2A | Full event inspection remains available. Disable New event while bound. Resolve history by occurrence, withhold restricted tasks and withhold restricted Plan detail, including sibling cards and Oath choices. Only the Oath owner reconciles handoffs. |
 
-The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-3 replaces the Task-only weeks and externally selected Agenda with one native view. Its [geometry and wording](calendar-refinement/cal-3/README.md) await Product review. [Manual adjustments](ui.md#adjust-calendar-and-progress). X1B–X6A remain reserved for CAL-4.
+The [30 final decisions](calendar-refinement/decisions.md) govern the [four separately reviewed batches](calendar-refinement/README.md). CAL-3 replaces the Task-only weeks and externally selected Agenda with one native view. Product approved its [Agenda geometry, wording and routing limits](calendar-refinement/decisions.md#cal-3--product-approval) at `27b688b` after reviewing 28 captures. [Manual adjustments](ui.md#adjust-calendar-and-progress). X1B–X6A remain reserved for CAL-4.
 
 ## Tasks · T0–T3 approved
 

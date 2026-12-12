@@ -1,6 +1,6 @@
 # CAL-3 · Unified Calendar
 
-**Ready for Product review.** Implementation `bc2d02bda435aca8d1991d36374c67fb43e6d191` follows the CAL-2 approval record `50aec28` on `implementation/calendar-refinement`. The [Product register](../decisions.md) records the approved scope separately from these review choices.
+**Product approved at `27b688b` after reviewing all 28 embedded captures.** Implementation `bc2d02bda435aca8d1991d36374c67fb43e6d191` follows the CAL-2 approval record `50aec28` on `implementation/calendar-refinement`. The [Product register](../decisions.md) records the approved scope and calibrations.
 
 [Open the portable gallery](gallery.html) · [Measured renderer results and PNG hashes](renderer.json) · [Ordinary launcher](launcher.json) · [Verification and reproduction](verification.md) · [Manual adjustment guide](../../ui.md#adjust-calendar-and-progress)
 
@@ -58,4 +58,4 @@ In the dense fixture a single upcoming reading needed 133 px of scroll. Two need
 | [19–22](gallery.html#section-18) | Event continuation, historical occurrence, original-zone Plan and Edit task |
 | [23–28](gallery.html#section-22) | Active Oath, disabled event action, Event details, handoff, deferral and changed scope |
 
-The production branch stops at this review. The month navigator and its supplementary decisions remain with CAL-4. Google services, synchronization, consolidation, publication and Phase 8 are outside this batch.
+Product accepted the restricted routing limitation and the [manual adjustment paths](../../ui.md#adjust-calendar-and-progress). The 720 px cap applies to the Agenda alone. Keep the [test qualifications](verification.md), including the intermittent tab-reordering timeout, open across later batches. The next commissioned work is CAL-4 only.
