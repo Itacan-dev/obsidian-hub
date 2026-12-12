@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Native event editor · CAL-2 review</title>
+  <style>
+    :root {color-scheme:light dark; font:16px/1.5 system-ui,sans-serif; --ink:#242433; --accent:#5632b9; --line:#d7d6df; --paper:#f5f5f9}
+    @media(prefers-color-scheme:dark) {:root{--ink:#efedf8;--accent:#c5b2ff;--line:#45434e;--paper:#191820}}
+    body {margin:auto;max-width:1160px;padding:24px clamp(14px,3vw,40px) 60px;background:var(--paper);color:var(--ink)}
+    a {color:var(--accent);text-underline-offset:3px}
+    header {padding-block:12px 8px}
+    small {color:var(--accent);letter-spacing:.1em;font-weight:650}
+    h1 {font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;margin:10px 0}
+    p {max-width:84ch}
+    ol {padding-left:1.6em;columns:2;max-width:66rem}
+    li {break-inside:avoid;padding:4px 0}
+    section {border-top:1px solid var(--line);margin-top:24px;padding-top:20px;scroll-margin-top:12px}
+    h2 {font-size:1.4rem;line-height:1.25;margin:0 0 16px}
+    .pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+    figure {display:grid;grid-template-rows:subgrid;grid-row:span 2;align-content:start;margin:0;gap:14px}
+    figcaption {font-size:.94rem;max-width:64ch}
+    strong {display:block;margin-bottom:4px}
+    figure a {justify-self:center;align-self:start;max-width:100%}
+    img {display:block;max-width:100%;height:auto}
+    footer {margin-top:36px}
+    @media(max-width:770px) {ol{columns:1}.pair{grid-template-columns:1fr}figure{display:block}img{margin:12px auto 0}}
+  </style>
+</head>
+<body>
+  <header id="top">
+    <small>ITACAN &nbsp; / &nbsp; CAL-2 PRODUCT REVIEW</small>
+    <h1>Native event editor</h1>
+    <p>These are real Electron captures from an offline library. A controlled test opened the editor with the production renderer context. Home still uses the existing Calendar. The fixture clock starts on 10 December 2026 in Stockholm.</p>
+    <p>Select any image to inspect the original PNG. The longer Delete caption is a measured trial.</p>
+    <nav aria-label="Gallery index"><ol>
+      <li><a href="#add">Add event</a></li>
+      <li><a href="#edit">Edit event</a></li>
+      <li><a href="#dates">Overnight and all-day ranges</a></li>
+      <li><a href="#clocks">Clock changes and validation</a></li>
+      <li><a href="#access">Editing after travel and inspecting while bound</a></li>
+      <li><a href="#fit">Extra large text at 400 × 760</a></li>
+      <li><a href="#shared">Confirmation and Task comparison</a></li>
+    </ol></nav>
+  </header>
+  <main>
+    <section id="add">
+      <h2>1. Add event</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Classic Light</strong>Title has focus. Both dates are Today. Both clocks are empty.</figcaption>
+        <a href="captures/light-add.png"><img src="captures/light-add.png" alt="Classic Light. Title has focus. Both dates are Today. Both clocks are empty."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Classic Dark</strong>All properties are visible. Location and Description are optional.</figcaption>
+        <a href="captures/dark-add.png"><img src="captures/dark-add.png" alt="Classic Dark. All properties are visible. Location and Description are optional."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="edit">
+      <h2>2. Edit event</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Classic Light</strong>One Save action commits the full draft. Delete opens a separate confirmation.</figcaption>
+        <a href="captures/light-edit.png"><img src="captures/light-edit.png" alt="Classic Light. One Save action commits the full draft. Delete opens a separate confirmation."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Classic Dark</strong>The same event, with a location and two lines of description.</figcaption>
+        <a href="captures/dark-edit.png"><img src="captures/dark-edit.png" alt="Classic Dark. The same event, with a location and two lines of description."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="dates">
+      <h2>3. Overnight and all-day ranges</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Timed across two dates</strong>The overnight event starts at 23:30 on 11 December and ends at 01:15 on 12 December.</figcaption>
+        <a href="captures/overnight.png"><img src="captures/overnight.png" alt="Timed across two dates. The overnight event starts at 23:30 on 11 December and ends at 01:15 on 12 December."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Inclusive end date</strong>After editing the finish to midnight, switching to All day keeps both dates. The new range includes 12 December.</figcaption>
+        <a href="captures/all-day.png"><img src="captures/all-day.png" alt="Inclusive end date. After editing the finish to midnight, switching to All day keeps both dates. The new range includes 12 December."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="clocks">
+      <h2>4. Clock changes and validation</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Two readings of 02:30</strong>Each endpoint has its own offset. The selected instants on 25 October 2026 are one hour apart in Stockholm.</figcaption>
+        <a href="captures/repeated-hour.png"><img src="captures/repeated-hour.png" alt="Two readings of 02:30. Each endpoint has its own offset. The selected instants on 25 October 2026 are one hour apart in Stockholm."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Equal endpoints on an ordinary day</strong>The editor keeps all fields and reports the range error above the footer.</figcaption>
+        <a href="captures/invalid-range.png"><img src="captures/invalid-range.png" alt="Equal endpoints on an ordinary day. The editor keeps all fields and reports the range error above the footer."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="access">
+      <h2>5. Editing after travel and inspecting while bound</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Device in New York</strong>This record keeps its Stockholm clock. The hint names both zones.</figcaption>
+        <a href="captures/entry-zone.png"><img src="captures/entry-zone.png" alt="Device in New York. This record keeps its Stockholm clock. The hint names both zones."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Event details during an Oath</strong>A later read of the edited event shows the zone, offsets, location and full description. Close is the only footer action.</figcaption>
+        <a href="captures/details.png"><img src="captures/details.png" alt="Event details during an Oath. A later read of the edited event shows the zone, offsets, location and full description. Close is the only footer action."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="fit">
+      <h2>6. Extra large text at 400 × 760</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Proposed · Delete</strong>The date and time fields stack. Each footer button measures 83.22 px. The header and footer stay in place as the body scrolls.</figcaption>
+        <a href="captures/constrained.png"><img src="captures/constrained.png" alt="Proposed · Delete. The date and time fields stack. Each footer button measures 83.22 px. The header and footer stay in place as the body scrolls."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Calibration trial · Delete event</strong>Only the caption changed in this reversible trial. The same allocator used 127.98, 83.22 and 68.53 px. The shorter caption restores equal widths.</figcaption>
+        <a href="captures/constrained-label-trial.png"><img src="captures/constrained-label-trial.png" alt="Calibration trial · Delete event. Only the caption changed in this reversible trial. The same allocator used 127.98, 83.22 and 68.53 px. The shorter caption restores equal widths."></a>
+      </figure>
+      </div>
+    </section>
+    <section id="shared">
+      <h2>7. Confirmation and Task comparison</h2>
+      <div class="pair">
+      <figure>
+        <figcaption><strong>Whole-event confirmation</strong>Cancel receives initial focus. Dismissal restores focus to Delete in the editor.</figcaption>
+        <a href="captures/delete.png"><img src="captures/delete.png" alt="Whole-event confirmation. Cancel receives initial focus. Dismissal restores focus to Delete in the editor."></a>
+      </figure>
+      <figure>
+        <figcaption><strong>Existing Add task window</strong>Opened through Home. Task Start retains its native segments, approved picker and removal targets and existing property disclosure.</figcaption>
+        <a href="captures/task.png"><img src="captures/task.png" alt="Existing Add task window. Opened through Home. Task Start retains its native segments, approved picker and removal targets and existing property disclosure."></a>
+      </figure>
+      </div>
+    </section>
+  </main>
+  <footer><a href="#top">Back to index</a> &nbsp; · &nbsp; <a href="captures/renderer.json">Measurements</a> &nbsp; · &nbsp; <a href="verification.json">Verification record</a></footer>
+</body>
+</html>

@@ -1,0 +1,100 @@
+{
+    "implementation":  "ce97a497db6466ad02e9aed567f093b7f9dff5aa",
+    "rendererTree":  "0debfaba800bcb6dfc03e991eeaa6afbd874de51",
+    "approvedBase":  "7f6379c3b0d1daa1bae35e3bcfb07fa0f42b8612",
+    "platform":  "win32 x64",
+    "node":  "v24.22.1",
+    "electron":  "45.4.1",
+    "zone":  "Europe/Stockholm",
+    "production":  {
+                       "command":  "npm.cmd run build",
+                       "exitCode":  0,
+                       "sha256":  {
+                                      "build/app/public/index.html":  "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+                                      "build/app/public/app.js":  "a2cc244e7ef8e5228a28bb1c1065e4a8e03df8bbc87a73311cb301972cc76fb0",
+                                      "build/app/public/app.css":  "a0deeeed79c62da8c10b7a2502764eefbf17119f9cdfbe61f00a27fb7d7fb6ba",
+                                      "renderer/calendar/event-editor.js":  "399c9330c54ebacb819a9ddb5d9e9e666d927e08e02cd59a9c36aa285c68c126",
+                                      "renderer/calendar/event-editor.css":  "a1ca14574051e395fd0ccb3c12b9fe1344b36ba49e48a06c80aafff1849846d6",
+                                      "renderer/ui/shared.css":  "defae752148bf2a603c8dce31246af0932d2d38796fc5c917fede0fbc46672f1",
+                                      "renderer/ui/field.js":  "f5a68ad034a9c3743e6ea78bb7228873ed102b443c86197957bb00dd94fce8cc",
+                                      "renderer/ui/dialog.js":  "99123ea39786a6b6dd6d0e704af26794c90ba14d99f911209c75eb66659846a9",
+                                      "test/calendar-editor.desktop.mjs":  "4c3ebce2530f010e6bbf6193264cee94c7d3c913deefbd492f5a7ba92dfc5ec4",
+                                      "test/calendar-editor-layout.mjs":  "f490acb2f18c577cb81efaf2426863b5be80078efe7b1ee39ffe6d4a957ef129"
+                                  }
+                   },
+    "domain":  {
+                   "command":  "npm.cmd test",
+                   "exitCode":  0,
+                   "result":  [
+                                  "ℹ tests 102",
+                                  "ℹ suites 0",
+                                  "ℹ pass 102",
+                                  "ℹ fail 0",
+                                  "ℹ cancelled 0",
+                                  "ℹ skipped 0",
+                                  "ℹ todo 0",
+                                  "ℹ duration_ms 2199.0412"
+                              ]
+               },
+    "appearance":  {
+                       "command":  "npm.cmd run test:design-lab",
+                       "exitCode":  0,
+                       "result":  [
+                                      "",
+                                      "\u003e itacan@0.4.0-internal.1 test:design-lab",
+                                      "\u003e node test/design-lab.desktop.mjs",
+                                      "",
+                                      "Button/input radius and button/field gap: {",
+                                      "  before: [ \u00276px\u0027, \u00276px\u0027, \u00278px\u0027, \u00278px\u0027 ],",
+                                      "  changed: [ \u002719px\u0027, \u002719px\u0027, \u002713px\u0027, \u002713px\u0027 ],",
+                                      "  restored: [ \u00276px\u0027, \u00276px\u0027, \u00278px\u0027, \u00278px\u0027 ],",
+                                      "  initialDimensions: [ 115.484375, 26.1875 ],",
+                                      "  measuredDimensions: [ 120.484375, 31.1875 ],",
+                                      "  restoredDimensions: [ 115.484375, 26.1875 ]",
+                                      "}",
+                                      "Passed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts."
+                                  ]
+                   },
+    "foundation":  {
+                       "command":  "node test/calendar.desktop.mjs",
+                       "exitCode":  0,
+                       "result":  [
+                                      "Passed event create, edit, persistent identity and stale deletion through the built bridge.",
+                                      "Passed session isolation, fulfilled Oath inspection, denied writes, scoped tasks and release.",
+                                      "Passed library return and unchanged ordinary Home Calendar with zero renderer errors."
+                                  ]
+                   },
+    "editor":  {
+                   "command":  "node test/calendar-editor.desktop.mjs docs/calendar-refinement/cal-2/captures",
+                   "exitCode":  0,
+                   "result":  [
+                                  "Defaults, keyboard, native picker selection, Escape, partial fields, clearing, reversible modes and Cancel",
+                                  "Timed and all-day creation, past and future edits, overnight and midnight conversions, inclusive ends, gaps and positive durations",
+                                  "Independent repeated-hour choices, invalidation, retained instants and original-zone editing after travel",
+                                  "Pre-commit failure, changed draft, lost create and edit acknowledgements, pending exclusion, stale and deleted records",
+                                  "Confirmed whole-event deletion, safe focus, cancellation, Escape, focus return and retry after lost acknowledgement",
+                                  "Reversible geometry, both densities, native segment fit, long input, fixed edges and Task editor regression",
+                                  "Planner kept its own inputs and selected the second repeated hour without committing a draft",
+                                  "Oath scope withdrawal including nested confirmation, selectable details, active and continuing write denial and release",
+                                  "Add draft withdrawal, long all-day inspection, no unintended event, activity or report, ordinary Home retained",
+                                  "Superseded library session rejected, second library untouched and cold ordinary restart with the original events"
+                              ],
+                   "sha256":  {
+                                  "light-add.png":  "eda5c6d20fb063feda373255ed03631cb786191149ac00fbe14886d56d944e17",
+                                  "dark-add.png":  "7fb72ef1c389660bc336945e33018aecd39c8e12719fb0239cdff99e0021d162",
+                                  "invalid-range.png":  "fa0e225b6c7ddd42dabeaa265e06b999f6389bf688180f83cf415a10331b013c",
+                                  "light-edit.png":  "c0c3541f1d9006451ca6a250f7e7f75776517d1ea3748bc5f52ad751ddece81e",
+                                  "dark-edit.png":  "171ffe4d3c4df3df094746944fdf9bdd071499bac1d0a61e9ca0c3b65d8d0f36",
+                                  "overnight.png":  "8ab2a054bde0bde99e4787ccabae14c80d0b62c8789761f0f20caf107e958b61",
+                                  "all-day.png":  "0dd33bd1f720804268a758a097aecbcfcb971d91209890139898a9c46f3e6310",
+                                  "repeated-hour.png":  "c1d50ba6ddafd61cd656b1aa59f43898e3a839f8c5c493d30fba979c14a5703b",
+                                  "entry-zone.png":  "a14b1548426f9a3b2832782614832f155c8da8904a79dc3d63665e714781c0a3",
+                                  "delete.png":  "69e0425240cc43474d38fca6202cb509fcb2dbaaf01b825be7d03f8c986c4c3d",
+                                  "constrained.png":  "0ab64a7b0f35968e63ee5d6f673686bb8727d87baf3468a6a302c899c1afb949",
+                                  "constrained-label-trial.png":  "1fc645199361a4652ef6dc19a90c5132a8759d923ae3e34bd3862ca4ac5bdbe3",
+                                  "task.png":  "8a36c06d59bc96b687f068680774b4325574fe94a6dee469b4bdac7a8f2ab9f6",
+                                  "details.png":  "3db80b7c63d05e2fa2ff83179b0abc97b12e22efc5c0d637e220e40b0e114bcb",
+                                  "renderer.json":  "e7f72bd7a55ae30c0387abd13e2800e4f1d336099553cca5e6e9bfd5db59dc75"
+                              }
+               }
+}

@@ -1,0 +1,4854 @@
+{
+  "captures": [
+    "light-add.png",
+    "dark-add.png",
+    "invalid-range.png",
+    "light-edit.png",
+    "dark-edit.png",
+    "overnight.png",
+    "all-day.png",
+    "repeated-hour.png",
+    "entry-zone.png",
+    "delete.png",
+    "constrained.png",
+    "constrained-label-trial.png",
+    "task.png",
+    "details.png"
+  ],
+  "checks": [
+    "Defaults, keyboard, native picker selection, Escape, partial fields, clearing, reversible modes and Cancel",
+    "Timed and all-day creation, past and future edits, overnight and midnight conversions, inclusive ends, gaps and positive durations",
+    "Independent repeated-hour choices, invalidation, retained instants and original-zone editing after travel",
+    "Pre-commit failure, changed draft, lost create and edit acknowledgements, pending exclusion, stale and deleted records",
+    "Confirmed whole-event deletion, safe focus, cancellation, Escape, focus return and retry after lost acknowledgement",
+    "Reversible geometry, both densities, native segment fit, long input, fixed edges and Task editor regression",
+    "Planner kept its own inputs and selected the second repeated hour without committing a draft",
+    "Oath scope withdrawal including nested confirmation, selectable details, active and continuing write denial and release",
+    "Add draft withdrawal, long all-day inspection, no unintended event, activity or report, ordinary Home retained",
+    "Superseded library session rejected, second library untouched and cold ordinary restart with the original events"
+  ],
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "a2cc244e7ef8e5228a28bb1c1065e4a8e03df8bbc87a73311cb301972cc76fb0",
+    "app.css": "a0deeeed79c62da8c10b7a2502764eefbf17119f9cdfbe61f00a27fb7d7fb6ba",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "zoom": 1,
+  "zone": "Europe/Stockholm",
+  "controlledEntry": "059683431362555c300edd3bf46fd81982918eff2b5dc1a3d3529761d78993b6",
+  "defaults": [
+    "",
+    false,
+    "2026-12-10",
+    "",
+    "2026-12-10",
+    "",
+    "",
+    ""
+  ],
+  "pickers": [
+    {
+      "name": "Start date",
+      "before": "2026-12-11",
+      "picked": "2026-12-12",
+      "typed": "2026-01-12"
+    },
+    {
+      "name": "Start time",
+      "before": "14:20",
+      "picked": "15:20",
+      "typed": "16:20"
+    }
+  ],
+  "conversions": {
+    "overnight": {
+      "id": "c4ef177a-b6dc-4d7b-96ab-550ee3e322cc",
+      "revision": 1,
+      "title": "Field recording",
+      "allDay": false,
+      "start": "2026-12-11T22:30:00.000Z",
+      "end": "2026-12-12T00:15:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "location": "South observation deck",
+      "description": "Record the dawn chorus.\nCheck the windscreen before departure."
+    },
+    "midnight": {
+      "id": "c4ef177a-b6dc-4d7b-96ab-550ee3e322cc",
+      "revision": 2,
+      "title": "Field recording",
+      "allDay": false,
+      "start": "2026-12-11T22:30:00.000Z",
+      "end": "2026-12-11T23:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "location": "South observation deck",
+      "description": "Record the dawn chorus.\nCheck the windscreen before departure."
+    },
+    "inclusive": {
+      "id": "c4ef177a-b6dc-4d7b-96ab-550ee3e322cc",
+      "revision": 3,
+      "title": "Field recording",
+      "allDay": true,
+      "start": "2026-12-11",
+      "end": "2026-12-13",
+      "location": "South observation deck",
+      "description": "Record the dawn chorus.\nCheck the windscreen before departure."
+    },
+    "timedAfterTravel": {
+      "id": "cbd2ec78-c199-4ed6-b1ac-bb3a4350ed98",
+      "revision": 2,
+      "title": "Equipment return",
+      "allDay": false,
+      "start": "2024-03-01T04:30:00.000Z",
+      "end": "2024-03-03T05:20:00.000Z",
+      "timeZone": "America/New_York"
+    }
+  },
+  "repeatedHour": {
+    "options": [
+      [
+        "Choose an offset",
+        ""
+      ],
+      [
+        "02:30 AM GMT+02:00",
+        "2026-10-25T00:30:00.000Z"
+      ],
+      [
+        "02:30 AM GMT+01:00",
+        "2026-10-25T01:30:00.000Z"
+      ]
+    ],
+    "stored": [
+      "2026-10-25T00:30:00.000Z",
+      "2026-10-25T01:30:00.000Z"
+    ]
+  },
+  "travel": {
+    "device": "America/New_York",
+    "entry": "Europe/Stockholm",
+    "start": "2026-12-11T05:30:00.000Z",
+    "end": "2026-12-11T08:00:00.000Z"
+  },
+  "normal": {
+    "width": 560,
+    "height": 652,
+    "identity": 44,
+    "headerLine": 526,
+    "footerLine": 526,
+    "peers": [
+      72.875,
+      72.875,
+      72.875
+    ],
+    "gap": 16,
+    "description": 79,
+    "field": 36,
+    "pickerGlyph": 16,
+    "removeGlyph": 14,
+    "removeTarget": 24,
+    "headerY": 150.78125,
+    "footerY": 706.203125,
+    "overflow": 0,
+    "scroll": 0
+  },
+  "trial": {
+    "width": 600,
+    "height": 685,
+    "identity": 48,
+    "headerLine": 566,
+    "footerLine": 566,
+    "peers": [
+      72.875,
+      72.875,
+      72.875
+    ],
+    "gap": 12,
+    "description": 119,
+    "field": 40,
+    "pickerGlyph": 16,
+    "removeGlyph": 14,
+    "removeTarget": 24,
+    "headerY": 134.484375,
+    "footerY": 722.5,
+    "overflow": 0,
+    "scroll": 0
+  },
+  "narrowTrial": {
+    "name": "Start date",
+    "width": 143.5,
+    "y": 307.671875,
+    "available": 77.5,
+    "needed": 84.671875,
+    "picker": [
+      24,
+      24
+    ]
+  },
+  "longLabelTrial": [
+    127.984375,
+    83.21875,
+    68.53125
+  ],
+  "constrained": {
+    "width": 368,
+    "height": 646,
+    "identity": 44,
+    "headerLine": 334,
+    "footerLine": 334,
+    "peers": [
+      83.21875,
+      83.21875,
+      83.21875
+    ],
+    "gap": 16,
+    "description": 95,
+    "field": 38,
+    "pickerGlyph": 16,
+    "removeGlyph": 14,
+    "removeTarget": 24,
+    "headerY": 84,
+    "footerY": 631.953125,
+    "overflow": 0,
+    "scroll": 224
+  },
+  "segmentCases": [
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 307.671875,
+          "available": 213,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 381.859375,
+          "available": 213,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 460.046875,
+          "available": 213,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 534.234375,
+          "available": 213,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 307.671875,
+          "available": 233,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 381.859375,
+          "available": 233,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 460.046875,
+          "available": 233,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 534.234375,
+          "available": 233,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 307.671875,
+          "available": 237,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 381.859375,
+          "available": 237,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 460.046875,
+          "available": 237,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 534.234375,
+          "available": 237,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 307.671875,
+          "available": 243,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 381.859375,
+          "available": 243,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 460.046875,
+          "available": 243,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 534.234375,
+          "available": 243,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 307.671875,
+          "available": 249,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 381.859375,
+          "available": 249,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 460.046875,
+          "available": 249,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 534.234375,
+          "available": 249,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 400,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 153.5,
+          "y": 307.671875,
+          "available": 87.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 153.5,
+          "y": 307.671875,
+          "available": 87.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 153.5,
+          "y": 385.859375,
+          "available": 87.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 153.5,
+          "y": 385.859375,
+          "available": 87.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 404,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 155.5,
+          "y": 307.671875,
+          "available": 89.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 155.5,
+          "y": 307.671875,
+          "available": 89.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 155.5,
+          "y": 385.859375,
+          "available": 89.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 155.5,
+          "y": 385.859375,
+          "available": 89.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 420,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 163.5,
+          "y": 307.671875,
+          "available": 97.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 163.5,
+          "y": 307.671875,
+          "available": 97.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 163.5,
+          "y": 385.859375,
+          "available": 97.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 163.5,
+          "y": 385.859375,
+          "available": 97.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 440,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 173.5,
+          "y": 307.671875,
+          "available": 107.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 173.5,
+          "y": 307.671875,
+          "available": 107.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 173.5,
+          "y": 385.859375,
+          "available": 107.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 173.5,
+          "y": 385.859375,
+          "available": 107.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 441,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 174,
+          "y": 307.671875,
+          "available": 108,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 174,
+          "y": 307.671875,
+          "available": 108,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 174,
+          "y": 385.859375,
+          "available": 108,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 174,
+          "y": 385.859375,
+          "available": 108,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 307.671875,
+          "available": 117.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 307.671875,
+          "available": 117.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 385.859375,
+          "available": 117.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 385.859375,
+          "available": 117.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 203.5,
+          "y": 307.671875,
+          "available": 137.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 203.5,
+          "y": 307.671875,
+          "available": 137.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 203.5,
+          "y": 385.859375,
+          "available": 137.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 203.5,
+          "y": 385.859375,
+          "available": 137.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 249.5,
+          "y": 307.671875,
+          "available": 183.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 249.5,
+          "y": 307.671875,
+          "available": 183.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 249.5,
+          "y": 385.859375,
+          "available": 183.5,
+          "needed": 77.3125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 249.5,
+          "y": 385.859375,
+          "available": 183.5,
+          "needed": 64.6875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 307.671875,
+          "available": 213,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 381.859375,
+          "available": 213,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 460.046875,
+          "available": 213,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 534.234375,
+          "available": 213,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 307.671875,
+          "available": 233,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 381.859375,
+          "available": 233,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 460.046875,
+          "available": 233,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 534.234375,
+          "available": 233,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 307.671875,
+          "available": 237,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 381.859375,
+          "available": 237,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 460.046875,
+          "available": 237,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 534.234375,
+          "available": 237,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 307.671875,
+          "available": 243,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 381.859375,
+          "available": 243,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 460.046875,
+          "available": 243,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 534.234375,
+          "available": 243,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 307.671875,
+          "available": 249,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 381.859375,
+          "available": 249,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 460.046875,
+          "available": 249,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 534.234375,
+          "available": 249,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 400,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 153.5,
+          "y": 307.671875,
+          "available": 87.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 153.5,
+          "y": 307.671875,
+          "available": 87.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 153.5,
+          "y": 385.859375,
+          "available": 87.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 153.5,
+          "y": 385.859375,
+          "available": 87.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 404,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 155.5,
+          "y": 307.671875,
+          "available": 89.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 155.5,
+          "y": 307.671875,
+          "available": 89.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 155.5,
+          "y": 385.859375,
+          "available": 89.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 155.5,
+          "y": 385.859375,
+          "available": 89.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 420,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 163.5,
+          "y": 307.671875,
+          "available": 97.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 163.5,
+          "y": 307.671875,
+          "available": 97.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 163.5,
+          "y": 385.859375,
+          "available": 97.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 163.5,
+          "y": 385.859375,
+          "available": 97.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 440,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 173.5,
+          "y": 307.671875,
+          "available": 107.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 173.5,
+          "y": 307.671875,
+          "available": 107.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 173.5,
+          "y": 385.859375,
+          "available": 107.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 173.5,
+          "y": 385.859375,
+          "available": 107.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 441,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 174,
+          "y": 307.671875,
+          "available": 108,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 174,
+          "y": 307.671875,
+          "available": 108,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 174,
+          "y": 385.859375,
+          "available": 108,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 174,
+          "y": 385.859375,
+          "available": 108,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 307.671875,
+          "available": 117.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 307.671875,
+          "available": 117.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 385.859375,
+          "available": 117.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 385.859375,
+          "available": 117.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 203.5,
+          "y": 307.671875,
+          "available": 137.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 203.5,
+          "y": 307.671875,
+          "available": 137.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 203.5,
+          "y": 385.859375,
+          "available": 137.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 203.5,
+          "y": 385.859375,
+          "available": 137.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Standard",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        72.875,
+        72.875,
+        72.875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 249.5,
+          "y": 307.671875,
+          "available": 183.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 249.5,
+          "y": 307.671875,
+          "available": 183.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 249.5,
+          "y": 385.859375,
+          "available": 183.5,
+          "needed": 84.671875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 249.5,
+          "y": 385.859375,
+          "available": 183.5,
+          "needed": 46.5,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 299.234375,
+          "available": 213,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 371.859375,
+          "available": 213,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 448.484375,
+          "available": 213,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 521.109375,
+          "available": 213,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 299.234375,
+          "available": 233,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 371.859375,
+          "available": 233,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 448.484375,
+          "available": 233,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 521.109375,
+          "available": 233,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 299.234375,
+          "available": 237,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 371.859375,
+          "available": 237,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 448.484375,
+          "available": 237,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 521.109375,
+          "available": 237,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 299.234375,
+          "available": 243,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 371.859375,
+          "available": 243,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 448.484375,
+          "available": 243,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 521.109375,
+          "available": 243,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 299.234375,
+          "available": 249,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 371.859375,
+          "available": 249,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 448.484375,
+          "available": 249,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 521.109375,
+          "available": 249,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 400,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 319,
+          "y": 299.234375,
+          "available": 253,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 319,
+          "y": 371.859375,
+          "available": 253,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 319,
+          "y": 448.484375,
+          "available": 253,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 319,
+          "y": 521.109375,
+          "available": 253,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 404,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 323,
+          "y": 299.234375,
+          "available": 257,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 323,
+          "y": 371.859375,
+          "available": 257,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 323,
+          "y": 448.484375,
+          "available": 257,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 323,
+          "y": 521.109375,
+          "available": 257,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 420,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 173,
+          "y": 301.203125,
+          "available": 107,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 173,
+          "y": 301.203125,
+          "available": 107,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 173,
+          "y": 377.828125,
+          "available": 107,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 173,
+          "y": 377.828125,
+          "available": 107,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 440,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183,
+          "y": 301.203125,
+          "available": 117,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183,
+          "y": 301.203125,
+          "available": 117,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183,
+          "y": 377.828125,
+          "available": 117,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183,
+          "y": 377.828125,
+          "available": 117,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 441,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 301.203125,
+          "available": 117.5,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 301.203125,
+          "available": 117.5,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 377.828125,
+          "available": 117.5,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 377.828125,
+          "available": 117.5,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 193,
+          "y": 301.203125,
+          "available": 127,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 193,
+          "y": 301.203125,
+          "available": 127,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 193,
+          "y": 377.828125,
+          "available": 127,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 193,
+          "y": 377.828125,
+          "available": 127,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 213,
+          "y": 301.203125,
+          "available": 147,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 213,
+          "y": 301.203125,
+          "available": 147,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 213,
+          "y": 377.828125,
+          "available": 147,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 213,
+          "y": 377.828125,
+          "available": 147,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": true,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 259,
+          "y": 301.203125,
+          "available": 193,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 259,
+          "y": 301.203125,
+          "available": 193,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 259,
+          "y": 377.828125,
+          "available": 193,
+          "needed": 86.796875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 259,
+          "y": 377.828125,
+          "available": 193,
+          "needed": 72.515625,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 299.234375,
+          "available": 213,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 371.859375,
+          "available": 213,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 448.484375,
+          "available": 213,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 521.109375,
+          "available": 213,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 299.234375,
+          "available": 233,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 371.859375,
+          "available": 233,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 448.484375,
+          "available": 233,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 521.109375,
+          "available": 233,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 299.234375,
+          "available": 237,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 371.859375,
+          "available": 237,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 448.484375,
+          "available": 237,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 521.109375,
+          "available": 237,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 299.234375,
+          "available": 243,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 371.859375,
+          "available": 243,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 448.484375,
+          "available": 243,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 521.109375,
+          "available": 243,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 299.234375,
+          "available": 249,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 371.859375,
+          "available": 249,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 448.484375,
+          "available": 249,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 521.109375,
+          "available": 249,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 400,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 319,
+          "y": 299.234375,
+          "available": 253,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 319,
+          "y": 371.859375,
+          "available": 253,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 319,
+          "y": 448.484375,
+          "available": 253,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 319,
+          "y": 521.109375,
+          "available": 253,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 404,
+      "stacked": true,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 323,
+          "y": 299.234375,
+          "available": 257,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 323,
+          "y": 371.859375,
+          "available": 257,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 323,
+          "y": 448.484375,
+          "available": 257,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 323,
+          "y": 521.109375,
+          "available": 257,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 420,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 173,
+          "y": 301.203125,
+          "available": 107,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 173,
+          "y": 301.203125,
+          "available": 107,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 173,
+          "y": 377.828125,
+          "available": 107,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 173,
+          "y": 377.828125,
+          "available": 107,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 440,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183,
+          "y": 301.203125,
+          "available": 117,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183,
+          "y": 301.203125,
+          "available": 117,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183,
+          "y": 377.828125,
+          "available": 117,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183,
+          "y": 377.828125,
+          "available": 117,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 441,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 301.203125,
+          "available": 117.5,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 301.203125,
+          "available": 117.5,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 377.828125,
+          "available": 117.5,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 377.828125,
+          "available": 117.5,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 193,
+          "y": 301.203125,
+          "available": 127,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 193,
+          "y": 301.203125,
+          "available": 127,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 193,
+          "y": 377.828125,
+          "available": 127,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 193,
+          "y": 377.828125,
+          "available": 127,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 213,
+          "y": 301.203125,
+          "available": 147,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 213,
+          "y": 301.203125,
+          "available": 147,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 213,
+          "y": 377.828125,
+          "available": 147,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 213,
+          "y": 377.828125,
+          "available": 147,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Large",
+      "density": "Compact",
+      "filled": false,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        78.046875,
+        78.046875,
+        78.046875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 259,
+          "y": 301.203125,
+          "available": 193,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 259,
+          "y": 301.203125,
+          "available": 193,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 259,
+          "y": 377.828125,
+          "available": 193,
+          "needed": 95.09375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 259,
+          "y": 377.828125,
+          "available": 193,
+          "needed": 51.875,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 322.796875,
+          "available": 213,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 403.546875,
+          "available": 213,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 488.296875,
+          "available": 213,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 569.046875,
+          "available": 213,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 322.796875,
+          "available": 233,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 403.546875,
+          "available": 233,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 488.296875,
+          "available": 233,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 569.046875,
+          "available": 233,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 322.796875,
+          "available": 237,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 403.546875,
+          "available": 237,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 488.296875,
+          "available": 237,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 569.046875,
+          "available": 237,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 322.796875,
+          "available": 243,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 403.546875,
+          "available": 243,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 488.296875,
+          "available": 243,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 569.046875,
+          "available": 243,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 322.796875,
+          "available": 249,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 403.546875,
+          "available": 249,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 488.296875,
+          "available": 249,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 569.046875,
+          "available": 249,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 400,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 319,
+          "y": 322.796875,
+          "available": 253,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 319,
+          "y": 403.546875,
+          "available": 253,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 319,
+          "y": 488.296875,
+          "available": 253,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 319,
+          "y": 569.046875,
+          "available": 253,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 404,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 323,
+          "y": 99.796875,
+          "available": 257,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 323,
+          "y": 180.546875,
+          "available": 257,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 323,
+          "y": 265.296875,
+          "available": 257,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 323,
+          "y": 346.046875,
+          "available": 257,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 420,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 339,
+          "y": 99.796875,
+          "available": 273,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 339,
+          "y": 180.546875,
+          "available": 273,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 339,
+          "y": 265.296875,
+          "available": 273,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 339,
+          "y": 346.046875,
+          "available": 273,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 440,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 359,
+          "y": 99.796875,
+          "available": 293,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 359,
+          "y": 180.546875,
+          "available": 293,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 359,
+          "y": 265.296875,
+          "available": 293,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 359,
+          "y": 346.046875,
+          "available": 293,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 441,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 360,
+          "y": 99.796875,
+          "available": 294,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 360,
+          "y": 180.546875,
+          "available": 294,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 360,
+          "y": 265.296875,
+          "available": 294,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 360,
+          "y": 346.046875,
+          "available": 294,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 260.796875,
+          "available": 117.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 260.796875,
+          "available": 117.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 345.546875,
+          "available": 117.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 345.546875,
+          "available": 117.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 203.5,
+          "y": 260.796875,
+          "available": 137.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 203.5,
+          "y": 260.796875,
+          "available": 137.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 203.5,
+          "y": 345.546875,
+          "available": 137.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 203.5,
+          "y": 345.546875,
+          "available": 137.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": true,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 249.5,
+          "y": 260.796875,
+          "available": 183.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 249.5,
+          "y": 260.796875,
+          "available": 183.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 249.5,
+          "y": 345.546875,
+          "available": 183.5,
+          "needed": 96.328125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 249.5,
+          "y": 345.546875,
+          "available": 183.5,
+          "needed": 80.328125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 360,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 279,
+          "y": 260.796875,
+          "available": 213,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 279,
+          "y": 341.546875,
+          "available": 213,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 279,
+          "y": 426.296875,
+          "available": 213,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 279,
+          "y": 507.046875,
+          "available": 213,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 380,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 299,
+          "y": 260.796875,
+          "available": 233,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 299,
+          "y": 341.546875,
+          "available": 233,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 299,
+          "y": 426.296875,
+          "available": 233,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 299,
+          "y": 507.046875,
+          "available": 233,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 384,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 303,
+          "y": 260.796875,
+          "available": 237,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 303,
+          "y": 341.546875,
+          "available": 237,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 303,
+          "y": 426.296875,
+          "available": 237,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 303,
+          "y": 507.046875,
+          "available": 237,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 390,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 309,
+          "y": 260.796875,
+          "available": 243,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 309,
+          "y": 341.546875,
+          "available": 243,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 309,
+          "y": 426.296875,
+          "available": 243,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 309,
+          "y": 507.046875,
+          "available": 243,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 396,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 315,
+          "y": 260.796875,
+          "available": 249,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 315,
+          "y": 341.546875,
+          "available": 249,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 315,
+          "y": 426.296875,
+          "available": 249,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 315,
+          "y": 507.046875,
+          "available": 249,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 400,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 319,
+          "y": 260.796875,
+          "available": 253,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 319,
+          "y": 341.546875,
+          "available": 253,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 319,
+          "y": 426.296875,
+          "available": 253,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 319,
+          "y": 507.046875,
+          "available": 253,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 404,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 323,
+          "y": 260.796875,
+          "available": 257,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 323,
+          "y": 341.546875,
+          "available": 257,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 323,
+          "y": 426.296875,
+          "available": 257,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 323,
+          "y": 507.046875,
+          "available": 257,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 420,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 339,
+          "y": 260.796875,
+          "available": 273,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 339,
+          "y": 341.546875,
+          "available": 273,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 339,
+          "y": 426.296875,
+          "available": 273,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 339,
+          "y": 507.046875,
+          "available": 273,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 440,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 359,
+          "y": 260.796875,
+          "available": 293,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 359,
+          "y": 341.546875,
+          "available": 293,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 359,
+          "y": 426.296875,
+          "available": 293,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 359,
+          "y": 507.046875,
+          "available": 293,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 441,
+      "stacked": true,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 360,
+          "y": 260.796875,
+          "available": 294,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 360,
+          "y": 341.546875,
+          "available": 294,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 360,
+          "y": 426.296875,
+          "available": 294,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 360,
+          "y": 507.046875,
+          "available": 294,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 460,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 183.5,
+          "y": 260.796875,
+          "available": 117.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 183.5,
+          "y": 260.796875,
+          "available": 117.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 183.5,
+          "y": 345.546875,
+          "available": 117.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 183.5,
+          "y": 345.546875,
+          "available": 117.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 500,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 203.5,
+          "y": 260.796875,
+          "available": 137.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 203.5,
+          "y": 260.796875,
+          "available": 137.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 203.5,
+          "y": 345.546875,
+          "available": 137.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 203.5,
+          "y": 345.546875,
+          "available": 137.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    },
+    {
+      "text": "Extra large",
+      "density": "Comfortable",
+      "filled": false,
+      "width": 620,
+      "stacked": false,
+      "peers": [
+        83.21875,
+        83.21875,
+        83.21875
+      ],
+      "metrics": [
+        {
+          "name": "Start date",
+          "width": 249.5,
+          "y": 260.796875,
+          "available": 183.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "Start time",
+          "width": 249.5,
+          "y": 260.796875,
+          "available": 183.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End date",
+          "width": 249.5,
+          "y": 345.546875,
+          "available": 183.5,
+          "needed": 105.609375,
+          "picker": [
+            24,
+            24
+          ]
+        },
+        {
+          "name": "End time",
+          "width": 249.5,
+          "y": 345.546875,
+          "available": 183.5,
+          "needed": 57.28125,
+          "picker": [
+            24,
+            24
+          ]
+        }
+      ]
+    }
+  ],
+  "task": {
+    "sample": {
+      "width": 560,
+      "height": 506,
+      "identity": 44,
+      "headerLine": 526,
+      "footerLine": 526,
+      "peers": [
+        85.890625,
+        85.890625
+      ],
+      "gap": null,
+      "description": 0,
+      "field": 36,
+      "pickerGlyph": 16,
+      "removeGlyph": 14,
+      "removeTarget": 24,
+      "headerY": 223.90625,
+      "footerY": 633.09375,
+      "overflow": 0,
+      "scroll": 0
+    },
+    "standard": [
+      {
+        "name": "Start date",
+        "width": 156,
+        "y": 407.09375,
+        "available": 90,
+        "needed": 77.3125,
+        "picker": [
+          24,
+          24
+        ]
+      },
+      {
+        "name": "Start time",
+        "width": 156,
+        "y": 407.09375,
+        "available": 90,
+        "needed": 64.6875,
+        "picker": [
+          24,
+          24
+        ]
+      }
+    ],
+    "narrow": [
+      {
+        "name": "Start date",
+        "width": 323,
+        "y": 370,
+        "available": 257,
+        "needed": 77.3125,
+        "picker": [
+          24,
+          24
+        ]
+      },
+      {
+        "name": "Start time",
+        "width": 323,
+        "y": 444.1875,
+        "available": 257,
+        "needed": 64.6875,
+        "picker": [
+          24,
+          24
+        ]
+      }
+    ],
+    "enlarged": [
+      {
+        "name": "Start date",
+        "width": 324,
+        "y": 383.265625,
+        "available": 258,
+        "needed": 96.328125,
+        "picker": [
+          24,
+          24
+        ]
+      },
+      {
+        "name": "Start time",
+        "width": 324,
+        "y": 460.015625,
+        "available": 258,
+        "needed": 80.328125,
+        "picker": [
+          24,
+          24
+        ]
+      }
+    ]
+  },
+  "active": [
+    "Field recording",
+    "No",
+    "2026-12-11 · 06:30 GMT+01:00",
+    "2026-12-11 · 09:00 GMT+01:00",
+    "Europe/Stockholm",
+    "South observation deck",
+    "Record the dawn chorus.\nCheck the windscreen before departure."
+  ],
+  "continuing": [
+    "Field recording",
+    "No",
+    "2026-12-11 · 06:30 GMT+01:00",
+    "2026-12-11 · 09:00 GMT+01:00",
+    "Europe/Stockholm",
+    "South observation deck",
+    "Record the dawn chorus.\nCheck the windscreen before departure."
+  ],
+  "rendererErrors": []
+}
