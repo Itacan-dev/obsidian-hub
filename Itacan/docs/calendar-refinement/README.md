@@ -2,6 +2,8 @@
 
 [Final Product register](decisions.md) · [Original standalone investigation and alternatives](investigation/Calendar.md)
 
+**CAL-1 is ready for Product review.** See the [implementation report](cal-1/README.md), [recorded examples](cal-1/examples.json) and [verification results](cal-1/verification.json).
+
 The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`. Its recommendations document the discussion. The final register governs implementation.
 
 | Sequence | Scope | Review boundary |

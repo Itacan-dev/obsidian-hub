@@ -1,0 +1,81 @@
+{
+    "implementation":  "b9bf464537d44039b5106e0bbbe51cc7e0a0d3e3",
+    "renderer":  "fd59c325e3e5c2d66d64fc413cdfb016e7d8e198",
+    "platform":  "win32 x64",
+    "node":  "v24.22.1",
+    "electron":  "45.4.1",
+    "zone":  "Europe/Stockholm",
+    "build":  {
+                  "command":  "npm.cmd run build",
+                  "exitCode":  0,
+                  "sha256":  {
+                                 "public/index.html":  "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+                                 "public/app.js":  "ca96a87098c155c9d1cf6d6065de41f70c655bd372a0fa31eb0703fdf21dabeb",
+                                 "public/app.css":  "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+                                 "main/events.cjs":  "bba7c6dfbfc51aefb2724da59dc857c147a24e74892a83d7ef3be191528a4216",
+                                 "main/work.cjs":  "65a457a2640a6ca3fd7ef9f2a2a9a30eecf0fd45dba781efec0854acba6f3971",
+                                 "main/app.cjs":  "544ead22db484e803b2624a7248cd2a1aae7f26273b0db997892d2c7f126fa08",
+                                 "main/preload.cjs":  "e7c271ff4f2e88d83fbbac76dd4d3f150e66cf2ee64789774e7595b52b5ddc71",
+                                 "main/work-format.cjs":  "9158b5ef8c12726374e94e66a84b2f166af9fb8fa12f387729a075e074af5f90",
+                                 "contracts/calendar-time.cjs":  "de6c9da9245e03560248331b6a0e396657a6343c79798667e611c5fd41a34422",
+                                 "contracts/plan-time.cjs":  "452e065ccb32d9f5affea80ca5c1a96b042913f1d9117d1d9368d38278c6a64e",
+                                 "contracts/oath-scope.cjs":  "3088cafcb0ed545e18c2a54defbb52594d80c889efb3da191fc34668f4997805"
+                             }
+              },
+    "domain":  {
+                   "command":  "npm.cmd test",
+                   "exitCode":  0,
+                   "summary":  [
+                                   "ℹ tests 102",
+                                   "ℹ suites 0",
+                                   "ℹ pass 102",
+                                   "ℹ fail 0",
+                                   "ℹ cancelled 0",
+                                   "ℹ skipped 0",
+                                   "ℹ todo 0",
+                                   "ℹ duration_ms 2297.6903"
+                               ]
+               },
+    "calendar":  {
+                     "command":  "node --test --test-reporter=spec test/calendar.test.mjs",
+                     "exitCode":  0,
+                     "output":  [
+                                    "(node:29804) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///C:/Users/El_Baraka%202025/OneDrive/Obsidian%20Notes/Work/Itacan/renderer/home/calendar-projection.js is not specified and it doesn\u0027t parse as CommonJS.",
+                                    "Reparsing as ES module because module syntax was detected. This incurs a performance overhead.",
+                                    "To eliminate this warning, add \"type\": \"module\" to \\\\?\\C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\package.json.",
+                                    "(Use `node --trace-warnings ...` to show where the warning was created)",
+                                    "✔ event commands retain identity across restart, edit and kind changes without copying work or creating evidence (39.2068ms)",
+                                    "✔ Location is plain text even when it matches a managed path, and elapsed time never writes activity (34.3055ms)",
+                                    "✔ rejects invalid event inputs, DST gaps, unresolved folds and nonpositive absolute intervals (24.4724ms)",
+                                    "✔ civil ranges preserve inclusive dates, leap day and year crossings, even after travel (22.9426ms)",
+                                    "✔ timed spans count actual occupied days, expose real starts and exclude the midnight endpoint (30.3271ms)",
+                                    "✔ a timed interval skips a missing device date while a civil range retains it (15.2971ms)",
+                                    "✔ failure before replacement, lost acknowledgement, duplicate submission and stale retries (32.4743ms)",
+                                    "✔ absent events need no migration and invalid or duplicate records are protected on read (29.43ms)",
+                                    "✔ deadlines ignore Start and workspace status, keep their day and revision, and follow live edits (56.634ms)",
+                                    "✔ one chronology keeps equal instants distinct, sorts ties, and places date-only rows and continuations last (45.5054ms)",
+                                    "✔ travel changes timed and Plan chronology while task dates stay civil and event edits keep their entry zone (27.286ms)",
+                                    "✔ immediate Plans, active correction, reschedule, cancellation, replacement, deletion and finish retain the right occurrences (62.2105ms)",
+                                    "✔ ordinary activation, late wake and midnight retain assigned points including Never activated (31.2497ms)",
+                                    "✔ a Plan with one restricted reference exposes timing only and never projects membership as a title (39.0321ms)",
+                                    "✔ Oath projection filters attachments, history and restricted titles through fulfillment, Continue, Update and explicit exit (122.4389ms)",
+                                    "ℹ tests 15",
+                                    "ℹ suites 0",
+                                    "ℹ pass 15",
+                                    "ℹ fail 0",
+                                    "ℹ cancelled 0",
+                                    "ℹ skipped 0",
+                                    "ℹ todo 0",
+                                    "ℹ duration_ms 723.9875"
+                                ]
+                 },
+    "desktop":  {
+                    "command":  "node test/calendar.desktop.mjs",
+                    "exitCode":  0,
+                    "output":  [
+                                   "Passed event create, edit, persistent identity and stale deletion through the built bridge.",
+                                   "Passed session isolation, fulfilled Oath inspection, denied writes, scoped tasks and release.",
+                                   "Passed library return and unchanged ordinary Home Calendar with zero renderer errors."
+                               ]
+                }
+}

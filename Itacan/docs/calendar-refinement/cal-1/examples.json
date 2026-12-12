@@ -1,0 +1,287 @@
+{
+  "timeZone": "Europe/Stockholm",
+  "storedAt0900": {
+    "events": [
+      {
+        "id": "fa85924b-05a1-485f-9606-df62f4876464",
+        "revision": 0,
+        "title": "Overnight field survey",
+        "allDay": false,
+        "start": "2026-03-24T22:30:00.000Z",
+        "end": "2026-03-25T00:15:00.000Z",
+        "timeZone": "Europe/Stockholm",
+        "location": "West hide",
+        "description": "Record calls after dark."
+      },
+      {
+        "id": "a4f5474a-609d-4229-9038-c28733785305",
+        "revision": 0,
+        "title": "Equipment return",
+        "allDay": true,
+        "start": "2026-03-25",
+        "end": "2026-03-26"
+      }
+    ],
+    "task": {
+      "id": "02e008e4-7f17-4431-a4b1-bd4e1cf29089",
+      "title": "Check station access",
+      "owner": "Resources/Knowledge",
+      "location": "",
+      "description": "",
+      "start": "2026-03-24",
+      "due": "2026-03-24",
+      "startTime": "11:00",
+      "dueTime": "14:00",
+      "importance": "",
+      "steps": [],
+      "done": false
+    },
+    "archived": {
+      "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+      "assignedAt": "2026-03-24T07:15:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-03-24",
+      "revision": 0,
+      "note": "Map the route",
+      "entries": [
+        {
+          "id": "bcb286d4-0b9c-45a8-963d-00e3fdc370e9",
+          "kind": "task",
+          "ref": "02e008e4-7f17-4431-a4b1-bd4e1cf29089",
+          "label": "Check station access",
+          "route": "Resources/Knowledge",
+          "done": false
+        }
+      ],
+      "started": "2026-03-24T07:15:00.000Z",
+      "activeDay": "2026-03-24",
+      "activationZone": "Europe/Stockholm",
+      "endsAt": "2026-03-24T23:00:00.000Z",
+      "occurrenceId": "665c5732-a432-4344-b154-186ed64424f4",
+      "reason": "Rescheduled",
+      "finished": "2026-03-24T08:00:00.000Z",
+      "recordedAt": "2026-03-24T08:00:00.000Z"
+    },
+    "scheduled": {
+      "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+      "assignedAt": "2026-03-24T13:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-03-24",
+      "revision": 2,
+      "note": "Visit the station\nReview access first.",
+      "entries": [
+        {
+          "id": "bcb286d4-0b9c-45a8-963d-00e3fdc370e9",
+          "kind": "task",
+          "ref": "02e008e4-7f17-4431-a4b1-bd4e1cf29089",
+          "label": "Check station access"
+        }
+      ]
+    }
+  },
+  "projectedAt0900": {
+    "today": "2026-03-24",
+    "days": [
+      [
+        "2026-03-24",
+        [
+          {
+            "kind": "plan",
+            "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+            "day": "2026-03-24",
+            "at": 1774336500000,
+            "time": "08:15",
+            "title": "Map the route",
+            "status": "historical",
+            "upcoming": false,
+            "occurrenceId": "665c5732-a432-4344-b154-186ed64424f4",
+            "reason": "Rescheduled",
+            "key": "[\"plan\",\"c976bd44-2643-4404-99dd-eab30c1c3936\",\"665c5732-a432-4344-b154-186ed64424f4\"]"
+          },
+          {
+            "kind": "task",
+            "id": "02e008e4-7f17-4431-a4b1-bd4e1cf29089",
+            "title": "Check station access",
+            "day": "2026-03-24",
+            "overdue": false,
+            "upcoming": true,
+            "at": 1774357200000,
+            "time": "14:00",
+            "key": "[\"task\",\"02e008e4-7f17-4431-a4b1-bd4e1cf29089\",null]"
+          },
+          {
+            "kind": "plan",
+            "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+            "day": "2026-03-24",
+            "at": 1774357200000,
+            "time": "14:00",
+            "title": "Visit the station",
+            "status": "scheduled",
+            "upcoming": true,
+            "key": "[\"plan\",\"c976bd44-2643-4404-99dd-eab30c1c3936\",null]"
+          },
+          {
+            "kind": "event",
+            "id": "fa85924b-05a1-485f-9606-df62f4876464",
+            "title": "Overnight field survey",
+            "day": "2026-03-24",
+            "allDay": false,
+            "continuation": false,
+            "elapsed": false,
+            "upcoming": true,
+            "at": 1774391400000,
+            "time": "23:30",
+            "key": "[\"event\",\"fa85924b-05a1-485f-9606-df62f4876464\",null]"
+          }
+        ]
+      ],
+      [
+        "2026-03-25",
+        [
+          {
+            "kind": "event",
+            "id": "a4f5474a-609d-4229-9038-c28733785305",
+            "title": "Equipment return",
+            "day": "2026-03-25",
+            "allDay": true,
+            "continuation": false,
+            "elapsed": false,
+            "upcoming": true,
+            "key": "[\"event\",\"a4f5474a-609d-4229-9038-c28733785305\",null]"
+          },
+          {
+            "kind": "event",
+            "id": "fa85924b-05a1-485f-9606-df62f4876464",
+            "title": "Overnight field survey",
+            "day": "2026-03-25",
+            "allDay": false,
+            "continuation": true,
+            "elapsed": false,
+            "upcoming": false,
+            "key": "[\"event\",\"fa85924b-05a1-485f-9606-df62f4876464\",\"2026-03-25\"]"
+          }
+        ]
+      ]
+    ],
+    "nextChange": 1774357200000
+  },
+  "fulfilledAt1400": {
+    "today": "2026-03-24",
+    "days": [
+      [
+        "2026-03-24",
+        [
+          {
+            "kind": "plan",
+            "id": "6102f716-94b8-47f4-8773-871b49e91adf",
+            "day": "2026-03-24",
+            "at": 1774355700000,
+            "time": "13:35",
+            "title": "Review samples",
+            "status": "active",
+            "upcoming": false,
+            "key": "[\"plan\",\"6102f716-94b8-47f4-8773-871b49e91adf\",null]"
+          },
+          {
+            "kind": "plan",
+            "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+            "day": "2026-03-24",
+            "at": 1774357200000,
+            "time": "14:00",
+            "title": "Scheduled Plan",
+            "status": "due",
+            "upcoming": false,
+            "timingOnly": true,
+            "key": "[\"plan\",\"c976bd44-2643-4404-99dd-eab30c1c3936\",null]"
+          },
+          {
+            "kind": "event",
+            "id": "fa85924b-05a1-485f-9606-df62f4876464",
+            "title": "Overnight field survey",
+            "day": "2026-03-24",
+            "allDay": false,
+            "continuation": false,
+            "elapsed": false,
+            "upcoming": true,
+            "at": 1774391400000,
+            "time": "23:30",
+            "key": "[\"event\",\"fa85924b-05a1-485f-9606-df62f4876464\",null]"
+          }
+        ]
+      ],
+      [
+        "2026-03-25",
+        [
+          {
+            "kind": "event",
+            "id": "a4f5474a-609d-4229-9038-c28733785305",
+            "title": "Equipment return",
+            "day": "2026-03-25",
+            "allDay": true,
+            "continuation": false,
+            "elapsed": false,
+            "upcoming": true,
+            "key": "[\"event\",\"a4f5474a-609d-4229-9038-c28733785305\",null]"
+          },
+          {
+            "kind": "event",
+            "id": "fa85924b-05a1-485f-9606-df62f4876464",
+            "title": "Overnight field survey",
+            "day": "2026-03-25",
+            "allDay": false,
+            "continuation": true,
+            "elapsed": false,
+            "upcoming": false,
+            "key": "[\"event\",\"fa85924b-05a1-485f-9606-df62f4876464\",\"2026-03-25\"]"
+          }
+        ]
+      ]
+    ],
+    "nextChange": 1774391400000
+  },
+  "afterContinueAt1405": {
+    "kind": "plan",
+    "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+    "day": "2026-03-24",
+    "at": 1774357200000,
+    "time": "14:00",
+    "title": "Scheduled Plan",
+    "status": "deferred",
+    "upcoming": false,
+    "timingOnly": true,
+    "key": "[\"plan\",\"c976bd44-2643-4404-99dd-eab30c1c3936\",null]"
+  },
+  "afterReleaseAt1412": {
+    "storedActive": {
+      "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+      "assignedAt": "2026-03-24T13:00:00.000Z",
+      "timeZone": "Europe/Stockholm",
+      "day": "2026-03-24",
+      "revision": 3,
+      "note": "Visit the station\nReview access first.",
+      "entries": [
+        {
+          "id": "bcb286d4-0b9c-45a8-963d-00e3fdc370e9",
+          "kind": "task",
+          "ref": "02e008e4-7f17-4431-a4b1-bd4e1cf29089",
+          "label": "Check station access"
+        }
+      ],
+      "started": "2026-03-24T13:12:00.000Z",
+      "activeDay": "2026-03-24",
+      "activationZone": "Europe/Stockholm",
+      "endsAt": "2026-03-24T23:00:00.000Z"
+    },
+    "appointment": {
+      "kind": "plan",
+      "id": "c976bd44-2643-4404-99dd-eab30c1c3936",
+      "day": "2026-03-24",
+      "at": 1774357200000,
+      "time": "14:00",
+      "title": "Visit the station",
+      "status": "active",
+      "upcoming": false,
+      "key": "[\"plan\",\"c976bd44-2643-4404-99dd-eab30c1c3936\",null]"
+    }
+  }
+}
