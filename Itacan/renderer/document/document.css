@@ -54,8 +54,41 @@
 .source .cm-content {width:100%;max-width:var(--reading-width);margin-inline:auto; caret-color: var(--accent-text); }
 
 .media-tools {justify-content:flex-start;}
+/* The same paper continues through the selected tab, tools and document. */
+.desk .document-pane {position:relative;background:var(--paper);border-radius:0;}
+.desk .document-tools {padding:var(--s1) var(--s3);align-content:start;}
+.document-location,.document-commands,.media-pages,.media-zoom,.media-count {
+  display:flex;align-items:center;gap:var(--s1);min-width:0;
+}
+.document-location {flex:1 1 12em;}
+.document-location .note-name {flex:0 1 auto;}
+.document-location .note-name:not(:focus-visible) .note-leaf {padding-inline-start:var(--s1);}
+.document-location .note-leaf {color:var(--ink);}
+.document-tools .document-menu {flex:none;min-width:var(--command-min);min-height:var(--command-min);padding:0;color:var(--muted);}
+.document-commands {flex-wrap:wrap;gap:var(--s1) var(--s3);margin-inline-start:auto;max-width:100%;}
+.media-pages,.media-zoom {flex-wrap:wrap;max-width:100%;}
+.media-count {flex-wrap:wrap;font:var(--type-meta);}
+.media-pages .button,.media-zoom .button {min-width:32px;min-height:32px;padding-inline:var(--s1);}
+.media-zoom .media-fit {padding-inline:var(--s2);}
+.media-pages .media-page-number {max-width:100%;font:var(--type-control);text-align:center;}
+.media-pages + .media-zoom {padding-inline-start:var(--s2);border-inline-start:var(--separator-width) solid var(--line);}
+:root[data-density="Compact"] .desk .document-tools {padding-block:2px;}
+@container document (max-width:36em) {
+  .document-location {flex-basis:100%;}
+  .document-location .note-name {flex:auto;}
+  .document-commands {margin-inline-start:0;flex:auto;}
+}
+@container document (max-width:22em) {
+  .desk .document-tools {padding-inline:var(--s1);}
+  .media-pages + .media-zoom {padding-inline-start:0;border:0;}
+  .media-zoom {gap:0;}
+  .media-zoom .media-fit {padding-inline:var(--s1);}
+}
+
 .media-page-number {width:5em;}
 .media-area {min-width:0;min-height:0;overflow:auto;padding:10px;background:var(--paper);}
+/* A Fit page near the vertical limit must measure the same width with or without a scrollbar. */
+.pdf-viewport {scrollbar-gutter:stable;}
 .media-paper {position:relative;margin:0 auto;background:var(--pdf-paper);}
 .media-paper canvas {display:block;width:100%;height:100%;}
 .pdf-text-layer {position:absolute;inset:0;overflow:clip;line-height:1;letter-spacing:normal;word-spacing:normal;text-align:initial;--min-font-size:1;--text-scale-factor:calc(var(--total-scale-factor) * var(--min-font-size));}

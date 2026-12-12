@@ -1,21 +1,14 @@
 import { el, button, report } from '../ui/elements.js';
 import { askName, confirmAction } from '../ui/dialog.js';
 import { renderPreview, scrollToHeading } from './preview.js';
+import { documentHeader, saveFeedback } from './header.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
-export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder }) {
-  const root = el('section', 'document-pane panel');
-  const heading = el('h1', 'note-name');
-  const parts = buffer.path.replace(/\.md$/i,'').split('/');
-  const name = parts.pop();
-  heading.setAttribute('aria-label',name);
-  if (parts.length) heading.append(el('span','note-path',parts.join(' / ')+' / '));
-  heading.append(el('span','note-leaf',name));
-  heading.tabIndex=0;
-  heading.title = heading.textContent;
+export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder, command }) {
+  const root = el('section', 'document-pane');
+  const {toolbar,controls,name}=documentHeader(buffer.path,command);
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
-  const toolbar = el('header', 'document-tools');
   const modes = el('div', 'switcher mode-choices');
   modes.setAttribute('role','group');
   modes.setAttribute('aria-label','Document mode');
@@ -73,7 +66,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     await buffer.clearDraft();
   },{appearance:'quiet'});
   actions.append(status,copy,reload,save);
-  toolbar.append(heading, modes, actions);
+  controls.append(modes,actions);
   root.append(toolbar, preview, source);
   let displayed;
   function update(origin,changes) {
@@ -84,13 +77,16 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     }
     if (!pane.edit && displayed !== buffer.text) {
       renderPreview(preview, buffer.text, buffer.path, buffer.session, openNote, report);
-      preview.prepend(inlineTitle);
+      // Only a leading, top-level Markdown heading can replace the generated title.
+      const first=preview.firstElementChild;
+      if (!first?.matches('h1,h2,h3,h4,h5,h6') || first.querySelector('img,.katex') || first.textContent.trim()!==name) {
+        preview.prepend(inlineTitle);
+      }
       displayed = buffer.text;
     }
     save.disabled = !buffer.dirty && !buffer.draftError;
-    status.dataset.state = buffer.failed ? 'error' : buffer.draftError || buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
-    const message = buffer.failed || (buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved');
-    const label = buffer.draftError ? message + ' · ' + buffer.draftError : message;
+    const {state,label}=saveFeedback(buffer);
+    status.dataset.state=state;
     if(status.textContent!==label) status.textContent=label;
     copy.disabled = reload.disabled = !!buffer.pending;
     copy.hidden = !buffer.failed;

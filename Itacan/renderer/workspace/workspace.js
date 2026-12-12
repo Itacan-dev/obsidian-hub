@@ -386,7 +386,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     try {
       try { rows=await window.itacan.entries(library.session,path,true); }
       catch(error){
-        if(options.fromDesk && path!==owner && ticket===folderRequest && permitted(owner)){
+        if(options.fromDesk && !options.requireReturnFile && path!==owner && ticket===folderRequest && permitted(owner)){
           return openFolder(owner,{...options,returnFile:undefined});
         }
         throw error;
@@ -395,6 +395,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
           rows.some(entry=>entry.path===options.returnFile && (entry.kind==='note' || entry.openable))){
         // A directory listing can survive a locked file or a change in read access.
         returnFile=await window.itacan.documentPath(library.session,options.returnFile,true).catch(()=>undefined);
+      }
+      if(options.requireReturnFile && returnFile!==options.returnFile) {
+        throw Error('This document is unavailable in the current workspace.');
       }
       if(ticket!==folderRequest || !permitted(path) || library.session!==ctx.library?.session)return;
       if (ctx.workspaces.lastFolder() !== path || ctx.workspaces.lastWorkspace() !== owner ||
@@ -448,7 +451,20 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     list.scrollTop=changed?0:top;
     if (changed || options.reveal) await tree.reveal(folder).catch(report);
   }
-  await openFolder(folder,route);
+  function dispose(){
+    ++folderRequest;tree.dispose();expansion.dispose();preview.dispose();
+    regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();
+  }
+  try {
+    await openFolder(folder,route);
+    if(route.requireReturnFile && (ctx.library?.session!==library.session || !permitted(route.returnFile) ||
+       !permitted(folder) || !selected.has(route.returnFile))) {
+      throw Error('This document is unavailable in the current workspace.');
+    }
+  } catch(error) {
+    dispose();
+    throw error;
+  }
   return {root,owner,openFolder,refreshTree:()=>Promise.all([tree.refresh(),tree.refreshPlan()]),refresh(group, action, id) {
     if(group==='settings')layoutPanes();
     const nextAssociations=JSON.stringify(ctx.workspaces.attachments(owner)),nextScope=explorerScope(ctx);
@@ -471,7 +487,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     if(!group || ['task','plan','oath','files'].includes(group) || associationChanged || scopeChanged)void tree.refreshPlan().catch(report);
     progress.refresh(group);
     if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'settings' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
-  },dispose(){++folderRequest;tree.dispose();expansion.dispose();preview.dispose();regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();},mounted(options, lostFocus) {
+  },dispose,mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
     else if (options.fromDesk) list.querySelector('[aria-selected=true]')?.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});

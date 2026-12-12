@@ -106,7 +106,7 @@ h1, h2, h3, p { margin: 0; }
 .view-width { display:flex; flex-direction:column; gap:14px; container:dashboard / inline-size; max-width: calc(var(--content-width) + 2 * var(--gutter)); margin: 0 auto; padding: var(--s4) var(--gutter) 14px; }
 #view:focus { outline: none; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); padding: 6px var(--s3); min-height: var(--command-min); border: var(--control-frame-width) solid var(--line); border-radius: var(--control-radius); background: var(--button); font:var(--type-control); max-width:100%; white-space:normal; overflow-wrap:normal; }
-.button:where(.context-choice,.document-tab *,.picker-list *)[aria-pressed="true"] { background:var(--tint); color:var(--accent-text); }
+.button:where(.context-choice,.picker-list *)[aria-pressed="true"] { background:var(--tint); color:var(--accent-text); }
 .button.quiet { background:transparent; border-color:transparent; }
 .button.primary { background:var(--accent-fill); border-color:var(--accent-fill); color:var(--on-accent); }
 .button.destructive-entry { --button-destructive-ink:var(--danger); color:var(--button-destructive-ink); }

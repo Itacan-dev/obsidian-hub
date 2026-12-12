@@ -63,6 +63,11 @@ export const iconNames = {
   discloseOpen: 'chevron-down',
   backToItems: 'chevron-left',
   closeDocument: 'x',
+  documentActions: 'ellipsis',
+  previousPage: 'chevron-left',
+  nextPage: 'chevron-right',
+  zoomIn: 'plus',
+  zoomOut: 'minus',
   showRail: 'panel-left-open',
   hideRail: 'panel-left-close',
 

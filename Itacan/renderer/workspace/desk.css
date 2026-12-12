@@ -18,29 +18,79 @@
 .closed-rail > .desk-rail {display:none;}
 .closed-rail > .divider {position:absolute;inset:0 auto 0 0;z-index:1;}
 .panes { display:flex; min-width:0; min-height:0; gap:0; overflow:auto; }
-.pane { position:relative;display:grid; grid-template-rows:fit-content(50%) minmax(0,1fr); min-height:0; min-width:170px; flex:1; }
-/* A native horizontal scrollbar needs room below the complete tab face. */
-.tabs { display:flex; align-items:start; min-width:0; min-height:40px; overflow:auto; gap:var(--s1); padding:2px; }
-.tabs .button:focus-visible { white-space:normal; overflow-wrap:anywhere; }
-.tabs .button { white-space:nowrap; display:block; min-width:0; overflow:hidden; text-overflow:ellipsis; min-height:29px; padding:4px 8px; }
-.document-tab {display:flex;align-items:center;flex:none;max-width:min(18em,85%);border:var(--control-frame-width) solid var(--line);border-radius:var(--control-radius);background:var(--button);}
-.document-tab .button[data-path] {border:0;}
-.document-tab:has([aria-pressed=true]) {background:var(--tint);color:var(--accent-text);}
-.document-tab .tab-close {padding:2px;min-width:var(--command-compact-min);min-height:var(--command-compact-min);background:transparent;border:0;opacity:0;}
-.tabs .tab-close {display:inline-flex;align-items:center;justify-content:center;}
+/* The document strip has one connected selection per pane. The current
+   command pane adds the top rule. Keyboard focus stays on its own target. */
+.pane {
+  --tab-height:36px;
+  position:relative;display:grid;grid-template-columns:minmax(0,1fr);
+  grid-template-rows:max-content minmax(0,1fr);
+  min-height:0;min-width:170px;flex:1;background:var(--paper);
+}
+:root[data-density="Compact"] .pane {--tab-height:32px;}
+.tabs {
+  display:flex;min-width:0;overflow:auto hidden;scrollbar-width:thin;
+  padding:var(--s1) var(--s1) 0;
+  background:linear-gradient(var(--line),var(--line)) bottom / 100% var(--separator-width) no-repeat var(--panel);
+}
+.document-tab {
+  display:flex;align-items:center;flex:none;min-width:min(10em,90%);max-width:min(18em,90%);
+  min-height:var(--tab-height);padding-inline-end:var(--s1);font:var(--type-control);
+  color:var(--muted);border-radius:var(--control-radius) var(--control-radius) 0 0;
+}
+.document-tab:not(:has([aria-pressed=true])):not(:has(+ .document-tab [aria-pressed=true])) {
+  background:linear-gradient(var(--line),var(--line)) right center / var(--separator-width) 50% no-repeat;
+}
+.document-tab:hover {background-color:color-mix(in srgb,var(--paper) 60%,var(--panel));color:var(--ink);}
+.document-tab:has([aria-pressed=true]) {background:var(--paper);color:var(--ink);}
+.selected-pane .document-tab:has([aria-pressed=true]) {box-shadow:inset 0 2px var(--accent-indicator);}
+.tabs .button[data-path] {
+  flex:auto;align-self:stretch;display:flex;justify-content:start;min-width:0;min-height:0;
+  gap:var(--s1);border:0;background:transparent;color:inherit;padding:0 var(--s1) 0 var(--s3);
+  white-space:nowrap;overflow:hidden;font:inherit;
+}
+.tabs .button[data-path]:active {color:var(--accent-text);}
+.tabs .button[data-path]:focus-visible {outline-offset:-3px;}
+.tab-label,.tab-folder {overflow:hidden;text-overflow:ellipsis;pointer-events:none;}
+.tab-extension {display:none;}
+.tab-folder {flex:none;max-width:50%;font:var(--type-meta);color:var(--muted);}
+.tab-folder::before {content:'· ';}
+.tabs .button[data-path]::after {
+  content:'';flex:none;width:10px;height:10px;margin-inline-start:auto;
+  pointer-events:none;display:grid;place-items:center;
+}
+.tabs .button[data-state=pending]::after {background:var(--ink);clip-path:circle(3px);}
+.tabs .button[data-state=warning]::after {background:var(--warning);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);}
+.tabs .button[data-state=error]::after {content:'!';color:var(--error);font:var(--type-control);line-height:10px;}
+.tabs .tab-close {
+  padding:0;flex:none;min-width:var(--command-compact-min);min-height:var(--command-compact-min);
+  display:inline-flex;align-items:center;justify-content:center;opacity:0;
+}
 .document-tab:is(:hover,:focus-within,:has([aria-pressed=true])) .tab-close {opacity:1;}
-.pane[data-drop]::after {content:'';position:absolute;inset:40px 0 0;pointer-events:none;z-index:4;background:color-mix(in srgb,var(--accent-text) 12%,transparent);box-shadow:inset 0 0 0 2px var(--accent-indicator);}
-.pane[data-drop=strip]::after {inset:0 0 auto;height:40px;}
+.pane:has(.tabs :focus-visible):not([data-drop]) .document-pane[data-disclosure]::before {
+  content:attr(data-disclosure);position:absolute;z-index:3;pointer-events:none;
+  grid-row:2;inset:var(--s1) var(--s1) auto;width:fit-content;max-width:calc(100% - var(--s2));
+  overflow-wrap:anywhere;padding:var(--s1) var(--s2);font:var(--type-meta);
+  background:var(--floating);color:var(--ink);border:var(--separator-width) solid var(--line);border-radius:var(--control-radius);
+}
+.pane[data-drop]::after {content:'';position:absolute;grid-row:2;inset:0;pointer-events:none;z-index:4;background:color-mix(in srgb,var(--accent-text) 12%,transparent);box-shadow:inset 0 0 0 2px var(--accent-indicator);}
+.pane[data-drop=strip]::after {grid-row:1;}
 .pane[data-drop=left]::after {right:50%;}
 .pane[data-drop=right]::after {left:50%;}
 .pane[data-drop=top]::after {bottom:50%;}
 .pane[data-drop=bottom]::after {top:50%;}
-.selected-pane .document-tab:has([aria-pressed=true]) {border-color:var(--accent-indicator);}
 
 .split-group {display:flex;flex:1 1 0;min-width:min-content;min-height:0;}
 .split-group.stacked {flex-direction:column;}
 .split-divider {flex:0 0 5px;}
-.stacked > .split-divider {width:auto;cursor:row-resize;border-inline-start:0;border-top:var(--divider-stroke-width) solid var(--line);}
+.desk-grid .divider {border:0;}
+.desk-grid:not(.closed-rail) > .divider,.desk-grid .split-divider {position:relative;}
+.desk-grid .divider::before {
+  content:'';position:absolute;inset-block:0;inset-inline-start:2px;
+  width:var(--divider-stroke-width);background:var(--line);pointer-events:none;
+}
+.stacked > .split-divider {width:auto;cursor:row-resize;}
+.stacked > .split-divider::before {inset:2px 0 auto;width:auto;height:var(--divider-stroke-width);}
+.desk-grid .divider:is(:hover,:focus-visible)::before {background:var(--accent-indicator);}
 .stacked > .pane {min-height:180px;}
 
 .desk-rail {

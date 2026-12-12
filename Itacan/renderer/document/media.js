@@ -1,13 +1,14 @@
-import {button,el,report} from '../ui/elements.js';
+import {documentHeader} from './header.js';
+import {button,el,report,quietIconCommand} from '../ui/elements.js';
 
-export function mediaView(record,position,sourceURL) {
+export function mediaView(record,position,sourceURL,command) {
   const pdf=record.kind==='pdf';
-  const root=el('section','document-pane panel');
-  const toolbar=el('header','document-tools media-tools');
-  const area=el('div','media-area');
-  const title=el('h1','note-name',record.path.split('/').at(-1));
-  title.tabIndex=0;
-  title.title=record.path;
+  // Inbox attachments keep their own title and controls.
+  const root=el('section',sourceURL?'document-pane panel':'document-pane');
+  const header=sourceURL ? {toolbar:el('header','document-tools')} : documentHeader(record.path,command);
+  const {toolbar,controls}=header;
+  toolbar.classList.add('media-tools');
+  const area=el('div',pdf && !sourceURL ? 'media-area pdf-viewport' : 'media-area');
   const pageInput=el('input','media-page-number');
   pageInput.type='number';pageInput.min='1';pageInput.setAttribute('aria-label','PDF page');
   const pageCount=el('span','muted');
@@ -17,7 +18,8 @@ export function mediaView(record,position,sourceURL) {
   let surface='loading';
   const url=new URL(sourceURL || 'itacan://app/media/'+record.path.split('/').map(encodeURIComponent).join('/'));
   url.searchParams.set('library',record.session);
-  const previous=button('Previous page',()=>turn(page-1)),next=button('Next page',()=>turn(page+1));
+  const previous=sourceURL ? button('Previous page',()=>turn(page-1)) : quietIconCommand('Previous page','previousPage',()=>turn(page-1));
+  const next=sourceURL ? button('Next page',()=>turn(page+1)) : quietIconCommand('Next page','nextPage',()=>turn(page+1));
   function turn(number) {
     if(!pdfDocument || !Number.isFinite(number))return;
     page=Math.max(1,Math.min(pdfDocument.numPages,Math.trunc(number)));
@@ -25,13 +27,29 @@ export function mediaView(record,position,sourceURL) {
   }
   pageInput.onchange=()=>turn(pageInput.valueAsNumber)?.catch(report);
   const fit=button('Fit',()=>magnify(0));
-  const smaller=button('−',()=>magnify(Math.max(.25,(zoom||1)/1.25)));
-  const larger=button('+',()=>magnify(Math.min(4,(zoom||1)*1.25)));
-  smaller.setAttribute('aria-label','Zoom out');larger.setAttribute('aria-label','Zoom in');
   function magnify(value){rememberScroll();zoom=value;return render();}
-  if(!sourceURL)toolbar.append(title);
-  if(pdf)toolbar.append(previous,pageInput,pageCount,next);
-  toolbar.append(smaller,fit,larger);root.append(toolbar,area);
+  const decrease=()=>magnify(Math.max(.25,(zoom||1)/1.25));
+  const increase=()=>magnify(Math.min(4,(zoom||1)*1.25));
+  if(sourceURL) {
+    const smaller=button('−',decrease),larger=button('+',increase);
+    smaller.setAttribute('aria-label','Zoom out');larger.setAttribute('aria-label','Zoom in');
+    if(pdf)toolbar.append(previous,pageInput,pageCount,next);
+    toolbar.append(smaller,fit,larger);
+  } else {
+    if(pdf) {
+      const pages=el('div','media-pages'),count=el('div','media-count');
+      pages.setAttribute('role','group');pages.setAttribute('aria-label','Page navigation');
+      count.append(pageInput,pageCount);
+      pages.append(previous,count,next);
+      controls.append(pages);
+    }
+    const scale=el('div','media-zoom');
+    scale.setAttribute('role','group');scale.setAttribute('aria-label','Zoom');
+    fit.classList.add('quiet','media-fit');
+    scale.append(quietIconCommand('Zoom out','zoomOut',decrease),fit,quietIconCommand('Zoom in','zoomIn',increase));
+    controls.append(scale);
+  }
+  root.append(toolbar,area);
   // While the surface is loading, its empty viewport cannot tell us where
   // the user was reading. Keep the requested offsets until first placement.
   function rememberScroll(){
@@ -50,7 +68,7 @@ export function mediaView(record,position,sourceURL) {
     fit.textContent=zoom ? Math.round(zoom*100)+'% · Fit' : 'Fit';
     if(etag===undefined)return;
     if (!pdf) {
-      const picture=el('img','media-image');picture.alt=title.textContent;
+      const picture=el('img','media-image');picture.alt=record.path.split('/').at(-1);
       picture.onload=()=>{
         if(ticket!==serial || disposed)return;
         if(zoom)picture.style.width=picture.naturalWidth*zoom+'px';

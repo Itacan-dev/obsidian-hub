@@ -307,7 +307,10 @@ async function navigate(route) {
       if(route.fromDesk){
         receiveWork(await api.work(library.session));
         if(!allowed(route.workspace))throw Error('This workspace is outside the active Oath.');
-        if(!allowed(route.path) || ctx.workspaces.contextFor(route.path,route.workspace)!==route.workspace)route.path=route.workspace;
+        if(!allowed(route.path) || ctx.workspaces.contextFor(route.path,route.workspace)!==route.workspace){
+          if(route.requireReturnFile)throw Error('This document is unavailable in the current workspace.');
+          route.path=route.workspace;
+        }
       }
       const owner = ctx.workspaces.contextFor(route.path,route.workspace);
       route.workspace = owner;
