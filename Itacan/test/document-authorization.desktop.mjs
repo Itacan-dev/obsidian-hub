@@ -34,6 +34,14 @@ globalThis.Date=class extends RealDate{
 app.setAppPath(process.env.REVIEW_APP);
 const drafts=require(process.env.REVIEW_APP+'/main/drafts.cjs').DeviceDrafts.prototype;
 const put=drafts.put, get=drafts.get;
+const fs=require('node:fs/promises'), rename=fs.rename;
+fs.rename=async function(source,target){
+  if (target===fixture.failedKey) {
+    fixture.rejected=true;
+    throw Error('Injected destination draft failure');
+  }
+  return rename(source,target);
+};
 drafts.put=async function(lib,file,value,...rest){
   if(file===fixture.queue){
     fixture.queue=null;
@@ -312,22 +320,42 @@ async function exercise(scenario){
       await source().fill('private draft on transfer');
       await backed(alpha,'private draft on transfer');
       await click('Workspace');
-      await app.evaluate((_,file)=>{globalThis.fixture.fail=file;},fresh);
-      await row('Alpha.md').click({button:'right'});await item('Rename');
-      const name=page.getByRole('textbox',{name:'Item name'});
-      await name.fill('Fresh');await name.press('Enter');await row('Fresh.md').waitFor();
+      // DD-0B protects the destination before renaming. Fail the actual
+      // replacement at that device key, then prove the prior route is usable.
+      await app.evaluate((_,key)=>{globalThis.fixture.failedKey=key;},drafts.file(lib,fresh));
+      const renameNote=async()=>{
+        await row('Alpha.md').click({button:'right'});await item('Rename');
+        const name=page.getByRole('textbox',{name:'Item name'});
+        await name.fill('Fresh');await name.press('Enter');
+        return name;
+      };
+      const name=await renameNote();
       await until(()=>value('rejected'),'controlled transfer failure');
+      await page.locator('#message').filter({hasText:'recovery draft could not be transferred'}).waitFor();
       assert.equal(await draft(fresh),null);
       assert.equal(await draft(alpha),'private draft on transfer');
+      assert.equal(await note(alpha),'A');
+      await assert.rejects(note(fresh),{code:'ENOENT'});
+      await name.press('Escape');
+      await click('Last File');await source().waitFor();await settle();
+      assert.equal(await source().innerText(),'private draft on transfer');
+      // Keep the original close-veto check with a genuinely unprotected newer edit.
+      await app.evaluate((_,file)=>{Object.assign(globalThis.fixture,{fail:file,rejected:false,failedKey:null});},alpha);
+      await source().fill('private draft after refusal');
+      await until(()=>value('rejected'),'failed subsequent edit backup');
       await rename(path.join(library,anchor),path.join(library,lab,'Unavailable.md'));
       await advance(1.5);
       await until(async()=>(await disk()).oath.owners.length===0,'missing pledged item');
       await hidden();
       await requestClose();
       await until(async()=>(await value('close')).at(-1)===false,'restricted transfer close veto');
-      record('failed recovery transfer',{oldDraft:await draft(alpha),freshDraft:await draft(fresh),disk:await note(fresh),quitVeto:true});
+      record('failed recovery transfer',{oldDraft:await draft(alpha),freshDraft:await draft(fresh),disk:await note(alpha),quitVeto:true});
       await app.evaluate(()=>{globalThis.fixture.fail=null;});
-      await endOath();await backed(fresh,'private draft on transfer');
+      await endOath();await backed(alpha,'private draft after refusal');
+      await open();assert.equal(await source().innerText(),'private draft after refusal');
+      await click('Workspace');await renameNote();await row('Fresh.md').waitFor();
+      await backed(fresh,'private draft after refusal');await backed(alpha,null);
+      assert.equal(await note(fresh),'A');
       record('restored transfer protection',{freshDraft:await draft(fresh),oldDraft:await draft(alpha)});
     }else{
       await advance(1);
@@ -414,8 +442,8 @@ for(const name of before?['guards','handoff','backup']:['guards','handoff','back
   catch(error){failures.push(error);record('failed',{scenario:name,reason:error.name});}
 }
 if(process.argv.includes('--evidence')||process.argv.includes('--before')){
-  const output='docs/document-desk-refinement/dd-0a/authorization';
+  const output='docs/document-desk-refinement/dd-0b/drafts';
   await mkdir(output,{recursive:true});
-  await writeFile(path.join(output,before?'baseline-replay.json':'results.json'),JSON.stringify({identities,trace},null,2)+'\n',{flag:before?'wx':'w'});
+  await writeFile(path.join(output,before?'baseline-replay.json':'authorization.json'),JSON.stringify({identities,trace},null,2)+'\n',{flag:before?'wx':'w'});
 }
 if(failures.length)throw new AggregateError(failures,'Document authorization');

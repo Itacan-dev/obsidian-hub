@@ -1,0 +1,143 @@
+{
+  "production": "8a874191ca70784a79ff456549328b12b55c4727",
+  "trees": {
+    "main": "1b1af965033b8ab651b993ed5211968b0723c566",
+    "renderer": "94c8d5102e7738ea1d6e113d897465fb1f3ad87d",
+    "contracts": "1b58b23a5de6cbca4c4d84ae97d1f049cca1a7cb"
+  },
+  "priorApproval": "27d6b7c06a4f1e502fe7a3a6f386ce26ef2df7e3",
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "temp": "TEMP and TMP set to LOCALAPPDATA\\Temp",
+  "build": "npm.cmd run build",
+  "buildExit": 0,
+  "launcher": {
+    "script": "docs/calendar-refinement/cal-4/launcher.ps1",
+    "exit": 0,
+    "matched": 16,
+    "servedHashesCompared": 8,
+    "externalRequests": []
+  },
+  "comparedToBuild": {
+    "main": 28,
+    "contracts": 9,
+    "esbuild": 81,
+    "entryHtml": true
+  },
+  "sha256": {
+    "main/app.cjs": "bf35c2d6c4b78a03a9ad4deb3c05600c402aeb2c7d7f98c00a4ff0df081af4f1",
+    "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+    "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+    "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+    "main/files.cjs": "834c238036b32ab4d52dd80748c5b920f5f3f372f142eddbd56666ca701c3fed",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+    "main/preload.cjs": "c74e1d388f4ca901fbbc1d7a9f0e6e97f593857ebc663cc3e1224b316d8a2cda",
+    "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "public/app.js": "ef6c82d2b198625e37e27fdb14f14c595324aeec22c93b7f2aedf8b46a74aa3b",
+    "public/app.css": "7278be92c1bd68f78be1e3ff2cc734cd2ed8c6188c35774e9af5283e9e848b3d"
+  },
+  "passed": {
+    "domain": 144,
+    "saving": 11,
+    "relocation": 6,
+    "preset-save": 1,
+    "domainBreakdown": {
+      "existing": 105,
+      "moveIntegrity": 26,
+      "moveDrafts": 13
+    },
+    "appearance": 120,
+    "failureCheckpoints": 50,
+    "authorizationCheckpoints": 25,
+    "moveScopeCheckpoints": 13
+  },
+  "identityTrials": {
+    "totalPerBuild": 11,
+    "baselineAccepted": 7,
+    "correctedAccepted": 11
+  },
+  "commands": [
+    {
+      "command": "node test/document-authorization.desktop.mjs --evidence",
+      "exit": 0,
+      "ms": 11190
+    },
+    {
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 1171
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2770
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 17701
+    },
+    {
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 4509
+    },
+    {
+      "command": "node test/document-failures.desktop.mjs",
+      "exit": 0,
+      "ms": 8226
+    },
+    {
+      "command": "node test/rename-back.mjs --long docs/document-desk-refinement/dd-0b/identity/after.json",
+      "exit": 0,
+      "ms": 21383
+    },
+    {
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 11309
+    },
+    {
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 2270
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 6751
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 14381
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 2125
+    },
+    {
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 4207
+    },
+    {
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 17386
+    },
+    {
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 34158
+    },
+    {
+      "command": "node test/move-scope.desktop.mjs --evidence",
+      "exit": 0,
+      "ms": 1866
+    }
+  ]
+}

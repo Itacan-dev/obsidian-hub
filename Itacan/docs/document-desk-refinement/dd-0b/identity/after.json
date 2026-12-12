@@ -1,0 +1,387 @@
+[
+  {
+    "n": 1,
+    "edit": false,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/17169973580373865/1797105724958106100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/17169973580373865/1797105724958106100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/17169973580373865/1797105724958106100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "after": {
+      "id": "953688907/17169973580373865/1797105724958106100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 3,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 1,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/17451448557084521/1797105725113231200",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/17451448557084521/1797105725113231200",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/16044073673533366/1797105725215900700",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/16044073673533366/1797105725113231200",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 1,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Fresh.md",
+    "start": {
+      "id": "953688907/18295873487216489/1797105725289289500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/18295873487216489/1797105725289289500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/7036874418792453/1797105725397763300",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/7036874418792453/1797105725397763300",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Fresh.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 2,
+    "edit": false,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/7318349395503109/1797105725466387800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/7318349395503109/1797105725466387800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/7318349395503109/1797105725466387800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "after": {
+      "id": "953688907/7318349395503109/1797105725466387800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 3,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 2,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/19421773394059113/1797105725551777700",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/19421773394059113/1797105725551777700",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/21110623254326211/1797105725650043000",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/21110623254326211/1797105725551777700",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 2,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Fresh.md",
+    "start": {
+      "id": "953688907/20266198324191081/1797105725711358500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/20266198324191081/1797105725711358500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/21673573207747523/1797105725821912500",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/21673573207747523/1797105725821912500",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Fresh.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 3,
+    "edit": false,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/21110623254323049/1797105725878003800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/21110623254323049/1797105725878003800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/21110623254323049/1797105725878003800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "after": {
+      "id": "953688907/21110623254323049/1797105725878003800",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 3,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 3,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/21392098231033705/1797105725960414200",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/21392098231033705/1797105725960414200",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/16325548650213007/1797105726069628000",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/16325548650213007/1797105725960414200",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 3,
+    "edit": true,
+    "wait": 0,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Fresh.md",
+    "start": {
+      "id": "953688907/5348024558525585/1797105726130806500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/5348024558525585/1797105726130806500",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/12666373953007219/1797105726241468300",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/12666373953007219/1797105726241468300",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Fresh.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 4,
+    "edit": true,
+    "wait": 1500,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/6192449488657553/1797105726316409900",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/6192449488657553/1797105726316409900",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/10696049116032563/1797105726432704900",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/10696049116032563/1797105726316409900",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  },
+  {
+    "n": 5,
+    "edit": true,
+    "wait": 18000,
+    "original": "Projects/Laboratory/Alpha.md",
+    "source": "Projects/Laboratory/Renamed.md",
+    "target": "Projects/Laboratory/Alpha.md",
+    "start": {
+      "id": "953688907/27866022695382562/1797105728037407100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "first": {
+      "id": "953688907/27866022695382562/1797105728037407100",
+      "text": "A",
+      "revision": "559aead08264d5795d3909718cdd05abd49572e84fe55590eef31a88a08fdffd"
+    },
+    "before": {
+      "id": "953688907/24769797951532289/1797105728155622400",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "after": {
+      "id": "953688907/24769797951532289/1797105728155622400",
+      "text": "data after save",
+      "revision": "e7c1e1077731782e0d3b948a0b6740fcde102498fa20e1757434328604898682"
+    },
+    "sourceAfter": null,
+    "task": "Projects/Laboratory/Alpha.md",
+    "workRevision": 4,
+    "journal": null,
+    "result": "ok",
+    "transaction": "ok",
+    "reopen": "ok"
+  }
+]

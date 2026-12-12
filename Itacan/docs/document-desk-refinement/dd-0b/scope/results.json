@@ -1,0 +1,121 @@
+{
+  "hashes": {
+    "public/app.js": "ef6c82d2b198625e37e27fdb14f14c595324aeec22c93b7f2aedf8b46a74aa3b",
+    "main/app.cjs": "bf35c2d6c4b78a03a9ad4deb3c05600c402aeb2c7d7f98c00a4ff0df081af4f1",
+    "main/files.cjs": "834c238036b32ab4d52dd80748c5b920f5f3f372f142eddbd56666ca701c3fed",
+    "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+    "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6"
+  },
+  "trace": [
+    {
+      "event": "active source",
+      "from": "Projects/Successor/Outside.md",
+      "to": "Projects/Laboratory/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active destination",
+      "from": "Resources/Research/Plots/Survey.md",
+      "to": "Projects/Successor/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active unattached sibling",
+      "from": "Resources/Research/Unattached.md",
+      "to": "Resources/Research/Plots/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active rename from Project doorway",
+      "owners": [
+        "Projects/Laboratory"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Counts.md",
+      "sha256": "c68886cb80877d347fce9ff57979cbb696b0b8acbc8233535f4105d5a257a7fe",
+      "revision": 9,
+      "journal": null
+    },
+    {
+      "event": "fulfilled destination",
+      "from": "Resources/Research/Plots/Counts.md",
+      "to": "Projects/Successor/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "fulfilled rename back after replacement",
+      "owners": [
+        "Projects/Laboratory"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Survey.md",
+      "sha256": "b5f30ef2e9a355b260b21f6a695f52dd99264a49e6c65804df5fff4ef7800560",
+      "revision": 13,
+      "journal": null
+    },
+    {
+      "event": "contradictory target while fulfilled",
+      "bothFilesPreserved": true,
+      "metadataUnchanged": true,
+      "pendingPreserved": true,
+      "moveDenied": true,
+      "unrelatedReadDenied": true,
+      "unrelatedDraftDenied": true
+    },
+    {
+      "event": "unchanged source recovered after fixture removes collision",
+      "owners": [
+        "Projects/Laboratory"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Survey.md",
+      "sha256": "b5f30ef2e9a355b260b21f6a695f52dd99264a49e6c65804df5fff4ef7800560",
+      "revision": 13,
+      "journal": null
+    },
+    {
+      "event": "handoff excludes previous attachment",
+      "from": "Resources/Research/Plots/Survey.md",
+      "to": "Projects/Successor/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "handoff excludes previous destination",
+      "from": "Projects/Successor/Outside.md",
+      "to": "Resources/Research/Plots/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "successor authorized",
+      "owners": [
+        "Projects/Successor"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Survey.md",
+      "sha256": "b5f30ef2e9a355b260b21f6a695f52dd99264a49e6c65804df5fff4ef7800560",
+      "revision": 15,
+      "journal": null
+    },
+    {
+      "event": "explicit release and move within attachment",
+      "owners": [],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Archive/Survey.md",
+      "sha256": "b5f30ef2e9a355b260b21f6a695f52dd99264a49e6c65804df5fff4ef7800560",
+      "revision": 17,
+      "journal": null
+    },
+    {
+      "event": "old session after switch",
+      "moveDenied": true,
+      "bothLibrariesUnchanged": true,
+      "journal": null
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "hashes": {
+    "public/app.js": "6f13aa8c7a3d320a2469cefc915c958b421d1ab26a270e4541ee2e699ee9b37b",
+    "main/app.cjs": "2cfeac94e16620b09bb49302f66a2b091fae4a2eda6e705fec4aa265c77a1d9b",
+    "main/files.cjs": "23f6b7fb385e1f7d76f8347b5daa7ac1de58426918a18522cf03a036f2a6e02d",
+    "main/recovery.cjs": "6a8a08b9eb983015981130083545356334139a623406d48ea9a4a3beb4c4dace",
+    "main/work.cjs": "65a457a2640a6ca3fd7ef9f2a2a9a30eecf0fd45dba781efec0854acba6f3971"
+  },
+  "trace": [
+    {
+      "event": "active source",
+      "from": "Projects/Successor/Outside.md",
+      "to": "Projects/Laboratory/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active destination",
+      "from": "Resources/Research/Plots/Survey.md",
+      "to": "Projects/Successor/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active unattached sibling",
+      "from": "Resources/Research/Unattached.md",
+      "to": "Resources/Research/Plots/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "active rename from Project doorway",
+      "owners": [
+        "Projects/Laboratory"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Counts.md",
+      "sha256": "c68886cb80877d347fce9ff57979cbb696b0b8acbc8233535f4105d5a257a7fe",
+      "revision": 9,
+      "journal": null
+    },
+    {
+      "event": "fulfilled destination",
+      "from": "Resources/Research/Plots/Counts.md",
+      "to": "Projects/Successor/Incoming.md",
+      "denied": true,
+      "journal": null
+    },
+    {
+      "event": "fulfilled rename back after replacement",
+      "error": "page.evaluate: Error: An interrupted library operation needs review. Preserve the library and its .itacan-pending.json file before proceeding.",
+      "owners": [
+        "Projects/Laboratory"
+      ],
+      "taskOwner": "Projects/Laboratory",
+      "location": "Resources/Research/Plots/Survey.md",
+      "sha256": "b5f30ef2e9a355b260b21f6a695f52dd99264a49e6c65804df5fff4ef7800560",
+      "revision": 13,
+      "sourceAbsent": true,
+      "record": {
+        "source": "Resources/Research/Plots/Counts.md",
+        "target": "Resources/Research/Plots/Survey.md",
+        "afterMatchesWork": true
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # Itacan verification
 
-**Document Desk · [DD-0A approved](document-desk-refinement/dd-0a/approval.md).** [Scope and approved decisions](document-desk-refinement/README.md) · [Saving correctness and replay instructions](document-desk-refinement/dd-0a/README.md) · [Production identity and verification results](document-desk-refinement/dd-0a/verification.json). The Windows rename-back defect remains with DD-0B.
+**Document Desk · [DD-0B awaiting Product review](document-desk-refinement/dd-0b/README.md).** [Production identity and commands](document-desk-refinement/dd-0b/verification.json) · [Interrupted moves](document-desk-refinement/dd-0b/recovery/README.md) · [Device drafts](document-desk-refinement/dd-0b/drafts/README.md) · [Compiled operations](document-desk-refinement/dd-0b/renderer/README.md) · [Authorization](document-desk-refinement/dd-0b/scope/README.md). The corrected build passed 11 Windows trials, 144 domain and foundation tests and 120 appearance combinations. Earlier qualifications remain in force.
+
+**Document Desk · [DD-0A approved](document-desk-refinement/dd-0a/approval.md).** [Scope and approved decisions](document-desk-refinement/README.md) · [Saving correctness and replay instructions](document-desk-refinement/dd-0a/README.md) · [Production identity and verification results](document-desk-refinement/dd-0a/verification.json).
 
 **Native Calendar · CAL-1 through CAL-4 closed.** [Closure results and production identity](calendar-refinement/closure/README.md) cover the ordinary Windows launcher, production build, 105 domain tests, 120 appearance combinations, Calendar bridge, event editor, Agenda and month navigator. [All 30 decisions](calendar-refinement/decisions.md) are approved. Older Calendar checks below describe their original builds. The [standing qualifications](calendar-refinement/closure/README.md#qualifications-and-publication) remain open.
 

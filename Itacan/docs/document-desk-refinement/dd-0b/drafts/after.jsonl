@@ -1,0 +1,7 @@
+{"step":"restart before renderer relocation","task":"Projects/Trial/Fresh.md","disk":"A","newDraft":"newer edit","oldNameReused":"unrelated","oldDraft":null}
+{"step":"protected","beforeRestart":["Projects/Trial/Alpha.md","Projects/Trial/Fresh.md"],"afterTwoRestarts":"Projects/Trial/Alpha.md","text":"newer edit","journal":false}
+{"step":"moved","beforeRestart":["Projects/Trial/Alpha.md","Projects/Trial/Fresh.md"],"afterTwoRestarts":"Projects/Trial/Fresh.md","text":"newer edit","journal":false}
+{"step":"persisted","beforeRestart":["Projects/Trial/Alpha.md","Projects/Trial/Fresh.md"],"afterTwoRestarts":"Projects/Trial/Fresh.md","text":"newer edit","journal":false}
+{"step":"retirement failure","fault":"unlink","original":null,"fresh":"newer edit"}
+{"step":"retirement failure","fault":"missing","original":"newer edit","fresh":null}
+{"step":"retirement failure","fault":"different","original":"newer edit","fresh":"independent"}

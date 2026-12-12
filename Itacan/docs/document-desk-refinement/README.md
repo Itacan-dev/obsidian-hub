@@ -1,6 +1,8 @@
 # Document Desk refinement
 
-**[DD-0A · Product approved](dd-0a/approval.md)** at `af66809`. [Document saving correctness](dd-0a/README.md) · [Pending and interrupted writes](dd-0a/pending/README.md) · [Failures and exact verification](dd-0a/failures/README.md) · [Authorization and close](dd-0a/authorization/README.md). Production `9869543`. DD-0B is the only commissioned batch.
+**[DD-0B · Awaiting Product review](dd-0b/README.md)**. Production `8a87419`. [Windows trials](dd-0b/identity/after.json) · [Interruption decisions](dd-0b/recovery/README.md) · [Draft protection](dd-0b/drafts/README.md) · [Compiled relocation](dd-0b/renderer/README.md) · [Oath boundaries](dd-0b/scope/README.md) · [Verification](dd-0b/verification.json). Work stops here before DD-1.
+
+**[DD-0A · Product approved](dd-0a/approval.md)** at `af66809`. [Document saving correctness](dd-0a/README.md) · [Pending and interrupted writes](dd-0a/pending/README.md) · [Failures and exact verification](dd-0a/failures/README.md) · [Authorization and close](dd-0a/authorization/README.md). Production `9869543`.
 
 **12 December 2026 · Product approved 14 decisions and seven implementation batches.** Published baseline `62d2c63627e53040ea492696ad6f7e91fd237659`. Work proceeds in the ordinary checkout on `implementation/document-desk-refinement`. Further batches require separate direction. Consolidation and publication require separate Product authorization.
 

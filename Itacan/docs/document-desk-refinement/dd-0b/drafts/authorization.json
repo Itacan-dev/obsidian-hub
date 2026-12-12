@@ -1,0 +1,208 @@
+{
+  "identities": {
+    "public/app.js": "ef6c82d2b198625e37e27fdb14f14c595324aeec22c93b7f2aedf8b46a74aa3b",
+    "main/app.cjs": "bf35c2d6c4b78a03a9ad4deb3c05600c402aeb2c7d7f98c00a4ff0df081af4f1",
+    "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+    "main/files.cjs": "834c238036b32ab4d52dd80748c5b920f5f3f372f142eddbd56666ca701c3fed",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78"
+  },
+  "trace": [
+    {
+      "event": "replace",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "final tab",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "pane",
+      "choice": "Cancel",
+      "disk": "A",
+      "editor": "dirty Alpha",
+      "recovery": "dirty Alpha"
+    },
+    {
+      "event": "Home and Workspace Last File, then Preset",
+      "retained": "dirty Alpha",
+      "excluded": "Cancel, then Discard",
+      "bravo": "B"
+    },
+    {
+      "event": "managed fresh rename",
+      "collision": "An item already has that name.",
+      "deleted": false,
+      "disk": "A",
+      "recovery": "dirty Alpha",
+      "oldDraft": null
+    },
+    {
+      "event": "ordinary close while reply pending",
+      "choice": "Cancel",
+      "disk": "dirty Alpha",
+      "recovery": "latest Alpha"
+    },
+    {
+      "event": "draft read held across session change",
+      "refused": true
+    },
+    {
+      "event": "stale session",
+      "file": "Projects/Laboratory/Fresh.md",
+      "blocked": {
+        "read": "The library changed. Open the document again.",
+        "save": "The library changed. Open the document again.",
+        "verify": "The library changed. Open the document again.",
+        "get": "The library changed. Open the document again.",
+        "put": "The library changed. Open the document again.",
+        "clear": "The library changed. Open the document again."
+      }
+    },
+    {
+      "event": "switch after Cancel then Save",
+      "first": "latest Alpha",
+      "second": "different library",
+      "delayed": "The library changed. Open the document again."
+    },
+    {
+      "event": "normal exit",
+      "exitCode": 0,
+      "disk": "saved at quit",
+      "draft": null
+    },
+    {
+      "event": "active",
+      "file": "Projects/Other/Outside.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "verify": "This item is outside your active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "fulfilled and continuing",
+      "file": "Projects/Other/Outside.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "verify": "This item is outside your active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "held automatic reply",
+      "disk": "committed before handoff",
+      "draft": "private draft after handoff"
+    },
+    {
+      "event": "restricted after held reply",
+      "attempts": [
+        [
+          "Projects/Laboratory/Alpha.md",
+          "active edit"
+        ],
+        [
+          "Projects/Laboratory/Alpha.md",
+          "committed before handoff"
+        ]
+      ],
+      "owners": [
+        "Projects/Other"
+      ],
+      "editorMounted": false
+    },
+    {
+      "event": "handoff excludes previous Project",
+      "file": "Projects/Laboratory/Alpha.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "verify": "This item is outside your active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "handoff excludes attached Resource",
+      "file": "Resources/Research/Source/Shared.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "verify": "This item is outside your active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "explicit release",
+      "disk": "private draft after handoff",
+      "draft": null,
+      "successor": "successor edit"
+    },
+    {
+      "event": "scope contraction withdrew close prompt",
+      "visible": false
+    },
+    {
+      "event": "scope changed during verification and queued write",
+      "queued": "This item is outside your active Oath.",
+      "verification": "This item is outside your active Oath.",
+      "bravoDraft": null
+    },
+    {
+      "event": "involuntary contraction",
+      "file": "Projects/Laboratory/Alpha.md",
+      "blocked": {
+        "read": "This item is outside your active Oath.",
+        "save": "This item is outside the active Oath.",
+        "verify": "This item is outside your active Oath.",
+        "get": "This item is outside your active Oath.",
+        "put": "This item is outside your active Oath.",
+        "clear": "This item is outside your active Oath."
+      }
+    },
+    {
+      "event": "restricted close after backup failure",
+      "exitCode": null,
+      "disk": "A",
+      "draft": null
+    },
+    {
+      "event": "backup failure and involuntary restriction",
+      "disk": "A",
+      "draft": null,
+      "message": "A recovery draft could not be saved. Keep Itacan open until access returns and the changes are saved.",
+      "quitVeto": true
+    },
+    {
+      "event": "access and draft protection restored",
+      "disk": "private draft without backup",
+      "draft": null
+    },
+    {
+      "event": "failed recovery transfer",
+      "oldDraft": "private draft on transfer",
+      "freshDraft": null,
+      "disk": "A",
+      "quitVeto": true
+    },
+    {
+      "event": "restored transfer protection",
+      "freshDraft": "private draft after refusal",
+      "oldDraft": null
+    }
+  ]
+}
