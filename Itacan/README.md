@@ -92,4 +92,4 @@ npm run test:desktop
 
 The desktop tests supply temporary libraries and profiles. From this directory, run `npm run design-lab` to inspect production UI components with synthetic content. Run `npm run test:design-lab` to verify their rendered states and keyboard behavior. [Laboratory setup](docs/design-system.md#laboratory-development) · [Classic theme review and verification](docs/phase-4a/2026-11-29-final/README.md) · [Phase 4B typography review and screenshots](docs/phase-4b/implementation/README.md)
 
-[Source and dependency map](docs/architecture.md) · [Manual UI guide](docs/ui.md) · [Verification results](docs/verification.md) · [Tasks refinement closure](docs/tasks-refinement/closure/README.md)
+[Source and dependency map](docs/architecture.md) · [Manual UI guide](docs/ui.md) · [Verification results](docs/verification.md) · [Calendar refinement closure](docs/calendar-refinement/closure/README.md) · [Tasks refinement closure](docs/tasks-refinement/closure/README.md)

@@ -48,7 +48,11 @@ Itacan opens on Home. Workspaces own folders and notes. The document desk shows 
 
 Electron supplies the shell, native dialogs, local protocol and sandboxed preload. CodeMirror 6 and its Markdown language package provide the editor. Markdown-it, markdown-it-texmath and KaTeX render previews. The build bundles PDF.js, its worker and fonts for offline papers. Fontsource supplies local interface fonts. esbuild bundles the renderer, Playwright drives the desktop tests and Node's test runner exercises the filesystem and domain operations. Dashboard and dialog sizing use CSS Grid, Flexbox and container queries.
 
-**Native Calendar.** [LibraryWork](../main/work.cjs) publishes one committed session snapshot. Events belong to the library. Tasks own Due and completion. Plans own assignment, activation, captured occurrences and outcomes. Only main reconciles Plans and Oaths. A successful command can also reconcile unrelated time boundaries, so Home updates Calendar on every accepted snapshot, including layout writes and moves. Failed reads withdraw the Agenda until the next authoritative success. The existing recovery screen handles an unreadable initial library.
+**Native Calendar · CAL-1 through CAL-4 closed.**
+
+[Final ownership and verification](calendar-refinement/closure/README.md) · [Approved decisions](calendar-refinement/decisions.md)
+
+[LibraryWork](../main/work.cjs) publishes one committed session snapshot. Events belong to the library. Tasks own Due and completion. Plans own assignment, activation, captured occurrences and outcomes. Only main reconciles Plans and Oaths. A successful command can also reconcile unrelated time boundaries, so Home updates Calendar on every accepted snapshot, including layout writes and moves. Failed reads withdraw the Agenda until the next authoritative success. The existing recovery screen handles an unreadable initial library.
 
 [Calendar](../renderer/home/calendar.js) validates each route against current permissions and record identity. A continuation uses the source event. History resolves by occurrence key. Planner opens on the recorded assignment day in the original zone. The Oath owner handles due and deferred responses. The renderer uses the projection’s next boundary to refresh presentation, with a minute ceiling and focus and visibility checks for clock and zone changes. No Calendar history, provider source, persisted schedule copies or additional lifecycle scheduler. [Approved scope](calendar-refinement/decisions.md) · [Compiled renderer checks](../test/calendar-agenda.desktop.mjs)
 

@@ -1,4 +1,8 @@
-# Native Calendar · approved implementation strategy
+# Native Calendar · refinement complete
+
+**All four batches and [30 Product decisions](decisions.md) are closed.** [Final production identity, verification and publication](closure/README.md) · [Event adjustments](../ui.md#adjust-the-native-event-window) · [Agenda and month adjustments](../ui.md#adjust-calendar-and-progress)
+
+The register and closure describe the approved application. Earlier reports and gallery captions describe their own review candidates, including the alternatives considered at each review.
 
 **CAL-4 received Product approval at `6d4ebc4` after review of all 18 captures.** [Approved calibration and keyboard contract](decisions.md#cal-4--product-approval) · [Original review](cal-4/README.md) · [Offline gallery](cal-4/gallery.html) · [Verification](cal-4/verification.md)
 
@@ -10,15 +14,14 @@
 
 **CAL-1 received Product approval** at `7f6379c`, including [both interpretations](decisions.md#cal-1--product-approval). See the [implementation report](cal-1/README.md), [recorded examples](cal-1/examples.json) and [verification results](cal-1/verification.json).
 
-The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`. Its recommendations document the discussion. The final register governs implementation.
+| Batch | Implementation | Review candidate | Approval record |
+| --- | --- | --- | --- |
+| CAL-1 · Events and temporal foundations | `b9bf464` | `7f6379c` | `08cc606` |
+| CAL-2 · Event editor and inspection | `ce97a49` | `dbd730f` | `50aec28` |
+| CAL-3 · Unified Agenda and owner workflows | `bc2d02b` | `27b688b` | `16682ed` |
+| CAL-4 · Expanded month navigator | `bfd4245` | `6d4ebc4` | `66a3b01` |
 
-| Sequence | Scope | Review boundary |
-| --- | --- | --- |
-| CAL-1 | Native events and temporal foundations | Library operations, civil and absolute time, permissions and a read-only unified projection. Retain both existing Calendar presentations. Stop for Product review. |
-| CAL-2 | Native event editor | Shared Add/Edit and inspection, temporal controls, offset choices and confirmed deletion. Separate Product review. |
-| After the four batches | Consolidation and publication | Authorized following CAL-4 approval. |
-| CAL-4 | Expanded month navigator | Jump and browsing rules, temporary empty dates, authorized occupancy and responsive layout. Separate Product review. |
-Product approved all four batches. External integration, synchronization and Phase 8 remain outside this work.
+The [standalone investigation](investigation/Calendar.md) was preserved at `a19f67b`. The specification and original four-batch strategy were recorded at `0b24728`. External integration, synchronization and Phase 8 remain outside this work.
 
 Stop at CAL-4. Closure, consolidation and publication require separate Product authorization. External integration, synchronization and Phase 8 remain outside this work.
 

@@ -1,5 +1,7 @@
 # Itacan verification
 
+**Native Calendar · CAL-1 through CAL-4 closed.** [Closure results and production identity](calendar-refinement/closure/README.md) cover the ordinary Windows launcher, production build, 105 domain tests, 120 appearance combinations, Calendar bridge, event editor, Agenda and month navigator. [All 30 decisions](calendar-refinement/decisions.md) are approved. Older Calendar checks below describe their original builds. The [standing qualifications](calendar-refinement/closure/README.md#qualifications-and-publication) remain open.
+
 **Tasks · T0–T3 closed.** [Final production identity and focused verification](tasks-refinement/closure/README.md) cover the ordinary Windows launcher, production build, 87 domain and foundation tests, 120 laboratory combinations and five renderer checks. The [approved register](tasks-refinement/decisions.md) governs all 49 original decisions and 45.1. The individual records below describe their own revisions.
 
 **Tasks T3 · Approved at `bc764d4`.** [Task editor, native field and persistence results](tasks-refinement/t3/README.md) cover `41ecf24`, 87 domain tests, 120 laboratory appearance combinations and 19 final Electron runs. [Capture index](tasks-refinement/t3/gallery.md) separates 147 final-build captures including trials from two T2 references. Product retained the local 32 px property minimum. Native popup activation and keyboard selection were exercised. Narrator, physical touch, other locales and the earlier regression qualifications remain open.
