@@ -1,0 +1,62 @@
+{
+  "clock": "Thu Dec 10 2026 10:00:00 GMT+0100 (hora estándar de Europa central)",
+  "entries": [
+    "Due · Compare canopy readings",
+    "Due · 11:00 · Check references",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+  "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\Itacan-Calendar-4f49aea-325506\\sample-TtI3XV\\profile",
+  "pid": 29260,
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "active": [
+    "Due · Compare canopy readings",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "fulfilled": [
+    "Due · Compare canopy readings",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "updated": [
+    "Due · 11:00 · Check references",
+    "Due · Read local notes"
+  ],
+  "unchangedPledge": true,
+  "released": [
+    "Due · Compare canopy readings",
+    "Due · 11:00 · Check references",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "errors": []
+}

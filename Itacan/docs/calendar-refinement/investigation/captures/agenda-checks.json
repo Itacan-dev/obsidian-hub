@@ -1,0 +1,117 @@
+{
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "compatibility": {
+    "openedExistingTask": true,
+    "ordinaryDestinations": [
+      "Plan",
+      "Tasks",
+      "Workspaces",
+      "Progress"
+    ]
+  },
+  "calendar": {
+    "compact": {
+      "scrollTop": 773,
+      "height": 309,
+      "todayStart": 638.53125,
+      "sticky": [
+        0,
+        42.89
+      ],
+      "first": [
+        236.09,
+        272.39
+      ],
+      "second": [
+        272.39,
+        308.69
+      ]
+    },
+    "expanded": {
+      "scrollTop": 639,
+      "height": 781,
+      "todayStart": 638.53125,
+      "sticky": [
+        0.53,
+        43.42
+      ],
+      "first": [
+        370.09,
+        406.39
+      ],
+      "second": [
+        406.39,
+        442.69
+      ]
+    },
+    "continuity": {
+      "historicalAnchor": -54.921875,
+      "sync": true,
+      "deletedAnchorPreserved": true,
+      "expandCollapse": true,
+      "keyboardFullTitle": true,
+      "oneRow": {
+        "scrollTop": 883,
+        "height": 79,
+        "todayStart": 583.953125,
+        "sticky": [
+          0,
+          39.94
+        ],
+        "first": [
+          45.22,
+          78.92
+        ],
+        "second": [
+          78.92,
+          112.63
+        ]
+      },
+      "onlyOne": {
+        "top": 45.5625,
+        "bottom": 79.265625,
+        "headerBottom": 39.9375,
+        "height": 79
+      },
+      "enlarged": {
+        "scrollTop": 687,
+        "height": 309,
+        "todayStart": 583.953125,
+        "sticky": [
+          0,
+          39.94
+        ],
+        "first": [
+          241.22,
+          274.92
+        ],
+        "second": [
+          274.92,
+          308.63
+        ]
+      }
+    },
+    "clock": {
+      "midnight": "2028-02-29",
+      "elapsed": true,
+      "exclusiveEnd": true,
+      "browsingPreserved": true
+    },
+    "states": [
+      "historical only",
+      "complete empty",
+      "disconnected",
+      "unavailable",
+      "loading",
+      "partial empty",
+      "cached error"
+    ]
+  },
+  "rendererErrors": []
+}

@@ -1,0 +1,89 @@
+{
+  "clock": "Thu Dec 10 2026 10:00:00 GMT+0100 (hora estándar de Europa central)",
+  "timeZone": "Europe/Stockholm",
+  "viewport": {
+    "width": 1440,
+    "height": 940
+  },
+  "source": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\build\\app",
+  "exe": "C:\\Users\\El_Baraka 2025\\OneDrive\\Obsidian Notes\\Work\\Itacan\\node_modules\\electron\\dist\\electron.exe",
+  "profile": "C:\\Users\\El_Baraka 2025\\AppData\\Local\\Temp\\Itacan-Calendar-4f49aea-325506\\sample-cCQFxV\\profile",
+  "pid": 29628,
+  "electron": "45.4.1",
+  "zoom": 1,
+  "served": {
+    "app.js": "bfdfe10ee811f2933d58ce205f222374e806a04b9ea91a7b72e318b1a71500c0",
+    "app.css": "4a5c09faa5266e9fa5dccb6d72a5b843e7daa95ef371004245d67b8aee8cf29a",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "days": 14,
+  "entries": [
+    "Due · Compare canopy readings",
+    "Start · 10:30 · Prepare the survey map",
+    "Due · 15:45 · Prepare the survey map",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "panel": {
+    "x": 32,
+    "y": 459.03125,
+    "width": 445.65625,
+    "height": 376
+  },
+  "body": {
+    "x": 47,
+    "y": 511.03125,
+    "width": 415.65625,
+    "height": 309
+  },
+  "injected": false,
+  "scheduled": [
+    {
+      "note": "Review the survey map with the field team.",
+      "assignedAt": "2026-12-10T12:15:00.000Z"
+    }
+  ],
+  "expand": 0,
+  "destinations": [
+    "Plan",
+    "Tasks",
+    "Workspaces",
+    "Progress"
+  ],
+  "afterCompletion": [
+    "Due · Compare canopy readings",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "afterReopen": [
+    "Due · Compare canopy readings",
+    "Start · 10:30 · Prepare the survey map",
+    "Due · 15:45 · Prepare the survey map",
+    "Due · 16:30 · Check the sample labels",
+    "Due · Archive field notes",
+    "Due · Read local notes",
+    "Start · 08:15 · Visit the observation station",
+    "Due · 17:00 · Visit the observation station",
+    "Due · Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+    "Due · Calibrate the next sensor"
+  ],
+  "activity": [
+    [
+      "task",
+      true,
+      "2026-12-10"
+    ]
+  ],
+  "moreDays": 21,
+  "errors": []
+}
