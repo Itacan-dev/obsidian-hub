@@ -34,7 +34,19 @@ export function addTab(layout, file, edit, placement) {
   return true;
 }
 
-// Reading positions belong to an open tab in one pane, including a visit away from the desk.
+// Move only this strip. Its start padding also clears the closed rail toggle.
+function revealTab(tabs) {
+  const tab=tabs.querySelector('[aria-pressed=true]')?.parentElement;
+  if (!tab || !tabs.clientWidth) return;
+  const strip=tabs.getBoundingClientRect(), box=tab.getBoundingClientRect();
+  const style=getComputedStyle(tabs);
+  const left=strip.left+parseFloat(style.paddingLeft);
+  const right=strip.left+tabs.clientWidth-parseFloat(style.paddingRight);
+  if (box.left<left) tabs.scrollLeft+=Math.floor(box.left-left);
+  else if (box.right>right) tabs.scrollLeft+=Math.ceil(box.right-right);
+}
+
+// Only Markdown has live editor effects that cannot travel in pane.views.
 const positionsByPane = new WeakMap();
 
 export async function deskView(ctx, anchor) {
@@ -147,7 +159,17 @@ export async function deskView(ctx, anchor) {
     if(!origin.isConnected && root.isConnected) hosts.get(current())?.tabs.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});
   }
   const tabType='application/x-itacan-tab';
-  let drag;
+  let drag,disposed=false;
+  let textSize=document.documentElement.dataset.textSize;
+  // Ignore height changes from keyboard focus and ordinary content refreshes.
+  const widths=new WeakMap();
+  const tabSize=new ResizeObserver(entries=>{
+    for(const {target,contentRect} of entries){
+      if (!contentRect.width || widths.get(target)===contentRect.width) continue;
+      widths.set(target,contentRect.width);
+      if (!drag) revealTab(target);
+    }
+  });
   async function moveTab(from,file,to,index,edge) {
     if(from===to && !edge && from.tabs.indexOf(file)===index)return;
     if(!from)file=(await documents.get(file)).path;
@@ -171,6 +193,8 @@ export async function deskView(ctx, anchor) {
       }
     }
     activate(to,file);await remember();await ctx.showDesk();
+    const target=hosts.get(to);
+    if(target)revealTab(target.tabs);
   }
   function bindTab(tab,pane,path) {
     tab.draggable=true;
@@ -199,6 +223,7 @@ export async function deskView(ctx, anchor) {
     const tabs = el('div', 'tabs');
     tabs.setAttribute('role','group');
     host.append(tabs);
+    tabSize.observe(tabs);
     function select() {
       const index = layout.panes.indexOf(pane);
       if (layout.active === index || index < 0) return;
@@ -210,7 +235,6 @@ export async function deskView(ctx, anchor) {
     for(const type of ['pointerdown','wheel','keydown']) host.addEventListener(type,observe,{passive:true});
     host.addEventListener('pointerdown', select);
     host.addEventListener('focusin', select);
-    panes.append(host);
     function dragged(event) {
       const types=event.dataTransfer.types;
       if(types.includes(tabType))return drag;
@@ -227,10 +251,11 @@ export async function deskView(ctx, anchor) {
     hosts.set(pane, part);
     return part;
   }
-  async function syncDesk(anchor) {
-    const changed=[];
+  async function syncDesk(anchor,opening=false) {
+    const changed=new Set();
     for (const [pane, part] of hosts) {
       if (layout.panes.includes(pane)) continue;
+      tabSize.unobserve(part.tabs);
       part.view?.dispose(); part.host.remove(); hosts.delete(pane);
     }
     for (const pane of layout.panes) {
@@ -247,7 +272,7 @@ export async function deskView(ctx, anchor) {
           wrap=el('div','document-tab');wrap.dataset.file=path;
           const name=path.split('/').at(-1);
           const tab=button(name,async()=>{
-            if (pane.file===path) return;
+            if (pane.file===path) return revealTab(part.tabs);
             activate(pane,path);await remember();await ctx.showDesk();
           });
           tab.title=tab.dataset.path=path;
@@ -267,14 +292,22 @@ export async function deskView(ctx, anchor) {
       let next, content;
       try {
         const buffer = await documents.get(pane.file);
-        const position = part.positions.get(pane.file) || {...pane.views?.[pane.file],read:pane.views?.[pane.file]?.read || 0};
-        part.positions.set(pane.file,position);
-        next = buffer.kind ? mediaView(buffer,position) : documentView(buffer, pane, {
-          openNote:ctx.openNote, pickCopyFolder:()=>pickPath(ctx,'Choose a folder for the recovered copy','folder'), anchor: pane === current() ? anchor : '', position,
-          changedMode: () => void remember().catch(report)
-        });
+        if (disposed || !documents.permitted(pane.file)) return;
+        const saved=pane.views?.[pane.file];
+        if (buffer.kind) {
+          // Media snapshots are complete. A second cached copy can go stale.
+          next=mediaView(buffer,saved || {});
+        } else {
+          const position=part.positions.get(pane.file) || {...saved,read:saved?.read || 0};
+          part.positions.set(pane.file,position);
+          next=documentView(buffer,pane,{
+            openNote:ctx.openNote, pickCopyFolder:()=>pickPath(ctx,'Choose a folder for the recovered copy','folder'), anchor: pane === current() ? anchor : '', position,
+            changedMode: () => void remember().catch(report)
+          });
+        }
         content = next.root;
       } catch (error) {
+        if (disposed || !documents.permitted(pane.file)) return;
         content = el('section','empty');
         const path=pane.file;
         content.append(el('p','','Document unavailable · '+path+' · '+error.message),button('Relink document',async()=>{
@@ -304,13 +337,16 @@ export async function deskView(ctx, anchor) {
       else part.host.lastElementChild.replaceWith(content);
       part.view = next;
       part.file = pane.file;
-      changed.push(part);
+      changed.add(part);
     }
     arrange();
     // Restore offsets only after a new split has its final viewport.
-    if(root.isConnected)for(const part of changed) {
-      part.view?.mounted();
-      part.tabs.querySelector('[aria-pressed=true]')?.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});
+    if(root.isConnected) {
+      for(const part of changed) part.view?.mounted();
+      // Files can explicitly reopen the already selected document.
+      for(const [pane,part] of hosts) {
+        if(changed.has(part) || (opening && pane===current())) revealTab(part.tabs);
+      }
     }
     showContext();
   }
@@ -321,7 +357,13 @@ export async function deskView(ctx, anchor) {
     if(tree===renderedTree && renderedPanes.length===layout.panes.length &&
        layout.panes.every((p,i)=>p===renderedPanes[i]))return;
     const elements=new Map(layout.panes.map(p=>[p.id,hosts.get(p).host]));
+    // Reparenting disconnects live hosts and Chromium resets their scrollers.
+    const retain=[...hosts.values()].map(({tabs,view})=>{
+      const left=tabs.scrollLeft,place=view?.preserveScroll?.();
+      return ()=>{tabs.scrollLeft=left;place?.();};
+    });
     mountSplits(tree,elements,panes,remember);
+    for(const restore of retain)restore();
     renderedTree=tree;renderedPanes=[...layout.panes];
   }
   let railPreview;
@@ -431,6 +473,11 @@ export async function deskView(ctx, anchor) {
       await remember();await ctx.showDesk();
     },
     refresh(group,action,id) {
+      // Wider preceding labels can displace the selection without resizing the strip.
+      if (textSize!==document.documentElement.dataset.textSize) {
+        textSize=document.documentElement.dataset.textSize;
+        for(const {tabs} of hosts.values()) revealTab(tabs);
+      }
       const nextScope=explorerScope(ctx),scopeChanged=scope!==nextScope;
       scope=nextScope;
       if (scopeChanged) {
@@ -442,7 +489,12 @@ export async function deskView(ctx, anchor) {
       if (!group || scopeChanged || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
       if (!group || scopeChanged || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
     }, save: () => documents.open.get(current().file)?.save().catch(report),
-    mounted: () => { for (const [pane,part] of hosts) part.view?.mounted(pane === current()); },
-    dispose: () => { railSize.disconnect();explorer?.dispose();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
+    mounted: () => {
+      for (const [pane,part] of hosts) {
+        part.view?.mounted(pane === current());
+        revealTab(part.tabs);
+      }
+    },
+    dispose: () => { disposed=true;tabSize.disconnect();railSize.disconnect();explorer?.dispose();tasks?.dispose();for (const part of hosts.values()) part.view?.dispose(); }
   };
 }

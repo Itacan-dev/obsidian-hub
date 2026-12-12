@@ -18,9 +18,9 @@
 .closed-rail > .desk-rail {display:none;}
 .closed-rail > .divider {position:absolute;inset:0 auto 0 0;z-index:1;}
 .panes { display:flex; min-width:0; min-height:0; gap:0; overflow:auto; }
-.pane { position:relative;display:grid; grid-template-rows:auto minmax(0,1fr); min-height:0; min-width:170px; flex:1; }
-.tabs { display:flex; align-items:start; min-width:0; height:40px; overflow-x:auto; gap:var(--s1); padding:2px; }
-.tabs:focus-within { height:auto; min-height:40px; }
+.pane { position:relative;display:grid; grid-template-rows:fit-content(50%) minmax(0,1fr); min-height:0; min-width:170px; flex:1; }
+/* A native horizontal scrollbar needs room below the complete tab face. */
+.tabs { display:flex; align-items:start; min-width:0; min-height:40px; overflow:auto; gap:var(--s1); padding:2px; }
 .tabs .button:focus-visible { white-space:normal; overflow-wrap:anywhere; }
 .tabs .button { white-space:nowrap; display:block; min-width:0; overflow:hidden; text-overflow:ellipsis; min-height:29px; padding:4px 8px; }
 .document-tab {display:flex;align-items:center;flex:none;max-width:min(18em,85%);border:var(--control-frame-width) solid var(--line);border-radius:var(--control-radius);background:var(--button);}

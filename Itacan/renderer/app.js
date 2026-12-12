@@ -334,7 +334,10 @@ async function navigate(route) {
         if (screen?.syncDesk) {screen.dispose();screen=null;}
       }
       if (route.kind === 'note') {
-        const buffer = await documents.get(route.path);
+        const origin=layout,session=documents;
+        const buffer = await session.get(route.path);
+        const stillAllowed=()=>layout===origin && session.permitted(buffer.path);
+        if (!stillAllowed()) return false;
         const owner = ctx.workspaces.contextFor(buffer.path,route.workspace || screen?.owner || layout.workspace);
         const preferred = state.settings?.editorMode || preferences.defaults.editorMode;
         route.editing ??= preferred === 'source' ? true : preferred === 'live' ? 'live' : false;
@@ -343,7 +346,7 @@ async function navigate(route) {
         const replaces = route.placement === 'replace' && previous && !pane.tabs.includes(buffer.path)
           && !layout.panes.some(other => other !== pane && other.tabs.includes(previous));
         const closing = replaces && documents.open.get(previous);
-        if (closing && !await documents.allowClose([closing])) return false;
+        if (closing && (!await documents.allowClose([closing]) || !stillAllowed())) return false;
         const changed=addTab(layout, buffer.path, route.editing, route.placement);
         const target=layout.panes[layout.active];
         const positions=target.views ||= {};
@@ -356,18 +359,27 @@ async function navigate(route) {
           const stored=state.explorers?.[owner]?.folder;
           layout.folder=ctx.workspaces.contextFor(stored,owner)===owner ? stored : previousFolder;
           if (layout.folder !== state.lastFolder || state.lastWorkspace!==owner) await ctx.workspaces.visit({path:layout.folder,workspace:owner});
-          await ctx.presets.remember({ layout });
+          if (!stillAllowed()) return false;
+          // Capture any still-open departing view before remembering the new selection.
+          await ctx.presets.remember({layout:screen?.snapshot?.() || layout});
+          if (!stillAllowed()) return false;
           if (closing) documents.open.delete(previous);
         }
       }
       if (screen?.syncDesk) {
-        await screen.syncDesk(route.anchor);
+        await screen.syncDesk(route.anchor,route.kind==='note');
+        if (!screen?.syncDesk) return false;
         ctx.observeWorkspace(layout.panes[layout.active].file);
         frame.inert = false;
         if (previousFocus?.isConnected) previousFocus.focus({preventScroll:true});
         return true;
       }
+      const opening=layout;
       next = await deskView(ctx, route.anchor);
+      if (opening!==layout || !oathLayouts.allowsLayout(state,opening)) {
+        next.dispose();
+        return false;
+      }
       route.path = layout.panes[layout.active].file;
     }
     const sameScreen = next === screen;

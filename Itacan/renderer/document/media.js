@@ -14,7 +14,7 @@ export function mediaView(record,position,sourceURL) {
   let page=Math.max(1,Number(position.page)||1),zoom=Math.max(0,Math.min(4,Number(position.zoom)||0));
   let pdfDocument,loading,worker,port,library,renderTask,disposed=false,serial=0,loadId=0,etag;
   let scrollX=position.scrollX||0,scrollY=position.scrollY||0;
-  let revision=0;
+  let surface='loading';
   const url=new URL(sourceURL || 'itacan://app/media/'+record.path.split('/').map(encodeURIComponent).join('/'));
   url.searchParams.set('library',record.session);
   const previous=button('Previous page',()=>turn(page-1)),next=button('Next page',()=>turn(page+1));
@@ -28,30 +28,44 @@ export function mediaView(record,position,sourceURL) {
   const smaller=button('−',()=>magnify(Math.max(.25,(zoom||1)/1.25)));
   const larger=button('+',()=>magnify(Math.min(4,(zoom||1)*1.25)));
   smaller.setAttribute('aria-label','Zoom out');larger.setAttribute('aria-label','Zoom in');
-  function magnify(value){scrollX=area.scrollLeft;scrollY=area.scrollTop;zoom=value;return render();}
+  function magnify(value){rememberScroll();zoom=value;return render();}
   if(!sourceURL)toolbar.append(title);
   if(pdf)toolbar.append(previous,pageInput,pageCount,next);
   toolbar.append(smaller,fit,larger);root.append(toolbar,area);
-  function restore(){area.scrollLeft=scrollX;area.scrollTop=scrollY;}
+  // While the surface is loading, its empty viewport cannot tell us where
+  // the user was reading. Keep the requested offsets until first placement.
+  function rememberScroll(){
+    if(surface!=='ready' || !area.clientWidth || !area.clientHeight)return;
+    scrollX=area.scrollLeft;scrollY=area.scrollTop;
+  }
+  function restore(){
+    if(surface!=='sized' || !area.clientWidth || !area.clientHeight)return;
+    area.scrollLeft=scrollX;area.scrollTop=scrollY;
+    surface='ready';
+  }
   async function render() {
     if(disposed)return;
     const ticket=++serial;
+    surface='loading';
     fit.textContent=zoom ? Math.round(zoom*100)+'% · Fit' : 'Fit';
+    if(etag===undefined)return;
     if (!pdf) {
       const picture=el('img','media-image');picture.alt=title.textContent;
       picture.onload=()=>{
         if(ticket!==serial || disposed)return;
         if(zoom)picture.style.width=picture.naturalWidth*zoom+'px';
-        restore();
+        surface='sized';restore();
       };
       picture.onerror=()=>{if(ticket===serial)area.textContent='Image unavailable · '+record.path;};
       if(zoom)picture.classList.add('scaled-image');
-      area.replaceChildren(picture);picture.src=url.href+'&v='+revision;return;
+      area.replaceChildren(picture);picture.src=url.href+'&v='+loadId;return;
     }
     if(!pdfDocument)return;
     const previousRender=renderTask;
     previousRender?.cancel();
-    const sheet=await pdfDocument.getPage(page);
+    let sheet;
+    try {sheet=await pdfDocument.getPage(page);}
+    catch(error){if(ticket===serial && !disposed)throw error;return;}
     if(ticket!==serial || disposed)return;
     const base=sheet.getViewport({scale:1});
     const scale=zoom || Math.max(.1,Math.min(2,((area.clientWidth || 640)-24)/base.width));
@@ -64,13 +78,15 @@ export function mediaView(record,position,sourceURL) {
     canvas.setAttribute('aria-label','PDF page '+page);paper.append(canvas,layer);area.replaceChildren(paper);
     previous.disabled=page<=1;next.disabled=page>=pdfDocument.numPages;pageInput.value=page;pageInput.max=pdfDocument.numPages;
     pageCount.textContent='/ '+pdfDocument.numPages;
+    // The paper's measured size is final now. A slower canvas or text layer
+    // must not scroll the user back after they have started browsing.
+    surface='sized';restore();
     const task=sheet.render({canvas,viewport,transform:[ratio,0,0,ratio,0,0]});
     renderTask=task;
     try {
       await task.promise;
       if(ticket!==serial || disposed)return;
       await new library.TextLayer({textContentSource:sheet.streamTextContent(),container:layer,viewport}).render();
-      if(ticket===serial)restore();
     } catch(error){if(ticket===serial && !disposed)throw error;}
   }
   async function release() {
@@ -78,14 +94,21 @@ export function mediaView(record,position,sourceURL) {
     loading=worker=port=pdfDocument=null;
     try { await task?.destroy(); } finally { oldWorker?.destroy();oldPort?.terminate(); }
   }
-  async function load() {
-    const ticket=++loadId;revision++;
+  function load() {
+    rememberScroll();
+    surface='loading';etag=undefined;
+    ++serial;
+    const ticket=++loadId;
+    loadSource(ticket).catch(error=>{if(ticket===loadId)unavailable(error);});
+  }
+  async function loadSource(ticket) {
+    if(pdf)await release();
+    if(ticket!==loadId || disposed)return;
+    const response=await fetch(url,{method:pdf?'GET':'HEAD',cache:'no-store'});
+    if(ticket!==loadId || disposed)return;
+    if(!response.ok)throw Error((pdf?'PDF':'Image')+' unavailable · '+record.path);
+    etag=response.headers.get('etag');
     if(pdf) {
-      ++serial;
-      await release();
-      const response=await fetch(url,{cache:'no-store'});
-      if(!response.ok)throw Error('PDF unavailable · '+record.path);
-      etag=response.headers.get('etag');
       const bytes=new Uint8Array(await response.arrayBuffer());
       library=await import('pdfjs-dist/build/pdf.mjs');
       if(ticket!==loadId || disposed)return;
@@ -98,36 +121,45 @@ export function mediaView(record,position,sourceURL) {
       const opened=await task.promise;
       if(ticket!==loadId || disposed)return;
       pdfDocument=opened;page=Math.min(page,opened.numPages);
-    } else {
-      const response=await fetch(url,{method:'HEAD',cache:'no-store'});
-      if(!response.ok)throw Error('Image unavailable · '+record.path);
-      etag=response.headers.get('etag');
     }
     await render();
   }
   function unavailable(error) {
-    if(!disposed)area.replaceChildren(el('p','empty',error.message || String(error)));
+    if(disposed)return;
+    rememberScroll();
+    ++serial;++loadId;surface='loading';etag=undefined;
+    if(pdf)release().catch(report);
+    area.replaceChildren(el('p','empty',error.message || String(error)));
   }
-  async function check() {
-    const response=await fetch(url,{method:'HEAD',cache:'no-store'});
-    if(!response.ok){etag=undefined;throw Error('Document unavailable · '+record.path);}
-    if(etag===undefined || response.headers.get('etag')!==etag) {
-      scrollY=area.scrollTop;scrollX=area.scrollLeft;await load();
-    }
+  async function revalidate() {
+    if(!mounted || disposed)return;
+    const ticket=loadId;
+    try {
+      const response=await fetch(url,{method:'HEAD',cache:'no-store'});
+      if(ticket!==loadId || disposed)return;
+      if(!response.ok)throw Error('Document unavailable · '+record.path);
+      if(response.headers.get('etag')!==etag)load();
+    } catch(error){if(ticket===loadId)unavailable(error);}
   }
-  const revalidate=()=>check().catch(unavailable);
   window.addEventListener('focus',revalidate);
   let mounted=false,width;
   const resize=new ResizeObserver(()=>{
     const current=area.clientWidth;
     if(mounted && pdfDocument && !zoom && current && width!==current){
-      scrollY=area.scrollTop;scrollX=area.scrollLeft;render().catch(unavailable);
-    }
+      rememberScroll();render().catch(unavailable);
+    } else restore();
     width=current;
   });
   resize.observe(area);
-  return {root,display(){},mounted(){if(!mounted){mounted=true;load().catch(unavailable);}},
-    snapshot:()=>({page,zoom,scrollX:area.scrollLeft,scrollY:area.scrollTop}),
+  return {root,display(){},mounted(){if(!mounted){mounted=true;load();}},
+    // Moving a retained pane under a new split resets browser scrolling.
+    preserveScroll(){
+      if(surface!=='ready' || disposed)return;
+      rememberScroll();
+      surface='sized';
+      return restore;
+    },
+    snapshot(){rememberScroll();return {page,zoom,scrollX,scrollY};},
     dispose(){disposed=true;serial++;loadId++;resize.disconnect();window.removeEventListener('focus',revalidate);release().catch(report);}
   };
 }

@@ -5,10 +5,12 @@ import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
 export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder }) {
   const root = el('section', 'document-pane panel');
-  const heading = el('h1', 'note-name', buffer.path.split('/').at(-1).replace(/\.md$/i, ''));
-  const name = heading.textContent;
+  const heading = el('h1', 'note-name');
+  const parts = buffer.path.replace(/\.md$/i,'').split('/');
+  const name = parts.pop();
   heading.setAttribute('aria-label',name);
-  heading.textContent = buffer.path.replace(/\.md$/i,'').split('/').join(' / ');
+  if (parts.length) heading.append(el('span','note-path',parts.join(' / ')+' / '));
+  heading.append(el('span','note-leaf',name));
   heading.tabIndex=0;
   heading.title = heading.textContent;
   const inlineTitle = el('div','reading-title',name);
