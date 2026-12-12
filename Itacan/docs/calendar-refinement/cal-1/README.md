@@ -1,6 +1,6 @@
 # CAL-1 · Native events and temporal foundations
 
-**Ready for Product review** · Implementation `b9bf464537d44039b5106e0bbbe51cc7e0a0d3e3` · [Approved decisions](../decisions.md) · [Sequence and baseline](../README.md)
+**Product approved at `7f6379c`** · Implementation `b9bf464537d44039b5106e0bbbe51cc7e0a0d3e3` · [Approved decisions and interpretations](../decisions.md#cal-1--product-approval) · [Sequence and baseline](../README.md)
 
 The open library now owns native events. One read-only query combines their occupied dates with permitted Task deadlines and recorded Plan appointments. It works offline. The ordinary Home Calendar still uses its existing paths, including Start rows. There is no new event window, menu, row interaction, month navigator or production cutover in this batch.
 
@@ -103,7 +103,7 @@ Times sort across kinds by instant, then untimed rows and continuations follow. 
 
 Planner and Calendar share [the same occurrence key](../../../contracts/plan-time.cjs) through [Plan card](../../../renderer/plan/plan-card.js). Archived information stays independent of later edits to the live Plan.
 
-### Oath enforcement and two interpretations for review
+### Oath enforcement and two approved interpretations
 
 [Oath scope](../../../contracts/oath-scope.cjs) governs both the main command guard and renderer access checks. An active Oath, including a fulfilled Oath still in effect, permits inspection of all event fields and blocks all three writes. Explicit release restores writes. The event rule changes no other permissions.
 

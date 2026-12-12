@@ -82,6 +82,13 @@ All 30 decisions below are final for this initiative. They take precedence over 
 | --- | --- |
 | **F1A** | Independent native Calendar with clean future integration boundaries. Google Calendar integration, external synchronization and provider-specific functionality remain outside this initiative. |
 
+## CAL-1 · Product approval
+
+Product approved [CAL-1](cal-1/README.md) at review candidate `7f6379c`, including implementation `b9bf464537d44039b5106e0bbbe51cc7e0a0d3e3`, architecture, temporal semantics and reported verification. The following interpretations are part of the approved register.
+
+- **O2A and P2A.** During an Oath, a live Plan containing a missing, filtered or restricted work reference receives a neutral Scheduled Plan representation. A note-only Plan remains identifiable under the existing Plan permission model.
+- **T2A, G2A and G4A.** An unfinished date-only deadline remains eligible as an upcoming commitment throughout its due day, positioned below known times.
+
 ## Authority and prior decisions
 
 - **B2, C5 and CAL-01–03.** A1A, W1A, W3A and F1A replace the external-only scope and the rule excluding a Calendar plus. Calendar owns its library events and combines authorized projections from independent owners. No external connection is necessary.

@@ -2,7 +2,7 @@
 
 [Final Product register](decisions.md) · [Original standalone investigation and alternatives](investigation/Calendar.md)
 
-**CAL-1 is ready for Product review.** See the [implementation report](cal-1/README.md), [recorded examples](cal-1/examples.json) and [verification results](cal-1/verification.json).
+**CAL-1 received Product approval** at `7f6379c`, including [both interpretations](decisions.md#cal-1--product-approval). See the [implementation report](cal-1/README.md), [recorded examples](cal-1/examples.json) and [verification results](cal-1/verification.json).
 
 The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`. Its recommendations document the discussion. The final register governs implementation.
 
@@ -14,7 +14,7 @@ The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`
 | CAL-4 | Expanded month navigator | Jump and browsing rules, temporary empty dates, authorized occupancy and responsive layout. Separate Product review. |
 | After the four batches | Consolidation and publication | Await separate authorization after review. |
 
-The first batch alone is commissioned for implementation. Google services, provider synchronization, advanced scheduling and Phase 8 remain outside this work.
+CAL-2 alone is now commissioned. Google services, provider synchronization, advanced scheduling and Phase 8 remain outside this work.
 
 ## Preserved baseline
 
