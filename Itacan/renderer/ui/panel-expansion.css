@@ -29,6 +29,8 @@
 .panel-expansion .panel-motion-copy {
   position:absolute !important; margin:0 !important; pointer-events:none; z-index:1;
 }
+/* Let the switch strip scroll within its track before pushing header actions off screen. */
+.panel-header:has(.panel-switcher) {grid-template-columns:minmax(0,1fr);}
 .panel-switcher {display:flex; align-items:center; max-inline-size:100%; min-inline-size:0; overflow-x:auto;}
 .panel-switcher .button {
   display:inline-grid; grid-auto-flow:column; grid-template-columns:calc(var(--command-min) - 2 * var(--control-frame-width));

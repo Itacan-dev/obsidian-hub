@@ -113,7 +113,7 @@ function eventFields(body,event,range) {
   return {read,update};
 }
 
-export async function eventEditor(ctx,id) {
+export async function eventEditor(ctx,id,stillHere=()=>true) {
   const session=ctx.library?.session;
   function checkSession() {
     if(!session || ctx.library?.session!==session)throw Error('The library changed. Reopen the event in its library.');
@@ -121,6 +121,7 @@ export async function eventEditor(ctx,id) {
   checkSession();
   await ctx.reloadWork();
   checkSession();
+  if(!stillHere())return;
   const event=id===undefined?null:ctx.events.find(id);
   if(id!==undefined && !event)throw Error('This event was deleted. Reopen Calendar.');
   const editable=ctx.events.canChange();

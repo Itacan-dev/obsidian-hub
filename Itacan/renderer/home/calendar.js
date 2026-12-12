@@ -1,118 +1,82 @@
-import { button, el, isoWeek } from '../ui/elements.js';
-import {panelHeader} from '../ui/panel-header.js';
-import { taskEditor } from '../tasks/tasks.js';
+import {eventEditor} from '../calendar/event-editor.js';
+import {openPlanHandoff} from '../oath/oath.js';
+import {planKey} from '../plan/plan-card.js';
+import {openPlanner} from '../plan/planner.js';
+import {taskEditor} from '../tasks/task-editor.js';
+import {menu,menuTrigger} from '../ui/menu.js';
+import {panelCreate} from '../ui/panel-header.js';
 import {eventAgenda} from './event-agenda.js';
 
+const symbols={event:'panelCalendar',plan:'panelPlan',task:'panelTasks'};
+
 export function calendarPanel(ctx) {
-  if(ctx.calendarSource)return eventAgenda(ctx.calendarSource);
-  // Temporary ordinary-library access until an external Calendar cutover is approved.
-  return taskCalendar(ctx);
-}
+  const session=ctx.library.session;
+  const create=menuTrigger(panelCreate('Create in Calendar',showMenu));
+  const mounted=()=>ctx.library?.session===session && create.isConnected && !create.closest('[inert]');
+  const currentEntry=key=>ctx.calendar.project()?.days.flatMap(([,items])=>items).find(item=>item.key===key);
+  let list,scope;
+  const agenda=eventAgenda({create,symbols,project:ctx.calendar.project,open,canOpen});
 
-function taskCalendar(ctx) {
-  const root = el('section', 'calendar-panel panel bounded-panel');
-  const body = el('div', 'calendar-agenda scroll-body');
-  body.tabIndex=-1;
-  body.setAttribute('role','region');
-  body.setAttribute('aria-label','Calendar agenda');
-  const dates = new Intl.DateTimeFormat(undefined, {month:'short', day:'numeric'});
-  const weekdays = new Intl.DateTimeFormat(undefined, {weekday:'short', month:'short', day:'numeric'});
-  let weeks = 2;
-  let renderedDay, nextWeek;
-  const schedule = new Map();
-  const todayButton=button('Back to today',goToToday);
-  const header=panelHeader('Calendar',{center:todayButton});
-  const more=button('Next week',()=>appendWeek().scrollIntoView({block:'start',container:'nearest'}));
-  more.dataset.key='next-week';
-
-  function defaultPosition(){
-    const today=body.querySelector('[aria-current="date"]');
-    if(!today) return 0;
-    const offset=body.scrollTop+today.getBoundingClientRect().top-body.getBoundingClientRect().top-body.clientTop;
-    return Math.max(0,Math.min(body.scrollHeight-body.clientHeight,offset));
+  function dismissMenu(){
+    if(!list?.matches(':popover-open'))return;
+    const restore=list.contains(document.activeElement);
+    list.hidePopover();
+    if(restore && mounted())create.focus({preventScroll:true});
   }
-  function updateToday(){
-    const atDefault=Math.abs(body.scrollTop-defaultPosition())<=1;
-    if(atDefault && document.activeElement===todayButton) body.focus({preventScroll:true});
-    todayButton.hidden=atDefault;
+  async function showMenu(){
+    await ctx.reloadWork();
+    if(!mounted() || create.disabled)return;
+    list=menu(create,[
+      {label:'New event',symbol:symbols.event,disabled:!ctx.events.canChange(),run:()=>open('event')},
+      {label:'New Plan',symbol:symbols.plan,disabled:!ctx.plans.dated(),run:()=>open('plan')},
+      {label:'New task',symbol:symbols.task,run:()=>open('task')}
+    ]);
+    list?.classList.add('calendar-menu');
   }
-
-  function goToToday() {
-    body.scrollTop=defaultPosition();
-    updateToday();
+  function handoff(row){
+    return (row.status==='due' || row.status==='deferred') && ctx.oaths.current()?.model==='plan-time';
   }
-
-  function renderWeek(content) {
-    const date=nextWeek;
-    const end = new Date(date);
-    end.setDate(end.getDate() + 6);
-    const heading = el('div','section-heading');
-    heading.append(el('strong','','Week '+isoWeek(date)),el('small','muted',dates.format(date)+' – '+dates.format(end)));
-    content.append(heading);
-    for (let day = 0; day < 7; day++, date.setDate(date.getDate()+1)) {
-      const key = date.toLocaleDateString('sv-SE');
-      const group = el('section','agenda-day');
-      const label = el('strong','',weekdays.format(date));
-      if (key === renderedDay) label.setAttribute('aria-current','date');
-      group.append(label);
-      const entries = schedule.get(key) || [];
-      for (const {task, time, label} of entries.sort((a,b)=>(a.time || '').localeCompare(b.time || ''))) {
-        const row = button([label,time,task.title].filter(Boolean).join(' · '),async()=>{
-          await taskEditor(ctx,task);
-          if(!row.isConnected && body.isConnected && document.activeElement===document.body)
-            (body.querySelector('[data-key="'+CSS.escape(row.dataset.key)+'"]') || body).focus({preventScroll:true});
-        },{appearance:'quiet', variant:'type-body'});
-        row.dataset.key=task.id+label;
-        group.append(row);
-      }
-      if (!entries.length) group.append(el('small','muted','No scheduled tasks'));
-      content.append(group);
+  function canOpen(row){
+    return !row.timingOnly || handoff(row);
+  }
+  async function open(kind,entry){
+    if(!mounted())return;
+    // The event owner performs its own fresh session, permission and existence checks.
+    if(kind==='event')return eventEditor(ctx,entry?.id,()=>mounted() && !create.disabled && (!entry || currentEntry(entry.key)));
+    await ctx.reloadWork();
+    if(!mounted() || create.disabled)return;
+    if(!entry){
+      if(kind==='task')return taskEditor(ctx,{},undefined,undefined,{expandDue:true});
+      if(ctx.plans.dated())return openPlanner(ctx,{create:true});
+      return;
     }
-    return heading;
-  }
-  function appendWeek(){
-    const content=document.createDocumentFragment();
-    const heading=renderWeek(content);
-    more.before(content);
-    weeks++;
-    return heading;
-  }
-  body.addEventListener('scroll',()=>{
-    updateToday();
-    if(body.scrollHeight-body.clientHeight-body.scrollTop<=72)appendWeek();
-  },{passive:true});
-
-  function refresh() {
-    const top = body.scrollTop;
-    const now = new Date();
-    const today = now.toLocaleDateString('sv-SE');
-    const first = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12);
-    first.setDate(first.getDate() - (first.getDay() + 6) % 7);
-    schedule.clear();
-    for (const task of ctx.tasks.list()) {
-      if (task.done || !ctx.allowsTask(task)) continue;
-      for (const [day, time, label] of [[task.start, task.startTime, 'Start'], [task.due, task.dueTime, 'Due']]) {
-        if (!day) continue;
-        if (!schedule.has(day)) schedule.set(day, []);
-        schedule.get(day).push({task, time, label});
-      }
+    // Resolve against the newly installed projection, including any lifecycle
+    // transitions reconciled by the read. Never substitute a different occurrence.
+    const row=currentEntry(entry.key);
+    if(!row || !canOpen(row))return;
+    if(kind==='task'){
+      const task=ctx.tasks.find(row.id);
+      if(task && ctx.allowsTask(task))return taskEditor(ctx,task);
+      return;
     }
-    const focusKey = body.contains(document.activeElement) && document.activeElement.dataset.key;
-    nextWeek=first;
-    const changedDay=renderedDay!==today;
-    renderedDay=today;
-    const content = document.createDocumentFragment();
-    for(let week=0;week<weeks;week++)renderWeek(content);
-    content.append(more);
-    body.replaceChildren(content);
-    if (changedDay) goToToday();
-    else body.scrollTop = top;
-    updateToday();
-    if (focusKey) body.querySelector('[data-key="'+CSS.escape(focusKey)+'"]')?.focus({preventScroll:true});
+    const selected=row.occurrenceId
+      ? ctx.plans.history().find(p=>planKey(p)===row.occurrenceId)
+      : [ctx.plans.current(),...ctx.plans.scheduled()].find(p=>p?.id===row.id);
+    if(!selected)return;
+    if(handoff(row))return openPlanHandoff(ctx,selected);
+    if(ctx.plans.access(selected)==='full')return openPlanner(ctx,{day:selected.day,selected});
   }
-  const resize=new ResizeObserver(updateToday);
-  resize.observe(body);
-  root.append(header.root,body);
+  function refresh(){
+    const oath=ctx.oaths.current();
+    const next=JSON.stringify([oath?.id,oath?.status,oath?.fulfilledAt,oath?.files,ctx.oathOwners(),ctx.oathRoots()]);
+    if(next!==scope)dismissMenu();
+    scope=next;
+    agenda.refresh();
+    if(create.disabled)dismissMenu();
+  }
   refresh();
-  return {root,refresh,goToToday,dispose(){resize.disconnect();header.dispose();}};
+  return {...agenda,refresh,
+    unavailable(){dismissMenu();agenda.unavailable();},
+    dispose(){dismissMenu();agenda.dispose();}
+  };
 }

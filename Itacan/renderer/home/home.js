@@ -269,7 +269,7 @@ export function homeView(library, ctx) {
     };
   }
   const expansion=panelExpansion(panels,[
-    ...(calendar.header ? [{name:'Calendar',root:calendar.root,header:calendar.header,setExpanded:calendar.setExpanded}] : []),
+    {name:'Calendar',root:calendar.root,header:calendar.header,setExpanded:calendar.setExpanded},
     {name:'Plan',root:plan.root,header:plan.header,replacement:plan.replacement,setExpanded:plan.setExpanded},
     {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
     {name:'Workspaces',root:projects,header:workspacesHeader,pinnedEnd:resources,setExpanded:workspacesExpanded},
@@ -281,7 +281,8 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, calendarUnavailable:calendar.unavailable, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
+    calendar.refresh();
     progress.refresh(group);
     if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
       tiers=ctx.plans.workspaceTiers();
@@ -291,8 +292,8 @@ export function homeView(library, ctx) {
     }
     if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
-      tasks.refresh(id); calendar.refresh(); refreshContext();
-    } else if (group==='oath' || group==='workspace' && ['attach','detach'].includes(action)) calendar.refresh();
+      tasks.refresh(id); refreshContext();
+    }
     if (!group || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
   } };
 }

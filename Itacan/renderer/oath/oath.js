@@ -208,7 +208,7 @@ function dueChoices(ctx) {
     const oath=ctx.oaths.current();
     const due = oath?.fulfilledAt ? ctx.plans.scheduled().filter(p=>Date.parse(p.assignedAt)<=Date.now() && p.deferredOathId!==oath.id) : [];
     root.hidden=!due.length;
-    const key=JSON.stringify([oath?.id,due.map(p=>[p.id,p.revision])]);
+    const key=JSON.stringify([oath?.id,due.map(p=>[p.id,p.revision,ctx.plans.access(p)])]);
     if (key===displayed) return;
     displayed=key;
     const fragment=document.createDocumentFragment();
@@ -216,7 +216,8 @@ function dueChoices(ctx) {
       el('p','type-support','Your Oath time is fulfilled. Update to work within the scheduled Plan’s scope, or continue with your current Plan.'));
     for (const plan of due) {
       const line=el('div','oath-due-row');
-      const name=plan.note?.trim() || 'Scheduled Plan';
+      line.dataset.planId=plan.id;
+      const name=(ctx.plans.access(plan)==='full' && plan.note?.trim()) || 'Scheduled Plan';
       line.append(el('strong','',name+' · '+new Date(plan.assignedAt).toLocaleTimeString(undefined,{hour:'2-digit',minute:'2-digit'})));
       for (const [label,operation] of [['Update Plan',ctx.oaths.update],['Continue current Plan',ctx.oaths.continue]]) {
         const request={id:oath.id,planId:plan.id,expectedRevision:plan.revision || 0,operationId:crypto.randomUUID()};
@@ -234,21 +235,31 @@ function timeLabel(oath) {
   return oath.fulfilledAt ? 'Fulfilled' : Math.max(0, Math.ceil((Date.parse(oath.endsAt)-Date.now())/60000))+'m';
 }
 
-async function timedDialog(ctx,oath) {
+export function openPlanHandoff(ctx,plan) {
+  const oath=ctx.oaths.current();
+  if(oath?.model==='plan-time' && ctx.plans.scheduled().includes(plan))return timedDialog(ctx,oath,plan.id);
+}
+
+async function timedDialog(ctx,oath,selectedId) {
   const body=el('div','oath-form');
   const status=el('p','type-section'), work=el('ul'), controls=el('div','actions');
-  const choices=dueChoices(ctx);
-  body.append(status,work,choices.root,controls);
+  const choices=dueChoices(ctx),pending=el('p','type-support muted');
+  body.append(status,work,pending,choices.root,controls);
   let last;
   function refresh() {
     const current=ctx.oaths.current();
     if (current?.id!==oath.id) {
       status.textContent='Oath '+(ctx.oaths.history().find(r=>r.id===oath.id)?.status || 'ended');
-      work.replaceChildren(); controls.replaceChildren(); choices.root.hidden=true;
+      work.replaceChildren();controls.replaceChildren();choices.root.replaceChildren();pending.hidden=true;
       return;
     }
     status.textContent=current.fulfilledAt ? 'Fulfilled · continuing Oathbound' : timeLabel(current)+' remaining';
     choices.refresh();
+    const selected=selectedId && ctx.plans.scheduled().find(p=>p.id===selectedId);
+    const deferred=selected?.deferredOathId===current.id;
+    pending.hidden=!selected || (!!current.fulfilledAt && !deferred);
+    if(!pending.hidden)pending.textContent='Scheduled Plan · '+new Date(selected.assignedAt).toLocaleString()+
+      (deferred?' · Deferred until release':' · Awaiting Oath fulfillment');
     const key=JSON.stringify([current.fulfilledAt,current.focusEntries]);
     if (key===last) return;
     last=key;
@@ -263,8 +274,15 @@ async function timedDialog(ctx,oath) {
   }
   refresh();
   const timer=setInterval(refresh,1000);
-  try {return await showDialog({title:'The Oath',symbol:'windowOath',content:body,actions:[{label:'Done',value:true}]});}
-  finally {clearInterval(timer);}
+  document.addEventListener('itacan-work-updated',refresh);
+  try {
+    const answer=showDialog({title:'The Oath',symbol:'windowOath',content:body,actions:[{label:'Done',value:true}]});
+    if(selectedId)choices.root.querySelector('[data-plan-id="'+CSS.escape(selectedId)+'"] button')?.focus();
+    return await answer;
+  }finally {
+    clearInterval(timer);
+    document.removeEventListener('itacan-work-updated',refresh);
+  }
 }
 
 export function oathControl(ctx) {

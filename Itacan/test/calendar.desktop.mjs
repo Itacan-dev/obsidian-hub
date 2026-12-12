@@ -76,10 +76,11 @@ try {
   assert.deepEqual((await work(c)).events,[edited]);
   await assert.rejects(command(a,'delete',{id:edited.id,expectedRevision:1}),/library changed/);
   await page.reload();await page.locator('.calendar-agenda').waitFor();
-  assert.equal(await page.locator('.event-agenda,.calendar-panel .panel-actions').count(),0);
-  assert.equal(await page.locator('.calendar-panel .agenda-day button').count(),0);
+  assert.equal(await page.locator('.event-agenda').count(),1);
+  assert.equal(await page.locator('.calendar-panel .panel-actions button').count(),2);
+  assert.equal(await page.locator('.agenda-entry[data-kind=event] .agenda-title').innerText(),'Edited');
   assert.deepEqual(errors,[]);
-  console.log('Passed library return and unchanged ordinary Home Calendar with zero renderer errors.');
+  console.log('Passed library return and native Home Calendar with zero renderer errors.');
 } finally {
   if (app) {
     await app.evaluate(({BrowserWindow})=>BrowserWindow.getAllWindows().forEach(w=>w.destroy())).catch(()=>{});

@@ -71,8 +71,11 @@ try {
     const {page}=run;
     const calendar=page.locator('.calendar-panel');
     await page.locator('.calendar-agenda').waitFor();
-    assert.equal(await page.locator('.event-agenda,.calendar-panel .panel-actions,.calendar-panel .agenda-day button').count(),0);
-    assert.doesNotMatch(await calendar.innerText(),/Field recording|Equipment|Bird survey/);
+    assert.equal(await calendar.locator('.panel-actions button').count(),2);
+    assert.equal(await calendar.locator('.event-agenda-list').count(),1);
+    const events=await page.evaluate(async()=>window.itacan.work((await window.itacan.home()).library.session).then(s=>s.events));
+    const ids=await calendar.locator('[data-kind=event]').evaluateAll(nodes=>nodes.map(n=>JSON.parse(n.dataset.occurrence)[1]));
+    assert.deepEqual([...new Set(ids)].sort(),events.map(e=>e.id).sort());
   }
   await ordinary();
   await mount(app,page);

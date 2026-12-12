@@ -199,6 +199,7 @@ async function start() {
       clearTimeout(deadlineTimer);
       deadlineTimer = setTimeout(wake,5000);
       win.webContents.send('library-notice',error.message);
+      win.webContents.send('work-changed',store.library.session);
     }
   }
   function checked(id,file) {

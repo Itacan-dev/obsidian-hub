@@ -134,7 +134,7 @@ export function menu(anchor, items, {name, event, resolveFocus, fallback} = {}) 
         close();
         returnFocus();
         await item.run();
-      },{appearance:'quiet'});
+      },{appearance:'quiet',symbol:item.symbol});
       control.disabled = !!item.disabled;
       control.setAttribute('role','menuitem');
       if (item.name) control.setAttribute('aria-label',item.name);

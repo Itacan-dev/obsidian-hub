@@ -106,8 +106,8 @@ export async function reviewTypography({page,theme,out,settle,size,btn,dlg,close
     '.progress-panel h2':'panel','.card-caption':'card',
     '.progress-panel h3':'section','.task-row button.quiet':'body','.agenda-day button':'body',
     '.progress-years button':'control','.progress-row button':'body','.dashboard-heading .muted':'support',
-    '.dashboard-date':'meta','.agenda-day > strong':'section','.agenda-day > small':'support','.task-row small':'meta'});
-  for(const selector of ['.dashboard-date','.agenda-day > strong','.agenda-day .button','.progress-years strong']){
+    '.dashboard-date':'meta','.agenda-heading':'section','.task-row small':'meta'});
+  for(const selector of ['.dashboard-date','.agenda-time','.progress-years strong']){
     assert.equal(await page.locator(selector).first().evaluate(e=>getComputedStyle(e).fontVariantNumeric),'tabular-nums',selector);
   }
   const edits=await page.evaluate(exerciseTitleMappings,{panel:'.calendar-panel h2',card:'.card-caption'});

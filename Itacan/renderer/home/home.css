@@ -146,10 +146,3 @@ button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 
   border-block-start:var(--separator-width) solid var(--line);
   padding-block-start:var(--related-gap);
 }
-
-
-
-.calendar-agenda > .section-heading {margin:8px 0;}
-.agenda-day {display:grid;gap:2px;border-top:var(--separator-width) solid var(--line);padding:6px 0;}
-.agenda-day [aria-current=date] {color:var(--accent-text);}
-.agenda-day button {justify-self:start;white-space:normal;text-align:left;}

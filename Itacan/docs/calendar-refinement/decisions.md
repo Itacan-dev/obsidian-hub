@@ -99,6 +99,12 @@ Product approved [CAL-2](cal-2/README.md) at review candidate `dbd730f`, includi
 - Preserve both displayed dates on an All day toggle. A timed end at midnight excludes that day. Switching to All day includes the displayed end date. Retain clock values temporarily for a reversible toggle in the same draft.
 - Retain full read-only Event details during active and fulfilled-but-continuing Oaths and the [documented adjustment paths](../ui.md#adjust-the-native-event-window).
 
+## CAL-3 · implementation under review
+
+The native Agenda now uses A1A, T1A–T2A, P1C–P2A, G1A–G4A, C1B–C2A and W1A–W2A in ordinary Home. O1C and O2A continue through fulfillment. New event opens the approved CAL-2 window. The shared menu retains the Planner and task workflows. Calendar is the first of five expanded Home destinations. The larger continuous list is the intermediate expanded presentation. X1B–X6A remain reserved for CAL-4.
+
+[Review the renderer calibrations](cal-3/README.md) before treating geometry, status wording or the timing-only interaction as approved. A restricted live appointment keeps its neutral label. Its existing Oath workflow is reachable when applicable. Other timing-only rows have no Planner route.
+
 ## Authority and prior decisions
 
 - **B2, C5 and CAL-01–03.** A1A, W1A, W3A and F1A replace the external-only scope and the rule excluding a Calendar plus. Calendar owns its library events and combines authorized projections from independent owners. No external connection is necessary.

@@ -40,8 +40,6 @@ let recovering = false;
 const ctx = {
   get library() { return library; },
   get dashboardWorkspace() { return mode==='folder' ? screen?.owner : undefined; },
-  // The desktop runtime has no external Calendar source until integration is commissioned.
-  get calendarSource() { return window.itacanCalendar; },
   get documents() { return documents; },
   get layout() { return layout || state?.lastLayout; },
   report,
@@ -54,9 +52,12 @@ const ctx = {
   install(next, group, action, id) {
     if ((next.revision || 0) < (state?.revision || 0)) return;
     const previousOath = state?.oath;
+    // Even an event or layout write may reconcile a due or ending Plan.
+    const transition=state?.plan?.id!==next.plan?.id || previousOath?.id!==next.oath?.id;
     state = next;
     if (group === 'settings' || !group) applyPreferences(state.settings,library.session);
-    screen?.refresh?.(group, action, id);
+    if(mode==='home' && transition)screen?.refresh?.();
+    else screen?.refresh?.(group, action, id);
     if (mode) navigation(mode);
     document.dispatchEvent(new Event('itacan-work-updated'));
     if (state.oath?.status === 'active') {
@@ -74,8 +75,13 @@ const ctx = {
   },
   async reloadWork() {
     const session = library.session;
-    const next = await api.work(session);
-    if (session === library?.session && !recovering) ctx.install(next);
+    try {
+      const next = await api.work(session);
+      if (session === library?.session && !recovering) ctx.install(next);
+    } catch (error) {
+      if(session===library?.session)screen?.calendarUnavailable?.();
+      throw error;
+    }
   },
   ...workOperations(async (group, action, data) => {
     const session = library.session;
@@ -92,7 +98,7 @@ const ctx = {
       const owner=data.owner || data.path || state.tasks.find(t=>t.id===data.id)?.owner;
       ctx.observeWorkspace(owner);
     }
-    if (group === 'layout') state = next;
+    if (group === 'layout' && mode!=='home') state = next;
     else ctx.install(next, group, action, data.id);
     return next;
   }, () => state),
@@ -128,7 +134,11 @@ const ctx = {
     const affected = [...documents.open.values()].filter(b => b.path === from || b.path.startsWith(from + '/'));
     await Promise.all(affected.map(b => b.pending));
     if (trash && !await documents.allowClose(affected)) return false;
-    state = await api.moveItem(library.session, from, parent, name, trash);
+    const session=library.session;
+    const moved=await api.moveItem(session,from,parent,name,trash);
+    if(session!==library?.session)return false;
+    if(mode==='home')ctx.install(moved,'files');
+    else state=moved;
     documents.relocate(from, trash ? '' : parent + '/' + name);
     if (screen?.syncDesk) {screen.dispose();screen=null;}
     if (state.lastLayout) layout = null;
@@ -377,7 +387,7 @@ api.onRequestClose(async () => {
       if(oathLayouts.allowsLayout(state,captured) && JSON.stringify(captured)!==JSON.stringify(state.lastLayout))await ctx.presets.remember({layout:captured});
     }
     if (library && !recovering) {
-      state=await api.work(library.session);
+      await ctx.reloadWork();
       const day=localDay();
       const pending=pendingWorkspaces(ctx,day).filter(allowed);
       if (pending.length && !await progressEditor(ctx,day,null,{pending})) return api.answerClose(false);

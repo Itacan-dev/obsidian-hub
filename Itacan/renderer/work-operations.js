@@ -19,7 +19,11 @@ export function workOperations(dispatch,getState) {
   const operation = (group,action) => data => dispatch(group,action,data);
   return {
     calendar: {
-      project: now => calendarProjection(getState(),now)
+      project: now => {
+        const state=getState();
+        if(!state || ![state.events,state.tasks,state.scheduledPlans,state.history].every(Array.isArray))return null;
+        return calendarProjection(state,now);
+      }
     },
     events: {
       list: () => getState()?.events || [],
@@ -83,6 +87,7 @@ export function workOperations(dispatch,getState) {
     },
     plans: {
       dated: () => getState()?.version === 2,
+      access: plan => oathScope.oathPlanAccess(getState(),plan),
       current: () => getState()?.plan,
       workspaceTiers: () => relevance.workspacePlanTiers(getState()),
       scheduled: () => getState()?.scheduledPlans || [],

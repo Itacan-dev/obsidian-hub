@@ -98,6 +98,7 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
     clearTimeout(edit.timer);
     const p=find(id);
     if(!p)throw Error('This Plan ended. Your unsaved note is available in Planner.');
+    if(ctx.plans.access(p)!=='full')throw Error('This Plan is outside the active Oath.');
     if(edit.value===p.note) {notes.delete(id);return;}
     if(isScheduled(p) && !p.entries.length && !edit.value.trim()) throw Error('Keep a note or an item, or cancel the scheduled Plan.');
     const sent=edit.value;
@@ -249,6 +250,7 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
     }:undefined);
   }
   function card(p) {
+    if(!p.proposed && ctx.plans.access(p)!=='full')return planCard(p,{title:'Scheduled Plan'}).root;
     const id=planKey(p),historical=!!p.finished;
     const active=current()?.id===p.id && !historical;
     const open=expanded.has(id),mutable=!historical && !p.proposed && !isBound(p);
@@ -349,7 +351,10 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
     }
     lastSignature=signature();
   }
-  function signature(){return JSON.stringify([ctx.plans.current(),ctx.plans.scheduled(),ctx.plans.history(),ctx.oaths.current()?.id]);}
+  function signature(){
+    return JSON.stringify([current(),scheduled(),ctx.plans.history(),ctx.oaths.current()?.id,
+      [current(),...scheduled()].filter(Boolean).map(p=>ctx.plans.access(p))]);
+  }
   const changed=()=>{
     if(!busy && ![...notes.values()].some(e=>e.saving) && lastSignature!==signature() &&
        body.closest('dialog')===[...document.querySelectorAll('dialog[open]')].at(-1)) draw();
@@ -376,7 +381,11 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
   draw();
   const answer=showDialog({title:'Planner',symbol:'windowPlanner',wide:true,content:body,footerControls:[footer],beforeClose:close});
   if(editTime)body.querySelector('[data-control=start-input]')?.focus();
-  else if(!create && !body.querySelector('.plan-card-toggle[aria-expanded=true]')) (newPlan.disabled?date:newPlan).focus({preventScroll:true});
+  else if(selected){
+    const card=body.querySelector('[data-plan-key="'+CSS.escape(planKey(selected))+'"]');
+    card?.querySelector('.plan-card-toggle')?.focus({preventScroll:true});
+    card?.scrollIntoView({block:'start',container:'nearest'});
+  }else if(!create && !body.querySelector('.plan-card-toggle[aria-expanded=true]')) (newPlan.disabled?date:newPlan).focus({preventScroll:true});
   document.addEventListener('itacan-work-updated',changed);
   try{
     if(create)await run(createForDay).catch(report);

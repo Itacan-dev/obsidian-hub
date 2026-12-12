@@ -125,11 +125,12 @@ try {
   }
   assert.deepEqual(await page.locator('.home-panels > section:nth-child(-n+3) h2').allTextContents(),['Calendar','Plan','Tasks']);
   const agenda=page.locator('.calendar-agenda');
-  const daysShown=await agenda.locator('.agenda-day').count();
   const calendarBox=await bounds('.calendar-panel');
-  await agenda.evaluate(el=>{el.scrollTop=el.scrollHeight;});
-  await page.waitForFunction(n=>document.querySelectorAll('.agenda-day').length===n+7,daysShown);
-  await btn('Back to today').click();
+  assert.equal(await agenda.locator('.agenda-heading[aria-current=date]').count(),1);
+  assert.equal(await agenda.locator('[data-key=next-week]').count(),0);
+  await btn('Expand Calendar').click();
+  await btn('Collapse Calendar').click();
+  await page.waitForSelector('.calendar-panel[data-panel-moving]',{state:'detached'});
   assert.deepEqual(await bounds('.calendar-panel'),calendarBox);
   assert.equal(await page.locator('.dashboard-cover + #navigation').count(),1);
   assert.equal(await page.locator('.home-section.panel .resource-grid').count(),1);
@@ -321,6 +322,8 @@ try {
   await progress.locator('[data-day="'+today+'"]').click();
   await db('Edit progress').click();await dialog().getByLabel('Reflection for Projects/Experiment').fill('Verified reflection');
   await db('Save progress').click();
+  // Let the save finish before a second fixture store writes yesterday's activity.
+  await page.locator('dialog[open]').waitFor({state:'detached'});
   const previousDay=new Date();previousDay.setDate(previousDay.getDate()-1);
   const prior=previousDay.toLocaleDateString('sv-SE');
   const fixtureStore=new LibraryWork(await openLibrary(fresh));

@@ -22,10 +22,10 @@ export function chooseTaskLocation(ctx,task,title,apply) {
   });
 }
 
-function taskProperties(task,refresh) {
+function taskProperties(task,refresh,expandDue) {
   const root=el('div','task-properties');
   const indicators=[];
-  let active;
+  let active,showDue;
   function property(key,symbol,empty,configured) {
     const group=el('div','task-property'),fields=el('div','task-property-fields');
     fields.id='task-property-'+crypto.randomUUID();fields.hidden=true;
@@ -60,6 +60,7 @@ function taskProperties(task,refresh) {
       trigger.setAttribute('aria-label',caption.textContent+(set?', configured':''));
     });
     close(false);group.append(trigger,fields);root.append(group);
+    if(key==='due')showDue=()=>open(false);
     return fields;
   }
   for(const [key,label] of [['start','Start date'],['due','Due date']]) {
@@ -107,6 +108,7 @@ function taskProperties(task,refresh) {
     refresh();
   }
   changed();
+  if(expandDue)showDue();
   return root;
 }
 
@@ -150,7 +152,7 @@ function draftSteps(task) {
   return root;
 }
 
-export async function taskEditor(ctx,original={},captureId,context=ctx.dashboardWorkspace) {
+export async function taskEditor(ctx,original={},captureId,context=ctx.dashboardWorkspace,{expandDue=false}={}) {
   const session=ctx.library.session;
   if(original.id && !ctx.allowsTask(original)) throw Error('This task is outside the active Oath.');
   const task=structuredClone(original);
@@ -175,25 +177,30 @@ export async function taskEditor(ctx,original={},captureId,context=ctx.dashboard
   })});
   check.onchange=()=>{task.done=check.checked;face.refresh();};
   face.row.append(draftSteps(task));card.append(face.row);
-  body.append(card,taskProperties(task,face.refresh));
+  body.append(card,taskProperties(task,face.refresh,expandDue));
   function checkSession() {
     if(ctx.library?.session!==session)throw Error('The library changed. Reopen the task in its library.');
   }
   const actions=[{label:'Cancel',value:false}];
+  const visit=new AbortController();
   const protectedTask=()=>ctx.oaths.current()?.taskIds?.includes(task.id);
   if(task.id && !protectedTask())actions.unshift({label:'Delete task',value:true,appearance:'destructive-entry',run:async()=>{
-    if(!await confirmAction('Delete task?',original.title,'Delete',{destructive:true}))return false;
+    if(!await confirmAction('Delete task?',original.title,'Delete',{destructive:true,signal:visit.signal}))return false;
     checkSession();await ctx.tasks.remove({id:task.id,expected:original});
   }});
   actions.push({label:task.id?'Save':'Add task',primary:true,value:true,run:()=>{
     checkSession();
     return ctx.tasks.save({...task,captureId,...(task.id?{expected:original}:{})});
   }});
-  const answer=showDialog({title:task.id?'Edit task':'Add task',symbol:'windowTask',content:body,actions});
+  const answer=showDialog({title:task.id?'Edit task':'Add task',symbol:'windowTask',content:body,actions,signal:visit.signal});
   function permissions(){
     const form=body.closest('form');
     if(!form)return;
-    const allowed=ctx.library?.session===session && ctx.allowsTask(task) && (!task.id || ctx.allowsTask(original));
+    if(ctx.library?.session!==session || (task.id && !ctx.allowsTask(original))){
+      visit.abort();
+      return;
+    }
+    const allowed=ctx.allowsTask(task);
     form.querySelector('[data-submit-action]').disabled=!allowed;
     const remove=form.querySelector('footer .destructive-entry');
     if(remove)remove.disabled=!allowed || protectedTask();

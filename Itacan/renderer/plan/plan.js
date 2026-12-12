@@ -168,6 +168,10 @@ export function planPanel(ctx) {
 
   function dashboardCard(plan,{onBrowse,date,compactView=false}={}) {
     const active=!plan.finished && ctx.plans.current()?.id===plan.id;
+    if(!active && ctx.plans.access(plan)==='timing'){
+      if(onBrowse)return planSummary({...plan,note:'Scheduled Plan'},{onBrowse,date,active});
+      return planCard(plan,{title:'Scheduled Plan'});
+    }
     const dated=ctx.plans.dated(),bound=active && !!ctx.oaths.current();
     const editable=dated && !plan.finished && !bound;
     const deletion=active?'Delete Plan':'Cancel scheduled Plan';
