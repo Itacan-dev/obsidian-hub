@@ -1,6 +1,6 @@
 # Document Desk refinement
 
-**[DD-2A · Awaiting Product review](dd-2a/README.md)** · Production `7db3575` · [Offline comparisons](dd-2a/Gallery.html) · [Original scenarios](dd-2a/replay.json) · [Controls](dd-2a/controls.json) · [Tabs](dd-2a/tabs.json) · [Media](dd-2a/media.json) · [Native drag trials](dd-2a/drag.json) · [Verification](dd-2a/verification.json) · [Manual guide](../ui.md#adjust-document-continuity). The historical drag-start failures remain unexplained. Work stops here.
+**[DD-2A · Product approved](dd-2a/approval.md)** at `ab944dc` · [Continuity report](dd-2a/README.md) · Production `7db3575` · [Offline comparisons](dd-2a/Gallery.html) · [Original scenarios](dd-2a/replay.json) · [Controls](dd-2a/controls.json) · [Tabs](dd-2a/tabs.json) · [Media](dd-2a/media.json) · [Native drag trials](dd-2a/drag.json) · [Verification](dd-2a/verification.json) · [Manual guide](../ui.md#adjust-document-continuity). The historical drag-start failures remain unexplained. Only DD-2B presentation is commissioned.
 
 **[DD-1 · Product approved](dd-1/approval.md)** at `b773c31` · [Sidebar implementation](dd-1/README.md) · Production `77f2ee4` · [Offline comparison gallery](dd-1/Gallery.html) · [Measured layouts and routes](dd-1/observations.json) · [Build and checks](dd-1/verification.json) · [Windows launcher](dd-1/launcher.json) · [Adjustment guide](../ui.md#adjust-the-document-desk-sidebar).
 

@@ -120,7 +120,7 @@ Product approved the D6 selector, D8 live draft, authoritative save, permission 
 
 ## Phase 7.2 · Document desk
 
-**[DD-2A continuity](document-desk-refinement/dd-2a/README.md) · Candidate for Product review.** Under SEL-03 and TIP-01 reveal the whole selected tab and Close in its own strip on activation and restoration. Keep deliberate horizontal browsing on unrelated updates. Under A4, TYPO-06 and BUTTON, constrain the document column to the pane, give the Markdown name priority, retain full location disclosure and let wrapped commands scroll locally in short splits. Preserve direct mode, saving and media actions. [Adjustment owners](ui.md#adjust-document-continuity) · [Measured comparisons](document-desk-refinement/dd-2a/Gallery.html)
+**[DD-2A continuity](document-desk-refinement/dd-2a/approval.md) · Product approved.** The functional guarantees apply through presentation changes. Under SEL-03 and TIP-01 reveal the whole selected tab and Close in its own strip on activation and restoration. Keep deliberate horizontal browsing on unrelated updates. Under A4, TYPO-06 and BUTTON, constrain the document column to the pane, give the Markdown name priority, retain full location disclosure and let wrapped commands scroll locally in short splits. Preserve direct mode, saving and media actions. [Adjustment owners](ui.md#adjust-document-continuity) · [Measured comparisons](document-desk-refinement/dd-2a/Gallery.html)
 
 Product approved the completed desk adoption, verification and final drag-collapse and reopening behavior at `bb616fb`. A4 and EX-RAIL retain independent rail and split geometry. [Desk review, captures and qualifications](phase-7/implementation-7-2/README.md#final-rail-gesture)
 
