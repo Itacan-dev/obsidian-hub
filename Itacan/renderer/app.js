@@ -37,6 +37,11 @@ let library, state, documents, layout, screen;
 let navigating = false;
 let recovering = false;
 
+function receiveWork(next) {
+  state=next;
+  documents?.refreshSaving();
+}
+
 const ctx = {
   get library() { return library; },
   get dashboardWorkspace() { return mode==='folder' ? screen?.owner : undefined; },
@@ -54,7 +59,7 @@ const ctx = {
     const previousOath = state?.oath;
     // Even an event or layout write may reconcile a due or ending Plan.
     const transition=state?.plan?.id!==next.plan?.id || previousOath?.id!==next.oath?.id;
-    state = next;
+    receiveWork(next);
     if (group === 'settings' || !group) applyPreferences(state.settings,library.session);
     if(mode==='home' && transition)screen?.refresh?.();
     else screen?.refresh?.(group, action, id);
@@ -98,7 +103,7 @@ const ctx = {
       const owner=data.owner || data.path || state.tasks.find(t=>t.id===data.id)?.owner;
       ctx.observeWorkspace(owner);
     }
-    if (group === 'layout' && mode!=='home') state = next;
+    if (group === 'layout' && mode!=='home') receiveWork(next);
     else ctx.install(next, group, action, data.id);
     return next;
   }, () => state),
@@ -132,14 +137,26 @@ const ctx = {
   },
   async changeFile(from, parent, name, trash = false) {
     const affected = [...documents.open.values()].filter(b => b.path === from || b.path.startsWith(from + '/'));
-    await Promise.all(affected.map(b => b.pending));
     if (trash && !await documents.allowClose(affected)) return false;
     const session=library.session;
-    const moved=await api.moveItem(session,from,parent,name,trash);
-    if(session!==library?.session)return false;
-    if(mode==='home')ctx.install(moved,'files');
-    else state=moved;
-    documents.relocate(from, trash ? '' : parent + '/' + name);
+    for (const buffer of affected) {
+      buffer.moving=true;
+      clearTimeout(buffer.timer);
+    }
+    try {
+      await Promise.all(affected.map(buffer=>buffer.settle()));
+      const moved=await api.moveItem(session,from,parent,name,trash);
+      if(session!==library?.session)return false;
+      if(mode==='home')ctx.install(moved,'files');
+      else receiveWork(moved);
+      await documents.relocate(from, trash ? '' : parent + '/' + name);
+    } finally {
+      for (const buffer of affected) {
+        buffer.moving=false;
+        buffer.refreshSaving();
+        buffer.scheduleSave();
+      }
+    }
     if (screen?.syncDesk) {screen.dispose();screen=null;}
     if (state.lastLayout) layout = null;
     library = (await api.home()).library;
@@ -249,6 +266,7 @@ async function navigate(route) {
           recovering = false;
         } catch(error) {
           recovering = true;
+          documents?.refreshSaving();
           if (changed) {state = null; documents = null; layout = null;}
           screen?.dispose?.();
           screen = recoveryView(library,error,ctx.chooseLibrary);
@@ -260,27 +278,29 @@ async function navigate(route) {
         applyPreferences(state.settings,library.session);
         if (changed || !documents) {
           ctx.fileClipboard = null;
-          documents = new Documents(library.session,()=>state?.settings?.saveMode !== 'manual');
+          const session=library.session;
+          documents = new Documents(session,()=>state?.settings?.saveMode !== 'manual',
+            path=>session===library?.session && !recovering && allowed(path));
           startReportSession(documents);
           layout = null;
-        }
+        } else documents.refreshSaving();
       }
       route = { kind: 'home' };
       next = homeView(library, ctx);
     } else if (route.kind === 'folder') {
       if(route.fromDesk){
-        state=await api.work(library.session);
+        receiveWork(await api.work(library.session));
         if(!allowed(route.workspace))throw Error('This workspace is outside the active Oath.');
         if(!allowed(route.path) || ctx.workspaces.contextFor(route.path,route.workspace)!==route.workspace)route.path=route.workspace;
       }
       const owner = ctx.workspaces.contextFor(route.path,route.workspace);
       route.workspace = owner;
       if (screen?.owner === owner) {
-        if (route.refreshTree) state=await api.work(library.session);
+        if (route.refreshTree) receiveWork(await api.work(library.session));
         await screen.openFolder(route.path, route);
         next = screen;
       } else {
-        if(!route.fromDesk)state=await api.work(library.session);
+        if(!route.fromDesk)receiveWork(await api.work(library.session));
         next = await workspaceView(library, route.path, ctx, route);
       }
     }
@@ -381,7 +401,7 @@ api.onRequestClose(async () => {
     for (const modal of [...document.querySelectorAll('dialog[open]')].reverse()) {
       if (modal.open && !await modal.dismissForExit?.()) return api.answerClose(false);
     }
-    if (documents && !await documents.allowClose([...documents.open.values()].filter(buffer=>allowed(buffer.path)))) return api.answerClose(false);
+    if (documents && !await documents.allowClose()) return api.answerClose(false);
     if (screen?.snapshot) {
       const captured=screen.snapshot();
       if(oathLayouts.allowsLayout(state,captured) && JSON.stringify(captured)!==JSON.stringify(state.lastLayout))await ctx.presets.remember({layout:captured});
@@ -392,6 +412,7 @@ api.onRequestClose(async () => {
       const pending=pendingWorkspaces(ctx,day).filter(allowed);
       if (pending.length && !await progressEditor(ctx,day,null,{pending})) return api.answerClose(false);
     }
+    await documents?.protectRestricted();
     await api.answerClose(true);
   } catch(error){report(error);await api.answerClose(false);}
   finally { navigating = false; frame.inert = false; }

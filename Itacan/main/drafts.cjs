@@ -1,7 +1,7 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const { createHash } = require('node:crypto');
-const { atomicReplace, validName, formerResearchRoot, researchRoot } = require('./library.cjs');
+const { atomicReplace, intendedRevision, validName, formerResearchRoot, researchRoot } = require('./library.cjs');
 const { regularText } = require('./recovery.cjs');
 
 class DeviceDrafts {
@@ -64,13 +64,17 @@ class DeviceDrafts {
     this.queue = result.catch(()=>{});
     return result;
   }
-  put(library,relative,draft) {
+  put(library,relative,draft,authorize) {
     const file = this.file(library,relative);
     const write = async () => {
+      // Session or scope may have changed while waiting for the device queue.
+      authorize?.();
       if (draft === null) return fs.rm(file,{force:true});
       if (typeof draft?.text !== 'string' || typeof draft.revision !== 'string') throw Error('Invalid recovery draft.');
       await fs.mkdir(this.directory,{recursive:true});
-      await atomicReplace(file,JSON.stringify({path:relative,root:library.root,text:draft.text,revision:draft.revision}),0o600);
+      const record={path:relative,root:library.root,text:draft.text,revision:draft.revision,
+        intendedRevision:intendedRevision(draft.text,draft.format)};
+      await atomicReplace(file,JSON.stringify(record),0o600,authorize);
     };
     return this.enqueue(write);
   }

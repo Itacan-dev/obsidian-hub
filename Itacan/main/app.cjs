@@ -267,13 +267,17 @@ async function start() {
     return readFilePreview(selected,file,()=>library === selected && generation === scopeGeneration &&
       !!work?.latest && oathAllows(work.latest,file));
   });
-  handle('get-draft',(id,file)=>drafts.get(checked(id,file),file));
+  handle('get-draft',async(id,file)=>{
+    const value=await drafts.get(checked(id,file),file);
+    checked(id,file);
+    return value;
+  });
   handle('document-link',async(id,file)=>{
     const target=await current(id).researchLinkPath(file);
     checked(id,target);
     return target;
   });
-  handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft));
+  handle('put-draft',(id,file,draft)=>drafts.put(checked(id,file),file,draft,()=>checked(id,file)));
   handle('document-path',async (id,file,requireReadable)=>{
     const selected = checked(id,file);
     const resolved=await selected.documentPath(file);
@@ -331,8 +335,17 @@ async function start() {
     const markers=await explorerPlanRelevance(visibleWork(work.latest),selected,workspace);
     return library===selected && generation===scopeGeneration ? markers : [];
   });
-  handle('create', (id, parent, name, kind, text) => createItem(currentWork(id), parent, name, kind, text));
-  handle('read-note', (id, file) => readableSource(id,file).readNote(file));
+  handle('create', (id, parent, name, kind, text, source) => createItem(currentWork(id), parent, name, kind, text, source));
+  handle('read-note', async (id,file) => {
+    const record=await readableSource(id,file).readNote(file);
+    readableSource(id,file);
+    return record;
+  });
+  handle('verify-note', async (id,file,text,format) => {
+    const result=await checked(id,file).verifyNote(file,text,format);
+    checked(id,file);
+    return result;
+  });
   handle('resolve-layout', (id, layout) => {
     const selected = current(id);
     if (!work?.latest || !allowsLayout(work.latest,layout)) throw Error('This preset includes content outside the active Oath.');
@@ -344,7 +357,7 @@ async function start() {
     if (problem) throw Error(problem);
   });
   handle('save-note', (id, file, text, revision) => saveDocument(currentWork(id), file, text, revision,
-    ()=>win.webContents.send('library-notice','Note saved. Its activity record could not be updated.')));
+    ()=>win.webContents.send('library-notice','Note saved. Its activity record could not be updated.'),()=>checked(id,file)));
   handle('web-link', async value => {
     checkExternal();
     const url = new URL(value);

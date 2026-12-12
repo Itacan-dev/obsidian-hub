@@ -145,11 +145,11 @@ export function confirmAction(title, description, label, {destructive = false, s
   return showDialog({ title, description, signal, actions: [{ label: 'Cancel', value: false }, { label, value: true, primary: true, appearance: destructive ? 'destructive-confirmation' : 'primary' }] });
 }
 
-export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit) {
+export async function askName(title, initial = '', submitLabel = initial ? 'Save copy' : 'Create', onSubmit, signal) {
   const input = field(document.createDocumentFragment(), 'Name', 'text', initial);
   input.required = true;
   input.maxLength = 180;
-  const answer = showDialog({ title, symbol:'windowName', content: input.parentElement, actions: [
+  const answer = showDialog({ title, signal, symbol:'windowName', content: input.parentElement, actions: [
     { label: 'Cancel', value: null },
     { label: submitLabel, value: true, primary: true, run: onSubmit && (() => onSubmit(input.value.trim())) }
   ] });

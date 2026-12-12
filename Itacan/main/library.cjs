@@ -11,6 +11,15 @@ const imageTypes = { '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/
 const canOpenAttachment = name => !!imageTypes[path.extname(name).toLowerCase()] || /\.pdf$/i.test(name);
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
 
+// Use the original byte format for both replacement and lost-reply verification.
+function noteBytes(text, {bom, newline}) {
+  return Buffer.from((bom ? '\ufeff' : '') + text.replace(/\r\n|\r|\n/g, newline));
+}
+
+function intendedRevision(text,format) {
+  if (typeof format?.bom==='boolean' && ['\n','\r\n'].includes(format.newline)) return digest(noteBytes(text,format));
+}
+
 function validName(value) {
   if (typeof value !== 'string' || !value || value.length > 180 || value !== value.trim() ||
       /^[.]/.test(value) || /[. ]$/.test(value) || /[<>:"/\\|?*\u0000-\u001f]/.test(value) ||
@@ -222,17 +231,23 @@ class Library {
     return { path: this.relativePath(file), text, revision: digest(bytes), bom, newline: text.includes('\r\n') ? '\r\n' : '\n' };
   }
 
-  saveNote(relative, text, revision) {
+  async verifyNote(relative,text,format) {
+    const {revision} = await this.readNote(relative);
+    return {revision, matches:revision===intendedRevision(text,format)};
+  }
+
+  saveNote(relative, text, revision, authorize) {
     const write = async () => {
       if (typeof text !== 'string') throw Error('Invalid note text.');
       const file = await this.notePath(relative);
       const before = await this.readNote(relative);
       const changed = () => Error('This note changed on disk. Save a copy to keep your edits, or reopen the disk version.');
       if (revision !== before.revision) throw changed();
-      const bytes = Buffer.from((before.bom ? '\ufeff' : '') + text.replace(/\r\n|\r|\n/g, before.newline));
+      const bytes = noteBytes(text,before);
       const { mode } = await fs.stat(file);
       await atomicReplace(file, bytes, mode, async () => {
         if (digest(await fs.readFile(await this.notePath(relative))) !== revision) throw changed();
+        authorize?.();
       });
       return digest(bytes);
     };
@@ -242,4 +257,4 @@ class Library {
   }
 }
 
-module.exports = { openLibrary, atomicReplace, confirmReadableFile, imageTypes, validName, researchRoot, formerResearchRoot };
+module.exports = { openLibrary, atomicReplace, intendedRevision, confirmReadableFile, imageTypes, validName, researchRoot, formerResearchRoot };

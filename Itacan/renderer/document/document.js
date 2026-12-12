@@ -31,8 +31,8 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   status.setAttribute('role','status');
   const copy = button('Save a copy', async () => {
     const parts = buffer.path.split('/');
-    const name = await askName('Save a copy', parts.pop().replace(/\.md$/i, '') + ' copy');
-    if (!name) return;
+    const name = await askName('Save a copy', parts.pop().replace(/\.md$/i, '') + ' copy','Save copy',undefined,buffer.access.signal);
+    if (!name || !buffer.available()) return;
     const draft = buffer.text;
     let parent=parts.join('/');
     if(buffer.failed) {
@@ -42,19 +42,30 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
         if(!parent)return;
       }
     }
-    const path = await window.itacan.create(buffer.session,parent,name,'note',draft);
-    if (buffer.text === draft) {
+    if (!buffer.available() || buffer.pending) return;
+    const path = await window.itacan.create(buffer.session,parent,name,'note',draft,buffer.path);
+    if (!buffer.available()) return;
+    if (buffer.text === draft && !buffer.pending) {
       const disk = await window.itacan.readNote(buffer.session, buffer.path).catch(() => null);
+      if (!buffer.available() || buffer.text!==draft || buffer.pending) return;
       if (disk) buffer.reload(disk);
-      else {buffer.saved=draft;buffer.failed=false;buffer.recovered=false;buffer.notify();}
-      await buffer.clearDraft();
+      else {
+        buffer.unconfirmed=null;
+        buffer.copied=draft;
+        buffer.failed='Original unavailable';
+        buffer.recovered=false;
+        buffer.notify();
+      }
+      await buffer.clearDraft().catch(()=>{});
     }
-    await openNote(path, true);
+    if (buffer.available()) await openNote(path, true);
   });
   const reload=button('Reload from disk',async()=>{
-    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload',{destructive:true}))return;
+    if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload',{destructive:true,signal:buffer.access.signal}))return;
+    if (!buffer.available() || buffer.pending) return;
     const draft=buffer.text;
     const record=await window.itacan.readNote(buffer.session,buffer.path);
+    if (!buffer.available() || buffer.pending) return;
     if (draft!==buffer.text) throw Error('The draft changed. Review it before reloading.');
     buffer.reload(record);
     await buffer.clearDraft();
@@ -74,10 +85,12 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       preview.prepend(inlineTitle);
       displayed = buffer.text;
     }
-    save.disabled = !buffer.dirty;
-    status.dataset.state = buffer.failed ? 'error' : buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
-    const message = buffer.failed ? 'Disk conflict or save failure' : buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved';
-    if(status.textContent!==message) status.textContent=message;
+    save.disabled = !buffer.dirty && !buffer.draftError;
+    status.dataset.state = buffer.failed ? 'error' : buffer.draftError || buffer.recovered ? 'warning' : buffer.pending || buffer.dirty ? 'pending' : 'saved';
+    const message = buffer.failed || (buffer.recovered ? 'Recovered draft' : buffer.pending ? 'Saving…' : buffer.dirty ? 'Unsaved changes' : 'Saved');
+    const label = buffer.draftError ? message + ' · ' + buffer.draftError : message;
+    if(status.textContent!==label) status.textContent=label;
+    copy.disabled = reload.disabled = !!buffer.pending;
     copy.hidden = !buffer.failed;
     reload.hidden = !buffer.failed;
   }

@@ -228,11 +228,12 @@ async function fileText(work, { id, ids = id ? [id] : [], quick, text, folder, n
   });
   return { state:await work.transaction(), saved };
 }
-async function createItem(work,parent,name,kind,text) {
+async function createItem(work,parent,name,kind,text,copySource) {
   if (typeof parent === 'string' && parent.toLowerCase() === 'projects') throw Error('Choose a category in Create project.');
   let created;
   await work.transaction(async state => {
     checkScope(state,parent);
+    if (copySource) checkScope(state,copySource);
     created = await work.library.create(parent,name,kind,text);
     if (kind !== 'note') return;
     recordActivity(state,'created',created);
@@ -242,14 +243,14 @@ async function createItem(work,parent,name,kind,text) {
   });
   return created;
 }
-async function saveDocument(work,file,text,revision,onActivityError = () => {}) {
+async function saveDocument(work,file,text,revision,onActivityError = () => {},authorize) {
   let saved;
   let entered=false;
   try {
     await work.transaction(async state => {
       entered=true;
       checkScope(state,file);
-      saved = await work.library.saveNote(file,text,revision);
+      saved = await work.library.saveNote(file,text,revision,authorize);
       recordActivity(state,'edited',file);
     });
   } catch (error) {
@@ -257,7 +258,7 @@ async function saveDocument(work,file,text,revision,onActivityError = () => {}) 
     // saveNote still requires the caller's exact document revision on disk.
     if (!entered && error instanceof SyntaxError && work.latest && revision) {
       checkScope(work.latest,file);
-      saved=await work.library.saveNote(file,text,revision);
+      saved=await work.library.saveNote(file,text,revision,authorize);
     }
     if (!saved) throw error;
     onActivityError(error);
