@@ -1,6 +1,6 @@
 # Approved four-batch Tasks strategy
 
-The [Product register](decisions.md) governs scope. Product approved [T0](t0/README.md) and its verification at `54d05af` and [T1](t1/README.md) at `faf8cf3`. T2 is authorized including the 6/4 list calibration. Stop for review before T3.
+The [Product register](decisions.md) governs scope. Product approved [T0](t0/README.md) and its verification at `54d05af` and [T1](t1/README.md) at `faf8cf3`. [T2](t2/README.md) implements the approved 6/4 list calibration and collection decisions. Stop for review before T3.
 
 | Batch | Boundary and dependency |
 |---|---|

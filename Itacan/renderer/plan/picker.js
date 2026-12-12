@@ -92,7 +92,7 @@ export async function planPicker(ctx, plan, relink, addLocal) {
       refreshSelection();
     },{appearance:'quiet',variant:'plan-pick-row'});
     control.setAttribute('aria-label', label);
-    const context = planItem(ctx,{kind,ref,label});
+    const context = planItem(ctx,{kind,ref,label},{candidate:true});
     context.id = 'pick-context-'+crypto.randomUUID();
     status.id = 'pick-status-'+crypto.randomUUID();
     control.setAttribute('aria-describedby',context.id+' '+status.id);

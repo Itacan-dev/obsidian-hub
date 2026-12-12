@@ -19,6 +19,8 @@ Product approved the [four-batch sequence](strategy.md) and the selections below
 | T2 | **45A, 45.1B, 46B, 47B, 48A** | Keep compact spacing and omissions, suppress executing Plan stripes as specified below, omit redundant expanded membership, show passive importance on current candidates and keep Planner source access without inline completion. |
 | T3 | **20B, 35A, 36A, 37A, 38A, 39A, 40B, 41D, 42B, 43A** | Contextual reorder/remove with reserved space and a non-hover alternative, existing window identity and card, aligned live input, free entry order, clearer location cue, 32 px command trial, date/time anatomy below, multiline step readback and one body scroll. |
 
+**T2 implementation for review.** [Matched widths and verification](t2/README.md) use 880 px provisionally for the expanded collection. The 6/4 padding is approved. Decisions 24D and 45.1B supersede the Phase 6.3c individual compact Plan mark. Use the existing accent lane for the In Plan collection and one rail per executing card. Keep passive importance only for applicable Add to Plan task choices, with no dates or counts in that candidate caption. Oath selection and Planner keep their existing purposes.
+
 ### Superseding instructions
 
 - **18C · Clarification.** Use official Lucide `circle` for unchecked steps and `circle-check` for completed steps. Map each state independently (`taskStepOpen`, `taskStepDone`). A native input owns state, labels, focus and keyboard actions. Only steps use this visual exception. Parent tasks retain native squares. The 16 px SVG size is independent of the 24 px target. No custom geometry.

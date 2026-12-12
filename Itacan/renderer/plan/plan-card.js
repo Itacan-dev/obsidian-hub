@@ -1,5 +1,6 @@
 import {el,button,icon,quietIconCommand} from '../ui/elements.js';
 import {taskDates,taskRoute} from '../tasks/task-presentation.js';
+import {renderTaskRoute,taskHeading,taskIndicator} from '../tasks/task-face.js';
 import {projectImage,resourceImage} from '../workspace/artwork.js';
 import {workspaceName} from '../workspace/context.js';
 
@@ -67,7 +68,7 @@ export function planCard(plan,{title=planTitle(plan),expanded=true,onToggle,onTi
 }
 
 // The same noninteractive identity sits inside a select button or a read-only item.
-export function planItem(ctx,entry,{historical=false}={}) {
+export function planItem(ctx,entry,{historical=false,candidate=false}={}) {
   const item=el('span','plan-item-identity'),lines=el('span','plan-item-caption');
   const task=entry.kind==='task' && !historical && ctx.tasks.find(entry.ref);
   let marker,detail=entry.route || entry.ref.split('/').slice(0,-1).join(' / ');
@@ -76,6 +77,19 @@ export function planItem(ctx,entry,{historical=false}={}) {
     const done=historical?entry.done:task?.done;
     marker=el('span','plan-task-state',done?'✓':'');
     marker.setAttribute('aria-hidden','true');
+    if(candidate && task && !entry.missing){
+      const source=el('small','muted'),route=taskRoute(task);
+      item.classList.add('task-candidate');
+      if(task.importance)item.append(taskIndicator(task.importance));
+      lines.append(taskHeading(el('span','type-body',label)));
+      if(route.segments.length){
+        renderTaskRoute(source,route);
+        lines.append(source);
+      }
+      item.setAttribute('aria-label',[task.importance,route.full].filter(Boolean).join(' · '));
+      item.append(marker,lines);
+      return item;
+    }
     const state=done==null?'Completion unknown':done?'Completed':'Open';
     const route=task && taskRoute(task).full;
     const dates=task && taskDates(task,new Date()).dateLines.join(' · ');

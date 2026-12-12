@@ -17,7 +17,7 @@ function dateLabel(day,time,now,{relative=false,year=false}={}) {
   return label+(time?', '+time:'');
 }
 
-export function taskDates(task,now) {
+export function taskDates(task,now,{groupedDue=false}={}) {
   const future=!task.done && instant(task.start,task.startTime)>now;
   const overdue=!task.done && !future && instant(task.due,task.dueTime,true)<now;
   const dateLines=[];
@@ -31,7 +31,8 @@ export function taskDates(task,now) {
       dateLines.push(dateLabel(task.start,task.startTime,now,{year})+' → '+dateLabel(task.due,task.dueTime,now,{year}));
     }
   }else if(future) dateLines.push('Starts '+dateLabel(task.start,task.startTime,now));
-  else if(task.due) dateLines.push((overdue?'Overdue ':'Due ')+dateLabel(task.due,task.dueTime,now,{relative:true}));
+  else if(task.due) dateLines.push(groupedDue ? dateLabel(task.due,task.dueTime,now) :
+    (overdue?'Overdue ':'Due ')+dateLabel(task.due,task.dueTime,now,{relative:true}));
   const full=[['start','Start'],['due',overdue?'Due (overdue)':'Due']]
     .filter(([key])=>task[key]).map(([key,label])=>label+' '+[task[key],task[key+'Time']].filter(Boolean).join(' '));
   return {dateLines,full:full.join(' · '),overdue};

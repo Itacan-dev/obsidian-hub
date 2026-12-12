@@ -34,14 +34,43 @@ function descriptionPreview(info,description){
   });
 }
 
-// The caller owns title editing, navigation and writes. The face owns their placement.
-export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=false,editLocation,openLocation}) {
-  const row=el('div','task-row'),entry=el('div','task-row-title'),heading=el('div','task-heading-text');
-  heading.append(title);entry.append(checkTarget(check),heading);
-  const meta=el('div','task-row-meta');
-  row.append(entry,meta);
+// The picker can use the same title, route and mark without mounting live controls.
+export function taskHeading(title,check) {
+  const entry=el('span','task-row-title'),heading=el('span','task-heading-text');
+  if(check)entry.append(checkTarget(check));
+  heading.append(title);entry.append(heading);
+  return entry;
+}
+
+export function taskIndicator(importance) {
   const stripe=el('span','task-necessity');
   stripe.setAttribute('role','img');
+  stripe.dataset.importance=importance;stripe.title=importance;
+  stripe.setAttribute('aria-label',importance);
+  return stripe;
+}
+
+export function renderTaskRoute(source,{segments,full},editable=false) {
+  source.classList.add('task-row-location');
+  source.replaceChildren();
+  if(editable)source.append(icon('folder'));
+  if(segments.length>1){
+    const prefix=el('span','task-route-prefix');
+    for(const name of segments.slice(0,-1)){
+      prefix.append(el('span','task-route-part',name),icon('discloseClosed'));
+    }
+    source.append(prefix);
+  }
+  if(segments.length)source.append(el('span','task-route-part',segments.at(-1)));
+  source.title=full;source.setAttribute('aria-description',full);
+}
+
+// The caller owns title editing, navigation and writes. The face owns their placement.
+export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=false,showImportance=true,groupedDue=false,editLocation,openLocation}) {
+  const row=el('div','task-row'),entry=taskHeading(title,check);
+  const meta=el('div','task-row-meta');
+  row.append(entry,meta);
+  let stripe;
   const date=el('small','task-row-date muted');
   date.setAttribute('role','note');
   const description=el('p','task-description multiline');
@@ -55,35 +84,28 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
   descriptionPreview(info,description);
   const action=editLocation || (task.location && openLocation);
   const source=action?button('',action,{appearance:'quiet',variant:'type-meta'}):el('small','muted');
-  source.classList.add('task-row-location');
   function location() {
     const route=taskRoute(task,owner);
-    const segments=route.segments.length?route.segments:editLocation?[task.owner?.split('/').at(-1) || 'Choose workspace']:[];
-    source.replaceChildren();
-    if(editLocation)source.append(icon('folder'));
-    if(segments.length>1){
-      const prefix=el('span','task-route-prefix');
-      for(const name of segments.slice(0,-1)){
-        prefix.append(el('span','task-route-part',name),icon('discloseClosed'));
-      }
-      source.append(prefix);
+    if(!route.segments.length && editLocation)route.segments.push(task.owner?.split('/').at(-1) || 'Choose workspace');
+    if(!route.segments.length){
+      source.remove();
+      if(route.full)title.setAttribute('aria-description',route.full);
+      return;
     }
-    if(segments.length)source.append(el('span','task-route-part',segments.at(-1)));
-    source.title=route.full;source.setAttribute('aria-description',route.full);
+    renderTaskRoute(source,route,!!editLocation);
     if(action) source.setAttribute('aria-label',editLocation?'Task location':'Location');
     else {source.setAttribute('role','note');source.setAttribute('aria-label',route.full);source.tabIndex=0;}
-    if(segments.length){if(meta.firstChild!==source)meta.prepend(source);}
-    else source.remove();
+    if(meta.firstChild!==source)meta.prepend(source);
   }
   function refresh() {
     row.classList.toggle('is-completed',!!task.done);
-    if(task.importance){
-      stripe.dataset.importance=task.importance;stripe.title=task.importance;
-      stripe.setAttribute('aria-label',task.importance);
-      if(!stripe.parentNode)row.prepend(stripe);
-    }else stripe.remove();
+    if(showImportance && stripe?.dataset.importance!==task.importance){
+      stripe?.remove();
+      stripe=task.importance?taskIndicator(task.importance):null;
+      if(stripe)row.prepend(stripe);
+    }
     if(compactPlan)return;
-    const dates=taskDates(task,now);
+    const dates=taskDates(task,now,{groupedDue});
     if(dates.dateLines.length){
       date.replaceChildren(...dates.dateLines.map((line,i)=>el('span',!i && dates.overdue?'is-overdue':'',line)));
       date.title=dates.full;date.setAttribute('aria-label',dates.full);
@@ -106,11 +128,17 @@ export function taskCheck(label,checked) {
   return control;
 }
 
+export function taskSummary(progress) {
+  const summary=el('summary');
+  summary.append(icon('discloseClosed'),icon('discloseOpen'),progress);
+  return summary;
+}
+
 export function taskChecklist() {
-  const root=el('details','task-row-steps'),summary=el('summary'),list=el('div','task-step-list');
+  const root=el('details','task-row-steps'),list=el('div','task-step-list');
   const progress=el('span');
   progress.setAttribute('aria-live','polite');
-  summary.append(icon('discloseClosed'),icon('discloseOpen'),progress);
+  const summary=taskSummary(progress);
   root.append(summary,list);
   function count(steps) {
     const label=steps.length ? steps.filter(s=>s.done).length+' of '+steps.length+(steps.length===1?' step':' steps') : 'Add steps';

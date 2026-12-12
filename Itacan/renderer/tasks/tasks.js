@@ -3,7 +3,7 @@ import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {addToCurrentPlan} from '../plan/plan-actions.js';
 import { confirmAction } from '../ui/dialog.js';
 import { onContext } from '../ui/menu.js';
-import {taskCheck,taskChecklist,taskFace,taskStep} from './task-face.js';
+import {taskCheck,taskChecklist,taskFace,taskStep,taskSummary} from './task-face.js';
 import {chooseTaskLocation,taskEditor} from './task-editor.js';
 import {panelTaskGroups,taskPriorities} from './task-presentation.js';
 export {taskEditor};
@@ -24,7 +24,7 @@ function showCompletion(row,task,request){
   });
 }
 
-export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group,compactPlan=false}={}) {
+export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskPriorities(ctx),now=new Date(),group,planView}={}) {
   const session=ctx.library.session,key=session+':'+task.id;
   function syncCompletion(){
     if(ctx.library?.session!==session)return;
@@ -53,7 +53,10 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
   }
   const check=liveCheck((task.done?'Reopen ':'Complete ')+task.title,task);
   const title=button(task.title,edit,{appearance:'quiet',variant:'type-body'});
-  const {row,meta:metadata}=taskFace(task,{title,check,owner,now,compactPlan,openLocation});
+  const compactPlan=planView==='compact',planCollection=!!planView || group==='In Plan';
+  const {row,meta:metadata}=taskFace(task,{title,check,now,compactPlan,openLocation,
+    showImportance:!planCollection,groupedDue:group?.startsWith('Due date/'),
+    owner:group?.startsWith('Workspace/')?task.owner:owner});
   row.dataset.id=task.id;
   async function edit() {
     const host=row.closest('.panel,dialog');
@@ -95,11 +98,11 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
   }
   if (task.missingLocation || task.missingOwner) metadata.append(button('Relink',relink,{appearance:'quiet',variant:'type-meta'}));
   const inPlan=!task.done && priorities.plan.has(task.id),bound=!task.done && priorities.selected.has(task.id);
-  const showPlan=inPlan && !compactPlan && group!=='In Plan';
+  const showPlan=inPlan && !planCollection;
   if(bound || showPlan){
     const label=[bound?'Oath':'',showPlan?'In Plan':''].filter(Boolean).join(' · ');
     const mark=el('small','task-relevance',label);
-    mark.title=[bound?'Selected for this Oath':'',inPlan && !compactPlan?'Included in the active Plan':''].filter(Boolean).join(' · ');
+    mark.title=[bound?'Selected for this Oath':'',showPlan?'Included in the active Plan':''].filter(Boolean).join(' · ');
     metadata.append(mark);
   }
   onContext(row,()=>{
@@ -136,10 +139,15 @@ export function replaceTaskRow(ctx,task,previous,active = document.activeElement
     if (matching) matching.open = true;
   }
   if(previous.querySelector('.task-description-toggle[aria-expanded=true]')) row.querySelector('.task-description-toggle')?.click();
-  const controls = 'input, button, summary, .task-row-location[tabindex]';
-  const index = [...previous.querySelectorAll(controls)].indexOf(active);
+  // Regrouping can add or remove a route before the checklist.
+  let focus;
+  if(previous.contains(active)){
+    const controls=active.matches('.task-row-location')?'.task-row-location':active.localName;
+    const index=[...previous.querySelectorAll(controls)].indexOf(active);
+    focus=row.querySelectorAll(controls)[index] || row.querySelector('.task-row-title .button.type-body');
+  }
   previous.replaceWith(row);
-  return {row, focus:row.querySelectorAll(controls)[index]};
+  return {row,focus};
 }
 export function taskPanel(ctx,owner,source,projectOrder) {
   const root = el('section','panel work-panel bounded-panel');
@@ -204,23 +212,24 @@ export function taskPanel(ctx,owner,source,projectOrder) {
         section=el(disclosure?'details':'section','task-partition');
         section.dataset.taskGroup=key;
         if(disclosure){
-          section.append(el('summary'));
+          section.append(taskSummary(el('span')));
           section.open=disclosures.get(key) || false;
-        }else if(label!=='Open') section.append(el('h3','type-section',label));
+        }else if(key!=='Open') section.append(el('h3','type-section',label));
         section.append(el('div','task-group-rows'));
       }
       if(section!==collection.children[i]) collection.insertBefore(section,collection.children[i] || empty);
       sections.delete(key);
       if (key==='Oath') section.firstElementChild.textContent=priorities.oath?.condition==='tasks'?'Required for this Oath':'Pinned for this Oath';
       const summary = section.querySelector(':scope > summary');
-      if (summary) summary.textContent = label+' ('+tasks.length+')';
+      if (summary) summary.lastElementChild.textContent = label+' ('+tasks.length+')';
       const rows=section.lastElementChild;
       for (const [index,task] of tasks.entries()) {
         const previous = existing.get(task.id);
         existing.delete(task.id);
         let row = previous;
         // A mode change replaces the list presentation, preserving live row controls and disclosures.
-        if (!row || prior===collection && (!changedId || changedId === task.id)) {
+        if (row?.closest('[data-task-group]')?.dataset.taskGroup!==key ||
+            prior===collection && (!changedId || changedId === task.id)) {
           const replacement = replaceTaskRow(ctx,task,previous,active,{owner,priorities,now,group:key});
           row = replacement.row;
           if (replacement.focus) nextFocus = summary && !section.open ? summary : replacement.focus;

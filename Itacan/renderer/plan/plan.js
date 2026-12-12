@@ -34,7 +34,9 @@ function entryList(ctx,plan,{edit=false,historical=false,card=false,compactPlan=
     row.dataset.entry = entry.id;
     const task=entry.kind==='task' && ctx.tasks.find(entry.ref);
     const permitted=task ? ctx.allowsTask?.(task)!==false : ctx.allowsPath?.(entry.ref)!==false;
-    if(task && execute && permitted) row.append(taskRow(ctx,task,refresh,{compactPlan}));
+    if(task && execute && permitted && !entry.missing) row.append(taskRow(ctx,task,refresh,{
+      planView:card?(compactPlan?'compact':'expanded'):undefined
+    }));
     else {
       const open=button(card?'':entry.label,async()=>{
         await before();
@@ -242,7 +244,7 @@ export function planPanel(ctx) {
     if(changedTask && !expanded){
       const previous=[...compactList.querySelectorAll('.task-row')].find(row=>row.dataset.id===changedTask);
       const task=ctx.tasks.find(changedTask);
-      if(previous && task){replaceTaskRow(ctx,task,previous,document.activeElement,{compactPlan:true}).focus?.focus({preventScroll:true});return;}
+      if(previous && task){replaceTaskRow(ctx,task,previous,document.activeElement,{planView:'compact'}).focus?.focus({preventScroll:true});return;}
     }
     const focus=document.activeElement,within=body.contains(focus);
     const focusedKey=focus?.closest('[data-plan-key]')?.dataset.planKey;

@@ -19,15 +19,28 @@
   --task-guide-color:var(--line);
   --task-route-gap:.25em;
 }
+.task-list {
+  --task-list-padding:6px;
+  --task-expanded-width:880px;
+}
+:root[data-density="Compact"] .task-list {--task-list-padding:var(--s1);}
+.task-collection[data-presentation="expanded"] {max-inline-size:var(--task-expanded-width);margin-inline:auto;}
 .task-row {
   --task-content-inset:calc(var(--task-target) + var(--task-row-column-gap));
-  --task-padding:var(--list-row-padding);
+  --task-padding:var(--task-list-padding,var(--list-row-padding));
   container:task / inline-size;
   position:relative;min-inline-size:0;flex:1 1 100%;padding:var(--task-padding) 0 var(--task-padding) var(--task-row-inset);
 }
 .task-group-rows > .task-row + .task-row {border-block-start:var(--task-row-separator-width) solid var(--task-row-separator-color);}
 .task-partition + .task-partition {border-block-start:var(--separator-width) solid var(--line);padding-block-start:var(--s2);}
 .task-partition > h3 {margin:var(--s1) 0;}
+.task-partition[data-task-group="In Plan"] > h3 {color:var(--accent-text);}
+.task-partition[data-task-group="In Plan"] > .task-group-rows {position:relative;}
+/* Paint above sibling rules in the existing indicator lane. */
+.task-partition[data-task-group="In Plan"] > .task-group-rows::after {
+  content:"";position:absolute;inset-block:0;inset-inline-start:0;pointer-events:none;
+  inline-size:var(--task-indicator-width);border-radius:var(--task-indicator-radius);background:var(--accent-indicator);
+}
 @media (hover:hover) {
   .task-row[data-id]:hover {background:var(--task-row-hover);}
 }
@@ -55,7 +68,7 @@
 .task-row-meta,.task-description {margin-inline-start:var(--task-content-inset);}
 .task-row-meta {display:flex;align-items:center;flex-wrap:wrap;gap:0 var(--s2);overflow-wrap:anywhere;}
 .task-row-meta .button {min-inline-size:0;max-inline-size:100%;padding:0;min-block-size:var(--check-target-min);color:var(--muted);}
-.task-row-meta .task-row-location {
+.task-row-meta .task-row-location,.task-candidate .task-row-location {
   display:inline-flex;justify-content:start;gap:var(--task-route-gap);min-inline-size:0;max-inline-size:100%;text-align:start;
 }
 .task-row-location .icon {inline-size:.8em;block-size:.8em;}
@@ -65,9 +78,9 @@
 /* Allocate the destination's intrinsic width first. Only the editor adds a leading folder. */
 .task-row-location:has(.task-route-prefix) {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,max-content);}
 .task-preview .task-row-location:has(.task-route-prefix) {display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,max-content);}
-.task-row-location:focus-visible {overflow-wrap:anywhere;}
-.task-row-location:focus-visible > .task-route-prefix,.task-row-location:focus-visible > .task-route-part {display:none;}
-.task-row-location:focus-visible::after {content:attr(title);min-inline-size:0;grid-column:1/-1;}
+:is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location) {overflow-wrap:anywhere;}
+:is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location) > :is(.task-route-prefix,.task-route-part) {display:none;}
+:is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location)::after {content:attr(title);min-inline-size:0;grid-column:1/-1;}
 .task-preview .task-row-location:focus-visible::after {grid-column:2/-1;}
 .task-relevance {color:var(--accent-text);}
 .task-description {margin-block:var(--s1);overflow-wrap:anywhere;}
@@ -82,8 +95,8 @@
 }
 .task-row-steps > summary:hover {color:var(--accent-text);}
 .task-row-steps > summary .icon {justify-self:center;}
-.task-row-steps[open] > summary [data-intent=discloseClosed],
-.task-row-steps:not([open]) > summary [data-intent=discloseOpen] {display:none;}
+:is(.task-row-steps,.task-partition)[open] > summary [data-intent=discloseClosed],
+:is(.task-row-steps,.task-partition):not([open]) > summary [data-intent=discloseOpen] {display:none;}
 .task-step-list {
   --guide-start:calc((var(--task-target) - var(--task-guide-width)) / 2);
   margin-inline-start:var(--guide-start);border-inline-start:var(--task-guide-width) solid var(--task-guide-color);
@@ -122,7 +135,10 @@
   .task-step-list {--task-step-indent:calc(var(--task-target) / 2 + var(--task-guide-width));}
 }
 .work-panel > .field {max-width:12rem;margin-block:var(--s3)}
-.task-partition > summary {cursor:pointer;padding:var(--s2);}
+.task-partition > summary {
+  display:flex;align-items:center;gap:var(--task-row-column-gap);list-style:none;
+  cursor:pointer;padding:var(--s2);overflow-wrap:anywhere;
+}
 .task-form {
   --task-card-inset:12px;
   --task-property-gap:var(--s2);

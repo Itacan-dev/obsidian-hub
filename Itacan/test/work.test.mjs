@@ -9,7 +9,7 @@ import files from '../main/files.cjs';
 import {captureResponse} from '../main/capture-attachment.cjs';
 import {taskInWorkspace} from '../contracts/workspace.cjs';
 import {oathReview} from '../contracts/oath-scope.cjs';
-import {panelTaskGroups,taskDates,taskPriorities} from '../renderer/tasks/task-presentation.js';
+import {panelTaskGroups,taskDates,taskPriorities,taskRoute} from '../renderer/tasks/task-presentation.js';
 
 async function fixture(t) {
   const root = await fs.mkdtemp(path.join(os.tmpdir(), 'itacan-work-'));
@@ -220,6 +220,29 @@ test('only Start and Due affect task dates, sorting and the next refresh outside
   assert.equal(nextChange,+new Date('2026-12-10T12:00:00'));
   assert.deepEqual(taskDates(tasks[0],now),{dateLines:[],full:'',overdue:false});
   assert.equal(taskDates(tasks[2],now).full,'Due (overdue) 2026-12-09');
+});
+
+test('grouped task labels retain physical origins, missing sources and exact due boundaries',()=>{
+  const owner='Projects/Survey',location='Resources/Research/Papers/Data.md';
+  const task={owner,location,start:'2026-12-09',due:'2026-12-10',dueTime:'10:15'};
+  const full='Survey / Research / Papers / Data.md';
+  assert.deepEqual(taskRoute(task,owner),{segments:['Research','Papers','Data.md'],full});
+  assert.deepEqual(taskRoute({owner},owner),{segments:[],full:'Survey'});
+  assert.deepEqual(taskRoute({owner,missingLocation:location},owner),{
+    segments:['Location unavailable'],full:'Location unavailable · '+full});
+  const now=new Date('2026-12-10T10:15:00');
+  const normal=taskDates(task,now),grouped=taskDates(task,now,{groupedDue:true});
+  assert.deepEqual(normal.dateLines,['Due Today, 10:15']);
+  assert.deepEqual(grouped,{...normal,dateLines:['10 Dec, 10:15']});
+  assert.equal(grouped.full,'Start 2026-12-09 · Due 2026-12-10 10:15');
+  const ctx={tasks:{list:()=>[task]},workspaces:{status:()=>'Active'}};
+  const groups=at=>panelTaskGroups(ctx,null,'Due date',null,at,{plan:new Map(),selected:new Set()});
+  const {nextChange,groups:today}=groups(now);
+  assert.equal(nextChange,+now+1);
+  assert.equal(today[0].key,'Due date/Today');
+  assert.equal(groups(new Date(nextChange)).groups[0].key,'Due date/Overdue');
+  assert.deepEqual(taskDates(task,new Date(nextChange),{groupedDue:true}),{
+    dateLines:grouped.dateLines,overdue:true,full:'Start 2026-12-09 · Due (overdue) 2026-12-10 10:15'});
 });
 
 test('folder moves repair nested task, Plan and named layout references', async t => {
