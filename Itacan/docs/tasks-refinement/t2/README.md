@@ -1,5 +1,7 @@
 # Tasks T2 · Collections, executing Plan and passive selection
 
+**Product approved · 12 December 2026.** After reviewing nine screenshots Product approved the implementation, visuals and verification at `d0176cd`. [Final calibration](../decisions.md) adopts the 880 px maximum. The mixed Plan title offset remains a non-blocking observation. Original trials and recommendation follow.
+
 **Product review · 12 December 2026.** [T1 approval](../decisions.md) at `4490fd7` records the reviewed candidate `faf8cf3`. T2 implementation `0d3947f37781e70a6b221101d4d2ac1281cd2666` has renderer tree `a7df9a5275736ac0f30024ee535bde9f9c78c69a`. [Convention registry](../../ui-conventions.md) · [Architecture](../../design-system.md#phase-61-collections-and-task-rows) · [Manual adjustment guide](../../ui.md#adjust-the-tasks-list)
 
 **Recommendation.** Keep the provisional **880 px** expanded maximum. It preserves one line for the long sample title at Standard and Large while keeping the deadline appreciably closer than the wider trial. The approved 6/4 spacing and T1 anatomy are retained. The remaining review concerns the maximum and the rendered collection and selection treatments.

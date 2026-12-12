@@ -1,6 +1,6 @@
 # Itacan verification
 
-**Tasks T2 · Product review.** [Collection, Plan and passive selection evidence](tasks-refinement/t2/README.md) covers the production build at `0d3947f`, 87 domain tests, 13 disposable Electron runs and 81 captures. All four 6/4 spacing comparisons matched the approved T1 trials byte for byte. The expanded maximum remains provisional. Product approved [T1](tasks-refinement/t1/README.md) at `faf8cf3` and [T0](tasks-refinement/t0/README.md) at `54d05af`. Earlier qualifications remain in force.
+**Tasks T2 · Approved.** [Collection, Plan and passive selection evidence](tasks-refinement/t2/README.md) covers the production build at `0d3947f`, 87 domain tests, 13 disposable Electron runs and 81 captures. All four 6/4 spacing comparisons matched the approved T1 trials byte for byte. Product approved `d0176cd`, including the 880 px maximum. Product approved [T1](tasks-refinement/t1/README.md) at `faf8cf3` and [T0](tasks-refinement/t0/README.md) at `54d05af`. Earlier qualifications remain in force.
 
 **Tasks T0 · 49D.** [Audit, verification and eight renderer captures](tasks-refinement/t0/README.md) cover the four retained editor commands, Calendar projections, independent occurrences, evidence and commitments. Original recurrence tests, editor measurements and successor observations below refer to their historical builds. Earlier regression qualifications remain open.
 
