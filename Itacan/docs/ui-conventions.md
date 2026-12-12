@@ -2,9 +2,9 @@
 
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
-## Tasks · T0, T1 and T2 approved · T3 in Product review
+## Tasks · T0–T3 approved
 
-Product approved the [four batches](tasks-refinement/strategy.md), [final selections and calibration](tasks-refinement/decisions.md), T0 implementation and verification at `54d05af` and T1 at `faf8cf3`. [Production evidence](tasks-refinement/t1/README.md) · [Adjustments](ui.md#adjust-the-tasks-list)
+Product approved the [four batches](tasks-refinement/strategy.md), [final selections and calibration](tasks-refinement/decisions.md), T0 implementation and verification at `54d05af`, T1 at `faf8cf3`, T2 at `d0176cd` and T3 at `bc764d4`. [Production evidence](tasks-refinement/t1/README.md) · [Adjustments](ui.md#adjust-the-tasks-list)
 
 | Scope | Current rule and owner |
 |---|---|
@@ -19,9 +19,9 @@ Product approved the [four batches](tasks-refinement/strategy.md), [final select
 | T2 · 47B, 48A / D4, D5 | [Add to Plan](../renderer/plan/picker.js) uses a single selection button per candidate. Its live task caption reuses the title, route and passive importance mark. Keep Make and Review simpler, Planner managerial and historical identities captured. No extra execution controls. |
 | T3 · 20B, 42B / INPUT-06, ICON, BUTTON | Editor-only handle and remove slots keep their space. Reveal for fine hover, row focus or drag. Keep them visible without dependable hover. Executing step labels preserve authored newlines as literal text. Keep the 24 px native targets and 16 px Lucide step glyphs. |
 | T3 · 35A–39A, 43A / D8, E5–E7, INPUT-04 | Add and Edit share the 44 px task identity, 560 px request, framed live face, aligned content-sized title and one scrolling body. The folder route describes the change action and opens the destination picker. Draft in any order and validate on submission. Keep one Add task or Save transaction. |
-| T3 · 40B / SPACE-03, BUTTON | Trial a **32 px local minimum** for the four property commands. Keep 13 px semibold control type at Standard, icons, marks, chevrons and intrinsic growth. Global buttons, fields and footer peers retain their existing sizes. |
+| T3 · 40B / SPACE-03, BUTTON | Keep the approved **32 px local minimum** for the four property commands. Keep 13 px semibold control type at Standard, icons, marks, chevrons and intrinsic growth. Global buttons, fields and footer peers retain their existing sizes. |
 | T3 · 41D / INPUT-05, ICON, BUTTON, TIP | [Native date/time field](../renderer/ui/field.js) places an official calendar or clock over the leading native picker, followed by editable native segments and a separate quiet × for populated or partial fields. Time removal keeps its date. Date removal clears both. Adopt only for Start and Due in Add/Edit task. [Adjustment paths](ui.md#adjust-native-date-and-time-fields) |
-| Review boundary | [T2 renderer evidence](tasks-refinement/t2/README.md) received Product approval at `d0176cd`. The minor mixed Plan title offset remains non-blocking. [T3 evidence](tasks-refinement/t3/README.md) awaits Product review, including the 32 px trial. |
+| Final approval | All four batches and 50 selections are closed. [T3 evidence](tasks-refinement/t3/README.md) supports the 36 px native fields with 16 px picker glyphs, 14 px removal glyphs and two 24 px targets. Preserve responsive stacking, including earlier stacking for enlarged text. Keep this adoption local to the task editor. |
 
 ## Post-Phase 7 reference values
 

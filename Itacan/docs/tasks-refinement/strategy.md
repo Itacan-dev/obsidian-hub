@@ -1,13 +1,13 @@
 # Approved four-batch Tasks strategy
 
-The [Product register](decisions.md) governs scope. Product approved [T0](t0/README.md) and its verification at `54d05af` and [T1](t1/README.md) at `faf8cf3`. Product approved [T2](t2/README.md) at `d0176cd`. [T3](t3/README.md) implements the task editor and first reusable native date and time fields. Await Product review.
+The [Product register](decisions.md) governs scope. Product approved [T0](t0/README.md) and its verification at `54d05af` and [T1](t1/README.md) at `faf8cf3`. Product approved [T2](t2/README.md) at `d0176cd`. [T3](t3/README.md) implements the task editor and first reusable native date and time fields. Product approved its presentation and verification at `bc764d4`. All four batches are complete.
 
 | Batch | Boundary and dependency |
 |---|---|
 | **T0 · Task functionality simplification** | Apply 49D across the writer, editor, collections, Calendar and projections. Prove older records, current tasks, commitment scope and evidence before changing presentation. |
 | **T1 · Shared task anatomy, checklist, interactions and responsive layout** | Use the retained model. Coordinate control alignment, hierarchy and the 170/204 px rail case. Verify actual task, step and draft controls without changing desk geometry. |
 | **T2 · Tasks panel, Plan, grouping and passive representations** | Apply collection spacing and group breaks to the T1 face, then 24D and 45.1B to the appropriate collections. Verify ordinary and executing contexts, picker identity, continuing permissions and historical snapshots independently. |
-| **T3 · Task editor and reusable date/time anatomy** | Keep the existing draft, Add/Save transaction, validation, cancellation, failure recovery and one scroll region. Apply 20B to step actions, 35A–39A to the window and face, 40B to the 32 px command trial, 41D to Start and Due only, 42B to literal step lines and 43A to scrolling. |
+| **T3 · Task editor and reusable date/time anatomy** | Keep the existing draft, Add/Save transaction, validation, cancellation, failure recovery and one scroll region. Apply 20B to step actions, 35A–39A to the window and face, 40B to the approved 32 px property minimum, 41D to Start and Due only, 42B to literal step lines and 43A to scrolling. |
 
 T3 extends [the shared field owner](../../renderer/ui/field.js) and [task editor](../../renderer/tasks/task-editor.js). Verify the [adjustment paths](../ui.md#adjust-destination-windows-and-the-live-task-editor), incomplete segments and keyboard deletion, capture conversions, task eligibility, session and Oath guards. Keep broader adoption outside this batch.
 

@@ -1,5 +1,9 @@
 # T3 · Task editor and reusable date and time fields
 
+**Final Product approval · 12 December 2026.** Product reviewed all ten requested screenshots and approved the implementation, presentation and reported verification at `bc764d4`. Retain the 32 px command minimum and all [final T3 calibration](../decisions.md). The report below preserves the evidence and recommendation at the time of review.
+
+## Original implementation review
+
 **Ready for Product review · 12 December 2026.** Product approved the nine T2 review captures and the final calibration at `d0176cd`. The [T2 approval](../t2/README.md) is recorded in `f01e6df`. T3 implementation `41ecf24b6726365afe38e25fee192ed1d45ef8e6` has renderer tree `4f55e520de37980660d3886607ba96077bd24162`. [Product register](../decisions.md) · [Conventions](../../ui-conventions.md) · [Adjustment guide](../../ui.md#adjust-destination-windows-and-the-live-task-editor) · [All captures, records and drivers](gallery.md)
 
 **Recommendation for 40B.** Retain 32 px for the four property commands. It saves 16 px in the same window and preserves the 13 px semibold captions, 16 px property glyphs, configured marks, disclosure arrows, equal footer buttons and native input height. This calibration awaits Product approval. No native picker substitution or additional product decision was needed for 41D.
