@@ -1,0 +1,9 @@
+# Document Desk refinement
+
+**12 December 2026 · Product approved 14 decisions and seven implementation batches.** Published baseline `62d2c63627e53040ea492696ad6f7e91fd237659`. Work proceeds in the ordinary checkout on `implementation/document-desk-refinement`. Only DD-0A is commissioned. Further batches require separate direction. Consolidation and publication require separate Product authorization.
+
+- [Approved decisions](decisions.md) · [Approved sequence and boundaries](strategy.md)
+- [Historical investigation and integrity checks](investigation/README.md) · [Offline original investigation](investigation/Investigation.html) · [103 original captures](investigation/Gallery.html)
+- [Persistence investigation](investigation/evidence/persistence/persistence.md) · [Navigation and Presets](investigation/evidence/navigation/navigation.md) · [Hub and Obsidian](investigation/evidence/prototype/prototype.md)
+
+The original 13 discussion questions preceded approval. The approved register separates B3.1A root eligibility, bringing the decision count to 14. Approved scope does not imply implementation acceptance. Renderer calibration, Live Preview promotion and publication remain separate reviews.

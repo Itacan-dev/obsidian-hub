@@ -1,0 +1,16 @@
+# Approved implementation sequence
+
+Product approved this sequence on 12 December 2026. Preserve separate implementation and evidence boundaries. Only the first batch is authorized. The [approved register](decisions.md) supersedes the [investigation proposal](investigation/Strategy.md).
+
+| Order | Batch | Scope and review boundary |
+|---|---|---|
+| 1 | DD-0A · Document saving correctness | A1B shared buffer reconciliation, latest draft, Automatic/Manual transitions, failures, conflict, exact uncertain outcomes, authorization and close protection. Keep explicit saving and current modes. Stop for review. |
+| 2 | DD-0B · File-operation integrity | A1B Windows rename-back journal and interrupted move integrity. Preserve safeguards for genuinely different targets. |
+| 3 | DD-1 · Sidebar refinement | B1A, B2A, B3A, B3.1A, B4A, B5A. Measure constrained shared headers, approved root rules and temporary local expansion. |
+| 4 | DD-2A · Document continuity | C1A–C4A functional fixes before restyling. Restore selected tabs, reach clipped commands, retain viewer positions and investigate native drag initiation. |
+| 5 | DD-2B · Document presentation | C1A–C4A integrated surfaces, scoped selection, path and actions, shared menus and media controls. Review geometry in actual renderers. |
+| 6 | DD-3 · Mode and saving controls | A2C and D2A. Apply mode precedence, verify menu access and contextual saving and keep background failures discoverable. |
+| 7 | DD-4 · Live Preview refinement | D1B bounded fidelity with existing foundations. Stop for review if reconstruction is needed. Read remains the initial default until explicit Product acceptance. |
+| Separate final step | Consolidation and publication | Reconcile evidence, outstanding qualifications, implementation and Product approvals before any separately authorized publication. Keep published main unchanged throughout. |
+
+No phase or approval grants permission to start its successor automatically. Do not start Phase 8.
