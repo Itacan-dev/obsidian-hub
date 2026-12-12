@@ -1,10 +1,38 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {agendaHeading} from '../renderer/home/agenda-dates.js';
+import {agendaHeading,monthDays,moveMonth,moveDate} from '../renderer/home/agenda-dates.js';
 import {calendarProjection} from '../renderer/home/calendar-projection.js';
 import {workOperations} from '../renderer/work-operations.js';
 
 const project=(events,now)=>calendarProjection({events,tasks:[],scheduledPlans:[],history:[]},now);
+
+test('Monday grids contain exactly one target per civil day and only in-month targets',()=>{
+  for(const [month,days,weeks,skip] of [['2027-02',28,4,0],['2028-02',29,5,1],['2028-07',31,6,5],['2026-12',31,5,1]]){
+    const grid=monthDays(month+'-01');
+    assert.equal(grid.length,weeks);
+    assert.ok(grid.every(week=>week.length===7));
+    const cells=grid.flat();
+    assert.equal(cells.findIndex(Boolean),skip);
+    assert.deepEqual(cells.filter(Boolean),Array.from({length:days},(_,i)=>month+'-'+String(i+1).padStart(2,'0')));
+    assert.ok(cells.slice(skip+days).every(day=>day===null));
+  }
+});
+
+test('Calendar movement clamps short months, crosses years and clock changes and respects civil bounds',()=>{
+  assert.equal(moveMonth('2026-12-31',1),'2027-01-31');
+  assert.equal(moveMonth('2027-03-31',-1),'2027-02-28');
+  assert.equal(moveDate('2028-01-31','PageDown'),'2028-02-29');
+  assert.equal(moveDate('2028-02-29','PageUp',true),'2027-02-28');
+  assert.equal(moveDate('2027-01-01','Home'),'2026-12-28');
+  assert.equal(moveDate('2026-12-31','End'),'2027-01-03');
+  assert.equal(moveDate('2026-03-29','ArrowRight'),'2026-03-30');
+  assert.equal(moveDate('2026-10-25','ArrowDown'),'2026-11-01');
+  assert.equal(moveMonth('0000-01-01',-1),null);
+  assert.equal(moveMonth('9999-12-31',1),null);
+  assert.equal(moveDate('0000-01-01','ArrowLeft'),null);
+  assert.equal(moveDate('9999-12-31','ArrowRight'),null);
+  assert.equal(moveDate('2026-12-10','Enter'),undefined);
+});
 
 test('only a complete work read can establish an empty native Agenda',()=>{
   let state;

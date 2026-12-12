@@ -1,6 +1,7 @@
 import {button,el,icon} from '../ui/elements.js';
 import {panelHeader} from '../ui/panel-header.js';
 import {agendaHeading} from './agenda-dates.js';
+import {monthNavigator} from './month-navigator.js';
 import './event-agenda.css';
 
 const zone=now=>Intl.DateTimeFormat().resolvedOptions().timeZone+':'+now.getTimezoneOffset();
@@ -15,7 +16,12 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
   const header=panelHeader('Calendar',{center:todayButton,create});
   const inspection=el('div','agenda-full-title');
   inspection.popover='manual';inspection.setAttribute('aria-hidden','true');
-  root.append(header.root,body,inspection);
+  const content=el('div','calendar-content'),month=monthNavigator(jump,updateReturn);
+  const divider=el('div','calendar-divider');
+  divider.setAttribute('aria-hidden','true');
+  content.append(month.root,divider,body);
+  root.append(header.root,content,inspection);
+  let temporary,lastTop=0,lastGutter;
   let groups=[],rows=[],upcoming=[],todayGroup,tail,clockTimer,disposed=false;
   let defaultTop=0,atDefault=true,anchor=null,lastHeight=0,lastWidth=0,motionPosition;
   let rendered,renderedZone,lastClock,nextChange;
@@ -60,12 +66,17 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
     if(!group)return null;
     const visibleTop=Math.max(top,group.firstElementChild.getBoundingClientRect().bottom);
     const row=[...group.querySelectorAll('.agenda-entry')].find(n=>n.getBoundingClientRect().bottom>visibleTop+.5);
-    return {day:group.dataset.day,...(row && identity(row)),offset:relativeTop(row || group)-body.scrollTop};
+    return {day:group.dataset.day,...(row && identity(row)),atHeading:Math.abs(relativeTop(group)-body.scrollTop)<=1,
+      offset:relativeTop(row || group)-body.scrollTop};
   }
   function restoreAnchor(saved){
     if(!saved || !tail)return;
-    const node=findRow(saved) || groups.find(n=>n.dataset.day>=saved.day) || groups.at(-1);
-    const top=relativeTop(node)-saved.offset;
+    const row=findRow(saved);
+    const group=groups.find(n=>n.dataset.day>=saved.day) || groups.at(-1);
+    // At a date jump the heading is flush, even if its height changes with type or density.
+    // Keep an existing row anchor when records above that row change.
+    const aligned=saved.atHeading && (!row || row===group?.querySelector('.agenda-entry'));
+    const top=aligned?relativeTop(group):relativeTop(row || group)-saved.offset;
     // A taller viewport can otherwise clamp a late browsing position.
     if(top>body.scrollHeight-body.clientHeight)tail.style.blockSize=Math.max(0,top+body.clientHeight-relativeTop(tail))+'px';
     body.scrollTop=top;
@@ -88,27 +99,66 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
     inspection.style.left=Math.max(0,Math.min(box.left,innerWidth-size.width))+'px';
     inspection.style.top=(box.bottom+size.height<=innerHeight ? box.bottom : Math.max(0,box.top-size.height))+'px';
   }
-  function remember(){
-    atDefault=Math.abs(body.scrollTop-defaultTop)<=1;
-    if(atDefault && document.activeElement===todayButton)body.focus({preventScroll:true});
-    todayButton.hidden=atDefault || !todayGroup;
+  function updateReturn(){
+    const hidden=!todayGroup || (atDefault && !(root.hasAttribute('data-expanded') && month.browsing));
+    if(hidden && document.activeElement===todayButton)body.focus({preventScroll:true});
+    todayButton.hidden=hidden;
+  }
+  function remember(deliberate=false){
+    lastTop=body.scrollTop;
+    atDefault=Math.abs(lastTop-defaultTop)<=1;
     anchor=readAnchor();
+    month.follow(anchor?.day,deliberate);
+    updateReturn();
     inspect();
   }
-  function layout(follow,saved){
+  function layout(follow,saved,deliberate=false){
+    if(!content.clientHeight)return;
+    const gutter=body.offsetWidth-body.clientWidth;
+    if(gutter!==lastGutter){
+      lastGutter=gutter;
+      content.style.setProperty('--agenda-scrollbar',gutter+'px');
+    }
+    month.fit(content,gutter);
     if(!body.clientHeight)return;
     defaultTop=defaultPosition();
     if(follow)body.scrollTop=defaultTop;
     else restoreAnchor(saved);
     lastHeight=body.clientHeight;lastWidth=body.clientWidth;
-    remember();
+    remember(deliberate);
+  }
+  function discardEmpty(){
+    if(!temporary)return;
+    groups.splice(groups.indexOf(temporary),1);
+    temporary.remove();
+    temporary=null;
+  }
+  function insertEmpty(day){
+    const group=el('section','agenda-day');
+    group.dataset.day=day;
+    group.append(el('h3','agenda-heading type-section',agendaHeading(day,todayGroup.dataset.day)),
+      el('p','agenda-empty-day type-support muted','No entries'));
+    const index=groups.findIndex(n=>n.dataset.day>day);
+    (groups[index] || tail).before(group);
+    groups.splice(index<0?groups.length:index,0,group);
+    temporary=group;
+  }
+  function jump(day){
+    if(!todayGroup)return;
+    body.scrollTo({top:body.scrollTop,behavior:'smooth'});
+    discardEmpty();
+    if(!groups.some(group=>group.dataset.day===day))insertEmpty(day);
+    const saved={day,offset:0};
+    if(motionPosition)motionPosition={follow:false,saved};
+    layout(false,saved,true);
   }
   function goToToday(){
     if(motionPosition)motionPosition={follow:true};
     // Supersede Chromium's in-flight keyboard scroll. An instant jump alone
     // leaves its compositor animation running and can move away from Today.
     body.scrollTo({top:body.scrollTop,behavior:'smooth'});
-    layout(true);
+    discardEmpty();
+    layout(true,null,true);
   }
   function setExpanded(){
     // WAAPI changes the available scroller height on every frame. Scroll events
@@ -151,17 +201,20 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
     if(signature===rendered)return;
     rendered=signature;
     const initial=!groups.length,saved=readAnchor() || anchor;
+    const extra=temporary?.dataset.day;
+    temporary=null;
+    month.update(projection);
     const focus=body.contains(document.activeElement) && document.activeElement.closest('.agenda-entry');
     const focused=focus && identity(focus);
     hideInspection();
-    const content=document.createDocumentFragment();
+    const fragment=document.createDocumentFragment();
     if(todayGroup)size.unobserve(todayGroup.firstElementChild);
     groups=[];rows=[];upcoming=[];todayGroup=null;tail=null;
     create.disabled=!projection;
     if(!projection){
       const status=el('p','agenda-status type-support muted','Calendar unavailable');
       status.setAttribute('role','status');
-      content.append(status);
+      fragment.append(status);
     }
     for(const [day,entries] of projection?.days || []){
       const group=el('section','agenda-day');
@@ -180,10 +233,11 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
         group.append(row);rows.push(row);
         if(entry.upcoming && upcoming.length<2)upcoming.push(row);
       }
-      content.append(group);
+      fragment.append(group);
     }
-    if(groups.length){tail=el('div','agenda-tail');tail.setAttribute('aria-hidden','true');content.append(tail);}
-    body.replaceChildren(content);
+    if(groups.length){tail=el('div','agenda-tail');tail.setAttribute('aria-hidden','true');fragment.append(tail);}
+    body.replaceChildren(fragment);
+    if(extra && projection && !groups.some(group=>group.dataset.day===extra))insertEmpty(extra);
     if(focused && body.isConnected)(findRow(focused) || body).focus({preventScroll:true});
     layout(initial,saved);
   }
@@ -213,18 +267,33 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
     else {lastClock=+now;schedule();}
   }
   body.addEventListener('scroll',()=>{
-    if(lastHeight===body.clientHeight && lastWidth===body.clientWidth)remember();
+    // Layout and refresh write the actual (possibly clamped) offset to lastTop.
+    // Only a new scroll in a settled viewport ends independent month browsing.
+    if(motionPosition || lastHeight!==body.clientHeight || lastWidth!==body.clientWidth || body.scrollTop===lastTop)return;
+    const saved=readAnchor();
+    if(temporary && saved && saved.day!==temporary.dataset.day){
+      discardEmpty();
+      layout(false,saved,true);
+    }else remember(true);
   },{passive:true});
   body.addEventListener('focusin',inspect);
   body.addEventListener('focusout',hideInspection);
   body.addEventListener('keydown',event=>{
+    if(event.target===body && event.key==='Tab' && !event.shiftKey && root.hasAttribute('data-expanded')){
+      const top=body.getBoundingClientRect().top;
+      // After the final entry, offer the nearest preceding row instead of wrapping to the first.
+      const first=rows.find(row=>row.getBoundingClientRect().top>=Math.max(top,row.parentElement.firstChild.getBoundingClientRect().bottom)-1);
+      const target=first || rows.at(-1);
+      if(target){event.preventDefault();target.focus();}
+    }
     if(event.key==='Escape' && inspection.matches(':popover-open')){
       event.preventDefault();event.stopPropagation();hideInspection();
     }
   });
   function resized(){
     if(motionPosition)layout(motionPosition.follow,motionPosition.saved);
-    else layout(atDefault,anchor);
+    // Showing Back to today can wrap the header. Inspecting a month must not scroll the list.
+    else layout(atDefault && !month.browsing,anchor);
   }
   const motion=new MutationObserver(()=>{
     if(!motionPosition)return;
@@ -234,6 +303,8 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
   motion.observe(root,{attributes:true,attributeFilter:['data-panel-moving','data-expanded','data-continuous-closing']});
   const size=new ResizeObserver(resized);
   size.observe(body);
+  size.observe(content);
+  size.observe(month.root);
   document.fonts.addEventListener('loadingdone',resized);
   window.addEventListener('focus',checkClock);
   document.addEventListener('visibilitychange',checkClock);

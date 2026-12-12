@@ -111,6 +111,17 @@ Product approved [CAL-3](cal-3/README.md) at `27b688b`, including implementation
 - Accept timing-only inspection without access to unauthorized Planner details. Applicable pending and deferred rows enter the existing Oath interface.
 - Carry forward the [verification qualifications](cal-3/verification.md), including the intermittent document-tab reordering timeout. Successful reruns do not establish permanent resolution.
 
+## CAL-4 · Awaiting Product review
+
+The [expanded Calendar](cal-4/README.md) implements X1B–X6A on the approved CAL-3 Agenda. Its measured settings and interaction details below are **proposals**. Review the [original captures](cal-4/gallery.html) and [verification](cal-4/verification.md) before deciding.
+
+- **Presentation.** Center the navigator, divider and Agenda together. Use 24 px on each side of the rule. Keep the approved 720 px Agenda cap and the shared header independent. Start weeks on Monday, format month and weekday names locally, leave adjacent dates blank and reserve six week rows.
+- **Targets.** Start with 36 px dates at Standard, grow with text, use 4 px gaps and one neutral 4 px dot for a nonempty authorized group. Outline Today. Fill the viewed date, including when both coincide. Keep the inset keyboard ring.
+- **Navigation.** Follow the leading Agenda day. Retain an independently browsed month through restoration and refresh until date activation, a new Agenda scroll or Back to today. Offer the latter during expanded independent browsing even at the calculated default. Keep focus separate from activation. Retain the one temporary empty day until its anchor changes, it acquires a record, a new jump replaces it or Calendar resets.
+- **Fit.** Reserve 22 body em of usable Agenda width plus the actual gutter. Stack below the measured combined width. Start the stacked navigator closed, remember its disclosure for the Home visit and limit its open height to half the content.
+
+CAL-3 approval was recorded in `16682ed`. The [adjustment guide](../ui.md#adjust-calendar-and-progress) identifies each owner. Closure requires a separate Product decision.
+
 ## Authority and prior decisions
 
 - **B2, C5 and CAL-01–03.** A1A, W1A, W3A and F1A replace the external-only scope and the rule excluding a Calendar plus. Calendar owns its library events and combines authorized projections from independent owners. No external connection is necessary.
