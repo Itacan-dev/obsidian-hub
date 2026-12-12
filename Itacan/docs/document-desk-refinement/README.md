@@ -1,6 +1,8 @@
 # Document Desk refinement
 
-**[DD-0B · Product approved](dd-0b/approval.md)** at `e71d668`. [File-operation integrity](dd-0b/README.md) · Production `8a87419`. [Windows trials](dd-0b/identity/after.json) · [Interruption decisions](dd-0b/recovery/README.md) · [Draft protection](dd-0b/drafts/README.md) · [Compiled relocation](dd-0b/renderer/README.md) · [Oath boundaries](dd-0b/scope/README.md) · [Verification](dd-0b/verification.json). A1B is approved in full. Only DD-1 is commissioned.
+**[DD-1 · Sidebar awaiting Product review](dd-1/README.md)** · Production `77f2ee4` · [Offline comparison gallery](dd-1/Gallery.html) · [Measured layouts and routes](dd-1/observations.json) · [Build and checks](dd-1/verification.json) · [Windows launcher](dd-1/launcher.json) · [Adjustment guide](../ui.md#adjust-the-document-desk-sidebar). DD-2A and publication await separate authorization.
+
+**[DD-0B · Product approved](dd-0b/approval.md)** at `e71d668`. [File-operation integrity](dd-0b/README.md) · Production `8a87419`. [Windows trials](dd-0b/identity/after.json) · [Interruption decisions](dd-0b/recovery/README.md) · [Draft protection](dd-0b/drafts/README.md) · [Compiled relocation](dd-0b/renderer/README.md) · [Oath boundaries](dd-0b/scope/README.md) · [Verification](dd-0b/verification.json). A1B is approved in full. Approval recorded in `41e0ad4`.
 
 **[DD-0A · Product approved](dd-0a/approval.md)** at `af66809`. [Document saving correctness](dd-0a/README.md) · [Pending and interrupted writes](dd-0a/pending/README.md) · [Failures and exact verification](dd-0a/failures/README.md) · [Authorization and close](dd-0a/authorization/README.md). Production `9869543`.
 

@@ -1,0 +1,240 @@
+{
+  "production": "77f2ee438c84fd3a3258e664c5978500aedc41f1",
+  "trees": {
+    "main": "d41ff136cd8cb542252f078d12bb006c1915c412",
+    "renderer": "ff229693e33048e26f3cf27cd0ac69fe5ed868cd",
+    "contracts": "d0655f24450cc78d706f61bbfecca5111ec8e248"
+  },
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "sourceCounts": {
+    "main": 28,
+    "contracts": 9,
+    "esbuild": 82
+  },
+  "ids": {
+    "main/app.cjs": "a37ab0d89cde62dcc38d2cb4d368fe39ddc2df7ca42d35a500303a87f1196385",
+    "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+    "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+    "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+    "main/files.cjs": "4ad4299527818a41f63391d38699218a4438fb3c93209d7e540e39dc3e9619cd",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+    "main/preload.cjs": "256584a2308f182211fab36bcc876873a5e125d3dce8a2738560a98101b3322c",
+    "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "public/app.js": "1d21de729aec43b99b48e93277df6600019afdf01b5d61dd13436c881431b6fc",
+    "public/app.css": "4e509204a4794aa5986a934751f76c7f9e77a268664de118a5e6d1eae8514e2e",
+    "contracts/workspace.cjs": "9df15c8d7bd3311cebe2c9d3eb58763c1aad0e2af78fe18007431f5226b59050",
+    "public/chunks/desk-MAAXZJKV.js": "0e8a80b8183ecf1485252e6d10eed9b588f502a603c3ee9cfcc0fab95443a938"
+  },
+  "checks": [
+    {
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 10957
+    },
+    {
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 956
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2654
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 16366
+    },
+    {
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 4758
+    },
+    {
+      "command": "node test/document-failures.desktop.mjs",
+      "exit": 0,
+      "ms": 7797
+    },
+    {
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 21048
+    },
+    {
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 11620
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 5848
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence oath-final",
+      "exit": 0,
+      "ms": 2525
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13591
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 1783
+    },
+    {
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 3869
+    },
+    {
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 15462
+    },
+    {
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 31941
+    },
+    {
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1737
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs --evidence sidebar-checked",
+      "exit": 0,
+      "ms": 19821
+    }
+  ],
+  "results": {
+    "tests": 149,
+    "lab": 120,
+    "saving": 11,
+    "failures": 50,
+    "authorization": 25,
+    "relocation": 6,
+    "scope": 13,
+    "presetSave": 1
+  },
+  "renameBack": [
+    {
+      "n": 1,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/9288674232654612/1797110444929394900",
+      "moved": "953688907/9288674232654612/1797110444929394900",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/12103423999761206/1797110445105409900",
+      "moved": "953688907/12103423999761206/1797110445007140300",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/12947848929893153/1797110445262562400",
+      "moved": "953688907/12947848929893153/1797110445262562400",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/10414574139497234/1797110445313718800",
+      "moved": "953688907/10414574139497234/1797110445313718800",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/11540474046339860/1797110445481024900",
+      "moved": "953688907/11540474046339860/1797110445376309400",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/14918173766867745/1797110445636933600",
+      "moved": "953688907/14918173766867745/1797110445636933600",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/12384898976471826/1797110445678571600",
+      "moved": "953688907/12384898976471826/1797110445678571600",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/12384898976471828/1797110445823577900",
+      "moved": "953688907/12384898976471828/1797110445736577300",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/15762598696999734/1797110445983105400",
+      "moved": "953688907/15762598696999734/1797110445983105400",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 4,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 1500,
+      "id": "953688907/19984723347657641/1797110446183218300",
+      "moved": "953688907/19984723347657641/1797110446069676500",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 5,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 18000,
+      "id": "953688907/22236523161343533/1797110447824757600",
+      "moved": "953688907/22236523161343533/1797110447824757600",
+      "result": "ok",
+      "reopen": "ok"
+    }
+  ]
+}

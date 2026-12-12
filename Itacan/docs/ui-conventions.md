@@ -106,6 +106,18 @@ Product approved the D6 selector, D8 live draft, authoritative save, permission 
 | D8, E5–E7, INPUT, BUTTON-03 | The editable title, completion, location, importance, date metadata, description disclosure and steps share the Tasks face. Each inline property edits a temporary task. Native inputs retain unfinished values across disclosure changes. Add task or Save commits the entire edit. The confirmed Delete operation retains its own protection. |
 | D8, E6/E7 | Ordinary task checkboxes execute immediately. Compact Plan keeps its concise execution face. Add to Plan and Make an Oath use selectable identities. Oath eligibility follows the current task and logical workspace through attachments, including after fulfillment while the commitment continues. |
 
+## Document Desk sidebar
+
+**DD-1 · 12 December 2026.** Product approved the [six sidebar decisions](document-desk-refinement/decisions.md). The [implemented treatment](document-desk-refinement/dd-1/README.md) awaits Product review. This section supersedes the earlier desk heading, filter and panel composition below. The full workspace keeps its folder/title button. [Manual guide](ui.md#adjust-the-document-desk-sidebar) · [Compiled comparisons](document-desk-refinement/dd-1/Gallery.html)
+
+| Convention | Sidebar application and owner |
+| --- | --- |
+| A4, EX-RAIL, TYPO, ICON | [Desk](../renderer/workspace/desk.js) places the actual name and Project or Resource type above navigation. [The shared tree](../renderer/workspace/tree.js) owns the static heading, Plan markers and the keyboard-accessible Root row. Workspace retains the return folder and file. Review the alignment, two-line clamp and Root treatment in context. |
+| INPUT, MENU, BUTTON | The native name filter belongs to the tree and sits above both panels. A trusted change restores Files from expanded Tasks. Root stays outside the results. Files creation names the physical target and the applicable Project. The two surfaces share [root eligibility](../contracts/workspace.cjs) and recheck the selected destination on commit. |
+| UI-PANEL, C2/C3, SPACE-02, BORDER-02 | Both panels use [panelHeader and panelCreate](../renderer/ui/panel-header.js). Preserve identity, separator, target size and plus-first order. Only [the rail](../renderer/workspace/desk.css) permits the action group to wrap below the identity as a unit. Retain the shared node and tab order. |
+| EX-RAIL, SPACE-04/07, UI-LAYOUT | Keep the 170 px minimum, 140/160 px drag thresholds and ordinary 7:3 allocation. The filter sits outside that region. At short heights a scrollable stack below the heading protects minimum list space. Both lists remain independent. Recheck the constrained composition at each interface size and density. |
+| MOTION-04 · scoped desk rule | [Local vertical expansion](../renderer/workspace/rail-panels.js) changes allocation immediately under System and Reduced. Keep the compact bodies and initiating button mounted, hide the other panel completely and restore an authorized browsing position. Use `expandVertically` and `restoreVertically` from the [icon catalogue](../renderer/ui/icon-names.mjs). Dashboard transitions and maximize/minimize intents remain with the dashboard host. |
+
 ## Phase 7.2 · Document desk
 
 Product approved the completed desk adoption, verification and final drag-collapse and reopening behavior at `bb616fb`. A4 and EX-RAIL retain independent rail and split geometry. [Desk review, captures and qualifications](phase-7/implementation-7-2/README.md#final-rail-gesture)
@@ -113,7 +125,7 @@ Product approved the completed desk adoption, verification and final drag-collap
 | Convention | Desk application |
 | --- | --- |
 | A4, SPACE-04/07, BORDER-02 | The desk rail has a 170 px open floor, closes at 140 px and reopens at 160 px during a drag. Its divider remains available at the closed edge and announces visibility or displayed width. The desk retains the preferred width across closure and viewport constraints, the 7:3 Files/Tasks allocation and the 12 px insets. Nested splits own their direction and share. Dashboard Files separators remain visual. |
-| ICON, MENU, TYPO, BUTTON | One folder/title button opens the logical workspace. Quiet disclosure and file commands share the Files tree owner. The desk search and New folder action sit together. The Tasks heading uses the semantic Tasks icon and shared Add task command. Its internal rule belongs to the rail. |
+| ICON, MENU, TYPO, BUTTON | Historical Phase 7.2 composition, superseded by [DD-1](#document-desk-sidebar). One folder/title button opens the logical workspace. Quiet disclosure and file commands share the Files tree owner. The desk search and New folder action sit together. The Tasks heading uses the semantic Tasks icon and shared Add task command. Its internal rule belongs to the rail. |
 | SEL-03, TIP-01, TYPO-06 | Each tab has a document activation button and a separately named close button in one face. The focused filename and path can wrap. The three Markdown modes keep their independent faces and active paint. The document toolbar wraps within its pane. |
 | A4, MENU-01/03 | The rail toggle and divider retain explicit keyboard operation. The toggle’s context menu opens the existing Presets menu when the rail is closed. Each tab can retain a logical workspace alongside its physical file. Layout restore and file/Plan commands use the existing permission checks. |
 
@@ -338,7 +350,7 @@ The first column names the decision narrowly. The current-owner column names the
 
 ## Exception record
 
-**EX-RAIL (SPACE-02/04/07, approved).** The document desk has a separately resizable rail. Its task panel and rail keep their 12 px insets and 7:3 vertical allocation. Recheck both at the next rail review, including narrow navigation, pane minima and persisted resize. [Desk owner](../renderer/workspace/desk.css) · [Measurements](phase-4c/implementation/light/geometry.json).
+**EX-RAIL (SPACE-02/04/07, approved scope).** The document desk owns the resizable rail, its 12 px outer inset, the compact Tasks list inset and ordinary 7:3 allocation. [DD-1](#document-desk-sidebar) uses the shared panel header at its own inset. Narrow wrapping, minimum list height, scroll and expansion are local to the desk. Recheck them with saved resize, long names and keyboard focus when header geometry, typography or rail spacing changes. [Historical measurements](phase-4c/implementation/light/geometry.json) · [DD-1 geometry](document-desk-refinement/dd-1/observations.json).
 
 **Existing component allocations (SPACE-02/03/04, retained).** Dashboard navigation has a 33 px floor, search a 44 px floor, dialog close a 28 px target. Document tools, tabs, split handles, image cards and heatmap cells retain their component-specific allocations. The dense task properties stack and Quick Add destination tiles keep their local internals. Recheck each in its component phase against enlarged text, reachable actions and the relevant production capture. [Shared controls](../renderer/ui/shared.css) · [Desk](../renderer/workspace/desk.css) · [Task](../renderer/tasks/tasks.css) · [Capture](../renderer/capture/capture.css).
 
@@ -416,7 +428,7 @@ On 3 December 2026, Product approved MOTION-01 through MOTION-05 and decisions A
 | MOTION-01 / A | System follows the live OS media signal. Reduced always suppresses optional CSS animation, transition duration and delay, and smooth CSS scrolling. Settings stores the choice. Foundations own the effective policy. |
 | MOTION-02 / B | Ordinary control paint, focus, selection, overlays, navigation and responsive layout use immediate state, zero delay and zero duration. |
 | MOTION-03 / C | Pointer tracking and local keyboard reveal remain direct. Preserve capture, cancellation, commit, scroll ownership and functional measurement frames. |
-| MOTION-04 / D | Use a panel-local 220 ms translation and clip, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Home Workspaces keeps its cards live. Home Tasks replaces its body. The Files preview entrance is a separate 110 ms ease-out on the expanded workspace explorer. |
+| MOTION-04 / D | Use a panel-local 220 ms translation and clip, zero delay and cubic-bezier(.2,.75,.25,1). Derive linear outgoing and incoming halves. Home Workspaces keeps its cards live. Home Tasks replaces its body. The Files preview entrance is a separate 110 ms ease-out on the expanded workspace explorer. [Desk-only expansion](#document-desk-sidebar) is immediate. |
 | MOTION-05 / E | Commit each accepted operation once with zero decorative delay. The operation owner controls pending, retry and persistence. A canceled gesture has no unintended commit. |
 | Scope / F | Use foundations and the existing developer lab. No recurring standalone timed effect calls for a shared JS service or token family. |
 

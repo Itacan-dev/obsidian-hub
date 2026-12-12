@@ -1,0 +1,236 @@
+[
+  {
+    "name": "before.png",
+    "title": "DD-0B · original Project sidebar",
+    "sha256": "de8096687fff7e81878beb17e01623782028f7609e80fbf243f1e88e2247887b",
+    "width": 1360,
+    "height": 900,
+    "build": "e71d668",
+    "run": "before"
+  },
+  {
+    "name": "home.png",
+    "title": "Home · shared dashboard consumers",
+    "sha256": "f45b21911627de18a962c770752b0e9f341c78b3e7e3487e650f28cf9c33bdad",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "ordinary.png",
+    "title": "DD-1 · the same Project and document",
+    "sha256": "605cb4dc3cb3307a53ab55b3370e2a9a0e1dae67fb6f90c76c12c3c1975de77f",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "workspace.png",
+    "title": "Full workspace · Files, Tasks and Progress",
+    "sha256": "2bef9d0a2bd24795f8edbfab0ed08bc68079cba4009368b003ac0fdf70b785e1",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "aligned.png",
+    "title": "Reversible comparison · identity aligned with the filter edge",
+    "sha256": "383dc08a250ae849881fdd5df358fb78781a40708bf5a103ede4e4d2c28b7161",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "match.png",
+    "title": "Filter · a closed branch reveals its matching child",
+    "sha256": "3f2efdb4cabca52e99c8ea12513f3c8a78895eeb13f64398271877b0dc057209",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "empty.png",
+    "title": "No matching entries · the root remains a route",
+    "sha256": "4be90dc3e61ef13c90c9978e4f3d957b2275a499cb77aa6a638fd13ab7c368de",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "tasks.png",
+    "title": "Tasks expanded · the independent filter retains the query",
+    "sha256": "e4d1c115e11c56dc36c26d4b22e4bcfe22144fc41f94e35e19a9597349b906f7",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "files.png",
+    "title": "Files expanded · the same tree and selected document",
+    "sha256": "408c4f7a3cc035debcfb5bb26faea1966b30163459e014cc189a6bbe71f48dcf",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "restored.png",
+    "title": "Both mounted panels restored",
+    "sha256": "9e205a5f13daffa582ad77f68644fd68d2297e5fce0e46f710bf066301754d5b",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "create.png",
+    "title": "Files plus · the active document’s parent",
+    "sha256": "f0b887b37f3e95067fccacc9161df484d0de2094a11456a86acedb66db278c3a",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "root.png",
+    "title": "A root note · folder creation remains available",
+    "sha256": "c1afa63abeadf959653f8c9aa8b5e18857e3e4a10e8e819e2971a66bd9261ff6",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "attached.png",
+    "title": "Resource folder through Fieldwork · physical destination and Project",
+    "sha256": "72ce08355c8579c43dd5fd08758c03ef04c62fca3d1de6335928caed38824cde",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "minimum.png",
+    "title": "170 px open rail · keyboard focus and a second action line",
+    "sha256": "8ca01e331b243e219cb5379b6ab3a1f1fa34c48ac2e1ad1dd8580c2fba77f67c",
+    "width": 1360,
+    "height": 1000,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "leading.png",
+    "title": "Reversible comparison · actions below the identity at the leading edge",
+    "sha256": "f70c079ded63b32f105f2293876d9c51c8380a69fb9ebea44d22a1114c2cb4be",
+    "width": 1360,
+    "height": 1000,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "large.png",
+    "title": "Classic Dark · Extra large text and Compact density at 170 px",
+    "sha256": "630d06154c731ff4307b5fd04bc98170e75e8ce355f2537ee8447373df143ec9",
+    "width": 1360,
+    "height": 1000,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "resource.png",
+    "title": "Classic Dark · Research as its own Resource workspace",
+    "sha256": "dc0db157bc2c1a493e7b76be81206d386074797a1d9f2b2c3a85fc6ac21290b7",
+    "width": 1360,
+    "height": 1000,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "long.png",
+    "title": "Long Project · full name on hover, constrained alignment",
+    "sha256": "be052e810d9b0f6c0c8c71fc0ff2895ba94d59fc89bc16c3b0fd5d6edc29ca35",
+    "width": 1360,
+    "height": 1000,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "short.png",
+    "title": "Short window · upper part of the scrollable stack",
+    "sha256": "613f0fc8d0aa01007b8116ed38bb6ce98d23446c6e2f9ad52f5440fd0458eaee",
+    "width": 900,
+    "height": 510,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "deep.png",
+    "title": "Keyboard End · deep match and its full browsing name",
+    "sha256": "5b2d18113544e85e974ef81190d2e096a383e42cc86a80e354f53b6337441b8e",
+    "width": 900,
+    "height": 510,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "lower.png",
+    "title": "Short window · keyboard access to the lower header",
+    "sha256": "a8abd21ef7dc782411daa94868eff1805ed9003c9a28674695150f6537391bc6",
+    "width": 900,
+    "height": 510,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "compact.png",
+    "title": "Constrained Tasks expansion · the compact task collection stays mounted",
+    "sha256": "c6f5c3b61aeb286f0f835b016267b6bb7a7a4284f8e87e6d113b89ed13f78fb2",
+    "width": 900,
+    "height": 510,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "deepfull.png",
+    "title": "Files expanded · the full focused name at 170 px in a taller window",
+    "sha256": "12dea390117dbb8f876d4aca5dc4274b305befe9862f5b6041fc8613ae42d816",
+    "width": 900,
+    "height": 740,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "direct.png",
+    "title": "Direct Plan relevance · keyboard focus on the root route",
+    "sha256": "37daecc39e7d2a1586ec77d7cd8d5b3f78f12a0b0397ede7cc6968fd9a253c61",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "metadata.png",
+    "title": "Narrow task metadata · importance, steps and compact partition controls",
+    "sha256": "8d6cef07794987aefaa995108f0b3c3a2889bdf1db8a477223cba785531e0271",
+    "width": 1360,
+    "height": 900,
+    "build": "77f2ee4",
+    "run": "sidebar"
+  },
+  {
+    "name": "oath.png",
+    "title": "Active Oath · attached Survey through the permitted Project",
+    "sha256": "7648bf5ef23860c8b3de5460f56ac7e5d548675fe949557bdda43cf7b55349da",
+    "width": 2560,
+    "height": 1440,
+    "build": "77f2ee4",
+    "run": "oath"
+  }
+]

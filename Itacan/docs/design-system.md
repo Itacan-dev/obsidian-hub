@@ -70,7 +70,7 @@ The main task operation compares an existing editor's opening snapshot with the 
 
 ## Desk composition in Phase 7.2
 
-The desk mounts the shared file tree and ordinary task collection inside its own resizable rail. The workspace root opens the full dashboard in the same logical context. The Tasks identity and creation command come from the icon catalogue and shared button factory. Local rail rules supply the section boundaries. The viewport allocation, tab faces, document toolbar and nested splits remain adjustable at the desk or document owner. The shared dashboard header, track heights and expansion host apply to dashboard surfaces. [Adjustment guide](ui.md#adjust-the-document-desk) · [Product review](phase-7/implementation-7-2/README.md)
+The desk mounts the shared file tree and ordinary task collection inside its own resizable rail. The [Phase 7.2 review](phase-7/implementation-7-2/README.md) establishes the width, divider and saved preference. [DD-1](document-desk-refinement/dd-1/README.md) gives the sidebar a static workspace heading and an explicit Root row. Both ordinary bodies consume the shared `panelHeader` and `panelCreate`. The sidebar alone lets the command group wrap intact, keeps a minimum browsable height and expands one mounted body immediately under the filter. Dashboard tracks and the animated expansion host stay with the dashboards. [Adjustment guide](ui.md#adjust-the-document-desk-sidebar) · [EX-RAIL](ui-conventions.md#document-desk-sidebar)
 
 ## Phase 5.1 dashboard allocation
 

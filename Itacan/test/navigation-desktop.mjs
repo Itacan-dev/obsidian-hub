@@ -123,7 +123,7 @@ try {
   for (const name of ['Research','Papers','Archive','Choose']) await choose(name).click();
   await row('Archive').dblclick();
   await row('Methods.md').dblclick();
-  await page.locator('.rail-heading').getByRole('button',{name:'Fieldwork',exact:true}).waitFor();
+  await page.locator('.rail-heading').getByRole('heading',{name:'Fieldwork',exact:true}).waitFor();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await button('Presets').click();await item('Save as new preset').click();
   await dialog().getByLabel('Name',{exact:true}).fill('Research desk');await choose('Save').click();
@@ -155,7 +155,7 @@ try {
   assert.equal(await dialog().count(),0);
   await button('Fieldwork').click();await button('Last File').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
-  await page.locator('.rail-heading').getByRole('button',{name:'Fieldwork',exact:true}).waitFor();
+  await page.locator('.rail-heading').getByRole('heading',{name:'Fieldwork',exact:true}).waitFor();
   await button('Home').click();await button('Presets').click();await item('Restore Research desk').click();
   await page.getByRole('heading',{name:'Methods',exact:true}).waitFor();
   await quit();
