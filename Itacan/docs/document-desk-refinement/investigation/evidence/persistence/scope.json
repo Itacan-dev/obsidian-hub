@@ -1,0 +1,88 @@
+[
+  {
+    "tag": "active",
+    "owners": [
+      "Projects/Laboratory"
+    ],
+    "fulfilled": false,
+    "outcomes": [
+      {
+        "path": "Projects/Laboratory/Alpha.md",
+        "allowed": true
+      },
+      {
+        "path": "Projects/Other/Bravo.md",
+        "allowed": false,
+        "reason": "This item is outside the active Oath."
+      },
+      {
+        "path": "Resources/Research/Source/Shared.md",
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "tag": "fulfilled_continue",
+    "owners": [
+      "Projects/Laboratory"
+    ],
+    "fulfilled": true,
+    "outcomes": [
+      {
+        "path": "Projects/Laboratory/Alpha.md",
+        "allowed": true
+      },
+      {
+        "path": "Projects/Other/Bravo.md",
+        "allowed": false,
+        "reason": "This item is outside the active Oath."
+      },
+      {
+        "path": "Resources/Research/Source/Shared.md",
+        "allowed": true
+      }
+    ]
+  },
+  {
+    "tag": "fulfilled_update",
+    "owners": [
+      "Projects/Other"
+    ],
+    "fulfilled": true,
+    "outcomes": [
+      {
+        "path": "Projects/Laboratory/Alpha.md",
+        "allowed": false,
+        "reason": "This item is outside the active Oath."
+      },
+      {
+        "path": "Projects/Other/Bravo.md",
+        "allowed": true
+      },
+      {
+        "path": "Resources/Research/Source/Shared.md",
+        "allowed": false,
+        "reason": "This item is outside the active Oath."
+      }
+    ]
+  },
+  {
+    "tag": "after_end",
+    "owners": null,
+    "fulfilled": false,
+    "outcomes": [
+      {
+        "path": "Projects/Laboratory/Alpha.md",
+        "allowed": true
+      },
+      {
+        "path": "Projects/Other/Bravo.md",
+        "allowed": true
+      },
+      {
+        "path": "Resources/Research/Source/Shared.md",
+        "allowed": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "platform": "Windows",
+  "build": "62d2c63627e53040ea492696ad6f7e91fd237659",
+  "sourceBundleComparison": {
+    "esbuildOutputs": 81,
+    "differences": 0,
+    "mainContractDifferences": 0
+  },
+  "originalImageDigestsChecked": 103,
+  "decodedImages": 103,
+  "comparisonPairs": 38,
+  "report": {
+    "links": [],
+    "chapters": 6,
+    "choices": 13,
+    "icons": 6,
+    "tables": 23,
+    "overflow": [],
+    "headings": [
+      [
+        "report-1",
+        "What should cha"
+      ],
+      [
+        "report-2",
+        "Scope and evide"
+      ],
+      [
+        "report-3",
+        "1 · What belong"
+      ],
+      [
+        "report-4",
+        "2 · Workspace i"
+      ],
+      [
+        "report-5",
+        "3 · The two sea"
+      ],
+      [
+        "report-6",
+        "4 · Files and T"
+      ],
+      [
+        "report-7",
+        "5 · Document ta"
+      ],
+      [
+        "report-8",
+        "6 · Is Live Pre"
+      ],
+      [
+        "report-9",
+        "7 · Saving, con"
+      ],
+      [
+        "report-10",
+        "8 · Other viewe"
+      ],
+      [
+        "report-11",
+        "9 · Approved co"
+      ]
+    ],
+    "examples": [
+      "L01",
+      "L13",
+      "L14",
+      "L24",
+      "L25",
+      "L30",
+      "L31",
+      "L42",
+      "L43",
+      "L47",
+      "L04",
+      "L07",
+      "L11",
+      "L37",
+      "L39",
+      "L38",
+      "L03",
+      "L09",
+      "L02",
+      "L23",
+      "P07",
+      "P14",
+      "P19",
+      "P20",
+      "L22",
+      "L05",
+      "P17",
+      "L36",
+      "L40",
+      "D05",
+      "D06",
+      "P22",
+      "L18",
+      "L19",
+      "D18",
+      "N07",
+      "N11",
+      "S01",
+      "S03",
+      "N13"
+    ]
+  },
+  "errors": []
+}

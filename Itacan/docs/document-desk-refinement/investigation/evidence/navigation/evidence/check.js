@@ -1,0 +1,25 @@
+  const out=(kind,data)=>console.log(JSON.stringify({kind,...data}));
+  const project=path.join(library,"Projects/Forest survey");
+  const name="Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md";
+  await writeFile(path.join(project,name),"# Survey\n\n"+name+"\n");
+  await select(page,library,"Choose a folder");await btn("Forest survey").click();
+  await page.setViewportSize({width:1060,height:742});
+  await row(name).dblclick();await title("Survey").waitFor();
+  const ready=async()=>{await page.waitForFunction(()=>!document.querySelector("#application").inert);await page.waitForTimeout(140)};
+  const snap=async kind=>{await ready();out(kind,await page.evaluate(()=>{
+    const rect=e=>e&&[e.offsetWidth,e.offsetHeight,e.scrollLeft,e.scrollWidth,e.getBoundingClientRect().left,e.getBoundingClientRect().right];
+    const p=document.querySelector(".document-pane"),b=p.querySelector(".document-tools"),h=b.querySelector(".note-name");
+    const g=e=>[e.textContent,...rect(e)];
+    return {viewport:[innerWidth,innerHeight],rail:rect(document.querySelector(".desk-rail")),pane:rect(p),tools:rect(b),heading:g(h),actions:[...b.querySelectorAll(".button:not([hidden]),.save-status")].map(g),body:rect(p.querySelector(".prose"))};
+  }))};
+  await snap("long");await screenshot("single-long");await btn("Live Preview").click();await source().press("Control+End");await page.keyboard.insertText("Draft");await snap("dirty");await page.keyboard.press("Control+s");await page.getByText("Saved",{exact:true}).waitFor();await btn("Read").click();await btn("Read").focus();await page.keyboard.press("Shift+Tab");await snap("pathFocus");await screenshot("path-focus");
+  await btn("Read").focus();await snap("readFocus");
+  await page.setViewportSize({width:850,height:620});await snap("longNarrow");await btn("Edit").click();await source().press("Control+End");await page.keyboard.insertText("Draft");await snap("dirtyNarrow");await screenshot("dirty-clipped");await page.keyboard.press("Control+s");await page.getByText("Saved",{exact:true}).waitFor();await btn("Read").click();
+  await page.setViewportSize({width:664,height:415});await snap("longMin");await page.setViewportSize({width:1060,height:742});
+  await rail("Companion.md").click();await title("Companion").waitFor();await snap("short");
+  await page.setViewportSize({width:664,height:415});await snap("shortMin");
+  await page.setViewportSize({width:1060,height:742});await rail("canopy.jpg").click();await page.waitForFunction(()=>document.querySelector(".media-image")?.naturalWidth>0);
+  const image=async kind=>{await ready();out(kind,await page.evaluate(()=>({zoom:document.querySelector(".media-tools")?.textContent,size:document.querySelector(".media-image")?.offsetWidth,scroll:[document.querySelector(".media-area")?.scrollLeft,document.querySelector(".media-area")?.scrollTop]})))};
+  for(let i=0;i<5;i++)await btn("Zoom in").click();await ready();await page.locator(".media-area").evaluate(e=>{e.scrollTop=118;e.scrollLeft=126});await image("imageZoom");await screenshot("image-before");
+  await context(rail("Companion.md"),"New tab");await title("Companion").waitFor();await ready();await page.locator(".tabs [data-path]").first().click();await image("returnImage");await screenshot("image-after");
+  out("errors",{errors,remoteRequests});

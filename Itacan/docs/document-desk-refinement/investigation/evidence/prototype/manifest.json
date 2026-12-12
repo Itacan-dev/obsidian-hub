@@ -1,0 +1,178 @@
+[
+  {
+    "file": "P01.png",
+    "id": "P01",
+    "title": "Single note · Live Preview",
+    "caption": "The Hub dashboard occupies the left 564 px. Obsidian supplies the joined strip, location bar and native Markdown editor.",
+    "note": "The Hub dashboard occupies the left 564 px. Obsidian supplies the joined strip, location bar and native Markdown editor.",
+    "theme": "Light"
+  },
+  {
+    "file": "P02.png",
+    "id": "P02",
+    "title": "Single note · dark",
+    "caption": "The same document under the default dark host theme. Last File and the active tree row carry the accent.",
+    "note": "The same document under the default dark host theme. Last File and the active tree row carry the accent.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P03.png",
+    "id": "P03",
+    "title": "Full workspace · body search",
+    "caption": "“energy” finds Boundary conditions in note text. The Hub contextual search is outside Files. Heatmap Calendar is absent in this synthetic vault.",
+    "note": "“energy” finds Boundary conditions in note text. The Hub contextual search is outside Files. Heatmap Calendar is absent in this synthetic vault.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P04.png",
+    "id": "P04",
+    "title": "Rail · body-only query",
+    "caption": "The same “energy” query returns no matching files or folders in the name filter. The note stays visible.",
+    "note": "The same “energy” query returns no matching files or folders in the name filter. The note stays visible.",
+    "theme": "Light"
+  },
+  {
+    "file": "P05.png",
+    "id": "P05",
+    "title": "Rail · filename matches",
+    "caption": "“Boundary” retains the enclosing folder and two names. Tasks is unchanged. The native active leaf is now the rail.",
+    "note": "“Boundary” retains the enclosing folder and two names. Tasks is unchanged. The native active leaf is now the rail.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P06.png",
+    "id": "P06",
+    "title": "Rail · minimum width",
+    "caption": "A pointer drag reaches 170 px. The two-column navigation breaks words and indented filenames can shrink to a single letter plus ellipsis.",
+    "note": "A pointer drag reaches 170 px. The two-column navigation breaks words and indented filenames can shrink to a single letter plus ellipsis.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P07.png",
+    "id": "P07",
+    "title": "Three tabs · light",
+    "caption": "The selected tab stays visually joined to the document. The other titles are quieter and a long name truncates.",
+    "note": "The selected tab stays visually joined to the document. The other titles are quieter and a long name truncates.",
+    "theme": "Light"
+  },
+  {
+    "file": "P08.png",
+    "id": "P08",
+    "title": "Three tabs · dark",
+    "caption": "Three 200 px tabs share the native titlebar with add and tab-list controls.",
+    "note": "Three 200 px tabs share the native titlebar with add and tab-list controls.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P09.png",
+    "id": "P09",
+    "title": "Long active title",
+    "caption": "The native header shortens parent locations before the filename. The title in the note itself is independent.",
+    "note": "The native header shortens parent locations before the filename. The title in the note itself is independent.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P10.png",
+    "id": "P10",
+    "title": "Sixteen tabs",
+    "caption": "At about 40 px per tab, even the active title can disappear beside its close affordance.",
+    "note": "At about 40 px per tab, even the active title can disappear beside its close affordance.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P11.png",
+    "id": "P11",
+    "title": "Vertical divider · two groups",
+    "caption": "Half-width rail at 282 px. Observations is selected on the right, with a second instance available on the left.",
+    "note": "Half-width rail at 282 px. Observations is selected on the right, with a second instance available on the left.",
+    "theme": "Light"
+  },
+  {
+    "file": "P12.png",
+    "id": "P12",
+    "title": "Horizontal divider · two groups",
+    "caption": "Each Obsidian group has a native strip and location row. The Hub rail spans both rows.",
+    "note": "Each Obsidian group has a native strip and location row. The Hub rail spans both rows.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P13.png",
+    "id": "P13",
+    "title": "Nested split · repeated note",
+    "caption": "Boundary conditions is open on the left and lower right. The dashboard remains one structural leaf.",
+    "note": "Boundary conditions is open on the left and lower right. The dashboard remains one structural leaf.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P14.png",
+    "id": "P14",
+    "title": "Nested split · rail closed",
+    "caption": "The sidebar toggle leaves the split arrangement visible across the full window.",
+    "note": "The sidebar toggle leaves the split arrangement visible across the full window.",
+    "theme": "Light"
+  },
+  {
+    "file": "P15.png",
+    "id": "P15",
+    "title": "Native reading view",
+    "caption": "The header mode control changes to a pencil. The mixed note includes checklists, a table, inline math and an aligned display.",
+    "note": "The header mode control changes to a pencil. The mixed note includes checklists, a table, inline math and an aligned display.",
+    "theme": "Light"
+  },
+  {
+    "file": "P16.png",
+    "id": "P16",
+    "title": "Native source mode",
+    "caption": "The native view API selected source mode. Markdown and TeX delimiters are visible with syntax styling.",
+    "note": "The native view API selected source mode. Markdown and TeX delimiters are visible with syntax styling.",
+    "theme": "Light"
+  },
+  {
+    "file": "P17.png",
+    "id": "P17",
+    "title": "Live Preview · editing the equation",
+    "caption": "Placing the caret inside the display exposes editable TeX with its rendered result below. Other Markdown remains rendered.",
+    "note": "Placing the caret inside the display exposes editable TeX with its rendered result below. Other Markdown remains rendered.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P18.png",
+    "id": "P18",
+    "title": "Live Preview · delimiter cases",
+    "caption": "Same Equations fixture as standalone. Currency, code, aligned equations and an unknown TeX command appear together. The synthetic rail still shows folder-only rows after file creation.",
+    "note": "Same Equations fixture as standalone. Currency, code, aligned equations and an unknown TeX command appear together. The synthetic rail still shows folder-only rows after file creation.",
+    "theme": "Light"
+  },
+  {
+    "file": "P19.png",
+    "id": "P19",
+    "title": "Native document menu",
+    "caption": "The ellipsis exposes modes, splits and file actions. Open Atlas is a plugin contribution. Host commands are in Spanish.",
+    "note": "The ellipsis exposes modes, splits and file actions. Open Atlas is a plugin contribution. Host commands are in Spanish.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P20.png",
+    "id": "P20",
+    "title": "Native tab context menu",
+    "caption": "Right-clicking the tab adds close, pin and tab linking alongside document commands.",
+    "note": "Right-clicking the tab adds close, pin and tab linking alongside document commands.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P21.png",
+    "id": "P21",
+    "title": "Hub Files context menu",
+    "caption": "Hub actions, including Add to plan and right split, appear alongside native file actions.",
+    "note": "Hub actions, including Add to plan and right split, appear alongside native file actions.",
+    "theme": "Dark"
+  },
+  {
+    "file": "P22.png",
+    "id": "P22",
+    "title": "PDF and image · adjacent groups",
+    "caption": "The same Sampling PDF and canopy JPEG used by standalone. The native tab icons distinguish formats. Only the PDF has page and zoom controls.",
+    "note": "The same Sampling PDF and canopy JPEG used by standalone. The native tab icons distinguish formats. Only the PDF has page and zoom controls.",
+    "theme": "Light"
+  }
+]

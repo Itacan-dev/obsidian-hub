@@ -1,0 +1,6 @@
+# Historical source bytes, including line endings, are covered by SHA-256.
+*.html -text
+Decisions.md -text
+Strategy.md -text
+evidence/** -text
+support/** -text

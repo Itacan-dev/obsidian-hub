@@ -1,0 +1,587 @@
+{
+  "theme": "Classic Dark",
+  "group": "c",
+  "items": [],
+  "metrics": {
+    "ctrlF": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">x</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">the reference</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "# Boundary conditions\n\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\n\n Work plan\n\n\n- x Record the assumptions\n- [ ] Compare the two limits\n- Check `radius` against the reference and [Observations].\n\n\n> Keep the units consistent through each step.\n\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n\t​\n\n\n\n| Term | Units |\n| --- | --- |\n| Radius | m |\n| Area | m² |\n\n\n```js\nconst area = Math.PI * r ** 2;\n```\n\n",
+      "section": [
+        "# Boundary conditions",
+        " Work plan"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "liveInk": [
+      [
+        "#",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        " Boundary cond",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "energy",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "symmetry",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        " Work plan",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "x",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "`",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "`",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "the reference",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "Observations",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        ">",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "```",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "js",
+        "rgb(34, 17, 153)",
+        "rgb(40, 40, 40)",
+        1.13
+      ],
+      [
+        "const area = M",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "```",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ]
+    ],
+    "editInk": [
+      [
+        "#",
+        "rgb(64, 71, 64)",
+        "rgb(48, 44, 56)",
+        1.42
+      ],
+      [
+        " Boundary cond",
+        "rgb(224, 224, 224)",
+        "rgb(48, 44, 56)",
+        10.31
+      ],
+      [
+        "**",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "energy",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "**",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "*",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "symmetry",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "*",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "##",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        " Work plan",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "[",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "x",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "]",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "-",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "`",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "`",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "[",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "the reference",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "]",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "(",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "https://exampl",
+        "rgb(34, 17, 153)",
+        "rgb(40, 40, 40)",
+        1.13
+      ],
+      [
+        ")",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "[",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "Observations",
+        "rgb(224, 224, 224)",
+        "rgb(40, 40, 40)",
+        11.17
+      ],
+      [
+        "]",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        ">",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "\\,",
+        "rgb(238, 68, 0)",
+        "rgb(40, 40, 40)",
+        3.83
+      ],
+      [
+        "\\\\",
+        "rgb(238, 68, 0)",
+        "rgb(40, 40, 40)",
+        3.83
+      ],
+      [
+        "```",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ],
+      [
+        "js",
+        "rgb(34, 17, 153)",
+        "rgb(40, 40, 40)",
+        1.13
+      ],
+      [
+        "```",
+        "rgb(64, 71, 64)",
+        "rgb(40, 40, 40)",
+        1.54
+      ]
+    ],
+    "headers": [
+      {
+        "name": "Files",
+        "width": 63.25,
+        "actions": 72,
+        "gap": "8px",
+        "margin": "14px",
+        "end": "-8px"
+      },
+      {
+        "name": "Tasks",
+        "width": 70.609375,
+        "actions": 72,
+        "gap": "8px",
+        "margin": "14px",
+        "end": "-8px"
+      }
+    ],
+    "headersXL": [
+      {
+        "name": "Files",
+        "width": 73.1875,
+        "actions": 72,
+        "gap": "8px",
+        "margin": "14px",
+        "end": "-8px"
+      },
+      {
+        "name": "Tasks",
+        "width": 82.5,
+        "actions": 72,
+        "gap": "8px",
+        "margin": "14px",
+        "end": "-8px"
+      }
+    ]
+  },
+  "errors": []
+}

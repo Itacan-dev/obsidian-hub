@@ -1,0 +1,33 @@
+{"tag":"edit_before_timer","disk":"A","status":["Unsaved changes"],"editors":["one"],"draft":"one"}
+{"tag":"automatic_in_read","disk":"one","status":["Saved"],"editors":[],"draft":null,"read":"Alphaone\n"}
+{"tag":"automatic_live","disk":"two","status":["Saved"],"editors":["two"],"draft":null}
+{"tag":"revert_with_pending_reply","disk":"three","status":["Saving…"],"editors":["two"],"draft":null,"attempts":["three"],"written":true}
+{"tag":"revert_reply_plus_2200ms","disk":"three","status":["Unsaved changes"],"editors":["two"],"draft":"two","attempts":["three"],"written":true}
+{"tag":"explicit_after_revert","disk":"two","status":["Saved"],"editors":["two"],"draft":null,"attempts":["three","two"],"written":true}
+{"tag":"repeated_save","disk":"five","status":["Saved"],"editors":["five"],"draft":null,"attempts":["four","five"],"written":true}
+{"tag":"manual_after_1350ms","disk":"five","status":["Unsaved changes"],"editors":["six"],"draft":"six"}
+{"tag":"mirrored_left","disk":"five","status":["Unsaved changes","Unsaved changes"],"editors":["concurrent left","concurrent left"],"draft":"concurrent left"}
+{"tag":"mirrored_right","disk":"five","status":["Unsaved changes","Unsaved changes"],"editors":["concurrent right","concurrent right"],"draft":"concurrent right"}
+{"tag":"mirrored_read","disk":"five","status":["Unsaved changes","Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right","leftRead":"Alphaconcurrent right\n"}
+{"tag":"close_first_view","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right"}
+{"tag":"cancel_final_close","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right","cancelled":"Projects/Laboratory/Alpha.md"}
+{"tag":"workspace_last_file","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right"}
+{"tag":"cancel_library","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right","cancelled":"Projects/Laboratory/Alpha.md"}
+{"tag":"preset_retained","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right","includesDraft":false}
+{"tag":"cancel_window","disk":"five","status":["Unsaved changes"],"editors":["concurrent right"],"draft":"concurrent right","cancelled":"Projects/Laboratory/Alpha.md"}
+{"tag":"external_revision","disk":"external","status":["Disk conflict or save failure"],"editors":["concurrent right"],"draft":"concurrent right"}
+{"tag":"stale_close_save","disk":"external","status":["Disk conflict or save failure"],"editors":["concurrent right"],"draft":"concurrent right","error":"This note changed on disk. Save a copy to keep your edits, or reopen the disk version."}
+{"tag":"copy","disk":"external","status":["Saved"],"editors":["concurrent right"],"draft":null,"copy":"concurrent right"}
+{"tag":"reject_before_write","disk":"external","status":["Disk conflict or save failure"],"editors":["retry draft"],"draft":"retry draft","attempts":["retry draft"],"written":false}
+{"tag":"retry_succeeds","disk":"retry draft","status":["Saved"],"editors":["retry draft"],"draft":null,"attempts":["retry draft"],"written":true}
+{"tag":"artificial_lost_ack","disk":"ambiguous draft","status":["Disk conflict or save failure"],"editors":["ambiguous draft"],"draft":"ambiguous draft","attempts":["ambiguous draft"],"written":true}
+{"tag":"lost_ack_retry","disk":"ambiguous draft","status":["Disk conflict or save failure"],"editors":["ambiguous draft"],"draft":"ambiguous draft","attempts":["ambiguous draft"],"written":false,"notice":"This note changed on disk. Save a copy to keep your edits, or reopen the disk version."}
+{"tag":"confirmed_reload","disk":"ambiguous draft","status":["Saved"],"editors":["ambiguous draft"],"draft":null}
+{"tag":"clean_focus_revalidate","disk":"external clean","status":["Saved"],"editors":["external clean"],"draft":null}
+{"tag":"manual_to_auto_after_1700ms","disk":"external clean","status":["Unsaved changes"],"editors":["manual existing"],"draft":"manual existing"}
+{"tag":"auto_to_manual_after_1300ms","disk":"auto already armed","status":["Saved"],"editors":["auto already armed"],"draft":null}
+{"tag":"forced_destroy_relaunch","disk":"auto already armed","status":["Recovered draft"],"editors":["retained after interruption"],"draft":"retained after interruption"}
+{"tag":"recovered_saved","disk":"retained after interruption","status":["Saved"],"editors":["retained after interruption"],"draft":null}
+{"tag":"moved_externally","disk":"ENOENT","status":["Disk conflict or save failure"],"editors":["orphan local"],"draft":"orphan local"}
+{"tag":"orphan_copy","disk":"ENOENT","status":["Saved"],"editors":["orphan local"],"draft":null,"copy":"orphan local"}
+{"tag":"switch_saved","switched":"Second","saved":"switch data"}

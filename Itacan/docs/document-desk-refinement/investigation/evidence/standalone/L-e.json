@@ -1,0 +1,2575 @@
+{
+  "theme": "Classic Light",
+  "group": "e",
+  "items": [
+    {
+      "id": "L40",
+      "title": "Click the display expression",
+      "note": "Single pointer click on the rendered block. Check whether the expression opens as source.",
+      "file": "L40.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L41",
+      "title": "Enter the aligned block by keyboard",
+      "note": "From the start, move the caret right through the note until the fraction line or 420 keystrokes.",
+      "file": "L41.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L42",
+      "title": "Edit and leave the equation",
+      "note": "A source edit appends + 1. Live Preview renders the result after moving away.",
+      "file": "L42.png",
+      "theme": "Classic Light"
+    }
+  ],
+  "metrics": {
+    "clickWidget": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">x</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">the reference</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": " Boundary conditions\n\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\n\n Work plan\n\n\n- x Record the assumptions\n- [ ] Compare the two limits\n- Check `radius` against the reference and [Observations].\n\n\n> Keep the units consistent through each step.\n\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\n\n| Term | Units |\n| --- | --- |\n| Radius | m |\n| Area | m² |\n\n\n```js\nconst area = Math.PI * r ** 2;\n```\n\n",
+      "section": [
+        " Boundary conditions",
+        " Work plan"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L40": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "moveCursor": [
+      [
+        "# Boundary conditions",
+        1,
+        1
+      ],
+      [
+        null,
+        0,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        0,
+        1
+      ],
+      [
+        "A short field note on **energy** and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        22,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        1,
+        1
+      ],
+      [
+        "A short field note on energy and *symmetry*. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        5,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        1,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius $r > 0$, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        15,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        1,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is $A = \\pi r^2$.",
+        14,
+        1
+      ],
+      [
+        "A short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.",
+        1,
+        1
+      ],
+      [
+        null,
+        0,
+        1
+      ],
+      [
+        "## Work plan",
+        0,
+        1
+      ],
+      [
+        null,
+        0,
+        1
+      ],
+      [
+        "- x Record the assumptions",
+        0,
+        1
+      ],
+      [
+        "- [x] Record the assumptions",
+        1,
+        1
+      ],
+      [
+        "- x Record the assumptions",
+        1,
+        1
+      ],
+      [
+        "- [ ] Compare the two limits",
+        0,
+        1
+      ],
+      [
+        "- Check `radius` against the reference and [Observations].",
+        0,
+        1
+      ],
+      [
+        "- Check `radius` against [the reference](https://example.org) and [Observations].",
+        9,
+        1
+      ],
+      [
+        "- Check `radius` against the reference and [Observations].",
+        1,
+        1
+      ],
+      [
+        "- Check `radius` against the reference and [[Observations]].",
+        6,
+        1
+      ],
+      [
+        "- Check `radius` against the reference and [Observations].",
+        1,
+        1
+      ],
+      [
+        null,
+        0,
+        1
+      ],
+      [
+        "> Keep the units consistent through each step.",
+        0,
+        1
+      ],
+      [
+        null,
+        0,
+        1
+      ],
+      [
+        "$$",
+        0,
+        0
+      ],
+      [
+        "\\begin{aligned}",
+        0,
+        0
+      ],
+      [
+        "E(x) &= \\int_0^x t^2\\,dt \\\\",
+        0,
+        0
+      ],
+      [
+        "     &= \\frac{x^3}{3}",
+        0,
+        0
+      ]
+    ],
+    "intoBlock": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">x</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">the reference</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": " Boundary conditions\n\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\n\n Work plan\n\n\n- x Record the assumptions\n- [ ] Compare the two limits\n- Check `radius` against the reference and [Observations].\n\n\n> Keep the units consistent through each step.\n\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\n\n| Term | Units |\n| --- | --- |\n| Radius | m |\n| Area | m² |\n\n\n```js\nconst area = Math.PI * r ** 2;\n```\n\n",
+      "section": [
+        " Boundary conditions",
+        " Work plan"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L41": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "edited": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3} + 1\n\\end{aligned}"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">x</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">the reference</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "# Boundary conditions\n\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\n\n Work plan\n\n\n- x Record the assumptions\n- [ ] Compare the two limits\n- Check `radius` against the reference and [Observations].\n\n\n> Keep the units consistent through each step.\n\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\n+\n1\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n+1\n\t​\n\n\n\n| Term | Units |\n| --- | --- |\n| Radius | m |\n| Area | m² |\n\n\n```js\nconst area = Math.PI * r ** 2;\n```\n\n",
+      "section": [
+        "# Boundary conditions",
+        " Work plan"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "diskExact": true,
+    "L42": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "editedRead": {
+      "focus": [
+        "BUTTON",
+        null,
+        "button"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3} + 1\n\\end{aligned}\n"
+      ],
+      "bad": [],
+      "tables": 1,
+      "links": [
+        "<a href=\"https://example.org\">the reference</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Boundary conditions\nBoundary conditions\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\nWork plan\n[x] Record the assumptions\n[ ] Compare the two limits\nCheck radius against the reference and [[Observations]].\n\nKeep the units consistent through each step.\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n \n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\n+\n1\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n+1\n\t​\n\nTerm\tUnits\nRadius\tm\nArea\tm²\nconst area = Math.PI * r ** 2;\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "undoExact": true,
+    "afterDefaultChange": {
+      "focus": [
+        "BUTTON",
+        "Settings",
+        "button quiet"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n"
+      ],
+      "bad": [],
+      "tables": 1,
+      "links": [
+        "<a href=\"https://example.org\">the reference</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Boundary conditions\nBoundary conditions\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\nWork plan\n[x] Record the assumptions\n[ ] Compare the two limits\nCheck radius against the reference and [[Observations]].\n\nKeep the units consistent through each step.\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n \n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n\t​\n\nTerm\tUnits\nRadius\tm\nArea\tm²\nconst area = Math.PI * r ** 2;\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "newAfterDefault": {
+      "focus": [
+        "DIV",
+        "Observations",
+        "tree-line"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r=3"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "Canopy",
+          720
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "# Field observations\n\n\nThe projected radius is \n𝑟\n=\n3\nr=3 metres. Increase the sample before the next visit.\n\n\n Notes\n\n\n1. Check the plots\n2. Collect leaf samples\n\n",
+      "section": [
+        "# Field observations",
+        " Notes"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "tabAfterDefault": {
+      "focus": [
+        "BUTTON",
+        null,
+        "button"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n"
+      ],
+      "bad": [],
+      "tables": 1,
+      "links": [
+        "<a href=\"https://example.org\">the reference</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Boundary conditions\nBoundary conditions\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\nWork plan\n[x] Record the assumptions\n[ ] Compare the two limits\nCheck radius against the reference and [[Observations]].\n\nKeep the units consistent through each step.\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n \n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n\t​\n\nTerm\tUnits\nRadius\tm\nArea\tm²\nconst area = Math.PI * r ** 2;\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "sameFileAfterDefault": {
+      "focus": [
+        "DIV",
+        "Boundary conditions",
+        "tree-line"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">x</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">the reference</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": " Boundary conditions\n\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\n\n Work plan\n\n\n- x Record the assumptions\n- [ ] Compare the two limits\n- Check `radius` against the reference and [Observations].\n\n\n> Keep the units consistent through each step.\n\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\n\n| Term | Units |\n| --- | --- |\n| Radius | m |\n| Area | m² |\n\n\n```js\nconst area = Math.PI * r ** 2;\n```\n\n",
+      "section": [
+        " Boundary conditions",
+        " Work plan"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

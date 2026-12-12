@@ -1,0 +1,7 @@
+{"tag":"replace_refused","disk":"A","status":["Unsaved changes"],"editors":["kept while moving"],"draft":"kept while moving","cancelled":"Projects/Laboratory/Alpha.md"}
+{"tag":"internal_rename","disk":"ENOENT","status":["Unsaved changes"],"editors":["kept while moving"],"draft":null,"newPath":"Projects/Laboratory/Renamed.md","diskMoved":"A","draftMoved":"kept while moving"}
+{"tag":"internal_rename_saved","disk":"ENOENT","status":["Saved"],"editors":["kept while moving"],"draft":null,"diskMoved":"kept while moving","draftMoved":null}
+{"tag":"preset_exclusion_cancel","disk":"ENOENT","status":["Unsaved changes"],"editors":["not in preset"],"draft":null,"cancelled":"Projects/Laboratory/Bravo.md"}
+{"tag":"preset_exclusion_discard","disk":"ENOENT","status":["Saved"],"editors":["kept while moving"],"draft":null,"bravoDisk":"Other note","bravoDraft":null}
+{"tag":"held_before_interruption","disk":"committed before late revert","status":["Saving…"],"editors":["kept while moving"],"draft":null,"attempts":["committed before late revert"],"written":true}
+{"tag":"after_interruption","disk":"committed before late revert","status":["Saved"],"editors":["committed before late revert"],"draft":null}

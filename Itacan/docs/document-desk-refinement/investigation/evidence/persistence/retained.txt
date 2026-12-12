@@ -1,0 +1,13 @@
+✔ document paths preserve the identity provided by the filesystem (27.7309ms)
+✔ stale saves preserve external edits and overlapping revisions commit once (30.6494ms)
+✔ same Regular Oath survives restart and clock reversal, completes by time, applies per-Plan choices and records one outcome (130.7315ms)
+✔ external rename repair keeps identity and a saved note survives a failed activity write (51.5207ms)
+✔ device drafts and scoped search do not write to the portable record (28.611ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 224.4522

@@ -1,0 +1,5 @@
+[
+ {"file":"p-revert.png","title":"Autosave stalls after reverting a pending edit","caption":"Controlled delay after a real write. The count was 17, then saved as 18 and changed back to 17 before the reply. More than 2.2 seconds after release, the editor and draft hold 17, disk holds 18 and the toolbar still says Unsaved changes. Ctrl+S resolves it."},
+ {"file":"p-rename.png","title":"A quick rename back interrupts ordinary work","caption":"Windows NTFS fixture. Rename Alpha.md to Renamed.md, edit and save, then rename back promptly. Files reports an interrupted operation even though the bytes survived. No rename fault was injected. The same failure occurred in three isolated main-process trials."},
+ {"file":"p-reopen.png","title":"The same library reopens in recovery","caption":"Same disposable profile after relaunch. Normal work stays unavailable. The destination file and work JSON matched the intended operation, but the recorded and observed birth timestamps disagreed. Recovery still permits reading."}
+]

@@ -1,0 +1,1036 @@
+{
+  "theme": "Classic Light",
+  "group": "r",
+  "items": [
+    {
+      "id": "L37",
+      "title": "Attached note in Project context",
+      "note": "The physical Resource path and logical Forest survey workspace coexist. Search by doorway stays in the field.",
+      "file": "L37.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L38",
+      "title": "Add task from the rail",
+      "note": "Inspect the proposed owner and file location for an attached Resource. No task submitted.",
+      "file": "L38.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L39",
+      "title": "Workspace route from the attached note",
+      "note": "Check the root, folder path, selection and navigation.",
+      "file": "L39.png",
+      "theme": "Classic Light"
+    }
+  ],
+  "metrics": {
+    "rootCreate": 0,
+    "rootCreateView": {
+      "focus": [
+        "BUTTON",
+        null,
+        "button quiet type-body"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n"
+      ],
+      "bad": [],
+      "tables": 1,
+      "links": [
+        "<a href=\"https://example.org\">the reference</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Boundary conditions\nBoundary conditions\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\nWork plan\n[x] Record the assumptions\n[ ] Compare the two limits\nCheck radius against the reference and [[Observations]].\n\nKeep the units consistent through each step.\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n \n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n\t​\n\nTerm\tUnits\nRadius\tm\nArea\tm²\nconst area = Math.PI * r ** 2;\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Root trial.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "attachmentQuery": {
+      "focus": [
+        "INPUT",
+        "Search workspace files",
+        "text-input"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r > 0",
+        "A = \\pi r^2",
+        "\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n"
+      ],
+      "bad": [],
+      "tables": 1,
+      "links": [
+        "<a href=\"https://example.org\">the reference</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Boundary conditions\nBoundary conditions\n\nA short field note on energy and symmetry. For a radius \n𝑟\n>\n0\nr>0, the area is \n𝐴\n=\n𝜋\n𝑟\n2\nA=πr\n2\n.\n\nWork plan\n[x] Record the assumptions\n[ ] Compare the two limits\nCheck radius against the reference and [[Observations]].\n\nKeep the units consistent through each step.\n\n𝐸\n(\n𝑥\n)\n\t\n=\n∫\n0\n𝑥\n𝑡\n2\n \n𝑑\n𝑡\n\n\n\t\n=\n𝑥\n3\n3\nE(x)\n\t​\n\n=∫\n0\nx\n\t​\n\nt\n2\ndt\n=\n3\nx\n3\n\t​\n\n\t​\n\nTerm\tUnits\nRadius\tm\nArea\tm²\nconst area = Math.PI * r ** 2;\n",
+      "section": [],
+      "tree": [
+        [
+          "Resources/Research/Papers",
+          null,
+          "true"
+        ],
+        [
+          "Resources/Research/Papers/New folder",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers/Hello.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers/New note.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers/Sampling protocol.md",
+          null,
+          null
+        ]
+      ],
+      "query": "Research / Papers",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L37": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 173.4375,
+        "height": 31,
+        "sw": 171,
+        "cw": 171,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 147.4375,
+        "height": 29,
+        "sw": 147,
+        "cw": 147,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "L38": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 173.4375,
+        "height": 31,
+        "sw": 171,
+        "cw": 171,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 147.4375,
+        "height": 29,
+        "sw": 147,
+        "cw": 147,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(239, 235, 250)",
+        "r": "6px",
+        "color": "rgb(101, 64, 189)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "L39": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 1006.125,
+        "y": 287.5,
+        "width": 386.875,
+        "height": 33,
+        "sw": 387,
+        "cw": 387,
+        "sh": 33,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 47,
+        "y": 511.03125,
+        "width": 291.09375,
+        "height": 781,
+        "sw": 291,
+        "cw": 291,
+        "sh": 781,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 47,
+        "y": 556.03125,
+        "width": 291.09375,
+        "height": 736,
+        "sw": 276,
+        "cw": 276,
+        "sh": 736,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 947.328125,
+        "y": 459.03125,
+        "width": 445.65625,
+        "height": 376,
+        "sw": 444,
+        "cw": 444,
+        "sh": 374,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 962.328125,
+        "y": 511.03125,
+        "width": 415.65625,
+        "height": 309,
+        "sw": 401,
+        "cw": 401,
+        "sh": 309,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "returnAttachment": {
+      "focus": [
+        "MAIN",
+        null,
+        ""
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<a href=\"../../../Projects/Forest%20survey/Field%20notes.md\">field notes</a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Sampling protocol\nSampling protocol\nMethod\n\nMeasure the same area at each observation point. Record weather conditions alongside the measurements.\n\nReturn to the field notes.",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Root trial.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    }
+  },
+  "errors": []
+}

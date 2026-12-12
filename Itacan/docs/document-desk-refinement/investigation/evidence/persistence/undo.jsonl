@@ -1,0 +1,6 @@
+{"tag":"autosave_ctrl_z_before_reply","disk":"AB","status":["Saving…"],"editors":["A"],"draft":null,"attempts":["AB"],"written":true}
+{"tag":"autosave_ctrl_z_after_2500ms","disk":"AB","status":["Unsaved changes"],"editors":["A"],"draft":"A","attempts":["AB"],"written":true}
+{"tag":"manual_committed","disk":"A","status":["Unsaved changes"],"editors":["auto already armed"],"draft":"auto already armed","elapsedMs":175}
+{"tag":"manual_still_committed","disk":"auto already armed","status":["Saved"],"editors":["auto already armed"],"draft":null,"elapsedMs":1640}
+{"tag":"existing_after_auto_1700ms","disk":"auto already armed","status":["Unsaved changes"],"editors":["manual existing"],"draft":"manual existing"}
+{"tag":"auto_after_next_edit","disk":"manual existing X","status":["Saved"],"editors":["manual existing X"],"draft":null}

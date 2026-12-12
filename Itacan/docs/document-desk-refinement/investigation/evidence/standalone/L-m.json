@@ -1,0 +1,3985 @@
+{
+  "theme": "Classic Light",
+  "group": "m",
+  "items": [
+    {
+      "id": "L31",
+      "title": "Mathematics · Read",
+      "note": "Inline, single-line display, aligned equations, code delimiters, link and deliberately invalid command.",
+      "file": "L31.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L32",
+      "title": "Mathematics · Live Preview",
+      "note": "Compare dollar parsing, code exclusion and the treatment of the invalid command.",
+      "file": "L32.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L33",
+      "title": "Navigating equations",
+      "note": "Actual caret placement after eight Down keystrokes in Live Preview.",
+      "file": "L33.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L34",
+      "title": "Frontmatter, links and images · Read",
+      "note": "YAML, Markdown relative link, wiki syntax and local image. Remote image is intentionally excluded.",
+      "file": "L34.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L35",
+      "title": "Frontmatter, links and images · Live Preview",
+      "note": "Same document with local image widget. Compare source-like YAML and how link marks are hidden.",
+      "file": "L35.png",
+      "theme": "Classic Light"
+    },
+    {
+      "id": "L36",
+      "title": "600 sections · Live Preview",
+      "note": "Near the end after switching from source. Inspect the active block and nearby rendered equations.",
+      "file": "L36.png",
+      "theme": "Classic Light"
+    }
+  ],
+  "metrics": {
+    "mathRead": {
+      "focus": [
+        "DIV",
+        "Equations",
+        "tree-line"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "x_i^2",
+        "y_j",
+        "a=b",
+        "\n\\begin{aligned}\nf(t) &= t^2 + 1 \\\\\ng(t) &= \\sqrt{t}\n\\end{aligned}\n",
+        "x",
+        "\\notARealCommand{x}"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<a href=\"Observations.md\">link <eq><span class=\"katex\"><span class=\"katex-mathml\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"katex-base\"><span class=\"katex-strut\" style=\"height:0.4306em;\"></span><span class=\"mord mathnormal\">x</span></span></span></span></eq></a>"
+      ],
+      "images": [],
+      "checkboxes": 0,
+      "text": "Equations\nEquations\n\nTwo forms \n𝑥\n𝑖\n2\nx\ni\n2\n\t​\n\n and \n𝑦\n𝑗\ny\nj\n\t​\n\n.\n\n𝑎\n=\n𝑏\na=b\n𝑓\n(\n𝑡\n)\n\t\n=\n𝑡\n2\n+\n1\n\n\n𝑔\n(\n𝑡\n)\n\t\n=\n𝑡\nf(t)\ng(t)\n\t​\n\n=t\n2\n+1\n=\nt\n\t​\n\n\t​\n\n\nA number $5 and $10. Cost $25.\n\ncode $x$ and a link \n𝑥\nx\n\n$$\na=b\n$$\n\n\nMalformed \n\\notARealCommand\n𝑥\n\\notARealCommandx.",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L31": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "mathLive": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "x_i^2",
+        "y_j",
+        "a=b",
+        "\\begin{aligned}\nf(t) &= t^2 + 1 \\\\\ng(t) &= \\sqrt{t}\n\\end{aligned}",
+        "\\notARealCommand{x}"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">link $x$</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "# Equations\n\n\nTwo forms \n𝑥\n𝑖\n2\nx\ni\n2\n\t​\n\n and \n𝑦\n𝑗\ny\nj\n\t​\n\n.\n\n\n𝑎\n=\n𝑏\na=b\n\n\n𝑓\n(\n𝑡\n)\n\t\n=\n𝑡\n2\n+\n1\n\n\n𝑔\n(\n𝑡\n)\n\t\n=\n𝑡\nf(t)\ng(t)\n\t​\n\n=t\n2\n+1\n=\nt\n\t​\n\n\t​\n\n\n\nA number $5 and $10. Cost \\$25.\n\n\n`code $x$` and a link $x$\n\n\n```tex\n$$\na=b\n$$\n```\n\n\nMalformed \n\\notARealCommand\n𝑥\n\\notARealCommandx.\n\n",
+      "section": [
+        "# Equations"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L32": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "mathCursor": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "x_i^2",
+        "y_j",
+        "a=b",
+        "\\begin{aligned}\nf(t) &= t^2 + 1 \\\\\ng(t) &= \\sqrt{t}\n\\end{aligned}",
+        "\\notARealCommand{x}"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">link $x$</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": " Equations\n\n\nTwo forms \n𝑥\n𝑖\n2\nx\ni\n2\n\t​\n\n and \n𝑦\n𝑗\ny\nj\n\t​\n\n.\n\n\n𝑎\n=\n𝑏\na=b\n\n\n𝑓\n(\n𝑡\n)\n\t\n=\n𝑡\n2\n+\n1\n\n\n𝑔\n(\n𝑡\n)\n\t\n=\n𝑡\nf(t)\ng(t)\n\t​\n\n=t\n2\n+1\n=\nt\n\t​\n\n\t​\n\n\n\nA number $5 and $10. Cost \\$25.\n\n\n`code $x$` and a link $x$\n\n\n```tex\n$$\na=b\n$$\n```\n\n\nMalformed \n\\notARealCommand\n𝑥\n\\notARealCommandx.\n\n",
+      "section": [
+        " Equations"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "L33": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 805,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "syntaxRead": {
+      "focus": [
+        "DIV",
+        "Syntax",
+        "tree-line"
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "a_i^2+b_i^2",
+        "x^2 + y^2 = r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<a href=\"Observations.md\">Next</a>"
+      ],
+      "images": [
+        [
+          "Forest",
+          720
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "Syntax\ntitle: Properties test tags: [field, model]\nWorking links\n\nNext · [[Observations]] · ![[Observations]]\n\nInline \n𝑎\n𝑖\n2\n+\n𝑏\n𝑖\n2\na\ni\n2\n\t​\n\n+b\ni\n2\n\t​\n\n and literal $z$.\n\n𝑥\n2\n+\n𝑦\n2\n=\n𝑟\n2\nx\n2\n+y\n2\n=r\n2\n$x$ is source here\n\n\nA remote image external.",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          "page",
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          863
+        ]
+      ]
+    },
+    "L34": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 863,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "syntaxLive": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "a_i^2+b_i^2",
+        "x^2 + y^2 = r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ7 ͼ6\">field, model</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Next</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6 ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "Forest",
+          720
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "---\ntitle: Properties test\ntags: field, model\n\n\n Working links\n\n\nNext · [Observations] · ![Observations]\n\n\n\n\nInline \n𝑎\n𝑖\n2\n+\n𝑏\n𝑖\n2\na\ni\n2\n\t​\n\n+b\ni\n2\n\t​\n\n and `literal $z$`.\n\n\n𝑥\n2\n+\n𝑦\n2\n=\n𝑟\n2\nx\n2\n+y\n2\n=r\n2\n\n\n```tex\n$x$ is source here\n```\n\n\nA remote image ![external](https://example.org/a.png).\n\n",
+      "section": [
+        "title: Properties test",
+        " Working links"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          "page",
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          872
+        ]
+      ]
+    },
+    "L35": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 872,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "linkClick": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "a_i^2+b_i^2",
+        "x^2 + y^2 = r^2"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [
+        "<span class=\"live-link\"><span class=\"ͼ6\">Next</span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"><span contenteditable=\"false\" style=\"\"></span><img class=\"cm-widgetBuffer\" aria-hidden=\"true\"></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6\">Observations</span></span>",
+        "<span class=\"live-link\"><span class=\"ͼ6 ͼ6\">Observations</span></span>"
+      ],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "Forest",
+          720
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "---\ntitle: Properties test\ntags: [field, model]\n---\n\n\n Working links\n\n\nNext · [Observations] · ![Observations]\n\n\n\n\nInline \n𝑎\n𝑖\n2\n+\n𝑏\n𝑖\n2\na\ni\n2\n\t​\n\n+b\ni\n2\n\t​\n\n and `literal $z$`.\n\n\n𝑥\n2\n+\n𝑦\n2\n=\n𝑟\n2\nx\n2\n+y\n2\n=r\n2\n\n\n```tex\n$x$ is source here\n```\n\n\nA remote image ![external](https://example.org/a.png).\n\n",
+      "section": [
+        "title: Properties test",
+        " Working links"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          "page",
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          872
+        ]
+      ]
+    },
+    "readLinkClick": {
+      "focus": [
+        "BODY",
+        null,
+        ""
+      ],
+      "mode": [
+        "Read"
+      ],
+      "mathDOM": [
+        "r=3"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [
+        [
+          "Canopy",
+          720
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "Observations\nField observations\n\nThe projected radius is \n𝑟\n=\n3\nr=3 metres. Increase the sample before the next visit.\n\nNotes\nCheck the plots\nCollect leaf samples",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "",
+      "scrollers": [
+        [
+          0,
+          805
+        ]
+      ]
+    },
+    "longRead": [
+      3700,
+      79931,
+      1200
+    ],
+    "longSource": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Edit"
+      ],
+      "mathDOM": [],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [],
+      "checkboxes": 0,
+      "text": "4750\n4751\n4752\n4753\n4754\n4755\n4756\n4757\n4758\n4759\n4760\n4761\n4762\n4763\n4764\n4765\n4766\n4767\n4768\n4769\n4770\n4771\n4772\n4773\n4774\n4775\n4776\n4777\n4778\n4779\n4780\n4781\n4782\n4783\n4784\n4785\n4786\n4787\n4788\n4789\n4790\n4791\n4792\n4793\n4794\n4795\n4796\n4797\n4798\n4799\n4800\ny = 593 + x\n$$\n\n\n## Sample 595\n\n\nThe equation $x_{595} = 2t$ belongs to this sample.\n\n\n$$\ny = 594 + x\n$$\n\n\n## Sample 596\n\n\nThe equation $x_{596} = 2t$ belongs to this sample.\n\n\n$$\ny = 595 + x\n$$\n\n\n## Sample 597\n\n\nThe equation $x_{597} = 2t$ belongs to this sample.\n\n\n$$\ny = 596 + x\n$$\n\n\n## Sample 598\n\n\nThe equation $x_{598} = 2t$ belongs to this sample.\n\n\n$$\ny = 597 + x\n$$\n\n\n## Sample 599\n\n\nThe equation $x_{599} = 2t$ belongs to this sample.\n\n\n$$\ny = 598 + x\n$$\n\n\n## Sample 600\n\n\nThe equation $x_{600} = 2t$ belongs to this sample.\n\n\n$$\ny = 599 + x\n$$\n\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "$$",
+      "scrollers": [
+        [
+          122058,
+          122874
+        ]
+      ]
+    },
+    "longLive": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "x_{589} = 2t",
+        "y = 588 + x",
+        "x_{590} = 2t",
+        "y = 589 + x",
+        "x_{591} = 2t",
+        "y = 590 + x",
+        "x_{592} = 2t",
+        "y = 591 + x",
+        "x_{593} = 2t",
+        "y = 592 + x",
+        "x_{594} = 2t",
+        "y = 593 + x",
+        "x_{595} = 2t",
+        "y = 594 + x",
+        "x_{596} = 2t",
+        "y = 595 + x",
+        "x_{597} = 2t",
+        "y = 596 + x",
+        "x_{598} = 2t",
+        "y = 597 + x",
+        "x_{599} = 2t",
+        "y = 598 + x",
+        "x_{600} = 2t"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "The equation \n𝑥\n589\n=\n2\n𝑡\nx\n589\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n588\n+\n𝑥\ny=588+x\n\n\n Sample 590\n\n\nThe equation \n𝑥\n590\n=\n2\n𝑡\nx\n590\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n589\n+\n𝑥\ny=589+x\n\n\n Sample 591\n\n\nThe equation \n𝑥\n591\n=\n2\n𝑡\nx\n591\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n590\n+\n𝑥\ny=590+x\n\n\n Sample 592\n\n\nThe equation \n𝑥\n592\n=\n2\n𝑡\nx\n592\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n591\n+\n𝑥\ny=591+x\n\n\n Sample 593\n\n\nThe equation \n𝑥\n593\n=\n2\n𝑡\nx\n593\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n592\n+\n𝑥\ny=592+x\n\n\n Sample 594\n\n\nThe equation \n𝑥\n594\n=\n2\n𝑡\nx\n594\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n593\n+\n𝑥\ny=593+x\n\n\n Sample 595\n\n\nThe equation \n𝑥\n595\n=\n2\n𝑡\nx\n595\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n594\n+\n𝑥\ny=594+x\n\n\n Sample 596\n\n\nThe equation \n𝑥\n596\n=\n2\n𝑡\nx\n596\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n595\n+\n𝑥\ny=595+x\n\n\n Sample 597\n\n\nTh",
+      "section": [
+        " Sample 590",
+        " Sample 591",
+        " Sample 592",
+        " Sample 593",
+        " Sample 594",
+        " Sample 595",
+        " Sample 596",
+        " Sample 597",
+        " Sample 598",
+        " Sample 599",
+        " Sample 600"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "$$",
+      "scrollers": [
+        [
+          91785,
+          92590
+        ]
+      ]
+    },
+    "L36": {
+      "html": {
+        "x": 0,
+        "y": 0,
+        "width": 1440,
+        "height": 930,
+        "sw": 1440,
+        "cw": 1440,
+        "sh": 930,
+        "top": 0,
+        "left": 0,
+        "font": "15px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading": {
+        "x": 12,
+        "y": 12,
+        "width": 540,
+        "height": 44,
+        "sw": 540,
+        "cw": 540,
+        "sh": 44,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .button": {
+        "x": 206.375,
+        "y": 16,
+        "width": 151.25,
+        "height": 36,
+        "sw": 149,
+        "cw": 149,
+        "sh": 34,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-heading .tree-label": {
+        "x": 244.375,
+        "y": 24,
+        "width": 100.25,
+        "height": 20,
+        "sw": 100,
+        "cw": 100,
+        "sh": 20,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "700",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-navigation": {
+        "x": 12,
+        "y": 66,
+        "width": 540,
+        "height": 36,
+        "sw": 540,
+        "cw": 540,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      "#routes": {
+        "x": 107.5625,
+        "y": 66,
+        "width": 348.875,
+        "height": 36,
+        "sw": 349,
+        "cw": 349,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-panels": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 761,
+        "sw": 540,
+        "cw": 540,
+        "sh": 761,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".file-tree": {
+        "x": 12,
+        "y": 112,
+        "width": 540,
+        "height": 524.296875,
+        "sw": 538,
+        "cw": 538,
+        "sh": 522,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-file-tools input": {
+        "x": 21,
+        "y": 121,
+        "width": 478,
+        "height": 38.296875,
+        "sw": 476,
+        "cw": 476,
+        "sh": 36,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tree-rows": {
+        "x": 21,
+        "y": 164.296875,
+        "width": 522,
+        "height": 463,
+        "sw": 507,
+        "cw": 507,
+        "sh": 463,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".work-panel": {
+        "x": 12,
+        "y": 648.296875,
+        "width": 540,
+        "height": 224.703125,
+        "sw": 538,
+        "cw": 538,
+        "sh": 223,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "8px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".rail-task-heading": {
+        "x": 25,
+        "y": 661.296875,
+        "width": 514,
+        "height": 41,
+        "sw": 514,
+        "cw": 514,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".task-list": {
+        "x": 25,
+        "y": 702.296875,
+        "width": 514,
+        "height": 157.703125,
+        "sw": 499,
+        "cw": 499,
+        "sh": 232,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".tabs": {
+        "x": 569,
+        "y": 0,
+        "width": 856,
+        "height": 40,
+        "sw": 856,
+        "cw": 856,
+        "sh": 40,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab": {
+        "x": 571,
+        "y": 2,
+        "width": 187.140625,
+        "height": 31,
+        "sw": 185,
+        "cw": 185,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tab [data-path]": {
+        "x": 572,
+        "y": 3,
+        "width": 161.140625,
+        "height": 29,
+        "sw": 161,
+        "cw": 161,
+        "sh": 29,
+        "top": 0,
+        "left": 0,
+        "font": "13px",
+        "weight": "600",
+        "bg": "rgb(255, 255, 255)",
+        "r": "6px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-pane": {
+        "x": 569,
+        "y": 40,
+        "width": 856,
+        "height": 845,
+        "sw": 854,
+        "cw": 854,
+        "sh": 843,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgb(246, 246, 246)",
+        "r": "13px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".document-tools": {
+        "x": 570,
+        "y": 41,
+        "width": 854,
+        "height": 38,
+        "sw": 854,
+        "cw": 854,
+        "sh": 37,
+        "top": 0,
+        "left": 0,
+        "font": "14px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".note-name": {
+        "x": 578,
+        "y": 51.09375,
+        "width": 554.5625,
+        "height": 16.796875,
+        "sw": 555,
+        "cw": 555,
+        "sh": 17,
+        "top": 0,
+        "left": 0,
+        "font": "12px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(102, 102, 102)"
+      },
+      ".prose": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0,
+        "sw": 0,
+        "cw": 0,
+        "sh": 0,
+        "top": 0,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      },
+      ".source .cm-scroller": {
+        "x": 570,
+        "y": 79,
+        "width": 854,
+        "height": 805,
+        "sw": 839,
+        "cw": 839,
+        "sh": 92590,
+        "top": 91785,
+        "left": 0,
+        "font": "16px",
+        "weight": "400",
+        "bg": "rgba(0, 0, 0, 0)",
+        "r": "0px",
+        "color": "rgb(34, 34, 34)"
+      }
+    },
+    "longReadAgain": [
+      3700,
+      79931,
+      1200
+    ],
+    "longReturn": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Live Preview"
+      ],
+      "mathDOM": [
+        "x_{589} = 2t",
+        "y = 588 + x",
+        "x_{590} = 2t",
+        "y = 589 + x",
+        "x_{591} = 2t",
+        "y = 590 + x",
+        "x_{592} = 2t",
+        "y = 591 + x",
+        "x_{593} = 2t",
+        "y = 592 + x",
+        "x_{594} = 2t",
+        "y = 593 + x",
+        "x_{595} = 2t",
+        "y = 594 + x",
+        "x_{596} = 2t",
+        "y = 595 + x",
+        "x_{597} = 2t",
+        "y = 596 + x",
+        "x_{598} = 2t",
+        "y = 597 + x",
+        "x_{599} = 2t",
+        "y = 598 + x",
+        "x_{600} = 2t"
+      ],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ],
+        [
+          "",
+          0
+        ]
+      ],
+      "checkboxes": 0,
+      "text": "The equation \n𝑥\n589\n=\n2\n𝑡\nx\n589\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n588\n+\n𝑥\ny=588+x\n\n\n Sample 590\n\n\nThe equation \n𝑥\n590\n=\n2\n𝑡\nx\n590\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n589\n+\n𝑥\ny=589+x\n\n\n Sample 591\n\n\nThe equation \n𝑥\n591\n=\n2\n𝑡\nx\n591\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n590\n+\n𝑥\ny=590+x\n\n\n Sample 592\n\n\nThe equation \n𝑥\n592\n=\n2\n𝑡\nx\n592\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n591\n+\n𝑥\ny=591+x\n\n\n Sample 593\n\n\nThe equation \n𝑥\n593\n=\n2\n𝑡\nx\n593\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n592\n+\n𝑥\ny=592+x\n\n\n Sample 594\n\n\nThe equation \n𝑥\n594\n=\n2\n𝑡\nx\n594\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n593\n+\n𝑥\ny=593+x\n\n\n Sample 595\n\n\nThe equation \n𝑥\n595\n=\n2\n𝑡\nx\n595\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n594\n+\n𝑥\ny=594+x\n\n\n Sample 596\n\n\nThe equation \n𝑥\n596\n=\n2\n𝑡\nx\n596\n\t​\n\n=2t belongs to this sample.\n\n\n𝑦\n=\n595\n+\n𝑥\ny=595+x\n\n\n Sample 597\n\n\nTh",
+      "section": [
+        " Sample 590",
+        " Sample 591",
+        " Sample 592",
+        " Sample 593",
+        " Sample 594",
+        " Sample 595",
+        " Sample 596",
+        " Sample 597",
+        " Sample 598",
+        " Sample 599",
+        " Sample 600"
+      ],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "$$",
+      "scrollers": [
+        [
+          91785,
+          92590
+        ]
+      ]
+    },
+    "longEditAgain": {
+      "focus": [
+        "DIV",
+        "Markdown source",
+        "cm-content cm-lineWrapping"
+      ],
+      "mode": [
+        "Edit"
+      ],
+      "mathDOM": [],
+      "bad": [],
+      "tables": 0,
+      "links": [],
+      "images": [],
+      "checkboxes": 0,
+      "text": "4750\n4751\n4752\n4753\n4754\n4755\n4756\n4757\n4758\n4759\n4760\n4761\n4762\n4763\n4764\n4765\n4766\n4767\n4768\n4769\n4770\n4771\n4772\n4773\n4774\n4775\n4776\n4777\n4778\n4779\n4780\n4781\n4782\n4783\n4784\n4785\n4786\n4787\n4788\n4789\n4790\n4791\n4792\n4793\n4794\n4795\n4796\n4797\n4798\n4799\n4800\ny = 593 + x\n$$\n\n\n## Sample 595\n\n\nThe equation $x_{595} = 2t$ belongs to this sample.\n\n\n$$\ny = 594 + x\n$$\n\n\n## Sample 596\n\n\nThe equation $x_{596} = 2t$ belongs to this sample.\n\n\n$$\ny = 595 + x\n$$\n\n\n## Sample 597\n\n\nThe equation $x_{597} = 2t$ belongs to this sample.\n\n\n$$\ny = 596 + x\n$$\n\n\n## Sample 598\n\n\nThe equation $x_{598} = 2t$ belongs to this sample.\n\n\n$$\ny = 597 + x\n$$\n\n\n## Sample 599\n\n\nThe equation $x_{599} = 2t$ belongs to this sample.\n\n\n$$\ny = 598 + x\n$$\n\n\n## Sample 600\n\n\nThe equation $x_{600} = 2t$ belongs to this sample.\n\n\n$$\ny = 599 + x\n$$\n\n",
+      "section": [],
+      "tree": [
+        [
+          "Projects/Forest survey/Experiments",
+          null,
+          "false"
+        ],
+        [
+          "Projects/Forest survey/Boundary conditions.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Calibration of boundary conditions in coupled systems with anisotropic diffusion and heterogeneous materials.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/canopy.jpg",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Equations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Field notes.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Inventory.csv",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Limits.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Observations.md",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Sampling.pdf",
+          null,
+          null
+        ],
+        [
+          "Projects/Forest survey/Series.md",
+          "page",
+          null
+        ],
+        [
+          "Projects/Forest survey/Syntax.md",
+          null,
+          null
+        ],
+        [
+          "Resources/Research/Papers",
+          null,
+          "false"
+        ]
+      ],
+      "query": "",
+      "selected": "$$",
+      "scrollers": [
+        [
+          122088,
+          122893
+        ]
+      ]
+    }
+  },
+  "errors": []
+}
