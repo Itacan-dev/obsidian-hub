@@ -79,7 +79,10 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 
 | Intent | Lucide 1.90.0 name | Current consumers |
 | --- | --- | --- |
-| `setDate` | `calendar` | Task due-date property, Plan timestamp and Progress Report date |
+| `datePicker` | `calendar` | Native date field, initially task Start and Due |
+| `timePicker` | `clock` | Native time field, initially task Start and Due |
+| `removeFieldValue` | `x` | Compact removal command for one native date/time field |
+| `setDate` | `calendar` | Task Start and Due commands, Plan timestamp and Progress Report date |
 | `importance` | `flag` | Corresponding property in Add and Edit task |
 | `description` | `text-align-start` | Corresponding property in Add and Edit task |
 | `taskDescription` | `info` | Shared task-row description toggle |

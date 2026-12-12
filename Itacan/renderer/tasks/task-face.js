@@ -93,7 +93,13 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
       return;
     }
     renderTaskRoute(source,route,!!editLocation);
-    if(action) source.setAttribute('aria-label',editLocation?'Task location':'Location');
+    if(editLocation){
+      source.setAttribute('aria-label','Task location');
+      source.setAttribute('aria-haspopup','dialog');
+      source.setAttribute('aria-description',['Change task location',route.full].filter(Boolean).join(' · '));
+      source.title=source.getAttribute('aria-description');
+      source.dataset.route=route.full || 'Choose workspace';
+    }else if(action) source.setAttribute('aria-label','Location');
     else {source.setAttribute('role','note');source.setAttribute('aria-label',route.full);source.tabIndex=0;}
     if(meta.firstChild!==source)meta.prepend(source);
   }

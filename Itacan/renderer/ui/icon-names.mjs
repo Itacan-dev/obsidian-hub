@@ -63,6 +63,11 @@ export const iconNames = {
   showRail: 'panel-left-open',
   hideRail: 'panel-left-close',
 
+  // Native date and time fields
+  datePicker: 'calendar',
+  timePicker: 'clock',
+  removeFieldValue: 'x',
+
   // Task properties and actions
   setDate: 'calendar',
   importance: 'flag',

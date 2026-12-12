@@ -1,6 +1,6 @@
 import {el,button,icon,quietIconCommand} from '../ui/elements.js';
 import {showDialog,confirmAction} from '../ui/dialog.js';
-import {field} from '../ui/field.js';
+import {dateTimeField,field} from '../ui/field.js';
 import {choiceGroup} from '../ui/choice.js';
 import {reorderRows,reorderHandle} from '../ui/reorder.js';
 import {pickPath} from '../ui/forms.js';
@@ -65,16 +65,21 @@ function taskProperties(task,refresh) {
   for(const [key,label] of [['start','Start date'],['due','Due date']]) {
     const section=property(key,'setDate','Add '+label.toLowerCase(),'Change '+label.toLowerCase());
     const pair=el('div','task-dates');section.append(pair);
-    const date=field(pair,label,'date',task[key] || '');
-    const timeKey=key+'Time',clock=field(pair,label.replace('date','time'),'time',task[timeKey] || '');
-    clock.disabled=!date.value;
+    const {input:date}=dateTimeField(pair,label,'date',task[key]);
+    const timeKey=key+'Time';
+    const {input:clock,refresh:refreshClock}=dateTimeField(pair,label.replace('date','time'),'time',task[timeKey]);
+    function syncClock(){
+      clock.disabled=!task[key];
+      if(clock.disabled)clock.value='';
+      if(clock.validity.valid)task[timeKey]=clock.value;
+      refreshClock();
+    }
+    syncClock();
     const update=()=>{
-      // A partially typed native date also exposes an empty value. Leave that
-      // segmented input intact and keep the last valid date in the live face.
-      if(!date.validity.valid)return;
-      task[key]=date.value;clock.disabled=!date.value;
-      if(!date.value){clock.value='';task[timeKey]='';}
-      else if(clock.validity.valid)task[timeKey]=clock.value;
+      // An unfinished native date exposes an empty value. Keep its last
+      // valid date in the draft while still accepting an explicit time removal.
+      if(date.validity.valid)task[key]=date.value;
+      syncClock();
       changed();
     };
     pair.addEventListener('input',update);pair.addEventListener('change',update);

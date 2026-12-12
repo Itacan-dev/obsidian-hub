@@ -41,6 +41,7 @@ const iconRoles = {
   taskDescription: 'compact-command',
   taskConfigured: 'compact-command',
   removeTaskStep: 'compact-command',
+  removeFieldValue: 'compact-command',
   removePlanItem: 'compact-command',
   editPlan: 'compact-command',
   closeDocument: 'compact-command',

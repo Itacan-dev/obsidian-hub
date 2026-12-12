@@ -123,7 +123,7 @@ export function taskRow(ctx,task,afterChange = () => {}, {owner,priorities=taskP
     count(task.steps);
     task.steps.forEach((step,index) => {
       const box=liveCheck(step.text,step,index);
-      list.append(taskStep(box,el('span','task-step-text',step.text)));
+      list.append(taskStep(box,el('span','task-step-text multiline',step.text)));
     });
     row.append(root);
   }

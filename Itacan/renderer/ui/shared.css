@@ -223,6 +223,38 @@ h1, h2, h3, p { margin: 0; }
 }
 .field :where(input:not([type=checkbox]),select), .text-input {min-height:var(--command-min);}
 .field textarea { min-height:78px; resize:vertical; }
+.date-time-field {
+  --date-time-height:var(--command-min);
+  --date-time-inset:var(--s1);
+  --date-time-gap:var(--s1);
+  --date-time-target:var(--command-compact-min);
+  min-inline-size:0;
+}
+.date-time-control {
+  --edge:calc(var(--control-frame-width) + var(--date-time-inset));
+  position:relative;display:flex;align-items:center;min-inline-size:0;
+}
+.date-time-control input {
+  position:relative;min-height:var(--date-time-height);padding-block:var(--s1);
+  padding-inline:calc(var(--date-time-inset) + var(--date-time-target) + var(--date-time-gap));
+  font-variant-numeric:tabular-nums;
+}
+/* Reposition the real Chromium picker target under the non-interactive Lucide glyph. */
+.date-time-control input::-webkit-calendar-picker-indicator {
+  position:absolute;inset-inline-start:var(--date-time-inset);inset-block:0;margin:auto 0;padding:0;
+  width:var(--date-time-target);height:var(--date-time-target);opacity:0;cursor:pointer;
+}
+.date-time-control > .icon {
+  position:absolute;inset-inline-start:var(--edge);pointer-events:none;color:var(--muted);
+  margin-inline-start:calc((var(--date-time-target) - var(--icon-command-size)) / 2);
+}
+.date-time-control input:enabled:is(:hover,:focus,:open) + .icon {color:var(--accent-text);}
+.date-time-control input:disabled {color:var(--muted);}
+.date-time-control input:disabled + .icon {opacity:.5;}
+.date-time-control .button {
+  position:absolute;inset-inline-end:var(--edge);padding:0;min-height:var(--date-time-target);
+  inline-size:var(--date-time-target);color:var(--muted);
+}
 .form-error { color:var(--error); }
 .form-error:empty { display:none; }
 .path-picker, .picker-list { display:grid; gap:var(--s2); }
