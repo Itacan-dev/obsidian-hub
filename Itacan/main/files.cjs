@@ -3,7 +3,7 @@ const path = require('node:path');
 const { randomUUID } = require('node:crypto');
 const { validName } = require('./library.cjs');
 const { recordActivity } = require('./progress.cjs');
-const { prepareMove, prepareFiling, digest, identity } = require('./recovery.cjs');
+const { moveWithJournal, prepareFiling, digest } = require('./recovery.cjs');
 const { rewriteRefs } = require('./work.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
 
@@ -17,10 +17,11 @@ async function privateFolder(library, name) {
   if (!(await fs.lstat(folder)).isDirectory()) throw Error('Expected a library directory.');
   return folder;
 }
-async function moveItem(work, from, parent, name, trash) {
+async function moveItem(work, from, parent, name, trash, authorize) {
   const { library } = work;
   let removed;
   await work.transaction(async (data, raw) => {
+    authorize?.();
     checkScope(data,from,...(trash ? [] : [parent]));
     const source = await library.resolve(from);
     const parts = from.split('/');
@@ -46,14 +47,7 @@ async function moveItem(work, from, parent, name, trash) {
     if (/\.md$/i.test(from)) recordActivity(data,trash?'deleted':parent===parts.slice(0,-1).join('/')?'renamed':'moved',relative || from,{previous:from,removed:!!trash});
     if (parts.length===2) recordActivity(data,trash?'project-deleted':'project-renamed',relative || from,{removed:!!trash,removedWorkspace:!!trash});
     const destination = library.relativePath(target);
-    const original = await prepareMove(library,raw,{...data,revision:(data.revision || 0)+1},from,destination);
-    const [sourceNow,targetNow] = await Promise.all([identity(library,from),identity(library,destination)]);
-    if (sourceNow !== original || targetNow !== null) throw Error('The source or destination changed before the move. Both paths have been preserved.');
-    await fs.rename(source, target);
-    return async () => {
-      const [atSource,atDestination] = await Promise.all([identity(library,from),identity(library,destination)]);
-      if (atSource === null && atDestination === original) await fs.rename(target,source);
-    };
+    return moveWithJournal(library,raw,{...data,revision:(data.revision || 0)+1},from,destination,trash ? undefined : work.drafts,authorize);
   });
   const state = await work.transaction();
   return { state, removed };

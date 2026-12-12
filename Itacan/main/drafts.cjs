@@ -59,6 +59,66 @@ class DeviceDrafts {
       return current || restored;
     });
   }
+  // Folder operations can include notes not mounted in the renderer. Inspect
+  // only this Library's records and verify that each path owns its device key.
+  async under(library,relative,folder) {
+    try { return await this.readBranch(library,relative,folder); }
+    catch { throw Error('Recovery drafts could not be verified. Preserve the records for review.'); }
+  }
+  async readBranch(library,relative,folder) {
+    if (!folder) {
+      const draft=await this.read(library,relative);
+      return draft ? [draft] : [];
+    }
+    const names=await fs.readdir(this.directory).catch(error=>{if(error.code==='ENOENT') return []; throw error;});
+    const result=[];
+    for (const name of names.filter(n=>/^[a-f0-9]{64}\.json$/.test(n))) {
+      const draft=JSON.parse(await regularText(path.join(this.directory,name)));
+      if (draft?.root!==library.root || !draft.path?.startsWith(relative+'/')) continue;
+      if (name!==path.basename(this.file(library,draft.path))) throw Error('Invalid recovery draft key.');
+      result.push(await this.read(library,draft.path));
+    }
+    return result;
+  }
+  planMove(library,source,target,folder) {
+    return this.enqueue(async()=>{
+      if ((await this.under(library,target,folder)).length)
+        throw Error('A recovery draft already uses this destination. Preserve it and choose another name.');
+      return this.under(library,source,folder);
+    });
+  }
+  stageMove(library,{source,target,transfer},originals,authorize) {
+    return this.enqueue(async()=>{
+      authorize?.();
+      for (const original of originals) {
+        const next=target+original.path.slice(source.length);
+        const copy={...original,path:next,transfer};
+        try {
+          await atomicReplace(this.file(library,next),JSON.stringify(copy),0o600,async()=>{
+            if (await this.read(library,next)) throw Error('Recovery draft changed.');
+            authorize?.();
+          });
+        } catch { throw Error('The recovery draft could not be transferred. The original file has not moved.'); }
+      }
+    });
+  }
+  finishMove(library,{source,target,folder,transfer},applied) {
+    return this.enqueue(async()=>{
+      // Only retire a key if its counterpart is still the exact staged copy.
+      // An interrupted cleanup can resume with fewer records to retire.
+      const keep=applied ? target : source;
+      const remove=applied ? source : target;
+      for (const item of await this.under(library,remove,folder)) {
+        if (!applied && item.transfer!==transfer) continue;
+        const [other]=await this.under(library,keep+item.path.slice(remove.length),false);
+        const [original,copy]=applied ? [item,other] : [other,item];
+        if (!original || !copy || JSON.stringify({...original,path:copy.path,transfer})!==JSON.stringify(copy))
+          throw Error('The recovery drafts changed during the move. Preserve both records for review.');
+        try { await fs.unlink(this.file(library,item.path)); }
+        catch { throw Error('A recovery draft could not be retired. Preserve both records and reopen the Library.'); }
+      }
+    });
+  }
   enqueue(write) {
     const result = this.queue.then(write);
     this.queue = result.catch(()=>{});

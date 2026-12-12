@@ -137,6 +137,7 @@ const ctx = {
   },
   async changeFile(from, parent, name, trash = false) {
     const affected = [...documents.open.values()].filter(b => b.path === from || b.path.startsWith(from + '/'));
+    if (affected.some(buffer=>buffer.moving)) throw Error('A move is already in progress.');
     if (trash && !await documents.allowClose(affected)) return false;
     const session=library.session;
     for (const buffer of affected) {
@@ -144,15 +145,30 @@ const ctx = {
       clearTimeout(buffer.timer);
     }
     try {
-      await Promise.all(affected.map(buffer=>buffer.settle()));
+      await Promise.all(affected.map(async buffer=>{
+        await buffer.settle();
+        // The authorized main transaction transfers the durable source record.
+        if (!trash && (buffer.dirty || buffer.draftError)) await buffer.backup();
+      }));
       const moved=await api.moveItem(session,from,parent,name,trash);
       if(session!==library?.session)return false;
       if(mode==='home')ctx.install(moved,'files');
       else receiveWork(moved);
       await documents.relocate(from, trash ? '' : parent + '/' + name);
+    } catch (error) {
+      // A failure may follow the disk rename. A missing or changed source
+      // must not resume automatic saves against the obsolete path.
+      for (const buffer of affected) buffer.moving=false;
+      if (session===library?.session) await documents.revalidate(affected);
+      throw error;
     } finally {
       for (const buffer of affected) {
         buffer.moving=false;
+        // An edit during the move belongs to whichever path actually won.
+        if (buffer.available() && buffer.editedDuringMove) {
+          buffer.editedDuringMove=false;
+          buffer.backup();
+        }
         buffer.refreshSaving();
         buffer.scheduleSave();
       }

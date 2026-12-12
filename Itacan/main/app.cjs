@@ -309,7 +309,7 @@ async function start() {
     handle(group+'-operation',(id,action,data)=>currentWork(id).command(group,action,data));
   }
   handle('move-item', async (id, from, parent, name, trash) => {
-    const {state, removed} = await moveItem(currentWork(id), from, parent, name, trash);
+    const {state, removed} = await moveItem(currentWork(id), from, parent, name, trash, ()=>current(id));
     if (removed) await shell.trashItem(removed).catch(() => {}); // Library Trash retains the item if the OS cannot accept it.
     return state;
   });

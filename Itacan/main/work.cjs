@@ -194,7 +194,7 @@ class LibraryWork {
   }
   transaction(change,pendingNote) {
     const run = async () => {
-      await recoverMove(this.library,this.seenWorkFile);
+      await recoverMove(this.library,this.seenWorkFile,this.drafts);
       let {state,raw}=await this.load();
       const now=this.now();
       const appearanceChanged=migrateAppearance(state.settings,this.systemIsDark);

@@ -61,13 +61,13 @@ export class Documents {
     if (!this.permitted(path)) throw Error('This document is unavailable.');
     return this.open.get(path);
   }
-  async revalidate() {
-    for (const buffer of this.open.values()) {
-      if (buffer.pending || buffer.unconfirmed || !buffer.available()) continue;
+  async revalidate(buffers=this.open.values()) {
+    for (const buffer of buffers) {
+      if (buffer.moving || buffer.pending || buffer.unconfirmed || !buffer.available()) continue;
       const path=buffer.path;
       const revision = buffer.revision;
       const disk = await window.itacan.readNote(this.session,buffer.path).catch(() => null);
-      if (!buffer.available() || path!==buffer.path || buffer.revision!==revision || buffer.pending || buffer.unconfirmed) continue;
+      if (buffer.moving || !buffer.available() || path!==buffer.path || buffer.revision!==revision || buffer.pending || buffer.unconfirmed) continue;
       if (disk?.revision===revision && buffer.copied===undefined) {
         if (!buffer.dirty && buffer.failed) {
           buffer.failed=false;
@@ -128,12 +128,8 @@ export class Documents {
         continue;
       }
       buffer.path=to+path.slice(from.length);
-      buffer.protectedText=undefined;
+      // Main has already protected the new key and retired the previous one.
       this.open.set(buffer.path,buffer);
-      // Keep the old draft until the new key is protected. A failed transfer
-      // must not certify the old key as protection for the new path.
-      if (buffer.dirty) handoffs.push(buffer.backup(path));
-      else handoffs.push(buffer.clearDraft(path));
     }
     await Promise.allSettled(handoffs);
   }
@@ -190,32 +186,29 @@ class Buffer {
       if (!this.pending && this.backups===current) return;
     }
   }
-  backup(previousPath) {
-    return this.queueDraft(this.dirty ? {text:this.text, revision:this.revision, format:this.format} : null,this.path,previousPath);
+  backup() {
+    return this.queueDraft(this.dirty ? {text:this.text, revision:this.revision, format:this.format} : null);
   }
-  clearDraft(path=this.path) {
-    return this.queueDraft(null,path);
+  clearDraft() {
+    return this.queueDraft(null);
   }
-  queueDraft(value,path,previousPath) {
+  queueDraft(value) {
+    const path=this.path;
     // Serialize updates and clears. Skip superseded requests for this same key.
     const request = this.latestDraft = {};
     this.backups = this.backups.catch(()=>{}).then(async()=>{
-      if (!previousPath && request!==this.latestDraft && path===this.path) return;
-      let warning=value ? 'Recovery draft update failed' : 'Recovery draft removal failed';
+      if (request!==this.latestDraft && path===this.path) return;
+      const warning=value ? 'Recovery draft update failed' : 'Recovery draft removal failed';
       try {
         await window.itacan.putDraft(this.session,path,value);
         if (path===this.path) this.protectedText=value?.text;
-        if (previousPath && previousPath!==path) {
-          warning='Previous recovery draft removal failed';
-          await window.itacan.putDraft(this.session,previousPath,null);
-        }
         if (request===this.latestDraft && this.draftError) {
           this.draftError='';
           this.notify();
         }
       } catch {
         // A failed operation may have taken effect before its reply was lost.
-        if (path===this.path && !previousPath) this.protectedText=undefined;
+        if (path===this.path) this.protectedText=undefined;
         if (request===this.latestDraft) {
           this.draftError=warning;
           this.notify();
@@ -264,7 +257,8 @@ class Buffer {
       this.recovered=false;
     }
     this.notify(source,transaction.changes);
-    this.backup();
+    if (this.moving) this.editedDuringMove=true;
+    else this.backup();
     this.scheduleSave();
   }
   undo(view, backwards) {
