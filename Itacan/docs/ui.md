@@ -76,7 +76,7 @@ The category editor previews the production Project card with the same root cove
 
 ### Adjust the Tasks list
 
-Start in [renderer/tasks/tasks.css](../renderer/tasks/tasks.css). The reference numbers below are T1 review values. [Shared markup](../renderer/tasks/task-face.js) and [executing controls](../renderer/tasks/tasks.js) serve the ordinary panels, desk, Plan and draft. Keep each host's visibility, scrolling and spacing rules local.
+Start in [renderer/tasks/tasks.css](../renderer/tasks/tasks.css). The [T1 calibration](tasks-refinement/decisions.md) is approved. [Shared markup](../renderer/tasks/task-face.js) and [executing controls](../renderer/tasks/tasks.js) serve the ordinary panels, desk, Plan and draft. Keep each host's visibility, scrolling and spacing rules local.
 
 | Adjustment | Authoritative path and expected relationship |
 |---|---|

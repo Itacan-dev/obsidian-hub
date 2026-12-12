@@ -4,7 +4,9 @@
 
 Product approved the [four-batch sequence](strategy.md) and the selections below. This register takes precedence over the original recommendations, including their suggested trials. The comparative measurements, images and alternatives below describe the pre-T0 baseline.
 
-**12 December 2026.** Product approved [T0](t0/README.md) at `54d05af`, including permanent removal of Until, Planned and recurring tasks and the reported verification. [T1](t1/README.md) implements the shared face, hierarchy, interactions and responsive layout for review. The dimensions, colours and separator trial await visual review. T2 and T3 remain unstarted.
+**12 December 2026.** Product approved [T0](t0/README.md) at `54d05af`, including permanent removal of Until, Planned and recurring tasks and the reported verification. Product reviewed the renderer screenshots and approved [T1](t1/README.md) at `faf8cf3`, including the shared architecture, checklist hierarchy, official step glyphs, responsive repair, completion safeguards and verification.
+
+**Final T1 calibration.** Use a 16 px native square parent and 16 px Lucide step glyphs with 24 px targets, an 8 px leading inset and ordinary title origin at 40 px. Keep a 20 px checklist indent, 8 px label gap, 1 px guide and 28 px disclosure. Importance uses a 3 px bar capped at 32 px with 2 px radius. Should and Must use `#b07d00` and `#e93147` in Classic Light and `#ffd24a` and `#fb464c` in Classic Dark. Keep T1's local responsive thresholds and 1 px sibling separators. Adopt the approved 6 px Comfortable and 4 px Compact Tasks-list padding in T2. [Manual paths](../ui.md#adjust-the-tasks-list)
 
 | Batch | Approved | Application |
 |---|---|---|

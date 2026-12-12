@@ -1,5 +1,7 @@
 # Tasks T1 · Shared task and checklist review
 
+**Approved by Product · 12 December 2026.** Product reviewed the screenshots and approved the implementation and verification at `faf8cf3`. The [final calibration](../decisions.md) retains the T1 controls, geometry, colours, responsive thresholds and 1 px sibling rule. The 6/4 Tasks-list comparison becomes the reference in T2. The original review and trial measurements follow.
+
 **Ready for Product review · 12 December 2026.** [T0](../t0/README.md) was approved at `54d05af`. The approval and clarified 18C are recorded at `c1cfbda`. T1 implementation `b271a8bdfa408b873c3f482508ebef5d5bb44c4f` has renderer tree `71dbe08d9972e2617b550590c82ab4ff538a9563`. [Product register](../decisions.md) · [Adjustment guide](../../ui.md#adjust-the-tasks-list) · [Architecture](../../design-system.md#phase-61-collections-and-task-rows)
 
 **Review choices.** I recommend the 1 px sibling rule, the 20 px checklist indent with 8 px text gap, and the scoped stronger importance colours below. The line helps distinguish a following task from another step. The 170 and 204 px rails spend a separate band on controls to preserve readable text. This costs height on short tasks. These choices and the two local fit thresholds remain provisional. Production row padding is still 8/4. The 6/4 images below are reversible comparisons only.
