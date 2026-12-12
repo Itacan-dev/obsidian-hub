@@ -1,0 +1,2174 @@
+{
+  "appHash": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+  "cssHash": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+  "before": false,
+  "observations": [
+    {
+      "event": "long",
+      "viewport": [1060, 742],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 475.59, 697],
+      "panes": [
+        {
+          "pane": [480.59, 40, 564.41, 657],
+          "tools": [480.59, 40, 564.41, 45],
+          "body": [480.59, 85, 564.41, 612],
+          "title": [492.59, 53.59, 447.14, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [492.59, 53.59, 0, 16.8],
+          "leaf": [492.59, 53.59, 447.14, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [943.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [987.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "dirtyLive",
+      "viewport": [1060, 742],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 475.59, 697],
+      "panes": [
+        {
+          "pane": [480.59, 40, 564.41, 657],
+          "tools": [480.59, 40, 564.41, 45],
+          "body": [480.59, 85, 564.41, 612],
+          "title": [492.59, 53.59, 447.14, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [492.59, 53.59, 0, 16.8],
+          "leaf": [492.59, 53.59, 447.14, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [943.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [987.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "pathFocus",
+      "viewport": [1060, 742],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 475.59, 697],
+      "panes": [
+        {
+          "pane": [480.59, 40, 564.41, 657],
+          "tools": [480.59, 40, 564.41, 45],
+          "body": [480.59, 85, 564.41, 612],
+          "title": [492.59, 45.2, 447.14, 33.59],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [492.59, 45.2, 133.98, 16],
+          "leaf": [492.59, 45.2, 430.38, 32.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [943.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [987.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "dirtyEdit",
+      "viewport": [850, 620],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 422, 535],
+          "tools": [413, 40, 422, 45],
+          "body": [413, 85, 422, 490],
+          "title": [425, 53.59, 304.73, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [425, 53.59, 0, 16.8],
+          "leaf": [425, 53.59, 304.73, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [733.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [777.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "minimumLong",
+      "viewport": [664, 415],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 370],
+      "panes": [
+        {
+          "pane": [413, 40, 236, 330],
+          "tools": [413, 40, 236, 45],
+          "body": [413, 85, 236, 285],
+          "title": [417, 53.59, 134.73, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 53.59, 0, 16.8],
+          "leaf": [417, 53.59, 134.73, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [555.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [599.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "short",
+      "viewport": [664, 415],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 370],
+      "panes": [
+        {
+          "pane": [413, 40, 236, 330],
+          "tools": [413, 40, 236, 45],
+          "body": [413, 85, 236, 285],
+          "title": [417, 53.59, 134.73, 16.8],
+          "titleText": "Projects / Forest survey / Companion",
+          "path": [417, 53.59, 69.25, 16.8],
+          "leaf": [486.25, 53.59, 65.48, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Companion.md",
+              "box": [555.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [599.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "mixed",
+      "viewport": [1320, 768],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 287, 723],
+      "panes": [
+        {
+          "pane": [292, 40, 544.31, 683],
+          "tools": [292, 40, 544.31, 45],
+          "body": [292, 85, 544.31, 638],
+          "title": [304, 53.59, 191.25, 16.8],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [304, 53.59, 117.22, 16.8],
+          "leaf": [421.22, 53.59, 74.03, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [499.25, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [543.25, 46, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [579.25, 49.91, 65, 24.19],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [648.25, 53.59, 14.44, 16.8],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [666.69, 46, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [719.69, 46, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [755.69, 46, 32.63, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [792.31, 46, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [841.31, 40, 463.69, 319],
+          "tools": [841.31, 40, 463.69, 81],
+          "body": [841.31, 121, 463.69, 238],
+          "title": [853.31, 53.59, 399.69, 16.8],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [853.31, 53.59, 133.98, 16.8],
+          "leaf": [987.3, 53.59, 61.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [1257, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [853.31, 84, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [889.31, 84, 32.63, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [925.94, 84, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [841.31, 404, 463.69, 319],
+          "tools": [841.31, 404, 463.69, 45],
+          "body": [841.31, 449, 463.69, 274],
+          "title": [853.31, 417.59, 346.42, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [853.31, 417.59, 0, 16.8],
+          "leaf": [853.31, 417.59, 346.42, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [1203.73, 408, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [1247.73, 412, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "mixedMinimum",
+      "viewport": [664, 415],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 40, 182, 330],
+          "tools": [292, 40, 182, 117],
+          "body": [292, 157, 182, 213],
+          "title": [296, 53.59, 134, 16.8],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [296, 53.59, 59.97, 16.8],
+          "leaf": [355.97, 53.59, 74.03, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [434, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [296, 84, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [332, 87.91, 65, 24.19],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [401, 91.59, 14.44, 16.8],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [419.44, 84, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [296, 120, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [328, 120, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [360, 120, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 40, 170, 142.5],
+          "tools": [479, 40, 170, 71.25],
+          "body": [479, 111.25, 170, 71.25],
+          "title": [483, 53.59, 107, 16.8],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [483, 53.59, 45.03, 16.8],
+          "leaf": [528.03, 53.59, 61.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 10,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [594, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 84, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [515, 84, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [547, 84, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 227.5, 170, 142.5],
+          "tools": [479, 227.5, 170, 45],
+          "body": [479, 272.5, 170, 97.5],
+          "title": [483, 241.09, 68.73, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [483, 241.09, 0, 16.8],
+          "leaf": [483, 241.09, 68.73, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [555.73, 231.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [599.73, 235.5, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "mixedExtraLarge",
+      "viewport": [664, 415],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 36, 182, 334],
+          "tools": [292, 36, 182, 149],
+          "body": [292, 185, 182, 185],
+          "title": [296, 45.36, 134, 21.28],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [296, 45.36, 41.3, 21.28],
+          "leaf": [337.3, 45.36, 92.7, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [434, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [296, 78, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [332, 79.47, 82.33, 29.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [418.33, 83.34, 18.28, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [296, 114, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [296, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [328, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [360, 150, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 36, 170, 146.5],
+          "tools": [479, 36, 170, 74.5],
+          "body": [479, 110.5, 170, 72],
+          "title": [483, 45.36, 107, 21.28],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [483, 45.36, 29.58, 21.28],
+          "leaf": [512.58, 45.36, 77.42, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 2,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [594, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 78, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [515, 78, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [547, 78, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 223.5, 170, 146.5],
+          "tools": [479, 223.5, 170, 74.5],
+          "body": [479, 298, 170, 72],
+          "title": [483, 232.86, 107, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [483, 232.86, 0, 21.28],
+          "leaf": [483, 232.86, 107, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 1,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [594, 225.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [577.47, 265.5, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for Sampling.pdf",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [434, 38, 36, 36]
+        },
+        {
+          "control": "PDF page",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [332, 79.46875, 82.328125, 29.046875]
+        },
+        {
+          "control": "Next page",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [296, 114, 32, 32]
+        },
+        {
+          "control": "Zoom out",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [296, 150, 32, 32]
+        },
+        {
+          "control": "Fit",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [328, 150, 32, 32]
+        },
+        {
+          "control": "Zoom in",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [360, 150, 32, 32]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for canopy.jpg",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [594, 38, 36, 36]
+        },
+        {
+          "control": "Zoom out",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [483, 77, 32, 32]
+        },
+        {
+          "control": "Fit",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [515, 77, 32, 32]
+        },
+        {
+          "control": "Zoom in",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [547, 77, 32, 32]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [594, 225.5, 36, 36]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [594, 225.5, 36, 36]
+        },
+        {
+          "control": "Save a copy",
+          "focus": true,
+          "visible": true,
+          "scroll": 25,
+          "box": [523.984375, 265.78125, 106.015625, 31.046875]
+        },
+        {
+          "control": "Reload from disk",
+          "focus": true,
+          "visible": true,
+          "scroll": 81,
+          "box": [485.953125, 244.828125, 144.046875, 31.046875]
+        },
+        {
+          "control": "Save",
+          "focus": true,
+          "visible": true,
+          "scroll": 95,
+          "box": [577.46875, 265.875, 52.53125, 31.046875]
+        }
+      ]
+    },
+    {
+      "event": "controlledSaveFailure",
+      "viewport": [664, 415],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 36, 182, 334],
+          "tools": [292, 36, 182, 149],
+          "body": [292, 185, 182, 185],
+          "title": [296, 45.36, 134, 21.28],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [296, 45.36, 41.3, 21.28],
+          "leaf": [337.3, 45.36, 92.7, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [434, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [296, 78, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [332, 79.47, 82.33, 29.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [418.33, 83.34, 18.28, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [296, 114, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [296, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [328, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [360, 150, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 36, 170, 146.5],
+          "tools": [479, 36, 170, 74.5],
+          "body": [479, 110.5, 170, 72],
+          "title": [483, 44.36, 107, 21.28],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [483, 44.36, 29.58, 21.28],
+          "leaf": [512.58, 44.36, 77.42, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 2,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [594, 37, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 77, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [515, 77, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [547, 77, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 223.5, 170, 146.5],
+          "tools": [479, 223.5, 170, 74.5],
+          "body": [479, 298, 170, 72],
+          "title": [483, 137.86, 107, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [483, 137.86, 0, 21.28],
+          "leaf": [483, 137.86, 107, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 96,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [594, 130.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save failed",
+              "box": [558.03, 170.5, 71.97, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save a copy",
+              "box": [523.98, 195.78, 106.02, 31.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "Reload from disk",
+              "box": [485.95, 230.83, 144.05, 31.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [577.47, 265.88, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [594, 224.5, 36, 36]
+        },
+        {
+          "control": "Save a copy",
+          "focus": true,
+          "visible": true,
+          "scroll": 25,
+          "box": [523.984375, 265.78125, 106.015625, 31.046875]
+        },
+        {
+          "control": "Reload from disk",
+          "focus": true,
+          "visible": true,
+          "scroll": 81,
+          "box": [485.953125, 244.828125, 144.046875, 31.046875]
+        },
+        {
+          "control": "Save",
+          "focus": true,
+          "visible": true,
+          "scroll": 95,
+          "box": [577.46875, 265.875, 52.53125, 31.046875]
+        }
+      ]
+    },
+    {
+      "event": "conflict",
+      "viewport": [664, 415],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 36, 182, 334],
+          "tools": [292, 36, 182, 149],
+          "body": [292, 185, 182, 185],
+          "title": [296, 45.36, 134, 21.28],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [296, 45.36, 41.3, 21.28],
+          "leaf": [337.3, 45.36, 92.7, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [434, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [296, 78, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [332, 79.47, 82.33, 29.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [418.33, 83.34, 18.28, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [296, 114, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [296, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [328, 150, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [360, 150, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 36, 170, 146.5],
+          "tools": [479, 36, 170, 74.5],
+          "body": [479, 110.5, 170, 72],
+          "title": [483, 44.36, 107, 21.28],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [483, 44.36, 29.58, 21.28],
+          "leaf": [512.58, 44.36, 77.42, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 2,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [594, 37, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 77, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [515, 77, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [547, 77, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 223.5, 170, 146.5],
+          "tools": [479, 223.5, 170, 74.5],
+          "body": [479, 298, 170, 72],
+          "title": [483, 137.86, 107, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [483, 137.86, 0, 21.28],
+          "leaf": [483, 137.86, 107, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 96,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [594, 130.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Disk conflict",
+              "box": [548.66, 170.5, 81.34, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save a copy",
+              "box": [523.98, 195.78, 106.02, 31.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "Reload from disk",
+              "box": [485.95, 230.83, 144.05, 31.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [577.47, 265.88, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Keyboard traversal",
+      "results": [
+        {
+          "control": "Document actions for Sampling.pdf",
+          "focus": true,
+          "visible": true,
+          "scroll": 0,
+          "box": [594, 38, 36, 36]
+        },
+        {
+          "control": "Previous page",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [483, 77, 32, 32]
+        },
+        {
+          "control": "PDF page",
+          "focus": true,
+          "visible": true,
+          "scroll": 1,
+          "box": [519, 78.46875, 82.328125, 29.046875]
+        },
+        {
+          "control": "Zoom out",
+          "focus": true,
+          "visible": true,
+          "scroll": 74,
+          "box": [483, 76, 32, 32]
+        },
+        {
+          "control": "195% · Fit",
+          "focus": true,
+          "visible": true,
+          "scroll": 74,
+          "box": [515, 76, 80.328125, 32]
+        },
+        {
+          "control": "Zoom in",
+          "focus": true,
+          "visible": true,
+          "scroll": 74,
+          "box": [595.328125, 76, 32, 32]
+        }
+      ]
+    },
+    {
+      "event": "shortPDF",
+      "viewport": [664, 415],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 36, 182, 334],
+          "tools": [292, 36, 182, 76.05],
+          "body": [292, 112.05, 182, 257.95],
+          "title": [296, 45.36, 134, 21.28],
+          "titleText": "Projects / Forest survey / Companion",
+          "path": [296, 45.36, 52.13, 21.28],
+          "leaf": [348.13, 45.36, 81.88, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Companion.md",
+              "box": [434, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [417.47, 78, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 36, 170, 146.5],
+          "tools": [479, 36, 170, 74.5],
+          "body": [479, 110.5, 170, 72],
+          "title": [483, -28.64, 107, 21.28],
+          "titleText": "Projects / Forest survey / Sampling.pdf",
+          "path": [483, -28.64, 14.3, 21.28],
+          "leaf": [497.3, -28.64, 92.7, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 74,
+          "controls": [
+            {
+              "text": "Document actions for Sampling.pdf",
+              "box": [594, -36, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Previous page",
+              "box": [483, 4, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "PDF page",
+              "box": [519, 5.47, 82.33, 29.05],
+              "hiddenX": 0
+            },
+            {
+              "text": "/ 2",
+              "box": [605.33, 9.34, 18.28, 21.28],
+              "hiddenX": 0
+            },
+            {
+              "text": "Next page",
+              "box": [483, 40, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 76, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "195% · Fit",
+              "box": [515, 76, 80.33, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [595.33, 76, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [479, 223.5, 170, 146.5],
+          "tools": [479, 223.5, 170, 74.5],
+          "body": [479, 298, 170, 72],
+          "title": [483, 232.86, 107, 21.28],
+          "titleText": "Projects / Forest survey / canopy.jpg",
+          "path": [483, 232.86, 29.58, 21.28],
+          "leaf": [512.58, 232.86, 77.42, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 2,
+          "controls": [
+            {
+              "text": "Document actions for canopy.jpg",
+              "box": [594, 225.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom out",
+              "box": [483, 265.5, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Fit",
+              "box": [515, 265.5, 32, 32],
+              "hiddenX": 0
+            },
+            {
+              "text": "Zoom in",
+              "box": [547, 265.5, 32, 32],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "resource",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 472, 539],
+          "tools": [413, 36, 472, 41],
+          "body": [413, 77, 472, 498],
+          "title": [425, 45.36, 347.47, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [425, 45.36, 214, 21.28],
+          "leaf": [639, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [776.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [820.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "attached",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 472, 539],
+          "tools": [413, 36, 472, 41],
+          "body": [413, 77, 472, 498],
+          "title": [425, 45.36, 347.47, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [425, 45.36, 214, 21.28],
+          "leaf": [639, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [776.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [820.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontal",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 575],
+      "panes": [
+        {
+          "pane": [292, 36, 294, 539],
+          "tools": [292, 36, 294, 41],
+          "body": [292, 77, 294, 498],
+          "title": [296, 45.36, 185.47, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [296, 45.36, 0, 21.28],
+          "leaf": [296, 45.36, 185.47, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [485.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [529.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [591, 36, 294, 539],
+          "tools": [591, 36, 294, 41],
+          "body": [591, 77, 294, 498],
+          "title": [595, 45.36, 185.47, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [595, 45.36, 86.52, 21.28],
+          "leaf": [681.52, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalHidden",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 0, 0],
+      "panes": [
+        {
+          "pane": [0, 36, 440, 539],
+          "tools": [0, 36, 440, 41],
+          "body": [0, 77, 440, 498],
+          "title": [12, 45.36, 315.47, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [12, 45.36, 0, 21.28],
+          "leaf": [12, 45.36, 315.47, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [331.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [375.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [445, 36, 440, 539],
+          "tools": [445, 36, 440, 41],
+          "body": [445, 77, 440, 498],
+          "title": [457, 45.36, 315.47, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [457, 45.36, 214, 21.28],
+          "leaf": [671, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [776.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [820.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalHalf",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 204, 575],
+      "panes": [
+        {
+          "pane": [209, 36, 335.5, 539],
+          "tools": [209, 36, 335.5, 41],
+          "body": [209, 77, 335.5, 498],
+          "title": [213, 45.36, 226.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [213, 45.36, 0, 21.28],
+          "leaf": [213, 45.36, 226.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [443.97, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [487.97, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [549.5, 36, 335.5, 539],
+          "tools": [549.5, 36, 335.5, 41],
+          "body": [549.5, 77, 335.5, 498],
+          "title": [553.5, 45.36, 226.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [553.5, 45.36, 128.02, 21.28],
+          "leaf": [681.52, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalFull",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 45.36, 124.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 45.36, 0, 21.28],
+          "leaf": [417, 45.36, 124.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [545.97, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [589.97, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 45.36, 124.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 45.36, 26.02, 21.28],
+          "leaf": [681.52, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 53.59, 132.23, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 53.59, 0, 16.8],
+          "leaf": [417, 53.59, 132.23, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [553.23, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [597.23, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 53.59, 132.23, 16.8],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 53.59, 53.27, 16.8],
+          "leaf": [708.77, 53.59, 78.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [791.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [835.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Standard",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 47.59, 132.23, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 47.59, 0, 16.8],
+          "leaf": [417, 47.59, 132.23, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [553.23, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [597.23, 42, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 47.59, 132.23, 16.8],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 47.59, 53.27, 16.8],
+          "leaf": [708.77, 47.59, 78.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [791.73, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [835.73, 42, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Large",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 52.48, 128.59, 19.03],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 52.48, 0, 19.03],
+          "leaf": [417, 52.48, 128.59, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [549.59, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [593.59, 47.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 52.48, 128.59, 19.03],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 52.48, 39.63, 19.03],
+          "leaf": [695.13, 52.48, 88.97, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [788.09, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [832.09, 47.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 46.48, 128.59, 19.03],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 46.48, 0, 19.03],
+          "leaf": [417, 46.48, 128.59, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [549.59, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [593.59, 41.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 46.48, 128.59, 19.03],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 46.48, 39.63, 19.03],
+          "leaf": [695.13, 46.48, 88.97, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [788.09, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [832.09, 41.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 51.36, 124.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 51.36, 0, 21.28],
+          "leaf": [417, 51.36, 124.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [545.97, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [589.97, 46.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 51.36, 124.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 51.36, 26.02, 21.28],
+          "leaf": [681.52, 51.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 46.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Light",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 45.36, 124.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 45.36, 0, 21.28],
+          "leaf": [417, 45.36, 124.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [545.97, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [589.97, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 45.36, 124.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 45.36, 26.02, 21.28],
+          "leaf": [681.52, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 53.59, 132.23, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 53.59, 0, 16.8],
+          "leaf": [417, 53.59, 132.23, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [553.23, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [597.23, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 53.59, 132.23, 16.8],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 53.59, 53.27, 16.8],
+          "leaf": [708.77, 53.59, 78.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [791.73, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [835.73, 48, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Standard",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 47.59, 132.23, 16.8],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 47.59, 0, 16.8],
+          "leaf": [417, 47.59, 132.23, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [553.23, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [597.23, 42, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 47.59, 132.23, 16.8],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 47.59, 53.27, 16.8],
+          "leaf": [708.77, 47.59, 78.97, 16.8],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [791.73, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [835.73, 42, 45.27, 28],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Large",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 52.48, 128.59, 19.03],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 52.48, 0, 19.03],
+          "leaf": [417, 52.48, 128.59, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [549.59, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [593.59, 47.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 52.48, 128.59, 19.03],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 52.48, 39.63, 19.03],
+          "leaf": [695.13, 52.48, 88.97, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [788.09, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [832.09, 47.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 46.48, 128.59, 19.03],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 46.48, 0, 19.03],
+          "leaf": [417, 46.48, 128.59, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [549.59, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [593.59, 41.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 46.48, 128.59, 19.03],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 46.48, 39.63, 19.03],
+          "leaf": [695.13, 46.48, 88.97, 19.03],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [788.09, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [832.09, 41.69, 48.91, 28.63],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Comfortable",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 40, 233.5, 535],
+          "tools": [413, 40, 233.5, 45],
+          "body": [413, 85, 233.5, 490],
+          "title": [417, 51.36, 124.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 51.36, 0, 21.28],
+          "leaf": [417, 51.36, 124.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [545.97, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [589.97, 46.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 40, 233.5, 535],
+          "tools": [651.5, 40, 233.5, 45],
+          "body": [651.5, 85, 233.5, 490],
+          "title": [655.5, 51.36, 124.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 51.36, 26.02, 21.28],
+          "leaf": [681.52, 51.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 44, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 46.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "horizontalMatrix",
+      "viewport": [900, 620],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 408, 575],
+      "panes": [
+        {
+          "pane": [413, 36, 233.5, 539],
+          "tools": [413, 36, 233.5, 41],
+          "body": [413, 77, 233.5, 498],
+          "title": [417, 45.36, 124.97, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [417, 45.36, 0, 21.28],
+          "leaf": [417, 45.36, 124.97, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [545.97, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [589.97, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [651.5, 36, 233.5, 539],
+          "tools": [651.5, 36, 233.5, 41],
+          "body": [651.5, 77, 233.5, 498],
+          "title": [655.5, 45.36, 124.97, 21.28],
+          "titleText": "Resources / Research / Papers / Field methods",
+          "path": [655.5, 45.36, 26.02, 21.28],
+          "leaf": [681.52, 45.36, 98.95, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Field methods.md",
+              "box": [784.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [828.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": "vertical",
+      "viewport": [664, 415],
+      "theme": "Classic Dark",
+      "text": "Extra large",
+      "density": "Compact",
+      "rail": [0, 0, 287, 370],
+      "panes": [
+        {
+          "pane": [292, 36, 357, 146.5],
+          "tools": [292, 36, 357, 41],
+          "body": [292, 77, 357, 105.5],
+          "title": [296, 45.36, 248.47, 21.28],
+          "titleText": "Projects / Forest survey / Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west",
+          "path": [296, 45.36, 0, 21.28],
+          "leaf": [296, 45.36, 248.47, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Study 10 Overwintered Norway spruce canopy layer and survey along transect east, north and west.md",
+              "box": [548.47, 38, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [592.47, 40.47, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        },
+        {
+          "pane": [292, 223.5, 357, 146.5],
+          "tools": [292, 223.5, 357, 41],
+          "body": [292, 264.5, 357, 105.5],
+          "title": [296, 232.86, 248.47, 21.28],
+          "titleText": "Projects / Forest survey / Companion",
+          "path": [296, 232.86, 166.59, 21.28],
+          "leaf": [462.59, 232.86, 81.88, 21.28],
+          "overflowX": [0, 0],
+          "toolbarScroll": 0,
+          "controls": [
+            {
+              "text": "Document actions for Companion.md",
+              "box": [548.47, 225.5, 36, 36],
+              "hiddenX": 0
+            },
+            {
+              "text": "Save",
+              "box": [592.47, 227.97, 52.53, 31.05],
+              "hiddenX": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "external": []
+}

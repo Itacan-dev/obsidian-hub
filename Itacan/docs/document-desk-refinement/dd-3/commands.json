@@ -1,0 +1,5174 @@
+{
+  "before": {
+    "appHash": "84efd9139471cb6312ac1cda707e06e786d0acfbacc8bb2e4e980aba4da94531",
+    "cssHash": "21531a6852cbe396b5e8476cb1565295304221988891d89a996fb89fa8a308ef",
+    "before": true,
+    "shots": [
+      {
+        "name": "read.png",
+        "title": "Read · clean Automatic",
+        "sha256": "1bfce7fe87c0d59ff67bd7411d7eb01f8bad841fa1174d99011f871d0eb63586",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "live.png",
+        "title": "Live Preview · before Files",
+        "sha256": "4306686052cbc790103fdced154a902d205f29b11da0f4022e6654fabf52c322",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "files.png",
+        "title": "After reactivating Companion through Files",
+        "sha256": "1bfce7fe87c0d59ff67bd7411d7eb01f8bad841fa1174d99011f871d0eb63586",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      }
+    ],
+    "observations": [
+      {
+        "event": "Automatic baseline",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Read",
+                false,
+                [1053.56, 48, 47.28, 28]
+              ],
+              [
+                "Live Preview",
+                false,
+                [1104.84, 48, 90.66, 28]
+              ],
+              [
+                "Edit",
+                false,
+                [1199.5, 48, 40.66, 28]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Saved"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Chose Live Preview",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Read",
+                false,
+                [1053.56, 48, 47.28, 28]
+              ],
+              [
+                "Live Preview",
+                false,
+                [1104.84, 48, 90.66, 28]
+              ],
+              [
+                "Edit",
+                false,
+                [1199.5, 48, 40.66, 28]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Saved"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Selected tab again",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Read",
+                false,
+                [1053.56, 48, 47.28, 28]
+              ],
+              [
+                "Live Preview",
+                false,
+                [1104.84, 48, 90.66, 28]
+              ],
+              [
+                "Edit",
+                false,
+                [1199.5, 48, 40.66, 28]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Saved"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Selected Companion again via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Read",
+                false,
+                [1053.56, 48, 47.28, 28]
+              ],
+              [
+                "Live Preview",
+                false,
+                [1104.84, 48, 90.66, 28]
+              ],
+              [
+                "Edit",
+                false,
+                [1199.5, 48, 40.66, 28]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Saved"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      }
+    ],
+    "errors": [],
+    "external": []
+  },
+  "after": {
+    "appHash": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "cssHash": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "before": false,
+    "shots": [
+      {
+        "name": "read.png",
+        "title": "Read · clean Automatic",
+        "sha256": "68bdfe0c2fd64ae602a97a5b7626a0887b14ee6dddacaa93e231ce494e91388d",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "live.png",
+        "title": "Live Preview · before Files",
+        "sha256": "615551b9196c7a9758548f5836d21c53d7cdd4c0c1bb24679a4682f07ed0b869",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "files.png",
+        "title": "After reactivating Companion through Files",
+        "sha256": "fe3eb0d3d40fa123c3b40a88ddde8d233abe31dcd10576a62d0c18fcf7ce1b33",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "edit.png",
+        "title": "Edit · clean Automatic",
+        "sha256": "cea17995aa4083611978be5c9c16fcd7fd1915c58a4c98f917177ca9a6cb77f7",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "edge.png",
+        "title": "Files edge split · inherited Edit",
+        "sha256": "1c8347aad376369417faf20ce0c0c284b02c21d9efe0b9b5f5f6e688690dfabf",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "menu.png",
+        "title": "Document menu · Read · Ctrl+S",
+        "sha256": "ecccb0749f28ea85e858e81098ab311e68b97401d5aa1e2c6ee837ca5d85d0ca",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "editmenu.png",
+        "title": "Document menu · Edit · Ctrl+S",
+        "sha256": "9b47d609bca597c4955ca19988ea2dcf7f40c3c99a7f8d77bcda9273115d04c1",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "pending.png",
+        "title": "Automatic · write reply held",
+        "sha256": "e8b4313cb772b1fd978e3682b6a393587f1a3c418369e90ee1a49f208f89584f",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "manual.png",
+        "title": "Manual · clean with direct Save",
+        "sha256": "e625f8963689a306440ecb2058511ebfac823f85d9e922521d5bf3608d745b1c",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "dirty.png",
+        "title": "Manual · unsaved changes",
+        "sha256": "ca2fcbbf3efd89f67b59d22fcc90554a2de60d4a15711375b3120a47297f840a",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "savemenu.png",
+        "title": "Document menu · Edit · Ctrl+Shift+S",
+        "sha256": "c1ad58bebf34c4a93dd95df54b813b0015590428c20f49a2c912253b4bb774a3",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "held.png",
+        "title": "Manual · saving",
+        "sha256": "0e3b6c2dbc546309c461bb07d33231c52a8fe20fd51451cfcd9e0af447e8d891",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "pair.png",
+        "title": "Manual · one draft, Edit and Read",
+        "sha256": "46af067e7d936b3cc93502ac9d306acfaf22fcb23c5d16903b337cb1f2a93d51",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "failed.png",
+        "title": "Automatic · controlled write failure",
+        "sha256": "75ef09ab2bfd4c368c281025e69a4b68fa0edb2852e79e6f42e2283ea809d1c6",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "background.png",
+        "title": "Save failed · different note selected",
+        "sha256": "5ffdb073052193b9de1fefe1353d89beeaf2372a06071ae337e1c984be9419da",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "twoerrors.png",
+        "title": "Same failure · Read and Live Preview",
+        "sha256": "6a057cf6a66aecfe34036da3849a1d846791be1fd7ee52d48771011758133d92",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "conflict.png",
+        "title": "External conflict · local edits protected",
+        "sha256": "be3c6a6e40c71a9870b5ddbe76979f416845fd94cf91caaebddc55a73d79fe27",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "recovered.png",
+        "title": "Recovered draft · original still on disk",
+        "sha256": "0352e16404b8c54b12e186be755361a4c1d8b59339c6ec2370e5bbd82c64d767",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "xl.png",
+        "title": "Extra large · Compact · nested",
+        "sha256": "290c320079019cdc43db3f5fff0c9820564598a0b8411ab5e7639e72c0c23a65",
+        "width": 1060,
+        "height": 742,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Compact",
+          "textSize": "Extra large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "dark.png",
+        "title": "Large · Classic Dark · stacked within a split",
+        "sha256": "875a5bb5c5dff1a5196a87db0f5de5d1dafc8f029ae9f6e94b68e93548d4b7a5",
+        "width": 1060,
+        "height": 742,
+        "settings": {
+          "theme": "Classic Dark",
+          "scheme": "dark",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "short.png",
+        "title": "Automatic · Extra large · Compact",
+        "sha256": "59fd6ce93cf535522826e01184dc06e95e280c6a4e3966c731ff269ae20533cb",
+        "width": 664,
+        "height": 415,
+        "settings": {
+          "theme": "Classic Dark",
+          "scheme": "dark",
+          "accent": "Theme default",
+          "density": "Compact",
+          "textSize": "Extra large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "shortmenu.png",
+        "title": "Document menu · Read · Ctrl+S",
+        "sha256": "bcde553da0ac48be847413039efdf1c25370df7565b1d605ddcfd4214d0a0b53",
+        "width": 664,
+        "height": 415,
+        "settings": {
+          "theme": "Classic Dark",
+          "scheme": "dark",
+          "accent": "Theme default",
+          "density": "Compact",
+          "textSize": "Extra large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "shortmanual.png",
+        "title": "Manual · same three short panes",
+        "sha256": "24250404bf0fd72747e4d693aad291c9c11edc521929879714afc46505f36533",
+        "width": 664,
+        "height": 415,
+        "settings": {
+          "theme": "Classic Dark",
+          "scheme": "dark",
+          "accent": "Theme default",
+          "density": "Compact",
+          "textSize": "Extra large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "shorterror.png",
+        "title": "Manual · recovery controls in a short pane",
+        "sha256": "f5e1bccb888c0c464b936e2ea552fac562b4f93d0116d11bd7d601a79db1b496",
+        "width": 664,
+        "height": 415,
+        "settings": {
+          "theme": "Classic Dark",
+          "scheme": "dark",
+          "accent": "Theme default",
+          "density": "Compact",
+          "textSize": "Extra large",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "media.png",
+        "title": "PDF and image · direct controls",
+        "sha256": "15d955693d40de836402e8ad2b393ec0cf2644c6e8906e71fec3b44ea112ebbd",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "device.png",
+        "title": "Document menu · Read · Alt+S",
+        "sha256": "c574aff7ccc6fabae8eb5fef8ab80068c165ea1a51dcc13c7565ebb3930dafbf",
+        "width": 1360,
+        "height": 900,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      }
+    ],
+    "observations": [
+      {
+        "event": "Automatic baseline",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Chose Live Preview",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Selected tab again",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Selected Companion again via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Chose Edit",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Keyboard return to Read",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Files edge split of selected file",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Files edge split of unrelated file",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Menu and focus",
+        "key": "menu",
+        "expected": "Ctrl+S",
+        "enabled": false,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "read new view",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "read other tab",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [671, 4, 144.81, 36],
+            "close": [787.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 216.03, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [769.03, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "read existing via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "read current via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "read closed and reopened",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "live new view",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "live other tab",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [671, 4, 144.81, 36],
+            "close": [787.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 216.03, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [769.03, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "live existing via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "live current via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "live closed and reopened",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "source new view",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "source other tab",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [671, 4, 144.81, 36],
+            "close": [787.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 216.03, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [769.03, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "source existing via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "source current via Files",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "source closed and reopened",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [1049.81, 4, 130, 36],
+            "close": [1151.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 190.19, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [743.19, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Attached Resource through Project",
+        "panes": [
+          {
+            "file": "Resources/Research/Estuary/Field notes.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Resources/Research/Estuary/Field notes.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 233.59, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Field notes.md",
+                false,
+                [786.59, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Resources/Research/Estuary/Field notes.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Resource through Files",
+        "panes": [
+          {
+            "file": "Resources/Research/Estuary/Field notes.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Resources/Research/Estuary/Field notes.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 233.59, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Field notes.md",
+                false,
+                [786.59, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Resources/Research/Estuary/Field notes.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Resources/Research"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Same tab split",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Noncurrent pane invoked",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Preference change while open",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Existing destination wins",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 144.81, 36],
+            "close": [657.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 401.5, 45],
+            "location": [549, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [890.5, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Unrelated split",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Riverbank.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Riverbank.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Riverbank.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Move existing to new destination",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 144.81, 36],
+            "close": [657.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 401.5, 45],
+            "location": [549, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [890.5, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [1077.5, 4, 130, 36],
+            "close": [1179.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Files split inherits current Read",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Recording a named pair",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Transient pair",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Last File pair",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Explicit older Preset wins",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Workspace return",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Startup saved pair",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Filename result preserves mode",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Line result selects Edit",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Source selection",
+        "line": "Keep the survey markers in place until the final reading."
+      },
+      {
+        "event": "Menu and focus",
+        "key": "editmenu",
+        "expected": "Ctrl+S",
+        "enabled": false,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "Menu removed when view changes",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [671, 4, 144.81, 36],
+            "close": [787.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 216.03, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [769.03, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Original view not retargeted",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Clean Automatic Read",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Clean Automatic Live Preview",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Clean Automatic Edit",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Automatic dirty",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Unsaved changes",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": "Unsaved changes"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "b74a4cea0a21949f27d72a69f6790d55248bfdd056f72973511f7173cf7635c5",
+        "writes": 1
+      },
+      {
+        "event": "Queued explicit Save while pending",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Saving…",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": "Saving…"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "028148f32ec2d36d09df9869a3ba7b28044ae6e511c2caa4a85a32c88514d346",
+        "writes": 3
+      },
+      {
+        "event": "Open menu settled and focus moved to checked mode"
+      },
+      {
+        "event": "Automatic timer cancelled",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Unsaved changes",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Unsaved changes"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "392fc6fb67977ae35919e084cc244899a985742076feb34fe5c7442a78b9af01",
+        "writes": 4
+      },
+      {
+        "event": "Menu and focus",
+        "key": null,
+        "expected": "Ctrl+S",
+        "enabled": false,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "Clean Manual Read",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Clean Manual Live Preview",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Clean Manual Edit",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Manual dirty",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Unsaved changes",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Unsaved changes"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Menu and focus",
+        "key": "savemenu",
+        "expected": "Ctrl+Shift+S",
+        "enabled": true,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "Manual context Save pending",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Saving…",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Saving…"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "392fc6fb67977ae35919e084cc244899a985742076feb34fe5c7442a78b9af01",
+        "writes": 6
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "702d681ba9d859f6a43d48f444da2d511e74699a0d8670b325cf621e04e01fca",
+        "writes": 7
+      },
+      {
+        "event": "Manual to Automatic",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "d1cdb9b435f4e45c174565522e96056f5749d1f4a6058222c5477fe9b21c1c89",
+        "writes": 9
+      },
+      {
+        "event": "Independent modes and one draft",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Unsaved changes",
+            "tools": [537, 50, 401.5, 45],
+            "location": [549, 63.59, 284.23, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [837.23, 54, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [881.23, 58, 45.27, 28]
+              ]
+            ],
+            "status": "Unsaved changes"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "pending",
+            "description": "Projects/Forest survey/Companion.md · Unsaved changes",
+            "tools": [943.5, 40, 401.5, 45],
+            "location": [955.5, 53.59, 284.23, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1243.73, 44, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Unsaved changes"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "c1b0fb21be18a0697cf0b1cdf326d8a97cf33361ef277d19e3c1724702f9dfbe",
+        "writes": 10
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "9a4c701dabff56e769088fac2435b9e6774b83f1404a20d1808c97481bf38c5e",
+        "writes": 11
+      },
+      {
+        "event": "Close guard after closing only the duplicate",
+        "writes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Automatic fieldwork"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Automatic explicit",
+            "mode": "hold"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Later intention"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Cancel the timer"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Manual field observations",
+            "mode": "hold"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Cancel the timer"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Kept during transition"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Already issued",
+            "mode": "hold"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Second Manual intention"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "One shared draft"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "text": "Retain until last close"
+          }
+        ]
+      },
+      {
+        "event": "Failure on return to a named arrangement",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [1074.67, 48, 87.52, 28]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [1166.19, 48, 117.55, 28]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Save failed"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Two views share an unresolved problem",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [537, 50, 401.5, 77],
+            "location": [549, 63.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [890.5, 54, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [668.17, 94, 87.52, 28]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [759.69, 94, 117.55, 28]
+              ],
+              [
+                "Save",
+                false,
+                [881.23, 94, 45.27, 28]
+              ]
+            ],
+            "status": "Save failed"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Live Preview",
+            "current": true,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [943.5, 40, 401.5, 77],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [1074.67, 84, 87.52, 28]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [1166.19, 84, 117.55, 28]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 84, 45.27, 28]
+              ]
+            ],
+            "status": "Save failed"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": "live",
+            "view": "live",
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Moved unresolved tab",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [541, 4, 144.81, 36],
+            "close": [657.81, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Measurements.md",
+            "tools": [537, 40, 401.5, 45],
+            "location": [549, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Measurements.md",
+                false,
+                [890.5, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [1077.5, 4, 130, 36],
+            "close": [1179.5, 10, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [943.5, 40, 401.5, 77],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1297, 44, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [1074.67, 84, 87.52, 28]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [1166.19, 84, 117.55, 28]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 84, 45.27, 28]
+              ]
+            ],
+            "status": "Save failed"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Measurements.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 1
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "091684625ff5c0658ebda4c11dbe774815d18ca7e375c5948b3d7810be6c1a0a",
+        "writes": 13
+      },
+      {
+        "event": "Offscreen failure, retry and unchanged geometry",
+        "browsed": 1042,
+        "label": {
+          "x": 541,
+          "y": 4,
+          "width": 102,
+          "height": 36
+        },
+        "close": {
+          "x": 643,
+          "y": 10,
+          "width": 24,
+          "height": 24
+        },
+        "after": {
+          "x": 541,
+          "y": 4,
+          "width": 102,
+          "height": 36
+        },
+        "x": {
+          "x": 643,
+          "y": 10,
+          "width": 24,
+          "height": 24
+        }
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "0e3544347382ecde35cb237ec61006961b1a3db0e57ddf21df88a43097a33de2",
+        "writes": 14
+      },
+      {
+        "event": "Recovered draft in Read",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "warning",
+            "description": "Projects/Forest survey/Companion.md · Recovered draft",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                false,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": "Recovered draft"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "eb5e0c33596a3380efdbd3c6468e95d52938a3fade165aae55e0097601cae87a",
+        "writes": 1
+      },
+      {
+        "event": "Classic Light · Standard · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 130, 36],
+            "close": [397, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [303, 53.59, 317.98, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 234, 36],
+            "close": [887.98, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [689.98, 53.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 130, 36],
+            "close": [783.98, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [689.98, 404.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Light · Standard · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 130, 32],
+            "close": [397, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [303, 47.59, 317.98, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 234, 32],
+            "close": [887.98, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [689.98, 47.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 130, 32],
+            "close": [783.98, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [689.98, 398.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Light · Large · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 147.33, 36],
+            "close": [414.33, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [303, 52.48, 317.98, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 265.19, 36],
+            "close": [919.17, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [689.98, 52.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 147.33, 36],
+            "close": [801.31, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [689.98, 403.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Light · Large · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 147.33, 32],
+            "close": [414.33, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [303, 46.48, 317.98, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 265.19, 32],
+            "close": [919.17, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [689.98, 46.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 147.33, 32],
+            "close": [801.31, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [689.98, 397.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Light · Extra large · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 164.66, 36],
+            "close": [431.66, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [295, 51.36, 333.98, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [632.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 296.39, 36],
+            "close": [950.38, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [681.98, 51.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [1005, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 164.66, 36],
+            "close": [818.64, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [681.98, 402.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1005, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Light · Extra large · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 164.66, 32],
+            "close": [431.66, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [295, 45.36, 333.98, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [632.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 296.39, 32],
+            "close": [950.38, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [681.98, 45.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [1005, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 164.66, 32],
+            "close": [818.64, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [681.98, 396.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1005, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Standard · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 130, 36],
+            "close": [397, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [303, 53.59, 317.98, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 234, 36],
+            "close": [887.98, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [689.98, 53.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 130, 36],
+            "close": [783.98, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [689.98, 404.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Standard · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 130, 32],
+            "close": [397, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [303, 47.59, 317.98, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 234, 32],
+            "close": [887.98, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [689.98, 47.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 130, 32],
+            "close": [783.98, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [689.98, 398.59, 303.02, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Large · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 147.33, 36],
+            "close": [414.33, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [303, 52.48, 317.98, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 265.19, 36],
+            "close": [919.17, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [689.98, 52.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 147.33, 36],
+            "close": [801.31, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [689.98, 403.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Large · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 147.33, 32],
+            "close": [414.33, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [303, 46.48, 317.98, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [624.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 265.19, 32],
+            "close": [919.17, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [689.98, 46.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [997, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 147.33, 32],
+            "close": [801.31, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [689.98, 397.48, 303.02, 19.03],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [997, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Extra large · Comfortable",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 164.66, 36],
+            "close": [431.66, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 40, 381.98, 45],
+            "location": [295, 51.36, 333.98, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [632.98, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 296.39, 36],
+            "close": [950.38, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 40, 367.02, 45],
+            "location": [681.98, 51.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [1005, 44, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 164.66, 36],
+            "close": [818.64, 361, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 391, 367.02, 45],
+            "location": [681.98, 402.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1005, 395, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Classic Dark · Extra large · Compact",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 164.66, 32],
+            "close": [431.66, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 36, 381.98, 41],
+            "location": [295, 45.36, 333.98, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [632.98, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 4, 296.39, 32],
+            "close": [950.38, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [677.98, 36, 367.02, 41],
+            "location": [681.98, 45.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [1005, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [681.98, 355, 164.66, 32],
+            "close": [818.64, 359, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [677.98, 387, 367.02, 41],
+            "location": [681.98, 396.36, 319.02, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [1005, 389, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Automatic short panes",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [295, 4, 154.83, 32],
+            "close": [421.83, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 46, 180.03, 41],
+            "location": [295, 55.36, 132.03, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [431.03, 48, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [480.03, 4, 148.47, 32],
+            "close": [600.5, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [476.03, 36, 172.97, 41],
+            "location": [480.03, 45.36, 124.97, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [609, 38, 36, 36]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [480.03, 191.5, 148.47, 32],
+            "close": [600.5, 195.5, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [476.03, 223.5, 172.97, 41],
+            "location": [480.03, 232.86, 124.97, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [609, 225.5, 36, 36]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Menu and focus",
+        "key": "shortmenu",
+        "expected": "Ctrl+S",
+        "enabled": false,
+        "box": {
+          "x": 455.84375,
+          "y": 112.78125,
+          "width": 204.15625,
+          "height": 298.21875
+        },
+        "vp": {
+          "width": 664,
+          "height": 415
+        }
+      },
+      {
+        "event": "Manual short panes",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [295, 4, 154.83, 32],
+            "close": [421.83, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [291, 46, 180.03, 76.05],
+            "location": [295, 55.36, 132.03, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [431.03, 48, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [414.5, 88, 52.53, 31.05]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [480.03, 4, 148.47, 32],
+            "close": [600.5, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [476.03, 36, 172.97, 74.5],
+            "location": [480.03, 45.36, 109.97, 21.28],
+            "overflow": [0, 1],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [594, 38, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [577.47, 78, 52.53, 31.05]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [480.03, 191.5, 148.47, 32],
+            "close": [600.5, 195.5, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [476.03, 223.5, 172.97, 74.5],
+            "location": [480.03, 232.86, 109.97, 21.28],
+            "overflow": [0, 1],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [594, 225.5, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [577.47, 265.5, 52.53, 31.05]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 2
+      },
+      {
+        "event": "Failure in short panes",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [295, 4, 154.83, 32],
+            "close": [421.83, 8, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [291, 46, 180.03, 171.42],
+            "location": [295, 55.36, 132.03, 21.28],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [431.03, 48, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [361.02, 113.28, 106.02, 31.05]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [322.98, 148.33, 144.05, 31.05]
+              ],
+              [
+                "Save",
+                false,
+                [414.5, 183.38, 52.53, 31.05]
+              ]
+            ],
+            "status": "Save failed"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "mode": "Read",
+            "current": false,
+            "strip": 0,
+            "tab": [480.03, 4, 148.47, 32],
+            "close": [600.5, 8, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "tools": [476.03, 36, 172.97, 74.5],
+            "location": [480.03, 45.36, 109.97, 21.28],
+            "overflow": [0, 1],
+            "buttons": [
+              [
+                "Document actions for Observations on the boundary of the forest and the changing geometry of the canopy.md",
+                false,
+                [594, 38, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [577.47, 78, 52.53, 31.05]
+              ]
+            ],
+            "status": ""
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Edit",
+            "current": true,
+            "strip": 0,
+            "tab": [480.03, 191.5, 148.47, 32],
+            "close": [600.5, 195.5, 24, 24],
+            "state": "error",
+            "description": "Projects/Forest survey/Companion.md · Save failed",
+            "tools": [476.03, 223.5, 172.97, 74.5],
+            "location": [480.03, 232.86, 109.97, 21.28],
+            "overflow": [0, 96],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [594, 225.5, 36, 36]
+              ],
+              [
+                "Save a copy",
+                false,
+                [523.98, 290.78, 106.02, 31.05]
+              ],
+              [
+                "Reload from disk",
+                false,
+                [485.95, 325.83, 144.05, 31.05]
+              ],
+              [
+                "Save",
+                false,
+                [577.47, 360.88, 52.53, 31.05]
+              ]
+            ],
+            "status": "Save failed"
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": true,
+            "view": true,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 2
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "9be8e8010b1ad23324f698188c763543566e6ea6ba619ce6947813027efbaa92",
+        "writes": 3
+      },
+      {
+        "event": "PDF and image coexist",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Sampling.pdf",
+            "mode": "media",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 136.72, 36],
+            "close": [649.72, 10, 24, 24],
+            "description": "Projects/Forest survey/Sampling.pdf",
+            "tools": [537, 40, 401.5, 81],
+            "location": [549, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Sampling.pdf",
+                false,
+                [890.5, 44, 36, 36]
+              ],
+              [
+                "Previous page",
+                true,
+                [549, 84, 32, 32]
+              ],
+              [
+                "Next page",
+                false,
+                [672.44, 84, 32, 32]
+              ],
+              [
+                "Zoom out",
+                false,
+                [725.44, 84, 32, 32]
+              ],
+              [
+                "Fit",
+                false,
+                [761.44, 84, 32.63, 32]
+              ],
+              [
+                "Zoom in",
+                false,
+                [798.06, 84, 32, 32]
+              ]
+            ]
+          },
+          {
+            "file": "Projects/Forest survey/canopy.jpg",
+            "mode": "media",
+            "current": false,
+            "strip": 0,
+            "tab": [947.5, 4, 130, 36],
+            "close": [1049.5, 10, 24, 24],
+            "description": "Projects/Forest survey/canopy.jpg",
+            "tools": [943.5, 40, 401.5, 81],
+            "location": [955.5, 53.59, 337.5, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for canopy.jpg",
+                false,
+                [1297, 44, 36, 36]
+              ],
+              [
+                "Zoom out",
+                false,
+                [955.5, 84, 32, 32]
+              ],
+              [
+                "Fit",
+                false,
+                [991.5, 84, 32.63, 32]
+              ],
+              [
+                "Zoom in",
+                false,
+                [1028.13, 84, 32, 32]
+              ]
+            ]
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Sampling.pdf",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          },
+          {
+            "file": "Projects/Forest survey/canopy.jpg",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Menu and focus",
+        "key": "device",
+        "expected": "Alt+S",
+        "enabled": false,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "90cd1105fe202cbff7cd8478ad5ad5bcd7cd2b0b124c6c1559ea4542217e3742",
+        "writes": 1
+      },
+      {
+        "event": "Menu and focus",
+        "key": null,
+        "expected": "",
+        "enabled": false,
+        "box": {
+          "x": 752.46875,
+          "y": 80,
+          "width": 170.453125,
+          "height": 265.78125
+        },
+        "vp": {
+          "width": 1360,
+          "height": 900
+        }
+      },
+      {
+        "event": "Confirmed file and cleared recovery draft",
+        "file": "Projects/Forest survey/Companion.md",
+        "sha256": "3c187ef14ad86c2fb8e5a5fff939777cae59cb1b2a969f1ef545b96ab5d74447",
+        "writes": 1
+      },
+      {
+        "event": "Stale attached mode command after Preset replacement",
+        "panes": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "mode": "Read",
+            "current": true,
+            "strip": 0,
+            "tab": [541, 4, 130, 36],
+            "close": [643, 10, 24, 24],
+            "state": "saved",
+            "description": "Projects/Forest survey/Companion.md",
+            "tools": [537, 40, 808, 45],
+            "location": [549, 53.59, 199.47, 16.8],
+            "overflow": [0, 0],
+            "buttons": [
+              [
+                "Document actions for Companion.md",
+                false,
+                [752.47, 44, 36, 36]
+              ],
+              [
+                "Save",
+                true,
+                [1287.73, 48, 45.27, 28]
+              ]
+            ],
+            "status": ""
+          }
+        ],
+        "saved": [
+          {
+            "file": "Projects/Forest survey/Companion.md",
+            "edit": false,
+            "view": false,
+            "workspace": "Projects/Forest survey"
+          }
+        ],
+        "active": 0
+      },
+      {
+        "event": "Detached before command dispatch",
+        "file": "Resources/Research/Estuary/Field notes.md"
+      }
+    ],
+    "errors": [],
+    "external": []
+  }
+}

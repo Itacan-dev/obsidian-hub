@@ -1,0 +1,1210 @@
+[
+  {
+    "step": "opened",
+    "status": "saved",
+    "editor": "First\nline",
+    "disk": "﻿First\r\nline",
+    "revision": "665bb08917ebbc0af501e006f4230aee4b785bd60b155023c6c68d3b67988cb2",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "Verified\nλ",
+    "disk": "﻿Verified\r\nλ",
+    "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+    "draft": {
+      "text": "Verified\nλ",
+      "revision": "665bb08917ebbc0af501e006f4230aee4b785bd60b155023c6c68d3b67988cb2",
+      "intendedRevision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5"
+    },
+    "attempts": [
+      {
+        "text": "Verified\nλ",
+        "revision": "665bb08917ebbc0af501e006f4230aee4b785bd60b155023c6c68d3b67988cb2",
+        "replaced": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "verified exact bytes",
+    "status": "Saved · Activity record may be incomplete",
+    "editor": "Verified\nλ",
+    "disk": "﻿Verified\r\nλ",
+    "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Verified\nλ",
+        "revision": "665bb08917ebbc0af501e006f4230aee4b785bd60b155023c6c68d3b67988cb2",
+        "replaced": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Verified\nλ",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+          "matches": true
+        }
+      }
+    ],
+    "tab": {
+      "state": "warning",
+      "description": "Projects/Laboratory/Alpha.md · Saved · Activity record may be incomplete"
+    },
+    "shot": {
+      "filename": "verified.png",
+      "sha256": "f5db4933f909ddbacea3499f63cc1237c57b9c81d0a860e8de45419e28ef4899",
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    },
+    "notice": "Note verified on disk after a save error. Its activity record may be incomplete."
+  },
+  {
+    "step": "pre-write rejection",
+    "status": "Save failed · Activity record may be incomplete",
+    "editor": "Café 📝\nα + β",
+    "disk": "﻿Verified\r\nλ",
+    "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+    "draft": {
+      "text": "Café 📝\nα + β",
+      "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+      "intendedRevision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73"
+    },
+    "attempts": [
+      {
+        "text": "Café 📝\nα + β",
+        "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Café 📝\nα + β",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+          "matches": false
+        }
+      }
+    ],
+    "notice": "Save failed. The file is unchanged. Try Save again or save a copy."
+  },
+  {
+    "step": "explicit retry",
+    "status": "saved",
+    "editor": "Café 📝\nα + β",
+    "disk": "﻿Café 📝\r\nα + β",
+    "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Café 📝\nα + β",
+        "revision": "5943c691eaa583ec8045de6b9949913325789ca9946735a6e238481206eae6b5",
+        "replaced": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73"
+      }
+    ],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "rejection before undo",
+    "status": "Save failed",
+    "editor": "Revert this change",
+    "disk": "﻿Café 📝\r\nα + β",
+    "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+    "draft": {
+      "text": "Revert this change",
+      "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+      "intendedRevision": "a96015c628768fe7b5d89de81a531c34856e76074ef853f5e386ee58339fc318"
+    },
+    "attempts": [
+      {
+        "text": "Revert this change",
+        "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Revert this change",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "undo to verified original",
+    "status": "saved",
+    "editor": "Café 📝\nα + β",
+    "disk": "﻿Café 📝\r\nα + β",
+    "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Revert this change",
+        "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Revert this change",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "Earlier\nintent",
+    "disk": "﻿Earlier\r\nintent",
+    "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+    "draft": {
+      "text": "Earlier\nintent",
+      "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+      "intendedRevision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f"
+    },
+    "attempts": [
+      {
+        "text": "Earlier\nintent",
+        "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+        "replaced": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "newer pending",
+    "status": "Saving…",
+    "editor": "Newer\nintent",
+    "disk": "﻿Earlier\r\nintent",
+    "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+    "draft": {
+      "text": "Newer\nintent",
+      "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+      "intendedRevision": "1e5cb7dd85b661e7f00705ccfeaa60a7d0a4fe41eb07f757525a89d13b0e2afc"
+    },
+    "attempts": [
+      {
+        "text": "Earlier\nintent",
+        "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+        "replaced": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "verified earlier bytes",
+    "status": "Unsaved changes · Activity record may be incomplete",
+    "editor": "Newer\nintent",
+    "disk": "﻿Earlier\r\nintent",
+    "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+    "draft": {
+      "text": "Newer\nintent",
+      "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+      "intendedRevision": "1e5cb7dd85b661e7f00705ccfeaa60a7d0a4fe41eb07f757525a89d13b0e2afc"
+    },
+    "attempts": [
+      {
+        "text": "Earlier\nintent",
+        "revision": "c16027b8a7547648f08f3eaef5ea35b7912465f9934a54358955ffc3b1d57f73",
+        "replaced": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Earlier\nintent",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+          "matches": true
+        }
+      }
+    ]
+  },
+  {
+    "step": "newer explicit write",
+    "status": "saved",
+    "editor": "Newer\nintent",
+    "disk": "﻿Newer\r\nintent",
+    "revision": "1e5cb7dd85b661e7f00705ccfeaa60a7d0a4fe41eb07f757525a89d13b0e2afc",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Newer\nintent",
+        "revision": "e183cad34108aa5f1cb7f5bc6fed8318c393b4e9ad64241703810f097665125f",
+        "replaced": "1e5cb7dd85b661e7f00705ccfeaa60a7d0a4fe41eb07f757525a89d13b0e2afc"
+      }
+    ],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "single line",
+    "status": "saved",
+    "editor": "Single",
+    "disk": "﻿Single",
+    "revision": "c75db8e1b9e12f93cb43b22554090035de382b8b4c0b1dfe13c6cfd0b96b3139",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Single",
+        "revision": "1e5cb7dd85b661e7f00705ccfeaa60a7d0a4fe41eb07f757525a89d13b0e2afc",
+        "replaced": "c75db8e1b9e12f93cb43b22554090035de382b8b4c0b1dfe13c6cfd0b96b3139"
+      }
+    ],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "Next\nline",
+    "disk": "﻿Next\nline",
+    "revision": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6",
+    "draft": {
+      "text": "Next\nline",
+      "revision": "c75db8e1b9e12f93cb43b22554090035de382b8b4c0b1dfe13c6cfd0b96b3139",
+      "intendedRevision": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6"
+    },
+    "attempts": [
+      {
+        "text": "Next\nline",
+        "revision": "c75db8e1b9e12f93cb43b22554090035de382b8b4c0b1dfe13c6cfd0b96b3139",
+        "replaced": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "LF after single line",
+    "status": "Saved · Activity record may be incomplete",
+    "editor": "Next\nline",
+    "disk": "﻿Next\nline",
+    "revision": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Next\nline",
+        "revision": "c75db8e1b9e12f93cb43b22554090035de382b8b4c0b1dfe13c6cfd0b96b3139",
+        "replaced": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Next\nline",
+        "format": {
+          "bom": true,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "c2d5c157942e978bee04cf043b1ec59f0afaee2673d5d64622ba8134b6c554b6",
+          "matches": true
+        }
+      }
+    ]
+  },
+  {
+    "step": "CRLF restored",
+    "status": "saved",
+    "editor": "Reset\nformat",
+    "disk": "﻿Reset\r\nformat",
+    "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "Mixed\nnewline\ncase",
+    "disk": "﻿Mixed\r\nnewline\r\ncase",
+    "revision": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a",
+    "draft": {
+      "text": "Mixed\nnewline\ncase",
+      "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+      "intendedRevision": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a"
+    },
+    "attempts": [
+      {
+        "text": "Mixed\nnewline\ncase",
+        "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+        "replaced": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "mixed newlines",
+    "status": "Disk conflict",
+    "editor": "Mixed\nnewline\ncase",
+    "disk": "﻿Mixed\r\nnewline\ncase",
+    "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+    "draft": {
+      "text": "Mixed\nnewline\ncase",
+      "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+      "intendedRevision": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a"
+    },
+    "attempts": [
+      {
+        "text": "Mixed\nnewline\ncase",
+        "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+        "replaced": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Mixed\nnewline\ncase",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "confirmed reload",
+    "status": "saved",
+    "editor": "Mixed\nnewline\ncase",
+    "disk": "﻿Mixed\r\nnewline\ncase",
+    "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Mixed\nnewline\ncase",
+        "revision": "bb8213014c7a31d303340795113064aecf0e916a14ae20391179b314f595e94d",
+        "replaced": "b660b9e0b71d2da5ce08ddebeb276de3df2421639a23fb3194a10c21032f1b6a"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Mixed\nnewline\ncase",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "BOM\ncase",
+    "disk": "﻿BOM\r\ncase",
+    "revision": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86",
+    "draft": {
+      "text": "BOM\ncase",
+      "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+      "intendedRevision": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86"
+    },
+    "attempts": [
+      {
+        "text": "BOM\ncase",
+        "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+        "replaced": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "BOM removed",
+    "status": "Disk conflict",
+    "editor": "BOM\ncase",
+    "disk": "BOM\r\ncase",
+    "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+    "draft": {
+      "text": "BOM\ncase",
+      "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+      "intendedRevision": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86"
+    },
+    "attempts": [
+      {
+        "text": "BOM\ncase",
+        "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+        "replaced": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "BOM\ncase",
+        "format": {
+          "bom": true,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "BOM conflict after forced restart",
+    "status": "Disk conflict",
+    "editor": "BOM\ncase",
+    "disk": "BOM\r\ncase",
+    "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+    "draft": {
+      "text": "BOM\ncase",
+      "revision": "c9cb6b99b09e3fd0b4c3b345c3db12047411957c98c827a3cf9f20266a576996",
+      "intendedRevision": "968f0c93807d3da7834b11ee629db8cd1ecd46ce5f5b27274a7644c09d21cb86"
+    },
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "confirmed reload",
+    "status": "saved",
+    "editor": "BOM\ncase",
+    "disk": "BOM\r\ncase",
+    "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "EOL\ncase",
+    "disk": "EOL\r\ncase",
+    "revision": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b",
+    "draft": {
+      "text": "EOL\ncase",
+      "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+      "intendedRevision": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b"
+    },
+    "attempts": [
+      {
+        "text": "EOL\ncase",
+        "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+        "replaced": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "CRLF replaced",
+    "status": "Disk conflict",
+    "editor": "EOL\ncase",
+    "disk": "EOL\ncase",
+    "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+    "draft": {
+      "text": "EOL\ncase",
+      "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+      "intendedRevision": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b"
+    },
+    "attempts": [
+      {
+        "text": "EOL\ncase",
+        "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+        "replaced": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "EOL\ncase",
+        "format": {
+          "bom": false,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "confirmed reload",
+    "status": "saved",
+    "editor": "EOL\ncase",
+    "disk": "EOL\ncase",
+    "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "EOL\ncase",
+        "revision": "c64ebe960e012175b9065dc8d35df4ff01db8bc910dbb077f0d26427727a28a6",
+        "replaced": "15c8a6073149e0c910b04620ab1a65cbf46a27c474e64602d5d5f35665705c4b"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "EOL\ncase",
+        "format": {
+          "bom": false,
+          "newline": "\r\n"
+        },
+        "result": {
+          "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "My change",
+    "disk": "My change",
+    "revision": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a",
+    "draft": {
+      "text": "My change",
+      "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+      "intendedRevision": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+    },
+    "attempts": [
+      {
+        "text": "My change",
+        "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+        "replaced": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "divergent external replacement",
+    "status": "Disk conflict",
+    "editor": "My change",
+    "disk": "Outside",
+    "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+    "draft": {
+      "text": "My change",
+      "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+      "intendedRevision": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+    },
+    "attempts": [
+      {
+        "text": "My change",
+        "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+        "replaced": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "My change",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "reload cancelled",
+    "status": "Disk conflict",
+    "editor": "My change",
+    "disk": "Outside",
+    "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+    "draft": {
+      "text": "My change",
+      "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+      "intendedRevision": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+    },
+    "attempts": [
+      {
+        "text": "My change",
+        "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+        "replaced": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "My change",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "reload accepted",
+    "status": "saved",
+    "editor": "Outside",
+    "disk": "Outside",
+    "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "My change",
+        "revision": "69791dd533596bee15543e9f82a51daa7411350d8081acb60eef7b4541e9b2f5",
+        "replaced": "090a9a2fa1823e19881c96d68e978f2d7a9c991b6eecad292f320fc8e382cc2a"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "My change",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "Read later",
+    "disk": "Read later",
+    "revision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96",
+    "draft": {
+      "text": "Read later",
+      "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+      "intendedRevision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+    },
+    "attempts": [
+      {
+        "text": "Read later",
+        "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+        "replaced": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "verification unavailable",
+    "status": "Save unconfirmed",
+    "editor": "Read later",
+    "disk": null,
+    "revision": null,
+    "draft": {
+      "text": "Read later",
+      "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+      "intendedRevision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+    },
+    "attempts": [
+      {
+        "text": "Read later",
+        "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+        "replaced": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Read later",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "unavailable": true
+      }
+    ],
+    "tab": {
+      "state": "error",
+      "description": "Projects/Laboratory/Alpha.md · Save unconfirmed"
+    },
+    "shot": {
+      "filename": "unconfirmed.png",
+      "sha256": "89688a9c380bc78a06b5c43f1e435e7851042301f7f80bcd884411e0add42f99",
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    }
+  },
+  {
+    "step": "restored before retry",
+    "status": "Save unconfirmed",
+    "editor": "Read later",
+    "disk": "Read later",
+    "revision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96",
+    "draft": {
+      "text": "Read later",
+      "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+      "intendedRevision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+    },
+    "attempts": [
+      {
+        "text": "Read later",
+        "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+        "replaced": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Read later",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "unavailable": true
+      }
+    ]
+  },
+  {
+    "step": "retry verifies only",
+    "status": "Saved · Activity record may be incomplete",
+    "editor": "Read later",
+    "disk": "Read later",
+    "revision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Read later",
+        "revision": "dacf15163a11c48924e5fa1a6c3a84ea6df1d0dd44111986c8a5163678bdb48a",
+        "replaced": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "Read later",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "unavailable": true
+      },
+      {
+        "text": "Read later",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "7ed64411ac1e8bfa6d165dc3e6b4ea74f2b48316e4ea597d9f04d9c29dbf5a96",
+          "matches": true
+        }
+      }
+    ]
+  },
+  {
+    "step": "clean revalidation",
+    "status": "saved",
+    "editor": "Clean refresh",
+    "disk": "Clean refresh",
+    "revision": "9f90169504e78f78c084148e328289a1cc2c3c1deb6527d7756f5b3b9aade981",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "clean path unavailable",
+    "status": "Save unconfirmed",
+    "editor": "Clean refresh",
+    "disk": null,
+    "revision": null,
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "clean original restored",
+    "status": "saved",
+    "editor": "Clean refresh",
+    "disk": "Clean refresh",
+    "revision": "9f90169504e78f78c084148e328289a1cc2c3c1deb6527d7756f5b3b9aade981",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "stale revision",
+    "status": "Disk conflict",
+    "editor": "Local version",
+    "disk": "External modification",
+    "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+    "draft": {
+      "text": "Local version",
+      "revision": "9f90169504e78f78c084148e328289a1cc2c3c1deb6527d7756f5b3b9aade981",
+      "intendedRevision": "da703057ff1cbdcf0c4fb60deb4a620f62c79c0a3b5a5309f1f905f5b28ef966"
+    },
+    "attempts": [
+      {
+        "text": "Local version",
+        "revision": "9f90169504e78f78c084148e328289a1cc2c3c1deb6527d7756f5b3b9aade981"
+      }
+    ],
+    "hits": 0,
+    "verifications": [
+      {
+        "text": "Local version",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "reload after rejection",
+    "status": "saved",
+    "editor": "External modification",
+    "disk": "External modification",
+    "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Local version",
+        "revision": "9f90169504e78f78c084148e328289a1cc2c3c1deb6527d7756f5b3b9aade981"
+      }
+    ],
+    "hits": 0,
+    "verifications": [
+      {
+        "text": "Local version",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+          "matches": false
+        }
+      }
+    ]
+  },
+  {
+    "step": "dirty revalidation",
+    "status": "Disk conflict",
+    "editor": "Retain me",
+    "disk": "Other writer",
+    "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+    "draft": {
+      "text": "Retain me",
+      "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+      "intendedRevision": "ebc4a36763364999f5bc98674113597333650bd5908961ad23a60dbbc5fbb605"
+    },
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "automatic blocked",
+    "status": "Disk conflict",
+    "editor": "Retain me",
+    "disk": "Other writer",
+    "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+    "draft": {
+      "text": "Retain me",
+      "revision": "bfe8b6160586a094fe7371c385f67a5a8cdab9dbf401554e42a6f7dac6c866f2",
+      "intendedRevision": "ebc4a36763364999f5bc98674113597333650bd5908961ad23a60dbbc5fbb605"
+    },
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "accept external change",
+    "status": "saved",
+    "editor": "Other writer",
+    "disk": "Other writer",
+    "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "replacement held",
+    "status": "Saving…",
+    "editor": "First auto",
+    "disk": "First auto",
+    "revision": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932",
+    "draft": {
+      "text": "First auto",
+      "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+      "intendedRevision": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932"
+    },
+    "attempts": [
+      {
+        "text": "First auto",
+        "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+        "replaced": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932"
+      }
+    ],
+    "hits": 1,
+    "verifications": []
+  },
+  {
+    "step": "verified, then automatic",
+    "status": "saved",
+    "editor": "Second auto",
+    "disk": "Second auto",
+    "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "First auto",
+        "revision": "00512ea1e1ce07f252faf6b1a0e6bf534b2a3532ce70d6fe38867bc060c2927e",
+        "replaced": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932"
+      },
+      {
+        "text": "Second auto",
+        "revision": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932",
+        "replaced": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256"
+      }
+    ],
+    "hits": 1,
+    "verifications": [
+      {
+        "text": "First auto",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "result": {
+          "revision": "224f6eae34e2decc4a913244781af91094427e4151daf2cf0b8f73ab30414932",
+          "matches": true
+        }
+      }
+    ]
+  },
+  {
+    "step": "backup failed",
+    "status": "Unsaved changes · Recovery draft update failed",
+    "editor": "Unprotected",
+    "disk": "Second auto",
+    "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+    "draft": null,
+    "attempts": [],
+    "hits": 1,
+    "verifications": [],
+    "tab": {
+      "state": "warning",
+      "description": "Projects/Laboratory/Alpha.md · Unsaved changes · Recovery draft update failed"
+    },
+    "shot": {
+      "filename": "backup.png",
+      "sha256": "aeb858250bed299e47d70a4fb2a3fa5279e21385d04f815a933acddaa043ebac",
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    }
+  },
+  {
+    "step": "backup recovered",
+    "status": "Unsaved changes",
+    "editor": "Protected again",
+    "disk": "Second auto",
+    "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+    "draft": {
+      "text": "Protected again",
+      "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+      "intendedRevision": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d"
+    },
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "clear failed",
+    "status": "Saved · Recovery draft removal failed",
+    "editor": "Protected again",
+    "disk": "Protected again",
+    "revision": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d",
+    "draft": {
+      "text": "Protected again",
+      "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+      "intendedRevision": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d"
+    },
+    "attempts": [
+      {
+        "text": "Protected again",
+        "revision": "21c3824a7c37e6506b7cce2237a5fef03f192ee9bfbe682f9f43e6d88b495256",
+        "replaced": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d"
+      }
+    ],
+    "hits": 1,
+    "verifications": [],
+    "tab": {
+      "state": "warning",
+      "description": "Projects/Laboratory/Alpha.md · Saved · Recovery draft removal failed"
+    },
+    "shot": {
+      "filename": "clear.png",
+      "sha256": "e5133bf2cfb5817bd632b1f1ef37ca4b205d8be549b2258fbd2c70f035fc4e5f",
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    }
+  },
+  {
+    "step": "retry clear only",
+    "status": "saved",
+    "editor": "Protected again",
+    "disk": "Protected again",
+    "revision": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d",
+    "draft": null,
+    "attempts": [],
+    "hits": 0,
+    "verifications": []
+  },
+  {
+    "step": "metadata failed",
+    "status": "Saved · Activity record could not be updated",
+    "editor": "Activity warning",
+    "disk": "Activity warning",
+    "revision": "0768dfe07241f0df261cb4bacc3150303137c590bca391fb45e3a750c7049946",
+    "draft": null,
+    "attempts": [
+      {
+        "text": "Activity warning",
+        "revision": "00c3bc9b9834078c2b335003fced6fd20a23c2df871ee592695f6d296b73468d",
+        "replaced": "0768dfe07241f0df261cb4bacc3150303137c590bca391fb45e3a750c7049946"
+      }
+    ],
+    "hits": 1,
+    "verifications": [],
+    "tab": {
+      "state": "warning",
+      "description": "Projects/Laboratory/Alpha.md · Saved · Activity record could not be updated"
+    },
+    "shot": {
+      "filename": "activity.png",
+      "sha256": "83c095271f8842c9d5676d0ec0b6f451b3c0412e797a33c6a1e986e778318dfa",
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    },
+    "notice": "Note saved. Its activity record could not be updated."
+  },
+  {
+    "step": "missing path",
+    "status": "Save unconfirmed · Activity record could not be updated",
+    "editor": "Orphan draft",
+    "disk": null,
+    "revision": null,
+    "draft": {
+      "text": "Orphan draft",
+      "revision": "0768dfe07241f0df261cb4bacc3150303137c590bca391fb45e3a750c7049946",
+      "intendedRevision": "854a701e81e9ddaf66fece29d5b59209379711c3c54d6e0ff5f10b659e382bb6"
+    },
+    "attempts": [
+      {
+        "text": "Orphan draft",
+        "revision": "0768dfe07241f0df261cb4bacc3150303137c590bca391fb45e3a750c7049946"
+      }
+    ],
+    "hits": 0,
+    "verifications": [
+      {
+        "text": "Orphan draft",
+        "format": {
+          "bom": false,
+          "newline": "\n"
+        },
+        "unavailable": true
+      }
+    ]
+  },
+  {
+    "step": "copy kept",
+    "original": null,
+    "moved": "Activity warning",
+    "copy": "Orphan draft",
+    "draft": null
+  }
+]

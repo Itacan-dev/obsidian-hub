@@ -1,0 +1,1417 @@
+{
+  "appHash": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+  "cssHash": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+  "before": false,
+  "observations": [
+    {
+      "event": "desk",
+      "values": [
+        {
+          "pane": [569, 0, 856, 885],
+          "current": true,
+          "strip": [569, 0, 856, 40],
+          "client": [856, 40],
+          "selected": [573, 4, 180.66, 36],
+          "close": [725.66, 10, 24, 24],
+          "widths": [180.66, 135.72, 234],
+          "doc": [569, 40, 856, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [569, 40, 856, 45],
+          "location": [581, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [900.94, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.73, 48, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "pair",
+      "values": [
+        {
+          "pane": [313, 0, 575.63, 885],
+          "current": false,
+          "strip": [313, 0, 575.63, 40],
+          "client": [576, 40],
+          "selected": [317, 4, 180.66, 36],
+          "close": [469.66, 10, 24, 24],
+          "widths": [180.66, 135.72, 130],
+          "doc": [313, 40, 575.63, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [313, 40, 575.63, 45],
+          "location": [325, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [644.94, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [831.36, 48, 45.27, 28]
+            ]
+          ]
+        },
+        {
+          "pane": [893.63, 0, 531.36, 885],
+          "current": true,
+          "strip": [893.63, 0, 531.36, 40],
+          "client": [531, 40],
+          "selected": [897.63, 4, 135.72, 36],
+          "close": [1005.34, 10, 24, 24],
+          "widths": [135.72, 180.66],
+          "doc": [893.63, 40, 531.36, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [893.63, 40, 531.36, 45],
+          "location": [905.63, 53.59, 276.17, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Observations.md",
+              [1185.8, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.72, 48, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "stack",
+      "values": [
+        {
+          "pane": [313, 0, 1112, 457.59],
+          "current": true,
+          "strip": [313, 0, 1112, 40],
+          "client": [1112, 40],
+          "selected": [317, 4, 180.66, 36],
+          "close": [469.66, 10, 24, 24],
+          "widths": [180.66, 135.72, 130],
+          "doc": [313, 40, 1112, 417.59],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [313, 40, 1112, 45],
+          "location": [325, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [644.94, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.73, 48, 45.27, 28]
+            ]
+          ]
+        },
+        {
+          "pane": [313, 462.59, 1112, 422.39],
+          "current": false,
+          "strip": [313, 462.59, 1112, 40],
+          "client": [1112, 40],
+          "selected": [317, 466.59, 135.72, 36],
+          "close": [424.72, 472.59, 24, 24],
+          "widths": [135.72, 180.66],
+          "doc": [313, 502.59, 1112, 382.39],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [313, 502.59, 1112, 45],
+          "location": [325, 516.19, 276.17, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Observations.md",
+              [605.17, 506.59, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.73, 510.59, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "nested",
+      "values": [
+        {
+          "pane": [313, 0, 575.63, 885],
+          "current": false,
+          "strip": [313, 0, 575.63, 40],
+          "client": [576, 40],
+          "selected": [317, 4, 180.66, 36],
+          "close": [469.66, 10, 24, 24],
+          "widths": [180.66, 135.72, 130],
+          "doc": [313, 40, 575.63, 845],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [313, 40, 575.63, 45],
+          "location": [325, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [644.94, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [831.36, 48, 45.27, 28]
+            ]
+          ]
+        },
+        {
+          "pane": [893.63, 0, 531.36, 440],
+          "current": false,
+          "strip": [893.63, 0, 531.36, 40],
+          "client": [531, 40],
+          "selected": [897.63, 4, 135.72, 36],
+          "close": [1005.34, 10, 24, 24],
+          "widths": [135.72],
+          "doc": [893.63, 40, 531.36, 400],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [893.63, 40, 531.36, 45],
+          "location": [905.63, 53.59, 276.17, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Observations.md",
+              [1185.8, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.72, 48, 45.27, 28]
+            ]
+          ]
+        },
+        {
+          "pane": [893.63, 445, 531.36, 440],
+          "current": true,
+          "strip": [893.63, 445, 531.36, 40],
+          "client": [531, 40],
+          "selected": [897.63, 449, 180.66, 36],
+          "close": [1050.28, 455, 24, 24],
+          "widths": [180.66],
+          "doc": [893.63, 485, 531.36, 400],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [893.63, 485, 531.36, 45],
+          "location": [905.63, 498.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [1225.56, 489, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.72, 493, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "viewers",
+      "values": [
+        {
+          "pane": [313, 0, 575.63, 885],
+          "current": true,
+          "strip": [313, 0, 575.63, 40],
+          "client": [576, 40],
+          "selected": [317, 4, 136.72, 36],
+          "close": [425.72, 10, 24, 24],
+          "widths": [136.72, 180.66],
+          "doc": [313, 40, 575.63, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [313, 40, 575.63, 45],
+          "location": [325, 53.59, 222.56, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Sampling.pdf",
+              [551.56, 44, 36, 36]
+            ],
+            [
+              "Previous page",
+              [595.56, 46, 32, 32]
+            ],
+            [
+              "PDF page",
+              [631.56, 49.91, 65, 24.19]
+            ],
+            [
+              "Next page",
+              [719, 46, 32, 32]
+            ],
+            [
+              "Zoom out",
+              [772, 46, 32, 32]
+            ],
+            [
+              "Fit",
+              [808, 46, 32.63, 32]
+            ],
+            [
+              "Zoom in",
+              [844.63, 46, 32, 32]
+            ]
+          ]
+        },
+        {
+          "pane": [893.63, 0, 531.36, 885],
+          "current": false,
+          "strip": [893.63, 0, 531.36, 40],
+          "client": [531, 40],
+          "selected": [897.63, 4, 130, 36],
+          "close": [999.63, 10, 24, 24],
+          "widths": [130],
+          "doc": [893.63, 40, 531.36, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [893.63, 40, 531.36, 45],
+          "location": [905.63, 53.59, 264.75, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for canopy.jpg",
+              [1174.38, 44, 36, 36]
+            ],
+            [
+              "Zoom out",
+              [1308.36, 46, 32, 32]
+            ],
+            [
+              "Fit",
+              [1344.36, 46, 32.63, 32]
+            ],
+            [
+              "Zoom in",
+              [1380.98, 46, 32, 32]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "shared",
+      "values": [
+        {
+          "pane": [569, 0, 856, 885],
+          "current": true,
+          "strip": [569, 0, 856, 40],
+          "client": [856, 40],
+          "selected": [573, 4, 183.72, 36],
+          "close": [728.72, 10, 24, 24],
+          "widths": [183.72, 215.28, 180.66],
+          "doc": [569, 40, 856, 845],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [569, 40, 856, 45],
+          "location": [581, 53.59, 314.23, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Observations.md",
+              [899.23, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [1367.73, 48, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Read title",
+      "name": "Exact",
+      "titles": [],
+      "headings": [
+        [
+          "H1",
+          "Exact"
+        ]
+      ],
+      "unchanged": "11f8ee4bbc16ad1923fef89ecbd64d9f666009c3982c752b4b141b2285bbff9e"
+    },
+    {
+      "event": "Read title",
+      "name": "Different",
+      "titles": [
+        "Different"
+      ],
+      "headings": [
+        [
+          "H1",
+          "Different title"
+        ]
+      ],
+      "unchanged": "2e9646051cdc1804b70597a4921d1c775b6d7c5f44a8370e07e87e212869ce1a"
+    },
+    {
+      "event": "Read title",
+      "name": "Unheaded",
+      "titles": [
+        "Unheaded"
+      ],
+      "headings": [],
+      "unchanged": "4a4e3168ed5b2e856865f57c2e94185411954fc79991deaa701f32bd96ee90a0"
+    },
+    {
+      "event": "Read title",
+      "name": "Later",
+      "titles": [
+        "Later"
+      ],
+      "headings": [
+        [
+          "H1",
+          "Later"
+        ]
+      ],
+      "unchanged": "74fe2efa8e0ed4b1d181068e1376912bd33cd41a87c31299bd6272f504935c52"
+    },
+    {
+      "event": "Read title",
+      "name": "East bank",
+      "titles": [],
+      "headings": [
+        [
+          "H2",
+          "East bank"
+        ]
+      ],
+      "unchanged": "998d66b8a4360681c8ea13ce6296437de29d582e19481ee995d8817c030c2a72"
+    },
+    {
+      "event": "Read title",
+      "name": "Fenced",
+      "titles": [
+        "Fenced"
+      ],
+      "headings": [],
+      "unchanged": "56537cf5e03905fb306273ef73238f57134e44ac476c0b9562c69e5d78e7ce4c"
+    },
+    {
+      "event": "Read title",
+      "name": "Empty",
+      "titles": [
+        "Empty"
+      ],
+      "headings": [],
+      "unchanged": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "event": "Read title",
+      "name": "Level",
+      "titles": [],
+      "headings": [
+        [
+          "H4",
+          "Level"
+        ]
+      ],
+      "unchanged": "2d6eb2441c6e172d1304093ea5dc65ce0fb8fe655673a968319c40d5e9b73cb8"
+    },
+    {
+      "event": "Read title",
+      "name": "Capital",
+      "titles": [
+        "Capital"
+      ],
+      "headings": [
+        [
+          "H1",
+          "capital"
+        ]
+      ],
+      "unchanged": "f87014d341f37ec874d66d2ce08537e496d5e2051213c033a496a8b55ae6e0e4"
+    },
+    {
+      "event": "Read title",
+      "name": "Quotation",
+      "titles": [
+        "Quotation"
+      ],
+      "headings": [
+        [
+          "H1",
+          "Quotation"
+        ]
+      ],
+      "unchanged": "1d9b7a81431bc13efe0770f0da556c1463087bd1d8aefcd133f4c356567f2a3f"
+    },
+    {
+      "event": "Read title",
+      "name": "Setext",
+      "titles": [],
+      "headings": [
+        [
+          "H1",
+          "Setext"
+        ]
+      ],
+      "unchanged": "ae08deab52b06a3c4bbbc999979e22448f214c7e5cd011e8e2e15244692ab12c"
+    },
+    {
+      "event": "Resize both axes",
+      "boundaries": [
+        {
+          "box": [888.625, 0, 5, 885],
+          "stacked": false,
+          "rule": [
+            "1px",
+            "885px"
+          ],
+          "hits": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "cursor": "col-resize"
+        },
+        {
+          "box": [893.625, 440, 531.359375, 5],
+          "stacked": true,
+          "rule": [
+            "531.359px",
+            "1px"
+          ],
+          "hits": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "cursor": "row-resize"
+        }
+      ],
+      "sizes": [
+        [888.625, 932, 916],
+        [440, 478, 461.984375]
+      ]
+    },
+    {
+      "event": "Independent prose scroll and reading measure",
+      "widths": [600, 700, 900]
+    },
+    {
+      "event": "Classic Light · Standard · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 40],
+          "client": [564, 40],
+          "selected": [484.59, 4, 180.66, 36],
+          "close": [637.25, 10, 24, 24],
+          "widths": [180.66, 135.72, 234],
+          "doc": [480.59, 40, 564.41, 657],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 40, 564.41, 45],
+          "location": [492.59, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [812.53, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [987.73, 48, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Light · Standard · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 36],
+          "client": [564, 36],
+          "selected": [484.59, 4, 180.66, 32],
+          "close": [637.25, 8, 24, 24],
+          "widths": [180.66, 135.72, 234],
+          "doc": [480.59, 36, 564.41, 661],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 36, 564.41, 41],
+          "location": [492.59, 47.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [812.53, 38, 36, 36]
+            ],
+            [
+              "Save",
+              [987.73, 42, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Light · Large · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 50],
+          "client": [564, 40],
+          "selected": [484.59, 4, 196.98, 36],
+          "close": [653.58, 10, 24, 24],
+          "widths": [196.98, 147.33, 265.19],
+          "doc": [480.59, 50, 564.41, 647],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 50, 564.41, 45],
+          "location": [492.59, 62.48, 443.5, 19.03],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [940.09, 54, 36, 36]
+            ],
+            [
+              "Save",
+              [984.09, 57.69, 48.91, 28.63]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Light · Large · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 46],
+          "client": [564, 36],
+          "selected": [484.59, 4, 196.98, 32],
+          "close": [653.58, 8, 24, 24],
+          "widths": [196.98, 147.33, 265.19],
+          "doc": [480.59, 46, 564.41, 651],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 46, 564.41, 41],
+          "location": [492.59, 56.48, 443.5, 19.03],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [940.09, 48, 36, 36]
+            ],
+            [
+              "Save",
+              [984.09, 51.69, 48.91, 28.63]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Light · Extra large · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 50],
+          "client": [564, 40],
+          "selected": [484.59, 4, 213.31, 36],
+          "close": [669.91, 10, 24, 24],
+          "widths": [213.31, 164.66, 296.39],
+          "doc": [480.59, 50, 564.41, 647],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 50, 564.41, 45],
+          "location": [492.59, 61.36, 439.88, 21.28],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [936.47, 54, 36, 36]
+            ],
+            [
+              "Save",
+              [980.47, 56.47, 52.53, 31.05]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Light · Extra large · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 46],
+          "client": [564, 36],
+          "selected": [484.59, 4, 213.31, 32],
+          "close": [669.91, 8, 24, 24],
+          "widths": [213.31, 164.66, 296.39],
+          "doc": [480.59, 46, 564.41, 651],
+          "surface": "rgb(255, 255, 255)",
+          "radius": "0px",
+          "toolbar": [480.59, 46, 564.41, 41],
+          "location": [492.59, 55.36, 439.88, 21.28],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [936.47, 48, 36, 36]
+            ],
+            [
+              "Save",
+              [980.47, 50.47, 52.53, 31.05]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Standard · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 40],
+          "client": [564, 40],
+          "selected": [484.59, 4, 180.66, 36],
+          "close": [637.25, 10, 24, 24],
+          "widths": [180.66, 135.72, 234],
+          "doc": [480.59, 40, 564.41, 657],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 40, 564.41, 45],
+          "location": [492.59, 53.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [812.53, 44, 36, 36]
+            ],
+            [
+              "Save",
+              [987.73, 48, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Standard · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 36],
+          "client": [564, 36],
+          "selected": [484.59, 4, 180.66, 32],
+          "close": [637.25, 8, 24, 24],
+          "widths": [180.66, 135.72, 234],
+          "doc": [480.59, 36, 564.41, 661],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 36, 564.41, 41],
+          "location": [492.59, 47.59, 315.94, 16.8],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [812.53, 38, 36, 36]
+            ],
+            [
+              "Save",
+              [987.73, 42, 45.27, 28]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Large · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 50],
+          "client": [564, 40],
+          "selected": [484.59, 4, 196.98, 36],
+          "close": [653.58, 10, 24, 24],
+          "widths": [196.98, 147.33, 265.19],
+          "doc": [480.59, 50, 564.41, 647],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 50, 564.41, 45],
+          "location": [492.59, 62.48, 443.5, 19.03],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [940.09, 54, 36, 36]
+            ],
+            [
+              "Save",
+              [984.09, 57.69, 48.91, 28.63]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Large · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 46],
+          "client": [564, 36],
+          "selected": [484.59, 4, 196.98, 32],
+          "close": [653.58, 8, 24, 24],
+          "widths": [196.98, 147.33, 265.19],
+          "doc": [480.59, 46, 564.41, 651],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 46, 564.41, 41],
+          "location": [492.59, 56.48, 443.5, 19.03],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [940.09, 48, 36, 36]
+            ],
+            [
+              "Save",
+              [984.09, 51.69, 48.91, 28.63]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Extra large · Comfortable",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 50],
+          "client": [564, 40],
+          "selected": [484.59, 4, 213.31, 36],
+          "close": [669.91, 10, 24, 24],
+          "widths": [213.31, 164.66, 296.39],
+          "doc": [480.59, 50, 564.41, 647],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 50, 564.41, 45],
+          "location": [492.59, 61.36, 439.88, 21.28],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [936.47, 54, 36, 36]
+            ],
+            [
+              "Save",
+              [980.47, 56.47, 52.53, 31.05]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Classic Dark · Extra large · Compact",
+      "values": [
+        {
+          "pane": [480.59, 0, 564.41, 697],
+          "current": true,
+          "strip": [480.59, 0, 564.41, 46],
+          "client": [564, 36],
+          "selected": [484.59, 4, 213.31, 32],
+          "close": [669.91, 8, 24, 24],
+          "widths": [213.31, 164.66, 296.39],
+          "doc": [480.59, 46, 564.41, 651],
+          "surface": "rgb(28, 28, 28)",
+          "radius": "0px",
+          "toolbar": [480.59, 46, 564.41, 41],
+          "location": [492.59, 55.36, 439.88, 21.28],
+          "overflow": [0, 0],
+          "controls": [
+            [
+              "Document actions for Boundary conditions.md",
+              [936.47, 48, 36, 36]
+            ],
+            [
+              "Save",
+              [980.47, 50.47, 52.53, 31.05]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "event": "Reserved Close, hover, keyboard disclosure and inactive closure",
+      "rest": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ],
+      "hover": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Observations",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ],
+      "focused": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ]
+    },
+    {
+      "event": "Ambiguity",
+      "types": [
+        {
+          "path": "Projects/Forest survey/Field notes/canopy.jpg.md",
+          "box": [573, 4, 158.375, 36],
+          "label": [585, 12.90625, 64.125, 18.1875],
+          "close": [703.375, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "canopy.jpg",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/canopy.jpg.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/canopy.jpg",
+          "box": [731.375, 4, 165, 36],
+          "label": [743.375, 12.90625, 64.125, 18.1875],
+          "close": [868.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "canopy.jpg",
+          "full": "Projects/Forest survey/Field notes/canopy.jpg",
+          "selected": "false",
+          "current": "none"
+        }
+      ],
+      "qualifiers": [
+        "Estuary",
+        "Forest survey"
+      ]
+    },
+    {
+      "event": "Manual status and selection",
+      "dirty": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "pending",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md · Unsaved changes",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ],
+      "active": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "pending",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md · Unsaved changes",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Observations",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ],
+      "saved": [
+        {
+          "path": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "box": [573, 4, 180.65625, 36],
+          "label": [585, 12.90625, 122.65625, 18.1875],
+          "close": [725.65625, 10, 24, 24],
+          "opacity": "1",
+          "hit": true,
+          "visible": "Boundary conditions",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Boundary conditions.md",
+          "selected": "true",
+          "current": "rgb(120, 80, 203) 0px 2px 0px 0px inset"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations.md",
+          "box": [753.65625, 4, 135.71875, 36],
+          "label": [765.65625, 12.90625, 77.71875, 18.1875],
+          "close": [861.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations",
+          "state": "saved",
+          "full": "Projects/Forest survey/Field notes/Observations.md",
+          "selected": "false",
+          "current": "none"
+        },
+        {
+          "path": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "box": [889.375, 4, 234, 36],
+          "label": [901.375, 12.90625, 176, 18.1875],
+          "close": [1095.375, 10, 24, 24],
+          "opacity": "0",
+          "hit": true,
+          "visible": "Observations on the boundary of the forest and the changing geometry of the canopy",
+          "full": "Projects/Forest survey/Field notes/Observations on the boundary of the forest and the changing geometry of the canopy.md",
+          "selected": "false",
+          "current": "none"
+        }
+      ]
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 899.234375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": true
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 899.234375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Copy path",
+      "copied": "Resources/Research/Estuary/Field notes/Observations.md"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 899.234375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Resources/Research/Estuary/Field notes/Observations.md",
+      "heading": "Forest survey",
+      "folder": "Resources/Research/Estuary/Field notes",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 899.234375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Resources/Research/Estuary/Field notes/Observations.md",
+      "heading": "Research",
+      "folder": "Resources/Research/Estuary/Field notes",
+      "workspace": "Resources/Research"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 771.828125,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Overview.md",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 1174.375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 94.59375
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Field notes/canopy.jpg",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey/Field notes",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 551.5625,
+        "y": 80,
+        "width": 170.453125,
+        "height": 94.59375
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Field notes/Sampling.pdf",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey/Field notes",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 675.546875,
+        "y": 68.21875,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 850,
+        "height": 620
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 900.9375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Field notes/Boundary conditions.md",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey/Field notes",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Manual reveal retained draft and left disk untouched",
+      "disk": "7f89135edeb468b7b0965b87e592ea722bb4dcfea84e3c5e90769194625c3f84"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 810.875,
+        "y": 90,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Examples/Exact.md",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey/Examples",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 831.109375,
+        "y": 90,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Revealed",
+      "file": "Projects/Forest survey/Examples/Changed.md",
+      "heading": "Forest survey",
+      "folder": "Projects/Forest survey/Examples",
+      "workspace": "Projects/Forest survey"
+    },
+    {
+      "event": "Renamed Note",
+      "renamed": "Projects/Forest survey/Examples/Changed.md",
+      "oldHeading": "Exact"
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 771.828125,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Missing target",
+      "notice": "This document is unavailable."
+    },
+    {
+      "event": "Document actions",
+      "box": {
+        "x": 899.234375,
+        "y": 80,
+        "width": 170.453125,
+        "height": 265.78125
+      },
+      "vp": {
+        "width": 1440,
+        "height": 930
+      },
+      "keyboard": false
+    },
+    {
+      "event": "Detached while menu open",
+      "notice": "This document is unavailable in the current workspace."
+    }
+  ],
+  "errors": [],
+  "external": []
+}

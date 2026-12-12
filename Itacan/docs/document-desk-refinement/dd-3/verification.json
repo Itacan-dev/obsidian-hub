@@ -1,0 +1,511 @@
+{
+  "baseline": "72bfbbd6685db6afc660df242d16f3d99ac55f2a",
+  "approval": "15cd9309705a2bf5e30b6807d22faec69e4d4627",
+  "production": "de1187597708073b028765be2ce931993b3b1132",
+  "published": "62d2c63627e53040ea492696ad6f7e91fd237659",
+  "trees": {
+    "main": "049b5248b9b7ab0f4b11a9cbb0cded4b2545e6dd",
+    "renderer": "7cddd049d21a439b1864e68c80b31c108c14519e",
+    "contracts": "d0655f24450cc78d706f61bbfecca5111ec8e248"
+  },
+  "platform": "win32",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "sourceCounts": {
+    "main": 28,
+    "contracts": 9,
+    "esbuild": 82
+  },
+  "ids": {
+    "main/app.cjs": "5eb84269622418bf4982097b40b41fdbb9306c686db6a90d82ae382439c2983a",
+    "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+    "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+    "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+    "main/files.cjs": "4ad4299527818a41f63391d38699218a4438fb3c93209d7e540e39dc3e9619cd",
+    "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+    "main/preload.cjs": "256584a2308f182211fab36bcc876873a5e125d3dce8a2738560a98101b3322c",
+    "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "public/app.js": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "public/app.css": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "public/chunks/desk-G2MFZ3JE.js": "7968aa63eeb47e643fd31621d5d6d720d257e9df62f096795c1e21f3fcb86b12",
+    "public/chunks/chunk-I2QVVAAR.js": "fcc73105fefed91058331665b8ad60bfdda20f40b8509fd362049c8a9755247b",
+    "contracts/workspace.cjs": "9df15c8d7bd3311cebe2c9d3eb58763c1aad0e2af78fe18007431f5226b59050"
+  },
+  "served": 9,
+  "paths": "<evidence> is the candidate subdirectory of the temporary capture root. Commands are serial. The ordinary launcher ran separately. The preliminary attempts and replays preceded the Files edge correction.",
+  "checks": [
+    {
+      "id": "build",
+      "command": "npm.cmd run build",
+      "exit": 0,
+      "ms": 1301
+    },
+    {
+      "id": "domain",
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 4174
+    },
+    {
+      "id": "lab",
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 8986
+    },
+    {
+      "id": "presentation",
+      "command": "node test/desk-presentation.desktop.mjs --evidence <evidence>\\presentation",
+      "exit": 0,
+      "ms": 7741
+    },
+    {
+      "id": "controls",
+      "command": "node test/desk-controls.desktop.mjs --evidence <evidence>\\controls",
+      "exit": 0,
+      "ms": 4434
+    },
+    {
+      "id": "tabs",
+      "command": "node test/desk-tabs.desktop.mjs --reveal --evidence <evidence>\\tabs",
+      "exit": 0,
+      "ms": 3065
+    },
+    {
+      "id": "media",
+      "command": "node test/desk-media.desktop.mjs --hold-action --evidence <evidence>\\media",
+      "exit": 0,
+      "ms": 8914
+    },
+    {
+      "id": "sidebar",
+      "command": "node test/desk-sidebar.desktop.mjs --evidence <evidence>\\sidebar",
+      "exit": 0,
+      "ms": 19454
+    },
+    {
+      "id": "oath",
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence <evidence>\\oath",
+      "exit": 0,
+      "ms": 2518
+    },
+    {
+      "id": "prefix",
+      "command": "node test/desk-drag.desktop.mjs prefix 6 <evidence>\\prefix",
+      "exit": 0,
+      "ms": 22925
+    },
+    {
+      "id": "observe",
+      "command": "node test/desk-drag.desktop.mjs observe 2 <evidence>\\observe",
+      "exit": 0,
+      "ms": 8006
+    },
+    {
+      "id": "overflow",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\overflow",
+      "exit": 0,
+      "ms": 2387
+    },
+    {
+      "id": "directions",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\directions --directions",
+      "exit": 0,
+      "ms": 2808
+    },
+    {
+      "id": "document-saving",
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 33312
+    },
+    {
+      "id": "document-failures",
+      "command": "node test/document-failures.desktop.mjs <evidence>\\failure.jsonl --evidence <evidence>\\faults",
+      "exit": 0,
+      "ms": 8471
+    },
+    {
+      "id": "document-authorization",
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 11203
+    },
+    {
+      "id": "document-relocation",
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 16472
+    },
+    {
+      "id": "move-scope",
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1672
+    },
+    {
+      "id": "rename-back",
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 20970
+    },
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 15661
+    },
+    {
+      "id": "navigation-desktop",
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 6737
+    },
+    {
+      "id": "preset-save",
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 2233
+    },
+    {
+      "id": "commitments",
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2743
+    },
+    {
+      "id": "plan-oath",
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13944
+    },
+    {
+      "id": "calendar",
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 1010
+    },
+    {
+      "id": "recovery",
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 4029
+    },
+    {
+      "id": "manuscript",
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 2227
+    },
+    {
+      "id": "commands",
+      "command": "node test/desk-commands.desktop.mjs --evidence <evidence>\\commands",
+      "exit": 0,
+      "ms": 23116
+    }
+  ],
+  "firstAttempts": [
+    {
+      "id": "move-scope",
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 1,
+      "ms": 1191,
+      "reason": "The fixture expected a bare digest. The IPC reply included the same digest and activityWarning false. Checked both fields on replay."
+    },
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 1,
+      "ms": 18887,
+      "reason": "8 s waiting for Drafts to leave the full workspace tree after a folder drag in Interaction lab (test/desktop.mjs:406). Cause unknown."
+    }
+  ],
+  "candidateAttempts": [
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 1,
+      "ms": 14008,
+      "reason": "Compact Plan completion check timed out at test/desktop.mjs:293 after a click on Complete Review results. An unchanged standalone rerun passed. The desktop entry in checks records that rerun."
+    }
+  ],
+  "preliminary": {
+    "production": "62380b71751e534ce5c8421c3ce47911c7b6f179",
+    "trees": {
+      "main": "049b5248b9b7ab0f4b11a9cbb0cded4b2545e6dd",
+      "renderer": "0e49a44ca910d044e403dae5a94e7442e8ccd8db",
+      "contracts": "d0655f24450cc78d706f61bbfecca5111ec8e248"
+    },
+    "ids": {
+      "main/app.cjs": "5eb84269622418bf4982097b40b41fdbb9306c686db6a90d82ae382439c2983a",
+      "main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+      "main/recovery.cjs": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f",
+      "main/drafts.cjs": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8",
+      "main/files.cjs": "4ad4299527818a41f63391d38699218a4438fb3c93209d7e540e39dc3e9619cd",
+      "main/library.cjs": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78",
+      "main/preload.cjs": "256584a2308f182211fab36bcc876873a5e125d3dce8a2738560a98101b3322c",
+      "public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+      "public/app.js": "0480716bb27013246b3733ba86099829ba0e018b9d2e799ae3297b4c82cce7c0",
+      "public/app.css": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+      "public/chunks/desk-SJQIYQSE.js": "ce7ac11ec13af49d1469c3cb499541e47d9c15f9b4dbee35c4a2352379062154",
+      "public/chunks/chunk-I2QVVAAR.js": "fcc73105fefed91058331665b8ad60bfdda20f40b8509fd362049c8a9755247b",
+      "contracts/workspace.cjs": "9df15c8d7bd3311cebe2c9d3eb58763c1aad0e2af78fe18007431f5226b59050"
+    },
+    "replay": [
+      {
+        "id": "move-scope",
+        "command": "node test/move-scope.desktop.mjs",
+        "exit": 0,
+        "ms": 1911
+      },
+      {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 0,
+        "ms": 15822
+      }
+    ],
+    "edgeSplit": {
+      "exit": 1,
+      "expected": [
+        "Edit",
+        "Edit"
+      ],
+      "actual": [
+        "Edit",
+        "Read"
+      ],
+      "source": "edgetrial/error.png",
+      "command": "Focused splitFromFiles with the DD-3 default Read and the selected view in Edit"
+    }
+  },
+  "results": {
+    "tests": 149,
+    "lab": 120,
+    "saving": 11,
+    "failures": 50,
+    "authorization": 25,
+    "relocation": 6,
+    "scope": 13,
+    "presetSave": 1
+  },
+  "managedReveal": {
+    "step": "Reveal after managed move",
+    "path": "Projects/Laboratory/Filed/Alpha.md"
+  },
+  "renameBack": [
+    {
+      "n": 1,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/30962247440371615/1797118605187444300",
+      "moved": "953688907/30962247440371615/1797118605187444300",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/50946970786674689/1797118605353453600",
+      "moved": "953688907/50946970786674689/1797118605257701600",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/64176294692513977/1797118605508113300",
+      "moved": "953688907/64176294692513977/1797118605508113300",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/64457769669224633/1797118605552839800",
+      "moved": "953688907/64457769669224633/1797118605552839800",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/33214047254056863/1797118605716463800",
+      "moved": "953688907/33214047254056863/1797118605612681200",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/33776997207478175/1797118605850949300",
+      "moved": "953688907/33776997207478175/1797118605850949300",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/50665495810117439/1797118605897555800",
+      "moved": "953688907/50665495810117439/1797118605897555800",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "id": "953688907/35184372091031455/1797118606058134200",
+      "moved": "953688907/35184372091031455/1797118605955233100",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "id": "953688907/35747322044452767/1797118606212226100",
+      "moved": "953688907/35747322044452767/1797118606212226100",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 4,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 1500,
+      "id": "953688907/36310271997874079/1797118606357274700",
+      "moved": "953688907/36310271997874079/1797118606255379100",
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 5,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 18000,
+      "id": "953688907/36873221951295391/1797118607998560400",
+      "moved": "953688907/36873221951295391/1797118607998560400",
+      "result": "ok",
+      "reopen": "ok"
+    }
+  ],
+  "sidebar": {
+    "matchesApprovedRecords": 25,
+    "samples": [
+      {
+        "event": "Home",
+        "headers": [
+          [
+            "Calendar",
+            [33, 466.03125, 417, 45],
+            [47, 506.03125, 389, 1],
+            [372, 466.03125, 36, 36],
+            [408, 466.03125, 36, 36]
+          ],
+          [
+            "Plan",
+            [464, 466.03125, 417, 45],
+            [478, 506.03125, 389, 1],
+            [803, 466.03125, 36, 36],
+            [839, 466.03125, 36, 36]
+          ],
+          [
+            "Tasks",
+            [895, 466.03125, 417, 45],
+            [909, 506.03125, 389, 1],
+            [1234, 466.03125, 36, 36],
+            [1270, 466.03125, 36, 36]
+          ],
+          [
+            "Workspaces",
+            [33, 854.03125, 848, 45],
+            [47, 894.03125, 820, 1],
+            [803, 854.03125, 36, 36],
+            [839, 854.03125, 36, 36]
+          ],
+          [
+            "Progress",
+            [895, 854.03125, 417, 45],
+            [909, 894.03125, 389, 1],
+            [1234, 854.03125, 36, 36],
+            [1270, 854.03125, 36, 36]
+          ]
+        ]
+      },
+      {
+        "event": "ordinary",
+        "rail": {
+          "x": 0,
+          "y": 0,
+          "width": 532,
+          "height": 855
+        },
+        "panels": [469.484375, 201.21875]
+      },
+      {
+        "event": "Workspace",
+        "headers": [
+          [
+            "Files",
+            [33, 466.03125, 848, 45],
+            [47, 506.03125, 820, 1],
+            [803, 466.03125, 36, 36],
+            [839, 466.03125, 36, 36]
+          ],
+          [
+            "Tasks",
+            [895, 466.03125, 417, 45],
+            [909, 506.03125, 389, 1],
+            [1234, 466.03125, 36, 36],
+            [1270, 466.03125, 36, 36]
+          ],
+          [
+            "Progress",
+            [895, 854.03125, 417, 45],
+            [909, 894.03125, 389, 1],
+            [1234, 854.03125, 36, 36],
+            [1270, 854.03125, 36, 36]
+          ]
+        ]
+      }
+    ],
+    "oath": [
+      {
+        "event": "Active and continuing Oath, attached creation, handoff while Tasks hidden and creation open, release"
+      },
+      {
+        "event": "Library replacement and stale-session denial"
+      }
+    ]
+  },
+  "targeted": {
+    "presentation": "PASS 60 observations, 20 captures 0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "controls": "PASS 37 observations, 9 captures 0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "tabs": "PASS DD-2A 30 observations",
+    "media": "PASS after 15 4",
+    "sidebar": "PASS 25 records 24 captures 479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "oath": "PASS 2 records 1 captures 479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "commands": "PASS 102 observations, 26 captures 479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901"
+  },
+  "additional": [
+    {
+      "command": "docs/calendar-refinement/cal-4/launcher.ps1 -OutDirectory <root>",
+      "exit": 0
+    }
+  ]
+}

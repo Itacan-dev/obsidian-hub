@@ -1,3 +1,4 @@
+import {selectMode,waitSaved} from './document-ui.mjs';
 // Run from Itacan after npm run build. Each scenario has a fresh library and profile.
 import assert from 'node:assert/strict';
 import {randomUUID,createHash} from 'node:crypto';
@@ -147,7 +148,7 @@ async function setup(t,mode='manual',pending=false){
   async function status(value){
     await page.waitForFunction(value=>{
       const labels=[...document.querySelectorAll('.save-status')];
-      return labels.length && labels.every(node=>node.textContent===value);
+      return labels.length && labels.every(node=>value==='Saved'?node.dataset.state==='saved'&&!node.textContent:node.textContent===value);
     },value);
   }
   const tabs=()=>page.locator('.document-tab').evaluateAll(tabs=>tabs.map(t=>t.dataset.file));
@@ -172,7 +173,7 @@ test('return to Alpha after saving Renamed',async t=>{
   await row('Renamed.md').dblclick();
   await editor().fill('Count 21 · λ');
   await editor().press(mod+'+s');
-  await desk.page.getByText('Saved',{exact:true}).waitFor();
+  await waitSaved(desk.page);
   await desk.preset();await click('Workspace');
   const saved=await record('edited',alpha,renamed);
   assert.equal(saved.target.revision,hash('Count 21 · λ'));
@@ -258,7 +259,7 @@ for(const mode of ['manual','auto'])test(mode+' pending save and newer edits acr
   await desk.row('Alpha.md').dblclick();await editor().waitFor();
   await page.locator('.tabs [aria-pressed=true]').click({button:'right'});
   await item('Split right');await editor(1).waitFor();
-  await desk.button('Live Preview',page.locator('.pane').nth(1)).click();
+  await selectMode(page,'Live Preview',page.locator('.pane').nth(1));
   await desk.preset();
   await append(0,'B');
   if(manual)await editor().press(mod+'+s');
@@ -307,7 +308,7 @@ for(const mode of ['manual','auto'])test(mode+' pending save and newer edits acr
   await click('Home');await click('Presets');await item('Restore Bench');await editor(1).waitFor();
   assert.deepEqual(await desk.tabs(),[target,target]);
   assert.deepEqual(await texts(),['ABC','ABC']);
-  const modes=await page.locator('.mode-choices [aria-pressed=true]').allTextContents();
+  const modes=await page.locator('.source:visible').evaluateAll(nodes=>nodes.map(n=>n.matches('.is-live')?'Live Preview':'Edit'));
   assert.deepEqual(modes,['Edit','Live Preview']);
   log({step:mode+' reconciled',events,relocatedDraft:current.text,revision:current.revision,
     modes,tabs:await desk.tabs(),editors:await texts(),disk:await desk.text(target),finalDraft:await draft(target),sharedUndoRedo:manual});

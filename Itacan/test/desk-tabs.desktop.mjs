@@ -103,7 +103,7 @@ async function pending(editor){
   assert.equal(await disk(),'Edited across two views');
   assert.equal(await editor.innerText(),'Written during the held reply');
   await editor.press('Control+s');
-  await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.textContent==='Saved'));
+  await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.dataset.state==='saved'&&!n.textContent));
   assert.equal(await disk(),'Written during the held reply');
   await measure('newer Manual draft explicitly saved');
   if(!process.argv.includes('--reveal'))return;
@@ -121,7 +121,7 @@ async function pending(editor){
   assert.equal(await disk(),'Reveal during Manual save');
   await measure('Reveal during held Manual reply retained newer draft');
   await editor.press('Control+s');
-  await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.textContent==='Saved'));
+  await page.waitForFunction(()=>[...document.querySelectorAll('.save-status')].every(n=>n.dataset.state==='saved'&&!n.textContent));
   assert.equal(await disk(),'Newer draft during Reveal');
 }
 async function interactions(both){

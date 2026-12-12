@@ -1,3 +1,4 @@
+import {contextualSave} from './document-ui.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
@@ -21,12 +22,20 @@ const modifier = process.platform === 'darwin' ? 'Meta' : 'Control';
 const initial = 'First\nline';
 let app, page, library, file, target;
 const traces = [], errors = [];
+const captures=process.argv.indexOf('--evidence');
+const images=new Map([
+  ['verification unavailable',['unconfirmed','error']],
+  ['backup failed',['backup','warning']],
+  ['clear failed',['clear','warning']],
+  ['metadata failed',['activity','warning']],
+  ['verified exact bytes',['verified','warning']]
+]);
 const button = (name, scope = page) => scope.getByRole('button',{name,exact:true});
 const dialog = () => page.getByRole('dialog').last();
 const click = name => button(name).click();
 const action = name => button(name,dialog()).click();
 const focus = () => page.evaluate(() => window.dispatchEvent(new Event('focus')));
-const status = () => page.locator('.save-status').textContent();
+const status = () => page.locator('.save-status').evaluate(n=>n.textContent||n.dataset.state);
 const editor = () => page.locator('.cm-line').evaluateAll(lines => lines.map(e => e.textContent).join('\n'));
 const draft = () => device.read(library,file);
 const read = () => fs.readFile(target).catch(error => {
@@ -170,6 +179,22 @@ async function check(step, expected, local, bytes, recovery = null) {
   const backup = await draft();
   const record = {step,status:await status(),editor:await editor(),disk:disk?.toString() ?? null,revision:disk && digest(disk),
     draft:backup && {text:backup.text,revision:backup.revision,intendedRevision:backup.intendedRevision},...await probe()};
+  if(images.has(step)){
+    const [key,expectedState]=images.get(step);
+    const tab=page.locator('.tabs [aria-pressed=true]');
+    const state=await tab.getAttribute('data-state');
+    const description=await tab.getAttribute('aria-description');
+    assert.equal(state,expectedState);
+    assert.ok(description.includes(record.status));
+    assert.ok(await page.locator('.save-status').isVisible());
+    record.tab={state,description};
+    if(captures>0){
+      await page.mouse.move(2,2);
+      const filename=key+'.png';
+      const bytes=await page.screenshot({path:path.join(process.argv[captures+1],filename)});
+      record.shot={filename,sha256:digest(bytes),settings:await page.locator('html').evaluate(n=>({...n.dataset}))};
+    }
+  }
   traces.push(record);
   console.log(JSON.stringify(record));
   return record;
@@ -177,13 +202,13 @@ async function check(step, expected, local, bytes, recovery = null) {
 async function saveAfter(step, baseline, local, bytes) {
   await arm('normal');
   await click('Save');
-  const {attempts} = await check(step,'Saved',local,bytes);
+  const {attempts} = await check(step,'saved',local,bytes);
   assert.deepEqual(attempts,[{text:local,revision:digest(baseline),replaced:digest(bytes)}]);
 }
 async function loseReply(baseline, local, bytes) {
   await arm('lost');
   await edit(local);
-  await click('Save');
+  await contextualSave(page);
   await until('actual replacement before lost acknowledgement',async () => (await probe()).hits === 1);
   assert.deepEqual((await probe()).attempts,[{text:local,revision:digest(baseline),replaced:digest(bytes)}]);
   await check('replacement held','Saving…',local,bytes,local);
@@ -196,11 +221,11 @@ async function reload() {
 
 async function run() {
   await launch();
-  await check('opened','Saved',initial,windows(initial));
+  await check('opened','saved',initial,windows(initial));
   const matched = 'Verified\nλ';
   await loseReply(windows(initial),matched,windows(matched));
   await release();
-  const verified = await check('verified exact bytes','Saved',matched,windows(matched));
+  const verified = await check('verified exact bytes','Saved · Activity record may be incomplete',matched,windows(matched));
   assert.equal(verified.attempts.length,1);
   assert.deepEqual(verified.verifications[0].result,{revision:digest(windows(matched)),matches:true});
   verified.notice = await page.locator('#message').innerText();
@@ -210,7 +235,7 @@ async function run() {
   await arm('reject');
   await edit(retry);
   await click('Save');
-  const failure = await check('pre-write rejection','Save failed',retry,windows(matched),retry);
+  const failure = await check('pre-write rejection','Save failed · Activity record may be incomplete',retry,windows(matched),retry);
   assert.equal(failure.hits,1);
   failure.notice = await page.locator('#message').innerText();
   assert.match(failure.notice,/Save failed/);
@@ -224,7 +249,7 @@ async function run() {
   const rejected = await check('rejection before undo','Save failed','Revert this change',windows(retry),'Revert this change');
   assert.deepEqual(rejected.verifications[0].result,{revision:digest(windows(retry)),matches:false});
   await page.getByRole('textbox',{name:'Markdown source'}).press(modifier+'+z');
-  const undone = await check('undo to verified original','Saved',retry,windows(retry));
+  const undone = await check('undo to verified original','saved',retry,windows(retry));
   assert.equal(undone.attempts.length,1);
   assert.equal(await button('Save').isDisabled(),true);
   assert.equal(await button('Reload from disk').isVisible(),false);
@@ -235,7 +260,7 @@ async function run() {
   await check('newer pending','Saving…',newer,windows(older),newer);
   await release();
   await until('new draft revision',async () => (await draft())?.revision === digest(windows(older)));
-  const advanced = await check('verified earlier bytes','Unsaved changes',newer,windows(older),newer);
+  const advanced = await check('verified earlier bytes','Unsaved changes · Activity record may be incomplete',newer,windows(older),newer);
   assert.equal(advanced.attempts.length,1);
   assert.equal(advanced.draft.revision,digest(windows(older)));
   await saveAfter('newer explicit write',windows(older),newer,windows(newer));
@@ -246,12 +271,12 @@ async function run() {
   const multiline = 'Next\nline';
   await loseReply(windows('Single'),multiline,'\ufeff'+multiline);
   await release();
-  await check('LF after single line','Saved',multiline,'\ufeff'+multiline);
+  await check('LF after single line','Saved · Activity record may be incomplete',multiline,'\ufeff'+multiline);
   let baseline = windows('Reset\nformat');
   await arm('normal');
   await fs.writeFile(target,baseline);
   await focus();
-  await check('CRLF restored','Saved','Reset\nformat',baseline);
+  await check('CRLF restored','saved','Reset\nformat',baseline);
   // All three replacements normalize to the editor text. A mixed-ending file
   // even reports the same preferred newline. Do not adopt its revision.
   for (const [step,local,external] of [
@@ -278,7 +303,7 @@ async function run() {
       assert.equal(await button('Save a copy').isVisible(),true);
     }
     await reload();
-    await check('confirmed reload','Saved',local,external);
+    await check('confirmed reload','saved',local,external);
     baseline = external;
   }
 
@@ -290,7 +315,7 @@ async function run() {
   await action('Cancel');
   await check('reload cancelled','Disk conflict','My change','Outside','My change');
   await reload();
-  await check('reload accepted','Saved','Outside','Outside');
+  await check('reload accepted','saved','Outside','Outside');
 
   // Temporarily remove the path before verification. An explicit retry after
   // it returns should verify the existing replacement without writing again.
@@ -307,20 +332,20 @@ async function run() {
   assert.deepEqual(refocused.attempts,unavailable.attempts);
   assert.deepEqual(refocused.verifications,unavailable.verifications);
   await click('Save');
-  const restored = await check('retry verifies only','Saved','Read later','Read later');
+  const restored = await check('retry verifies only','Saved · Activity record may be incomplete','Read later','Read later');
   assert.equal(restored.attempts.length,1);
   assert.deepEqual(restored.verifications[1].result,{revision:digest('Read later'),matches:true});
 
   await arm('normal');
   await fs.writeFile(target,'Clean refresh');
   await focus();
-  await check('clean revalidation','Saved','Clean refresh','Clean refresh');
+  await check('clean revalidation','saved','Clean refresh','Clean refresh');
   await fs.rename(target,target+'.offline');
   await focus();
   await check('clean path unavailable','Save unconfirmed','Clean refresh',null);
   await fs.rename(target+'.offline',target);
   await focus();
-  const clean = await check('clean original restored','Saved','Clean refresh','Clean refresh');
+  const clean = await check('clean original restored','saved','Clean refresh','Clean refresh');
   assert.deepEqual(clean.attempts,[]);
   assert.equal(await button('Save').isDisabled(),true);
   assert.equal(await button('Save a copy').isVisible(),false);
@@ -330,7 +355,7 @@ async function run() {
   const stale = await check('stale revision','Disk conflict','Local version','External modification','Local version');
   assert.deepEqual(stale.attempts,[{text:'Local version',revision:digest('Clean refresh')}]);
   await reload();
-  await check('reload after rejection','Saved','External modification','External modification');
+  await check('reload after rejection','saved','External modification','External modification');
 
   await arm('normal');
   await edit('Retain me');
@@ -343,12 +368,12 @@ async function run() {
   const blocked = await check('automatic blocked','Disk conflict','Retain me','Other writer','Retain me');
   assert.equal(blocked.attempts.length,0);
   await reload();
-  await check('accept external change','Saved','Other writer','Other writer');
+  await check('accept external change','saved','Other writer','Other writer');
 
   await loseReply('Other writer','First auto','First auto');
   await edit('Second auto');
   await release();
-  const automatic = await check('verified, then automatic','Saved','Second auto','Second auto');
+  const automatic = await check('verified, then automatic','saved','Second auto','Second auto');
   assert.deepEqual(automatic.attempts,[
     {text:'First auto',revision:digest('Other writer'),replaced:digest('First auto')},
     {text:'Second auto',revision:digest('First auto'),replaced:digest('Second auto')}
@@ -367,13 +392,13 @@ async function run() {
   assert.equal(clear.attempts.length,1);
   await arm('normal');
   await click('Save');
-  const cleaned = await check('retry clear only','Saved','Protected again','Protected again');
+  const cleaned = await check('retry clear only','saved','Protected again','Protected again');
   assert.equal(cleaned.attempts.length,0);
 
   await arm('activity');
   await edit('Activity warning');
-  await click('Save');
-  const activity = await check('metadata failed','Saved','Activity warning','Activity warning');
+  await contextualSave(page);
+  const activity = await check('metadata failed','Saved · Activity record could not be updated','Activity warning','Activity warning');
   assert.equal(activity.hits,1);
   await page.locator('#message').filter({hasText:'Note saved. Its activity record could not be updated.'}).waitFor();
   activity.notice = await page.locator('#message').innerText();
@@ -382,7 +407,7 @@ async function run() {
   await edit('Orphan draft');
   await fs.rename(target,target+'.moved');
   await click('Save');
-  await check('missing path','Save unconfirmed','Orphan draft',null,'Orphan draft');
+  await check('missing path','Save unconfirmed · Activity record could not be updated','Orphan draft',null,'Orphan draft');
   await click('Save a copy');
   await action('Save copy');
   await page.getByRole('heading',{name:'Alpha copy',exact:true}).waitFor();
@@ -395,8 +420,9 @@ async function run() {
 }
 
 try {
+  if(captures>0)await fs.mkdir(process.argv[captures+1],{recursive:true});
   await run();
-  if (process.argv[2]) {
+  if (process.argv[2] && captures!==2) {
     const lines = traces.map(row => JSON.stringify(row).replaceAll('\ufeff','\\ufeff'));
     await fs.writeFile(process.argv[2],lines.join('\n')+'\n');
   }

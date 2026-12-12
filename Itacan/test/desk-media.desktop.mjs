@@ -1,3 +1,4 @@
+import {selectMode,waitSaved} from './document-ui.mjs';
 // From Itacan after npm run build. --before expects the approved DD-1 defects.
 // The reference cases follow investigation/evidence/navigation/evidence/{mixed,check}.js.
 import { _electron } from 'playwright-core';
@@ -176,18 +177,18 @@ async function dirtySwitch(){
   const session=await sessionId();
   await call('settings',session,'save',{saveMode:'manual'});
   await notifyWork(session);
-  await select(md);await button('Edit').click();
+  await select(md);await selectMode(page,'Edit');
   const source=page.getByRole('textbox',{name:'Markdown source'});
   const text='Unsaved observation between media tabs';
   await source.fill(text);
   await page.waitForFunction(async ([session,file,text])=>(await window.itacan.getDraft(session,file))?.text===text,[session,project+md,text]);
   await select(jpg);await select(md);assert.equal(await source.innerText(),text);
   await restorePreset('Canopy');await view(jpg);await select(md);
-  if(!await source.isVisible())await button('Edit').click();
+  if(!await source.isVisible())await selectMode(page,'Edit');
   assert.equal(await source.innerText(),text);
   assert.equal(await readFile(path.join(library,project,md),'utf8'),'Second tab');
   assert.equal((await call('getDraft',session,project+md)).text,text);
-  await source.press('Control+s');await loc('.save-status').filter({hasText:'Saved'}).waitFor();
+  await source.press('Control+s');await waitSaved(page);
   assert.equal(await readFile(path.join(library,project,md),'utf8'),text);
   log('Manual draft through media tab and older Preset',{draft:text,diskBeforeExplicitSave:'Second tab'});
   await select(jpg);

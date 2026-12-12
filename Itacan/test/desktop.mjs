@@ -9,7 +9,7 @@ import {samplePdf} from './sample-pdf.mjs';
 import {createTestProject} from './project-fixture.mjs';
 import {openLibrary} from '../main/library.cjs';
 import {LibraryWork} from '../main/work.cjs';
-
+import {selectMode,contextualSave,waitSaved} from './document-ui.mjs';
 const require = createRequire(import.meta.url);
 const tmp = await mkdtemp(path.join(tmpdir(), 'itacan-desktop-'));
 const library = path.join(tmp, 'Field Library');
@@ -150,17 +150,17 @@ try {
   assert.deepEqual(await page.locator('.workspace-work h2').allTextContents(),['Files','Tasks','Progress']);
   await createFile('New folder'); await renameItem('Run one'); await row('Run one').dblclick();
   assert.deepEqual(await bounds('.files'),fileBounds);
-  await createFile('New note'); await renameItem('Results'); await row('Results.md').dblclick(); await btn('Edit').click();
+  await createFile('New note'); await renameItem('Results'); await row('Results.md').dblclick(); await selectMode(page,'Edit');
   assert.equal((await bounds('.tabs')).y,0);
   assert.equal(await page.locator('.desk-rail #navigation').count(),1);
   await source().fill('# Baseline'); await page.keyboard.press('Control+s');
-  await page.getByText('Saved',{exact:true}).waitFor();
+  await waitSaved(page);
   const file = path.join(fresh,'Projects/Experiment/Run one/Results.md');
   assert.equal(await readFile(file,'utf8'),'# Baseline');
   await source().fill('Local draft'); await btn('Home').click(); await btn('Last File').click();
   assert.equal(await source().innerText(),'Local draft');
   await writeFile(file,'External change');
-  await btn('Save').click(); await btn('Save a copy').click(); await db('Save copy').click();
+  await contextualSave(page); await btn('Save a copy').click(); await db('Save copy').click();
   await title('Results copy').waitFor();
   assert.equal(await readFile(file,'utf8'),'External change');
   assert.equal(await readFile(file.replace('.md',' copy.md'),'utf8'),'Local draft');
@@ -183,12 +183,12 @@ try {
   });
   await page.locator('.pane').nth(1).waitFor();
   const left = page.locator('.pane').first(), right=page.locator('.pane').nth(1);
-  await left.getByRole('button',{name:'Edit',exact:true}).click();
+  await selectMode(page,'Edit',left);
   await left.getByRole('textbox').fill('Shared draft'); await right.locator('article').getByText('Shared draft').waitFor();
-  await right.getByRole('button',{name:'Edit',exact:true}).click();
+  await selectMode(page,'Edit',right);
   await right.getByRole('textbox').fill('Shared edit');
   assert.equal(await left.getByRole('textbox').innerText(),'Shared edit');
-  await page.keyboard.press('Control+s'); await left.getByText('Saved',{exact:true}).waitFor();
+  await page.keyboard.press('Control+s'); await waitSaved(left);
   assert.equal(await readFile(file,'utf8'),'Shared edit');
   const resize=page.getByRole('separator',{name:'Resize document split'});
   assert.equal(await resize.getAttribute('aria-orientation'),'vertical');
@@ -216,7 +216,7 @@ try {
   await btn('Home').click();await btn('Presets').click();await item('Restore Review desk').click();
   assert.equal(await right.getByRole('textbox').innerText(),'Draft retained by preset');
   await left.getByText('Draft retained by preset',{exact:true}).waitFor();
-  await left.getByText('Unsaved changes',{exact:true}).waitFor();
+  await left.locator('.tabs [aria-pressed=true][aria-description*="Unsaved changes"]').waitFor();
   await right.getByRole('textbox').fill('Shared edit');
   await btn('Workspace').click(); await row('Results.md').click();
   assert.equal(await row('Results.md').getAttribute('aria-selected'),'true');
@@ -353,7 +353,7 @@ try {
   await btn('Workspace').click();await page.locator('.workspace .progress-panel h2').waitFor();
   await btn('Last File').click(); const active=page.locator('.selected-pane');
   // A deliberate return to read a document is eligible even without another edit.
-  await active.getByRole('button',{name:'Read',exact:true}).click();
+  await selectMode(page,'Read',active);
   await active.locator('article').click();await btn('Home').click();
   await btn('Hide').waitFor();
   await page.waitForFunction(()=>!document.querySelector('#application').inert);
@@ -424,7 +424,7 @@ try {
   await page.waitForFunction(()=>document.querySelector('.media-page-number')?.value==='2' && document.querySelector('.media-image')?.naturalWidth>0);
   await context(page.locator('.tabs').getByRole('button',{name:'canopy.jpg',exact:true}),'Close pane');
   await btn('Workspace').click();
-  await row('Session.md').dblclick();await btn('Live Preview').click();
+  await row('Session.md').dblclick();await selectMode(page,'Live Preview');
   await page.locator('.cm-content .katex').waitFor();
   await page.waitForFunction(()=>document.querySelector('.live-image')?.naturalWidth>0);
   await source().press('Control+End');await page.keyboard.insertText('Undo after remount');
@@ -432,7 +432,7 @@ try {
   await page.locator('.tabs').getByRole('button',{name:'Session.md',exact:true}).click();
   await source().press('Control+z');assert.doesNotMatch(await source().innerText(),/Undo after remount/);
   await source().press('Control+Shift+z');assert.match(await source().innerText(),/Undo after remount/);
-  await page.getByText('Saved',{exact:true}).waitFor();
+  await waitSaved(page);
   assert.match(await readFile(path.join(library,'Projects/Forest survey/Session.md'),'utf8'),/Undo after remount/);
   await btn('Workspace').click();
   await measure('openDocument', async () => {
@@ -461,7 +461,7 @@ try {
   await btn('Home').click(); await btn('Forest survey').click(); await row('Field notes.md').dblclick();
   await page.getByRole('link', { name: 'sampling protocol' }).click();
   await page.locator('article #heading-method').waitFor();
-  await btn('Edit').click();
+  await selectMode(page,'Edit');
   await page.getByRole('textbox', { name: 'Markdown source' }).fill('Quit draft');
   await desktop.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].close());
   await btn('Cancel').click();
@@ -491,7 +491,7 @@ try {
     await page.locator('.pane').nth(1).waitFor({state:'detached'});
     await page.waitForFunction(() => !document.querySelector('#application').inert);
     await page.keyboard.press('Control+s');
-    await left.getByText('Saved', {exact:true}).waitFor();
+    await waitSaved(left);
     assert.equal(await readFile(path.join(library, fieldNote), 'utf8'), 'One shared Windows draft');
   }
   if (!await btn('Home').isDisabled()) await btn('Home').click();
@@ -514,7 +514,7 @@ try {
   desktop=await _electron.launch(options);page=await testWindow();
   await btn('Forest survey').click();await row('Session.md').dblclick();
   await page.getByText('Recovered draft',{exact:true}).waitFor();
-  await btn('Save').click();await page.getByText('Saved',{exact:true}).waitFor();
+  await btn('Save').click();await waitSaved(page);
   assert.equal(await readFile(path.join(library,sessionFile),'utf8'),'Recovered offline field observations');
   assert.deepEqual(remoteRequests, []);
   assert.deepEqual(errors, []);

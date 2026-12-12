@@ -1,3 +1,4 @@
+import {selectMode,waitSaved} from './document-ui.mjs';
 // Standalone DD-0A. Use the compiled app and a separate temporary profile per scenario.
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -135,7 +136,7 @@ async function exercise(scenario){
     // Do not repeatedly open a Windows file during its replacement. Check
     // renderer completion first, then inspect the real file and draft.
     async function saved(text) {
-      await page.locator('.save-status').filter({hasText:/^Saved$/}).waitFor();
+      await waitSaved(page);
       assert.equal(await note(alpha),text);
       await backed(alpha,null);
     }
@@ -262,7 +263,7 @@ async function exercise(scenario){
       assert.equal(await note(fresh),'latest Alpha');assert.equal(await draft(fresh),null);
       record('switch after Cancel then Save',{first:await note(fresh),second:(await otherLib.readNote(fresh)).text,delayed});
       await settle();await page.locator('.collection-card[data-path="Projects/Laboratory"]').click();
-      await row('Fresh.md').dblclick();await click('Edit');await source().fill('saved at quit');
+      await row('Fresh.md').dblclick();await selectMode(page,'Edit');await source().fill('saved at quit');
       await until(async()=>(await drafts.read(otherLib,fresh))?.text==='saved at quit','second library draft');
       const child=app.process(),exit=once(child,'exit');
       await requestClose();await guard(fresh,'Save');

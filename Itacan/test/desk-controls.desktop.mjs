@@ -1,3 +1,4 @@
+import {selectMode} from './document-ui.mjs';
 // Run from Itacan after npm run build. --before records the approved DD-1 comparison.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -26,7 +27,7 @@ const button=(name,area=page)=>area.getByRole('button',{name,exact:true});
 const click=(name,area)=>button(name,area).click();
 const menu=name=>page.getByRole('menuitem',{name,exact:true});
 const editor=()=>page.getByRole('textbox',{name:'Markdown source'});
-const status=value=>page.waitForFunction(value=>[...document.querySelectorAll('.save-status')].some(n=>n.textContent===value),value);
+const status=value=>page.waitForFunction(value=>[...document.querySelectorAll('.save-status')].some(n=>value==='Saved'?n.dataset.state==='saved'&&!n.textContent:n.textContent===value),value);
 async function ready() {
   await page.waitForFunction(()=>!document.querySelector('#application').inert);
   await page.evaluate(()=>document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))));
@@ -109,7 +110,7 @@ async function measure(event,expectedCount=1){
       const tools=p.querySelector('.document-tools'),title=tools.querySelector('.note-name');
       const body=p.querySelector(':scope > :not(.document-tools):not([hidden])');
       const leaf=title.querySelector('.note-leaf'),prefix=title.querySelector('.note-path');
-      const controls=[...tools.querySelectorAll('.button:not([hidden]),input,.save-status,.muted')].map(n=>({
+      const controls=[...tools.querySelectorAll('.button:not([hidden]),input,.save-status:not([hidden]),.muted')].map(n=>({
         text:n.getAttribute('aria-label')||n.textContent,box:rect(n),hiddenX:n.scrollWidth-n.clientWidth
       }));
       return {pane:rect(p),tools:rect(tools),body:rect(body),title:rect(title),titleText:title.title,
@@ -141,7 +142,7 @@ async function dirty(text){
   await editor().press('Control+End');await page.keyboard.insertText(text);await status('Unsaved changes');
 }
 async function longCase(){
-  await size(1060,742);await click('Last File');await button('Edit').waitFor();
+  await size(1060,742);await click('Last File');await loc('.document-tools').waitFor();
   const ordinary=await measure('long');await capture('long','Long physical path · Read');
   if(before)assert.ok(ordinary.panes[0].overflowX[0]>100);
   if(!before){
@@ -149,23 +150,25 @@ async function longCase(){
     assert.ok(p.leaf[2]>=p.title[2]-1&&p.path[2]===0);
     assert.equal(p.titleText,file.slice(0,-3).split('/').join(' / '));
   }
-  await click('Live Preview');await dirty('Draft');await measure('dirtyLive');
+  const choose=name=>before?click(name):selectMode(page,name);
+  await choose('Live Preview');await dirty('Draft');await measure('dirtyLive');
   await page.keyboard.press('Control+s');await status('Saved');
-  await click('Read');await button('Read').press('Shift+Tab');
+  await choose('Read');
+  if(before)await button('Read').press('Shift+Tab');
   const more=loc('.document-tools .document-menu');
   if(await more.count()) {
-    assert.ok(await more.evaluate(n=>n===document.activeElement));
+    await more.focus();
     await more.press('Shift+Tab');
   }
   await measure('pathFocus');await capture('path','Keyboard disclosure · full path');
   assert.ok(await loc('.note-name').evaluate(n=>n.matches(':focus-visible')&&n.textContent===n.title&&n.clientWidth>=n.scrollWidth));
-  await button('Read').focus();
-  await size(850,620);await click('Edit');await dirty('Draft');
+  await (before?button('Read'):more).focus();
+  await size(850,620);await choose('Edit');await dirty('Draft');
   const narrow=await measure('dirtyEdit');await capture('dirty','Unsaved long note · Edit');
   if(before){
     assert.ok(narrow.panes[0].overflowX[0]>100);await page.keyboard.press('Control+s');
   }else await click('Save');
-  await status('Saved');await click('Read');await size(664,415);
+  await status('Saved');await choose('Read');await size(664,415);
   await measure('minimumLong');await restore('Companion');await measure('short');
 }
 async function mixed(){
@@ -229,7 +232,7 @@ async function corrected(){
     await click('100% · Fit',bar);await button('Fit',bar).waitFor();
   }
   await verifyTabSequence(markdown);
-  await click('Edit',markdown);await dirty(' Test');
+  await selectMode(page,'Edit',loc('.pane').last());await dirty(' Test');
   await denyNextSave();await click('Save',markdown);await status('Save failed');
   await loc('#message').click();await verifyTabSequence(markdown);
   await measure('controlledSaveFailure',3);

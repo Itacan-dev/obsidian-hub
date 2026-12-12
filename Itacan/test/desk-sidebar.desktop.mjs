@@ -1,3 +1,4 @@
+import {selectMode,waitSaved} from './document-ui.mjs';
 // Run from Itacan after npm run build. Optional --evidence <fresh directory>.
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -289,9 +290,9 @@ async function creation(){
   await entry(atRoot).click();await selected(atRoot);await settle();await plus().click();await menuItem('New folder').waitFor();
   assert.ok(await menuItem('New note').isDisabled());await capture('root','A root note · folder creation remains available');
   await newItem('Archive','folder');await waitRow(project+'/Archive');await selected(atRoot);
-  await click('Edit');const source=page.getByRole('textbox',{name:'Markdown source'});
+  await selectMode(page,'Edit');const source=page.getByRole('textbox',{name:'Markdown source'});
   await source.fill('Revised fieldwork index');await source.press('Control+s');await waitDisk(atRoot,'Revised fieldwork index');
-  await loc('.save-status').filter({hasText:'Saved'}).waitFor();
+  await waitSaved(page);
   assert.equal(await testDrop(entry(project),'Blocked.txt'),false);
   await assert.rejects(call('create',project,'Blocked','note',undefined,undefined,{workspace:project}),/inside/);
   await assert.rejects(call('importFiles',project,[],project),/inside/);
@@ -454,7 +455,7 @@ async function continuity(){
   await treeRow(project).focus();await page.keyboard.press('ArrowDown');await page.keyboard.press('Home');
   await capture('direct','Direct Plan relevance · keyboard focus on the root route');
   await entry(other).click({button:'right'});await menuItem('Open in…').click();await menuItem('Right split').click();await loc('.pane').nth(1).waitFor();await settle();
-  await click('Edit',loc('.pane').nth(1));
+  await selectMode(page,'Edit',loc('.pane').nth(1));
   const editor=page.getByRole('textbox',{name:'Markdown source'});
   await editor.fill('High tide at 09:22');await page.waitForFunction(async p=>{
     const {library}=await window.itacan.home();return (await window.itacan.getDraft(library.session,p))?.text==='High tide at 09:22';
@@ -479,7 +480,7 @@ async function continuity(){
   });
   assert.deepEqual(after,continuity);assert.equal(await editor.innerText(),'High tide at 09:22');
   assert.equal(await disk(other),'April · spring tides');assert.deepEqual((await state()).lastLayout,persisted);
-  await editor.press('Control+s');await waitDisk(other,'High tide at 09:22');await loc('.save-status').filter({hasText:'Saved'}).first().waitFor();
+  await editor.press('Control+s');await waitDisk(other,'High tide at 09:22');await waitSaved(page);
   await drag(305);assert.ok(await tasks().isHidden());await click('Hide workspace rail');
   await btn('Show workspace rail').press('Shift+F10');await menuItem('Save as new preset').waitFor();
   await menuItem('Save as new preset').click();await dlg().getByLabel('Name',{exact:true}).fill('Hidden');

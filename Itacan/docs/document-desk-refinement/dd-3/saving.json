@@ -1,0 +1,718 @@
+{
+  "saving": [
+    {
+      "step": "initial",
+      "editors": [
+        "A"
+      ],
+      "disk": "A",
+      "draft": null,
+      "base": null,
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "replaced",
+      "editors": [
+        "AB"
+      ],
+      "disk": "AB",
+      "draft": "AB",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…"
+      ]
+    },
+    {
+      "step": "undo — settle",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…"
+      ]
+    },
+    {
+      "step": "acknowledged — settle",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "after debounce",
+      "editors": [
+        "A"
+      ],
+      "disk": "A",
+      "draft": null,
+      "base": null,
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [
+        "AB",
+        "A"
+      ],
+      "issuedFrom": [
+        "559aead08264",
+        "38164fbd1760"
+      ],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "undo — before reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…"
+      ]
+    },
+    {
+      "step": "restart — before reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Disk conflict"
+      ]
+    },
+    {
+      "step": "preference change — before reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Disk conflict"
+      ]
+    },
+    {
+      "step": "undo — after reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…"
+      ]
+    },
+    {
+      "step": "acknowledged — after reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "restart — after reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Recovered draft"
+      ]
+    },
+    {
+      "step": "preference change — after reply",
+      "editors": [
+        "A"
+      ],
+      "disk": "AB",
+      "draft": "A",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Recovered draft"
+      ]
+    },
+    {
+      "step": "shared edits and repeated save",
+      "editors": [
+        "ABCDé",
+        "ABCDé"
+      ],
+      "disk": "AB",
+      "draft": "ABCDé",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…",
+        "Saving…"
+      ]
+    },
+    {
+      "step": "serialized result",
+      "editors": [
+        "ABCDé",
+        "ABCDé"
+      ],
+      "disk": "ABCDé",
+      "draft": null,
+      "base": null,
+      "revision": "0d1a0d7cd248",
+      "held": null,
+      "writes": [
+        "AB",
+        "ABCDé"
+      ],
+      "issuedFrom": [
+        "559aead08264",
+        "38164fbd1760"
+      ],
+      "status": [
+        "saved",
+        "saved"
+      ]
+    },
+    {
+      "step": "manual before debounce",
+      "editors": [
+        "AB"
+      ],
+      "disk": "A",
+      "draft": "AB",
+      "base": "559aead08264",
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "automatic to manual during write",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "AB",
+      "draft": "ABC",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "manual to automatic during write",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "ABC",
+      "draft": null,
+      "base": null,
+      "revision": "b5d4045c3f46",
+      "held": null,
+      "writes": [
+        "AB",
+        "ABC"
+      ],
+      "issuedFrom": [
+        "559aead08264",
+        "38164fbd1760"
+      ],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "background and current after rapid changes",
+      "disk": [
+        "ABC",
+        "ZY"
+      ],
+      "writes": [
+        "ABC",
+        "ZY"
+      ],
+      "drafts": [
+        null,
+        null
+      ]
+    },
+    {
+      "step": "after late clear",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "AB",
+      "draft": "ABC",
+      "base": "38164fbd1760",
+      "revision": "38164fbd1760",
+      "held": null,
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "read while pending",
+      "editors": [],
+      "disk": "AB",
+      "draft": "ABC",
+      "base": "559aead08264",
+      "revision": "38164fbd1760",
+      "held": "save-note",
+      "writes": [
+        "AB"
+      ],
+      "issuedFrom": [
+        "559aead08264"
+      ],
+      "status": [
+        "Saving…"
+      ]
+    },
+    {
+      "step": "back to edit",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "ABC",
+      "draft": null,
+      "base": null,
+      "revision": "b5d4045c3f46",
+      "held": null,
+      "writes": [
+        "AB",
+        "ABC"
+      ],
+      "issuedFrom": [
+        "559aead08264",
+        "38164fbd1760"
+      ],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "clean undo with AB reply held",
+      "editors": [
+        "A"
+      ],
+      "disk": "A",
+      "draft": "AB",
+      "base": "559aead08264",
+      "revision": "559aead08264",
+      "held": "put-draft",
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "reopened after clean undo",
+      "editors": [
+        "A"
+      ],
+      "disk": "A",
+      "draft": null,
+      "base": null,
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "saved"
+      ]
+    },
+    {
+      "step": "new draft before old reply check",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "A",
+      "draft": "ABC",
+      "base": "559aead08264",
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Unsaved changes"
+      ]
+    },
+    {
+      "step": "new draft after old reply",
+      "editors": [
+        "ABC"
+      ],
+      "disk": "A",
+      "draft": "ABC",
+      "base": "559aead08264",
+      "revision": "559aead08264",
+      "held": null,
+      "writes": [],
+      "issuedFrom": [],
+      "status": [
+        "Unsaved changes"
+      ]
+    }
+  ],
+  "authorization": [
+    {
+      "event": "replace",
+      "values": {
+        "choice": "Cancel",
+        "disk": "A",
+        "editor": "dirty Alpha",
+        "recovery": "dirty Alpha"
+      }
+    },
+    {
+      "event": "final tab",
+      "values": {
+        "choice": "Cancel",
+        "disk": "A",
+        "editor": "dirty Alpha",
+        "recovery": "dirty Alpha"
+      }
+    },
+    {
+      "event": "pane",
+      "values": {
+        "choice": "Cancel",
+        "disk": "A",
+        "editor": "dirty Alpha",
+        "recovery": "dirty Alpha"
+      }
+    },
+    {
+      "event": "Home and Workspace Last File, then Preset",
+      "values": {
+        "retained": "dirty Alpha",
+        "excluded": "Cancel, then Discard",
+        "bravo": "B"
+      }
+    },
+    {
+      "event": "managed fresh rename",
+      "values": {
+        "collision": "An item already has that name.",
+        "deleted": false,
+        "disk": "A",
+        "recovery": "dirty Alpha",
+        "oldDraft": null
+      }
+    },
+    {
+      "event": "ordinary close while reply pending",
+      "values": {
+        "choice": "Cancel",
+        "disk": "dirty Alpha",
+        "recovery": "latest Alpha"
+      }
+    },
+    {
+      "event": "draft read held across session change",
+      "values": {
+        "refused": true
+      }
+    },
+    {
+      "event": "stale session",
+      "values": {
+        "file": "Projects/Laboratory/Fresh.md",
+        "blocked": {
+          "read": "The library changed. Open the document again.",
+          "save": "The library changed. Open the document again.",
+          "verify": "The library changed. Open the document again.",
+          "get": "The library changed. Open the document again.",
+          "put": "The library changed. Open the document again.",
+          "clear": "The library changed. Open the document again."
+        }
+      }
+    },
+    {
+      "event": "switch after Cancel then Save",
+      "values": {
+        "first": "latest Alpha",
+        "second": "different library",
+        "delayed": "The library changed. Open the document again."
+      }
+    },
+    {
+      "event": "normal exit",
+      "values": {
+        "exitCode": 0,
+        "disk": "saved at quit",
+        "draft": null
+      }
+    },
+    {
+      "event": "active",
+      "values": {
+        "file": "Projects/Other/Outside.md",
+        "blocked": {
+          "read": "This item is outside your active Oath.",
+          "save": "This item is outside the active Oath.",
+          "verify": "This item is outside your active Oath.",
+          "get": "This item is outside your active Oath.",
+          "put": "This item is outside your active Oath.",
+          "clear": "This item is outside your active Oath."
+        }
+      }
+    },
+    {
+      "event": "fulfilled and continuing",
+      "values": {
+        "file": "Projects/Other/Outside.md",
+        "blocked": {
+          "read": "This item is outside your active Oath.",
+          "save": "This item is outside the active Oath.",
+          "verify": "This item is outside your active Oath.",
+          "get": "This item is outside your active Oath.",
+          "put": "This item is outside your active Oath.",
+          "clear": "This item is outside your active Oath."
+        }
+      }
+    },
+    {
+      "event": "held automatic reply",
+      "values": {
+        "disk": "committed before handoff",
+        "draft": "private draft after handoff"
+      }
+    },
+    {
+      "event": "restricted after held reply",
+      "values": {
+        "attempts": [
+          [
+            "Projects/Laboratory/Alpha.md",
+            "active edit"
+          ],
+          [
+            "Projects/Laboratory/Alpha.md",
+            "committed before handoff"
+          ]
+        ],
+        "owners": [
+          "Projects/Other"
+        ],
+        "editorMounted": false
+      }
+    },
+    {
+      "event": "handoff excludes previous Project",
+      "values": {
+        "file": "Projects/Laboratory/Alpha.md",
+        "blocked": {
+          "read": "This item is outside your active Oath.",
+          "save": "This item is outside the active Oath.",
+          "verify": "This item is outside your active Oath.",
+          "get": "This item is outside your active Oath.",
+          "put": "This item is outside your active Oath.",
+          "clear": "This item is outside your active Oath."
+        }
+      }
+    },
+    {
+      "event": "handoff excludes attached Resource",
+      "values": {
+        "file": "Resources/Research/Source/Shared.md",
+        "blocked": {
+          "read": "This item is outside your active Oath.",
+          "save": "This item is outside the active Oath.",
+          "verify": "This item is outside your active Oath.",
+          "get": "This item is outside your active Oath.",
+          "put": "This item is outside your active Oath.",
+          "clear": "This item is outside your active Oath."
+        }
+      }
+    },
+    {
+      "event": "explicit release",
+      "values": {
+        "disk": "private draft after handoff",
+        "draft": null,
+        "successor": "successor edit"
+      }
+    },
+    {
+      "event": "scope contraction withdrew close prompt",
+      "values": {
+        "visible": false
+      }
+    },
+    {
+      "event": "scope changed during verification and queued write",
+      "values": {
+        "queued": "This item is outside your active Oath.",
+        "verification": "This item is outside your active Oath.",
+        "bravoDraft": null
+      }
+    },
+    {
+      "event": "involuntary contraction",
+      "values": {
+        "file": "Projects/Laboratory/Alpha.md",
+        "blocked": {
+          "read": "This item is outside your active Oath.",
+          "save": "This item is outside the active Oath.",
+          "verify": "This item is outside your active Oath.",
+          "get": "This item is outside your active Oath.",
+          "put": "This item is outside your active Oath.",
+          "clear": "This item is outside your active Oath."
+        }
+      }
+    },
+    {
+      "event": "restricted close after backup failure",
+      "values": {
+        "exitCode": null,
+        "disk": "A",
+        "draft": null
+      }
+    },
+    {
+      "event": "backup failure and involuntary restriction",
+      "values": {
+        "disk": "A",
+        "draft": null,
+        "message": "A recovery draft could not be saved. Keep Itacan open until access returns and the changes are saved.",
+        "quitVeto": true
+      }
+    },
+    {
+      "event": "access and draft protection restored",
+      "values": {
+        "disk": "private draft without backup",
+        "draft": null
+      }
+    },
+    {
+      "event": "failed recovery transfer",
+      "values": {
+        "oldDraft": "private draft on transfer",
+        "freshDraft": null,
+        "disk": "A",
+        "quitVeto": true
+      }
+    },
+    {
+      "event": "restored transfer protection",
+      "values": {
+        "freshDraft": "private draft after refusal",
+        "oldDraft": null
+      }
+    }
+  ]
+}

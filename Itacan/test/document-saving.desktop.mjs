@@ -1,3 +1,4 @@
+import {selectMode} from './document-ui.mjs';
 // From Itacan after npm run build: node test/document-saving.desktop.mjs
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
@@ -98,7 +99,7 @@ async function fixture(t) {
       await button('Choose a folder').click();
       await button('Laboratory').click();
       await page.getByRole('option').filter({has:page.getByText('Alpha.md',{exact:true})}).dblclick();
-      await button('Edit').click();
+      await selectMode(page,'Edit');
     } else await button('Last File').click();
     await editor().waitFor();
   }
@@ -124,7 +125,7 @@ async function fixture(t) {
     const {held,writes,bases}=await watch(),note=await disk(),copy=await draft();
     const record={step,editors:await editors(),disk:note,draft:copy?.text??null,
       base:copy?.revision.slice(0,12)??null,revision:digest(note).slice(0,12),held:held??null,writes,issuedFrom:bases.map(hash=>hash.slice(0,12)),
-      status:await page.locator('.save-status').allTextContents()};
+      status:await page.locator('.save-status').evaluateAll(nodes=>nodes.map(n=>n.textContent||n.dataset.state))};
     console.log(JSON.stringify(record));
     return record;
   }
@@ -161,7 +162,7 @@ for (const stage of ['settle','before reply','after reply']) {
       assert.deepEqual(final.writes,['AB','A']);
       assert.deepEqual((await watch()).bases,[digest('A'),digest('AB')]);
       assert.equal(final.draft,null);
-      assert.deepEqual(final.status,['Saved']);
+      assert.deepEqual(final.status,['saved']);
     } else {
       await desk.restart();
       const reopened=await trace('restart — '+stage);
@@ -276,7 +277,7 @@ test('rapid changes while a backup reply is outstanding reconcile both dirty fil
   await page.locator('.file-tree').getByRole('button',{name:'Bravo.md',exact:true}).click({button:'right'});
   for(const name of ['Open in…','New tab'])await page.getByRole('menuitem',{name,exact:true}).click();
   await page.getByRole('heading',{name:'Bravo',exact:true}).waitFor();
-  await desk.button('Edit').click();
+  await selectMode(desk.page,'Edit');
   await editor().waitFor();
   await append('Y');
   await mode('auto','manual','auto','manual');
@@ -325,9 +326,9 @@ test('Read and Live Preview retain edits across an explicit save in automatic mo
   await desk.append('B');
   await desk.editor().press(save);
   await desk.held();
-  await desk.button('Live Preview').click();
+  await selectMode(desk.page,'Live Preview');
   await desk.append('C');
-  await desk.button('Read').click();
+  await selectMode(desk.page,'Read');
   await desk.page.locator('.prose').getByText('ABC',{exact:true}).waitFor();
   await until(async()=>(await desk.draft())?.text==='ABC','draft while reading');
   await desk.page.keyboard.press(save);
@@ -336,7 +337,7 @@ test('Read and Live Preview retain edits across an explicit save in automatic mo
   assert.deepEqual(pending.writes,['AB']);
   await desk.release();
   await desk.saved('ABC');
-  await desk.button('Edit').click();
+  await selectMode(desk.page,'Edit');
   const final=await desk.trace('back to edit');
   assert.deepEqual(final.writes,['AB','ABC']);
   assert.deepEqual(final.editors,['ABC']);
@@ -362,7 +363,7 @@ test('closing a clean undo drains the previous draft before reopening',async t=>
   await button('Laboratory').waitFor();
   await button('Laboratory').click();
   await page.getByRole('option').filter({has:page.getByText('Alpha.md',{exact:true})}).dblclick();
-  await button('Edit').click();
+  await selectMode(page,'Edit');
   await editor().waitFor();
   const reopened=await trace('reopened after clean undo');
   await editor().fill('ABC');

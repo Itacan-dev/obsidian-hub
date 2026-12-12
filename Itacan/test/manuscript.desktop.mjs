@@ -1,3 +1,4 @@
+import {selectMode} from './document-ui.mjs';
 // Exercise editing and undo in two live panes on a long offline manuscript.
 import { _electron } from 'playwright-core';
 import { createRequire } from 'node:module';
@@ -35,14 +36,14 @@ try {
   await btn('Measurements').click();
   const start=performance.now();
   await page.getByRole('option').filter({hasText:'Manuscript.md'}).dblclick();
-  await btn('Live Preview').click();await page.locator('.cm-content').waitFor();
+  await selectMode(page,'Live Preview');await page.locator('.cm-content').waitFor();
   const openMs=performance.now()-start;
   await page.locator('.tabs [data-path]').click({button:'right'});
   await page.getByRole('menuitem',{name:'Split right',exact:true}).click();
   const editors=page.locator('.cm-content');
   await editors.nth(1).waitFor();
   const targets=page.locator('.pane');
-  assert.equal(await targets.nth(1).getByRole('button',{name:'Live Preview'}).getAttribute('aria-pressed'),'true');
+  assert.ok(await targets.nth(1).locator('.source.is-live').isVisible());
   const first=editors.first(),second=editors.nth(1);
   await first.press('Control+Home');
   const insert=performance.now();

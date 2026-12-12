@@ -1,3 +1,4 @@
+import {selectMode} from './document-ui.mjs';
 // Run from Itacan after build. --before records the same views on approved DD-2A.
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -43,7 +44,7 @@ const button=(name,area=page)=>area.getByRole('button',{name,exact:true});
 const click=(name,area)=>button(name,area).click();
 const menu=name=>page.getByRole('menuitem',{name,exact:true});
 const editor=()=>page.getByRole('textbox',{name:'Markdown source'});
-const status=value=>page.waitForFunction(value=>[...document.querySelectorAll('.save-status')].some(n=>n.textContent===value),value);
+const status=value=>page.waitForFunction(value=>[...document.querySelectorAll('.save-status')].some(n=>value==='Saved'?n.dataset.state==='saved'&&!n.textContent:n.textContent===value),value);
 async function ready() {
   await page.waitForFunction(()=>!document.querySelector('#application').inert);
   await page.evaluate(()=>document.fonts.ready.then(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(()=>r(true))))));
@@ -153,7 +154,7 @@ async function geometry(event){
   return values;
 }
 async function reference(){
-  await size(1440,930);await click('Last File');await button('Edit').waitFor();
+  await size(1440,930);await click('Last File');await loc('.document-tools').waitFor();
   await shot('desk','Three Markdown tabs');await geometry('desk');
   assert.equal(await loc('.prose .reading-title').count(),before?1:0);
   await restore('Pair');await shot('pair','Side by side · right pane current');await geometry('pair');
@@ -278,7 +279,7 @@ async function tabStates(){
   assert.ok(commands.includes('Close pane') && commands.includes('Split below') && !commands.includes('Copy path'));
   await shot('arrange','Tab context menu · arrangement',true);await page.keyboard.press('Escape');
   await restore('Reading');
-  const original=await metrics();await click('Edit');await editor().press('Control+End');
+  const original=await metrics();await selectMode(page,'Edit');await editor().press('Control+End');
   await page.keyboard.insertText('Manual observation');await status('Unsaved changes');
   const dirty=await metrics();assert.deepEqual(edges(original),edges(dirty));assert.equal(dirty[0].state,'pending');
   await shot('dirty','Manual draft · title and Close unchanged');
@@ -350,8 +351,11 @@ async function openMenu(i=0,keyboard=false){
   if(keyboard)await trigger(i).press('Enter');
   else await trigger(i).click();
   await menu('Reveal in Workspace').waitFor();
-  assert.deepEqual(await loc('[role=menuitem]').allTextContents(),['Reveal in Workspace','Copy path']);
-  assert.ok(await menu('Reveal in Workspace').evaluate(n=>n===document.activeElement));
+  const md=await pane(i).locator('.source').count();
+  assert.deepEqual(await loc('[role=menuitem]').evaluateAll(nodes=>nodes.map(n=>n.getAttribute('aria-label')||n.textContent)),
+    [...(md?['Save']:[]),'Reveal in Workspace','Copy path']);
+  assert.deepEqual(await loc('[role=menuitemradio]').allTextContents(),md?['Read','Live Preview','Edit']:[]);
+  assert.equal(await page.evaluate(()=>document.activeElement.textContent),md?'Read':'Reveal in Workspace');
   const box=await loc('.action-menu').boundingBox();
   const vp=page.viewportSize();
   assert.ok(box.x>=0&&box.y>=0&&box.x+box.width<=vp.width&&box.y+box.height<=vp.height);
@@ -394,7 +398,7 @@ async function commands(){
   await restore('Nested');await size(850,620);await openMenu(2);
   await shot('smallmenu','Document menu · narrow split',true);
   await page.keyboard.press('Escape');await size(1440,930);
-  await restore('Reading');await click('Edit');
+  await restore('Reading');await selectMode(page,'Edit');
   const original=await fs.readFile(full(note));
   await editor().press('Control+End');await page.keyboard.insertText('Protected text');
   await status('Unsaved changes');await reveal(note,project);
@@ -428,7 +432,7 @@ async function commands(){
   record('Detached while menu open',{notice:await loc('#message').innerText()});
 }
 async function corrected(){
-  await calibrations();await headingCases();await splitChecks();await tabStates();await commands();
+  await headingCases();await splitChecks();await tabStates();await commands();
 }
 try{
   if(output)await fs.mkdir(output,{recursive:true});
