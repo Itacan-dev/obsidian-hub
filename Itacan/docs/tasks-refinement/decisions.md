@@ -2,7 +2,9 @@
 
 ## Final Product decisions · 11 December 2026
 
-Product approved the [four-batch sequence](strategy.md) and the selections below. Only **T0** is commissioned for implementation now. This register takes precedence over the original recommendations, including their suggested trials. The comparative measurements, images and alternatives below describe the pre-T0 baseline.
+Product approved the [four-batch sequence](strategy.md) and the selections below. This register takes precedence over the original recommendations, including their suggested trials. The comparative measurements, images and alternatives below describe the pre-T0 baseline.
+
+**12 December 2026.** Product approved [T0](t0/README.md) at `54d05af`, including permanent removal of Until, Planned and recurring tasks and the reported verification. [T1](t1/README.md) implements the shared face, hierarchy, interactions and responsive layout for review. The dimensions, colours and separator trial await visual review. T2 and T3 remain unstarted.
 
 | Batch | Approved | Application |
 |---|---|---|
@@ -16,6 +18,8 @@ Product approved the [four-batch sequence](strategy.md) and the selections below
 | T3 | **20B, 35A, 36A, 37A, 38A, 39A, 40B, 41D, 42B, 43A** | Contextual reorder/remove with reserved space and a non-hover alternative, existing window identity and card, aligned live input, free entry order, clearer location cue, 32 px command trial, date/time anatomy below, multiline step readback and one body scroll. |
 
 ### Superseding instructions
+
+- **18C · Clarification.** Use official Lucide `circle` for unchecked steps and `circle-check` for completed steps. Map each state independently (`taskStepOpen`, `taskStepDone`). A native input owns state, labels, focus and keyboard actions. Only steps use this visual exception. Parent tasks retain native squares. The 16 px SVG size is independent of the 24 px target. No custom geometry.
 
 - **24D · In Plan.** Use one continuous accent-coloured collection indicator matching ordinary importance stripe width. Suppress individual red/yellow marks inside the In Plan group. Keep importance values, ordering and editing. Restore per-task indicators in ordinary collections.
 - **41D · Date and time.** Establish the reusable control first in Add/Edit task. Lead with calendar or clock, place the value in the middle, and show a quiet trailing × when populated. Removing a time keeps its date. Removing a date clears both. Preserve native picker and accessibility behavior wherever possible. Update the draft immediately with only Add task or Save committing it. No local Apply, Cancel, Done or separate Clear buttons beneath specifications.

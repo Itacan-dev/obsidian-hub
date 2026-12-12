@@ -1,6 +1,6 @@
 # Approved four-batch Tasks strategy
 
-The [Product register](decisions.md) governs scope. Only T0 is authorized for production work in this review.
+The [Product register](decisions.md) governs scope. Product approved [T0](t0/README.md) and its verification at `54d05af`. [T1](t1/README.md) is the current review candidate. Stop here for Product review before collection and editor work.
 
 | Batch | Boundary and dependency |
 |---|---|

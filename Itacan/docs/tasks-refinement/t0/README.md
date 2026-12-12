@@ -1,6 +1,6 @@
 # Tasks T0 · Simplified task model
 
-**Ready for Product review · 12 December 2026.** [Decision 49D](../decisions.md) removes Until and Planned, their times, Window ended and task recurrence. The only task date pairs are Start and Due. Completion and reopening apply to one task. Dedicated Plans still schedule work and Oaths still govern access.
+**Product approved · 12 December 2026.** Approval covers the implementation and verification at `54d05afdfdf68e144aa5438d7b2a804dfb45b875`. [Decision 49D](../decisions.md) permanently removes Until and Planned, their times, Window ended and task recurrence. The only task date pairs are Start and Due. Completion and reopening apply to one task. Dedicated Plans still schedule work and Oaths still govern access. The rest of this record describes the verified T0 build. [Subsequent T1 review](../t1/README.md)
 
 The ordinary checkout started at published `48abb3f32ac229158da4da659c4d7a6897dfe672`. The [original comparison](../README.md) was preserved separately at `d49d518`. [Product choices](../decisions.md) and [sequence](../strategy.md) are recorded at `e004c57`. The implementation is `b43eb5e53359b4248840a3341310095a0f3b559e` with renderer tree `44dbf2b4b3772aaa3abe287e9b054b27a6005701`. The development-data clarification and final domain checks at `578c7bf` leave production unchanged.
 
