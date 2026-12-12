@@ -120,7 +120,7 @@ Product approved the D6 selector, D8 live draft, authoritative save, permission 
 
 ## Phase 7.2 · Document desk
 
-**[DD-2B presentation](document-desk-refinement/dd-2b/README.md) · Product review pending.** Product authorized the scoped convention. The [calibrations and trials](document-desk-refinement/dd-2b/Gallery.html) await acceptance. [Manual owners and checks](ui.md#adjust-document-continuity)
+**[DD-2B presentation](document-desk-refinement/dd-2b/README.md) · [Product approved](document-desk-refinement/dd-2b/approval.md).** The scoped convention and all recommended [calibrations](document-desk-refinement/dd-2b/Gallery.html) are accepted. A2C completes the status semantics. [Manual owners and checks](ui.md#adjust-document-continuity)
 
 - **SEL-03, BUTTON, TIP-01, COL** · Only Desk document tabs leave the generic pressed tint in `shared.css`. In [desk.css](../renderer/workspace/desk.css) each selected wrapper joins paper, the current pane adds the accent rule and the focused button retains its own ring. Reserve space for Close and feedback. Keep horizontal browsing and focus disclosure local. Existing context choices, pickers, navigation and Markdown mode paint continue unchanged.
 - **A4, BORDER-02, SPACE-04, TYPO-06** · Square document edges meet at a single centered stroke in the existing resize area. The rail panels keep their own boundaries. [Document styles](../renderer/document/document.css) own header wrapping, body space and group spacing. Reading width remains a preference. Dashboard and window radii, split allocation and global tokens are unchanged.
