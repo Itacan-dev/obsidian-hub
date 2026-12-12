@@ -1,0 +1,257 @@
+{
+  "mode": "plan",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-plan-compact.png",
+    "light-plan-expanded.png",
+    "light-plan-task.png",
+    "light-edit-planned.png",
+    "light-planner.png",
+    "light-add-to-plan.png",
+    "light-add-to-plan-attached.png",
+    "light-oath-select.png",
+    "light-oath-group.png",
+    "light-oath-compact.png",
+    "light-oath-expanded.png",
+    "light-plan-history-scheduled.png"
+  ],
+  "behavior": {
+    "entries": [
+      {
+        "id": "2d3a35fa-6eb4-4e51-8593-26a8fa0e47df",
+        "kind": "task",
+        "ref": "8ee87ef4-9c20-4f5e-9704-14cc2892502f",
+        "label": "Compare canopy readings"
+      },
+      {
+        "id": "4b6cc50c-d9dc-4baa-af23-98ba27bac2ef",
+        "kind": "file",
+        "ref": "Resources/Research/Papers/Sampling methods.pdf",
+        "label": "Sampling methods.pdf"
+      },
+      {
+        "id": "47947396-ea03-480d-9d2d-9dca6adf58a4",
+        "kind": "workspace",
+        "ref": "Projects/Forest survey",
+        "label": "Forest survey"
+      },
+      {
+        "id": "7218a9fa-eea3-4ed3-adf1-91de5b27b127",
+        "kind": "task",
+        "ref": "f95f2cb0-e44b-4599-810c-8b9da7ff22ff",
+        "label": "Check the sample labels"
+      }
+    ],
+    "compact": {
+      "indicator": 3,
+      "colour": "rgb(120, 80, 203)",
+      "height": 214.1875,
+      "items": 4,
+      "inset": "8px",
+      "tasks": [
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        },
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        }
+      ]
+    },
+    "expanded": {
+      "indicator": 3,
+      "colour": "rgb(120, 80, 203)",
+      "height": 242.1875,
+      "items": 4,
+      "inset": "8px",
+      "tasks": [
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        },
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        }
+      ]
+    },
+    "disclosed": {
+      "indicator": 3,
+      "colour": "rgb(120, 80, 203)",
+      "height": 342.484375,
+      "items": 4,
+      "inset": "8px",
+      "tasks": [
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        },
+        {
+          "padding": "8px",
+          "separator": "0px",
+          "origin": 40
+        }
+      ]
+    },
+    "execution": [
+      {
+        "kind": "step",
+        "done": true,
+        "events": 2
+      },
+      {
+        "kind": "step",
+        "done": false,
+        "events": 2
+      },
+      {
+        "kind": "task",
+        "done": true,
+        "events": 1
+      },
+      {
+        "kind": "task",
+        "done": false,
+        "events": 1
+      }
+    ],
+    "candidates": [
+      {
+        "i": 0,
+        "full": "Forest survey / Fieldwork / Canopy.md",
+        "description": "Must do · Forest survey / Fieldwork / Canopy.md In plan",
+        "importance": [
+          {
+            "level": "Must do",
+            "fill": "rgb(233, 49, 71)",
+            "width": 3
+          }
+        ],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      },
+      {
+        "i": 1,
+        "full": "Forest survey / Fieldwork",
+        "description": "Should do · Forest survey / Fieldwork In plan",
+        "importance": [
+          {
+            "level": "Should do",
+            "fill": "rgb(176, 125, 0)",
+            "width": 3
+          }
+        ],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      },
+      {
+        "i": 2,
+        "full": "Forest survey",
+        "description": "Forest survey",
+        "importance": [],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      },
+      {
+        "i": 3,
+        "full": "Forest survey / Fieldwork / Northern station / Seasonal measurements / Archived comparison of late autumn canopy photographs.md",
+        "description": "Should do · Forest survey / Fieldwork / Northern station / Seasonal measurements / Archived comparison of late autumn canopy photographs.md",
+        "importance": [
+          {
+            "level": "Should do",
+            "fill": "rgb(176, 125, 0)",
+            "width": 3
+          }
+        ],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      },
+      {
+        "i": 6,
+        "full": "Research / Papers / Methods.md",
+        "description": "Must do · Research / Papers / Methods.md",
+        "importance": [
+          {
+            "level": "Must do",
+            "fill": "rgb(233, 49, 71)",
+            "width": 3
+          }
+        ],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      },
+      {
+        "i": 7,
+        "full": "Forest survey / Research / Papers / Methods.md",
+        "description": "Should do · Forest survey / Research / Papers / Methods.md",
+        "importance": [
+          {
+            "level": "Should do",
+            "fill": "rgb(176, 125, 0)",
+            "width": 3
+          }
+        ],
+        "titleSize": "14px",
+        "locationSize": "12px"
+      }
+    ],
+    "permissions": [
+      {
+        "fulfilled": false,
+        "status": "active",
+        "denied": [
+          "This task is selected for an Oath. End that commitment before deleting it.",
+          "Choose a task in the active Oath workspace."
+        ]
+      },
+      {
+        "fulfilled": true,
+        "status": "active",
+        "denied": [
+          "This task is selected for an Oath. End that commitment before deleting it.",
+          "Choose a task in the active Oath workspace."
+        ]
+      }
+    ],
+    "passive": {
+      "captured": "Compare canopy readings\nOpen · Projects/Forest survey/Fieldwork/Canopy.md",
+      "current": "Review revised canopy readings",
+      "done": true,
+      "scheduled": [
+        "Review the instrument catalogue\nOpen · Research / Papers / Methods.md",
+        "Calibrate the next sensor\nOpen · Forest survey / Research / Papers / Methods.md · Due 18 Dec"
+      ]
+    },
+    "activated": {
+      "id": "2d99a62f-0ed4-4361-89a3-f65a410b681c",
+      "assignedAt": "2026-12-10T14:00:00.000Z",
+      "entries": [
+        {
+          "id": "5b9db877-6da2-4154-a598-f76c719f5d13",
+          "kind": "task",
+          "ref": "e791dd97-da09-47ec-96ed-526a2c6af8ea",
+          "label": "Review the instrument catalogue"
+        },
+        {
+          "id": "ae5932ec-3030-45b2-b39a-625c3558610e",
+          "kind": "task",
+          "ref": "82f43f71-afb0-4b6f-af84-6eac3fd5b9ba",
+          "label": "Calibrate the next sensor"
+        }
+      ]
+    }
+  }
+}

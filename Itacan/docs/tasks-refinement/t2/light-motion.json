@@ -1,0 +1,82 @@
+{
+  "mode": "motion",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [],
+  "behavior": {
+    "motion": {
+      "compact": 208,
+      "expanded": 385,
+      "a": {
+        "id": "8574bfc3-a010-4820-80ea-ded84a48aff2",
+        "offset": -30.3125
+      },
+      "b": {
+        "id": "8574bfc3-a010-4820-80ea-ded84a48aff2",
+        "offset": -30
+      },
+      "focus": true,
+      "reverse": [
+        {
+          "at": 50,
+          "timings": [
+            [
+              "panel-frame",
+              220
+            ],
+            [
+              "panel-out",
+              110
+            ],
+            [
+              "panel-out",
+              110
+            ],
+            [
+              "panel-in",
+              110
+            ],
+            [
+              "panel-in",
+              110
+            ]
+          ],
+          "copies": 2
+        },
+        {
+          "at": 165,
+          "timings": [
+            [
+              "panel-frame",
+              220
+            ],
+            [
+              "panel-out",
+              110
+            ],
+            [
+              "panel-out",
+              110
+            ],
+            [
+              "panel-in",
+              110
+            ],
+            [
+              "panel-in",
+              110
+            ]
+          ],
+          "copies": 2
+        }
+      ],
+      "reducedImmediate": true
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "mode": "widths",
+  "theme": "Classic Dark",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "dark-comfortable-1px.png",
+    "dark-compact-1px.png",
+    "dark-width-720.png",
+    "dark-width-880.png",
+    "dark-width-1040.png",
+    "dark-desktop-1920.png",
+    "dark-desktop-1280.png",
+    "dark-desktop-880.png",
+    "dark-disclosures.png"
+  ],
+  "behavior": {
+    "spacing": [
+      {
+        "density": "Comfortable",
+        "height": 177.6875,
+        "padding": "6px",
+        "rule": "1px",
+        "guide": "1px",
+        "exactT1Png": true
+      },
+      {
+        "density": "Compact",
+        "height": 173.6875,
+        "padding": "4px",
+        "rule": "1px",
+        "guide": "1px",
+        "exactT1Png": true
+      }
+    ],
+    "alternatives": [
+      {
+        "viewport": 1680,
+        "channel": 1556,
+        "width": 720,
+        "left": 418,
+        "right": 418,
+        "overflow": 0,
+        "titleLines": 2,
+        "rowHeight": 79.59375,
+        "titleToDate": 618.765625,
+        "lastLineGap": 539.171875
+      },
+      {
+        "viewport": 1680,
+        "channel": 1556,
+        "width": 880,
+        "left": 338,
+        "right": 338,
+        "overflow": 0,
+        "titleLines": 1,
+        "rowHeight": 61,
+        "titleToDate": 778.765625,
+        "lastLineGap": 122.984375
+      },
+      {
+        "viewport": 1680,
+        "channel": 1556,
+        "width": 1040,
+        "left": 258,
+        "right": 258,
+        "overflow": 0,
+        "titleLines": 1,
+        "rowHeight": 61,
+        "titleToDate": 938.765625,
+        "lastLineGap": 282.984375
+      }
+    ],
+    "sizes": [
+      {
+        "textSize": "Standard",
+        "viewport": 1920,
+        "channel": 1655,
+        "width": 880,
+        "left": 387.5,
+        "right": 387.5,
+        "overflow": 0,
+        "titleLines": 1,
+        "rowHeight": 61,
+        "titleToDate": 778.765625,
+        "lastLineGap": 122.984375
+      },
+      {
+        "textSize": "Large",
+        "viewport": 1280,
+        "channel": 1156,
+        "width": 880,
+        "left": 138,
+        "right": 138,
+        "overflow": 0,
+        "titleLines": 1,
+        "rowHeight": 61.984375,
+        "titleToDate": 770.609375,
+        "lastLineGap": 27.84375
+      },
+      {
+        "textSize": "Extra large",
+        "viewport": 880,
+        "channel": 776,
+        "width": 776,
+        "left": 0,
+        "right": 0,
+        "overflow": 0,
+        "titleLines": 2,
+        "rowHeight": 90.40625,
+        "titleToDate": 658.4375,
+        "lastLineGap": 476.71875
+      }
+    ],
+    "disclosures": [
+      {
+        "closed": {
+          "name": "Future (1)",
+          "open": false,
+          "chevrons": [
+            "discloseClosed"
+          ],
+          "width": 880,
+          "available": 880,
+          "marker": "none"
+        },
+        "open": {
+          "name": "Future (1)",
+          "open": true,
+          "chevrons": [
+            "discloseOpen"
+          ],
+          "width": 880,
+          "available": 880,
+          "marker": "none"
+        }
+      },
+      {
+        "closed": {
+          "name": "Completed (1)",
+          "open": false,
+          "chevrons": [
+            "discloseClosed"
+          ],
+          "width": 880,
+          "available": 880,
+          "marker": "none"
+        },
+        "open": {
+          "name": "Completed (1)",
+          "open": true,
+          "chevrons": [
+            "discloseOpen"
+          ],
+          "width": 880,
+          "available": 880,
+          "marker": "none"
+        }
+      }
+    ]
+  }
+}

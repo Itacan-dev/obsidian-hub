@@ -1,0 +1,362 @@
+{
+  "mode": "groups",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-workspace.png",
+    "light-due.png",
+    "light-in-plan.png",
+    "light-in-plan-open.png",
+    "light-in-plan-trial.png",
+    "light-left-plan.png"
+  ],
+  "behavior": {
+    "initial": {
+      "Open": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328",
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c",
+        "cf06f613-4c02-4be5-b042-6d7f788d155a",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44",
+        "2650608d-f4ad-47c5-922c-03430960a3f2",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1"
+      ]
+    },
+    "before": [
+      [
+        "Overdue 9 Dec",
+        "Due (overdue) 2026-12-09"
+      ],
+      [
+        "Due Today, 16:30",
+        "Due 2026-12-10 16:30"
+      ],
+      [
+        "Due Tomorrow",
+        "Due 2026-12-11"
+      ],
+      [
+        "Due 15 Dec",
+        "Due 2026-12-15"
+      ],
+      [
+        "12 Dec, 08:15 → 14 Dec, 17:00",
+        "Start 2026-12-12 08:15 · Due 2026-12-14 17:00"
+      ],
+      [
+        "Due 9 Dec",
+        "Due 2026-12-09"
+      ]
+    ],
+    "workspace": {
+      "Workspace/Projects/Forest survey": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328",
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Workspace/Resources/Research": [
+        "cf06f613-4c02-4be5-b042-6d7f788d155a",
+        "2650608d-f4ad-47c5-922c-03430960a3f2"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1"
+      ]
+    },
+    "attached": "Forest survey / Research / Papers / Methods.md",
+    "due": {
+      "Due date/Overdue": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328"
+      ],
+      "Due date/Today": [
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887"
+      ],
+      "Due date/Tomorrow": [
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c"
+      ],
+      "Due date/Later": [
+        "cf06f613-4c02-4be5-b042-6d7f788d155a",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44"
+      ],
+      "Due date/No due date": [
+        "2650608d-f4ad-47c5-922c-03430960a3f2",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1"
+      ]
+    },
+    "grouped": [
+      [
+        "9 Dec",
+        "Due (overdue) 2026-12-09"
+      ],
+      [
+        "10 Dec, 16:30",
+        "Due 2026-12-10 16:30"
+      ],
+      [
+        "11 Dec",
+        "Due 2026-12-11"
+      ],
+      [
+        "15 Dec",
+        "Due 2026-12-15"
+      ],
+      [
+        "12 Dec, 08:15 → 14 Dec, 17:00",
+        "Start 2026-12-12 08:15 · Due 2026-12-14 17:00"
+      ],
+      [
+        "Due 9 Dec",
+        "Due 2026-12-09"
+      ]
+    ],
+    "timer": {
+      "before": "10 Dec, 16:30",
+      "after": "10 Dec, 16:30",
+      "accessible": "Due (overdue) 2026-12-10 16:30"
+    },
+    "entered": {
+      "In Plan": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328",
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c"
+      ],
+      "Due date/Later": [
+        "cf06f613-4c02-4be5-b042-6d7f788d155a",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44"
+      ],
+      "Due date/No due date": [
+        "2650608d-f4ad-47c5-922c-03430960a3f2",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1"
+      ]
+    },
+    "folded": {
+      "heading": "rgb(101, 64, 189)",
+      "accent": "rgb(120, 80, 203)",
+      "width": 3,
+      "radius": "2px",
+      "start": 0,
+      "height": 202.797,
+      "extent": 202.796875,
+      "title": 40,
+      "control": 8,
+      "guide": 19.5,
+      "rows": [
+        [
+          "6px",
+          "0px"
+        ],
+        [
+          "6px",
+          "1px"
+        ],
+        [
+          "6px",
+          "1px"
+        ]
+      ],
+      "bars": 0
+    },
+    "disclosed": {
+      "heading": "rgb(101, 64, 189)",
+      "accent": "rgb(120, 80, 203)",
+      "width": 3,
+      "radius": "2px",
+      "start": 0,
+      "height": 303.094,
+      "extent": 303.09375,
+      "title": 40,
+      "control": 8,
+      "guide": 19.5,
+      "rows": [
+        [
+          "6px",
+          "0px"
+        ],
+        [
+          "6px",
+          "1px"
+        ],
+        [
+          "6px",
+          "1px"
+        ]
+      ],
+      "bars": 0
+    },
+    "override": {
+      "heading": "rgb(101, 64, 189)",
+      "accent": "rgb(120, 80, 203)",
+      "width": 5,
+      "radius": "1px",
+      "start": 0,
+      "height": 341.078,
+      "extent": 341.078125,
+      "title": 40,
+      "control": 8,
+      "guide": 19.5,
+      "rows": [
+        [
+          "6px",
+          "0px"
+        ],
+        [
+          "6px",
+          "1px"
+        ],
+        [
+          "6px",
+          "1px"
+        ]
+      ],
+      "bars": 0,
+      "peer": 5,
+      "plan": 5
+    },
+    "restored": {
+      "heading": "rgb(101, 64, 189)",
+      "accent": "rgb(120, 80, 203)",
+      "width": 3,
+      "radius": "2px",
+      "start": 0,
+      "height": 341.078,
+      "extent": 341.078125,
+      "title": 40,
+      "control": 8,
+      "guide": 19.5,
+      "rows": [
+        [
+          "6px",
+          "0px"
+        ],
+        [
+          "6px",
+          "1px"
+        ],
+        [
+          "6px",
+          "1px"
+        ]
+      ],
+      "bars": 0,
+      "peer": 3,
+      "plan": 3
+    },
+    "left": {
+      "In Plan": [
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c"
+      ],
+      "Due date/Overdue": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328"
+      ],
+      "Due date/Later": [
+        "cf06f613-4c02-4be5-b042-6d7f788d155a",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44"
+      ],
+      "Due date/No due date": [
+        "2650608d-f4ad-47c5-922c-03430960a3f2",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1"
+      ]
+    },
+    "regrouped": {
+      "In Plan": [
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c"
+      ],
+      "Open": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1",
+        "2650608d-f4ad-47c5-922c-03430960a3f2",
+        "cf06f613-4c02-4be5-b042-6d7f788d155a"
+      ]
+    },
+    "regroupedBack": {
+      "In Plan": [
+        "5a8b9ed4-6eb5-4bee-a756-36e5b637e887",
+        "6970dc0d-2133-4cbc-9fe2-2656fd1aba2c"
+      ],
+      "Workspace/Projects/Forest survey": [
+        "0a6530ca-92e1-4eb6-be78-cf7fd5690328",
+        "e56a3630-5101-43fe-add2-cceaa8525d90",
+        "12144179-b341-4433-92ec-e02ca7bb5e44",
+        "fb91c306-3794-438c-88d3-6fb2604384fb"
+      ],
+      "Workspace/Resources/Research": [
+        "2650608d-f4ad-47c5-922c-03430960a3f2"
+      ],
+      "Future": [
+        "40712c37-9511-4621-b6d1-cea7e948a4b7"
+      ],
+      "Completed": [
+        "153f56ea-1663-4ab3-855a-b2cfdf0d98b1",
+        "cf06f613-4c02-4be5-b042-6d7f788d155a"
+      ]
+    },
+    "navigation": [
+      {
+        "visible": [
+          "Research",
+          "Papers",
+          "Methods.md"
+        ],
+        "path": "Resources/Research/Papers/Methods.md",
+        "context": "Projects/Forest survey"
+      },
+      {
+        "visible": [
+          "Fieldwork",
+          "Canopy.md"
+        ],
+        "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+        "context": "Projects/Forest survey"
+      }
+    ]
+  }
+}

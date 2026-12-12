@@ -1,0 +1,21 @@
+{
+  "mode": "empty",
+  "theme": "Classic Dark",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "e902072d2b480db335a1b466e4626adc2157929dbe61d0ed5d72a302424539d3",
+    "app.css": "3a62d76539bc4facfdab126114b9ce4a1393de1dff076b8aa6edb4183175eae9",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "dark-completed-only.png",
+    "dark-empty.png"
+  ],
+  "behavior": {
+    "explicitOpenRemembered": true,
+    "closedRemainedClosed": true,
+    "focusOnCount": true,
+    "empty": "No tasks to do."
+  }
+}
