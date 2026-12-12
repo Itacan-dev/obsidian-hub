@@ -6,7 +6,7 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ### Adjust the native event window
 
-CAL-2 uses one [event editor](../renderer/calendar/event-editor.js) for Add event, Edit event and Event details. The following calibration is proposed for review. Exercise it with the [controlled Electron check](../test/calendar-editor.desktop.mjs). Ordinary Calendar navigation is unchanged.
+CAL-2 uses one [event editor](../renderer/calendar/event-editor.js) for Add event, Edit event and Event details. Product approved the following calibration at `dbd730f`. Exercise it with the [controlled Electron check](../test/calendar-editor.desktop.mjs). Ordinary Calendar navigation is unchanged.
 
 | Adjustment | Owner and check |
 | --- | --- |

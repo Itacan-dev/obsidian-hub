@@ -89,9 +89,15 @@ Product approved [CAL-1](cal-1/README.md) at review candidate `7f6379c`, includi
 - **O2A and P2A.** During an Oath, a live Plan containing a missing, filtered or restricted work reference receives a neutral Scheduled Plan representation. A note-only Plan remains identifiable under the existing Plan permission model.
 - **T2A, G2A and G4A.** An unfinished date-only deadline remains eligible as an upcoming commitment throughout its due day, positioned below known times.
 
-## CAL-2 · Review scope
+## CAL-2 · Product approval
 
-E1A–E4A, O1C, W3A and W3.1A govern the shared Add event, Edit event and Event details visit. CAL-2 extends the approved 41D native fields to Start and End. Planner retains its existing temporal inputs. The [event window calibration](../ui.md#adjust-the-native-event-window) and the conversion of displayed dates on an All day toggle await Product review. The 30 decisions above remain in force. Production entry points belong to CAL-3.
+Product approved [CAL-2](cal-2/README.md) at review candidate `dbd730f`, including implementation `ce97a497db6466ad02e9aed567f093b7f9dff5aa`, reported verification and all three calibrations. Product accepted the supplied [Light Edit event capture](cal-2/captures/light-edit.png). The remaining gallery captures are supporting evidence without separate Product visual inspection.
+
+- Retain the 560 px content-height event window, 44 px Calendar identity, 16 px ordinary property spacing and directly visible properties.
+- Retain the three-row Description and shared native 41D date and time controls. Keep one scrolling body with stationary header and footer.
+- Use **Delete** in the editor and **Delete event?** in the confirmation.
+- Preserve both displayed dates on an All day toggle. A timed end at midnight excludes that day. Switching to All day includes the displayed end date. Retain clock values temporarily for a reversible toggle in the same draft.
+- Retain full read-only Event details during active and fulfilled-but-continuing Oaths and the [documented adjustment paths](../ui.md#adjust-the-native-event-window).
 
 ## Authority and prior decisions
 

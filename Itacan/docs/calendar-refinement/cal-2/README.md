@@ -1,18 +1,18 @@
 # CAL-2 · Native event editor
 
-**Ready for Product review** · Implementation `ce97a497db6466ad02e9aed567f093b7f9dff5aa` · [Approved scope](../decisions.md#cal-2--review-scope) · [Sequence](../README.md)
+**Product approved at `dbd730f`** · Implementation `ce97a497db6466ad02e9aed567f093b7f9dff5aa` · [Approved scope](../decisions.md#cal-2--product-approval) · [Sequence](../README.md)
 
 [Open the 14-image renderer gallery](gallery.html) · [Measured behavior and stored examples](captures/renderer.json) · [Verification record](verification.json) · [Manual adjustment paths](../../ui.md#adjust-the-native-event-window)
 
 One window handles creation, editing and read-only inspection. The editor uses the existing Calendar commands and library file. Home still shows the existing Calendar, including Task Start rows. The new interface has no ordinary entry point in this batch.
 
-## Recommendations for review
+## Approved calibrations
 
 1. **Keep the 560 px content-height window.** Show Title, All day, both endpoints, Location and Description directly. Retain the 44 px Calendar identity, shared separators, one scrolling body and stationary actions. The [Light](captures/light-edit.png) and [Dark](captures/dark-edit.png) captures use the same event.
 2. **Keep the displayed dates when toggling All day.** The final date becomes inclusive, including when a timed event previously ended at midnight. The editor displays “The end date is included.” This choice can change which dates the event occupies. The example below shows the consequence.
 3. **Use Delete in the editor and Delete event? in the confirmation.** At 400 px with Extra large text, [Delete](captures/constrained.png) kept all three peers at 83.22 px. The [longer caption trial](captures/constrained-label-trial.png) triggered the shared allocator’s intrinsic fallback at 127.98, 83.22 and 68.53 px. The shorter caption preserves equal widths with the existing allocator. The [confirmation](captures/delete.png) names the event and states that deletion applies to every date.
 
-These are proposed CAL-2 calibrations. The [30 decisions and CAL-1 approval](../decisions.md) remain authoritative.
+Product accepted the supplied Light Edit event capture and the reported verification. Other gallery images remain supporting evidence without separate Product visual inspection.
 
 ## Editing contract
 

@@ -4,7 +4,7 @@ This registry is the decision record for shared UI. The [architecture rules](des
 
 ## Native Calendar · Product scope approved
 
-Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.md#cal-1--product-approval). CAL-2 adopts W3A, W3.1A and O1C for [Add event, Edit event and Event details](../renderer/calendar/event-editor.js). The 560 px event envelope, property arrangement, mode conversion and action captions await renderer review. [Manual adjustment paths](ui.md#adjust-the-native-event-window)
+Product approved [CAL-1 and both interpretations](calendar-refinement/decisions.md#cal-1--product-approval). CAL-2 adopts W3A, W3.1A and O1C for [Add event, Edit event and Event details](../renderer/calendar/event-editor.js). Product approved the [window calibration, mode conversion and captions](calendar-refinement/decisions.md#cal-2--product-approval) at `dbd730f`. [Manual adjustment paths](ui.md#adjust-the-native-event-window)
 
 | Scope | Owner and behavior |
 | --- | --- |

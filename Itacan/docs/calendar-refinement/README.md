@@ -1,6 +1,6 @@
 # Native Calendar · approved implementation strategy
 
-**CAL-2 is ready for Product review.** [Open the renderer gallery](cal-2/gallery.html) · [Implementation and recommendations](cal-2/README.md) · [Verification evidence](cal-2/verification.json)
+**CAL-2 received Product approval at `dbd730f`.** [Open the renderer gallery](cal-2/gallery.html) · [Implementation and recommendations](cal-2/README.md) · [Verification evidence](cal-2/verification.json)
 
 [Final Product register](decisions.md) · [Original standalone investigation and alternatives](investigation/Calendar.md)
 
@@ -16,7 +16,7 @@ The investigation used published main `4f49aea80b7631f36617f9e250b6f41262750147`
 | CAL-4 | Expanded month navigator | Jump and browsing rules, temporary empty dates, authorized occupancy and responsive layout. Separate Product review. |
 | After the four batches | Consolidation and publication | Await separate authorization after review. |
 
-The branch stops at CAL-2 for review. Google services, provider synchronization, advanced scheduling and Phase 8 remain outside this work.
+Only CAL-3 is commissioned for implementation. Google services, provider synchronization, advanced scheduling and Phase 8 remain outside this work.
 
 ## Preserved baseline
 
