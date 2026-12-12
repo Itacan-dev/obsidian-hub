@@ -1,0 +1,35 @@
+{
+  "mode": "before",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "089d133a760dc6c2d3f28e23b21f951b801bc69cf0665bd2d767888e43dd4ee5",
+    "app.css": "ead7a3bff26c5147aa1814dca1ec35cc68d266970882541ef345f5ce3ab9792b",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-before-170.png"
+  ],
+  "behavior": {},
+  "before": {
+    "title": 2,
+    "overlap": 10.84375
+  },
+  "probes": [
+    {
+      "kind": "task",
+      "first": true,
+      "second": true,
+      "restored": false,
+      "disk": false
+    },
+    {
+      "kind": "step",
+      "first": true,
+      "second": false,
+      "restored": false,
+      "disk": false
+    }
+  ]
+}

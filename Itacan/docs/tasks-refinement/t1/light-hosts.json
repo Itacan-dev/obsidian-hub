@@ -1,0 +1,299 @@
+{
+  "mode": "hosts",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "7716ac261f5758dea0fa9e804d6e414aa0187aacbd731cbdc60768d7f96f6fda",
+    "app.css": "b6697fb9b1b37026577f953230951fb009eaf0cad52a403eeb61eafdb721b738",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-host-home.png",
+    "light-host-home-expanded.png",
+    "light-host-project.png",
+    "light-host-project-expanded.png",
+    "light-host-resource.png",
+    "light-host-resource-expanded.png",
+    "light-add-draft.png",
+    "light-edit-must.png",
+    "light-edit-should.png",
+    "light-plan.png",
+    "light-plan-expanded.png",
+    "light-plan-task.png"
+  ],
+  "behavior": {
+    "hosts": {
+      "host-home": {
+        "width": 400.65625,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 242,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "true",
+        "extraWidth": 0
+      },
+      "host-home-expanded": {
+        "width": 1316,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 1157.34375,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "true",
+        "extraWidth": 0
+      },
+      "host-project": {
+        "width": 400.65625,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 242,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "false",
+        "extraWidth": 0
+      },
+      "host-project-expanded": {
+        "width": 1316,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 1157.34375,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "false",
+        "extraWidth": 0
+      },
+      "host-resource": {
+        "width": 400.65625,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 360.65625,
+        "importance": "Must do",
+        "route": "Research / Papers / Methods.md",
+        "steps": true,
+        "extraWidth": 0
+      },
+      "host-resource-expanded": {
+        "width": 1316,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 1276,
+        "importance": "Must do",
+        "route": "Research / Papers / Methods.md",
+        "steps": true,
+        "extraWidth": 0
+      },
+      "add-draft": {
+        "width": 485,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 445,
+        "importance": "Should do",
+        "route": "Forest survey",
+        "steps": true,
+        "extraWidth": 0
+      },
+      "edit": {
+        "width": 485,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 326.34375,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "false",
+        "extraWidth": 0
+      },
+      "plan": {
+        "width": 404.671875,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 364.671875,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "extraWidth": 0
+      },
+      "plan-expanded": {
+        "width": 644.078125,
+        "checkbox": [
+          16,
+          16
+        ],
+        "target": [
+          24,
+          24
+        ],
+        "inset": 8,
+        "titleOffset": 40,
+        "titleWidth": 485.421875,
+        "importance": "Must do",
+        "route": "Forest survey / Fieldwork / Canopy.md",
+        "steps": true,
+        "description": "true",
+        "extraWidth": 0
+      }
+    },
+    "routes": [
+      {
+        "path": "Projects/Forest survey/Fieldwork/Canopy.md",
+        "full": "Forest survey / Fieldwork / Canopy.md",
+        "owner": "Projects/Forest survey"
+      },
+      {
+        "path": "Resources/Research/Papers/Methods.md",
+        "full": "Forest survey / Research / Papers / Methods.md",
+        "owner": "Projects/Forest survey"
+      }
+    ],
+    "choices": {
+      "Must do": [
+        {
+          "value": "Should do",
+          "selected": false,
+          "fill": "rgb(176, 125, 0)",
+          "background": "rgb(255, 255, 255)",
+          "shadow": "none",
+          "adjacent": "rgb(255, 255, 255)",
+          "contrast": 3.63,
+          "contrastWithoutSurround": 3.63
+        },
+        {
+          "value": "Must do",
+          "selected": true,
+          "fill": "rgb(233, 49, 71)",
+          "background": "rgb(130, 84, 232)",
+          "shadow": "rgb(246, 246, 246) 0px 0px 0px 2px",
+          "adjacent": "rgb(246, 246, 246)",
+          "contrast": 3.89,
+          "contrastWithoutSurround": 1.14
+        }
+      ],
+      "Should do": [
+        {
+          "value": "Should do",
+          "selected": true,
+          "fill": "rgb(176, 125, 0)",
+          "background": "rgb(130, 84, 232)",
+          "shadow": "rgb(246, 246, 246) 0px 0px 0px 2px",
+          "adjacent": "rgb(246, 246, 246)",
+          "contrast": 3.36,
+          "contrastWithoutSurround": 1.32
+        },
+        {
+          "value": "Must do",
+          "selected": false,
+          "fill": "rgb(233, 49, 71)",
+          "background": "rgb(255, 255, 255)",
+          "shadow": "none",
+          "adjacent": "rgb(255, 255, 255)",
+          "contrast": 4.2,
+          "contrastWithoutSurround": 4.2
+        }
+      ]
+    },
+    "cancelledDrafts": [
+      "Add",
+      "Edit"
+    ],
+    "plan": {
+      "executingExpandedDisclosureRestored": true,
+      "compactOmissions": true,
+      "passivePickerCancelled": true
+    },
+    "oath": [
+      {
+        "fulfilled": false,
+        "status": "active",
+        "denied": [
+          "This task is selected for an Oath. End that commitment before deleting it.",
+          "Choose a task in the active Oath workspace."
+        ]
+      },
+      {
+        "fulfilled": true,
+        "status": "active",
+        "denied": [
+          "This task is selected for an Oath. End that commitment before deleting it.",
+          "Choose a task in the active Oath workspace."
+        ]
+      }
+    ]
+  }
+}

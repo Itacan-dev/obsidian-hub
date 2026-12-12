@@ -1,8 +1,8 @@
 # Tasks · investigation and refinement
 
-[T0 implementation, data audit and Product review](t0/README.md) · [Classic Light records](t0/light-records.json) · [Classic Dark records](t0/dark-records.json)
+[T1 review and measured comparisons](t1/README.md) · [T0 implementation and approval](t0/README.md) · [T0 Classic Light](t0/light-records.json) · [T0 Classic Dark](t0/dark-records.json)
 
-**Product discussion complete.** The [approved decisions](decisions.md) and [four-batch strategy](strategy.md) supersede earlier recommendations. Only T0 is commissioned. The investigation below, including its drivers, records, screenshots and source line references, describes the published pre-T0 baseline. Use that revision when reproducing those historical observations.
+**Product discussion complete.** The [approved decisions](decisions.md) and [four-batch strategy](strategy.md) supersede earlier recommendations. Product approved T0. T1 awaits visual review. The investigation below, including its drivers, records, screenshots and source line references, describes the published pre-T0 baseline. Use that revision when reproducing those historical observations.
 
 ## Original investigation
 

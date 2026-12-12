@@ -1,0 +1,621 @@
+{
+  "mode": "matrix",
+  "theme": "Classic Dark",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "7716ac261f5758dea0fa9e804d6e414aa0187aacbd731cbdc60768d7f96f6fda",
+    "app.css": "b6697fb9b1b37026577f953230951fb009eaf0cad52a403eeb61eafdb721b738",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "dark-desk-170.png",
+    "dark-desk-170-long.png",
+    "dark-desk-170-range.png",
+    "dark-desk-204.png",
+    "dark-desk-282.png",
+    "dark-desk-282-long.png",
+    "dark-desk-282-range.png",
+    "dark-desk-408.png",
+    "dark-desk-408-long.png",
+    "dark-desk-408-range.png",
+    "dark-desk-564.png",
+    "dark-desk-xl-170.png",
+    "dark-desk-route.png"
+  ],
+  "behavior": {},
+  "matrix": [
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 62.890625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 42.59375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 42.59375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 144.25,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 184.34375,
+        "lines": 24,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 292.421875,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 340.34375,
+        "lines": 24,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 70.953125,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 47.96875,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 47.96875,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 271,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 271,
+        "lines": 24.984375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 271.28125,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 329.859375,
+        "lines": 24.984375,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 79.109375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 53.40625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 53.40625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 271,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 271,
+        "lines": 27.703125,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 250.140625,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 319.375,
+        "lines": 27.703125,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 62.890625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 42.59375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 42.59375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 144.25,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 184.34375,
+        "lines": 24,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 292.421875,
+      "minStep": 89.46875,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 340.34375,
+        "lines": 24,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 70.953125,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 47.96875,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 47.96875,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 271,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 271,
+        "lines": 24.984375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 271.28125,
+      "minStep": 101.375,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 329.859375,
+        "lines": 24.984375,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "width": 170,
+      "listWidth": 105,
+      "listOverflow": 0,
+      "minTitle": 97,
+      "minStep": 52,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 97,
+        "lines": 79.109375,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "width": 204,
+      "listWidth": 139,
+      "listOverflow": 0,
+      "minTitle": 131,
+      "minStep": 86,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 131,
+        "lines": 53.40625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "width": 282,
+      "listWidth": 217,
+      "listOverflow": 0,
+      "minTitle": 145,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 145,
+        "lines": 53.40625,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "width": 408,
+      "listWidth": 343,
+      "listOverflow": 0,
+      "minTitle": 271,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 271,
+        "lines": 27.703125,
+        "dateUnder": true,
+        "infoUnder": false
+      }
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "width": 564,
+      "listWidth": 499,
+      "listOverflow": 0,
+      "minTitle": 250.140625,
+      "minStep": 113.28125,
+      "overlap": 0,
+      "overflow": 0,
+      "covered": 0,
+      "rows": 10,
+      "anchor": {
+        "title": 319.375,
+        "lines": 27.703125,
+        "dateUnder": false,
+        "infoUnder": false
+      }
+    }
+  ],
+  "compactWindow": {
+    "listWidth": 105,
+    "listOverflow": 0,
+    "minTitle": 97,
+    "minStep": 52,
+    "overlap": 0,
+    "overflow": 0,
+    "covered": 0,
+    "rows": 10,
+    "anchor": {
+      "title": 97,
+      "lines": 79.109375,
+      "dateUnder": true,
+      "infoUnder": false
+    }
+  },
+  "focusedRoute": {
+    "full": "Forest survey / Fieldwork / Northern station / Seasonal measurements / Archived comparison of late autumn canopy photographs.md",
+    "text": "\"Forest survey / Fieldwork / Northern station / Seasonal measurements / Archived comparison of late autumn canopy photographs.md\"",
+    "width": 95,
+    "overflow": 0
+  }
+}

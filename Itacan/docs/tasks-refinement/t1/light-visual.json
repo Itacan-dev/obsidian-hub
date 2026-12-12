@@ -1,0 +1,428 @@
+{
+  "mode": "visual",
+  "theme": "Classic Light",
+  "electron": "45.4.1",
+  "served": {
+    "app.js": "7716ac261f5758dea0fa9e804d6e414aa0187aacbd731cbdc60768d7f96f6fda",
+    "app.css": "b6697fb9b1b37026577f953230951fb009eaf0cad52a403eeb61eafdb721b738",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "clock": "2026-12-10 10:00 local",
+  "captures": [
+    "light-anatomy.png",
+    "light-indicators.png",
+    "light-previous.png",
+    "light-adjust.png",
+    "light-completed.png",
+    "light-comfortable-0px.png",
+    "light-comfortable-1px.png",
+    "light-compact-0px.png",
+    "light-compact-1px.png"
+  ],
+  "behavior": {
+    "reference": {
+      "height": 181.6875,
+      "target": [
+        24,
+        24
+      ],
+      "visible": [
+        16,
+        16
+      ],
+      "appearance": "auto",
+      "inset": 8,
+      "title": 40,
+      "axis": 20,
+      "firstBand": 12,
+      "titleWidth": 242,
+      "weight": "400",
+      "fonts": [
+        "14px",
+        "12px",
+        "12px",
+        "12px",
+        "13px"
+      ],
+      "indicator": [
+        3,
+        32,
+        "2px",
+        "rgb(233, 49, 71)"
+      ],
+      "overdue": "rgb(159, 48, 59)",
+      "info": 24,
+      "dateGap": 8,
+      "trailing": 0,
+      "disclosure": [
+        392.65625,
+        28
+      ],
+      "marker": "none",
+      "chevron": 20,
+      "guide": 20,
+      "guideWidth": 1,
+      "stepTarget": [
+        24,
+        24
+      ],
+      "stepInset": 28,
+      "stepText": 60,
+      "glyphs": [
+        [
+          "taskStepDone",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ]
+      ],
+      "separator": "1px",
+      "group": "1px",
+      "padding": "8px"
+    },
+    "nativePaint": [
+      16,
+      16
+    ],
+    "previous": {
+      "height": 181.6875,
+      "target": [
+        24,
+        24
+      ],
+      "visible": [
+        16,
+        16
+      ],
+      "appearance": "auto",
+      "inset": 8,
+      "title": 40,
+      "axis": 20,
+      "firstBand": 12,
+      "titleWidth": 242,
+      "weight": "400",
+      "fonts": [
+        "14px",
+        "12px",
+        "12px",
+        "12px",
+        "13px"
+      ],
+      "indicator": [
+        3,
+        32,
+        "2px",
+        "rgb(159, 48, 59)"
+      ],
+      "overdue": "rgb(159, 48, 59)",
+      "info": 24,
+      "dateGap": 8,
+      "trailing": 0,
+      "disclosure": [
+        392.65625,
+        28
+      ],
+      "marker": "none",
+      "chevron": 20,
+      "guide": 20,
+      "guideWidth": 1,
+      "stepTarget": [
+        24,
+        24
+      ],
+      "stepInset": 28,
+      "stepText": 60,
+      "glyphs": [
+        [
+          "taskStepDone",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ]
+      ],
+      "separator": "1px",
+      "group": "1px",
+      "padding": "8px"
+    },
+    "trial": {
+      "height": 185.6875,
+      "target": [
+        24,
+        24
+      ],
+      "visible": [
+        18,
+        18
+      ],
+      "appearance": "auto",
+      "inset": 10,
+      "title": 44,
+      "axis": 22,
+      "firstBand": 12,
+      "titleWidth": 240,
+      "weight": "400",
+      "fonts": [
+        "14px",
+        "12px",
+        "12px",
+        "12px",
+        "13px"
+      ],
+      "indicator": [
+        5,
+        25,
+        "0px",
+        "rgb(233, 49, 71)"
+      ],
+      "overdue": "rgb(159, 48, 59)",
+      "info": 24,
+      "dateGap": 4,
+      "trailing": 0,
+      "disclosure": [
+        390.65625,
+        32
+      ],
+      "marker": "none",
+      "chevron": 22,
+      "guide": 22,
+      "guideWidth": 2,
+      "stepTarget": [
+        24,
+        24
+      ],
+      "stepInset": 34,
+      "stepText": 64,
+      "glyphs": [
+        [
+          "taskStepDone",
+          14,
+          14,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          14,
+          14,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          14,
+          14,
+          "true"
+        ]
+      ],
+      "separator": "1px",
+      "group": "1px",
+      "padding": "8px"
+    },
+    "targetTrial": {
+      "height": 193.6875,
+      "target": [
+        28,
+        28
+      ],
+      "visible": [
+        16,
+        16
+      ],
+      "appearance": "auto",
+      "inset": 8,
+      "title": 44,
+      "axis": 22,
+      "firstBand": 14,
+      "titleWidth": 238,
+      "weight": "400",
+      "fonts": [
+        "14px",
+        "12px",
+        "12px",
+        "12px",
+        "13px"
+      ],
+      "indicator": [
+        3,
+        32,
+        "2px",
+        "rgb(233, 49, 71)"
+      ],
+      "overdue": "rgb(159, 48, 59)",
+      "info": 24,
+      "dateGap": 8,
+      "trailing": 0,
+      "disclosure": [
+        392.65625,
+        28
+      ],
+      "marker": "none",
+      "chevron": 22,
+      "guide": 22,
+      "guideWidth": 1,
+      "stepTarget": [
+        28,
+        28
+      ],
+      "stepInset": 28,
+      "stepText": 64,
+      "glyphs": [
+        [
+          "taskStepDone",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ]
+      ],
+      "separator": "1px",
+      "group": "1px",
+      "padding": "8px"
+    },
+    "restored": {
+      "height": 181.6875,
+      "target": [
+        24,
+        24
+      ],
+      "visible": [
+        16,
+        16
+      ],
+      "appearance": "auto",
+      "inset": 8,
+      "title": 40,
+      "axis": 20,
+      "firstBand": 12,
+      "titleWidth": 242,
+      "weight": "400",
+      "fonts": [
+        "14px",
+        "12px",
+        "12px",
+        "12px",
+        "13px"
+      ],
+      "indicator": [
+        3,
+        32,
+        "2px",
+        "rgb(233, 49, 71)"
+      ],
+      "overdue": "rgb(159, 48, 59)",
+      "info": 24,
+      "dateGap": 8,
+      "trailing": 0,
+      "disclosure": [
+        392.65625,
+        28
+      ],
+      "marker": "none",
+      "chevron": 20,
+      "guide": 20,
+      "guideWidth": 1,
+      "stepTarget": [
+        24,
+        24
+      ],
+      "stepInset": 28,
+      "stepText": 60,
+      "glyphs": [
+        [
+          "taskStepDone",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ],
+        [
+          "taskStepOpen",
+          16,
+          16,
+          "true"
+        ]
+      ],
+      "separator": "1px",
+      "group": "1px",
+      "padding": "8px"
+    },
+    "completed": {
+      "importance": "Must do",
+      "date": "Due 9 Dec",
+      "title": "line-through",
+      "route": "Forest survey / Fieldwork / Canopy.md"
+    },
+    "spacing": [
+      {
+        "density": "Comfortable",
+        "production": "8px",
+        "trial": "6px",
+        "width": "0px",
+        "group": "1px",
+        "checked": 19
+      },
+      {
+        "density": "Comfortable",
+        "production": "8px",
+        "trial": "6px",
+        "width": "1px",
+        "group": "1px",
+        "checked": 19
+      },
+      {
+        "density": "Compact",
+        "production": "4px",
+        "trial": "4px",
+        "width": "0px",
+        "group": "1px",
+        "checked": 19
+      },
+      {
+        "density": "Compact",
+        "production": "4px",
+        "trial": "4px",
+        "width": "1px",
+        "group": "1px",
+        "checked": 19
+      }
+    ]
+  }
+}
