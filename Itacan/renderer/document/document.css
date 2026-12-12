@@ -22,9 +22,8 @@
 .note-leaf {flex:none;max-width:100%;}
 /* A short split can need more rows than fit above the document. */
 .document-tools { overflow:auto; display:flex; flex-wrap:wrap; align-items:center; gap:var(--s1) var(--s2); padding:var(--s1) var(--s2); border-bottom:var(--separator-width) solid var(--line); }
-.switcher, .document-tools .actions { display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1);min-width:0; }
+.document-tools .actions { display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1);min-width:0; }
 .document-tools .actions {margin-inline-start:auto;justify-content:flex-end;}
-.switcher .button { border-color: transparent; }
 .note-name:focus-visible { flex-basis:100%; white-space:normal; overflow-wrap:anywhere; }
 .save-status { overflow-wrap:anywhere; text-align:end; font:var(--type-meta); color: var(--muted); }
 @container document (max-width:36em) {
@@ -61,6 +60,10 @@
   display:flex;align-items:center;gap:var(--s1);min-width:0;
 }
 .document-location {flex:1 1 12em;}
+/* A lone Manual Save can share a row with the name in smaller panes.
+   Full disclosure and exceptional actions can claim their own rows. */
+.document-tools:has(.note-actions:not(.has-problem)) .document-location:not(:has(.note-name:focus-visible)) {flex:1 1 7em;}
+.document-tools .note-actions:not(.has-problem) {flex:none;margin-inline-start:auto;}
 .document-location .note-name {flex:0 1 auto;}
 .document-location .note-name:not(:focus-visible) .note-leaf {padding-inline-start:var(--s1);}
 .document-location .note-leaf {color:var(--ink);}
@@ -105,7 +108,6 @@
 .source .live-heading > span {font-weight:inherit;}
 .source:has(.cm-content:focus-visible) .cm-scroller {box-shadow:inset 2px 0 var(--focus-ring);}
 
-.save-status[data-state=saved] { color:var(--success); }
 .save-status[data-state=warning] { color:var(--warning); }
 .save-status[data-state=error] { color:var(--error); }
 

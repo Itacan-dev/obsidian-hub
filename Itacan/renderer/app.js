@@ -22,7 +22,7 @@ import './ui/panel-expansion.css';
 
 import { recoveryView } from './workspace/recovery.js';
 import preferences from '../contracts/preferences.cjs';
-import { settingsDialog, applyPreferences, matchCommand } from './settings/settings.js';
+import { settingsDialog, applyPreferences, matchCommand, shortcutLabel } from './settings/settings.js';
 import { musicButton } from './music/music.js';
 import { oathControl, confirmBreak } from './oath/oath.js';
 import oathScope from '../contracts/oath-scope.cjs';
@@ -46,6 +46,11 @@ const ctx = {
   get library() { return library; },
   get dashboardWorkspace() { return mode==='folder' ? screen?.owner : undefined; },
   get documents() { return documents; },
+  get newDocumentMode() {
+    const preferred=state.settings?.editorMode || preferences.defaults.editorMode;
+    return preferred==='source' ? true : preferred==='live' ? 'live' : false;
+  },
+  saveShortcut:()=>shortcutLabel('save',state.settings),
   get layout() { return layout || state?.lastLayout; },
   report,
   allowsPath: path=>allowed(path),
@@ -342,20 +347,18 @@ async function navigate(route) {
         const stillAllowed=()=>layout===origin && session.permitted(buffer.path);
         if (!stillAllowed()) return false;
         const owner = ctx.workspaces.contextFor(buffer.path,route.workspace || screen?.owner || layout.workspace);
-        const preferred = state.settings?.editorMode || preferences.defaults.editorMode;
-        route.editing ??= preferred === 'source' ? true : preferred === 'live' ? 'live' : false;
         const pane = layout.panes[layout.active];
         const previous = pane.file;
         const replaces = route.placement === 'replace' && previous && !pane.tabs.includes(buffer.path)
           && !layout.panes.some(other => other !== pane && other.tabs.includes(previous));
         const closing = replaces && documents.open.get(previous);
         if (closing && (!await documents.allowClose([closing]) || !stillAllowed())) return false;
-        const changed=addTab(layout, buffer.path, route.editing, route.placement);
+        const changed=addTab(layout, buffer.path, route.editing, route.placement, ctx.newDocumentMode);
         const target=layout.panes[layout.active];
         const positions=target.views ||= {};
         const location=positions[buffer.path];
         const changedOwner=location?.workspace!==owner;
-        if (changedOwner) positions[buffer.path]={...location,workspace:owner};
+        positions[buffer.path]={...location,workspace:owner,...(buffer.kind ? {} : {editing:target.edit})};
         layout.workspace=owner;
         if (changed || changedOwner) {
           const previousFolder=ctx.workspaces.contextFor(state.lastFolder,owner)===owner ? state.lastFolder : owner;

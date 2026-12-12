@@ -80,7 +80,7 @@ export function evidence(ctx,day,owner,events,{navigate=false}={}) {
         const live=sourceFor(ctx,owner,event,day);
         if (!live) throw Error('This source is no longer available.');
         if (live.task) return taskEditor(ctx,live.task,undefined,owner);
-        const opened=live.folder ? await ctx.openFolder(live.folder) : await ctx.openNote(live.file,false,'','replace',owner);
+        const opened=live.folder ? await ctx.openFolder(live.folder) : await ctx.openNote(live.file,undefined,'','replace',owner);
         if (opened) box.closest('dialog')?.close();
       },{appearance:'quiet',variant:'report-source type-body'}) : el('span','',text);
       row.append(icon(symbol),label);

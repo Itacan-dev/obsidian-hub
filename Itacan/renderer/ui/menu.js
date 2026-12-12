@@ -129,6 +129,11 @@ export function menu(anchor, items, {name, event, resolveFocus, fallback} = {}) 
     list.replaceChildren();
     list.setAttribute('aria-label',title);
     for (const item of entries.filter(Boolean)) {
+      if(item.separator){
+        const rule=el('div','menu-separator');
+        rule.setAttribute('role','separator');
+        list.append(rule);
+      }
       const control = button(item.label, async () => {
         if (item.items) return child(control,item.items,item.label);
         close();
@@ -137,6 +142,11 @@ export function menu(anchor, items, {name, event, resolveFocus, fallback} = {}) 
       },{appearance:'quiet',symbol:item.symbol});
       control.disabled = !!item.disabled;
       control.setAttribute('role','menuitem');
+      if (item.shortcut) {
+        control.append(el('kbd','menu-shortcut',item.shortcut));
+        control.setAttribute('aria-label',item.label);
+        control.setAttribute('aria-description',item.shortcut);
+      }
       if (item.name) control.setAttribute('aria-label',item.name);
       if (typeof item.checked === 'boolean') {
         control.setAttribute('role','menuitemradio');

@@ -51,7 +51,7 @@ export function renderPreview(container, text, note, session, openNote, onError)
       const target = decodeURIComponent(url.pathname.slice(1));
 
       const anchor = decodeURIComponent(url.hash.slice(1));
-      if (target !== note) await openNote(await window.itacan.documentLink(session,target), false, anchor);
+      if (target !== note) await openNote(await window.itacan.documentLink(session,target), anchor ? false : undefined, anchor);
       else if (anchor) scrollToHeading(container, anchor);
     } catch (error) { onError(error); }
   };

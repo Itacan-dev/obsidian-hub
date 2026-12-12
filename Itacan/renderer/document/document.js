@@ -4,24 +4,25 @@ import { renderPreview, scrollToHeading } from './preview.js';
 import { documentHeader, saveFeedback } from './header.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
-export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder, command }) {
+export function documentView(buffer, pane, { openNote, anchor, position, changedMode, pickCopyFolder, command, saveShortcut }) {
   const root = el('section', 'document-pane');
-  const {toolbar,controls,name}=documentHeader(buffer.path,command);
+  const saveDocument=()=>command(()=>{
+    if (!disposed && saveFeedback(buffer).canSave) return buffer.save();
+  },root);
+  const {toolbar,controls,name,syncSave}=documentHeader(buffer.path,command,()=>[
+    ...[['Read',false],['Live Preview','live'],['Edit',true]].map(([label,value])=>({
+      label,checked:pane.edit===value,run:()=>command(()=>mode(value),root)
+    })),
+    {label:'Save',name:'Save',separator:true,shortcut:saveShortcut(),disabled:save.disabled,run:saveDocument}
+  ]);
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
-  const modes = el('div', 'switcher mode-choices');
-  modes.setAttribute('role','group');
-  modes.setAttribute('aria-label','Document mode');
   const actions = el('div', 'actions');
   const preview = el('article', 'prose');
   const source = el('div', 'source');
   let editor;
   let disposed = false;
-  const read = button('Read', () => mode(false));
-  const edit = button('Edit', () => mode(true));
-  const live = button('Live Preview',()=>mode('live'));
-  modes.append(read,live,edit);
-  const save = button('Save', () => buffer.save(), { appearance: 'primary' });
+  const save = button('Save', saveDocument, { appearance: 'primary' });
   const status = el('span', 'save-status');
   status.setAttribute('role','status');
   const copy = button('Save a copy', async () => {
@@ -53,7 +54,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       }
       await buffer.clearDraft().catch(()=>{});
     }
-    if (buffer.available()) await openNote(path, true);
+    if (buffer.available()) await openNote(path);
   });
   const reload=button('Reload from disk',async()=>{
     if(buffer.dirty && !await confirmAction('Reload from disk?', 'This replaces the open draft with the saved file.', 'Reload',{destructive:true,signal:buffer.access.signal}))return;
@@ -65,8 +66,9 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     buffer.reload(record);
     await buffer.clearDraft();
   },{appearance:'quiet'});
-  actions.append(status,copy,reload,save);
-  controls.append(modes,actions);
+  actions.append(status,copy,reload);
+  controls.append(actions);
+  controls.classList.add('note-actions');
   root.append(toolbar, preview, source);
   let displayed;
   function update(origin,changes) {
@@ -84,10 +86,18 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       }
       displayed = buffer.text;
     }
-    save.disabled = !buffer.dirty && !buffer.draftError;
-    const {state,label}=saveFeedback(buffer);
+    const {state,label,canSave,exceptional}=saveFeedback(buffer);
+    const direct=!buffer.automatic || exceptional && canSave;
+    save.disabled=!canSave;
+    syncSave(save.disabled);
+    if (direct && !save.parentNode) actions.append(save);
+    if (!direct) save.remove();
+    controls.hidden=!direct && !exceptional;
+    controls.classList.toggle('has-problem',exceptional);
     status.dataset.state=state;
-    if(status.textContent!==label) status.textContent=label;
+    status.hidden=!exceptional;
+    const message=state==='saved' ? '' : label;
+    if(status.textContent!==message) status.textContent=message;
     copy.disabled = reload.disabled = !!buffer.pending;
     copy.hidden = !buffer.failed;
     reload.hidden = !buffer.failed;
@@ -113,9 +123,6 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     if (switching) rememberPosition();
     const changed = pane.edit !== editing;
     pane.edit = editing;
-    read.setAttribute('aria-pressed', String(!editing));
-    edit.setAttribute('aria-pressed', String(editing===true));
-    live.setAttribute('aria-pressed',String(editing==='live'));
     source.classList.toggle('is-live',editing==='live');
     source.hidden = !editing;
     preview.hidden = editing;
@@ -139,7 +146,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   buffer.listeners.add(update);
   mode(pane.edit, false);
   return {
-    root, snapshot() {
+    root, save:saveDocument, snapshot() {
       rememberPosition();
       return {editing:preview.hidden ? (editorIsLive ? 'live' : true) : false,read:position.read,editTop:position.editTop,selection:position.selection};
     }, display(editing, fragment) {

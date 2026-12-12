@@ -55,15 +55,28 @@ function eventBinding(event,portable=true) {
   return parts.join('+');
 }
 
+function libraryBinding(name,settings) {
+  return settings?.shortcuts?.[name] || shortcuts[name][1];
+}
+
+export function shortcutLabel(name,settings) {
+  const local=devicePreferences.shortcuts;
+  const display=key=>key.replace(/^Mod[+]/,mac?'Cmd+':'Ctrl+');
+  const label=display(local?.[name] || libraryBinding(name,settings));
+  // A device override can shadow a portable binding from another Library.
+  if (!local?.[name] && Object.values(local || {}).some(key=>display(key)===label)) return '';
+  return label;
+}
+
 export function matchCommand(event, settings) {
   const binding = eventBinding(event);
   const literal = eventBinding(event,false);
   if (!binding && !literal) return null;
   for (const [name,candidate] of Object.entries(devicePreferences.shortcuts || {}))
     if ((binding===candidate || literal===candidate) && name in shortcuts) return name;
-  for (const [name,[,standard]] of Object.entries(shortcuts)) {
+  for (const name of Object.keys(shortcuts)) {
     if(devicePreferences.shortcuts?.[name])continue;
-    const candidate = settings?.shortcuts?.[name] || standard;
+    const candidate = libraryBinding(name,settings);
     if (binding === candidate || literal === candidate) return name;
   }
   return null;
@@ -86,7 +99,7 @@ const preferenceRows={
   textSize:['Text size','Scales interface and document text.'],
   density:['Density','Adjusts the spacing between related controls.'],
   motion:['Motion','Follow your system preference or reduce movement.'],
-  editorMode:['Default document mode','Used when opening a document without a saved mode.'],
+  editorMode:['Default document mode','Applies to new Markdown views. Open views keep their selected mode.'],
   saveMode:['Saving','Automatic saving writes after a short pause.'],
   readingWidth:['Reading width','Sets the maximum line width of document prose.'],
   projectSort:['Project sorting','Custom preserves your order within each Project status.'],

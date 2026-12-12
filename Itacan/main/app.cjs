@@ -358,8 +358,12 @@ async function start() {
     const problem = await shell.openPath(await checked(id,file).attachmentPath(file));
     if (problem) throw Error(problem);
   });
-  handle('save-note', (id, file, text, revision) => saveDocument(currentWork(id), file, text, revision,
-    ()=>win.webContents.send('library-notice','Note saved. Its activity record could not be updated.'),()=>checked(id,file)));
+  handle('save-note', async (id, file, text, revision) => {
+    // Associate an activity warning with this particular successful write.
+    let activityWarning=false;
+    const saved=await saveDocument(currentWork(id),file,text,revision,()=>{activityWarning=true;},()=>checked(id,file));
+    return {revision:saved,activityWarning};
+  });
   handle('web-link', async value => {
     checkExternal();
     const url = new URL(value);

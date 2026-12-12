@@ -380,6 +380,8 @@ h1, h2, h3, p { margin: 0; }
 .action-menu .button:focus-visible { outline-color:var(--focus-ring); }
 .action-menu [role=menuitemradio] { justify-content:space-between; gap:var(--s2); }
 .action-menu [aria-checked=false] .icon { visibility:hidden; }
+.menu-separator {height:var(--separator-width);background:var(--line);margin-inline:var(--s2);}
+.menu-shortcut {font:var(--type-meta);margin-inline-start:auto;padding-inline-start:var(--s3);}
 .menu-row { display:flex; justify-content:space-between; gap:var(--s1); }
 .menu-row > .menu-manage { flex:none; }
 .menu-row > [role=menuitem] { min-width:0; }

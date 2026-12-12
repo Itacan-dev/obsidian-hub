@@ -14,14 +14,23 @@ import { railPanels } from './rail-panels.js';
 import { presetMenu } from './presets.js';
 import workspacePaths from '../../contracts/workspace.cjs';
 
-export function addTab(layout, file, edit, placement) {
-  if (placement === 'split' || placement === 'below') {
+function viewMode(pane,file) {
+  return (pane.file===file ? pane.edit : undefined) ?? pane.views?.[file]?.editing ?? false;
+}
+
+export function addTab(layout, file, intent, placement, defaultMode) {
+  const pane = layout.panes[layout.active];
+  const split = placement === 'split' || placement === 'below';
+  // A split of the current file inherits its mode. A different file in a
+  // new pane gets the preference, even if a sibling tab already has a view.
+  const existing = split ? pane.file===file : pane.tabs.includes(file);
+  const edit = intent ?? (existing ? viewMode(pane,file) : defaultMode);
+  if (split) {
     const next={file,tabs:[file],edit};
     splitPane(layout,layout.panes[layout.active],next,placement==='below'?'column':'row');
     layout.panes.splice(++layout.active,0,next);
     return true;
   }
-  const pane = layout.panes[layout.active];
   if (pane.file === file && pane.edit === edit) return false;
   if (!pane.tabs.includes(file)) {
     if (placement === 'replace' && pane.file) {
@@ -64,17 +73,27 @@ export async function deskView(ctx, anchor) {
     const {session}=documents;
     const initialOwner=ctx.workspaces.contextFor(path,layout.workspace);
     const doorway=()=>pane.views?.[path]?.workspace || initialOwner;
-    return async action=>{
+    return async (action,origin)=>{
       const owner=doorway(),view=hosts.get(pane)?.view;
       function check(){
         if(disposed || ctx.documents!==documents || ctx.layout!==layout || ctx.library?.session!==session ||
            current()!==pane || pane.file!==path || !view || hosts.get(pane)?.view!==view ||
+           !view.root.contains(origin) || !origin.isConnected ||
            !documents.permitted(path) || !ctx.allowsPath(owner) || doorway()!==owner ||
            ctx.workspaces.contextFor(path,owner)!==owner) {
           throw Error('This document is unavailable in the current workspace.');
         }
       }
       check();
+      if(typeof action==='function'){
+        // Attached files also depend on a live Project relationship. The
+        // buffer and main process retain all save and recovery decisions.
+        if(!path.startsWith(owner+'/')){
+          await ctx.reloadWork();
+          check();
+        }
+        return action();
+      }
       const resolved=await window.itacan.documentPath(session,path,true).catch(()=>null);
       check();
       if(resolved!==path)throw Error('This document is unavailable.');
@@ -96,7 +115,10 @@ export async function deskView(ctx, anchor) {
   let region,tasks,explorer,workspace,attachments,scope=explorerScope(ctx);
   function saveView(pane,part) {
     const views=pane.views ||= {};
-    views[part.file]={...views[part.file],...part.view.snapshot()};
+    const position=part.view.snapshot();
+    // An explicit route can update the selected mode before syncDesk paints it.
+    if (pane.file===part.file && 'editing' in position) position.editing=pane.edit;
+    views[part.file]={...views[part.file],...position};
   }
   function snapshot() {
     splitLayout(layout);
@@ -167,8 +189,8 @@ export async function deskView(ctx, anchor) {
     ctx.noteBreadcrumb(current().file);
   }
   function activate(pane,file) {
+    pane.edit=viewMode(pane,file);
     pane.file=file;
-    pane.edit=pane.views?.[file]?.editing ?? false;
     layout.active=layout.panes.indexOf(pane);
   }
   function removeTab(pane,file) {
@@ -215,7 +237,10 @@ export async function deskView(ctx, anchor) {
       to.tabs.splice(to.tabs.indexOf(file),1);
       to.tabs.splice(index,0,file);
     } else {
-      const prefs=from ? from.views?.[file] : {workspace:ctx.workspaces.contextFor(file,workspace)};
+      const prefs=from ? from.views?.[file] : {
+        workspace:ctx.workspaces.contextFor(file,workspace),
+        editing:to.file===file ? viewMode(to,file) : ctx.newDocumentMode
+      };
       if(from)removeTab(from,file);
       if (!to.tabs.includes(file)) {
         to.tabs.splice(index,0,file);
@@ -233,7 +258,7 @@ export async function deskView(ctx, anchor) {
     tab.onmousedown=e=>{if(e.button===1)e.preventDefault();};
     tab.onauxclick=e=>{if(e.button===1){e.preventDefault();closeTabs(pane,[path]).catch(report);}};
     onContext(tab,()=>{
-      const editing=pane.file===path ? pane.edit : pane.views?.[path]?.editing;
+      const editing=viewMode(pane,path);
       const options=[{label:'Close tab',run:()=>closeTabs(pane,[path])},
         {label:'Close pane',run:()=>closeTabs(pane,[...pane.tabs])},
         {label:'Split right',run:()=>ctx.openNote(path,editing,'','split',pane.views?.[path]?.workspace)},
@@ -338,7 +363,8 @@ export async function deskView(ctx, anchor) {
         } else {
           const position=part.positions.get(pane.file) || {...saved,read:saved?.read || 0};
           part.positions.set(pane.file,position);
-          next=documentView(buffer,pane,{command,
+          pane.edit=viewMode(pane,pane.file);
+          next=documentView(buffer,pane,{command,saveShortcut:ctx.saveShortcut,
             openNote:ctx.openNote, pickCopyFolder:()=>pickPath(ctx,'Choose a folder for the recovered copy','folder'), anchor: pane === current() ? anchor : '', position,
             changedMode: () => void remember().catch(report)
           });
@@ -533,7 +559,7 @@ export async function deskView(ctx, anchor) {
       if (group==='files' || scopeChanged) void explorer?.refresh().catch(report);
       if (!group || scopeChanged || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
       if (!group || scopeChanged || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
-    }, save: () => documents.open.get(current().file)?.save().catch(report),
+    }, save: () => hosts.get(current())?.view?.save?.(),
     mounted: () => {
       for (const [pane,part] of hosts) {
         part.view?.mounted(pane === current());

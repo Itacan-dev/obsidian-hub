@@ -164,6 +164,7 @@ class Buffer {
   }
   reload(record) {
     clearTimeout(this.timer);
+    this.activityWarning=undefined;
     this.copied=undefined;
     this.saved = record.text.replace(/\r\n?/g,'\n');
     this.revision = record.revision;
@@ -230,6 +231,7 @@ class Buffer {
     }
     this.automatic=automatic;
     this.scheduleSave();
+    if (allowed) this.notify();
   }
   canAutosave() {
     return this.available() && this.documents.autosave() && this.dirty &&
@@ -284,7 +286,8 @@ class Buffer {
     this.edit(this.text === draft ? record.text : this.text + record.text.slice(draft.length));
     this.notify();
   }
-  accept(text,revision) {
+  accept(text,revision,activityWarning) {
+    this.activityWarning=activityWarning;
     this.copied=undefined;
     this.saved=text;
     this.revision=revision;
@@ -304,7 +307,7 @@ class Buffer {
     }
     this.unconfirmed=null;
     if (disk.matches) {
-      this.accept(text,disk.revision);
+      this.accept(text,disk.revision,'Activity record may be incomplete');
       report('Note verified on disk after a save error. Its activity record may be incomplete.');
       return true;
     }
@@ -331,9 +334,10 @@ class Buffer {
     }
     const text=this.writing=this.text;
     try {
-      const revision=await window.itacan.saveNote(this.session,this.path,text,this.revision);
+      const {revision,activityWarning}=await window.itacan.saveNote(this.session,this.path,text,this.revision);
       if (typeof revision!=='string' || !revision) throw Error('Missing document revision.');
-      this.accept(text,revision);
+      this.accept(text,revision,activityWarning ? 'Activity record could not be updated' : undefined);
+      if (activityWarning) report('Note saved. Its activity record could not be updated.');
     } catch {
       if (!await this.verify(text)) {
         this.failed=this.text===this.saved && this.copied===undefined ? false : 'Save failed';
