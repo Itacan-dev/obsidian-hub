@@ -1,0 +1,69 @@
+{
+  "main": "62d2c63627e53040ea492696ad6f7e91fd237659",
+  "revisions": [
+    "7629e43f292a517458a3c3d556131f2f822e4776 Archive the original Document Desk investigation and verified renderer evidence",
+    "7697dc6832e1018083122f208c2d7f4cfcebe577 Record the 14 approved Document Desk decisions and seven review boundaries",
+    "98695434aac26352da67962e92eaa125d237b016 DD-0A Reconcile pending document saves and protect the latest authorized draft",
+    "af6680914225c218bc6dd7d73defc269dcdcfb30 DD-0A Verify interrupted saves, failures, Oath transitions and ordinary close",
+    "27d6b7c06a4f1e502fe7a3a6f386ce26ef2df7e3 Record DD-0A Product approval and commission only DD-0B",
+    "8a874191ca70784a79ff456549328b12b55c4727 DD-0B Verify live rename identities and protect draft transfers through recovery",
+    "e71d668106cbee3cb486de9d12403e74f64acd10 DD-0B Verify managed moves, interrupted recovery and draft relocation",
+    "41e0ad48a6acdaa42fd78d117ebc7b1a26bb2388 Record DD-0B Product approval and commission only DD-1",
+    "77f2ee438c84fd3a3258e664c5978500aedc41f1 DD-1 Refine Document Desk sidebar, local panel allocation and Files destinations",
+    "b773c31478a06a8ab455f20fdc8a6fbca59ea72c DD-1 Verify sidebar routes and geometry and record Product review evidence",
+    "739f3f63c7c42ea9f93b1c6950111bf2e39c514b Record DD-1 Product approval and commission only DD-2A continuity",
+    "7db35759681a332c0aff469225757d4094056b7c DD-2A Keep document controls and selected tabs reachable and restore per-view media",
+    "ab944dc70bdb9527fd96402a10b4f20130ad94ae DD-2A Verify document continuity and preserve native drag evidence for Product review",
+    "cd6f2d6baa4991c0d7614950d98251894bf25329 Record DD-2A Product approval and commission only DD-2B presentation",
+    "d7399bb03e740edba88e19d6dc4f25b61eb2eb2e DD-2B Connect document tabs and paper and add contextual location actions",
+    "72bfbbd6685db6afc660df242d16f3d99ac55f2a DD-2B Verify presentation and native splits and record the offline Product review",
+    "15cd9309705a2bf5e30b6807d22faec69e4d4627 Record DD-2B Product approval and accepted Document Desk calibrations",
+    "62380b71751e534ce5c8421c3ce47911c7b6f179 DD-3 Preserve Markdown view modes and share contextual saving and feedback",
+    "de1187597708073b028765be2ce931993b3b1132 DD-3 Inherit the selected mode when Files splits a view at the pane edge",
+    "1cfb4c94188cc63bb4917f559876ba60674c5df7 DD-3 Verify mode precedence, saving and recovery in the compiled Desk and record Product review",
+    "68b2e26998a40dc84c1ce3be04c6678788ee502f Record DD-3 Product approval and accepted mode and saving decisions",
+    "282153196fd0ef1ab74994a8bcf3f266d9b540a1 DD-4 Render and reveal Markdown in Live Preview and guard document image access",
+    "8297acce52d21385ad1b2190a885df73767e0dab DD-4 Keep checklist replacements on one line and respect neighboring math and link boundaries",
+    "ed560cb898d51afa37a158eb24542fac90b1134a DD-4 Verify Live Preview editing, persistence and access and document Product review",
+    "d906f0f793a70fb3b06d286241d54e84414c5add Record DD-4 Product approval and acceptance of all eleven D1B findings",
+    "a2145926699c85a75b1f57bb3ee5ddcda1980c5c Use Live Preview for new Markdown views without a saved mode"
+  ],
+  "archive": {
+    "investigation": {
+      "entries": 103,
+      "treeAtDD4": "f41996094ee54407dd2d255dedabb70c06b015c5",
+      "command": "node docs/document-desk-refinement/investigation/verify.cjs",
+      "output": "68 preserved files and 103 embedded PNGs verified."
+    },
+    "dd-1": {
+      "entries": 26,
+      "treeAtDD4": "5182b0116055d199cb887e5d980d9fb2f7a0329f",
+      "command": "node docs/document-desk-refinement/dd-1/verify.cjs",
+      "output": "PASS 26 PNGs, 16 offline comparisons, selection, swap, single view, native size, Escape, 0 dependencies, 0 page errors."
+    },
+    "dd-2a": {
+      "entries": 28,
+      "treeAtDD4": "ae7b8057749e9ca0df59bf5d94693a1cfad9a41a",
+      "command": "node docs/document-desk-refinement/dd-2a/verify.cjs",
+      "output": "PASS 28 PNGs, 15 offline comparisons, selection, swap, single view, native size, Escape, 0 dependencies, 0 page errors."
+    },
+    "dd-2b": {
+      "entries": 48,
+      "treeAtDD4": "b19d38fd843f0ec98d1c83951e8a2465b6bfdb05",
+      "command": "node docs/document-desk-refinement/dd-2b/verify.cjs",
+      "output": "PASS 48 PNGs, 31 offline comparisons, selection, swap, single view, native size, Escape, 0 dependencies, 0 page errors."
+    },
+    "dd-3": {
+      "entries": 41,
+      "treeAtDD4": "fcc170eb94c8e0f1e8f622df734cd9abf6faf693",
+      "command": "node docs/document-desk-refinement/dd-3/verify.cjs",
+      "output": "PASS 41 PNGs, 25 offline comparisons, selection, swap, single view, native size, Escape, 0 dependencies, 0 page errors."
+    },
+    "dd-4": {
+      "entries": 60,
+      "treeAtDD4": "99a51f09684ff675594f7721b7aeca59a1f7c147",
+      "command": "node docs/document-desk-refinement/dd-4/verify.cjs",
+      "output": "PASS 60 PNGs, 39 offline comparisons, selection, swap, single view, native size, Escape, 0 dependencies, 0 page errors."
+    }
+  }
+}

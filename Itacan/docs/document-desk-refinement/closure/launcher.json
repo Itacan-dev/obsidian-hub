@@ -1,0 +1,33 @@
+{
+  "launcher": "Open Itacan.cmd",
+  "commands": [
+    "New event",
+    "New Plan",
+    "New task"
+  ],
+  "switches": [
+    "Calendar",
+    "Plan",
+    "Tasks",
+    "Workspaces",
+    "Progress"
+  ],
+  "monthNavigation": true,
+  "persistedEvent": true,
+  "freshProfile": true,
+  "offlineHome": true,
+  "externalRequests": [],
+  "licenseIncluded": true,
+  "served": {
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "app.js": "340dc2225be1f9cb840cca1058b3663274b4ddc3eb5c210adeda8a69dc04814b",
+    "app.css": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "chunks/chunk-UKQDTETN.js": "15c0c46bb52c9d35658993f750269e41807f8a542a9082492e10da2bdc2fff4f",
+    "chunks/chunk-I2QVVAAR.js": "fcc73105fefed91058331665b8ad60bfdda20f40b8509fd362049c8a9755247b",
+    "chunks/chunk-XBT2YOK4.js": "f141cfd08d3a8be2e3d7cada87a54117fcc455ea97e9dc42de89494c94b77d6b",
+    "chunks/chunk-YTL22GS2.js": "f18e6a4e0fc141673280fb6c47a42e387894855b43ecf0db5592dd3beb2b2faa",
+    "chunks/chunk-32HTWHAB.js": "d7f8dabce2f03aaf539b4365186f0e6d0b8bc027abe2bb77945fb2ff9aed990c",
+    "chunks/chunk-DCANE7XH.js": "9dbaaa1b267ebd74b96fc498735a78d76804f1e96e532871291c937cf83694e7"
+  },
+  "matchingBuildFiles": 17
+}

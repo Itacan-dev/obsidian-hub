@@ -1,0 +1,372 @@
+{
+  "priorProduction": "8297acce52d21385ad1b2190a885df73767e0dab",
+  "production": "a2145926699c85a75b1f57bb3ee5ddcda1980c5c",
+  "firstSeries": [
+    {
+      "id": "build",
+      "command": "npm.cmd run build",
+      "exit": 0,
+      "ms": 1223
+    },
+    {
+      "id": "domain",
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 3959
+    },
+    {
+      "id": "lab",
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 9297
+    },
+    {
+      "id": "promotion",
+      "command": "node test/desk-default.desktop.mjs --evidence <evidence>/promotion",
+      "exit": 1,
+      "ms": 10322
+    },
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 6302
+    },
+    {
+      "id": "editing",
+      "command": "node test/live-editing.desktop.mjs --evidence <evidence>/editing",
+      "exit": 0,
+      "ms": 12802
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 6567
+    },
+    {
+      "id": "presentation",
+      "command": "node test/desk-presentation.desktop.mjs --evidence <evidence>\\presentation",
+      "exit": 0,
+      "ms": 8535
+    },
+    {
+      "id": "controls",
+      "command": "node test/desk-controls.desktop.mjs --evidence <evidence>\\controls",
+      "exit": 0,
+      "ms": 4440
+    },
+    {
+      "id": "tabs",
+      "command": "node test/desk-tabs.desktop.mjs --reveal --evidence <evidence>\\tabs",
+      "exit": 0,
+      "ms": 3136
+    },
+    {
+      "id": "media",
+      "command": "node test/desk-media.desktop.mjs --hold-action --evidence <evidence>\\media",
+      "exit": 0,
+      "ms": 8760
+    },
+    {
+      "id": "sidebar",
+      "command": "node test/desk-sidebar.desktop.mjs --evidence <evidence>\\sidebar",
+      "exit": 0,
+      "ms": 20061
+    },
+    {
+      "id": "oath",
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence <evidence>\\oath",
+      "exit": 0,
+      "ms": 2536
+    },
+    {
+      "id": "prefix",
+      "command": "node test/desk-drag.desktop.mjs prefix 6 <evidence>\\prefix",
+      "exit": 0,
+      "ms": 23899
+    },
+    {
+      "id": "observe",
+      "command": "node test/desk-drag.desktop.mjs observe 2 <evidence>\\observe",
+      "exit": 0,
+      "ms": 7635
+    },
+    {
+      "id": "overflow",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\overflow",
+      "exit": 0,
+      "ms": 2304
+    },
+    {
+      "id": "directions",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\directions --directions",
+      "exit": 0,
+      "ms": 2872
+    },
+    {
+      "id": "document-saving",
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 32767
+    },
+    {
+      "id": "document-failures",
+      "command": "node test/document-failures.desktop.mjs <evidence>\\failure.jsonl --evidence <evidence>\\faults",
+      "exit": 0,
+      "ms": 8526
+    },
+    {
+      "id": "document-authorization",
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 10758
+    },
+    {
+      "id": "document-relocation",
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 15643
+    },
+    {
+      "id": "move-scope",
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1606
+    },
+    {
+      "id": "rename-back",
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 20932
+    },
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 1,
+      "ms": 12318
+    },
+    {
+      "id": "navigation-desktop",
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 6012
+    },
+    {
+      "id": "preset-save",
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 1902
+    },
+    {
+      "id": "commitments",
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2667
+    },
+    {
+      "id": "plan-oath",
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13770
+    },
+    {
+      "id": "calendar",
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 976
+    },
+    {
+      "id": "recovery",
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 4057
+    },
+    {
+      "id": "manuscript",
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 1966
+    },
+    {
+      "id": "commands",
+      "command": "node test/desk-commands.desktop.mjs --evidence <evidence>\\commands",
+      "exit": 0,
+      "ms": 23843
+    }
+  ],
+  "earlier": [
+    "A new Library had no work JSON yet. Two setup attempts tried to read it. The seed probe now distinguishes an absent file and reports other errors.",
+    "The first fresh-profile shutdown required choosing Close without reporting. After completing that disposable prompt the comparison passed. The fixture then handled the dialog itself and both baseline runs passed."
+  ],
+  "failures": [
+    {
+      "f": "series/promotion",
+      "note": "The final tab closed to Home. The test now re-enters the Project before re-opening the note.",
+      "check": {
+        "id": "promotion",
+        "command": "node test/desk-default.desktop.mjs --evidence <evidence>/promotion",
+        "exit": 1,
+        "ms": 10322
+      },
+      "log": "fresh {\n  id: 'fresh',\n  stage: 'Automatic',\n  original: '1a5bb2bb6d3148c48cf288d8069c25c587b47eb75814c5eb0ad6fc00be2cbfc9',\n  bytes: 'f315dac1d01dcec6057f748a9a7e59bebe40ee0d91ef2772f881b098d6b77df3'\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.dblclick: Timeout 6200ms exceeded.\nCall log:\n  - waiting for getByRole('option').filter({ has: getByText('Survey.md', { exact: true }) })\n\n    at run (Itacan/test\\desk-default.desktop.mjs:140:15)\n    at async Itacan/test/desk-default.desktop.mjs:151:64 {\n  log: [\n    \"  - waiting for getByRole('option').filter({ has: getByText('Survey.md', { exact: true }) })\"\n  ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "replay/promotion",
+      "note": "Prose directly beneath the last table row produced literal table source. A blank line separates the new paragraph in the final case.",
+      "check": {
+        "id": "promotion",
+        "command": "node test/desk-default.desktop.mjs --evidence <evidence>/promotion",
+        "exit": 1,
+        "ms": 10484
+      },
+      "log": "fresh {\n  id: 'fresh',\n  stage: 'Automatic',\n  original: '1a5bb2bb6d3148c48cf288d8069c25c587b47eb75814c5eb0ad6fc00be2cbfc9',\n  bytes: 'f315dac1d01dcec6057f748a9a7e59bebe40ee0d91ef2772f881b098d6b77df3'\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.waitFor: Timeout 6200ms exceeded.\nCall log:\n  - waiting for locator('.live-table table') to be visible\n\n    at check (Itacan/test\\desk-default.desktop.mjs:87:64)\n    at async run (Itacan/test\\desk-default.desktop.mjs:140:64)\n    at async Itacan/test/desk-default.desktop.mjs:151:64 {\n  log: [ \"  - waiting for locator('.live-table table') to be visible\" ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "promotionFinal/promotion",
+      "note": "One leading newline in synthetic insertText did not reach disk. Buffer comparison showed 229 instead of 230 bytes. A separate Enter and text insertion produced all 230 bytes.",
+      "check": {
+        "id": "promotion",
+        "command": "node test/desk-default.desktop.mjs --evidence <evidence>/promotion",
+        "exit": 1,
+        "ms": 7964
+      },
+      "log": "fresh {\n  id: 'fresh',\n  stage: 'settings',\n  selected: 'live',\n  options: [\n    [ 'live', 'Live Preview' ],\n    [ 'source', 'Edit' ],\n    [ 'read', 'Read' ]\n  ]\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n+ Buffer(229) [Uint8Array] [\n- Buffer(230) [Uint8Array] [\n    35,\n    32,\n    82,\n    105,\n    118,\n...\n    10,\n-   10,\n    87,\n    97,\n    116,\n    101,\n    114,\n\n    at run (Itacan/test/desk-default.desktop.mjs:137:12)\n    at async Itacan/test/desk-default.desktop.mjs:151:64 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: Buffer(229) [Uint8Array] [\n     35,  32,  82, 105, 118, 101, 114,  32, 115, 117, 114, 118,\n    101, 121,  10,  10,  67, 111, 109, 112,  97, 114, 101,  32,\n     42,  42,  74, 117, 108, 121,  42,  42,  32,  97, 110, 100,\n     32,  42,  65, 117, 103, 117, 115, 116,  42,  32,  97, 116,\n     32, 116, 104, 101,  32, 101,  97, 115, 116, 101, 114, 110,\n     32, 115, 116,  97, 116, 105, 111, 110,  46,  10,  10,  45,\n     32,  91, 120,  93,  32,  82, 101,  97, 100,  32, 116, 104,\n    101,  32, 103,  97, 117, 103, 101,  10,  45,  32,  91,  32,\n     93,  32,  67, 104,\n    ... 129 more items\n  ],\n  expected: Buffer(230) [Uint8Array] [\n     35,  32,  82, 105, 118, 101, 114,  32, 115, 117, 114, 118,\n    101, 121,  10,  10,  67, 111, 109, 112,  97, 114, 101,  32,\n     42,  42,  74, 117, 108, 121,  42,  42,  32,  97, 110, 100,\n     32,  42,  65, 117, 103, 117, 115, 116,  42,  32,  97, 116,\n     32, 116, 104, 101,  32, 101,  97, 115, 116, 101, 114, 110,\n     32, 115, 116,  97, 116, 105, 111, 110,  46,  10,  10,  45,\n     32,  91, 120,  93,  32,  82, 101,  97, 100,  32, 116, 104,\n    101,  32, 103,  97, 117, 103, 101,  10,  45,  32,  91,  32,\n     93,  32,  67, 104,\n    ... 130 more items\n  ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "series/desktop",
+      "note": "First remount assertion failed at redo.",
+      "check": {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 1,
+        "ms": 12318
+      },
+      "log": "[]\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The input did not match the regular expression /Undo after remount/. Input:\n\n'Lab\\n\\n\\nLocal equation \\n𝑥\\n2\\n+\\n𝑦\\n2\\nx\\n2\\n+y\\n2\\n.\\n\\n\\n\\n'\n\n    at Itacan/test/desktop.mjs:434:50 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'Lab\\n\\n\\nLocal equation \\n𝑥\\n2\\n+\\n𝑦\\n2\\nx\\n2\\n+y\\n2\\n.\\n\\n\\n\\n',\n  expected: /Undo after remount/,\n  operator: 'match',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "desktopRepeat/desktop",
+      "note": "Same failure on unchanged replay.",
+      "check": {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 1,
+        "ms": 12654
+      },
+      "log": "[]\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The input did not match the regular expression /Undo after remount/. Input:\n\n'Lab\\n\\n\\nLocal equation \\n𝑥\\n2\\n+\\n𝑦\\n2\\nx\\n2\\n+y\\n2\\n.\\n\\n\\n\\n'\n\n    at Itacan/test/desktop.mjs:434:50 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: 'Lab\\n\\n\\nLocal equation \\n𝑥\\n2\\n+\\n𝑦\\n2\\nx\\n2\\n+y\\n2\\n.\\n\\n\\n\\n',\n  expected: /Undo after remount/,\n  operator: 'match',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "remount/desktop",
+      "note": "Overlap with a rebuilding development launcher left the lazy Desk import unavailable. Replayed in isolation.",
+      "check": {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 1,
+        "ms": 10566
+      },
+      "log": "[\n  'Failed to fetch dynamically imported module: itacan://app/chunks/desk-6CWUAKOX.js'\n]\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.document-menu')\n\n    at selectMode (Itacan/test\\document-ui.mjs:5:40)\n    at Itacan/test\\desktop.mjs:153:104 {\n  log: [ \"  - waiting for locator('.document-menu')\" ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "remount2/desktop",
+      "note": "The departing editor was still Second tab on initial query. Waiting for the actual note passed the same redo keys. Two equation matches then required scoping the Read check to the visible article.",
+      "check": {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 1,
+        "ms": 13429
+      },
+      "log": "At tab activation [ 'Second tab', false ]\n\n[]\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.waitFor: Error: strict mode violation: locator('.katex-display') resolved to 2 elements:\n    1) <span class=\"katex-display\">…</span> aka locator('span').filter({ hasText: 'A=s2 A = s^2 A=s2' }).first()\n    2) <span class=\"katex-display\">…</span> aka locator('span').filter({ hasText: 'A=s2A = s^2A=s2' }).first()\n\nCall log:\n  - waiting for locator('.katex-display') to be visible\n\n    at Itacan/test\\desktop.mjs:444:42\n    at async measure (Itacan/test\\desktop.mjs:70:5)\n    at async Itacan/test/desktop.mjs:441:3 {\n  log: [ \"  - waiting for locator('.katex-display') to be visible\" ]\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "desktopFinal/desktop",
+      "note": "The ordinary alias link replaced the view, opening the shared draft in Live Preview. Now assert the draft in Live, choose Read and retain the prior article assertion.",
+      "check": {
+        "id": "desktop",
+        "command": "node test/desktop.mjs",
+        "exit": 1,
+        "ms": 23994
+      },
+      "log": "[]\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nlocator.waitFor: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator('.pane').first().locator('article').getByText('One shared Windows draft') to be visible\n\n    at Itacan/test\\desktop.mjs:493:73 {\n  log: [\n    \"  - waiting for locator('.pane').first().locator('article').getByText('One shared Windows draft') to be visible\"\n  ],\n  name: 'TimeoutError'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "work1",
+      "note": "The initial rail could not grow as assumed. Drag inward and verify its changed position.",
+      "check": null,
+      "log": "{\n  event: 'Independent views',\n  panes: [\n    {\n      current: false,\n      file: 'Projects/Forest survey/Companion.md',\n      tabs: [Array],\n      mode: 'Read'\n    },\n    {\n      current: true,\n      file: 'Projects/Forest survey/Companion.md',\n      tabs: [Array],\n      mode: 'Edit'\n    }\n  ]\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(rail>box.x)\n\n    at run (Itacan/test/desk-session.desktop.mjs:186:74)\n    at async Itacan/test/desk-session.desktop.mjs:229:18 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "work2",
+      "note": "Fit initially exceeded 125 percent. Check explicit 195 percent and changed paper geometry.",
+      "check": null,
+      "log": "{\n  event: 'Expanded and restored Tasks, resized split and sidebar, hid and restored rail',\n  width: 425.5,\n  rail: 294\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert.ok(zoomed.width>first.width)\n\n    at run (Itacan/test/desk-session.desktop.mjs:192:67)\n    at async Itacan/test/desk-session.desktop.mjs:229:18 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: false,\n  expected: true,\n  operator: '==',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "work3",
+      "note": "The outgoing Live editor could still match before Edit mounted. Wait for the intended Edit surface.",
+      "check": null,
+      "log": "{\n  event: 'After tab reorder and cross-pane move',\n  panes: [\n    {\n      current: false,\n      file: 'Projects/Forest survey/Companion.md',\n      tabs: [Array],\n      mode: 'Read'\n    },\n    {\n      current: true,\n      file: 'Projects/Forest survey/Companion.md',\n      tabs: [Array],\n      mode: 'Live Preview'\n    }\n  ]\n} []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    'Read',\n+   'Live Preview'\n-   'Edit'\n  ]\n\n    at run (Itacan/test/desk-session.desktop.mjs:214:10)\n    at async Itacan/test/desk-session.desktop.mjs:234:18 {\n  generatedMessage: true,\n  code: 'ERR_ASSERTION',\n  actual: [ 'Read', 'Live Preview' ],\n  expected: [ 'Read', 'Edit' ],\n  operator: 'deepStrictEqual',\n  diff: 'simple'\n}\n\nNode.js v24.22.1"
+    },
+    {
+      "f": "final/commands",
+      "note": "test/desk-commands.desktop.mjs:236. Sample on switching from Live Preview to Measurements reported Live Preview instead of Read. The subsequent screenshot shows Measurements selected. Cause unresolved.",
+      "log": "Last step read other tab []\n\nnode:internal/modules/run_main:107\n    triggerUncaughtException(\n    ^\n\nAssertionError [ERR_ASSERTION]: read other tab\n+ actual - expected\n\n  [\n+   'Live Preview'\n-   'Read'\n  ]",
+      "check": {
+        "id": "commands",
+        "command": "node test/desk-commands.desktop.mjs --evidence <evidence>\\commands",
+        "exit": 1,
+        "ms": 2475
+      }
+    }
+  ],
+  "screens": [
+    {
+      "source": "series/promotion/error.png",
+      "file": "attempts/series-promotion.png",
+      "sha256": "00d872132dd0c58fb58af315689028722348ad5ce0edf75da4ae404a989dc4e4",
+      "width": 1360,
+      "height": 910
+    },
+    {
+      "source": "replay/promotion/error.png",
+      "file": "attempts/replay-promotion.png",
+      "sha256": "60de0c7f8c282ea85f1443dfecbeeea9c322c757a965fce04e7c0caf26fe4b26",
+      "width": 1360,
+      "height": 910
+    },
+    {
+      "source": "promotionFinal/promotion/error.png",
+      "file": "attempts/promotionFinal-promotion.png",
+      "sha256": "60de0c7f8c282ea85f1443dfecbeeea9c322c757a965fce04e7c0caf26fe4b26",
+      "width": 1360,
+      "height": 910
+    },
+    {
+      "source": "work1/error.png",
+      "file": "attempts/work1.png",
+      "sha256": "2ae9a2b2d32354a0418b8f41d558704e11f6aea51ad56159b0060af1524eecde",
+      "width": 1440,
+      "height": 962
+    },
+    {
+      "source": "work2/error.png",
+      "file": "attempts/work2.png",
+      "sha256": "8849a9482deee4a5f2e9cf0028d924147d8fa376c34c76eeeb2cbef926deadc0",
+      "width": 1440,
+      "height": 962
+    },
+    {
+      "source": "work3/error.png",
+      "file": "attempts/work3.png",
+      "sha256": "0d3d110cb0f0452886a8f5c4e3c7d54d47827ac3a6caa7b55e986db18dc025d8",
+      "width": 1440,
+      "height": 962
+    },
+    {
+      "source": "final/commands/error.png",
+      "file": "attempts/final-commands.png",
+      "sha256": "dd28584d8d51ebd82bed0c995f3726a2ae324298fe1b7dd46537a5151df4b5e6",
+      "width": 1360,
+      "height": 900
+    }
+  ]
+}

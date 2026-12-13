@@ -1,0 +1,638 @@
+{
+  "approved": "8297acce52d21385ad1b2190a885df73767e0dab",
+  "production": "a2145926699c85a75b1f57bb3ee5ddcda1980c5c",
+  "original": "# River survey\n\nCompare **July** and *August* at the eastern station.\n\n- [x] Read the gauge\n- [ ] Check the marker\n\nThe current model is $q = av$.\n\n| Month | Level |\n| --- | ---: |\n| July | 2.4 |\n| August | 2.7 |\n",
+  "afterEdit": "# River survey\n\nCompare **July** and *August* at the eastern station.\n\n- [x] Read the gauge\n- [ ] Check the marker\n\nThe current model is $q = av$.\n\n| Month | Level |\n| --- | ---: |\n| July | 2.4 |\n| August | 2.7 |\n\nWater was clear.",
+  "before": {
+    "before": true,
+    "appHash": "ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "shots": [
+      {
+        "name": "fresh.png",
+        "title": "New view · Read · fresh",
+        "width": 1360,
+        "height": 910,
+        "sha256": "7ddf16d7b51656a8aa0933504c0fb2b38bba155cd20c474e0e284c1793d54af6"
+      },
+      {
+        "name": "checked.png",
+        "title": "Initial document menu · Read",
+        "width": 1360,
+        "height": 910,
+        "sha256": "3baf45aaff6ede278fac31008e3a039d358f2869a5041d80fefa0bad80d6580d"
+      },
+      {
+        "name": "settings.png",
+        "title": "Editing preference · Read",
+        "width": 1360,
+        "height": 910,
+        "sha256": "d904e3435a172d7b7060b316f85899ccd4763ad1795e0b40a4cd23f1eb52c554"
+      }
+    ],
+    "observations": [
+      {
+        "id": "fresh",
+        "stage": "seed",
+        "initial": null,
+        "hasRecord": false,
+        "hasSettings": false,
+        "device": [
+          "directory"
+        ],
+        "launcher": true
+      },
+      {
+        "id": "fresh",
+        "stage": "new",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "fresh",
+        "stage": "settings",
+        "selected": "read",
+        "options": [
+          [
+            "live",
+            "live"
+          ],
+          [
+            "source",
+            "source"
+          ],
+          [
+            "read",
+            "read"
+          ]
+        ]
+      },
+      {
+        "id": "fresh",
+        "stage": "restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "fresh",
+        "stage": "new after restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "seed",
+        "initial": null,
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "missing",
+        "stage": "new",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "settings",
+        "selected": "read",
+        "options": [
+          [
+            "live",
+            "live"
+          ],
+          [
+            "source",
+            "source"
+          ],
+          [
+            "read",
+            "read"
+          ]
+        ]
+      },
+      {
+        "id": "missing",
+        "stage": "restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "new after restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": false,
+        "persisted": null
+      },
+      {
+        "id": "read",
+        "stage": "seed",
+        "initial": "read",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "read",
+        "stage": "new",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "read",
+        "stage": "settings",
+        "selected": "read",
+        "options": [
+          [
+            "live",
+            "live"
+          ],
+          [
+            "source",
+            "source"
+          ],
+          [
+            "read",
+            "read"
+          ]
+        ]
+      },
+      {
+        "id": "read",
+        "stage": "restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "read",
+        "stage": "new after restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "live",
+        "stage": "seed",
+        "initial": "live",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "live",
+        "stage": "new",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "live",
+        "stage": "settings",
+        "selected": "live",
+        "options": [
+          [
+            "live",
+            "live"
+          ],
+          [
+            "source",
+            "source"
+          ],
+          [
+            "read",
+            "read"
+          ]
+        ]
+      },
+      {
+        "id": "live",
+        "stage": "restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "live",
+        "stage": "new after restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "source",
+        "stage": "seed",
+        "initial": "source",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "source",
+        "stage": "new",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": true,
+        "persisted": "source"
+      },
+      {
+        "id": "source",
+        "stage": "settings",
+        "selected": "source",
+        "options": [
+          [
+            "live",
+            "live"
+          ],
+          [
+            "source",
+            "source"
+          ],
+          [
+            "read",
+            "read"
+          ]
+        ]
+      },
+      {
+        "id": "source",
+        "stage": "restart",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": true,
+        "persisted": "source"
+      },
+      {
+        "id": "source",
+        "stage": "new after restart",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": true,
+        "persisted": "source"
+      }
+    ],
+    "errors": [],
+    "external": []
+  },
+  "after": {
+    "before": false,
+    "appHash": "340dc2225be1f9cb840cca1058b3663274b4ddc3eb5c210adeda8a69dc04814b",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "shots": [
+      {
+        "name": "fresh.png",
+        "title": "New view · Live Preview · fresh",
+        "width": 1360,
+        "height": 910,
+        "sha256": "56d7912ad4d87aef8b89db3772e05d040f63e23d6e1668cb3339037c1356f87c"
+      },
+      {
+        "name": "checked.png",
+        "title": "Initial document menu · Live Preview",
+        "width": 1360,
+        "height": 910,
+        "sha256": "9967abdb30a9185e9b0de8a0f179d61c89be3413d765e1693ab3c0de76233722"
+      },
+      {
+        "name": "settings.png",
+        "title": "Editing preference · Live Preview",
+        "width": 1360,
+        "height": 910,
+        "sha256": "13abda72aa47f079e851483ce36c6c7e7ae63322a2ed0101522523f57275170c"
+      },
+      {
+        "name": "read.png",
+        "title": "New view · Read · read",
+        "width": 1360,
+        "height": 910,
+        "sha256": "7ddf16d7b51656a8aa0933504c0fb2b38bba155cd20c474e0e284c1793d54af6"
+      },
+      {
+        "name": "source.png",
+        "title": "New view · Edit · source",
+        "width": 1360,
+        "height": 910,
+        "sha256": "d81e5de120c0140a8d4bfd82416b2aa667f2094719a944892b5ba392b2e9b45f"
+      }
+    ],
+    "observations": [
+      {
+        "id": "fresh",
+        "stage": "seed",
+        "initial": null,
+        "hasRecord": false,
+        "hasSettings": false,
+        "device": [
+          "directory"
+        ],
+        "launcher": true
+      },
+      {
+        "id": "fresh",
+        "stage": "new",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "fresh",
+        "stage": "settings",
+        "selected": "live",
+        "options": [
+          [
+            "live",
+            "Live Preview"
+          ],
+          [
+            "source",
+            "Edit"
+          ],
+          [
+            "read",
+            "Read"
+          ]
+        ]
+      },
+      {
+        "id": "fresh",
+        "stage": "Automatic",
+        "original": "1a5bb2bb6d3148c48cf288d8069c25c587b47eb75814c5eb0ad6fc00be2cbfc9",
+        "bytes": "514e41911b6d6326b0859c0d03418fe6b6648b7ed20e698e1804900d2bccfaaf"
+      },
+      {
+        "id": "fresh",
+        "stage": "after close",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "fresh",
+        "stage": "restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "fresh",
+        "stage": "new after restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "seed",
+        "initial": null,
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "missing",
+        "stage": "new",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "settings",
+        "selected": "live",
+        "options": [
+          [
+            "live",
+            "Live Preview"
+          ],
+          [
+            "source",
+            "Edit"
+          ],
+          [
+            "read",
+            "Read"
+          ]
+        ]
+      },
+      {
+        "id": "missing",
+        "stage": "restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "missing",
+        "stage": "new after restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": "live",
+        "persisted": null
+      },
+      {
+        "id": "read",
+        "stage": "seed",
+        "initial": "read",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "read",
+        "stage": "new",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "read",
+        "stage": "settings",
+        "selected": "read",
+        "options": [
+          [
+            "live",
+            "Live Preview"
+          ],
+          [
+            "source",
+            "Edit"
+          ],
+          [
+            "read",
+            "Read"
+          ]
+        ]
+      },
+      {
+        "id": "read",
+        "stage": "restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "read",
+        "stage": "new after restart",
+        "checked": "Read",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": false,
+        "persisted": "read"
+      },
+      {
+        "id": "live",
+        "stage": "seed",
+        "initial": "live",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "live",
+        "stage": "new",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "live",
+        "stage": "settings",
+        "selected": "live",
+        "options": [
+          [
+            "live",
+            "Live Preview"
+          ],
+          [
+            "source",
+            "Edit"
+          ],
+          [
+            "read",
+            "Read"
+          ]
+        ]
+      },
+      {
+        "id": "live",
+        "stage": "restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "live",
+        "stage": "new after restart",
+        "checked": "Live Preview",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": "live",
+        "persisted": "live"
+      },
+      {
+        "id": "source",
+        "stage": "seed",
+        "initial": "source",
+        "hasRecord": true,
+        "hasSettings": true,
+        "device": [
+          "directory"
+        ],
+        "launcher": false
+      },
+      {
+        "id": "source",
+        "stage": "new",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": true,
+        "persisted": "source"
+      },
+      {
+        "id": "source",
+        "stage": "settings",
+        "selected": "source",
+        "options": [
+          [
+            "live",
+            "Live Preview"
+          ],
+          [
+            "source",
+            "Edit"
+          ],
+          [
+            "read",
+            "Read"
+          ]
+        ]
+      },
+      {
+        "id": "source",
+        "stage": "restart",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Survey.md",
+        "recorded": true,
+        "persisted": "source"
+      },
+      {
+        "id": "source",
+        "stage": "new after restart",
+        "checked": "Edit",
+        "file": "Projects/Field journal/Follow-up.md",
+        "recorded": true,
+        "persisted": "source"
+      }
+    ],
+    "errors": [],
+    "external": []
+  }
+}

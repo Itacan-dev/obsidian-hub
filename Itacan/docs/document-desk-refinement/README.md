@@ -1,8 +1,35 @@
 # Document Desk refinement
 
-**[DD-4 · Awaiting Product review](dd-4/README.md)** · D1B Live Preview · Production `2821531` and correction `8297acc` · [60 original PNGs in 39 comparisons](dd-4/Gallery.html) · [Inventory](dd-4/index.json) · [Visual measurements](dd-4/visual.json) · [Editing and bytes](dd-4/editing.json) · [Authorization and images](dd-4/access.json) · [Trials](dd-4/trials.json) · [Verification](dd-4/verification.json) · [Manual guide](../ui.md#adjust-live-preview). All eleven findings and the readiness recommendation are for review. Read remains the initial default.
+**[Final closure report](closure/README.md)** · 13 December 2026 · Awaiting separate publication authorization
 
-**[DD-3 · Product approved](dd-3/approval.md) · [Report](dd-3/README.md)** · A2C and D2A · Production `62380b7` and `de11875` · [41 original PNGs in 25 comparisons](dd-3/Gallery.html) · [Inventory](dd-3/index.json) · [Modes and controls](dd-3/commands.json) · [Saving and authorization](dd-3/saving.json) · [Failures and recovery](dd-3/failures.json) · [Verification](dd-3/verification.json) · [Native dragging](dd-3/drag.json) · [Manual guide](../ui.md#adjust-document-continuity). Read remains the initial default. Approved at `1cfb4c9`.
+Fourteen decisions implemented within their approved boundaries. All seven implementation batches have Product approval. Live Preview is the initial default for new Markdown views without a saved choice. [Promotion evidence](closure/promotion.json) · [Integrated session](closure/session.json) · [Final gallery](closure/Gallery.html) · [Verification](closure/verification.json) · [Earlier attempts](closure/attempts.json) · [Build and launcher](closure/launcher.json) · [Offline verifier](closure/verify.cjs) · [Adjustment guide](../ui.md#adjust-the-document-desk)
+
+## Decision and implementation index
+
+The [decision register](decisions.md) retains the original scope and acceptance wording. The [approved strategy](strategy.md) identifies each review boundary. The D1B promotion followed DD-4 approval in a separate commit.
+
+| Approved decision | Implementation | Delivered behavior |
+|---|---|---|
+| A1B — Saving and persistence correctness | [DD-0A](dd-0a/README.md) · [DD-0B](dd-0b/README.md) | Shared write reconciliation, draft protection and managed moves |
+| A2C — Contextual saving controls | [DD-3](dd-3/README.md) | Menu Save, direct Manual Save and exceptional feedback |
+| B1A — Workspace identity | [DD-1](dd-1/README.md) | Project or Resource identity |
+| B2A — Independent file filter | [DD-1](dd-1/README.md) | Independent filtering within the Desk |
+| B3A — Shared panel identities and creation | [DD-1](dd-1/README.md) | Files and Tasks actions using shared controls |
+| B3.1A — Consistent root eligibility | [DD-1](dd-1/README.md) | Consistent eligible root destinations |
+| B4A — Local vertical expansion | [DD-1](dd-1/README.md) | Local Files or Tasks expansion and restoration |
+| B5A — Constrained sidebar layout | [DD-1](dd-1/README.md) | Responsive rail and bounded scrolling |
+| C1A — Integrated document tabs | [DD-2A](dd-2a/README.md) · [DD-2B](dd-2b/README.md) | Current tab reachability, status allowance and integrated strip |
+| C2A — Continuous document surfaces | [DD-2A](dd-2a/README.md) · [DD-2B](dd-2b/README.md) | Flat document surface and effective divider targets |
+| C3A — Quiet document location and actions | [DD-2B](dd-2b/README.md) | Physical path, logical reveal and contextual commands |
+| C4A — Media viewers | [DD-2A](dd-2a/README.md) · [DD-2B](dd-2b/README.md) | PDF and image controls, zoom and position per view |
+| D1B — Bounded Live Preview fidelity | [DD-4](dd-4/README.md) | Eleven bounded requirements and initial-default gate |
+| D2A — Mode precedence and access | [DD-3](dd-3/README.md) | Existing modes, splits, restoration and explicit route intent |
+
+## Approved batches and evidence
+
+**[DD-4 · Product approved](dd-4/approval.md) · [Report](dd-4/README.md)** · D1B Live Preview · Production `2821531` and correction `8297acc` · [60 original PNGs in 39 comparisons](dd-4/Gallery.html) · [Inventory](dd-4/index.json) · [Visual measurements](dd-4/visual.json) · [Editing and bytes](dd-4/editing.json) · [Authorization and images](dd-4/access.json) · [Trials](dd-4/trials.json) · [Verification](dd-4/verification.json) · [Manual guide](../ui.md#adjust-live-preview). Approved at `ed560cb`.
+
+**[DD-3 · Product approved](dd-3/approval.md) · [Report](dd-3/README.md)** · A2C and D2A · Production `62380b7` and `de11875` · [41 original PNGs in 25 comparisons](dd-3/Gallery.html) · [Inventory](dd-3/index.json) · [Modes and controls](dd-3/commands.json) · [Saving and authorization](dd-3/saving.json) · [Failures and recovery](dd-3/failures.json) · [Verification](dd-3/verification.json) · [Native dragging](dd-3/drag.json) · [Manual guide](../ui.md#adjust-document-continuity). Approved at `1cfb4c9`.
 
 **[DD-2B · Product approved](dd-2b/approval.md)** at `72bfbbd` · [Report](dd-2b/README.md) · C1A–C4A presentation · Production `d7399bb` · [48 original PNGs in 31 comparisons](dd-2b/Gallery.html) · [Capture inventory](dd-2b/index.json) · [Presentation](dd-2b/presentation.json) · [Controls](dd-2b/controls.json) · [Tabs](dd-2b/tabs.json) · [Media](dd-2b/media.json) · [Native dragging](dd-2b/drag.json) · [Verification](dd-2b/verification.json) · [Windows launcher](dd-2b/launcher.json) · [Manual guide](../ui.md#adjust-document-continuity). Product accepted all five recommended treatments. Approval recorded in `15cd930`.
 
@@ -14,10 +41,19 @@
 
 **[DD-0A · Product approved](dd-0a/approval.md)** at `af66809`. [Document saving correctness](dd-0a/README.md) · [Pending and interrupted writes](dd-0a/pending/README.md) · [Failures and exact verification](dd-0a/failures/README.md) · [Authorization and close](dd-0a/authorization/README.md). Production `9869543`.
 
-**12 December 2026 · Product approved 14 decisions and seven implementation batches.** Published baseline `62d2c63627e53040ea492696ad6f7e91fd237659`. Work proceeds in the ordinary checkout on `implementation/document-desk-refinement`. Further batches require separate direction. Consolidation and publication require separate Product authorization.
+## Original investigation and archive replay
+
+The investigation and approvals are historical records. The [closure](closure/README.md) records the current decision status, corrected production identities and publication boundary.
 
 - [Approved decisions](decisions.md) · [Approved sequence and boundaries](strategy.md)
 - [Historical investigation and integrity checks](investigation/README.md) · [Offline original investigation](investigation/Investigation.html) · [103 original captures](investigation/Gallery.html)
 - [Persistence investigation](investigation/evidence/persistence/persistence.md) · [Navigation and Presets](investigation/evidence/navigation/navigation.md) · [Hub and Obsidian](investigation/evidence/prototype/prototype.md)
 
-The original 13 discussion questions preceded approval. The approved register separates B3.1A root eligibility, bringing the decision count to 14. Approved scope does not imply implementation acceptance. Renderer calibration, Live Preview promotion and publication remain separate reviews.
+The original 13 questions preceded approval. Separating B3.1A root eligibility brought the decision count to 14. Replay the historical packages from Itacan using Node and the linked scripts. Archive counts include reused images across packages.
+
+- [INVESTIGATION verifier](investigation/verify.cjs) · 103 PNG entries
+- [DD-1 verifier](dd-1/verify.cjs) · 26 PNG entries
+- [DD-2A verifier](dd-2a/verify.cjs) · 28 PNG entries
+- [DD-2B verifier](dd-2b/verify.cjs) · 48 PNG entries
+- [DD-3 verifier](dd-3/verify.cjs) · 41 PNG entries
+- [DD-4 verifier](dd-4/verify.cjs) · 60 PNG entries

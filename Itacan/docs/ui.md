@@ -90,7 +90,7 @@ The desk previews the drag until release. An open release saves the adjusted wid
 
 ### Adjust Live Preview
 
-[DD-4 review](document-desk-refinement/dd-4/README.md) · [Matched captures](document-desk-refinement/dd-4/Gallery.html). These settings apply to the editable Live Preview surface. Start at the end of [document.css](../renderer/document/document.css). Keep experiments underneath `.source.is-live` or target an existing `.live-` class. Changes to bare `.prose`, `.source`, root rems, the theme or KaTeX’s bundled CSS can reach other readers, Edit, reports or the whole app.
+[Approved DD-4 calibration](document-desk-refinement/dd-4/approval.md) · [Matched captures](document-desk-refinement/dd-4/Gallery.html). These settings apply to the editable Live Preview surface. Start at the end of [document.css](../renderer/document/document.css). Keep experiments underneath `.source.is-live` or target an existing `.live-` class. Changes to bare `.prose`, `.source`, root rems, the theme or KaTeX’s bundled CSS can reach other readers, Edit, reports or the whole app.
 
 | What to adjust | Starting point and effect |
 |---|---|
@@ -104,7 +104,7 @@ The desk previews the drag until release. An open release saves the adjusted wid
 
 **Interaction owners.** [editor.js](../renderer/document/editor.js) switches the existing compartment. `livePreview` installs the parser, block field, key bindings and visible-range plugin. [live-syntax.js](../renderer/document/live-syntax.js) owns dollar parsing, `intersects` and `liveBlocks`. Keep multiline replacements in this field. Single-line marks belong to `decorate`. [live-widgets.js](../renderer/document/live-widgets.js) owns `Marker`, `Rendered`, `Picture`, pointer entry in `editable` and image teardown. [preview.js](../renderer/document/preview.js) owns table validation, link destinations and the shared Read navigation route. [document.js](../renderer/document/document.js) guards the originating view and retained Read images. Keep authorization checks independent of presentation.
 
-After a change rebuild, open the same fixtures in all three modes and run [desk-live](../test/desk-live.desktop.mjs), [live-editing](../test/live-editing.desktop.mjs) and [live-access](../test/live-access.desktop.mjs). Check both themes, all text sizes, both densities, selection, vertical entry and local scrolling. Compare the source after undo, saving and restart. Read remains the initial default.
+After a change rebuild, open the same fixtures in all three modes and run [desk-live](../test/desk-live.desktop.mjs), [live-editing](../test/live-editing.desktop.mjs) and [live-access](../test/live-access.desktop.mjs). Check both themes, all text sizes, both densities, selection, vertical entry and local scrolling. Compare the source after undo, saving and restart. Live Preview is the initial default. [preferences.cjs](../contracts/preferences.cjs) owns `defaults.editorMode`. [Editing settings](../renderer/settings/settings.js) exposes the three labels and uses the same reset value. [app.js](../renderer/app.js) resolves the effective choice for a new view. Preserve explicit values and per-view modes. [Verify preference behavior](document-desk-refinement/closure/promotion.json).
 
 ### Adjust document continuity
 

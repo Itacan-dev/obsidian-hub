@@ -166,7 +166,7 @@ try {
   assert.equal(await readFile(file.replace('.md',' copy.md'),'utf8'),'Local draft');
   await rail('Collapse Run one').waitFor();
   await context(rail('Results.md'),'New tab');
-  await title('Results').waitFor();
+  await title('Results').waitFor(); await selectMode(page,'Read');
   assert.equal(await page.locator('.document-tab').count(),2);
   await measure('switchTab',async()=>{
     await page.locator('.tabs').getByText('Results copy.md',{exact:true}).click(); await title('Results copy').waitFor();
@@ -430,6 +430,8 @@ try {
   await source().press('Control+End');await page.keyboard.insertText('Undo after remount');
   await context(rail('Companion.md'),'New tab');
   await page.locator('.tabs').getByRole('button',{name:'Session.md',exact:true}).click();
+  // Both tabs can now have an editor. Wait for the intended note before sending undo.
+  await source().filter({hasText:'Undo after remount'}).waitFor();
   await source().press('Control+z');assert.doesNotMatch(await source().innerText(),/Undo after remount/);
   await source().press('Control+Shift+z');assert.match(await source().innerText(),/Undo after remount/);
   await waitSaved(page);
@@ -437,7 +439,8 @@ try {
   await btn('Workspace').click();
   await measure('openDocument', async () => {
     await row('Field notes.md').dblclick();
-    await page.locator('.katex-display').waitFor();
+    await selectMode(page,'Read');
+    await page.locator('article.prose:visible .katex-display').waitFor();
   });
   await page.waitForFunction(() => document.querySelector('article img')?.naturalWidth > 0);
   const readingOffset = await page.locator('.prose').evaluate(el => { el.scrollTop = 240; return el.scrollTop; });
@@ -459,6 +462,7 @@ try {
   await page.locator('.selected-pane').getByRole('link', { name: 'Linked method' }).click();
   await page.locator('article #heading-method').waitFor();
   await btn('Home').click(); await btn('Forest survey').click(); await row('Field notes.md').dblclick();
+  await selectMode(page,'Read');
   await page.getByRole('link', { name: 'sampling protocol' }).click();
   await page.locator('article #heading-method').waitFor();
   await selectMode(page,'Edit');
@@ -484,7 +488,11 @@ try {
     await left.locator('article').getByText('One shared Windows draft').waitFor();
     await left.locator('.note-name').click();
     await page.locator('.file-tree').getByRole('button', {name:'Links.md', exact:true}).click();
+    await selectMode(page,'Read',left);
     await left.getByRole('link', { name: 'Alternate spelling' }).click();
+    // The link replaces Links.md. The new view uses the promoted default.
+    await left.locator('.source.is-live:visible .cm-content').getByText('One shared Windows draft').waitFor();
+    await selectMode(page,'Read',left);
     await left.locator('article').getByText('One shared Windows draft').waitFor();
     assert.deepEqual(await left.locator('.tabs [data-path]').allTextContents(), ['Field notes.md']);
     await right.getByRole('button', { name: 'Close Field notes.md',exact:true }).click();

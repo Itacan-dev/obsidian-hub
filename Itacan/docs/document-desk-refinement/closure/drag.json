@@ -1,0 +1,902 @@
+{
+  "prefix": [
+    {
+      "run": 1,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 2,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 3,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 4,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 5,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 6,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    }
+  ],
+  "observe": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 3,
+        "dragover": 3,
+        "drop": 3,
+        "dragend": 3
+      },
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 2,
+      "status": 0,
+      "trusted": {
+        "dragstart": 3,
+        "dragover": 3,
+        "drop": 3,
+        "dragend": 3
+      },
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    }
+  ],
+  "overflow": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 4,
+        "dragover": 4,
+        "drop": 4,
+        "dragend": 4
+      },
+      "steps": [
+        "opened",
+        "leading reorder after deliberate browsing",
+        "cycle to last",
+        "trailing reorder while scrolled",
+        "right edge split",
+        "cross-pane",
+        "close moved tab",
+        "close split"
+      ],
+      "errors": [],
+      "remoteRequests": [],
+      "summary": {
+        "kind": "overflowPassed"
+      }
+    }
+  ],
+  "directions": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 9,
+        "dragover": 9,
+        "drop": 9,
+        "dragend": 9
+      },
+      "steps": [
+        "opened",
+        "leading reorder after deliberate browsing",
+        "forward reorder",
+        "backward reorder",
+        "cycle to last",
+        "trailing reorder while scrolled",
+        "right edge split",
+        "cross-pane",
+        "close moved tab",
+        "close split",
+        "bottom edge split",
+        "close bottom by button",
+        "left edge split",
+        "close left by button",
+        "top edge split",
+        "close top by button"
+      ],
+      "errors": [],
+      "remoteRequests": [],
+      "summary": {
+        "kind": "overflowPassed"
+      }
+    }
+  ],
+  "initialPrefix": [
+    {
+      "run": 1,
+      "status": 1,
+      "summary": {
+        "kind": "error",
+        "message": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem', { name: 'Save as new preset', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" role=\"menuitem\" class=\"button quiet\">Save as new preset</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n",
+        "frame": [
+          "[eval1]:223:66"
+        ]
+      }
+    },
+    {
+      "run": 2,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 3,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 4,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 5,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 6,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    }
+  ],
+  "failedTrace": {
+    "mode": "prefix",
+    "run": 1,
+    "status": 1,
+    "results": [
+      {
+        "kind": "trace",
+        "events": [
+          {
+            "n": "pointerdown",
+            "x": 761.2100219726562,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2234
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2234
+          },
+          {
+            "n": "click",
+            "x": 761,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2235
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2244
+          },
+          {
+            "n": "pointerdown",
+            "x": 779.4299926757812,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2254
+          },
+          {
+            "n": "dragstart",
+            "x": 779,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2274
+          },
+          {
+            "n": "dragover",
+            "x": 599,
+            "y": 14,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2276
+          },
+          {
+            "n": "drop",
+            "x": 599,
+            "y": 14,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2276
+          },
+          {
+            "n": "dragend",
+            "x": 599,
+            "y": 14,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2277
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2283
+          }
+        ],
+        "order": [
+          "Results.md",
+          "Results copy.md"
+        ],
+        "viewport": [
+          2560,
+          1343
+        ],
+        "ratio": 1
+      },
+      {
+        "kind": "trace",
+        "events": [
+          {
+            "n": "pointerdown",
+            "x": 761.2100219726562,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2234
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2234
+          },
+          {
+            "n": "click",
+            "x": 761,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2235
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2244
+          },
+          {
+            "n": "pointerdown",
+            "x": 779.4299926757812,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2254
+          },
+          {
+            "n": "dragstart",
+            "x": 779,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2274
+          },
+          {
+            "n": "dragover",
+            "x": 599,
+            "y": 14,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2276
+          },
+          {
+            "n": "drop",
+            "x": 599,
+            "y": 14,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2276
+          },
+          {
+            "n": "dragend",
+            "x": 599,
+            "y": 14,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2277
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2283
+          },
+          {
+            "n": "pointerdown",
+            "x": 306.5,
+            "y": 292.2900085449219,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2302
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2302
+          },
+          {
+            "n": "dragstart",
+            "x": 306,
+            "y": 292,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2323
+          },
+          {
+            "n": "dragover",
+            "x": 2310,
+            "y": 649,
+            "to": "ARTICLE",
+            "inert": false,
+            "t": 2325
+          },
+          {
+            "n": "drop",
+            "x": 2310,
+            "y": 649,
+            "to": "ARTICLE",
+            "inert": false,
+            "t": 2325
+          },
+          {
+            "n": "dragend",
+            "x": 2310,
+            "y": 649,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2326
+          },
+          {
+            "n": "focusin",
+            "to": "DIV",
+            "inert": false,
+            "t": 2326
+          },
+          {
+            "n": "pointerdown",
+            "x": 847.2100219726562,
+            "y": 62,
+            "to": "circle",
+            "inert": false,
+            "t": 2373
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2373
+          },
+          {
+            "n": "click",
+            "x": 847,
+            "y": 62,
+            "to": "circle",
+            "inert": false,
+            "t": 2373
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2374
+          },
+          {
+            "n": "pointerdown",
+            "x": 914.4400024414062,
+            "y": 187.74000549316406,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2394
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2394
+          },
+          {
+            "n": "click",
+            "x": 914,
+            "y": 187,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2394
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2395
+          },
+          {
+            "n": "focusin",
+            "to": "DIV",
+            "inert": false,
+            "t": 2396
+          },
+          {
+            "n": "pointerdown",
+            "x": 1825.7099609375,
+            "y": 62,
+            "to": "circle",
+            "inert": false,
+            "t": 2422
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2422
+          },
+          {
+            "n": "click",
+            "x": 1825,
+            "y": 62,
+            "to": "circle",
+            "inert": false,
+            "t": 2422
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2423
+          },
+          {
+            "n": "pointerdown",
+            "x": 1892.93994140625,
+            "y": 187.74000549316406,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2443
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2443
+          },
+          {
+            "n": "click",
+            "x": 1892,
+            "y": 187,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2443
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2443
+          },
+          {
+            "n": "focusin",
+            "to": "DIV",
+            "inert": false,
+            "t": 2444
+          },
+          {
+            "n": "focusin",
+            "to": "DIV",
+            "inert": false,
+            "t": 2493
+          },
+          {
+            "n": "pointerdown",
+            "x": 1642.47998046875,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2519
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2519
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2520
+          },
+          {
+            "n": "pointerdown",
+            "x": 1712.699951171875,
+            "y": 170.02999877929688,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2533
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2533
+          },
+          {
+            "n": "click",
+            "x": 1712,
+            "y": 170,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2533
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2533
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2548
+          },
+          {
+            "n": "pointerdown",
+            "x": 1642.47998046875,
+            "y": 673.5,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2581
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2582
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2583
+          },
+          {
+            "n": "pointerdown",
+            "x": 1712.699951171875,
+            "y": 740.4400024414062,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2603
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2603
+          },
+          {
+            "n": "click",
+            "x": 1712,
+            "y": 740,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2603
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2603
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2611
+          },
+          {
+            "n": "pointerdown",
+            "x": 775.7100219726562,
+            "y": 22,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2650
+          },
+          {
+            "n": "focusin",
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2650
+          },
+          {
+            "n": "dragstart",
+            "x": 775,
+            "y": 22,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2670
+          },
+          {
+            "n": "dragover",
+            "x": 2066,
+            "y": 20,
+            "to": "DIV",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2672
+          },
+          {
+            "n": "drop",
+            "x": 2066,
+            "y": 20,
+            "to": "DIV",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2672
+          },
+          {
+            "n": "dragend",
+            "x": 2066,
+            "y": 20,
+            "to": "Results copy.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2673
+          },
+          {
+            "n": "pointerdown",
+            "x": 1770.199951171875,
+            "y": 22,
+            "to": "Results copy.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2713
+          },
+          {
+            "n": "focusin",
+            "to": "Results copy.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2713
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2714
+          },
+          {
+            "n": "pointerdown",
+            "x": 1842.4200439453125,
+            "y": 210.3300018310547,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2728
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2728
+          },
+          {
+            "n": "click",
+            "x": 1842,
+            "y": 210,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2728
+          },
+          {
+            "n": "focusin",
+            "to": "Results copy.md",
+            "selected": "Results copy.md",
+            "inert": false,
+            "t": 2728
+          },
+          {
+            "n": "pointerdown",
+            "x": 629.77001953125,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2741
+          },
+          {
+            "n": "focusin",
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2741
+          },
+          {
+            "n": "click",
+            "x": 629,
+            "y": 22,
+            "to": "Results.md",
+            "selected": "Results.md",
+            "inert": false,
+            "t": 2741
+          },
+          {
+            "n": "pointerdown",
+            "x": 427.07000732421875,
+            "y": 84,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2755
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2755
+          },
+          {
+            "n": "click",
+            "x": 427,
+            "y": 84,
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2755
+          },
+          {
+            "n": "focusin",
+            "to": "BUTTON",
+            "inert": false,
+            "t": 2756
+          }
+        ],
+        "order": [
+          "Results.md",
+          "Results copy.md",
+          "Results.md"
+        ],
+        "viewport": [
+          2560,
+          1343
+        ],
+        "ratio": 1
+      },
+      {
+        "kind": "error",
+        "message": "locator.click: Timeout 8000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('menuitem', { name: 'Save as new preset', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" role=\"menuitem\" class=\"button quiet\">Save as new preset</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m  - element was detached from the DOM, retrying\u001b[22m\n",
+        "frame": [
+          "[eval1]:223:66"
+        ]
+      }
+    ],
+    "stderr": ""
+  }
+}

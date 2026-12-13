@@ -1,0 +1,344 @@
+{
+  "appHash": "340dc2225be1f9cb840cca1058b3663274b4ddc3eb5c210adeda8a69dc04814b",
+  "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+  "observations": [
+    {
+      "event": "New Project note",
+      "panes": [
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md"
+          ],
+          "mode": "Live Preview"
+        }
+      ]
+    },
+    {
+      "event": "Undo prose",
+      "sha256": "306f61f992eb05c0ccca133bce37f50f75d7775cb2b720387b262300227469d2"
+    },
+    {
+      "event": "Redo and Automatic save",
+      "sha256": "0c49630d5d00293a28640b3564d8e95ffee6ac1946941ad6b6b73f2090fcb1f9"
+    },
+    {
+      "event": "Edited math, table and link",
+      "sha256": "4cb0012417dc9d40bf91d6a6641d3a479b05461d6246978ca56b76b8da8201bc"
+    },
+    {
+      "event": "Ordinary link",
+      "panes": [
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Measurements.md",
+          "tabs": [
+            "Projects/Forest survey/Measurements.md"
+          ],
+          "mode": "Live Preview"
+        }
+      ]
+    },
+    {
+      "event": "Heading link",
+      "panes": [
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Measurements.md",
+          "tabs": [
+            "Projects/Forest survey/Measurements.md"
+          ],
+          "mode": "Read"
+        }
+      ]
+    },
+    {
+      "event": "Direct Manual Save",
+      "sha256": "93ddc7017db868c0e44c94592f29a1731f2a015ea95abead47a54c3bdc7384e4"
+    },
+    {
+      "event": "Contextual Save from Read",
+      "sha256": "10fc6bc0665c609ce22ad3e08f2650528dcad0b2576985ae7cc7e25916dbf00f"
+    },
+    {
+      "event": "Shared edit in the right pane",
+      "sha256": "0e012e669827a9adcdd15b6b84354b3ce6aea8d7b859b828136aaafe7abcabe4"
+    },
+    {
+      "event": "Independent views",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md"
+          ],
+          "mode": "Edit"
+        }
+      ]
+    },
+    {
+      "event": "Expanded and restored Tasks, resized split and sidebar, hid and restored rail",
+      "width": 425.5,
+      "rail": 294
+    },
+    {
+      "event": "PDF position retained",
+      "first": {
+        "page": "1",
+        "zoom": "Fit",
+        "width": 500
+      },
+      "zoomed": {
+        "page": "2",
+        "zoom": "195% · Fit",
+        "width": 586
+      }
+    },
+    {
+      "event": "After tab reorder and cross-pane move",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Survey 2.md",
+            "Projects/Forest survey/Survey 3.md",
+            "Projects/Forest survey/Survey 4.md",
+            "Projects/Forest survey/Survey 5.md",
+            "Projects/Forest survey/Survey 6.md",
+            "Projects/Forest survey/Survey 7.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Sampling.pdf",
+            "Projects/Forest survey/Survey 1.md"
+          ],
+          "mode": "Edit"
+        }
+      ]
+    },
+    {
+      "event": "Preset",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Survey 2.md",
+            "Projects/Forest survey/Survey 3.md",
+            "Projects/Forest survey/Survey 4.md",
+            "Projects/Forest survey/Survey 5.md",
+            "Projects/Forest survey/Survey 6.md",
+            "Projects/Forest survey/Survey 7.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Sampling.pdf",
+            "Projects/Forest survey/Survey 1.md"
+          ],
+          "mode": "Edit"
+        }
+      ]
+    },
+    {
+      "event": "Last File",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Survey 2.md",
+            "Projects/Forest survey/Survey 3.md",
+            "Projects/Forest survey/Survey 4.md",
+            "Projects/Forest survey/Survey 5.md",
+            "Projects/Forest survey/Survey 6.md",
+            "Projects/Forest survey/Survey 7.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Sampling.pdf",
+            "Projects/Forest survey/Survey 1.md"
+          ],
+          "mode": "Edit"
+        }
+      ]
+    },
+    {
+      "event": "Restart and Last File",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Survey 2.md",
+            "Projects/Forest survey/Survey 3.md",
+            "Projects/Forest survey/Survey 4.md",
+            "Projects/Forest survey/Survey 5.md",
+            "Projects/Forest survey/Survey 6.md",
+            "Projects/Forest survey/Survey 7.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Sampling.pdf",
+            "Projects/Forest survey/Survey 1.md"
+          ],
+          "mode": "Edit"
+        }
+      ]
+    },
+    {
+      "event": "Exact restart bytes",
+      "sha256": "0e012e669827a9adcdd15b6b84354b3ce6aea8d7b859b828136aaafe7abcabe4"
+    },
+    {
+      "event": "New tab beside recorded Read",
+      "panes": [
+        {
+          "current": false,
+          "file": "Projects/Forest survey/Companion.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Survey 2.md",
+            "Projects/Forest survey/Survey 3.md",
+            "Projects/Forest survey/Survey 4.md",
+            "Projects/Forest survey/Survey 5.md",
+            "Projects/Forest survey/Survey 6.md",
+            "Projects/Forest survey/Survey 7.md"
+          ],
+          "mode": "Read"
+        },
+        {
+          "current": true,
+          "file": "Projects/Forest survey/Riverbank.md",
+          "tabs": [
+            "Projects/Forest survey/Companion.md",
+            "Projects/Forest survey/Sampling.pdf",
+            "Projects/Forest survey/Survey 1.md",
+            "Projects/Forest survey/Riverbank.md"
+          ],
+          "mode": "Live Preview"
+        }
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "name": "survey.png",
+      "title": "Scientific note · Automatic",
+      "sha256": "f4245d8e8099aa0f0d29ce79c284eba0988ec9701451d244da2e66913b30cd6e",
+      "width": 1440,
+      "height": 962,
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Standard"
+      }
+    },
+    {
+      "name": "manual.png",
+      "title": "Manual · unsaved field observation",
+      "sha256": "faf02b2f81817bad21a1e8090b710a407871b75abff26b07d3da05c5647d1b9f",
+      "width": 1440,
+      "height": 962,
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Wide"
+      }
+    },
+    {
+      "name": "pair.png",
+      "title": "One file · Read and Edit",
+      "sha256": "2084e25451db4006f1a5ad93718fe34deeddce7150fbd3e35749eff9feae7eab",
+      "width": 1440,
+      "height": 962,
+      "settings": {
+        "theme": "Classic Light",
+        "scheme": "light",
+        "accent": "Theme default",
+        "density": "Comfortable",
+        "textSize": "Standard",
+        "motion": "System",
+        "readingWidth": "Wide"
+      }
+    },
+    {
+      "name": "mixed.png",
+      "title": "Scientific note and PDF · Dark · Large · Compact",
+      "sha256": "57b62e02d639afa3860570c949457eb2980ba467398d028126aa866c1adf7e15",
+      "width": 1440,
+      "height": 962,
+      "settings": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Compact",
+        "textSize": "Large",
+        "motion": "System",
+        "readingWidth": "Wide"
+      }
+    },
+    {
+      "name": "restored.png",
+      "title": "Recorded modes after restart · Dark",
+      "sha256": "6e0f3c82cce06f343e4f092ba7baae5adf170713ec2bb41574eb5e866fdbdc09",
+      "width": 1440,
+      "height": 962,
+      "settings": {
+        "theme": "Classic Dark",
+        "scheme": "dark",
+        "accent": "Theme default",
+        "density": "Compact",
+        "textSize": "Large",
+        "motion": "System",
+        "readingWidth": "Wide"
+      }
+    }
+  ],
+  "errors": [],
+  "external": [],
+  "original": "# Estuary survey\n\nMorning samples show **steady** flow.\n\n$q = av$ is the measured discharge.\n\n| Station | Depth |\n| --- | ---: |\n| East | 2.4 |\n| West | 2.7 |\n\n[Measurements](Measurements.md) and [sampling methods](Measurements.md#method)\n\n![Forest edge](canopy.jpg)\n",
+  "expected": "# Estuary survey\n\nAfternoon samples show **steady** flow.\n\n$Q = Av$ is the measured discharge.\n\n| Station | Depth |\n| --- | ---: |\n| East | 3.1 |\n| West | 2.7 |\n\n[Field readings](Measurements.md) and [sampling methods](Measurements.md#method)\n\n![Forest edge](canopy.jpg)\nVerified by the field team. Return in September. Check the tide."
+}
