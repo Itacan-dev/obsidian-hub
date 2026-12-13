@@ -6,6 +6,8 @@
 
 Fourteen decisions implemented within their approved boundaries. All seven implementation batches have Product approval. Live Preview is the initial default for new Markdown views without a saved choice. [Promotion evidence](closure/promotion.json) · [Integrated session](closure/session.json) · [Final gallery](closure/Gallery.html) · [Verification](closure/verification.json) · [Earlier attempts](closure/attempts.json) · [Build and launcher](closure/launcher.json) · [Offline verifier](closure/verify.cjs) · [Adjustment guide](../ui.md#adjust-the-document-desk)
 
+**[Note View sidebar follow-up](sidebar-selector/README.md) · Awaiting Product review.** The B4A clarification keeps both Files and Tasks reachable in a locally expanded header. [Renderer evidence](sidebar-selector/README.md#compiled-renderer-sequence) · [Verification](sidebar-selector/verification.json)
+
 ## Decision and implementation index
 
 The [decision register](decisions.md) retains the original scope and acceptance wording. The [approved strategy](strategy.md) identifies each review boundary. The D1B promotion followed DD-4 approval in a separate commit.

@@ -1,0 +1,713 @@
+{
+  "build": {
+    "baseline": "c19a50c0272a647d98d3ca0eb4d96a907bbcd28b",
+    "production": "9f2a1a04ad572935b3e8373bcbaef0e1e99ba5ef",
+    "trees": {
+      "main": "10a7626369e9e78a9ea6400d7ec3f1c90878a097",
+      "contracts": "d8f88f9791283712d653e2465fd379d701a936fd",
+      "renderer": "5301ed31a3e5f8e53e2e80453038f63745daa1e5"
+    },
+    "counts": {
+      "main": 28,
+      "contracts": 9,
+      "renderer": 97
+    },
+    "artifacts": {
+      "build/app/public/app.js": "ff07e4845e05172a716d7d6f33df970a836777d7277d80faa9ce709e844e90bb",
+      "build/app/public/chunks/desk-3YSRTJLZ.js": "7d7223b7316bff52ca46b14cb6bcd8d3297ccc09701b1ab67c1e0072e8f8c7d7",
+      "build/app/public/chunks/chunk-7AHKMBOH.js": "c6aefc6e8a9a33987c24e19fd0902cc33d01a1e7a2e0aec5db0fb0df82f5270a",
+      "build/app/public/chunks/chunk-YTL22GS2.js": "f18e6a4e0fc141673280fb6c47a42e387894855b43ecf0db5592dd3beb2b2faa",
+      "build/app/public/app.css": "931ed7c9c71a7792ce172ff478cf8a347bb016f961ff131e4f071e77d8f6ef75",
+      "build/app/main/app.cjs": "89c4ebbc3862ef98efb0669fa2242c77533d5ec608d5e4d5d352514f81f9a681",
+      "build/app/main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+      "build/app/public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+    },
+    "outputs": 82,
+    "platform": "win32",
+    "arch": "x64",
+    "node": "v24.22.1",
+    "electron": "45.4.1"
+  },
+  "commands": [
+    "npm.cmd run build",
+    "npm.cmd test",
+    "node test/desk-sidebar.desktop.mjs --evidence <evidence>/fit",
+    "node test/desk-sidebar.desktop.mjs --oath --evidence <evidence>/oath",
+    "node test/desk-tabs.desktop.mjs --reveal --evidence <evidence>/tabs",
+    "node test/desk-session.desktop.mjs --evidence <evidence>/session",
+    "node test/calendar-agenda.desktop.mjs"
+  ],
+  "fixtureSha256LF": "f05bbddf398ed0518437c80b2ccf26ee39964d09d7fe325ffd61647eae45e2cf",
+  "captures": [
+    {
+      "name": "selector-files.png",
+      "title": "Files expanded · Tasks available beside Files",
+      "sha256": "72f0be0ab2b25b3b7f5e8a9c72f042a6733da0da94de0eba190b97d069371e78",
+      "width": 1360,
+      "height": 900,
+      "file": "selector-files.png"
+    },
+    {
+      "name": "selector-tasks.png",
+      "title": "Direct switch to Tasks · filter and document retained",
+      "sha256": "b530172ff9811a7f24f94286b4bb5660b7af6367b71f27207d96e139d42a528c",
+      "width": 1360,
+      "height": 900,
+      "file": "selector-tasks.png"
+    },
+    {
+      "name": "selector-back.png",
+      "title": "Direct switch back to Files · same selection",
+      "sha256": "72f0be0ab2b25b3b7f5e8a9c72f042a6733da0da94de0eba190b97d069371e78",
+      "width": 1360,
+      "height": 900,
+      "file": "selector-files.png"
+    },
+    {
+      "name": "selector-restored.png",
+      "title": "Restored · both ordinary panels and the same filter",
+      "sha256": "81cf8dfbd7244265853834f13a436558b5278eb5407f33285de60723ee65321f",
+      "width": 1360,
+      "height": 900,
+      "file": "selector-restored.png"
+    },
+    {
+      "name": "compact.png",
+      "title": "Constrained Tasks expansion · the compact task collection stays mounted",
+      "sha256": "89ed9019d3e90c5d2816555113700b38c9101d71389a554a5af8f8d1303daf1a",
+      "width": 900,
+      "height": 510,
+      "file": "compact.png"
+    }
+  ],
+  "attempt": {
+    "description": "Before narrow spacing adjustment. Same app JS. Narrow selector overflow visible at 170 px, especially with Extra large text and a stack scrollbar.",
+    "appHash": "ff07e4845e05172a716d7d6f33df970a836777d7277d80faa9ce709e844e90bb",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "example": [
+      116,
+      145
+    ]
+  },
+  "geometry": [
+    {
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        109,
+        109
+      ],
+      "tasks": [
+        117,
+        117
+      ]
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        109,
+        109
+      ],
+      "tasks": [
+        117,
+        117
+      ]
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        114,
+        114
+      ],
+      "tasks": [
+        123,
+        123
+      ]
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Large",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        114,
+        114
+      ],
+      "tasks": [
+        123,
+        123
+      ]
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        119,
+        119
+      ],
+      "tasks": [
+        129,
+        129
+      ]
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        119,
+        119
+      ],
+      "tasks": [
+        129,
+        129
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        109,
+        109
+      ],
+      "tasks": [
+        117,
+        117
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        109,
+        109
+      ],
+      "tasks": [
+        117,
+        117
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        114,
+        114
+      ],
+      "tasks": [
+        123,
+        123
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        114,
+        114
+      ],
+      "tasks": [
+        123,
+        123
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "motion": "System",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        119,
+        119
+      ],
+      "tasks": [
+        129,
+        129
+      ]
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "motion": "Reduced",
+      "ordinaryMatched": true,
+      "rail": 170,
+      "files": [
+        119,
+        119
+      ],
+      "tasks": [
+        129,
+        129
+      ]
+    }
+  ],
+  "short": {
+    "box": [
+      12,
+      197.31,
+      131,
+      255.48
+    ],
+    "row": [
+      13,
+      204.31,
+      129,
+      82.48
+    ],
+    "required": 214.5,
+    "identity": [
+      13,
+      204.31,
+      128.5,
+      42.48
+    ],
+    "actions": [
+      64,
+      250.8,
+      72,
+      36
+    ],
+    "buttons": [
+      [
+        64,
+        250.8,
+        36,
+        36
+      ],
+      [
+        100,
+        250.8,
+        36,
+        36
+      ]
+    ],
+    "rule": [
+      27,
+      290.8,
+      101,
+      1
+    ],
+    "body": [
+      25,
+      295.8,
+      105,
+      144
+    ],
+    "bodyOverflow": 0,
+    "stacked": true
+  },
+  "sidebar": [
+    {
+      "event": "Home",
+      "headers": [
+        [
+          "Calendar",
+          [
+            33,
+            466.03125,
+            417,
+            45
+          ],
+          [
+            47,
+            506.03125,
+            389,
+            1
+          ],
+          [
+            372,
+            466.03125,
+            36,
+            36
+          ],
+          [
+            408,
+            466.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Plan",
+          [
+            464,
+            466.03125,
+            417,
+            45
+          ],
+          [
+            478,
+            506.03125,
+            389,
+            1
+          ],
+          [
+            803,
+            466.03125,
+            36,
+            36
+          ],
+          [
+            839,
+            466.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Tasks",
+          [
+            895,
+            466.03125,
+            417,
+            45
+          ],
+          [
+            909,
+            506.03125,
+            389,
+            1
+          ],
+          [
+            1234,
+            466.03125,
+            36,
+            36
+          ],
+          [
+            1270,
+            466.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Workspaces",
+          [
+            33,
+            854.03125,
+            848,
+            45
+          ],
+          [
+            47,
+            894.03125,
+            820,
+            1
+          ],
+          [
+            803,
+            854.03125,
+            36,
+            36
+          ],
+          [
+            839,
+            854.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Progress",
+          [
+            895,
+            854.03125,
+            417,
+            45
+          ],
+          [
+            909,
+            894.03125,
+            389,
+            1
+          ],
+          [
+            1234,
+            854.03125,
+            36,
+            36
+          ],
+          [
+            1270,
+            854.03125,
+            36,
+            36
+          ]
+        ]
+      ]
+    },
+    {
+      "event": "ordinary",
+      "rail": {
+        "x": 0,
+        "y": 0,
+        "width": 532,
+        "height": 855
+      },
+      "panels": [
+        469.484375,
+        201.21875
+      ]
+    },
+    {
+      "event": "Workspace",
+      "headers": [
+        [
+          "Files",
+          [
+            33,
+            466.03125,
+            848,
+            45
+          ],
+          [
+            47,
+            506.03125,
+            820,
+            1
+          ],
+          [
+            803,
+            466.03125,
+            36,
+            36
+          ],
+          [
+            839,
+            466.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Tasks",
+          [
+            895,
+            466.03125,
+            417,
+            45
+          ],
+          [
+            909,
+            506.03125,
+            389,
+            1
+          ],
+          [
+            1234,
+            466.03125,
+            36,
+            36
+          ],
+          [
+            1270,
+            466.03125,
+            36,
+            36
+          ]
+        ],
+        [
+          "Progress",
+          [
+            895,
+            854.03125,
+            417,
+            45
+          ],
+          [
+            909,
+            894.03125,
+            389,
+            1
+          ],
+          [
+            1234,
+            854.03125,
+            36,
+            36
+          ],
+          [
+            1270,
+            854.03125,
+            36,
+            36
+          ]
+        ]
+      ]
+    },
+    {
+      "event": "Static Project identity, Settings, return selection, keyboard root, dashboard eligibility"
+    },
+    {
+      "event": "Files → Tasks → Files → ordinary, same selector, both plus actions, keyboard, filter and layout",
+      "pane": {
+        "x": 537,
+        "y": 0,
+        "width": 808,
+        "height": 855
+      }
+    },
+    {
+      "event": "Filter, empty state, disclosure, attachment qualifier, same-owner switch and trusted changes"
+    },
+    {
+      "event": "Parent create, duplicate, cancel and focus, exact context, root folder, root edit, external copy and internal move"
+    },
+    {
+      "event": "Attachment placement, contextual task and stale doorway rejection"
+    },
+    {
+      "event": "Deep label revealed",
+      "label": {
+        "x": 72,
+        "y": 379.796875,
+        "right": 124.265625,
+        "bottom": 659.828125
+      },
+      "stack": {
+        "x": 12,
+        "y": 68.609375,
+        "right": 158,
+        "bottom": 453
+      },
+      "tree": {
+        "x": 13,
+        "y": 378.796875,
+        "right": 142,
+        "bottom": 450.796875
+      }
+    },
+    {
+      "event": "Split, selected tabs, editor, keyboard, accessibility, serialization, Preset, Home, Last File and restart",
+      "continuity": [
+        [
+          401.5,
+          "Projects/Fieldwork/Observations/Morning transect.md"
+        ],
+        [
+          401.5,
+          "Projects/Fieldwork/Observations/Tide chart.md"
+        ]
+      ],
+      "after": [
+        [
+          401.5,
+          "Projects/Fieldwork/Observations/Morning transect.md"
+        ],
+        [
+          401.5,
+          "Projects/Fieldwork/Observations/Tide chart.md"
+        ]
+      ],
+      "layoutFields": [
+        "workspace",
+        "folder",
+        "expanded",
+        "active",
+        "panes",
+        "split",
+        "railClosed",
+        "railWidth",
+        "explorer"
+      ]
+    },
+    {
+      "event": "Resize hysteresis",
+      "positions": [
+        141,
+        140,
+        159,
+        160
+      ],
+      "widths": [
+        170,
+        0,
+        0,
+        170
+      ]
+    },
+    {
+      "event": "Clamping, deliberate reposition and removed anchor",
+      "base": [
+        808,
+        1910
+      ],
+      "clamped": [
+        595,
+        1429
+      ],
+      "prior": {
+        "path": "Projects/Fieldwork/Observations/Reading 3.md",
+        "next": "Projects/Fieldwork/Observations/Reading 4.md",
+        "offset": -7
+      },
+      "next": {
+        "path": "Projects/Fieldwork/Observations/Reading 4.md",
+        "next": "Projects/Fieldwork/Observations/Reading 5.md",
+        "offset": -7
+      }
+    },
+    {
+      "event": "Unavailable branch distinguished from empty results"
+    }
+  ],
+  "oath": [
+    {
+      "event": "Active and continuing Oath, attached creation, handoff while Tasks hidden and creation open, release"
+    },
+    {
+      "event": "Library replacement and stale-session denial"
+    }
+  ],
+  "results": {
+    "domainTests": 149,
+    "sidebarObservations": 26,
+    "oathObservations": 2,
+    "tabsObservations": 30,
+    "sessionObservations": 18,
+    "agenda": "Passed including Home, Project and Resource switch strips"
+  }
+}

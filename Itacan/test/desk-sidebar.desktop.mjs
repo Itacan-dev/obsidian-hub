@@ -157,6 +157,11 @@ async function ordinary(){
       document.querySelector('#view').scrollBy(0,-160);
     });
     await capture('workspace','Full workspace · Files, Tasks and Progress');
+    await click('Expand Files');
+    const choices=loc('.panel-switcher:visible');
+    assert.deepEqual(await choices.locator('button').evaluateAll(nodes=>nodes.map(n=>n.title)),['Files','Tasks','Progress']);
+    await click('Tasks',choices);await btn('Collapse Tasks').waitFor();
+    await click('Files',choices);await click('Collapse Files');await btn('Expand Files').waitFor();
   }
   await click('Last File');await treeRow(file).waitFor();await settle();
 }
@@ -248,6 +253,64 @@ async function routes(){
   await click('Last File');await selected(file);
   await noFile(project+'/Header.txt');await noFile(project+'/Root-drop.txt');
   log('Static Project identity, Settings, return selection, keyboard root, dashboard eligibility');
+}
+const strip=()=>loc('.rail-panels .panel-switcher');
+const destination=name=>btn(name,strip());
+async function checkSelector(name){
+  const panel=name==='Files'?files():tasks();
+  await panel.waitFor();await (name==='Files'?tasks():files()).waitFor({state:'hidden'});
+  assert.equal(await strip().count(),1);
+  assert.deepEqual(await strip().locator('button').evaluateAll(nodes=>nodes.map(n=>[
+    n.getAttribute('aria-label'),n.textContent,n.getAttribute('aria-current'),!!n.querySelector('svg')
+  ])),['Files','Tasks'].map(label=>[label,label===name?name:'',label===name?'true':null,true]));
+  assert.equal(await panel.locator('.panel-actions button').first().getAttribute('aria-label'),
+    name==='Files'?'Create note or folder':'Add task');
+  assert.equal(await toggle(name).getAttribute('aria-label'),'Restore both panels from '+name);
+  const widths=await strip().evaluate(n=>[n.clientWidth,n.scrollWidth]);
+  assert.equal(widths[0],widths[1],name+' switch strip '+widths);
+  return widths;
+}
+async function switching(){
+  await query('transect');await selected(file);
+  const layout=(await state()).lastLayout;
+  const pane=await loc('.panes').boundingBox();
+  await setFull('Files');await checkSelector('Files');
+  await page.mouse.move(1100,700);await capture('selector-files','Files expanded · Tasks available beside Files');
+  await plus().click();await menuItem('New note').waitFor();
+  assert.ok((await loc('.action-menu').textContent()).includes(folder));
+  await page.keyboard.press('Escape');
+  await loc('.rail-panels').evaluate(host=>{
+    const observer=new MutationObserver(()=>{host.dataset.changed='true';});
+    observer.observe(host,{attributes:true,attributeFilter:['class']});
+    window.endSwitchCheck=()=>{observer.disconnect();return !host.dataset.changed;};
+  });
+  const retained=await strip().elementHandle();
+  for(const name of ['Tasks','Files']){
+    await destination(name).click();await settle();await checkSelector(name);await active(destination(name));
+    assert.ok(await retained.evaluate(n=>n===document.querySelector('.rail-panels .panel-switcher')));
+    assert.equal(await filter().inputValue(),'transect');await selected(file);
+    assert.deepEqual(await loc('.panes').boundingBox(),pane);
+    await page.mouse.move(1100,700);
+    if(name==='Tasks'){
+      await capture('selector-tasks','Direct switch to Tasks · filter and document retained');
+      await click('Add task',tasks());await dlg().waitFor();assert.match(await dlg().innerText(),/Morning transect/);
+      await page.keyboard.press('Escape');await settle();
+    }else await capture('selector-back','Direct switch back to Files · same selection');
+  }
+  assert.ok(await page.evaluate(()=>window.endSwitchCheck()));
+  await retained.dispose();
+  await setFull('Files');await ordinaryMode();await active(toggle('Files'));
+  assert.equal(await strip().count(),0);
+  assert.deepEqual((await state()).lastLayout,layout);
+  await page.mouse.move(1100,700);await capture('selector-restored','Restored · both ordinary panels and the same filter');
+  await setFull('Tasks');await destination('Tasks').focus();
+  for(const [key,name] of [['ArrowRight','Files'],['End','Tasks'],['Home','Files'],['ArrowLeft','Tasks'],['ArrowLeft','Files']]){
+    await page.keyboard.press(key);await active(destination(name));
+  }
+  await page.keyboard.press('Enter');await checkSelector('Files');await active(destination('Files'));
+  await page.keyboard.press('Escape');await ordinaryMode();await active(toggle('Files'));
+  await query('');assert.equal(await treeRow(folder).getAttribute('aria-expanded'),'true');
+  log('Files → Tasks → Files → ordinary, same selector, both plus actions, keyboard, filter and layout',{pane});
 }
 async function filtering(){
   await query('colony');await waitRow(project+'/Reports/Colony totals.md');
@@ -381,6 +444,7 @@ async function geometry(){
     await drag(170);
     for(const panel of ['Files','Tasks']){
       await setFull(panel);const g=await dimensions();checkGeometry(g,false);
+      g.selector=await checkSelector(panel);
       assert.equal(g.columns.filter(Boolean).length,1);measured[panel]=g;await setFull(panel);
     }
     log('geometry',{theme,textSize,density,motion,measured,transition});
@@ -424,6 +488,9 @@ async function geometry(){
   const expanded=await dimensions();checkGeometry(expanded,false);assert.ok(await files().isHidden());
   assert.ok(expanded.columns[1].body[3]>=short.columns[1].body[3]*2);
   assert.ok(expanded.scroll<short.scroll);
+  await checkSelector('Tasks');
+  await destination('Files').click();await settle();await checkSelector('Files');
+  await destination('Tasks').click();await settle();await checkSelector('Tasks');
   await capture('compact','Constrained Tasks expansion · the compact task collection stays mounted');
   await toggle('Tasks').press('Space');await settle();await ordinaryMode();
   const focused=await toggle('Tasks').boundingBox();
@@ -470,7 +537,9 @@ async function continuity(){
   assert.ok(await files().isHidden());assert.equal(await loc('.desk-rail').getByRole('tree').count(),0);
   assert.ok(!/treeitem|Create note or folder/.test(await loc('.desk-rail').ariaSnapshot()));
   assert.equal(await loc('.task-collection').getAttribute('data-presentation'),'compact');
-  await page.keyboard.press('Shift+Tab');await active(btn('Add task',tasks()));await page.keyboard.press('Shift+Tab');await active(filter());
+  for(const target of [btn('Add task',tasks()),destination('Tasks'),destination('Files'),filter()]){
+    await page.keyboard.press('Shift+Tab');await active(target);
+  }
   await setFull('Tasks');await setFull('Files');
   assert.ok(!/Add task|Expand Tasks/.test(await loc('.desk-rail').ariaSnapshot()));
   await event();assert.ok(await tasks().isHidden());
@@ -534,6 +603,11 @@ async function browsing(){
   await setFull('Tasks');assert.equal((await positions())[1],119);
   await setFull('Files');await loc('.tree-rows').evaluate(n=>n.scrollTop=199);await setFull('Files');
   assert.equal((await positions())[0],199);
+  await setFull('Files');
+  for(const [name,index,value] of [['Tasks',1,119],['Files',0,199]]){
+    await destination(name).click();await settle();assert.equal((await positions())[index],value);
+  }
+  await setFull('Files');assert.deepEqual(await positions(),[199,119]);
   const first=async()=>loc('.tree-rows').evaluate(n=>{
     const top=n.getBoundingClientRect().top;
     const items=[...n.querySelectorAll('.tree-line')],at=items.findIndex(i=>i.getBoundingClientRect().bottom>top);
@@ -599,6 +673,7 @@ async function oath(){
 }
 async function sidebar(){
   await routes();
+  await switching();
   await filtering();
   await creation();
   await geometry();
