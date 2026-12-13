@@ -1,6 +1,8 @@
 # Document Desk refinement
 
-**[Final closure report](closure/README.md)** · 13 December 2026 · Awaiting separate publication authorization
+**[Final Product acceptance](closure/acceptance.md)** · 13 December 2026 · Publication authorized
+
+[Reviewed closure report](closure/README.md) · [Accepted qualifications](closure/README.md#qualifications-and-publication-boundary)
 
 Fourteen decisions implemented within their approved boundaries. All seven implementation batches have Product approval. Live Preview is the initial default for new Markdown views without a saved choice. [Promotion evidence](closure/promotion.json) · [Integrated session](closure/session.json) · [Final gallery](closure/Gallery.html) · [Verification](closure/verification.json) · [Earlier attempts](closure/attempts.json) · [Build and launcher](closure/launcher.json) · [Offline verifier](closure/verify.cjs) · [Adjustment guide](../ui.md#adjust-the-document-desk)
 
