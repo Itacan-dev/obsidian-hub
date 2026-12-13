@@ -108,6 +108,7 @@ const preferenceRows={
   filesPreviewOpen:['Show preview in expanded Files','Each workspace can override this default for the current session.'],
   musicEnabled:['Local music player','Allow playback from the library playlist.']
 };
+const editorModeLabels={live:'Live Preview',source:'Edit',read:'Read'};
 const ordinaryDefaults={...defaults,musicEnabled:false};
 
 export async function settingsDialog(ctx,initial='Appearance') {
@@ -173,7 +174,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
   function preference(key,options=choices[key]) {
     const [label,description]=preferenceRows[key];
     const input=el(options?'select':'input',options?'text-input':'');input.setAttribute('aria-label',label);
-    if(options)for(const value of options)input.add(new Option(value,value));
+    if(options)for(const value of options)input.add(new Option(key==='editorMode'?editorModeLabels[value]:value,value));
     else input.type='checkbox';
     input.onchange=()=>void change(key,input.type==='checkbox'?input.checked:key==='musicEnabled'?input.value==='Enabled':input.value);
     const line=row(label,description,input);
@@ -286,7 +287,7 @@ export async function settingsDialog(ctx,initial='Appearance') {
       resetButton(['theme','accent','textSize','density','motion'],'Restore Classic Light, theme-default accent, Standard text, Comfortable density and System motion. Your Home covers are kept.');
     } else if(name==='Editing'){
       group('Documents');preference('editorMode');preference('saveMode');preference('readingWidth');
-      resetButton(['editorMode','saveMode','readingWidth'],'Restore Read mode, automatic saving and Standard reading width.');
+      resetButton(['editorMode','saveMode','readingWidth'],'Restore Live Preview, automatic saving and Standard reading width.');
     } else if(name==='Workspaces'){
       group('Project order');preference('projectSort');panel.append(projectCategorySettings(ctx));
       resetButton(['projectSort'],'Restore Custom Project sorting. Categories, folders, artwork and Project order are kept.');

@@ -7,7 +7,7 @@ const themes = {
 };
 const defaults = {
   theme:'Classic Light', accent:'Theme default', textSize:'Standard', density:'Comfortable', motion:'System',
-  readingWidth:'Standard', editorMode:'read', saveMode:'auto',
+  readingWidth:'Standard', editorMode:'live', saveMode:'auto',
   projectSort:'Custom', homeTaskGrouping:'No grouping', workspaceTaskGrouping:'No grouping', filesPreviewOpen:true
 };
 const choices = {
