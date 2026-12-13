@@ -120,7 +120,7 @@ Product approved the D6 selector, D8 live draft, authoritative save, permission 
 
 ## Phase 7.2 · Document desk
 
-**[DD-3 controls](document-desk-refinement/dd-3/README.md) · Awaiting Product review.** [Original captures](document-desk-refinement/dd-3/Gallery.html) · [Adjustment owners](ui.md#adjust-document-continuity)
+**[DD-3 controls](document-desk-refinement/dd-3/README.md) · [Product approved](document-desk-refinement/dd-3/approval.md).** [Original captures](document-desk-refinement/dd-3/Gallery.html) · [Adjustment owners](ui.md#adjust-document-continuity)
 
 - **MENU-01/03, SEL-03, ICON** · The existing document ellipsis opens three Markdown radio commands with one check. Focus moves independently. Two optional rules separate mode, Save and location actions. Expose the effective shortcut through metadata and an accessible description. Keep the media menu limited to location actions.
 - **BUTTON, COL, TIP-01** · Preserve direct primary Save in Manual. Automatic reserves direct actions for actionable problems. Both policies offer contextual Save. Use the tab slot and its accessible description for routine progress. A selected problem keeps its explanation and applicable resolution commands in the header. Dirty and pending share the dot, recovery and activity warnings share the diamond and failed, uncertain and conflicting writes use the exclamation. Preserve the last dirty view guard.

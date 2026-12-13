@@ -90,7 +90,7 @@ The desk previews the drag until release. An open release saves the adjusted wid
 
 ### Adjust document continuity
 
-[Approved DD-2A guarantees](document-desk-refinement/dd-2a/approval.md) · [DD-2B measurements and trade-offs](document-desk-refinement/dd-2b/README.md) · [Offline review](document-desk-refinement/dd-2b/Gallery.html). Product authorized a local Document Desk convention. [Product approved these dimensions](document-desk-refinement/dd-2b/approval.md). Start with the narrowest owner in this table. [DD-3 controls and measurements](document-desk-refinement/dd-3/README.md) are ready for review. [Compare the compiled headers](document-desk-refinement/dd-3/Gallery.html).
+[Approved DD-2A guarantees](document-desk-refinement/dd-2a/approval.md) · [DD-2B measurements and trade-offs](document-desk-refinement/dd-2b/README.md) · [Offline review](document-desk-refinement/dd-2b/Gallery.html). Product authorized a local Document Desk convention. [Product approved these dimensions](document-desk-refinement/dd-2b/approval.md). Start with the narrowest owner in this table. [DD-3 controls and measurements](document-desk-refinement/dd-3/README.md) have [Product approval](document-desk-refinement/dd-3/approval.md). [Compare the compiled headers](document-desk-refinement/dd-3/Gallery.html).
 
 | Adjustment | Owner and check |
 | --- | --- |
