@@ -1,0 +1,168 @@
+{
+  "prefix": [
+    {
+      "run": 1,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 2,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 3,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 4,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 5,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 6,
+      "status": 0,
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    }
+  ],
+  "observe": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 3,
+        "dragover": 3,
+        "drop": 3,
+        "dragend": 3
+      },
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    },
+    {
+      "run": 2,
+      "status": 0,
+      "trusted": {
+        "dragstart": 3,
+        "dragover": 3,
+        "drop": 3,
+        "dragend": 3
+      },
+      "summary": {
+        "kind": "prefixPassed",
+        "originalWidth": 973.5,
+        "adjusted": 989.484375,
+        "errors": [],
+        "remoteRequests": []
+      }
+    }
+  ],
+  "overflow": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 4,
+        "dragover": 4,
+        "drop": 4,
+        "dragend": 4
+      },
+      "steps": [
+        "opened",
+        "leading reorder after deliberate browsing",
+        "cycle to last",
+        "trailing reorder while scrolled",
+        "right edge split",
+        "cross-pane",
+        "close moved tab",
+        "close split"
+      ],
+      "errors": [],
+      "remoteRequests": [],
+      "summary": {
+        "kind": "overflowPassed"
+      }
+    }
+  ],
+  "directions": [
+    {
+      "run": 1,
+      "status": 0,
+      "trusted": {
+        "dragstart": 9,
+        "dragover": 9,
+        "drop": 9,
+        "dragend": 9
+      },
+      "steps": [
+        "opened",
+        "leading reorder after deliberate browsing",
+        "forward reorder",
+        "backward reorder",
+        "cycle to last",
+        "trailing reorder while scrolled",
+        "right edge split",
+        "cross-pane",
+        "close moved tab",
+        "close split",
+        "bottom edge split",
+        "close bottom by button",
+        "left edge split",
+        "close left by button",
+        "top edge split",
+        "close top by button"
+      ],
+      "errors": [],
+      "remoteRequests": [],
+      "summary": {
+        "kind": "overflowPassed"
+      }
+    }
+  ]
+}

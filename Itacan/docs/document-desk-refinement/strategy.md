@@ -1,6 +1,6 @@
 # Approved implementation sequence
 
-Product approved this sequence on 12 December 2026. Preserve separate implementation and evidence boundaries. [DD-0A is approved](dd-0a/approval.md). [DD-0B is approved](dd-0b/approval.md). A1B is complete. [DD-1 is approved](dd-1/approval.md). [DD-2A continuity is approved](dd-2a/approval.md). [DD-2B presentation is approved](dd-2b/approval.md). [DD-3 is approved](dd-3/approval.md). Only DD-4 is commissioned. The [approved register](decisions.md) supersedes the [investigation proposal](investigation/Strategy.md).
+Product approved this sequence on 12 December 2026. Preserve separate implementation and evidence boundaries. [DD-0A is approved](dd-0a/approval.md). [DD-0B is approved](dd-0b/approval.md). A1B is complete. [DD-1 is approved](dd-1/approval.md). [DD-2A continuity is approved](dd-2a/approval.md). [DD-2B presentation is approved](dd-2b/approval.md). [DD-3 is approved](dd-3/approval.md). [DD-4 is under review](dd-4/README.md). Read remains the initial default. The [approved register](decisions.md) supersedes the [investigation proposal](investigation/Strategy.md).
 
 | Order | Batch | Scope and review boundary |
 |---|---|---|
@@ -10,7 +10,7 @@ Product approved this sequence on 12 December 2026. Preserve separate implementa
 | 4 | DD-2A · Document continuity | C1A, C2A and C4A correctness only. Production `7db3575`. [Controls, tabs and per-view media](dd-2a/Gallery.html) verified. [Native drag initiation](dd-2a/README.md#native-drag-initiation) remains qualified. [Product approval](dd-2a/approval.md) at `ab944dc` covers continuity. Geometry remained provisional. |
 | 5 | DD-2B · Document presentation | C1A–C4A integrated surfaces, scoped selection, path and actions, shared menus and media controls. Production `d7399bb`. [Renderer comparisons and five trials](dd-2b/Gallery.html) and [verification](dd-2b/README.md) approved at `72bfbbd` including all recommended calibrations. The two historical drag-start failures remain open. |
 | 6 | DD-3 · Mode and saving controls | A2C and D2A. Production `62380b7` with Files edge inheritance in `de11875`. [Mode and saving review](dd-3/Gallery.html) and [renderer verification](dd-3/README.md) approved at `1cfb4c9`. |
-| 7 | DD-4 · Live Preview refinement | D1B bounded fidelity with existing foundations. Stop for review if reconstruction is needed. Read remains the initial default until explicit Product acceptance. |
+| 7 | DD-4 · Live Preview refinement | D1B bounded fidelity on existing foundations. [Review the editor](dd-4/Gallery.html) and [eleven assessments](dd-4/README.md). Product acceptance and any separate promotion are pending. |
 | Separate final step | Consolidation and publication | Reconcile evidence, outstanding qualifications, implementation and Product approvals before any separately authorized publication. Keep published main unchanged throughout. |
 
 No phase or approval grants permission to start its successor automatically. Do not start Phase 8.

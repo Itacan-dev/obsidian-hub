@@ -1,0 +1,950 @@
+{
+  "interim": [
+    {
+      "folder": "visual-trial",
+      "appHash": "9f383404f6b6402e2d280a8c3394111bdde2ba1f5ac783f433bd51883ce95897",
+      "cssHash": "931ed4fae9bff2193c881761c28ae92d1f00aae33be274ba213b4ebc26b190fc",
+      "observations": [
+        {
+          "event": "Presentation",
+          "key": "science",
+          "settings": {
+            "theme": "Classic Light",
+            "scheme": "light",
+            "accent": "Theme default",
+            "density": "Comfortable",
+            "textSize": "Standard",
+            "motion": "System",
+            "readingWidth": "Standard"
+          },
+          "panes": [
+            {
+              "file": "Projects/River observatory/Basin model.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 1142,
+                "height": 965,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 1142,
+                "height": 880,
+                "overflow": 0
+              },
+              "body": {
+                "width": 700,
+                "height": 864,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "26px",
+                "22px",
+                "22px"
+              ],
+              "math": 9,
+              "invalid": 0,
+              "links": 0,
+              "tables": [],
+              "images": [],
+              "ink": "rgb(34, 34, 34)",
+              "caret": "rgb(34, 34, 34)",
+              "selection": "rgba(0, 0, 0, 0)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(34, 34, 34) / rgb(255, 255, 255)": {
+                  "ratio": 15.91,
+                  "sample": "Basin model"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "event": "Presentation",
+          "key": "nested",
+          "settings": {
+            "theme": "Classic Dark",
+            "scheme": "dark",
+            "accent": "Theme default",
+            "density": "Compact",
+            "textSize": "Extra large",
+            "motion": "System",
+            "readingWidth": "Standard"
+          },
+          "panes": [
+            {
+              "file": "Projects/River observatory/Discharge records.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 412,
+                "height": 740,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 412,
+                "height": 663,
+                "overflow": 0
+              },
+              "body": {
+                "width": 381,
+                "height": 1096,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px"
+              ],
+              "math": 0,
+              "invalid": 0,
+              "links": 0,
+              "tables": [
+                {
+                  "rows": 4,
+                  "width": 456,
+                  "height": 187,
+                  "overflow": 0,
+                  "wrapper": {
+                    "width": 381,
+                    "height": 234,
+                    "overflow": 91
+                  }
+                }
+              ],
+              "images": [],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "rgba(0, 0, 0, 0)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Discharge records"
+                },
+                "rgb(224, 224, 224) / rgb(40, 40, 40)": {
+                  "ratio": 11.17,
+                  "sample": "js"
+                },
+                "rgb(160, 160, 160) / rgb(40, 40, 40)": {
+                  "ratio": 5.64,
+                  "sample": "js"
+                }
+              }
+            },
+            {
+              "file": "Projects/River observatory/Basin model.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 365,
+                "height": 368,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 365,
+                "height": 291,
+                "overflow": 0
+              },
+              "body": {
+                "width": 334,
+                "height": 1001,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px",
+                "27.8667px"
+              ],
+              "math": 9,
+              "invalid": 0,
+              "links": 0,
+              "tables": [],
+              "images": [],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "rgba(0, 0, 0, 0)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Basin model"
+                }
+              }
+            },
+            {
+              "file": "Projects/River observatory/Field photographs.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 365,
+                "height": 368,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 365,
+                "height": 291,
+                "overflow": 0
+              },
+              "body": {
+                "width": 334,
+                "height": 877,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px"
+              ],
+              "math": 0,
+              "invalid": 0,
+              "links": 3,
+              "tables": [],
+              "images": [
+                {
+                  "natural": [
+                    720,
+                    403
+                  ],
+                  "width": 318,
+                  "height": 178,
+                  "overflow": 0
+                },
+                {
+                  "natural": [
+                    720,
+                    403
+                  ],
+                  "width": 318,
+                  "height": 178,
+                  "overflow": 0
+                }
+              ],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "rgba(0, 0, 0, 0)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Field photographs"
+                },
+                "rgb(195, 167, 255) / rgb(28, 28, 28)": {
+                  "ratio": 8.35,
+                  "sample": "June survey"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "event": "Exact source",
+          "key": "science",
+          "bytes": 584,
+          "sha256": "2268111116a7a5f5c30c2b4a817c2ebc76334ba7b8212461b7edb0d581856535"
+        }
+      ],
+      "shots": [
+        {
+          "name": "science.png",
+          "title": "Basin model",
+          "sha256": "c0149b5c73386cc68fd797a25fc099920a981de91337d567f2f8cea8683ff622",
+          "width": 1440,
+          "height": 1010,
+          "settings": {
+            "theme": "Classic Light",
+            "scheme": "light",
+            "accent": "Theme default",
+            "density": "Comfortable",
+            "textSize": "Standard",
+            "motion": "System",
+            "readingWidth": "Standard"
+          }
+        },
+        {
+          "name": "nested.png",
+          "title": "Three nested panes · Extra large",
+          "sha256": "5be5a673d462aa469336aed289650b76fb569e5195288dbf87683ccc6bcb927c",
+          "width": 1080,
+          "height": 785,
+          "settings": {
+            "theme": "Classic Dark",
+            "scheme": "dark",
+            "accent": "Theme default",
+            "density": "Compact",
+            "textSize": "Extra large",
+            "motion": "System",
+            "readingWidth": "Standard"
+          }
+        }
+      ]
+    },
+    {
+      "folder": "visual-trial2",
+      "appHash": "0dbd49e4af96350937fddacd1ea9af90dc24a4569b101f2cc0876661e77e7a3a",
+      "cssHash": "6f42994c1d548c59d5cf1f18f430c2c93133d52fb53b584f5d9a7d826862ec1a",
+      "observations": [
+        {
+          "event": "Presentation",
+          "key": "science",
+          "settings": {
+            "theme": "Classic Light",
+            "scheme": "light",
+            "accent": "Theme default",
+            "density": "Comfortable",
+            "textSize": "Standard",
+            "motion": "System",
+            "readingWidth": "Standard"
+          },
+          "panes": [
+            {
+              "file": "Projects/River observatory/Basin model.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 1142,
+                "height": 965,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 1142,
+                "height": 880,
+                "overflow": 0
+              },
+              "body": {
+                "width": 700,
+                "height": 864,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "26px",
+                "22px",
+                "22px"
+              ],
+              "inline": [
+                [
+                  48,
+                  36,
+                  0,
+                  0
+                ],
+                [
+                  19,
+                  36,
+                  2,
+                  0
+                ],
+                [
+                  63,
+                  36,
+                  0,
+                  0
+                ],
+                [
+                  31,
+                  36,
+                  0,
+                  1
+                ],
+                [
+                  11,
+                  35,
+                  0,
+                  0
+                ],
+                [
+                  66,
+                  36,
+                  2,
+                  0
+                ]
+              ],
+              "displays": [
+                {
+                  "width": 700,
+                  "height": 115,
+                  "overflow": 0
+                },
+                {
+                  "width": 700,
+                  "height": 68,
+                  "overflow": 0
+                },
+                {
+                  "width": 700,
+                  "height": 80,
+                  "overflow": 0
+                }
+              ],
+              "math": 9,
+              "invalid": 0,
+              "links": 0,
+              "tables": [],
+              "images": [],
+              "ink": "rgb(34, 34, 34)",
+              "caret": "rgb(34, 34, 34)",
+              "selection": "color(srgb 0.396078 0.25098 0.741176 / 0.28)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(34, 34, 34) / rgb(255, 255, 255)": {
+                  "ratio": 15.91,
+                  "sample": "Basin model"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "event": "Presentation",
+          "key": "nested",
+          "settings": {
+            "theme": "Classic Dark",
+            "scheme": "dark",
+            "accent": "Theme default",
+            "density": "Compact",
+            "textSize": "Extra large",
+            "motion": "System",
+            "readingWidth": "Standard"
+          },
+          "panes": [
+            {
+              "file": "Projects/River observatory/Discharge records.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 412,
+                "height": 740,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 412,
+                "height": 663,
+                "overflow": 0
+              },
+              "body": {
+                "width": 381,
+                "height": 1096,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px"
+              ],
+              "inline": [],
+              "displays": [],
+              "math": 0,
+              "invalid": 0,
+              "links": 0,
+              "tables": [
+                {
+                  "rows": 4,
+                  "width": 456,
+                  "height": 187,
+                  "overflow": 0,
+                  "wrapper": {
+                    "width": 381,
+                    "height": 234,
+                    "overflow": 91
+                  }
+                }
+              ],
+              "images": [],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "color(srgb 0.764706 0.654902 1 / 0.28)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Discharge records"
+                },
+                "rgb(224, 224, 224) / rgb(40, 40, 40)": {
+                  "ratio": 11.17,
+                  "sample": "js"
+                },
+                "rgb(160, 160, 160) / rgb(40, 40, 40)": {
+                  "ratio": 5.64,
+                  "sample": "js"
+                }
+              }
+            },
+            {
+              "file": "Projects/River observatory/Basin model.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 365,
+                "height": 368,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 365,
+                "height": 291,
+                "overflow": 0
+              },
+              "body": {
+                "width": 334,
+                "height": 999,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px",
+                "27.8667px"
+              ],
+              "inline": [
+                [
+                  61,
+                  45,
+                  0,
+                  0
+                ],
+                [
+                  24,
+                  45,
+                  2,
+                  0
+                ],
+                [
+                  80,
+                  45,
+                  0,
+                  0
+                ],
+                [
+                  39,
+                  46,
+                  0,
+                  0
+                ],
+                [
+                  14,
+                  45,
+                  0,
+                  0
+                ],
+                [
+                  84,
+                  46,
+                  2,
+                  0
+                ]
+              ],
+              "displays": [
+                {
+                  "width": 334,
+                  "height": 145,
+                  "overflow": 0
+                },
+                {
+                  "width": 334,
+                  "height": 86,
+                  "overflow": 0
+                },
+                {
+                  "width": 334,
+                  "height": 101,
+                  "overflow": 0
+                }
+              ],
+              "math": 9,
+              "invalid": 0,
+              "links": 0,
+              "tables": [],
+              "images": [],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "color(srgb 0.764706 0.654902 1 / 0.28)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Basin model"
+                }
+              }
+            },
+            {
+              "file": "Projects/River observatory/Field photographs.md",
+              "mode": "Live Preview",
+              "pane": {
+                "width": 365,
+                "height": 368,
+                "overflow": 0
+              },
+              "scroller": {
+                "width": 365,
+                "height": 291,
+                "overflow": 0
+              },
+              "body": {
+                "width": 334,
+                "height": 877,
+                "overflow": 0
+              },
+              "scrollTop": 0,
+              "headings": [
+                "32.9333px",
+                "27.8667px"
+              ],
+              "inline": [],
+              "displays": [],
+              "math": 0,
+              "invalid": 0,
+              "links": 3,
+              "tables": [],
+              "images": [
+                {
+                  "natural": [
+                    720,
+                    403
+                  ],
+                  "width": 318,
+                  "height": 178,
+                  "overflow": 0
+                },
+                {
+                  "natural": [
+                    720,
+                    403
+                  ],
+                  "width": 318,
+                  "height": 178,
+                  "overflow": 0
+                }
+              ],
+              "ink": "rgb(224, 224, 224)",
+              "caret": "rgb(224, 224, 224)",
+              "selection": "color(srgb 0.764706 0.654902 1 / 0.28)",
+              "tasks": 0,
+              "syntax": {
+                "rgb(224, 224, 224) / rgb(28, 28, 28)": {
+                  "ratio": 12.91,
+                  "sample": "Field photographs"
+                },
+                "rgb(195, 167, 255) / rgb(28, 28, 28)": {
+                  "ratio": 8.35,
+                  "sample": "June survey"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "event": "Exact source",
+          "key": "science",
+          "bytes": 584,
+          "sha256": "2268111116a7a5f5c30c2b4a817c2ebc76334ba7b8212461b7edb0d581856535"
+        }
+      ],
+      "shots": [
+        {
+          "name": "science.png",
+          "title": "Basin model",
+          "sha256": "ff05f3e71769442fd490bb23835982f338ff09be541db1503802dd0b09d810b8",
+          "width": 1440,
+          "height": 1010,
+          "settings": {
+            "theme": "Classic Light",
+            "scheme": "light",
+            "accent": "Theme default",
+            "density": "Comfortable",
+            "textSize": "Standard",
+            "motion": "System",
+            "readingWidth": "Standard"
+          }
+        },
+        {
+          "name": "nested.png",
+          "title": "Three nested panes · Extra large",
+          "sha256": "6470364c339233fb1ee28a1970c58f8e2837aeb5cfb6f8fc07be2f8226a66374",
+          "width": 1080,
+          "height": 785,
+          "settings": {
+            "theme": "Classic Dark",
+            "scheme": "dark",
+            "accent": "Theme default",
+            "density": "Compact",
+            "textSize": "Extra large",
+            "motion": "System",
+            "readingWidth": "Standard"
+          }
+        }
+      ]
+    }
+  ],
+  "initial": "282153196fd0ef1ab74994a8bcf3f266d9b540a1",
+  "checks": [
+    {
+      "id": "build",
+      "command": "npm.cmd run build",
+      "exit": 0,
+      "ms": 1312
+    },
+    {
+      "id": "domain",
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 4444
+    },
+    {
+      "id": "lab",
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 9438
+    },
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 6224
+    },
+    {
+      "id": "editing",
+      "command": "node test/live-editing.desktop.mjs --evidence <evidence>/editing",
+      "exit": 0,
+      "ms": 13440
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 6775
+    },
+    {
+      "id": "presentation",
+      "command": "node test/desk-presentation.desktop.mjs --evidence <evidence>\\presentation",
+      "exit": 0,
+      "ms": 7832
+    },
+    {
+      "id": "controls",
+      "command": "node test/desk-controls.desktop.mjs --evidence <evidence>\\controls",
+      "exit": 0,
+      "ms": 4459
+    },
+    {
+      "id": "tabs",
+      "command": "node test/desk-tabs.desktop.mjs --reveal --evidence <evidence>\\tabs",
+      "exit": 0,
+      "ms": 3456
+    },
+    {
+      "id": "media",
+      "command": "node test/desk-media.desktop.mjs --hold-action --evidence <evidence>\\media",
+      "exit": 0,
+      "ms": 9127
+    },
+    {
+      "id": "sidebar",
+      "command": "node test/desk-sidebar.desktop.mjs --evidence <evidence>\\sidebar",
+      "exit": 0,
+      "ms": 20033
+    },
+    {
+      "id": "oath",
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence <evidence>\\oath",
+      "exit": 0,
+      "ms": 2843
+    },
+    {
+      "id": "prefix",
+      "command": "node test/desk-drag.desktop.mjs prefix 6 <evidence>\\prefix",
+      "exit": 0,
+      "ms": 24167
+    },
+    {
+      "id": "observe",
+      "command": "node test/desk-drag.desktop.mjs observe 2 <evidence>\\observe",
+      "exit": 0,
+      "ms": 7738
+    },
+    {
+      "id": "overflow",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\overflow",
+      "exit": 0,
+      "ms": 2504
+    },
+    {
+      "id": "directions",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\directions --directions",
+      "exit": 0,
+      "ms": 3146
+    },
+    {
+      "id": "document-saving",
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 34444
+    },
+    {
+      "id": "document-failures",
+      "command": "node test/document-failures.desktop.mjs <evidence>\\failure.jsonl --evidence <evidence>\\faults",
+      "exit": 0,
+      "ms": 8940
+    },
+    {
+      "id": "document-authorization",
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 13137
+    },
+    {
+      "id": "document-relocation",
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 21564
+    },
+    {
+      "id": "move-scope",
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1774
+    },
+    {
+      "id": "rename-back",
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 20985
+    },
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 15514
+    },
+    {
+      "id": "navigation-desktop",
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 6444
+    },
+    {
+      "id": "preset-save",
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 2155
+    },
+    {
+      "id": "commitments",
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2645
+    },
+    {
+      "id": "plan-oath",
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13958
+    },
+    {
+      "id": "calendar",
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 1095
+    },
+    {
+      "id": "recovery",
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 3957
+    },
+    {
+      "id": "manuscript",
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 2160
+    },
+    {
+      "id": "commands",
+      "command": "node test/desk-commands.desktop.mjs --evidence <evidence>\\commands",
+      "exit": 0,
+      "ms": 22622
+    }
+  ],
+  "appHash": "75f0cbcbc31f1868b8c9a11275c9d88a2a069f1b820f4da951d79e535c5296c7",
+  "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+  "firstPass": {
+    "visual": 71,
+    "editing": 129,
+    "access": 24
+  },
+  "edges": [
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 1,
+      "ms": 13169
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 1,
+      "ms": 3286
+    }
+  ],
+  "errorLines": [
+    [
+      "  'Decorations that replace line breaks may not be specified via plugins'",
+      "AssertionError [ERR_ASSERTION]: historical recovery draft"
+    ],
+    [
+      "locator.click: Error: strict mode violation: locator('.source.is-live:visible .cm-content').locator('.live-table [data-href]') resolved to 2 elements:",
+      "    1) <a data-href=\"Observations.md\" title=\"Ctrl+click or Ctrl+Enter to follow · Click to edit\">Table target</a> aka getByText('Table target')",
+      "    2) <a data-href=\"mailto:survey@example.invalid\" title=\"Ctrl+click or Ctrl+Enter to follow · Click to edit\">Mail</a> aka getByText('Mail')"
+    ]
+  ],
+  "launcherMismatch": {
+    "expected": "75f0cbcbc31f1868b8c9a11275c9d88a2a069f1b820f4da951d79e535c5296c7",
+    "served": "ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "reason": "The launcher rebuilt the corrected source while the earlier compiled files were still the comparison baseline."
+  },
+  "corrected": "8297acce52d21385ad1b2190a885df73767e0dab",
+  "repeated": [
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 7452
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 8261
+    }
+  ],
+  "after": {
+    "visual": {
+      "event": "Source boundaries · adjacent markers",
+      "sha256": "16f127df73c616da189b404f521814bab644b40758e34332259946bdbe6417ba",
+      "inspected": {
+        "expressions": [
+          "x",
+          "y"
+        ],
+        "text": "Survey\n\n\n3. ✓ Record the depth\n\n\n• context\n\n\n  [ ] second paragraph\n\n\nAdjacent terms \n𝑥\nx\n𝑦\ny.\n\n",
+        "links": 0,
+        "tasks": 1,
+        "headings": 0
+      },
+      "undo": "21eaf278bd9301490cab0f2254aaddbd5ae1ce3615a9d469650382eda3dd7dee"
+    },
+    "access": {
+      "event": "Modified click followed a linked local JPEG, unsupported table remained literal",
+      "picture": {
+        "alt": "Linked canopy",
+        "src": "/Projects/Review/frames/Tree canopy.jpg",
+        "intrinsic": [
+          720,
+          403
+        ],
+        "rendered": [
+          428.78125,
+          240
+        ],
+        "fits": true
+      },
+      "unsupported": "| [Mail](mailto:survey@example.invalid) | Closed |",
+      "target": "Projects/Review/Observations.md"
+    }
+  }
+}

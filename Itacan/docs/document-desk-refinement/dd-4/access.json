@@ -1,0 +1,724 @@
+{
+  "before": {
+    "before": true,
+    "appHash": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "cssHash": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "trace": [
+      {
+        "event": "Modified click did not follow and unsupported labels had link styling",
+        "links": [
+          "Existing view",
+          "Escaped \\[station\\]",
+          "Section",
+          "Local section",
+          "Through Project",
+          "Missing",
+          "Web",
+          "No resolver",
+          "unfinished"
+        ],
+        "file": "Projects/Review/Index.md",
+        "source": "30af89854be9b3f7083fdbacfd189385e23869ac196ba39fe6f990a0e2c92b44"
+      },
+      {
+        "event": "Unreadable image widgets replaced the corresponding source",
+        "broken": [
+          {
+            "alt": "Missing",
+            "naturalWidth": 0
+          },
+          {
+            "alt": "Broken",
+            "naturalWidth": 0
+          }
+        ],
+        "source": "6421ee978d663af6fe213efd866c0e93aae39038a226aefa3dc63a01d2ec6c90"
+      },
+      {
+        "event": "Delayed image after typing edit",
+        "response": {
+          "file": "Projects/Review/frames/typing.jpg",
+          "status": 200
+        },
+        "visible": "/Projects/Review/frames/typing.jpg",
+        "restored": "cdc83123fd188424c5a815b6daae947ba6e8b606cdf5823da30c502b8d89e4f8"
+      },
+      {
+        "event": "Delayed image after reference edit",
+        "response": {
+          "file": "Projects/Review/frames/reference.jpg",
+          "status": 200
+        },
+        "visible": "/Projects/Review/frames/drop.png",
+        "restored": "0177f3bbec0a1d842fffc6c7028a3bae8ba5fe36325d4a610144f3637df82f54"
+      },
+      {
+        "event": "Delayed image arrived while another tab was active, then loaded on return",
+        "response": {
+          "file": "Projects/Review/frames/tab.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed widget removed during Edit, reloaded in Live Preview",
+        "response": {
+          "file": "Projects/Review/frames/mode.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed image after pane closure",
+        "response": {
+          "file": "Projects/Review/frames/pane.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed image invalidated by fresh Library session",
+        "response": {
+          "file": "Projects/Review/frames/library.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "project",
+        "file": "Projects/Review/Index.md",
+        "heldLink": false,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 26,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Projects/Review/Index.md",
+            "rejected": true
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 14
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "attached",
+        "file": "Resources/Research/Field material/Field notes.md",
+        "heldLink": false,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 0,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 3
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "shell": [],
+    "responses": [
+      {
+        "file": "Projects/Review/frames/absent.jpg",
+        "status": 404
+      },
+      {
+        "file": "Projects/Review/frames/wave.gif",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/bad.png",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/drop.png",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/typing.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/reference.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/tab.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/mode.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/pane.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/library.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      },
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      }
+    ]
+  },
+  "cached": {
+    "before": false,
+    "cachedBefore": true,
+    "appHash": "0dbd49e4af96350937fddacd1ea9af90dc24a4569b101f2cc0876661e77e7a3a",
+    "cssHash": "6f42994c1d548c59d5cf1f18f430c2c93133d52fb53b584f5d9a7d826862ec1a",
+    "trace": [
+      {
+        "event": "Live → Read → Live before revocation, then Read after detachment",
+        "revoked": [
+          {
+            "alt": "Held",
+            "width": 700
+          },
+          {
+            "alt": "Loaded",
+            "width": 700
+          }
+        ]
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "cached",
+        "file": "Projects/Review/Index.md",
+        "heldLink": true,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 0,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 3
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "shell": [],
+    "responses": [
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      }
+    ]
+  },
+  "literal": {
+    "before": false,
+    "cachedBefore": false,
+    "literalBefore": true,
+    "appHash": "544faf15bd1b2dd236da5a276ac9bacf626fe6f5cc45286fb782991d75acb0ab",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "trace": [
+      {
+        "event": "Ctrl+Enter on literal source",
+        "line": "intro: [Key](Observations.md)",
+        "attempts": [
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          }
+        ]
+      },
+      {
+        "event": "Ctrl+Enter on literal source",
+        "line": "> [Raw text](Observations.md)",
+        "attempts": [
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          }
+        ]
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          }
+        ],
+        "responses": 0
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "shell": [],
+    "responses": []
+  },
+  "after": {
+    "before": false,
+    "cachedBefore": false,
+    "literalBefore": false,
+    "appHash": "ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "trace": [
+      {
+        "event": "Modified click on formatted label preserved the existing Edit target",
+        "title": "Observations.md · Ctrl+click or Ctrl+Enter to follow · Click to edit",
+        "source": "30af89854be9b3f7083fdbacfd189385e23869ac196ba39fe6f990a0e2c92b44"
+      },
+      {
+        "event": "Plain click exposed source, Ctrl+Enter followed cross-note heading, same-note fragment visible in Read"
+      },
+      {
+        "event": "Escaped brackets, parentheses and encoded space opened a new Read target",
+        "target": "Projects/Review/Station (2).md"
+      },
+      {
+        "event": "Missing link kept current view, unsupported syntax stayed literal, web invocation intercepted at shell",
+        "missing": "ENOENT: no such file or directory, lstat '<library>\\Projects\\Review\\Absent.md'",
+        "web": "https://example.invalid/field?water=2&soil=3"
+      },
+      {
+        "event": "Link reply after originating view was replaced and reopened did not change selection"
+      },
+      {
+        "event": "Cancelled dirty replacement kept protected draft, undo restored bytes, attached destination retained Project doorway",
+        "attached": "Resources/Research/Field material/Field notes.md",
+        "workspace": "Projects/Review"
+      },
+      {
+        "event": "Same attachment under the ordinary Resource used the Resource doorway",
+        "other": "Resources/Research/Field material/Field index.md",
+        "workspace": "Resources/Research"
+      },
+      {
+        "event": "Local JPEG, PNG and GIF. Invalid bytes, missing, remote and unsupported embeds retained source",
+        "pictures": [
+          {
+            "alt": "Canopy",
+            "src": "/Projects/Review/frames/Tree canopy.jpg",
+            "intrinsic": [
+              720,
+              403
+            ],
+            "rendered": [
+              428.78125,
+              240
+            ],
+            "fits": true
+          },
+          {
+            "alt": "PNG",
+            "src": "/Projects/Review/frames/drop.png",
+            "intrinsic": [
+              1,
+              1
+            ],
+            "rendered": [
+              1,
+              1
+            ],
+            "fits": true
+          },
+          {
+            "alt": "GIF",
+            "src": "/Projects/Review/frames/wave.gif",
+            "intrinsic": [
+              1,
+              1
+            ],
+            "rendered": [
+              1,
+              1
+            ],
+            "fits": true
+          }
+        ],
+        "narrow": {
+          "alt": "Canopy",
+          "src": "/Projects/Review/frames/Tree canopy.jpg",
+          "intrinsic": [
+            720,
+            403
+          ],
+          "rendered": [
+            225,
+            125.9375
+          ],
+          "fits": true
+        },
+        "source": "6421ee978d663af6fe213efd866c0e93aae39038a226aefa3dc63a01d2ec6c90"
+      },
+      {
+        "event": "Ctrl+Enter on literal source",
+        "line": "intro: [Key](Observations.md)",
+        "attempts": []
+      },
+      {
+        "event": "Ctrl+Enter on literal source",
+        "line": "> [Raw text](Observations.md)",
+        "attempts": []
+      },
+      {
+        "event": "Modified click followed a linked local JPEG, unsupported table remained literal",
+        "picture": {
+          "alt": "Linked canopy",
+          "src": "/Projects/Review/frames/Tree canopy.jpg",
+          "intrinsic": [
+            720,
+            403
+          ],
+          "rendered": [
+            428.78125,
+            240
+          ],
+          "fits": true
+        },
+        "unsupported": "| [Mail](mailto:survey@example.invalid) | Closed |",
+        "target": "Projects/Review/Observations.md"
+      },
+      {
+        "event": "Modified click followed title-bearing reference and rendered table links",
+        "target": "Projects/Review/Observations.md",
+        "source": "9b86720ef8a1c2bfbe7ee683d87749ed9c0c7682ac740e6bc6df73a55e1ec35a"
+      },
+      {
+        "event": "Delayed image after typing edit",
+        "response": {
+          "file": "Projects/Review/frames/typing.jpg",
+          "status": 200
+        },
+        "visible": "/Projects/Review/frames/typing.jpg",
+        "restored": "cdc83123fd188424c5a815b6daae947ba6e8b606cdf5823da30c502b8d89e4f8"
+      },
+      {
+        "event": "Delayed image after reference edit",
+        "response": {
+          "file": "Projects/Review/frames/reference.jpg",
+          "status": 200
+        },
+        "visible": "/Projects/Review/frames/drop.png",
+        "restored": "0177f3bbec0a1d842fffc6c7028a3bae8ba5fe36325d4a610144f3637df82f54"
+      },
+      {
+        "event": "Delayed image arrived while another tab was active, then loaded on return",
+        "response": {
+          "file": "Projects/Review/frames/tab.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed widget removed during Edit, reloaded in Live Preview",
+        "response": {
+          "file": "Projects/Review/frames/mode.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed image after pane closure",
+        "response": {
+          "file": "Projects/Review/frames/pane.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Delayed image invalidated by fresh Library session",
+        "response": {
+          "file": "Projects/Review/frames/library.jpg",
+          "status": 200
+        }
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "project",
+        "file": "Projects/Review/Index.md",
+        "heldLink": true,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 0,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Station (2).md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Absent.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field notes.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field notes.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Observations.md",
+            "rejected": false
+          },
+          {
+            "file": "Projects/Review/Index.md",
+            "rejected": true
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 22
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "attached",
+        "file": "Resources/Research/Field material/Field notes.md",
+        "heldLink": true,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 0,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 3
+      },
+      {
+        "event": "Live → Read → Live before revocation, then Read after detachment",
+        "revoked": []
+      },
+      {
+        "event": "Oath detachment while an authorized image response was held",
+        "scope": "cached",
+        "file": "Projects/Review/Index.md",
+        "heldLink": true,
+        "prior": "/Resources/Research/Field material/loaded.jpg",
+        "visibleImages": 0,
+        "status": 403
+      },
+      {
+        "event": "Protocol and IPC paths",
+        "links": [
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": false
+          },
+          {
+            "file": "Resources/Research/Field material/Field index.md",
+            "rejected": true
+          }
+        ],
+        "responses": 3
+      }
+    ],
+    "errors": [],
+    "external": [],
+    "shell": [
+      "https://example.invalid/field?water=2&soil=3"
+    ],
+    "responses": [
+      {
+        "file": "Projects/Review/frames/absent.jpg",
+        "status": 404
+      },
+      {
+        "file": "Projects/Review/frames/bad.png",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/wave.gif",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/drop.png",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/Tree canopy.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/typing.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/reference.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/drop.png",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/tab.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/tab.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/mode.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/mode.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/pane.jpg",
+        "status": 200
+      },
+      {
+        "file": "Projects/Review/frames/library.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      },
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/loaded.jpg",
+        "status": 200
+      },
+      {
+        "file": "Resources/Research/Field material/held.jpg",
+        "status": 403
+      }
+    ]
+  }
+}

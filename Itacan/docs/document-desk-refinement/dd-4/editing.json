@@ -1,0 +1,1255 @@
+{
+  "before": {
+    "beforeBuild": true,
+    "appHash": "479ec7316220a639caac4646f7fcc1f397f699c665032198c0dcc882cb37b901",
+    "cssHash": "0ee23a9f6a9dc31d1c0c6ec6b71f9a60f2dad12f942f406d7ea430efdcb48ac6",
+    "original": {
+      "table": "# River levels\n\n| Reach | July | August |\n| :--- | ---: | ---: |\n| **Upper** | 2.4 | 2.7 |\n| Lower | 4.5 | 4.8 |\n\nDepth in metres. July and August values are medians across six morning visits.\n",
+      "link": "# Station log\n\nSee the [early readings](<Early readings.md>) before calibrating the gauge.\n\nPhotograph the waterline from the same point on the bank each morning.\n",
+      "inline": "# Surface area\n\nA circular cross section has area $A = \\pi r^2$.\n\nUse r for the radius and d for the diameter. Round only the final measurement.\n",
+      "display": "# Integrated flow\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\nThe lower limit is the riverbed. The running integral gives cumulative flow.\n",
+      "image": "# Survey photographs\n\n![Morning light](<Field photographs/Canopy.jpg>)\n\nA visual reference for the sampling route above the east bank.\n",
+      "heading": "# Canopy cover\n\nDaylight records from the north ridge.\n",
+      "emphasis": "# Visibility\n\nThe water was **clear** at every sampling point.\n",
+      "list": "# Field protocol\n\n- Record the time\n- Check the gauge\n- Take a photograph\n",
+      "checklist": "# Morning checks\n\n- [ ] Read the gauge\n- [x] Record air temperature\n  - [ ] Repeat at noon\n",
+      "quote": "# Field diary\n\n> The western bank is dry.\n> The channel has moved since June.\n",
+      "code": "# Units\n\n```python\n# Convert from millimetres\nlevel = 37 / 1000\n\n# $x$ and [scale](unit.md) are examples here\n```\n",
+      "literal": "# Loose references\n\n[[Survey index]] and ![[Station map]] remain field notes.\n"
+    },
+    "expected": {
+      "table": "# River levels\n\n| Reach | July | August |\n| :--- | ---: | ---: |\n| **Upper** | 2.4 | 2.7 |\n| Lower | 4.5 | 4.8 |\n\nDepth in metres. July and August values are medians across six morning visits.\n",
+      "link": "# Station log\n\nSee the [early readings](<Early readings.md>) before calibrating the gauge.\n\nPhotograph the waterline from the same point on the bank each morning.\n",
+      "inline": "# Surface area\n\nA circular cross section has area $A = \\pi r^2$.\n\nUse r for the radius and d for the diameter. Round only the final measurement.\n",
+      "display": "# Integrated flow\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\nThe lower limit is the riverbed. The running integral gives cumulative flow.\n",
+      "image": "# Survey photographs\n\n![Morning light](<Field photographs/Canopy.jpg>)\n\nA visual reference for the sampling route above the east bank.\n",
+      "heading": "# Canopy cover\n\nDaylight records from the north ridge.\n",
+      "emphasis": "# Visibility\n\nThe water was **clear** at every sampling point.\n",
+      "list": "# Field protocol\n\n- Record the time\n- Check the gauge\n- Take a photograph\n",
+      "checklist": "# Morning checks\n\n- [ ] Read the gauge\n- [x] Record air temperature\n  - [ ] Repeat at noon\n",
+      "quote": "# Field diary\n\n> The western bank is dry.\n> The channel has moved since June.\n",
+      "code": "# Units\n\n```python\n# Convert from millimetres\nlevel = 37 / 1000\n\n# $x$ and [scale](unit.md) are examples here\n```\n",
+      "literal": "# Loose references\n\n[[Survey index]] and ![[Station map]] remain field notes.\n"
+    },
+    "shots": [],
+    "observations": [
+      {
+        "id": "table",
+        "event": "Inactive baseline",
+        "count": 0,
+        "selector": "table",
+        "visible": true
+      },
+      {
+        "id": "table",
+        "event": "No presentation write",
+        "editorHash": "0b955bd6435685991ff58df3a892b2e05d11a50ab0bd826c7b5864babee0c530"
+      },
+      {
+        "id": "image",
+        "event": "Inactive baseline",
+        "count": 1,
+        "selector": "img.live-image",
+        "visible": false
+      },
+      {
+        "id": "image",
+        "event": "Pointer entry at widget midpoint",
+        "x": 643.890625,
+        "y": 285.09375,
+        "hit": "IMG"
+      },
+      {
+        "id": "image",
+        "event": "Source at click",
+        "visible": true
+      },
+      {
+        "id": "image",
+        "event": "No presentation write",
+        "editorHash": "e8a3d738ca1f843947bf77394196c53146b35a511ca833dae36274c158d3baf8"
+      },
+      {
+        "id": "display",
+        "event": "Inactive baseline",
+        "count": 1,
+        "selector": ".katex",
+        "visible": true
+      },
+      {
+        "id": "display",
+        "event": "Pointer entry at widget midpoint",
+        "x": 773.5,
+        "y": 227.5859375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "display",
+        "event": "Source at click",
+        "visible": true
+      },
+      {
+        "id": "display",
+        "event": "No presentation write",
+        "editorHash": "457d856cf32936cd43b1d9149c87b36f47f09c3ad414be6c94a959e54c62dc14"
+      },
+      {
+        "id": "inline",
+        "event": "Inactive baseline",
+        "count": 1,
+        "selector": ".katex",
+        "visible": true
+      },
+      {
+        "id": "inline",
+        "event": "Pointer entry at widget midpoint",
+        "x": 691.8828125,
+        "y": 178.09375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "inline",
+        "event": "Source at click",
+        "visible": true
+      },
+      {
+        "id": "inline",
+        "event": "No presentation write",
+        "editorHash": "863cd812e6f5564f3bf541a46769546261792bcff2792fd8b8bf874af4d10002"
+      },
+      {
+        "id": "inline",
+        "event": "Incomplete syntax",
+        "links": 0,
+        "mathErrors": 0,
+        "visibleText": " Surface areaA circular cross section has area A=\\unknownCommandr2A = \\unknownCommand r^2A=\\unknownCommandr2.Use r for the radius and d for the diameter. Round only the final measurement."
+      },
+      {
+        "id": "inline",
+        "event": "Undo baseline edit",
+        "editorHash": "863cd812e6f5564f3bf541a46769546261792bcff2792fd8b8bf874af4d10002"
+      },
+      {
+        "id": "link",
+        "event": "Inactive baseline",
+        "count": 1,
+        "selector": ".live-link",
+        "visible": false
+      },
+      {
+        "id": "link",
+        "event": "Pointer entry at widget midpoint",
+        "x": 535.6953125,
+        "y": 177.59375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "link",
+        "event": "Source at click",
+        "visible": true
+      },
+      {
+        "id": "link",
+        "event": "No presentation write",
+        "editorHash": "a25d1a8df2f6ad41014562f12a42ae553a3c388ccff049b0ca25f0e3bdbe7e3e"
+      },
+      {
+        "id": "link",
+        "event": "Incomplete syntax",
+        "links": 1,
+        "mathErrors": 0,
+        "visibleText": " Station logSee the early readings(<Early readings.md> before calibrating the gauge.Photograph the waterline from the same point on the bank each morning."
+      },
+      {
+        "id": "link",
+        "event": "Undo baseline edit",
+        "editorHash": "a25d1a8df2f6ad41014562f12a42ae553a3c388ccff049b0ca25f0e3bdbe7e3e"
+      },
+      {
+        "id": "literal",
+        "event": "Inactive baseline",
+        "count": 2,
+        "selector": ".live-link",
+        "visible": false
+      },
+      {
+        "id": "literal",
+        "event": "Pointer entry at widget midpoint",
+        "x": 479,
+        "y": 177.59375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "literal",
+        "event": "Source at click",
+        "visible": true
+      },
+      {
+        "id": "literal",
+        "event": "No presentation write",
+        "editorHash": "d86bc4beafacd8927e0037e99a98f7359568e107284a871fe4b8ed66c806ce91"
+      }
+    ],
+    "errors": [],
+    "external": []
+  },
+  "after": {
+    "beforeBuild": false,
+    "appHash": "ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "cssHash": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "original": {
+      "table": "# River levels\n\n| Reach | July | August |\n| :--- | ---: | ---: |\n| **Upper** | 2.4 | 2.7 |\n| Lower | 4.5 | 4.8 |\n\nDepth in metres. July and August values are medians across six morning visits.\n",
+      "link": "# Station log\n\nSee the [early readings](<Early readings.md>) before calibrating the gauge.\n\nPhotograph the waterline from the same point on the bank each morning.\n",
+      "inline": "# Surface area\n\nA circular cross section has area $A = \\pi r^2$.\n\nUse r for the radius and d for the diameter. Round only the final measurement.\n",
+      "display": "# Integrated flow\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^2\\,dt \\\\\n     &= \\frac{x^3}{3}\n\\end{aligned}\n$$\n\nThe lower limit is the riverbed. The running integral gives cumulative flow.\n",
+      "image": "# Survey photographs\n\n![Morning light](<Field photographs/Canopy.jpg>)\n\nA visual reference for the sampling route above the east bank.\n",
+      "heading": "# Canopy cover\n\nDaylight records from the north ridge.\n",
+      "emphasis": "# Visibility\n\nThe water was **clear** at every sampling point.\n",
+      "list": "# Field protocol\n\n- Record the time\n- Check the gauge\n- Take a photograph\n",
+      "checklist": "# Morning checks\n\n- [ ] Read the gauge\n- [x] Record air temperature\n  - [ ] Repeat at noon\n",
+      "quote": "# Field diary\n\n> The western bank is dry.\n> The channel has moved since June.\n",
+      "code": "# Units\n\n```python\n# Convert from millimetres\nlevel = 37 / 1000\n\n# $x$ and [scale](unit.md) are examples here\n```\n",
+      "literal": "# Loose references\n\n[[Survey index]] and ![[Station map]] remain field notes.\n"
+    },
+    "expected": {
+      "table": "# River levels\n\n| Reach | July | August |\n| :--- | ---: | ---: |\n| **Upper** | 3.9 | 2.7 |\n| Lower | 4.5 | 4.8 |\n\nDepth in metres. July and August values are medians across six morning visits.\n",
+      "link": "# Station log\n\nSee the [late readings](<Late readings.md>) before calibrating the gauge.\n\nPhotograph the waterline from the same point on the bank each morning.\n",
+      "inline": "# Surface area\n\nA circular cross section has area $A = \\frac{\\pi d^2}{4}$.\n\nUse r for the radius and d for the diameter. Round only the final measurement.\n",
+      "display": "# Integrated flow\n\n$$\n\\begin{aligned}\nE(x) &= \\int_0^x t^3\\,dt \\\\\n     &= \\frac{x^4}{4}\n\\end{aligned}\n$$\n\nThe lower limit is the riverbed. The running integral gives cumulative flow.\n",
+      "image": "# Survey photographs\n\n![Morning light](<Field photographs/Horizon.jpg>)\n\nA visual reference for the sampling route above the east bank.\n",
+      "heading": "## Canopy cover\n\nDaylight records from the north ridge.\n",
+      "emphasis": "# Visibility\n\nThe water was **turbid** at every sampling point.\n",
+      "list": "# Field protocol\n\n1. Record the time\n- Check the gauge\n- Take a photograph\n",
+      "checklist": "# Morning checks\n\n- [x] Read the gauge\n- [x] Record air temperature\n  - [ ] Repeat at noon\n",
+      "quote": "# Field diary\n\n> > The western bank is dry.\n> The channel has moved since June.\n",
+      "code": "# Units\n\n```text\n# Convert from millimetres\nlevel = 37 / 1000\n\n# $x$ and [scale](unit.md) are examples here\n```\n",
+      "literal": "# Loose references\n\n[[Survey logbook]] and ![[Station map]] remain field notes.\n"
+    },
+    "shots": [
+      {
+        "name": "table-rendered.png",
+        "title": "River levels · inactive",
+        "sha256": "6c8ef4d0562168fa9e1129d9150ce1ca9fbd7280d706d963164e2c627d208947",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "table-source.png",
+        "title": "River levels · pointer entry",
+        "sha256": "768fad77204cc2912586402c53c8c167d5d6b612ecf89047fbadbc4e39e190a9",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "table-edited.png",
+        "title": "River levels · modified Markdown",
+        "sha256": "56f94bc72a085bc49f49092a2ada1f1ce585d0073a72688f7ae432e11d241d23",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "table-undo.png",
+        "title": "River levels · undo with caret at title",
+        "sha256": "2cc26861e07e93b815e5e4fd7599c4fc8fb6c24dd5d3dfcd1a2a2f218cb76374",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "link-rendered.png",
+        "title": "Station log · inactive",
+        "sha256": "4ba23aa6f067912571b130bafb62f896ff33cd866e3709874ff46f5797db2c3b",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "link-source.png",
+        "title": "Station log · pointer entry",
+        "sha256": "11c749b368d512e4ada407450d9ab9fccd8cad69e75dd51c4c9fafa3a4b37add",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "link-edited.png",
+        "title": "Station log · modified Markdown",
+        "sha256": "cbda464d565c9ec628162281c04574360d975eb54d1652feb3d00191486033c9",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "link-undo.png",
+        "title": "Station log · undo with caret at title",
+        "sha256": "544f7f245d283162c77cd7f2fc2f1ba45074fa54a0f28daf6adee20e6c3deb4d",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "inline-rendered.png",
+        "title": "Surface area · inactive",
+        "sha256": "5e09d6a6a2db009b94d864d7f0e8387a850ca355857e18c102e105f7dc2be750",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "inline-source.png",
+        "title": "Surface area · pointer entry",
+        "sha256": "c5661541f6d5041253575022562b8d66d63493015e71fb13ae313788234cfc83",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "inline-edited.png",
+        "title": "Surface area · modified Markdown",
+        "sha256": "188e76c075722c77cc86c850f4524a0353fdeeb39a597406cda0e8837e10298c",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "inline-undo.png",
+        "title": "Surface area · undo with caret at title",
+        "sha256": "40e71d1196cf5983a785d35686c27edfc4a0475be7537c8746159071b8e0a7bf",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "display-rendered.png",
+        "title": "Integrated flow · inactive",
+        "sha256": "676b2f9e652176f62d7e84248e9edc10a9b1162962c33f6caf8ac0071e462796",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "display-source.png",
+        "title": "Integrated flow · pointer entry",
+        "sha256": "acf011c0bc2345bfcb51818352fb54e2df73cc74cafa1b050a45d39d9e4fb405",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "display-edited.png",
+        "title": "Integrated flow · modified Markdown",
+        "sha256": "25770121e224ef7da5d81682caad4ca878a4d63f64e9609a4fba8feec61b7aea",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "display-undo.png",
+        "title": "Integrated flow · undo with caret at title",
+        "sha256": "4503e495c3048f56cd796564501b7d6a67564b3d4813083c11d4640db917ea86",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "image-rendered.png",
+        "title": "Survey photographs · inactive",
+        "sha256": "03c6c366996c1b22e2b07f97e8a6b290ee6dd89dca3b087ca8e4f3d701e52afc",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "image-source.png",
+        "title": "Survey photographs · pointer entry",
+        "sha256": "bcc71ee5284193f4c6359bf0f6f33b4685ce1f33de4ca5ababe2d65ba09eda2f",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "image-edited.png",
+        "title": "Survey photographs · modified Markdown",
+        "sha256": "41811f7b5819a2fabf713e7ec1036c4b478ec7c434210c5704462717cb2dd923",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      },
+      {
+        "name": "image-undo.png",
+        "title": "Survey photographs · undo with caret at title",
+        "sha256": "12c0c3adb2a53fbf97f0d7930bdcc5ffdf817755d23834a0691c7158369711f4",
+        "width": 1280,
+        "height": 840,
+        "settings": {
+          "theme": "Classic Light",
+          "scheme": "light",
+          "accent": "Theme default",
+          "density": "Comfortable",
+          "textSize": "Standard",
+          "motion": "System",
+          "readingWidth": "Standard"
+        }
+      }
+    ],
+    "observations": [
+      {
+        "id": "table",
+        "event": "Original Markdown",
+        "editorHash": "0b955bd6435685991ff58df3a892b2e05d11a50ab0bd826c7b5864babee0c530"
+      },
+      {
+        "id": "table",
+        "event": "Pointer entry at widget midpoint",
+        "x": 773.5,
+        "y": 248.234375,
+        "hit": "TD"
+      },
+      {
+        "id": "table",
+        "event": "Pointer entry and exit without edits",
+        "selector": ".live-table table",
+        "sourceToken": "| :--- | ---: | ---: |"
+      },
+      {
+        "id": "table",
+        "event": "Temporary invalidation",
+        "editorHash": "bd8b9ab76e83609b36930a154812b308fac243b4a507a61c8fa90337e7ae5233"
+      },
+      {
+        "id": "table",
+        "event": "Valid after undo",
+        "replaced": "| :--- | ---: | ---: |",
+        "replacement": "| broken | ---: | ---: |"
+      },
+      {
+        "id": "table",
+        "event": "Vertical movement",
+        "key": "ArrowDown",
+        "revealed": true,
+        "offset": 16,
+        "start": 16,
+        "end": 112
+      },
+      {
+        "id": "table",
+        "event": "Vertical movement",
+        "key": "ArrowUp",
+        "revealed": true,
+        "offset": 91,
+        "start": 16,
+        "end": 112
+      },
+      {
+        "id": "table",
+        "event": "Keyboard range across rendered block",
+        "selectionHash": "cc5ff3c52c6271c9d60eb08bdf6140b3abe9bf535f5a03cae2de54e4d83c2d7e",
+        "length": 98
+      },
+      {
+        "id": "table",
+        "event": "Copied and deleted full block",
+        "editorHash": "09c8601b7a2a6dcb240a34b630d4198e407fc797c25980e9fea252dffc473bf5"
+      },
+      {
+        "id": "table",
+        "event": "Added row and changed alignment, then reverted"
+      },
+      {
+        "id": "table",
+        "event": "Changed with keyboard",
+        "editorHash": "767e9acdd2d1a7bb477e5db5d1508c5f9ede3260e65c885d8eb7ae78074c139a"
+      },
+      {
+        "id": "table",
+        "event": "Undo",
+        "editorHash": "0b955bd6435685991ff58df3a892b2e05d11a50ab0bd826c7b5864babee0c530"
+      },
+      {
+        "id": "table",
+        "event": "Redo",
+        "editorHash": "767e9acdd2d1a7bb477e5db5d1508c5f9ede3260e65c885d8eb7ae78074c139a"
+      },
+      {
+        "id": "table",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "adef51d7693c0b77b60fbd2ce52165a0ae89adedbf9971827eb156eb775e4233",
+        "route": "contextual"
+      },
+      {
+        "id": "link",
+        "event": "Original Markdown",
+        "editorHash": "a25d1a8df2f6ad41014562f12a42ae553a3c388ccff049b0ca25f0e3bdbe7e3e"
+      },
+      {
+        "id": "link",
+        "event": "Pointer entry at widget midpoint",
+        "x": 537.6953125,
+        "y": 198.9375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "link",
+        "event": "Pointer entry and exit without edits",
+        "selector": ".live-link",
+        "sourceToken": "Early readings.md"
+      },
+      {
+        "id": "link",
+        "event": "Temporary invalidation",
+        "editorHash": "c543c34d31da42030ebf0e32cd76c65fe70aaeb5b35d3879d97514915bb265ca"
+      },
+      {
+        "id": "link",
+        "event": "Valid after undo",
+        "replaced": ")",
+        "replacement": ""
+      },
+      {
+        "id": "link",
+        "event": "Changed with keyboard",
+        "editorHash": "09d202347ed6a59174f6a3c99fd0af85c7b3ac183ea30e23b5fae7eb83f08d83"
+      },
+      {
+        "id": "link",
+        "event": "Undo",
+        "editorHash": "a25d1a8df2f6ad41014562f12a42ae553a3c388ccff049b0ca25f0e3bdbe7e3e"
+      },
+      {
+        "id": "link",
+        "event": "Redo",
+        "editorHash": "09d202347ed6a59174f6a3c99fd0af85c7b3ac183ea30e23b5fae7eb83f08d83"
+      },
+      {
+        "id": "link",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "09d202347ed6a59174f6a3c99fd0af85c7b3ac183ea30e23b5fae7eb83f08d83",
+        "route": "keyboard"
+      },
+      {
+        "id": "inline",
+        "event": "Original Markdown",
+        "editorHash": "863cd812e6f5564f3bf541a46769546261792bcff2792fd8b8bf874af4d10002"
+      },
+      {
+        "id": "inline",
+        "event": "Pointer entry at widget midpoint",
+        "x": 694.7109375,
+        "y": 201.4375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "inline",
+        "event": "Pointer entry and exit without edits",
+        "selector": ".live-math .katex",
+        "sourceToken": "\\pi r^2"
+      },
+      {
+        "id": "inline",
+        "event": "Temporary invalidation",
+        "editorHash": "229f80cde451295347196449609cbf0d4a1f5c0d66dcedf792d498802d26edde"
+      },
+      {
+        "id": "inline",
+        "event": "Valid after undo",
+        "replaced": "$",
+        "replacement": ""
+      },
+      {
+        "id": "inline",
+        "event": "Temporary invalidation",
+        "editorHash": "7459e33e7df310bd5432a34d2f15037fab3279f99c46fdb4fb49b9777b96fd72"
+      },
+      {
+        "id": "inline",
+        "event": "Valid after undo",
+        "replaced": "\\pi",
+        "replacement": "\\unknownCommand"
+      },
+      {
+        "id": "inline",
+        "event": "Changed with keyboard",
+        "editorHash": "50986968751106aa4fda31a543122eb4677ccb82be616913c95f977502eaa28c"
+      },
+      {
+        "id": "inline",
+        "event": "Undo",
+        "editorHash": "863cd812e6f5564f3bf541a46769546261792bcff2792fd8b8bf874af4d10002"
+      },
+      {
+        "id": "inline",
+        "event": "Redo",
+        "editorHash": "50986968751106aa4fda31a543122eb4677ccb82be616913c95f977502eaa28c"
+      },
+      {
+        "id": "inline",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "50986968751106aa4fda31a543122eb4677ccb82be616913c95f977502eaa28c",
+        "route": "keyboard"
+      },
+      {
+        "id": "display",
+        "event": "Original Markdown",
+        "editorHash": "457d856cf32936cd43b1d9149c87b36f47f09c3ad414be6c94a959e54c62dc14"
+      },
+      {
+        "id": "display",
+        "event": "Pointer entry at widget midpoint",
+        "x": 773.5,
+        "y": 243.8046875,
+        "hit": "SPAN"
+      },
+      {
+        "id": "display",
+        "event": "Pointer entry and exit without edits",
+        "selector": ".live-display .katex",
+        "sourceToken": "\\begin{aligned}"
+      },
+      {
+        "id": "display",
+        "event": "Temporary invalidation",
+        "editorHash": "33d4a3fef697d9a978a642d1f45731221220e00be115dad2e8f3bdad78d1d394"
+      },
+      {
+        "id": "display",
+        "event": "Valid after undo",
+        "replaced": "$$",
+        "replacement": ""
+      },
+      {
+        "id": "display",
+        "event": "Vertical movement",
+        "key": "ArrowDown",
+        "revealed": true,
+        "offset": 19,
+        "start": 19,
+        "end": 104
+      },
+      {
+        "id": "display",
+        "event": "Vertical movement",
+        "key": "ArrowUp",
+        "revealed": true,
+        "offset": 102,
+        "start": 19,
+        "end": 104
+      },
+      {
+        "id": "display",
+        "event": "Keyboard range across rendered block",
+        "selectionHash": "a37737e41b637aa1f3b111d323533938603c4d08a7a3028fda0ef8cdb042092a",
+        "length": 87
+      },
+      {
+        "id": "display",
+        "event": "Copied and deleted full block",
+        "editorHash": "448a56d84994519f62cf21fb9ac38ea2606d347c3b8dc9ada2101daa09eb043e"
+      },
+      {
+        "id": "display",
+        "event": "Temporary invalidation",
+        "editorHash": "dcd387260bc64a0da8a9fff7a57f5bc98540e23cbe111ce4712245d055a47ae6"
+      },
+      {
+        "id": "display",
+        "event": "Valid after undo",
+        "replaced": "\\int",
+        "replacement": "\\unknownCommand"
+      },
+      {
+        "id": "display",
+        "event": "Changed with keyboard",
+        "editorHash": "bb059b3cec997b30e0efec4d9fb6f567d97820c8c7ea99b31f3138f127d3f452"
+      },
+      {
+        "id": "display",
+        "event": "Undo",
+        "editorHash": "457d856cf32936cd43b1d9149c87b36f47f09c3ad414be6c94a959e54c62dc14"
+      },
+      {
+        "id": "display",
+        "event": "Redo",
+        "editorHash": "bb059b3cec997b30e0efec4d9fb6f567d97820c8c7ea99b31f3138f127d3f452"
+      },
+      {
+        "id": "display",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "40baeea2b6c0a62350da65a9ca5de3d21e09b51bbe8a45fba5a4c082450c091b",
+        "route": "keyboard"
+      },
+      {
+        "id": "image",
+        "event": "Original Markdown",
+        "editorHash": "e8a3d738ca1f843947bf77394196c53146b35a511ca833dae36274c158d3baf8"
+      },
+      {
+        "id": "image",
+        "event": "Pointer entry at widget midpoint",
+        "x": 645.890625,
+        "y": 306.4375,
+        "hit": "IMG"
+      },
+      {
+        "id": "image",
+        "event": "Pointer entry and exit without edits",
+        "selector": "img.live-image",
+        "sourceToken": "Canopy.jpg"
+      },
+      {
+        "id": "image",
+        "event": "Temporary invalidation",
+        "editorHash": "f3bae53e2bbe36b97603911421e323141c7e34a8652b68fc2bcf5695d8a5faf2"
+      },
+      {
+        "id": "image",
+        "event": "Valid after undo",
+        "replaced": ")",
+        "replacement": ""
+      },
+      {
+        "id": "image",
+        "event": "Changed with keyboard",
+        "editorHash": "4b881c79fa501a5c60a4f448705d6fc372e644f92d34601dae566899cca7f2fe"
+      },
+      {
+        "id": "image",
+        "event": "Undo",
+        "editorHash": "e8a3d738ca1f843947bf77394196c53146b35a511ca833dae36274c158d3baf8"
+      },
+      {
+        "id": "image",
+        "event": "Redo",
+        "editorHash": "4b881c79fa501a5c60a4f448705d6fc372e644f92d34601dae566899cca7f2fe"
+      },
+      {
+        "id": "image",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "4b881c79fa501a5c60a4f448705d6fc372e644f92d34601dae566899cca7f2fe",
+        "route": "keyboard"
+      },
+      {
+        "id": "checklist",
+        "event": "Pointer entry at widget midpoint",
+        "x": 438.859375,
+        "y": 199.34375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "checklist",
+        "event": "Pointer opened marker without editing",
+        "editorHash": "975ab97d7d3df57bbadf9713f7dc51df111735f5dd8115c24d30bc15e1a16eac"
+      },
+      {
+        "id": "list",
+        "event": "Pointer entry at widget midpoint",
+        "x": 438.296875,
+        "y": 199.234375,
+        "hit": "SPAN"
+      },
+      {
+        "id": "list",
+        "event": "Pointer opened marker without editing",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "list",
+        "event": "Indented with two spaces",
+        "editorHash": "202881b6247012c3b8b8539f337a2cf20c841a5faf51fe58ed84ed68e9be0165"
+      },
+      {
+        "id": "list",
+        "event": "Indent undone",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "list",
+        "event": "Added list item",
+        "editorHash": "605e40b641983711a47625b1fee9308bd193718f0c1ace3e2227245084e392d2"
+      },
+      {
+        "id": "list",
+        "event": "Removed list item",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "list",
+        "event": "Delete undone",
+        "editorHash": "605e40b641983711a47625b1fee9308bd193718f0c1ace3e2227245084e392d2"
+      },
+      {
+        "id": "list",
+        "event": "Insertion undone",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "literal",
+        "event": "Synthetic plaintext paste",
+        "editorHash": "30245c4120654933dbaae78ffab71eae6b13912e04e69d17a686d345523f081d"
+      },
+      {
+        "id": "literal",
+        "event": "Paste undone",
+        "editorHash": "d86bc4beafacd8927e0037e99a98f7359568e107284a871fe4b8ed66c806ce91"
+      },
+      {
+        "id": "heading",
+        "event": "Original Markdown",
+        "editorHash": "d541e5de642c1adf8156b2e8ef75f6c6abf4a8df606cb9d0e6165155105fa72b"
+      },
+      {
+        "id": "heading",
+        "event": "Replaced # ",
+        "editorHash": "825f119b79f3d882da2768ed70e89698160fc05c73a178ad9a281c8b5854c3a9"
+      },
+      {
+        "id": "heading",
+        "event": "Undo",
+        "editorHash": "d541e5de642c1adf8156b2e8ef75f6c6abf4a8df606cb9d0e6165155105fa72b"
+      },
+      {
+        "id": "heading",
+        "event": "Redo",
+        "editorHash": "825f119b79f3d882da2768ed70e89698160fc05c73a178ad9a281c8b5854c3a9"
+      },
+      {
+        "id": "heading",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "825f119b79f3d882da2768ed70e89698160fc05c73a178ad9a281c8b5854c3a9",
+        "route": "keyboard"
+      },
+      {
+        "id": "emphasis",
+        "event": "Original Markdown",
+        "editorHash": "adb4eaf69886e50ca463389e07058d7bb623765e651c941509cc8f4634989374"
+      },
+      {
+        "id": "emphasis",
+        "event": "Replaced clear",
+        "editorHash": "19dee8bf25e234cb25f9fd24bfe4b52768975d638d468c8f59b7bb69f74708cd"
+      },
+      {
+        "id": "emphasis",
+        "event": "Undo",
+        "editorHash": "adb4eaf69886e50ca463389e07058d7bb623765e651c941509cc8f4634989374"
+      },
+      {
+        "id": "emphasis",
+        "event": "Redo",
+        "editorHash": "19dee8bf25e234cb25f9fd24bfe4b52768975d638d468c8f59b7bb69f74708cd"
+      },
+      {
+        "id": "emphasis",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "19dee8bf25e234cb25f9fd24bfe4b52768975d638d468c8f59b7bb69f74708cd",
+        "route": "keyboard"
+      },
+      {
+        "id": "list",
+        "event": "Original Markdown",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "list",
+        "event": "Replaced - Record",
+        "editorHash": "6ceff851febb2c490d9626aa1793a00d3a7e09ea578ae9f78a054e48dc2c9d4d"
+      },
+      {
+        "id": "list",
+        "event": "Undo",
+        "editorHash": "7f62b7b6cc8bc78b816e9f2f19131f9fcc9035dfbdcf8ee1977055a1f2060e97"
+      },
+      {
+        "id": "list",
+        "event": "Redo",
+        "editorHash": "6ceff851febb2c490d9626aa1793a00d3a7e09ea578ae9f78a054e48dc2c9d4d"
+      },
+      {
+        "id": "list",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "6ceff851febb2c490d9626aa1793a00d3a7e09ea578ae9f78a054e48dc2c9d4d",
+        "route": "keyboard"
+      },
+      {
+        "id": "checklist",
+        "event": "Original Markdown",
+        "editorHash": "975ab97d7d3df57bbadf9713f7dc51df111735f5dd8115c24d30bc15e1a16eac"
+      },
+      {
+        "id": "checklist",
+        "event": "Replaced  ",
+        "editorHash": "b6a0fd1f3c4750a46b08423a61bcbe1c01f5ecd7b7f5288f040f878664405c64"
+      },
+      {
+        "id": "checklist",
+        "event": "Undo",
+        "editorHash": "975ab97d7d3df57bbadf9713f7dc51df111735f5dd8115c24d30bc15e1a16eac"
+      },
+      {
+        "id": "checklist",
+        "event": "Redo",
+        "editorHash": "b6a0fd1f3c4750a46b08423a61bcbe1c01f5ecd7b7f5288f040f878664405c64"
+      },
+      {
+        "id": "checklist",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "b6a0fd1f3c4750a46b08423a61bcbe1c01f5ecd7b7f5288f040f878664405c64",
+        "route": "keyboard"
+      },
+      {
+        "id": "quote",
+        "event": "Original Markdown",
+        "editorHash": "0f5a453fb12495e54a439606ae81c30722a5bdfee38848fa0d3fa2b25c7be19f"
+      },
+      {
+        "id": "quote",
+        "event": "Replaced > The",
+        "editorHash": "af16ed204330e2a5b8e79db2e35f81e65191e9b153fc74f062cc638721793723"
+      },
+      {
+        "id": "quote",
+        "event": "Undo",
+        "editorHash": "0f5a453fb12495e54a439606ae81c30722a5bdfee38848fa0d3fa2b25c7be19f"
+      },
+      {
+        "id": "quote",
+        "event": "Redo",
+        "editorHash": "af16ed204330e2a5b8e79db2e35f81e65191e9b153fc74f062cc638721793723"
+      },
+      {
+        "id": "quote",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "af16ed204330e2a5b8e79db2e35f81e65191e9b153fc74f062cc638721793723",
+        "route": "keyboard"
+      },
+      {
+        "id": "code",
+        "event": "Original Markdown",
+        "editorHash": "0a81c90425202c32d05075c6571b771751ff1e79a6bc26ba723d213b086c1d6c"
+      },
+      {
+        "id": "code",
+        "event": "Replaced python",
+        "editorHash": "624deb9cedaf4482b41765bf9bd81afd307ab9e402c4997639477b009d2e1d82"
+      },
+      {
+        "id": "code",
+        "event": "Undo",
+        "editorHash": "0a81c90425202c32d05075c6571b771751ff1e79a6bc26ba723d213b086c1d6c"
+      },
+      {
+        "id": "code",
+        "event": "Redo",
+        "editorHash": "624deb9cedaf4482b41765bf9bd81afd307ab9e402c4997639477b009d2e1d82"
+      },
+      {
+        "id": "code",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "624deb9cedaf4482b41765bf9bd81afd307ab9e402c4997639477b009d2e1d82",
+        "route": "keyboard"
+      },
+      {
+        "id": "literal",
+        "event": "Original Markdown",
+        "editorHash": "d86bc4beafacd8927e0037e99a98f7359568e107284a871fe4b8ed66c806ce91"
+      },
+      {
+        "id": "literal",
+        "event": "Replaced index",
+        "editorHash": "fbffe4893230c8086b6463ec78983ae1ddbce648974d5f1b4792abc90464a6de"
+      },
+      {
+        "id": "literal",
+        "event": "Undo",
+        "editorHash": "d86bc4beafacd8927e0037e99a98f7359568e107284a871fe4b8ed66c806ce91"
+      },
+      {
+        "id": "literal",
+        "event": "Redo",
+        "editorHash": "fbffe4893230c8086b6463ec78983ae1ddbce648974d5f1b4792abc90464a6de"
+      },
+      {
+        "id": "literal",
+        "event": "Exact bytes after Manual Save",
+        "diskHash": "fbffe4893230c8086b6463ec78983ae1ddbce648974d5f1b4792abc90464a6de",
+        "route": "keyboard"
+      },
+      {
+        "id": "table",
+        "event": "Reopened in Live Preview",
+        "editorHash": "767e9acdd2d1a7bb477e5db5d1508c5f9ede3260e65c885d8eb7ae78074c139a"
+      },
+      {
+        "id": "table",
+        "event": "Exact bytes after restart",
+        "diskHash": "adef51d7693c0b77b60fbd2ce52165a0ae89adedbf9971827eb156eb775e4233"
+      },
+      {
+        "id": "link",
+        "event": "Reopened in Live Preview",
+        "editorHash": "09d202347ed6a59174f6a3c99fd0af85c7b3ac183ea30e23b5fae7eb83f08d83"
+      },
+      {
+        "id": "link",
+        "event": "Exact bytes after restart",
+        "diskHash": "09d202347ed6a59174f6a3c99fd0af85c7b3ac183ea30e23b5fae7eb83f08d83"
+      },
+      {
+        "id": "inline",
+        "event": "Reopened in Live Preview",
+        "editorHash": "50986968751106aa4fda31a543122eb4677ccb82be616913c95f977502eaa28c"
+      },
+      {
+        "id": "inline",
+        "event": "Exact bytes after restart",
+        "diskHash": "50986968751106aa4fda31a543122eb4677ccb82be616913c95f977502eaa28c"
+      },
+      {
+        "id": "display",
+        "event": "Reopened in Live Preview",
+        "editorHash": "bb059b3cec997b30e0efec4d9fb6f567d97820c8c7ea99b31f3138f127d3f452"
+      },
+      {
+        "id": "display",
+        "event": "Exact bytes after restart",
+        "diskHash": "40baeea2b6c0a62350da65a9ca5de3d21e09b51bbe8a45fba5a4c082450c091b"
+      },
+      {
+        "id": "image",
+        "event": "Reopened in Live Preview",
+        "editorHash": "4b881c79fa501a5c60a4f448705d6fc372e644f92d34601dae566899cca7f2fe"
+      },
+      {
+        "id": "image",
+        "event": "Exact bytes after restart",
+        "diskHash": "4b881c79fa501a5c60a4f448705d6fc372e644f92d34601dae566899cca7f2fe"
+      },
+      {
+        "id": "heading",
+        "event": "Reopened in Live Preview",
+        "editorHash": "825f119b79f3d882da2768ed70e89698160fc05c73a178ad9a281c8b5854c3a9"
+      },
+      {
+        "id": "heading",
+        "event": "Exact bytes after restart",
+        "diskHash": "825f119b79f3d882da2768ed70e89698160fc05c73a178ad9a281c8b5854c3a9"
+      },
+      {
+        "id": "emphasis",
+        "event": "Reopened in Live Preview",
+        "editorHash": "19dee8bf25e234cb25f9fd24bfe4b52768975d638d468c8f59b7bb69f74708cd"
+      },
+      {
+        "id": "emphasis",
+        "event": "Exact bytes after restart",
+        "diskHash": "19dee8bf25e234cb25f9fd24bfe4b52768975d638d468c8f59b7bb69f74708cd"
+      },
+      {
+        "id": "list",
+        "event": "Reopened in Live Preview",
+        "editorHash": "6ceff851febb2c490d9626aa1793a00d3a7e09ea578ae9f78a054e48dc2c9d4d"
+      },
+      {
+        "id": "list",
+        "event": "Exact bytes after restart",
+        "diskHash": "6ceff851febb2c490d9626aa1793a00d3a7e09ea578ae9f78a054e48dc2c9d4d"
+      },
+      {
+        "id": "checklist",
+        "event": "Reopened in Live Preview",
+        "editorHash": "b6a0fd1f3c4750a46b08423a61bcbe1c01f5ecd7b7f5288f040f878664405c64"
+      },
+      {
+        "id": "checklist",
+        "event": "Exact bytes after restart",
+        "diskHash": "b6a0fd1f3c4750a46b08423a61bcbe1c01f5ecd7b7f5288f040f878664405c64"
+      },
+      {
+        "id": "quote",
+        "event": "Reopened in Live Preview",
+        "editorHash": "af16ed204330e2a5b8e79db2e35f81e65191e9b153fc74f062cc638721793723"
+      },
+      {
+        "id": "quote",
+        "event": "Exact bytes after restart",
+        "diskHash": "af16ed204330e2a5b8e79db2e35f81e65191e9b153fc74f062cc638721793723"
+      },
+      {
+        "id": "code",
+        "event": "Reopened in Live Preview",
+        "editorHash": "624deb9cedaf4482b41765bf9bd81afd307ab9e402c4997639477b009d2e1d82"
+      },
+      {
+        "id": "code",
+        "event": "Exact bytes after restart",
+        "diskHash": "624deb9cedaf4482b41765bf9bd81afd307ab9e402c4997639477b009d2e1d82"
+      },
+      {
+        "id": "literal",
+        "event": "Reopened in Live Preview",
+        "editorHash": "fbffe4893230c8086b6463ec78983ae1ddbce648974d5f1b4792abc90464a6de"
+      },
+      {
+        "id": "literal",
+        "event": "Exact bytes after restart",
+        "diskHash": "fbffe4893230c8086b6463ec78983ae1ddbce648974d5f1b4792abc90464a6de"
+      }
+    ],
+    "errors": [],
+    "external": []
+  }
+}

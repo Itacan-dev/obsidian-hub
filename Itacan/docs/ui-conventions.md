@@ -120,6 +120,8 @@ Product approved the D6 selector, D8 live draft, authoritative save, permission 
 
 ## Phase 7.2 · Document desk
 
+**[DD-4 Live Preview](document-desk-refinement/dd-4/README.md) · awaiting Product review.** [Comparisons](document-desk-refinement/dd-4/Gallery.html) · [Scoped adjustments](ui.md#adjust-live-preview). In Live Preview a caret or selection reveals intersecting Markdown. Plain click edits. Ctrl+click follows a supported link and Ctrl+Enter follows from its source on Windows. The link carries the gesture hint. Rendered blocks open at their source boundary. Wide content scrolls locally. Check marks are text indicators. Preserve literal fallbacks, theme ink, ordinary keyboard selection and the one shared document history. This convention is confined to Live Preview. Read remains the initial default.
+
 **[DD-3 controls](document-desk-refinement/dd-3/README.md) · [Product approved](document-desk-refinement/dd-3/approval.md).** [Original captures](document-desk-refinement/dd-3/Gallery.html) · [Adjustment owners](ui.md#adjust-document-continuity)
 
 - **MENU-01/03, SEL-03, ICON** · The existing document ellipsis opens three Markdown radio commands with one check. Focus moves independently. Two optional rules separate mode, Save and location actions. Expose the effective shortcut through metadata and an accessible description. Keep the media menu limited to location actions.

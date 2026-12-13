@@ -1,0 +1,446 @@
+{
+  "baseline": "1cfb4c94188cc63bb4917f559876ba60674c5df7",
+  "priorProduction": "de1187597708073b028765be2ce931993b3b1132",
+  "approval": "68b2e26998a40dc84c1ce3be04c6678788ee502f",
+  "initial": "282153196fd0ef1ab74994a8bcf3f266d9b540a1",
+  "production": "8297acce52d21385ad1b2190a885df73767e0dab",
+  "published": "62d2c63627e53040ea492696ad6f7e91fd237659",
+  "trees": {
+    "main": "10a7626369e9e78a9ea6400d7ec3f1c90878a097",
+    "contracts": "d0655f24450cc78d706f61bbfecca5111ec8e248",
+    "renderer": "fcd36a1e36b6269f8c0f67fc1ac6d5fd5a6b22b9"
+  },
+  "counts": {
+    "main": 28,
+    "contracts": 9,
+    "renderer": 97
+  },
+  "artifacts": {
+    "build/app/public/app.js": "ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "build/app/public/chunks/desk-6CWUAKOX.js": "9a3e5d254d2e903a36b8758ad7edfa194fb69f5b9c41546cca99fa91caf5192f",
+    "build/app/public/chunks/chunk-I2QVVAAR.js": "fcc73105fefed91058331665b8ad60bfdda20f40b8509fd362049c8a9755247b",
+    "build/app/public/chunks/chunk-YTL22GS2.js": "f18e6a4e0fc141673280fb6c47a42e387894855b43ecf0db5592dd3beb2b2faa",
+    "build/app/public/app.css": "18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "build/app/main/app.cjs": "89c4ebbc3862ef98efb0669fa2242c77533d5ec608d5e4d5d352514f81f9a681",
+    "build/app/main/work.cjs": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6",
+    "build/app/public/index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "outputs": 82,
+  "platform": "win32",
+  "arch": "x64",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "checks": [
+    {
+      "id": "build",
+      "command": "npm.cmd run build",
+      "exit": 0,
+      "ms": 1273
+    },
+    {
+      "id": "domain",
+      "command": "npm.cmd test",
+      "exit": 0,
+      "ms": 3981
+    },
+    {
+      "id": "lab",
+      "command": "npm.cmd run test:design-lab",
+      "exit": 0,
+      "ms": 9073
+    },
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 6007
+    },
+    {
+      "id": "editing",
+      "command": "node test/live-editing.desktop.mjs --evidence <evidence>/editing",
+      "exit": 0,
+      "ms": 12749
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 6861
+    },
+    {
+      "id": "presentation",
+      "command": "node test/desk-presentation.desktop.mjs --evidence <evidence>\\presentation",
+      "exit": 0,
+      "ms": 7607
+    },
+    {
+      "id": "controls",
+      "command": "node test/desk-controls.desktop.mjs --evidence <evidence>\\controls",
+      "exit": 0,
+      "ms": 4486
+    },
+    {
+      "id": "tabs",
+      "command": "node test/desk-tabs.desktop.mjs --reveal --evidence <evidence>\\tabs",
+      "exit": 0,
+      "ms": 3014
+    },
+    {
+      "id": "media",
+      "command": "node test/desk-media.desktop.mjs --hold-action --evidence <evidence>\\media",
+      "exit": 0,
+      "ms": 8864
+    },
+    {
+      "id": "sidebar",
+      "command": "node test/desk-sidebar.desktop.mjs --evidence <evidence>\\sidebar",
+      "exit": 0,
+      "ms": 19136
+    },
+    {
+      "id": "oath",
+      "command": "node test/desk-sidebar.desktop.mjs --oath --evidence <evidence>\\oath",
+      "exit": 0,
+      "ms": 2478
+    },
+    {
+      "id": "prefix",
+      "command": "node test/desk-drag.desktop.mjs prefix 6 <evidence>\\prefix",
+      "exit": 0,
+      "ms": 22823
+    },
+    {
+      "id": "observe",
+      "command": "node test/desk-drag.desktop.mjs observe 2 <evidence>\\observe",
+      "exit": 0,
+      "ms": 7492
+    },
+    {
+      "id": "overflow",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\overflow",
+      "exit": 0,
+      "ms": 2325
+    },
+    {
+      "id": "directions",
+      "command": "node test/desk-drag.desktop.mjs overflow 1 <evidence>\\directions --directions",
+      "exit": 0,
+      "ms": 2869
+    },
+    {
+      "id": "document-saving",
+      "command": "node test/document-saving.desktop.mjs",
+      "exit": 0,
+      "ms": 34429
+    },
+    {
+      "id": "document-failures",
+      "command": "node test/document-failures.desktop.mjs <evidence>\\failure.jsonl --evidence <evidence>\\faults",
+      "exit": 0,
+      "ms": 8389
+    },
+    {
+      "id": "document-authorization",
+      "command": "node test/document-authorization.desktop.mjs",
+      "exit": 0,
+      "ms": 11057
+    },
+    {
+      "id": "document-relocation",
+      "command": "node test/document-relocation.desktop.mjs",
+      "exit": 0,
+      "ms": 16453
+    },
+    {
+      "id": "move-scope",
+      "command": "node test/move-scope.desktop.mjs",
+      "exit": 0,
+      "ms": 1649
+    },
+    {
+      "id": "rename-back",
+      "command": "node test/rename-back.mjs --long",
+      "exit": 0,
+      "ms": 20961
+    },
+    {
+      "id": "desktop",
+      "command": "node test/desktop.mjs",
+      "exit": 0,
+      "ms": 16221
+    },
+    {
+      "id": "navigation-desktop",
+      "command": "node test/navigation-desktop.mjs",
+      "exit": 0,
+      "ms": 6583
+    },
+    {
+      "id": "preset-save",
+      "command": "node test/preset-save.desktop.mjs",
+      "exit": 0,
+      "ms": 2194
+    },
+    {
+      "id": "commitments",
+      "command": "node test/commitments.desktop.mjs",
+      "exit": 0,
+      "ms": 2749
+    },
+    {
+      "id": "plan-oath",
+      "command": "node test/plan-oath.desktop.mjs",
+      "exit": 0,
+      "ms": 13690
+    },
+    {
+      "id": "calendar",
+      "command": "node test/calendar.desktop.mjs",
+      "exit": 0,
+      "ms": 994
+    },
+    {
+      "id": "recovery",
+      "command": "node test/recovery.desktop.mjs",
+      "exit": 0,
+      "ms": 3891
+    },
+    {
+      "id": "manuscript",
+      "command": "node test/manuscript.desktop.mjs",
+      "exit": 0,
+      "ms": 2104
+    },
+    {
+      "id": "commands",
+      "command": "node test/desk-commands.desktop.mjs --evidence <evidence>\\commands",
+      "exit": 0,
+      "ms": 22549
+    }
+  ],
+  "matching": [
+    {
+      "id": "sidebar",
+      "count": 25,
+      "sameTrace": true
+    },
+    {
+      "id": "oath",
+      "count": 2,
+      "sameTrace": true
+    }
+  ],
+  "results": {
+    "build": "> node scripts/build.mjs",
+    "domain": 149,
+    "lab": 120,
+    "visual": "PASS 72 observations, 19 captures ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "editing": "PASS 129 observations, 20 captures ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "access": "PASS 25 observations ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "presentation": "PASS 60 observations, 20 captures 18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "controls": "PASS 37 observations, 9 captures 18fab83d1f51d8fb862dd7327982825b93c96f0934870b1bd85ea65b79f305ca",
+    "tabs": "PASS DD-2A 30 observations",
+    "media": "PASS after 15 4",
+    "sidebar": "PASS 25 records 24 captures ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "oath": "PASS 2 records 1 captures ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41",
+    "prefix": "6 completed runs",
+    "observe": "2 completed runs",
+    "overflow": "1 completed runs",
+    "directions": "1 completed runs",
+    "document-saving": 11,
+    "document-failures": 50,
+    "document-authorization": 25,
+    "document-relocation": 6,
+    "move-scope": 13,
+    "rename-back": 11,
+    "desktop": "Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {\n  launchToHome: 285,\n  openWorkspace: 44,\n  switchTab: 46,\n  openQuickAdd: 17,\n  openPlan: 61,\n  completeTask: 49,\n  restoreTwoPanes: 48,\n  openProgress: 21,\n  openStatistics: 56,\n  openDocument: 84\n}",
+    "navigation-desktop": "Verified relocated shared folders, mixed preferences, local audio, screen geometry, portable covers, sample-copy onboarding and keyboard focus. Layouts: [{\"client\":744,\"columns\":1,\"pageWidth\":744,\"navWidth\":386.875},{\"client\":1304,\"columns\":3,\"pageWidth\":1304,\"navWidth\":386.875}]",
+    "preset-save": 1,
+    "commitments": "Passed shared image/PDF task source, relink, retained roadmap data, immediate Regular Oath, scoped History and deliberate Break.",
+    "plan-oath": "Completed Plan and Oath workflow",
+    "calendar": "Passed event create, edit, persistent identity and stale deletion through the built bridge.\nPassed session isolation, fulfilled Oath inspection, denied writes, scoped tasks and release.\nPassed library return and native Home Calendar with zero renderer errors.",
+    "recovery": "Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 879, filename: 213, repeatBody: 839, repeatFilename: 211 }",
+    "manuscript": "Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 384 ms; input through two mounted panes 17 ms. Cross-pane undo and independent scrolling passed.",
+    "commands": "PASS 102 observations, 26 captures ca1703c480a76c3ec6d7c42ea116a16c64fa5cabe14c605af2b414eaef8aeb41"
+  },
+  "renameBack": [
+    {
+      "n": 1,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 1,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 2,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": false,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 3,
+      "edit": true,
+      "name": "Fresh.md",
+      "wait": 0,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 4,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 1500,
+      "result": "ok",
+      "reopen": "ok"
+    },
+    {
+      "n": 5,
+      "edit": true,
+      "name": "Alpha.md",
+      "wait": 18000,
+      "result": "ok",
+      "reopen": "ok"
+    }
+  ],
+  "launcher": "docs/calendar-refinement/cal-4/launcher.ps1 -OutDirectory <evidence>",
+  "additional": [
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 7452
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 8261
+    },
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 6030
+    },
+    {
+      "id": "visual",
+      "command": "node test/desk-live.desktop.mjs --evidence <evidence>/visual",
+      "exit": 0,
+      "ms": 5856
+    },
+    {
+      "id": "access",
+      "command": "node test/live-access.desktop.mjs --evidence <evidence>/access",
+      "exit": 0,
+      "ms": 6569
+    }
+  ],
+  "supplemental": {
+    "event": "Heading levels, indented code example and nested image table",
+    "source": "Heading inventory\n\n# Section #\n## Section\n### Section\n#### Section\n##### Section\n###### Section\n\nSetext one\n===\n\nSetext two\n---\n\n~~~\n    # example $x$ [label](other.md)\n~~~\n\n| Item | Reading |\n| --- | --- |\n| ![Nested](Plates/West%20bank.jpg) | 3 |",
+    "hierarchy": {
+      "headings": [
+        [
+          "1",
+          "26px",
+          "Section "
+        ],
+        [
+          "2",
+          "22px",
+          "Section"
+        ],
+        [
+          "3",
+          "18px",
+          "Section"
+        ],
+        [
+          "4",
+          "16px",
+          "Section"
+        ],
+        [
+          "5",
+          "16px",
+          "Section"
+        ],
+        [
+          "6",
+          "16px",
+          "Section"
+        ],
+        [
+          "1",
+          "26px",
+          "Setext one"
+        ],
+        [
+          "2",
+          "22px",
+          "Setext two"
+        ]
+      ],
+      "example": 0,
+      "code": true,
+      "table": true
+    },
+    "undo": "21eaf278bd9301490cab0f2254aaddbd5ae1ce3615a9d469650382eda3dd7dee"
+  },
+  "fixtureHashes": {
+    "test/desk-live.desktop.mjs": "318d07a5e87f16d3996d2a1a6608ccdbca8a674f5bdceb5e88d74e8f544828cc",
+    "test/live-editing.desktop.mjs": "4186e4fc9336078159dd44c9c89e6944d4bfc72cb9370fed9e7e3013adf3d845",
+    "test/live-access.desktop.mjs": "dbb0efb45b87d07cbba3fbe487a587eede6a573f2ea8641693354db9507dd314"
+  }
+}
