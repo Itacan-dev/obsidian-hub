@@ -153,6 +153,14 @@
   .rail-panels .tree-rows {margin-inline:var(--s1);}
   .rail-navigation #navigation {flex-direction:column;gap:2px;}
 }
+/* At minimum rail widths let the two icon targets use the header insets.
+   Keep the action pair aligned at its normal trailing edge on the next line. */
+@container rail-panels (inline-size < 12em) {
+  .rail-panels .panel-header-row:has(.panel-switcher) {margin-inline:0;}
+  .rail-panels .panel-switcher {gap:0;}
+  .rail-panels .panel-switcher .button > span {margin-inline:calc(0px - var(--s1)) var(--s1);}
+  .rail-panels .panel-switcher + .panel-actions {margin-inline-end:var(--panel-header-top);}
+}
 @container rail-panels (inline-size < 8em) {
   .rail-panels .tree-rows {margin-inline:0;}
 }

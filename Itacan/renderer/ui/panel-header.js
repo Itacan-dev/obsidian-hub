@@ -4,6 +4,36 @@ export function panelCreate(label,run){
   return quietIconCommand(label,'add',run);
 }
 
+// Hosts supply ordered destinations and own expansion, focus and restoration.
+export function panelSwitcher(entries,request) {
+  const strip=el('nav','panel-switcher');
+  strip.setAttribute('aria-label','Expanded panels');
+  const switches=new Map();
+  for(const entry of entries){
+    const control=quietIconCommand(entry.name,'panel'+entry.name,()=>request(entry.name));
+    switches.set(entry,control);
+    strip.append(control);
+  }
+  strip.addEventListener('keydown',event=>{
+    const buttons=[...switches.values()],index=buttons.indexOf(event.target);
+    if(index<0)return;
+    const destination={Home:0,End:buttons.length-1,ArrowRight:(index+1)%buttons.length,
+      ArrowLeft:(index-1+buttons.length)%buttons.length}[event.key];
+    if(destination!==undefined){event.preventDefault();buttons[destination].focus({preventScroll:true});}
+  });
+  function select(current){
+    for (const [entry,control] of switches){
+      control.querySelector('span')?.remove();
+      if (entry===current){
+        control.append(el('span','',entry.name));
+        control.setAttribute('aria-current','true');
+      } else control.removeAttribute('aria-current');
+    }
+    return switches.get(current);
+  }
+  return {strip,select};
+}
+
 // Feature owners pass live controls. Reflow never replaces a focused button.
 export function panelHeader(panel,{title=panel,identity,center,create,expand,expanded=false}={}) {
   const root=el('header','panel-header');
@@ -37,7 +67,7 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
     for(const node of [row,left,center,actions]) if(row.contains(node)) resize.observe(node);
   }
   let toggle,request;
-  function setExpansion({identity:strip,expanded=false,toggle:callback}){
+  function setIdentity(strip){
     const next=strip || compactIdentity;
     if(left!==next){
       resize?.unobserve(left);
@@ -45,6 +75,9 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
       left.replaceWith(next);left=next;
       resize?.observe(left);
     }
+  }
+  function setExpansion({identity,expanded=false,toggle:callback}){
+    setIdentity(identity);
     request=callback;
     if(!toggle){
       toggle=quietIconCommand('Expand '+title,'expandPanel',()=>request());
@@ -61,5 +94,5 @@ export function panelHeader(panel,{title=panel,identity,center,create,expand,exp
     return toggle;
   }
   if(expand) setExpansion({identity,expanded,toggle:expand});
-  return {root,setExpansion,dispose:()=>resize?.disconnect()};
+  return {root,setIdentity,setExpansion,dispose:()=>resize?.disconnect()};
 }

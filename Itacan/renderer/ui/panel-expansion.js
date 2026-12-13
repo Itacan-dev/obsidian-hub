@@ -1,4 +1,4 @@
-import {el,quietIconCommand} from './elements.js';
+import {panelSwitcher} from './panel-header.js';
 
 // WAAPI reports the translated border box; its visible extent also includes the current clip.
 function visibleBox(panel) {
@@ -35,9 +35,7 @@ export function panelExpansion(grid,entries) {
   const media=matchMedia('(prefers-reduced-motion: reduce)');
   const view=()=>grid.closest('#view');
   const reduced=()=>document.documentElement.dataset.motion==='Reduced' || media.matches;
-  const strip=el('nav','panel-switcher');
-  strip.setAttribute('aria-label','Expanded panels');
-  const switches=new Map();
+  const {strip,select}=panelSwitcher(entries,request);
   let active=null, motion=null, disposed=false, compactScroll=0;
   grid.classList.add('panel-expansion');
 
@@ -45,28 +43,7 @@ export function panelExpansion(grid,entries) {
     return entry.header.setExpansion({identity:expanded?strip:null,expanded,
       toggle:()=>request(active===entry?null:entry.name)});
   }
-  for(const entry of entries){
-    const control=quietIconCommand(entry.name,'panel'+entry.name,()=>request(entry.name));
-    switches.set(entry,control);
-    strip.append(control);
-    header(entry,false);
-  }
-  strip.addEventListener('keydown',event=>{
-    const buttons=[...switches.values()],index=buttons.indexOf(event.target);
-    if(index<0)return;
-    const destination={Home:0,End:buttons.length-1,ArrowRight:(index+1)%buttons.length,
-      ArrowLeft:(index-1+buttons.length)%buttons.length}[event.key];
-    if(destination!==undefined){event.preventDefault();buttons[destination].focus({preventScroll:true});}
-  });
-  function updateStrip(current){
-    for (const [entry,control] of switches){
-      control.querySelector('span')?.remove();
-      if (entry===current){
-        control.append(el('span','',entry.name));
-        control.setAttribute('aria-current','true');
-      } else control.removeAttribute('aria-current');
-    }
-  }
+  for(const entry of entries) header(entry,false);
   function settle() {
     if (!motion) return;
     const {effects,copies,panel,pinned,release}=motion;
@@ -152,9 +129,8 @@ export function panelExpansion(grid,entries) {
       restore.push(next.setExpanded?.(true,{fromCompact}));
       next.root.dataset.expanded='';
       grid.dataset.expandedPanel=next.name;
-      updateStrip(next);
+      focus=select(next);
       header(next,true);
-      focus=switches.get(next);
     }else delete grid.dataset.expandedPanel;
     for(const child of grid.children) child.inert=child===slot || (!!next && child!==next.root);
     if(!slot) for(const restoreScroll of restore) restoreScroll?.();

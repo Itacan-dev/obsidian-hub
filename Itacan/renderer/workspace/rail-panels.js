@@ -1,4 +1,5 @@
 import {icon,quietIconCommand} from '../ui/elements.js';
+import {panelSwitcher} from '../ui/panel-header.js';
 
 // Keep an unclamped reading position while the same list gets more room.
 // A user who browses the taller list supplies a new anchor for restoration.
@@ -30,15 +31,27 @@ function browsingPosition(list) {
 // This affects only the two ordinary desk bodies. No layout or dashboard state.
 export function railPanels(host,files,tasks) {
   let expanded;
-  const panels=[['Files',files.root,files.tree],['Tasks',tasks.root,tasks.list]].map(([name,root,list])=>{
+  const panels=[['Files',files.root,files.heading,files.tree],['Tasks',tasks.root,tasks.header,tasks.list]].map(([name,root,header,list])=>{
     const command=quietIconCommand('Expand '+name,'expandVertically',()=>arrange(expanded ? null : name));
-    root.querySelector('.panel-actions').append(command);
-    return {name,root,command,position:browsingPosition(list)};
+    header.root.querySelector('.panel-actions').append(command);
+    return {name,root,header,command,position:browsingPosition(list)};
+  });
+  const {strip,select}=panelSwitcher(panels,arrange);
+  strip.addEventListener('keydown',event=>{
+    if(event.key==='Escape' && !event.defaultPrevented && !event.isComposing){
+      event.preventDefault();
+      arrange(null);
+    }
   });
   function arrange(next) {
+    if (next===expanded) return;
     for(const panel of panels) panel.position.remember();
-    expanded=next;
+    const previous=panels.find(p=>p.name===expanded);
     const chosen=panels.find(p=>p.name===next);
+    const switching=previous && chosen;
+    const returnFocus=strip.contains(document.activeElement);
+    previous?.header.setIdentity(null);
+    expanded=next;
     if (chosen) {
       const other=panels.find(p=>p!==chosen);
       if (other.root.contains(document.activeElement)) chosen.command.focus({preventScroll:true});
@@ -54,9 +67,14 @@ export function railPanels(host,files,tasks) {
       command.setAttribute('aria-expanded',String(full));
       command.replaceChildren(icon(full?'restoreVertically':'expandVertically'));
     }
+    if (chosen) {
+      const current=select(chosen);
+      chosen.header.setIdentity(strip);
+      if (switching) current.focus({preventScroll:true});
+    } else if (returnFocus) previous.command.focus({preventScroll:true});
     for(const panel of panels) panel.position.restore();
     // In a short rail the restored lower header may have moved below the fold.
-    if (panels.some(p=>p.command===document.activeElement))
+    if (switching || panels.some(p=>p.command===document.activeElement))
       document.activeElement.scrollIntoView({block:'nearest',inline:'nearest'});
   }
   host.replaceChildren(files.root,tasks.root);

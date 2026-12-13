@@ -98,7 +98,7 @@ export function fileTree(ctx, workspace, {
     writing = action.catch(()=>{});
     return action;
   }
-  let create,creationMenu,editing;
+  let create,creationMenu,editing,heading;
   const permitted=parent=>available() && ctx.allowsPath(parent) && ctx.workspaces.contextFor(parent,workspace)===workspace;
   const destination=parent=>workspacePaths.includesPath(workspace,parent) ? parent : parent+' via '+workspaceName(workspace);
   function closeCreation() {
@@ -182,7 +182,8 @@ export function fileTree(ctx, workspace, {
   if (foldersOnly) bindFolder(header,workspace);
   else {
     create=menuTrigger(panelCreate('Create note or folder',openCreation));
-    rail.append(panelHeader('Files',{create}).root,editor,status);
+    heading=panelHeader('Files',{create});
+    rail.append(heading.root,editor,status);
     // Keep a deep label in view even when the indented row is wider than
     // the list, or the short rail adds a second vertical scroll boundary.
     tree.addEventListener('focusin',event=>{
@@ -455,7 +456,7 @@ export function fileTree(ctx, workspace, {
   void render().catch(report);
   void refreshPlan().catch(report);
   return {
-    root:rail,header,filter,tree,refresh:render,refreshPlan,reveal,clear,closeCreation,
+    root:rail,header,heading,filter,tree,refresh:render,refreshPlan,reveal,clear,closeCreation,
     setSelected(path){
       if(editing?.file && editing.file!==path) closeCreation();
       selected=path;
