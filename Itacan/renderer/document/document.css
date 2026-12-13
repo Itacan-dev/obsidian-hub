@@ -101,11 +101,48 @@
 .pdf-text-layer ::selection {background:var(--pdf-selection);}
 .media-image {display:block;max-width:100%;max-height:100%;margin:auto;object-fit:contain;}
 .media-image.scaled-image {max-width:none;max-height:none;}
-.live-image {max-width:100%;max-height:16rem;vertical-align:middle;}
+/* Live Preview follows the document measure. The editor still owns its lines,
+   selections and caret. Syntax colours here apply only inside this mode. */
 .source.is-live .cm-scroller {font:var(--doc-prose);}
-/* CodeMirror wraps heading text in a bold syntax span. The line owns heading weight;
-   nested strong/em decorations and embedded math retain their own typography. */
+.source.is-live .cm-content {color:var(--ink);caret-color:var(--ink);padding-block:var(--s4);}
+.source.is-live .cm-line {padding-inline:var(--s2);}
+.source.is-live .cm-content ::selection {background:color-mix(in srgb,var(--accent-text) 28%,transparent);color:var(--ink);}
+.source .live-heading {padding-block:0.18em;}
 .source .live-heading > span {font-weight:inherit;}
+.live-syntax,.live-info,.live-marker,.live-quote {color:var(--muted);}
+.live-marker {display:inline-block;min-width:.85em;text-align:center;}
+.live-task {
+  display:inline-flex;vertical-align:-.08em;justify-content:center;align-items:center;
+  box-sizing:border-box;width:.92em;height:.92em;border:1.5px solid var(--muted);border-radius:3px;
+  color:var(--ink);font-weight:var(--semibold);cursor:text;
+}
+.live-task.checked {background:var(--panel);}
+.source.is-live .live-quote {background:var(--panel);border-inline-start:3px solid var(--line);}
+.live-bar {display:inline-block;width:.25em;}
+.live-bar ~ .live-bar {height:1.35em;vertical-align:middle;border-inline-start:2px solid var(--muted);}
+.live-inline,.live-block {background:var(--panel);}
+.live-inline {padding:.06em .25em;border-radius:4px;}
+.live-info {font:var(--type-meta);}
+.source.is-live .live-block {padding-inline:var(--s3);}
+.source.is-live .live-rule {font-size:0.45em;line-height:1;}
+.live-link,.live-table [data-href] {
+  color:var(--accent-text);text-decoration:underline;text-underline-offset:.14em;
+}
+.live-tex,.live-literal {font-family:var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;}
+.live-image {max-width:100%;height:auto;max-height:16rem;vertical-align:middle;object-fit:contain;cursor:text;}
+.live-table,.live-display,.live-math {color:var(--ink);max-width:100%;overflow-x:auto;cursor:text;}
+.live-display,.live-table {box-sizing:border-box;padding:.38em var(--s2);}
+.live-display .katex-display {margin:.3em auto;min-width:max-content;}
+.live-math {
+  display:inline-block;vertical-align:middle;box-sizing:border-box;
+  overflow-y:hidden;margin:-.45em -.25em;white-space:nowrap;
+}
+.live-math > .katex {display:inline-block;padding:.45em .25em;}
+.live-display {overflow-y:hidden;}
+.live-table table {border-collapse:collapse;font:var(--doc-prose);width:max-content;min-width:100%;white-space:normal;}
+.live-table :is(td,th) {border:1px solid var(--line);padding:.32em .7em;min-width:5em;max-width:26em;overflow-wrap:anywhere;}
+.live-table th {background:var(--panel);font-weight:var(--semibold);text-align:start;}
+.live-table code {font-family:var(--mono);}
 .source:has(.cm-content:focus-visible) .cm-scroller {box-shadow:inset 2px 0 var(--focus-ring);}
 
 .save-status[data-state=warning] { color:var(--warning); }

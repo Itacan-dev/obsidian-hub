@@ -104,7 +104,14 @@ async function serve(request) {
         'Cache-Control':'no-store','Access-Control-Expose-Headers':'ETag, Last-Modified'
       });
     }
-    return new Response(request.method==='HEAD' ? null : await fs.readFile(file), { headers: {
+    const body=request.method==='HEAD' ? null : await fs.readFile(file);
+    if (url.hostname==='image' && !managedArtwork.test(relative)) {
+      // The note may still be open when its attached Resource leaves scope.
+      if (!library || library.session!==url.searchParams.get('library') || !work?.latest ||
+          !oathAllows(work.latest,relative)) return new Response(null,{status:403});
+      mediaHeaders['Cache-Control']='no-store';
+    }
+    return new Response(body, { headers: {
       ...mediaHeaders,
       ...(url.hostname === 'media' ? {'Access-Control-Allow-Origin':'itacan://app'} : {}),
       'Content-Type': type, 'Content-Security-Policy': csp, 'X-Content-Type-Options': 'nosniff'

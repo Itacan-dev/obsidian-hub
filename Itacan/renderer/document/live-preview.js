@@ -1,105 +1,203 @@
-import { StateField } from '@codemirror/state';
-import { Decoration, EditorView, ViewPlugin, WidgetType } from '@codemirror/view';
-import { syntaxTree } from '@codemirror/language';
-import katex from 'katex';
-import { localURL } from './preview.js';
+import {Decoration,EditorView,ViewPlugin,keymap} from '@codemirror/view';
+import {Prec,StateEffect} from '@codemirror/state';
+import {syntaxTree} from '@codemirror/language';
+import {localURL,linkToken} from './preview.js';
+import {liveMarkdown,liveBlocks,intersects,callout} from './live-syntax.js';
+import {followHint,Marker,Picture,Rendered} from './live-widgets.js';
 
-class PreviewWidget extends WidgetType {
-  constructor(kind,value,alt='') { super(); Object.assign(this,{kind,value,alt}); }
-  eq(other) { return this.kind===other.kind && this.value===other.value && this.alt===other.alt; }
-  toDOM() {
-    if (this.kind==='image') {
-      const image=document.createElement('img');
-      image.className='live-image';image.src=this.value;image.alt=this.alt;
-      return image;
-    }
-    const node=document.createElement('span');
-    katex.render(this.value,node,{trust:false,throwOnError:false,displayMode:this.kind==='display'});
-    return node;
-  }
-  ignoreEvent() { return false; }
+const refresh=StateEffect.define();
+const hide=Decoration.replace({});
+const linkName=name=>name==='Link' || name==='Autolink';
+
+function destination(state,node,note) {
+  const token=linkToken(state.sliceDoc(node.from,node.to),state.field(liveBlocks).references);
+  if(token?.type!=='link_open')return;
+  const href=token.attrGet('href');
+  try{
+    if(/^https?:\/\//i.test(href))return new URL(href).href;
+    if(localURL(href,note))return href;
+  }catch{ /* Unsupported syntax stays literal. */ }
 }
 
-// Multiline replacements affect vertical layout and must come from an editor state field.
-const displayBlocks=StateField.define({
-  create:state=>displayMath(state),
-  update:(previous,tr)=>tr.docChanged || tr.selection ? displayMath(tr.state) : previous,
-  provide:field=>EditorView.decorations.from(field)
-});
-function displayMath(state) {
-  const marks=[], tree=syntaxTree(state);
-  let start=null,offset=0;
-  for(const line of state.doc.iterLines()) {
-    if(/^\s*\$\$\s*$/.test(line)) {
-      let node=tree.resolveInner(offset+line.indexOf('$'),1);
-      while(node && !/Code/.test(node.name))node=node.parent;
-      if(!node) {
-        if(start===null)start={from:offset,inner:offset+line.length+1};
-        else {
-          const to=offset+line.length;
-          if(!state.selection.ranges.some(r=>r.from<=to && r.to>=start.from))
-            marks.push(Decoration.replace({block:true,widget:new PreviewWidget('display',state.sliceDoc(start.inner,offset).trim())}).range(start.from,to));
-          start=null;
-        }
-      }
-    }
-    offset+=line.length+1;
-  }
-  return Decoration.set(marks);
+// CodeMirror normally skips a block widget on vertical movement. Enter its
+// first or last line only when native motion would cross the entire block.
+function vertical(view,forward){
+  const {state}=view,range=state.selection.main;
+  if(!range.empty || state.selection.ranges.length!==1)return false;
+  const line=state.doc.lineAt(range.head);
+  const next=state.field(liveBlocks).blocks.find(b=>forward ? b.from===line.to+1 : b.to===line.from-1);
+  if(!next)return false;
+  const target=view.moveVertically(range,forward);
+  if(forward ? target.head<=line.to : target.head>=line.from)return false;
+  const row=state.doc.lineAt(forward?next.from:next.to);
+  view.dispatch({selection:{anchor:Math.min(row.to,row.from+range.head-line.from)},scrollIntoView:true,userEvent:'select'});
+  return true;
 }
 
-export function livePreview(buffer) {
-  function build(view) {
-    const marks=[], {state}=view, tree=syntaxTree(state), selections=state.selection.ranges;
-    const selected=(from,to)=>view.composing || selections.some(r=>r.from<=to && r.to>=from);
-    const hide=Decoration.replace({});
-    const lines=new Set();
-    for (const {from,to} of view.visibleRanges) {
-      tree.iterate({from,to,enter(node) {
-        const name=node.name;
-        if (name==='Link' && !selected(node.from,node.to)) {
-          for(let child=node.node.firstChild;child;child=child.nextSibling) {
-            if(child.name==='URL' || child.name==='LinkMark') marks.push(hide.range(child.from,child.to));
+function commands(follow,buffer) {
+  const invoke=href=>{
+    if(!href || !buffer.available())return false;
+    follow(href);
+    return true;
+  };
+  return [
+    EditorView.domEventHandlers({
+      mousedown(event,view){
+        if(event.button!==0 || !(event.ctrlKey || event.metaKey))return false;
+        const link=event.target.closest('[data-href]');
+        return !!link && invoke(link.dataset.href);
+      }
+    }),
+    Prec.high(keymap.of([
+      {key:'ArrowDown',run:view=>vertical(view,true)},
+      {key:'ArrowUp',run:view=>vertical(view,false)},
+      {key:'Mod-Enter',run({state}){
+        const {head,empty}=state.selection.main;
+        if(!empty)return false;
+        for(const side of [-1,1]){
+          let link,literal=head<=state.field(liveBlocks).front;
+          for(let n=syntaxTree(state).resolveInner(head,side);n;n=n.parent){
+            if(n.name==='Image' || n.name==='Blockquote' && callout(state,n))literal=true;
+            if(linkName(n.name))link=n;
           }
-          marks.push(Decoration.mark({class:'live-link'}).range(node.from,node.to));
+          if(link && literal)return true;
+          if(link && invoke(destination(state,link,buffer.path)))return true;
         }
-        if (name==='Image' && !selected(node.from,node.to)) {
-          const raw=state.sliceDoc(node.from,node.to);
-          const match=/^!\[([^\]]*)\]\((?:<([^>]+)>|([^\s)]+))\)$/.exec(raw);
-          const url=match && localURL(match[2] || match[3],buffer.path);
-          if (url) {
-            url.searchParams.set('library',buffer.session);
-            marks.push(Decoration.replace({widget:new PreviewWidget('image',url.href,match[1])}).range(node.from,node.to));
-            return false;
-          }
-        }
-        const heading=/^(?:ATX|Setext)Heading([1-6])$/.exec(name);
-        if (heading) marks.push(Decoration.line({class:'live-heading live-h'+heading[1]}).range(state.doc.lineAt(node.from).from));
-        if (name==='InlineCode' || name==='FencedCode' || name==='CodeBlock') {
-          marks.push(Decoration.mark({class:'live-code'}).range(node.from,node.to));
-        }
-        if (name==='Emphasis' || name==='StrongEmphasis') {
-          marks.push(Decoration.mark({tagName:name==='Emphasis'?'em':'strong'}).range(node.from,node.to));
-        }
-        if ((name==='EmphasisMark' || name==='HeaderMark') && !selected(node.node.parent.from,node.node.parent.to))
-          marks.push(hide.range(node.from,node.to));
-      }});
-      for(let number=state.doc.lineAt(from).number; number<=state.doc.lineAt(to).number;number++) lines.add(number);
+        return false;
+      }}
+    ]))
+  ];
+}
+
+function decorate(view,buffer,access) {
+  const {state}=view,tree=syntaxTree(state),doc=state.doc;
+  const marks=[],seen=new Set(),{front,references}=state.field(liveBlocks);
+  const selected=(a,b)=>intersects(state,a,b);
+  const mark=(from,to,spec)=>{
+    if(from<to)marks.push(Decoration.mark(typeof spec==='string'?{class:spec}:spec).range(from,to));
+  };
+  const replace=(from,to,widget)=>{
+    if(from<to)marks.push((widget?Decoration.replace({widget}):hide).range(from,to));
+  };
+  const lineMark=(pos,cls)=>marks.push(Decoration.line({class:cls}).range(doc.lineAt(pos).from));
+  const symbol=(from,to,active,widget)=>active ? mark(from,to,'live-syntax') : replace(from,to,widget);
+
+  function image(node) {
+    const raw=state.sliceDoc(node.from,node.to);
+    const token=linkToken(raw,references);
+    if(token?.type!=='image')return;
+    try{
+      const url=localURL(token.attrGet('src'),buffer.path);
+      if(!url)return;
+      const path=decodeURIComponent(url.pathname.slice(1));
+      const permitted=()=>buffer.available() && buffer.documents.permitted(path);
+      access.set(path,permitted());
+      if(!access.get(path))return;
+      url.searchParams.set('library',buffer.session);
+      replace(node.from,node.to,new Picture(url.href,token.content,raw,permitted));
+    } catch { /* Invalid percent escapes or URLs remain editable. */ }
+  }
+
+  function enter(n) {
+    const {name,from,to}=n;
+    if(name==='Document')return;
+    if(from<=front || name==='LinkReference' || name==='Table' || name==='Blockquote' && callout(state,n))return false;
+    const id=name+':'+from;
+    if(seen.has(id))return false;
+    seen.add(id);
+    const line=doc.lineAt(from),active=selected(from,to);
+    if(name==='Image'){
+      if(!active && line.to>=to)image(n);
+      return false;
     }
-    for(const number of lines) {
-      const line=state.doc.line(number);
-      for(const match of line.text.matchAll(/(?<![\\$])([$]{1,2})(?!\s)(.+?)(?<![\\\s])\1(?!\$)/g)) {
-        const from=line.from+match.index,to=from+match[0].length;
-        if(selected(from,to))continue;
-        let node=tree.resolveInner(from,1);
-        while(node && !/Code|Link|Image/.test(node.name))node=node.parent;
-        if(!node)marks.push(Decoration.replace({widget:new PreviewWidget(match[1]==='$$'?'display':'math',match[2])}).range(from,to));
+    if(linkName(name)){
+      const href=destination(state,n,buffer.path);
+      if(!href)return false;
+      const attributes={'data-href':href,title:href+' · '+followHint,'aria-description':followHint};
+      mark(from,to,{class:'live-link',attributes});
+      const delimiters=n.node.getChildren('LinkMark');
+      if(!active && line.to>=to && delimiters.length>1){
+        replace(from,delimiters[0].to);
+        replace(delimiters[1].from,to);
+      }
+      if(active)return false;
+    }
+    if(name==='InlineMath'||name==='DisplayMath'){
+      if(!active && line.to>=to)replace(from,to,new Rendered('math',state.sliceDoc(from,to)));
+      else if(active)mark(from,to,'live-tex');
+      return false;
+    }
+    const heading=/^(?:ATX|Setext)Heading([1-6])$/.exec(name);
+    if(heading){
+      lineMark(from,'live-heading live-h'+heading[1]);
+      for(const token of n.node.getChildren('HeaderMark')){
+        const opening=token.from===from;
+        const end=opening ? token.to+(state.sliceDoc(token.to,token.to+1)===' '?1:0) : token.to;
+        symbol(token.from,end,active);
+        if(!active && name.startsWith('Setext'))lineMark(token.from,'live-rule');
       }
     }
-    return Decoration.set(marks,true);
+    if(name==='Emphasis'||name==='StrongEmphasis'||name==='Strikethrough'||name==='InlineCode'){
+      const tagName={Emphasis:'em',StrongEmphasis:'strong',Strikethrough:'s',InlineCode:'code'}[name];
+      mark(from,to,{tagName,class:name==='InlineCode'?'live-code live-inline':''});
+      for(let child=n.node.firstChild;child;child=child.nextSibling)
+        if(child.name.endsWith('Mark'))symbol(child.from,child.to,active);
+      if(name==='InlineCode')return false;
+    }
+    if(name==='ListMark'){
+      const task=n.node.parent.getChild('Task')?.getChild('TaskMarker');
+      const raw=state.sliceDoc(from,to);
+      const ordered=n.node.parent.parent.name==='OrderedList';
+      const editing=selected(from,line.to);
+      if(task){
+        const checked=/x/i.test(state.sliceDoc(task.from,task.to));
+        symbol(from,task.to,editing,new Marker('task'+(checked?' checked':''),checked?'✓':''));
+      }else symbol(from,to,editing,new Marker('marker',ordered?raw:'•'));
+    }
+    if(name==='Blockquote'){
+      for(let i=line.number,end=doc.lineAt(to).number;i<=end;i++)lineMark(doc.line(i).from,'live-quote');
+    }
+    if(name==='QuoteMark')symbol(from,to,selected(line.from,line.to),new Marker('bar',''));
+    if(name==='FencedCode'||name==='CodeBlock'){
+      const fences=n.node.getChildren('CodeMark');
+      for(let i=line.number,end=doc.lineAt(to).number;i<=end;i++)lineMark(doc.line(i).from,'live-code live-block');
+      if(fences.length===2){
+        for(const fence of fences){
+          symbol(fence.from,fence.to,active);
+          if(!active && doc.lineAt(fence.from).text.trim()===state.sliceDoc(fence.from,fence.to))lineMark(fence.from,'live-rule');
+        }
+        const info=n.node.getChild('CodeInfo');
+        if(info)mark(info.from,info.to,'live-info');
+      }
+      return false;
+    }
   }
-  return [displayBlocks,ViewPlugin.fromClass(class {
-    constructor(view){this.decorations=build(view);}
-    update(update){if (update.docChanged || update.selectionSet || update.viewportChanged || update.focusChanged || syntaxTree(update.startState)!==syntaxTree(update.state)) this.decorations=build(update.view);}
+  for(const {from,to} of view.visibleRanges)tree.iterate({from,to,enter});
+  return Decoration.set(marks,true);
+}
+
+export function livePreview(buffer,follow) {
+  return [liveMarkdown,liveBlocks,commands(follow,buffer),ViewPlugin.fromClass(class {
+    constructor(view){
+      this.access=new Map();
+      this.decorations=decorate(view,buffer,this.access);
+      this.check=()=>{
+        for(const [path,wasAllowed] of this.access){
+          if(wasAllowed!==(buffer.available() && buffer.documents.permitted(path))){
+            view.dispatch({effects:refresh.of(null)});
+            break;
+          }
+        }
+      };
+      document.addEventListener('itacan-work-updated',this.check);
+    }
+    update(update){
+      if(update.docChanged || update.selectionSet || update.viewportChanged || update.focusChanged ||
+        update.transactions.some(t=>t.effects.some(e=>e.is(refresh))) || syntaxTree(update.startState)!==syntaxTree(update.state)){
+        this.access.clear();
+        this.decorations=decorate(update.view,buffer,this.access);
+      }
+    }
+    destroy(){document.removeEventListener('itacan-work-updated',this.check);}
   },{decorations:value=>value.decorations})];
 }

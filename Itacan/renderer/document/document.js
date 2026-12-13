@@ -1,6 +1,6 @@
 import { el, button, report } from '../ui/elements.js';
 import { askName, confirmAction } from '../ui/dialog.js';
-import { renderPreview, scrollToHeading } from './preview.js';
+import { renderPreview, scrollToHeading, followLink } from './preview.js';
 import { documentHeader, saveFeedback } from './header.js';
 import { makeEditor, applyChanges, setPresentation } from './editor.js';
 
@@ -15,6 +15,12 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     })),
     {label:'Save',name:'Save',separator:true,shortcut:saveShortcut(),disabled:save.disabled,run:saveDocument}
   ]);
+  function follow(href) {
+    const path=buffer.path,contents=editor.state.doc;
+    const valid=()=>!disposed && pane.edit==='live' && buffer.path===path && editor.state.doc===contents;
+    const navigate=(...args)=>command(()=>valid() && openNote(...args),root);
+    command(()=>valid() && followLink(href,path,buffer.session,navigate,anchor=>navigate(path,false,anchor)),root).catch(report);
+  }
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
   const actions = el('div', 'actions');
@@ -70,6 +76,17 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   controls.append(actions);
   controls.classList.add('note-actions');
   root.append(toolbar, preview, source);
+  // Read stays mounted behind the editor. Revoke both completed and pending
+  // image requests when an Oath loses a Resource but still permits the note.
+  let readImages=[];
+  function checkImages(){
+    for(const {image,src,path} of readImages){
+      const allowed=path && buffer.available() && buffer.documents.permitted(path);
+      if(!allowed)image.removeAttribute('src');
+      else if(!image.hasAttribute('src'))image.src=src;
+    }
+  }
+  document.addEventListener('itacan-work-updated',checkImages);
   let displayed;
   function update(origin,changes) {
     if (disposed) return;
@@ -84,6 +101,14 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       if (!first?.matches('h1,h2,h3,h4,h5,h6') || first.querySelector('img,.katex') || first.textContent.trim()!==name) {
         preview.prepend(inlineTitle);
       }
+      readImages=Array.from(preview.querySelectorAll('img[src]'),image=>{
+        const src=image.src;
+        let path;
+        try { path=decodeURIComponent(new URL(src).pathname.slice(1)); }
+        catch { /* Invalid encoded paths have no authorized source. */ }
+        return {image,src,path};
+      });
+      checkImages();
       displayed = buffer.text;
     }
     const {state,label,canSave,exceptional}=saveFeedback(buffer);
@@ -127,8 +152,8 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     source.hidden = !editing;
     preview.hidden = editing;
     if (editing) {
-      if (!editor) editor=makeEditor(source,buffer,position.selection,editing==='live');
-      else if ((editing==='live')!==editorIsLive) setPresentation(editor,buffer,editing==='live');
+      if (!editor) editor=makeEditor(source,buffer,position.selection,editing==='live',follow);
+      else if ((editing==='live')!==editorIsLive) setPresentation(editor,buffer,editing==='live',follow);
       editorIsLive=editing==='live';
     }
     update();
@@ -157,6 +182,12 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
       restorePosition();
       reveal(anchor);
     },
-    dispose() { rememberPosition(); disposed = true; buffer.listeners.delete(update); editor?.destroy(); }
+    dispose() {
+      rememberPosition();
+      disposed=true;
+      document.removeEventListener('itacan-work-updated',checkImages);
+      buffer.listeners.delete(update);
+      editor?.destroy();
+    }
   };
 }

@@ -44,18 +44,38 @@ export function renderPreview(container, text, note, session, openNote, onError)
     if (!link) return;
     event.preventDefault();
     try {
-      const href = link.getAttribute('href');
-      if (/^https?:\/\//i.test(href)) return await window.itacan.openWebLink(href);
-      const url = localURL(href, note);
-      if (!url) throw Error('Use a relative Markdown link inside this library.');
-      const target = decodeURIComponent(url.pathname.slice(1));
-
-      const anchor = decodeURIComponent(url.hash.slice(1));
-      if (target !== note) await openNote(await window.itacan.documentLink(session,target), anchor ? false : undefined, anchor);
-      else if (anchor) scrollToHeading(container, anchor);
+      await followLink(link.getAttribute('href'),note,session,openNote,anchor=>scrollToHeading(container,anchor));
     } catch (error) { onError(error); }
   };
 }
+
+// Read and Live Preview share destination decoding and the authorized navigation routes.
+export async function followLink(href,note,session,openNote,sameHeading) {
+  if (/^https?:\/\//i.test(href)) return window.itacan.openWebLink(href);
+  const url=localURL(href,note);
+  if (!url) throw Error('Use a relative Markdown link inside this library.');
+  const target=decodeURIComponent(url.pathname.slice(1)),anchor=decodeURIComponent(url.hash.slice(1));
+  if (target!==note) return openNote(await window.itacan.documentLink(session,target),anchor ? false : undefined,anchor);
+  if (anchor) return sameHeading(anchor);
+}
+
+export function linkToken(source, references) {
+  const tokens=md.parseInline(source,{references})[0].children;
+  if (tokens.length===1 && tokens[0].type==='image') return tokens[0];
+  if (tokens[0]?.type==='link_open' && tokens.at(-1)?.type==='link_close') return tokens[0];
+}
+
+export function collectReference(source, env) { md.parse(source,env); }
+
+export function tableHTML(source,references) {
+  const env={references,headings:new Map()};
+  const tokens=md.parse(source,env);
+  // A partial parse must never cover adjacent source. Nested embeds stay editable.
+  if (tokens[0]?.type!=='table_open' || tokens.at(-1)?.type!=='table_close' ||
+      tokens.some(token=>token.children?.some(child=>child.type==='image'))) return null;
+  return md.renderer.render(tokens,md.options,env);
+}
+
 export function scrollToHeading(container, anchor) {
   container.querySelector('#' + CSS.escape('heading-' + anchor.toLowerCase().trim().replace(/\s+/g,'-')))?.scrollIntoView();
 }

@@ -7,12 +7,16 @@ const mirrored=Annotation.define();
 export const presentation=new Compartment();
 import { markdown } from '@codemirror/lang-markdown';
 
-export function makeEditor(parent, buffer, caret, live) {
+function extensions(buffer,live,follow) {
+  return live ? livePreview(buffer,follow) : [markdown(),syntaxHighlighting(defaultHighlightStyle),lineNumbers(),highlightActiveLine()];
+}
+
+export function makeEditor(parent, buffer, caret, live, follow) {
   const doc=buffer.text;
   const selection = caret && {anchor:Math.min(caret.anchor,doc.length), head:Math.min(caret.head,doc.length)};
   return new EditorView({ parent, doc, selection, extensions: [
-    markdown(), syntaxHighlighting(defaultHighlightStyle), EditorView.lineWrapping,
-    presentation.of(live ? livePreview(buffer) : [lineNumbers(),highlightActiveLine()]),
+    EditorView.lineWrapping,
+    presentation.of(extensions(buffer,live,follow)),
     keymap.of([{key:'Mod-z',run:v=>buffer.undo(v,true),preventDefault:true},
       {key:'Mod-Shift-z',run:v=>buffer.undo(v,false),preventDefault:true},
       {key:'Mod-y',run:v=>buffer.undo(v,false),preventDefault:true}, ...defaultKeymap]),
@@ -26,6 +30,6 @@ export function makeEditor(parent, buffer, caret, live) {
 export function applyChanges(editor,changes) {
   editor.dispatch({changes,annotations:mirrored.of(true)});
 }
-export function setPresentation(editor,buffer,live) {
-  editor.dispatch({effects:presentation.reconfigure(live ? livePreview(buffer) : [lineNumbers(),highlightActiveLine()])});
+export function setPresentation(editor,buffer,live,follow) {
+  editor.dispatch({effects:presentation.reconfigure(extensions(buffer,live,follow))});
 }
