@@ -1,8 +1,8 @@
 # Document Desk refinement
 
-**[Final Product acceptance](closure/acceptance.md)** · 13 December 2026 · Publication authorized
+**[Published and formally closed](closure/publication.md)** · 13 December 2026 · Phase 8 deferred and unstarted
 
-[Reviewed closure report](closure/README.md) · [Accepted qualifications](closure/README.md#qualifications-and-publication-boundary)
+[Final Product acceptance](closure/acceptance.md) · [Reviewed closure report](closure/README.md) · [Continuing qualifications](closure/README.md#qualifications-and-publication-boundary)
 
 Fourteen decisions implemented within their approved boundaries. All seven implementation batches have Product approval. Live Preview is the initial default for new Markdown views without a saved choice. [Promotion evidence](closure/promotion.json) · [Integrated session](closure/session.json) · [Final gallery](closure/Gallery.html) · [Verification](closure/verification.json) · [Earlier attempts](closure/attempts.json) · [Build and launcher](closure/launcher.json) · [Offline verifier](closure/verify.cjs) · [Adjustment guide](../ui.md#adjust-the-document-desk)
 
@@ -45,7 +45,7 @@ The [decision register](decisions.md) retains the original scope and acceptance 
 
 ## Original investigation and archive replay
 
-The investigation and approvals are historical records. The [closure](closure/README.md) records the current decision status, corrected production identities and publication boundary.
+The investigation and approvals are historical records. The [reviewed report](closure/README.md) records the corrected production identities and the pre-publication assessment. The [publication receipt](closure/publication.md) records formal closure.
 
 - [Approved decisions](decisions.md) · [Approved sequence and boundaries](strategy.md)
 - [Historical investigation and integrity checks](investigation/README.md) · [Offline original investigation](investigation/Investigation.html) · [103 original captures](investigation/Gallery.html)
