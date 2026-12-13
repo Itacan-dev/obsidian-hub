@@ -1,16 +1,21 @@
+import {Facet} from '@codemirror/state';
 import {WidgetType} from '@codemirror/view';
 import katex from 'katex';
 import {tableHTML} from './preview.js';
 
+export const liveBuffer=Facet.define({combine:values=>values[0]});
 export const followHint=(/Mac/.test(navigator.platform)?'Cmd':'Ctrl')+'+click or '+(/Mac/.test(navigator.platform)?'Cmd':'Ctrl')+'+Enter to follow · Click to edit';
 
 // Widgets never own document state. Resolve their current position at the time
 // of the gesture, since unrelated edits can move a reused widget.
+function followGesture(event){
+  return event.type==='mousedown' && (event.ctrlKey || event.metaKey) && event.target.closest('[data-href]');
+}
+
 function editable(node,view) {
   node.onmousedown=event=>{
     if(event.button!==0 || !node.isConnected)return;
-    const link=event.target.closest('a');
-    if(link && (event.ctrlKey || event.metaKey))return;
+    if(followGesture(event))return;
     if(node.clientHeight && node.scrollWidth>node.clientWidth && event.clientY>node.getBoundingClientRect().top+node.clientHeight)return;
     event.preventDefault();
     const head=view.posAtDOM(node,0);
@@ -28,7 +33,7 @@ export class Rendered extends WidgetType {
     const node=editable(document.createElement(inline?'span':'div'),view);
     try {
       if(table){
-        const html=tableHTML(this.raw,this.references);
+        const html=tableHTML(this.raw,this.references,view.state.facet(liveBuffer).path);
         if(!html)throw Error('Use table source');
         node.innerHTML=html;
         for(const a of node.querySelectorAll('a[href]')){
@@ -75,6 +80,7 @@ export class Picture extends WidgetType {
     image.src=this.src;
     return box;
   }
+  ignoreEvent(event){return !followGesture(event);}
   destroy(box){
     const image=box.querySelector('img');
     if(image){

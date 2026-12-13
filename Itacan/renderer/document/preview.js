@@ -67,12 +67,24 @@ export function linkToken(source, references) {
 
 export function collectReference(source, env) { md.parse(source,env); }
 
-export function tableHTML(source,references) {
+export function liveDestination(href,note) {
+  try {
+    if(/^https?:\/\//i.test(href))return new URL(href).href;
+    const url=localURL(href,note);
+    if(url){
+      decodeURIComponent(url.pathname+url.hash);
+      return href;
+    }
+  } catch { /* Invalid URLs and escapes stay literal. */ }
+}
+
+export function tableHTML(source,references,note) {
   const env={references,headings:new Map()};
   const tokens=md.parse(source,env);
   // A partial parse must never cover adjacent source. Nested embeds stay editable.
   if (tokens[0]?.type!=='table_open' || tokens.at(-1)?.type!=='table_close' ||
-      tokens.some(token=>token.children?.some(child=>child.type==='image'))) return null;
+      tokens.some(token=>token.children?.some(child=>child.type==='image' ||
+        child.type==='link_open' && !liveDestination(child.attrGet('href'),note)))) return null;
   return md.renderer.render(tokens,md.options,env);
 }
 

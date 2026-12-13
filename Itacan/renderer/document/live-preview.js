@@ -1,9 +1,9 @@
 import {Decoration,EditorView,ViewPlugin,keymap} from '@codemirror/view';
 import {Prec,StateEffect} from '@codemirror/state';
 import {syntaxTree} from '@codemirror/language';
-import {localURL,linkToken} from './preview.js';
+import {localURL,linkToken,liveDestination} from './preview.js';
 import {liveMarkdown,liveBlocks,intersects,callout} from './live-syntax.js';
-import {followHint,Marker,Picture,Rendered} from './live-widgets.js';
+import {liveBuffer,followHint,Marker,Picture,Rendered} from './live-widgets.js';
 
 const refresh=StateEffect.define();
 const hide=Decoration.replace({});
@@ -12,11 +12,7 @@ const linkName=name=>name==='Link' || name==='Autolink';
 function destination(state,node,note) {
   const token=linkToken(state.sliceDoc(node.from,node.to),state.field(liveBlocks).references);
   if(token?.type!=='link_open')return;
-  const href=token.attrGet('href');
-  try{
-    if(/^https?:\/\//i.test(href))return new URL(href).href;
-    if(localURL(href,note))return href;
-  }catch{ /* Unsupported syntax stays literal. */ }
+  return liveDestination(token.attrGet('href'),note);
 }
 
 // CodeMirror normally skips a block widget on vertical movement. Enter its
@@ -149,9 +145,12 @@ function decorate(view,buffer,access) {
       const raw=state.sliceDoc(from,to);
       const ordered=n.node.parent.parent.name==='OrderedList';
       const editing=selected(from,line.to);
-      if(task){
+      // A later paragraph in the same item can also parse as Task.
+      // Inline replacements must never consume the intervening lines.
+      if(task && task.to<=line.to && !state.sliceDoc(to,task.from).trim()){
         const checked=/x/i.test(state.sliceDoc(task.from,task.to));
-        symbol(from,task.to,editing,new Marker('task'+(checked?' checked':''),checked?'✓':''));
+        if(ordered)symbol(from,to,editing,new Marker('marker',raw));
+        symbol(ordered?task.from:from,task.to,editing,new Marker('task'+(checked?' checked':''),checked?'✓':''));
       }else symbol(from,to,editing,new Marker('marker',ordered?raw:'•'));
     }
     if(name==='Blockquote'){
@@ -177,7 +176,7 @@ function decorate(view,buffer,access) {
 }
 
 export function livePreview(buffer,follow) {
-  return [liveMarkdown,liveBlocks,commands(follow,buffer),ViewPlugin.fromClass(class {
+  return [liveMarkdown,liveBuffer.of(buffer),liveBlocks,commands(follow,buffer),ViewPlugin.fromClass(class {
     constructor(view){
       this.access=new Map();
       this.decorations=decorate(view,buffer,this.access);

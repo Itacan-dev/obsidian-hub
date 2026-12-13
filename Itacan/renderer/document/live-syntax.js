@@ -9,6 +9,9 @@ import {Rendered} from './live-widgets.js';
 // Let the Markdown parser skip escaped characters, code and destinations first.
 // The same dollar boundaries as Read keep currency out of the expression.
 const dollars=texmath.rules.dollars.inline;
+// A dollar can open a touching expression only after a completed one.
+// A failed "$$" opener must not be reinterpreted from its second dollar.
+const mathEnd=new WeakMap();
 export const liveMarkdown=markdown({base:markdownLanguage,extensions:[{
   defineNodes:['InlineMath','DisplayMath'],
   parseInline:[{
@@ -16,13 +19,14 @@ export const liveMarkdown=markdown({base:markdownLanguage,extensions:[{
     parse(cx,ch,pos){
       if(ch!==36)return -1;
       const i=pos-cx.offset,s=cx.text;
-      if(s[i-1]==='$')return -1;
+      if(s[i-1]==='$' && mathEnd.get(cx)!==pos)return -1;
       const display=s[i+1]==='$',rule=dollars[display?0:1];
       if(!rule.pre(s,false,i))return -1;
       rule.rex.lastIndex=i;
       const m=rule.rex.exec(s);
       if(!m || !rule.post(s,false,i+m[0].length-1) || !m[1].trim() ||
           (!display && /(^|[^\\])\$/.test(m[1])))return -1;
+      mathEnd.set(cx,pos+m[0].length);
       return cx.addElement(cx.elt(display?'DisplayMath':'InlineMath',pos,pos+m[0].length));
     }
   }]
