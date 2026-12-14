@@ -1,0 +1,362 @@
+{
+  "phase": "tasks",
+  "checks": [
+    "Both themes, all text sizes, first lines, 20px child indent, 8px visible gap, draft naming and Cancel",
+    "Label, step independence, pending fill and rollback, executing Plan, drag and keyboard reorder, multiline Save, reopen and remove"
+  ],
+  "captures": [
+    "Light-Standard-list.png",
+    "Light-Standard-draft.png",
+    "Light-Large-list.png",
+    "Light-Large-draft.png",
+    "Light-Extra-large-list.png",
+    "Light-Extra-large-draft.png",
+    "Dark-Standard-list.png",
+    "Dark-Standard-draft.png",
+    "Dark-Large-list.png",
+    "Dark-Large-draft.png",
+    "Dark-Extra-large-list.png",
+    "Dark-Extra-large-draft.png",
+    "pending-step.png",
+    "pending-task.png",
+    "expanded-plan.png"
+  ],
+  "alignments": [
+    {
+      "scheme": "Light",
+      "size": "Standard",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.65625,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": 0.8500000000000227,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "scheme": "Light",
+      "size": "Large",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.984375,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": -0.018975000000011732,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "scheme": "Light",
+      "size": "Extra large",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.34375,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": -0.01290000000000191,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "scheme": "Dark",
+      "size": "Standard",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.65625,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": 0.8500000000000227,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.0031250000000113687,
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "scheme": "Dark",
+      "size": "Large",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.984375,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.65625,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": -0.018975000000011732,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.02539999999999054,
+          "lines": 1
+        }
+      ]
+    },
+    {
+      "scheme": "Dark",
+      "size": "Extra large",
+      "list": [
+        {
+          "axis": 20,
+          "text": 40,
+          "delta": 0.34375,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 3
+        },
+        {
+          "axis": 40,
+          "text": 56,
+          "delta": 0.921875,
+          "lines": 1
+        }
+      ],
+      "draft": [
+        {
+          "axis": 20,
+          "text": 36,
+          "delta": -0.01290000000000191,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 1
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 2
+        },
+        {
+          "axis": 68,
+          "text": 84,
+          "delta": -0.016475000000014006,
+          "lines": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,5 @@
 import { el, icon, quietIconCommand } from './elements.js';
 
-// Temporary bare target for task-face until both task drawings migrate in batch 3.
-export function nativeCheckTarget(input, tag = 'label') {
-  const target = el(tag, 'check-target');
-  target.append(input);
-  return target;
-}
-
 // For passive content the caller supplies the state. Live controls follow :checked.
 export function checkFace(checked = false) {
   const face = el('span', checked ? 'check-face is-checked' : 'check-face');
@@ -17,8 +10,8 @@ export function checkFace(checked = false) {
 
 // Inside a larger text label the bounded target must be a span, not a nested label.
 export function checkTarget(input, tag = 'label') {
-  const target = nativeCheckTarget(input, tag);
-  target.append(checkFace());
+  const target = el(tag, 'check-target');
+  target.append(input, checkFace());
   return target;
 }
 

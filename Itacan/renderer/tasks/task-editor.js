@@ -115,7 +115,14 @@ function taskProperties(task,refresh,expandDue) {
 function draftSteps(task) {
   const {root,summary,list,count}=taskChecklist();
   root.open=!!task.steps.length;
-  const refresh=()=>count(task.steps.filter(step=>step.text.trim()));
+  function refresh(){
+    count(task.steps.filter(step=>step.text.trim()));
+    Array.from(list.children).forEach((row,i)=>{
+      const step=task.steps[i];
+      row.querySelector('input').setAttribute('aria-description',
+        ['Step '+(i+1)+' of '+task.steps.length,step.text.trim()].filter(Boolean).join(' · '));
+    });
+  }
   const add=button('Add step',()=>insert({text:'',done:false},true),{appearance:'quiet',symbol:'add'});
   function insert(step,fresh) {
     const handle=reorderHandle('Reorder step');
@@ -143,6 +150,7 @@ function draftSteps(task) {
     const from=items.indexOf(row);
     task.steps.splice(index,0,task.steps.splice(from,1)[0]);
     if(index>from)items[index].after(row);else items[index].before(row);
+    refresh();
     row.querySelector('[data-reorder]').focus();
   });
   summary.addEventListener('click',e=>{

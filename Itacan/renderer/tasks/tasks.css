@@ -3,8 +3,7 @@
   --task-row-separator-color:var(--line);
   --task-row-hover:color-mix(in srgb,var(--ink) 4%,transparent);
   --task-target:var(--check-target-min);
-  --task-check-size:16px;
-  --task-step-size:16px;
+  --task-step-inset:2px;
   --task-row-inset:var(--s2);
   --task-row-column-gap:var(--s2);
   --task-description-gap:var(--s2);
@@ -13,7 +12,7 @@
   --task-indicator-radius:2px;
   --task-disclosure-height:28px;
   --task-step-indent:20px;
-  --task-step-gap:var(--s2);
+  --task-step-gap:var(--s1);
   --task-guide-width:1px;
   --task-guide-color:var(--line);
   --task-route-gap:.25em;
@@ -48,7 +47,11 @@
   block-size:var(--task-indicator-height);max-block-size:calc(100% - 2 * var(--task-padding));border-radius:var(--task-indicator-radius);background:currentColor;
 }
 .task-row .check-target {inline-size:var(--task-target);block-size:var(--task-target);}
-.task-row-title .check-target input {inline-size:var(--task-check-size);block-size:var(--task-check-size);}
+/* Use the adjacent text role's first line, including its frame, even when it wraps. */
+.task-row-title > .check-target {
+  font:var(--type-body);
+  margin-block-start:max(0px,var(--control-frame-width) + (1lh - var(--task-target)) / 2);
+}
 .task-row-title {display:flex;align-items:start;gap:var(--task-row-column-gap);min-inline-size:0;}
 .task-heading-text {flex:1;min-inline-size:0;}
 .task-row-title .button.type-body {
@@ -106,22 +109,17 @@
   padding-inline-start:calc(var(--task-step-indent) - var(--guide-start) - var(--task-guide-width));
 }
 .task-step-list > label {display:flex;align-items:flex-start;gap:var(--task-step-gap);min-inline-size:0;cursor:pointer;}
-.task-step-list .check-target {position:relative;color:var(--muted);}
-.task-step-list .check-target input {position:absolute;inset:0;inline-size:100%;block-size:100%;opacity:0;cursor:inherit;}
-.task-step-list .check-target .icon {inline-size:var(--task-step-size);block-size:var(--task-step-size);pointer-events:none;}
-.task-step-list input:checked + [data-intent=taskStepOpen],
-.task-step-list input:not(:checked) ~ [data-intent=taskStepDone] {display:none;}
-.task-step-list .check-target:has(:checked),.task-step-list label:hover .check-target,.task-step-list .check-target:hover {color:var(--accent-text);}
-.task-row .check-target:has(:disabled,[aria-disabled=true]) {opacity:.6;cursor:default;}
-.task-row[aria-busy] .check-target,.task-row[aria-busy] .task-step-list > label {cursor:progress;}
-@media(forced-colors:active){
-  .task-step-list .check-target .icon {color:ButtonText;}
-  .task-step-list input:checked ~ .icon {color:Highlight;}
-  .task-row .check-target:has(:focus-visible) {outline-color:Highlight;}
-  .task-row .check-target:has(:disabled,[aria-disabled=true]) {opacity:1;}
-  .task-step-list .check-target:has(:disabled,[aria-disabled=true]) .icon {color:GrayText;}
+.task-step-list .check-target {
+  --check-radius:50%;
+  font:var(--type-support);align-self:start;
+  margin-block-start:max(0px,var(--task-step-inset) + var(--step-frame,0px) + (1lh - var(--task-target)) / 2);
 }
-.task-step-list .task-step-text {font:var(--type-support);padding-block:2px;overflow-wrap:anywhere;min-inline-size:0;}
+.task-row[aria-busy] .check-target,.task-row[aria-busy] .task-step-list > label {cursor:progress;}
+.task-step-list .task-step-text {font:var(--type-support);overflow-wrap:anywhere;min-inline-size:0;}
+.task-step-list > label .task-step-text {
+  --step-start:max(var(--task-step-inset),(var(--task-target) - 1lh) / 2);
+  padding-block:var(--step-start) max(0px,2 * var(--task-step-inset) - var(--step-start));
+}
 
 /* Below 300px at Standard, let a date use its own line. Below 150px
    the two controls and a readable title no longer fit side by side. */
@@ -132,6 +130,7 @@
   .task-description-toggle {grid-area:1/3;}
 }
 @container task (width < 10rem) {
+  .task-row-title > .check-target {margin-block-start:0;}
   .task-heading-text {grid-area:2/1/auto/-1;}
   .task-row-date {grid-area:3/1/auto/-1;}
   .task-row-meta,.task-description {margin-inline-start:0;}
@@ -158,14 +157,17 @@
 }
 .task-preview .task-edit-title:focus {border-color:var(--focus-ring);}
 .task-preview .task-step-list {display:grid;gap:var(--s1);}
-.task-step {display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:var(--s1);}
+.task-step {
+  --step-frame:var(--control-frame-width);
+  display:grid;grid-template-columns:auto auto minmax(0,1fr) auto;align-items:center;gap:var(--s1);
+}
 .task-step .button {min-width:var(--command-compact-min);min-height:var(--command-compact-min);padding:2px;}
 /* Keep the grid tracks and tab order. Touch and hybrid devices retain visible controls. */
 @media (hover:hover) and (pointer:fine) and (not (any-pointer:coarse)) {
   .task-step:not(:hover,:focus-within,.is-dragging) > .button {opacity:0;}
 }
 .task-step .task-step-text {
-  field-sizing:content;resize:none;overflow:hidden;min-height:var(--command-compact-min);padding:2px var(--s1);
+  field-sizing:content;resize:none;overflow:hidden;min-height:var(--command-compact-min);padding:var(--task-step-inset) var(--s1);
   background:transparent;border-color:transparent;
 }
 .task-step .task-step-text:focus {border-color:var(--focus-ring);outline-offset:-2px;}

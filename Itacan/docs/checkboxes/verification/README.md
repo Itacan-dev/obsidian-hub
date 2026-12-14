@@ -2,6 +2,12 @@
 
 [Approved decisions and baseline](../approval.md) · [Original comparison](../investigation/Review.html) · [Manual guide](../../ui.md#adjust-checkboxes)
 
+## Batch 3 · Task execution and drafts
+
+The [task probe](tasks/tasks.json) measured parent/step centres at x20/x40 and executing text at x56. Two-line draft deltas were within 0.03 px of the first line at all three text sizes. First text fragments in the measured lists were within 1 px. The [standard list](tasks/Light-Standard-list.png), [draft](tasks/Light-Standard-draft.png), [Dark Amber draft](tasks/Dark-Extra-large-draft.png) and [expanded Plan](tasks/expanded-plan.png) use one drawing.
+
+The [pending probe](tasks/pending.json) checked focus, conflicting activation, rejection, rollback, concurrent identities and reopening. Both [pending parent](tasks/pending-task.png) and [step](tasks/pending-step.png) retain opaque checks. The [host probe](tasks/hosts.json) covers expanded and compact Home, Project and Resource, attachments and desk thresholds. The draft test checks text and label isolation, keyboard and drag reorder, Cancel, multiline Save, reopen and remove. Run `node test/checkboxes.desktop.mjs` with each of `tasks`, `pending` and `hosts` after rebuilding.
+
 ## Batch 2 · Shared drawing and native fields
 
 Before adoption, the production check failed on the 13 px native input and measured the preference centre 11.06 px below its label. After adoption it measured a 24 px input and target, 16 px face, 14 px mark and +0.66 px label delta in both Classic themes. [Measurements](fields/fields.json) · [Light event](fields/Light-event.png) · [Dark event](fields/Dark-event.png) · [Light preference](fields/Light-preference.png) · [Dark preference](fields/Dark-preference.png)

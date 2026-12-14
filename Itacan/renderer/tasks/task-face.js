@@ -1,5 +1,5 @@
 import {el,button,icon} from '../ui/elements.js';
-import {nativeCheckTarget as checkTarget} from '../ui/field.js';
+import {checkTarget} from '../ui/field.js';
 import {taskDates,taskRoute} from './task-presentation.js';
 
 // Only the hovered action owns a preview. The full description stays inline
@@ -157,7 +157,6 @@ export function taskStep(check,text,{handle,remove}={}) {
   const row=el(handle?'div':'label',handle?'task-step':'');
   if(handle)row.append(handle);
   const target=checkTarget(check,handle?'label':'span');
-  target.append(icon('taskStepOpen'),icon('taskStepDone'));
   row.append(target,text);
   if(remove)row.append(remove);
   return row;

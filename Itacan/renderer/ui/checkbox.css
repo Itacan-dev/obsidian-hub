@@ -23,9 +23,8 @@
   position:relative;display:inline-grid;place-items:center;justify-self:start;flex:none;
   inline-size:var(--check-target-min);block-size:var(--check-target-min);cursor:pointer;
 }
-.check-target > input[type=checkbox] {margin:0;accent-color:var(--accent-fill);}
-.check-target > input:has(+ .check-face) {
-  position:absolute;inset:0;inline-size:100%;block-size:100%;opacity:0;cursor:inherit;
+.check-target > input[type=checkbox] {
+  position:absolute;inset:0;inline-size:100%;block-size:100%;margin:0;opacity:0;cursor:inherit;
 }
 .check-target:has(> input:focus-visible) {
   outline:var(--check-focus-width) solid var(--check-focus);outline-offset:var(--check-focus-offset);

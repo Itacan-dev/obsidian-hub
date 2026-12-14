@@ -7,6 +7,8 @@ import {randomUUID} from 'node:crypto';
 import {desktop} from '../docs/phase-7/implementation-7-5/refinement/desktop.mjs';
 import {makeFixture,names,note} from '../docs/tasks-refinement/standalone/fixture.mjs';
 import {rail,hold} from '../docs/tasks-refinement/t1/before.mjs';
+import {pending} from '../docs/tasks-refinement/t1/pending.mjs';
+import {hosts} from '../docs/tasks-refinement/t2/hosts.mjs';
 
 const [phase='all',out]=process.argv.slice(2);
 const temp=await fs.mkdtemp(path.join(await fs.realpath(os.tmpdir()),'itacan-checks-'));
@@ -146,6 +148,109 @@ try{
       record.fields.push({scheme,preference:b,open,checked,disabled});
       passed(scheme+' preference label, keyboard, All day edge, disabled paint, cancel');
     }
+  }
+  const expand=async(open,name='Tasks')=>{await button((open?'Expand ':'Collapse ')+name).press('Enter');await stable();};
+  const group=name=>panel.locator('[data-task-group="'+name+'"] > summary');
+  const summary=(i,scope)=>row(i,scope).locator('details.task-row-steps > summary');
+  const checkbox=i=>row(i).locator('.task-row-title input');
+  const stored=async i=>(await state()).tasks.find(t=>t.id===id(i));
+  if(phase==='pending'||phase==='hosts'){
+    record.behavior={};
+    await (phase==='pending'?pending:hosts)({run,page,button,plan,row,id,checkbox,group,summary,state,shot,stable,result:record,
+      panel,change,expand,stored});
+    passed(phase==='pending'?'T1 cross-surface guards, rejected requests, concurrent completion, reopen and focus':'T2 Home, Project, Resource, rail thresholds, attachment, spacing and expansion');
+  }
+  if(phase==='tasks'||phase==='all'){
+    const saved=(await state()).tasks;
+    record.alignments=[];
+    function positions(root){
+      const box=n=>n.getBoundingClientRect();
+      const origin=box(root);
+      return [...root.querySelectorAll('.check-target')].map(t=>{
+        const label=t.closest('.task-step-list > *')?.querySelector('.task-step-text') || root.querySelector('.task-heading-text > *');
+        const range=document.createRange();range.selectNodeContents(label);
+        const first=range.getClientRects()[0],s=getComputedStyle(label),b=box(label),f=box(t.querySelector('.check-face'));
+        const line=label.tagName==='TEXTAREA'?b.y+parseFloat(s.paddingTop)+parseFloat(s.borderTopWidth)+parseFloat(s.lineHeight)/2:first.y+first.height/2;
+        return {axis:f.x+f.width/2-origin.x,text:b.x-origin.x,delta:f.y+f.height/2-line,lines:first?range.getClientRects().length:Math.round(b.height/parseFloat(s.lineHeight))};
+      });
+    }
+    for(const scheme of ['Light','Dark']){
+      for(const size of ['Standard','Large','Extra large']){
+        await settings({theme:'Classic '+scheme,textSize:size,density:size==='Standard'?'Comfortable':'Compact',
+          accent:size==='Standard'?'Theme default':scheme==='Light'?'Blue':'Amber'});
+        await r.waitFor();await disclose(r);await panel.locator('.task-list').evaluate(n=>n.scrollTop=0);await away();
+        await page.evaluate(()=>document.activeElement.blur());await stable();
+        const list=await r.evaluate(positions);
+        assert.deepEqual(list.map(i=>[i.axis,i.text]),[[20,40],[40,56],[40,56],[40,56]]);
+        assert.ok(list.every(i=>Math.abs(i.delta)<=2),JSON.stringify(list));
+        verifyBox(await parent.evaluate(measure));
+        for(const box of await r.locator('.task-step-list input').all())verifyBox(await box.evaluate(measure),true);
+        const key=scheme+'-'+size.replace(' ','-');
+        await shot(key+'-list',panel);
+        await title.press('Enter');const editor=dialog();
+        const card=editor.locator('.task-preview .task-row');await card.waitFor();await stable();
+        const draft=await card.evaluate(positions);
+        assert.ok(draft.every(i=>Math.abs(i.delta)<=1),JSON.stringify(draft));
+        record.alignments.push({scheme,size,list,draft});
+        await shot(key+'-draft',editor.locator('.task-preview'));
+        const fields=editor.getByLabel('Step text',{exact:true}),checks=editor.getByLabel('Step complete',{exact:true});
+        await fields.nth(1).click();assert.ok(!await checks.nth(1).isChecked());
+        await checks.nth(1).press('Space');assert.ok(await checks.nth(1).isChecked());
+        assert.match(await checks.nth(1).getAttribute('aria-description'),/Step 2 of 3.*northern/);
+        await editor.getByLabel('Reorder step').nth(1).press('Alt+Home');
+        assert.match(await checks.first().getAttribute('aria-description'),/Step 1 of 3.*northern/);
+        await fields.first().fill('First reading\nSecond reading\nLast reading');
+        assert.ok(Math.abs((await card.evaluate(positions))[1].delta)<1);
+        await action('Cancel').press('Enter');await editor.waitFor({state:'hidden'});
+        assert.deepEqual((await state()).tasks,saved);
+      }
+    }
+    passed('Both themes, all text sizes, first lines, 20px child indent, 8px visible gap, draft naming and Cancel');
+    await settings({theme:'Classic Light',textSize:'Standard',density:'Comfortable',accent:'Theme default'});
+    await r.waitFor();await disclose(r);await stable();
+    const step=r.locator('.task-step-list input').nth(1);
+    const settled=async()=>{await page.locator('.task-row[aria-busy]').first().waitFor({state:'detached'});await stable();};
+    await r.locator('.task-step-text').nth(1).click();await settled();
+    assert.ok((await stored(0)).steps[1].done);assert.ok(!(await stored(0)).done);
+    await step.press('Space');await settled();assert.ok(!(await stored(0)).steps[1].done);
+    await plan();await r.waitFor();await disclose(r);
+    const area=page.locator('.plan-panel:visible'),mirror=row(0,area).locator('.task-row-title input');
+    await mirror.waitFor();
+    for(const input of [step,parent]){
+      const release=await hold({run,page,stable});await input.press('Space');
+      try{
+        const b=await input.evaluate(measure);verifyBox(b,input===step);
+        assert.equal(b.checked,true);assert.equal(b.ring,'2px');
+        assert.equal(await input.getAttribute('aria-disabled'),'true');
+        assert.equal(await mirror.isChecked(),input===parent);
+        if(input===parent)verifyBox(await mirror.evaluate(measure));
+        await shot(input===parent?'pending-task':'pending-step',r);
+      }finally{await release(true);}
+      await settled();assert.ok(!await input.isChecked());await page.locator('#message').click();
+    }
+    assert.equal(await row(0,area).locator('details.task-row-steps').count(),0);
+    await expand(true,'Plan');const live=row(0,area);await disclose(live);
+    await shot('expanded-plan',live);
+    for(const input of [live.locator('.task-step-list input').nth(1),live.locator('.task-row-title input')]){
+      for(const done of [true,false]){
+        await input.press('Space');await settled();
+        assert.equal(await input.isChecked(),done);
+        const t=await stored(0);
+        assert.equal((await input.evaluate(n=>!!n.closest('.task-step-list')))?t.steps[1].done:t.done,done);
+      }
+    }
+    await expand(false,'Plan');await title.click();
+    const fields=dialog().getByLabel('Step text',{exact:true}),grips=dialog().getByLabel('Reorder step');
+    await grips.last().dragTo(grips.first(),{targetPosition:{x:4,y:2}});
+    assert.equal(await fields.first().inputValue(),'Record findings');
+    await action('Add step').click();await fields.last().fill('End of day\nCheck the notes');
+    await dialog().getByLabel('Step complete',{exact:true}).last().press('Space');
+    await action('Save').click();await dialog().waitFor({state:'hidden'});
+    const after=await stored(0);
+    assert.equal(after.steps[0].text,'Record findings');assert.equal(after.steps.at(-1).text,'End of day\nCheck the notes');assert.ok(after.steps.at(-1).done);
+    await title.click();await dialog().getByLabel('Remove step').last().click();await action('Save').click();
+    await dialog().waitFor({state:'hidden'});assert.equal((await stored(0)).steps.length,3);
+    passed('Label, step independence, pending fill and rollback, executing Plan, drag and keyboard reorder, multiline Save, reopen and remove');
   }
   assert.ok(record.checks.length);
   assert.deepEqual(run.errors,[]);
