@@ -1,11 +1,11 @@
 @import './foundations.css';
 @import './themes.css';
+@import './checkbox.css';
 
 :root {
   --content-width: 1700px;
   --action-gap: var(--s2);
   --field-label-gap: var(--s2);
-  --check-target-min: 24px;
   --related-gap: var(--s3);
   --form-group-gap: var(--s4);
   --list-row-padding: var(--s2);
@@ -211,13 +211,6 @@ h1, h2, h3, p { margin: 0; }
 .dialog .picker-list { align-content:start; min-height:0; scrollbar-gutter:stable; }
 @media(max-height:560px) { .dialog { padding-block:var(--s3); } }
 .dialog-actions, .global-tools { flex-wrap:wrap; }
-.check-target {
-  display:inline-grid; place-items:center; justify-self:start; flex:none;
-  inline-size:var(--check-target-min); block-size:var(--check-target-min); cursor:pointer;
-}
-.check-target > input[type=checkbox] {margin:0; accent-color:var(--accent-fill);}
-.check-target:has(> input:focus-visible) {outline:2px solid var(--focus-ring); outline-offset:-2px;}
-.check-target > input:focus-visible {outline:none;}
 .field :where(input:not([type=checkbox]),select,textarea), .text-input {
   width:100%; min-width:0; font:var(--type-body); color:var(--ink); background:var(--field);
   padding:var(--s2) var(--s3); border:var(--control-frame-width) solid var(--control-line); border-radius:var(--control-radius);

@@ -1,9 +1,24 @@
 import { el, icon, quietIconCommand } from './elements.js';
 
-// A larger text label can contain the bounded target without introducing a second label.
-export function checkTarget(input, tag = 'label') {
+// Temporary bare target for task-face until both task drawings migrate in batch 3.
+export function nativeCheckTarget(input, tag = 'label') {
   const target = el(tag, 'check-target');
   target.append(input);
+  return target;
+}
+
+// For passive content the caller supplies the state. Live controls follow :checked.
+export function checkFace(checked = false) {
+  const face = el('span', checked ? 'check-face is-checked' : 'check-face');
+  face.setAttribute('aria-hidden', 'true');
+  face.append(icon('checkMark'));
+  return face;
+}
+
+// Inside a larger text label the bounded target must be a span, not a nested label.
+export function checkTarget(input, tag = 'label') {
+  const target = nativeCheckTarget(input, tag);
+  target.append(checkFace());
   return target;
 }
 
@@ -17,7 +32,8 @@ function nativeInput(label, type, value, choices) {
 }
 
 export function field(parent, label, type = 'text', value = '', choices) {
-  const wrap = el('label', 'field', label);
+  const wrap = el('label', 'field');
+  wrap.append(type === 'checkbox' ? el('span', 'check-caption', label) : label);
   const input = nativeInput(label, type, value, choices);
   wrap.append(input.type === 'checkbox' ? checkTarget(input, 'span') : input); parent.append(wrap);
   return input;

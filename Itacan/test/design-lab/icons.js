@@ -1,4 +1,5 @@
 import {button,el} from '../../renderer/ui/elements.js';
+import {checkTarget} from '../../renderer/ui/field.js';
 
 import {confirmAction} from '../../renderer/ui/dialog.js';
 
@@ -6,7 +7,8 @@ export function showIcons(host) {
   const section=el('section','lab-icons');
   section.append(el('h2','','Iconography'));
   const overlay=el('input'); overlay.type='checkbox';
-  const label=el('label'); label.append(overlay,' Show target, content slot and SVG bounds');
+  const label=el('label','check-line');
+  label.append(checkTarget(overlay,'span'),el('span','check-caption','Show target, content slot and SVG bounds'));
   section.append(label);
   const grid=el('div','icon-specimens');
   const metrics=[];

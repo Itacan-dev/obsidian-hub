@@ -75,7 +75,7 @@ function eventFields(body,event,range) {
   title.oninput=()=>title.setCustomValidity(title.value.trim()?'':'Give the event a title.');
   const allDay=field(body,'All day','checkbox');
   allDay.checked=range.allDay;
-  allDay.closest('.field').classList.add('event-all-day');
+  allDay.closest('.field').classList.add('event-all-day','check-line');
   const hint=el('p','muted');
   body.append(hint);
   let zone=event?.timeZone || deviceZone();

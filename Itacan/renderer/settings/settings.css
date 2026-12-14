@@ -35,6 +35,9 @@
 .setting-row + .setting-row,.settings-apps > * + * {border-block-start:var(--separator-width) solid var(--line);}
 .setting-copy {min-width:0;}
 .setting-copy p {margin-block-start:2px;}
+@container settings-page (width > 25em) {
+  .setting-row > .check-target {align-self:start;inset-block-start:calc((1lh - var(--check-target-min)) / 2);}
+}
 .setting-row > :is(select,.button,.check-target,kbd,span) {justify-self:end;max-width:100%;min-width:0;}
 .setting-row > .button {white-space:normal;}
 .setting-row select {inline-size:11.6rem;}

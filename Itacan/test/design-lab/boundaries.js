@@ -1,5 +1,5 @@
 import {button,el} from '../../renderer/ui/elements.js';
-import {field} from '../../renderer/ui/field.js';
+import {checkTarget,field} from '../../renderer/ui/field.js';
 import {menu,menuTrigger} from '../../renderer/ui/menu.js';
 import {showDialog} from '../../renderer/ui/dialog.js';
 
@@ -15,9 +15,9 @@ export function showBoundaries(host,heatmap) {
   const input=field(fields,'Observation','text','Canopy');
   const select=field(fields,'Station','select','North',['North','South']);
   const notes=field(fields,'Notes','textarea','Afternoon reading');
-  const label=el('label','check-target');
   const check=el('input');check.type='checkbox';check.setAttribute('aria-label','Reviewed');
-  label.append(check);commands.append(selection,compact,icon,disabled,label);
+  const label=checkTarget(check);
+  commands.append(selection,compact,icon,disabled,label);
   const launches=el('div','actions');
   const menuButton=menuTrigger(button('Inspect menu',()=>{
     menu(menuButton,[{label:'North station',run:()=>{select.value='North';}}]);

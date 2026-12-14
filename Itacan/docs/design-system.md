@@ -4,6 +4,12 @@ The Phase 2 decision of 28 November 2026 establishes how standalone Itacan UI wo
 
 Use the [convention registry](ui-conventions.md) to find an owner, the [manual guide](ui.md) to find an edit point, and the [source map](architecture.md) to trace application services.
 
+## Global checkboxes
+
+[Approved 1A–8A](checkboxes/approval.md) · [CHECK-01–05](ui-conventions.md#global-checkboxes) · [Manual adjustment](ui.md#adjust-checkboxes) · [Verification](checkboxes/verification/README.md)
+
+[field.js](../renderer/ui/field.js) creates one native input target. [checkbox.css](../renderer/ui/checkbox.css), imported by shared CSS, owns its noninteractive drawing, states and keyboard ring. The input covers the target, owns focus, checkedness and events, and drives the decorative sibling through CSS. Do not copy its state to a second control. The caller supplies the label, placement and operation. Inside an existing label, use a span target. The shared inline label rule aligns the first text line. Calendar retains its order, Settings owns its grid and the earlier Oath keeps its guards.
+
 ## Governing rules
 
 | Rule | What an implementer does |

@@ -4,6 +4,18 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust checkboxes
+
+Use [checkbox.css](../renderer/ui/checkbox.css) for common drawing and [field.js](../renderer/ui/field.js) for native targets. [CHECK-01–05](ui-conventions.md#global-checkboxes) · [Evidence](checkboxes/verification/README.md)
+
+| Change | Edit and verify |
+|---|---|
+| Hit region and shape | `--check-target-min` 24 px is also used by other compact targets. Change `--check-size` 16 px, `--check-radius` 4 px and `--check-line` 1 px independently of it. Keep a clear gap to the focus ring. |
+| Tick | `--check-mark-size` 14 px and `--check-mark-stroke` 3 in the 24-unit viewBox. Change the official path mapping at `checkMark` in [icon-names.mjs](../renderer/ui/icon-names.mjs). Leave the global icon stroke alone. |
+| Paint | `--check-edge`, `--check-edge-hover`, `--check-fill`, `--check-fill-hover`, `--check-ink` and the optional `--check-perimeter` map the theme roles. Check foreground ≥4.5:1 and boundary ≥3:1 against hovered rows too. Keep unavailable marks opaque and check system colours separately. |
+| Keyboard | `--check-focus`, `--check-focus-width` and `--check-focus-offset` control the 2 px stroke at −2 px. Tab to both states, use Space once and click a label edge. |
+| Inline captions | `.check-line` uses `--field-label-gap` and half the difference between the target and one line of type. [Settings](../renderer/settings/settings.css) positions only the two-column target against the first title line. Check both sides of 25em. |
+
 ### Adjust the native event window
 
 CAL-2 uses one [event editor](../renderer/calendar/event-editor.js) for Add event, Edit event and Event details. Product approved the following calibration at `dbd730f`. Exercise it with the [controlled Electron check](../test/calendar-editor.desktop.mjs). The [ordinary Agenda check](../test/calendar-agenda.desktop.mjs) exercises the same editor through the Calendar plus and rows.
@@ -493,7 +505,7 @@ Use Components → Fields in the developer lab for ordinary controls. Tab betwee
 | Ordinary field surface and boundary | The shared `.field :where(…), .text-input` rule binds `background` to `--field` and border to the existing control frame and `--control-line`. Change the component binding to trial a field-only relationship. Theme variables also serve other components. | Name, Task title, select, ordinary button, panel, checkbox and document editor. |
 | Empty hint and keyboard focus | Edit `::placeholder` for placeholder paint. Edit the existing editable `:focus-visible` selector for the 1 px/−1 px keyboard stroke. | Entered value, caret, helper text, button and checkbox focus. |
 | Multiline sizes | `.field textarea` supplies the 78 px minimum and vertical resize, including dated Planner. Quick Add has a fixed 90 px height, the reflection uses 60 px and the legacy daily Plan starts at 56 px with a 48–180 px range. [Capture CSS](../renderer/capture/capture.css) · [Progress CSS](../renderer/progress/progress.css) · [Plan CSS](../renderer/plan/plan.css) | Long text, resize handle where permitted, body scroll, footer and ordinary single-line field. |
-| Native checkbox | The `.check-target > input[type=checkbox]` selector binds native accent. Adjust the target's `:has(> input:focus-visible)` selector to trial focus paint or offset. The glyph stays intrinsic, the focus target stays 24 × 24 and its containing label can be wider. | Keyboard and label-edge activation, completed/available states, all offered accents and forced colours. |
+| Native checkbox | [Adjust checkboxes](#adjust-checkboxes) at the shared owner. The focus target stays 24 × 24 and its containing label can be wider. | Keyboard and label-edge activation, completed/available states, all offered accents and forced colours. |
 | Connected fields and dashboard search | INPUT-07 records the geometry for a select joined to an input. Full dashboards now use one native input styled by `.dashboard-context input` in shared CSS. | Check the panel surface, focus, full row width and results anchor on all three dashboards. The original seam trials remain in the Phase 4G record. |
 | Validation | `.form-error` binds to `--error`. `showDialog()` owns calling native validity, async inertness, announced failures and focus restoration. Features own correction timing and constraints. | Native empty Name, Settings shortcut collision, Preset failure/retry and destructive commands. |
 | Feature allocation | `.daily-plan.roadmap-fields` in Plan CSS supplies intrinsic tracks and start alignment for milestone and phase editing. The Task date pair, working/historical Plan and other dialog allocations belong to their existing feature. | Date height, field order, modal body and footer at ordinary and constrained sizes. |

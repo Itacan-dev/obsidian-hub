@@ -1,0 +1,156 @@
+// Run from Itacan after npm run build. A supplied output directory retains review evidence.
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import os from 'node:os';
+import path from 'node:path';
+import {randomUUID} from 'node:crypto';
+import {desktop} from '../docs/phase-7/implementation-7-5/refinement/desktop.mjs';
+import {makeFixture,names,note} from '../docs/tasks-refinement/standalone/fixture.mjs';
+import {rail,hold} from '../docs/tasks-refinement/t1/before.mjs';
+
+const [phase='all',out]=process.argv.slice(2);
+const temp=await fs.mkdtemp(path.join(await fs.realpath(os.tmpdir()),'itacan-checks-'));
+const dir=path.join(temp,'Library');
+const source='# Field checks\n\n- [x] Record the upstream reading\n- [ ] Compare the two water levels before archiving the data\n  - [X] Note the time of collection\n  - [ ] Check the second reading\n\n> - [x] Return the key\n\n1. [ ] Review the log\n';
+let run;
+const record={phase,checks:[],captures:[]};
+async function shot(key,node){
+  if(!out)return;
+  await node.screenshot({path:path.join(out,key+'.png'),animations:'disabled',scale:'css'});
+  record.captures.push(key+'.png');
+}
+function passed(key){console.log('PASS',key);record.checks.push(key);}
+const state=async()=>JSON.parse(await fs.readFile(path.join(dir,'itacan-work.json'),'utf8'));
+async function measure(n){
+  const box=e=>e.getBoundingClientRect(),size=e=>[box(e).width,box(e).height];
+  const target=n.parentElement,face=target.querySelector('.check-face'),tick=face?.querySelector('svg');
+  const label=n.closest('.setting-row')?.querySelector('.setting-copy label');
+  const rect=box(target);
+  const c=face&&getComputedStyle(face);
+  return {target:size(target),input:size(n),size:face&&size(face),radius:c?.borderRadius,background:c?.backgroundColor,
+    edge:c?.borderTopColor,opacity:getComputedStyle(target).opacity,mark:tick&&size(tick),tick:tick&&getComputedStyle(tick).stroke,
+    ring:getComputedStyle(target).outlineWidth,checked:n.checked,
+    offset:label&&rect.y+rect.height/2-box(label).y-box(label).height/2};
+}
+function verifyBox(b,round=false){
+  assert.deepEqual(b.target,[24,24]);
+  assert.deepEqual(b.input,[24,24]);
+  assert.deepEqual(b.size,[16,16]);
+  assert.equal(b.radius,round?'50%':'4px');
+  assert.equal(b.opacity,'1');
+  assert.deepEqual(b.mark,b.checked?[14,14]:[0,0]);
+  assert.equal(b.background==='rgba(0, 0, 0, 0)',!b.checked);
+}
+try{
+  if(out)await fs.mkdir(out,{recursive:true});
+  const tasks=await makeFixture(dir,'Classic Light');
+  await fs.writeFile(path.join(dir,note),source);
+  const id=i=>tasks.find(t=>t.title===names[i]).id;
+  if(phase==='earlier'){
+    const data=await state();
+    data.version=1;delete data.scheduledPlans;
+    data.oath={id:randomUUID(),owner:'Projects/Forest survey',status:'scheduled',day:'2026-12-10',condition:'manual',
+      startsAt:'2026-12-10T18:00:00.000Z',taskIds:[id(4),id(3)],selected:[],rests:[]};
+    await fs.writeFile(path.join(dir,'itacan-work.json'),JSON.stringify(data));
+  }
+  run=await desktop(temp,dir);
+  const {app,page,button,action,dialog}=run;
+  await page.setViewportSize({width:1440,height:940});
+  await page.emulateMedia({reducedMotion:'reduce'});
+  const stable=async()=>{
+    await page.waitForFunction(()=>!document.querySelector('[data-panel-moving],.panel-motion-slot'));
+    await page.evaluate(async()=>{await document.fonts.ready;await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))});
+  };
+  const away=()=>page.mouse.move(1,1);
+  const panel=page.locator('.work-panel:visible:has(> .task-list)').first();
+  const row=(i,scope=panel)=>scope.locator('.task-row[data-id="'+id(i)+'"]');
+  const r=row(0);
+  const title=r.locator('.task-heading-text button'),parent=r.locator('.task-row-title input');
+  const disclose=async row=>{
+    const d=row.locator('details.task-row-steps');
+    if(!await d.evaluate(n=>n.open))await d.locator('summary').press('Enter');
+    await stable();
+  };
+  const change=async(group,op,args)=>{
+    await page.evaluate(async({group,op,args})=>window.itacan[group]((await window.itacan.home()).library.session,op,args),{group,op,args});
+    const changed=page.evaluate(()=>new Promise(r=>document.addEventListener('itacan-work-updated',()=>r(true),{once:true})));
+    await app.evaluate(({powerMonitor})=>powerMonitor.emit('resume'));await changed;await stable();
+  };
+  const settings=data=>change('settings','save',data);
+  const plan=()=>change('plan','start',{newId:randomUUID(),operationId:randomUUID(),note:'Finish the canopy survey.',items:[0,1,2].map(i=>({kind:'task',ref:id(i)}))});
+  const theme=async scheme=>{await settings({theme:'Classic '+scheme});await r.waitFor();};
+  const close=async()=>{await page.keyboard.press('Escape');await dialog().waitFor({state:'hidden'});};
+  await r.waitFor();await stable();
+  if(phase==='earlier'){
+    await page.locator('.oath-control').click();
+    const boxes=dialog().getByRole('checkbox');
+    await boxes.first().waitFor();
+    assert.equal(await boxes.count(),2);
+    for(const box of await boxes.all()){
+      assert.ok(await box.isDisabled());
+      verifyBox(await box.evaluate(measure));
+    }
+    assert.ok(await boxes.first().isChecked());
+    await shot('scheduled-oath',dialog());
+    await close();
+    // Test the two existing Roadmap field constructions without mounting an application route.
+    const {build}=await import('esbuild');
+    const fixture=await build({stdin:{resolveDir:process.cwd(),contents:`
+      import {field,checkTarget} from './renderer/ui/field.js';
+      const sample=document.createElement('div'),label=document.createElement('label');
+      label.className='field';
+      const check=document.createElement('input');check.type='checkbox';
+      label.append('Tasks in this phase',checkTarget(check,'span'));
+      sample.append(label);field(sample,'Milestone achieved','checkbox');
+      sample.id='field-review';document.querySelector('.work-panel').prepend(sample);`},
+      bundle:true,format:'iife',write:false});
+    await page.evaluate(fixture.outputFiles[0].text);
+    for(const box of await page.locator('#field-review input').all()){
+      await box.press('Space');assert.ok(await box.isChecked());verifyBox(await box.evaluate(measure));
+    }
+    assert.equal(await page.locator('#field-review input').count(),2);
+    passed('Scheduled earlier Oath disabled on/off and isolated phase and milestone helpers');
+  }
+  if(['all','fields'].includes(phase)){
+    record.fields=[];
+    for(const scheme of ['Light','Dark']){
+      await theme(scheme);
+      await button('Settings').click();await action('Files & Data').click();
+      const pref=dialog().locator('.setting-row:has(input[type=checkbox])'),box=pref.locator('input');
+      await away();await stable();
+      const b=await box.evaluate(measure);
+      console.log(scheme,'preference',b);
+      verifyBox(b);assert.ok(Math.abs(b.offset)<2);
+      await shot(scheme+'-preference',pref);
+      const old=await box.isChecked();
+      await pref.locator('label[for]').click();
+      assert.equal(await box.isChecked(),!old);
+      await box.press('Space');assert.equal(await box.isChecked(),old);
+      await close();
+      await button('Create in Calendar').click();
+      await page.getByRole('menuitem',{name:'New event'}).click();
+      const day=dialog().getByRole('checkbox',{name:'All day'});
+      await dialog().getByLabel('Title',{exact:true}).fill('Observe the northern station');
+      const open=await day.evaluate(measure);verifyBox(open);assert.equal(open.checked,false);
+      await day.click({position:{x:1,y:1}});assert.ok(await day.isChecked());
+      await day.press('Space');assert.ok(!await day.isChecked());await day.press('Space');await away();
+      const checked=await day.evaluate(measure);verifyBox(checked);assert.equal(checked.ring,'2px');
+      await shot(scheme+'-event',dialog());
+      await day.evaluate(n=>n.disabled=true);
+      const disabled=await day.evaluate(measure);verifyBox(disabled);
+      assert.equal(disabled.background,checked.background);assert.equal(disabled.tick,checked.tick);
+      await shot(scheme+'-disabled',dialog().locator('.event-all-day'));
+      await day.evaluate(n=>n.disabled=false);
+      await action('Cancel').click();await dialog().waitFor({state:'hidden'});
+      assert.equal((await state()).events?.length||0,0);
+      record.fields.push({scheme,preference:b,open,checked,disabled});
+      passed(scheme+' preference label, keyboard, All day edge, disabled paint, cancel');
+    }
+  }
+  assert.ok(record.checks.length);
+  assert.deepEqual(run.errors,[]);
+  if(out)await fs.writeFile(path.join(out,phase+'.json'),JSON.stringify(record,null,2)+'\n');
+}finally{
+  await run?.stop();
+  await fs.rm(temp,{recursive:true,force:true,maxRetries:5,retryDelay:200});
+}

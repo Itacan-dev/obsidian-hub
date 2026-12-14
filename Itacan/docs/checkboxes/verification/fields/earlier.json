@@ -1,0 +1,9 @@
+{
+  "phase": "earlier",
+  "checks": [
+    "Scheduled earlier Oath disabled on/off and isolated phase and milestone helpers"
+  ],
+  "captures": [
+    "scheduled-oath.png"
+  ]
+}

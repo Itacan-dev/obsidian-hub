@@ -1,0 +1,69 @@
+/* CHECK-01–03. Bounded native targets and a shared, noninteractive drawing. */
+:root {
+  --check-target-min:24px;
+  --check-size:16px;
+  --check-radius:4px;
+  --check-line:1px;
+  --check-mark-size:14px;
+  --check-mark-stroke:3;
+  --check-focus-width:2px;
+  --check-focus-offset:-2px;
+  --check-edge:var(--control-line);
+  --check-edge-hover:var(--muted);
+  --check-fill:var(--accent-fill);
+  --check-fill-hover:var(--accent-hover);
+  --check-ink:var(--on-accent);
+  --check-focus:var(--focus-ring);
+}
+/* This pair needs a distinct edge on a hovered task row. Keep the solid interior. */
+:root[data-theme="Classic Dark"][data-accent="Theme default"] {
+  --check-perimeter:var(--accent-indicator);
+}
+.check-target {
+  position:relative;display:inline-grid;place-items:center;justify-self:start;flex:none;
+  inline-size:var(--check-target-min);block-size:var(--check-target-min);cursor:pointer;
+}
+.check-target > input[type=checkbox] {margin:0;accent-color:var(--accent-fill);}
+.check-target > input:has(+ .check-face) {
+  position:absolute;inset:0;inline-size:100%;block-size:100%;opacity:0;cursor:inherit;
+}
+.check-target:has(> input:focus-visible) {
+  outline:var(--check-focus-width) solid var(--check-focus);outline-offset:var(--check-focus-offset);
+}
+.check-target > input:focus-visible {outline:none;}
+.check-face {
+  pointer-events:none;display:inline-grid;place-items:center;flex:none;
+  inline-size:var(--check-size);block-size:var(--check-size);
+  border:var(--check-line) solid var(--check-edge);border-radius:var(--check-radius);
+  background:transparent;color:var(--check-ink);
+}
+.check-face > .icon {
+  display:none;--icon-size:var(--check-mark-size);stroke-width:var(--check-mark-stroke);
+}
+.check-face.is-checked,.check-target > input:checked + .check-face {
+  background:var(--check-fill);border-color:var(--check-perimeter,var(--check-fill));
+}
+.check-face.is-checked > .icon,.check-target > input:checked + .check-face > .icon {display:block;}
+@media (hover:hover) {
+  :is(label:hover > .check-target,.check-target:hover) > input:enabled:not([aria-disabled=true]) + .check-face {
+    --check-edge:var(--check-edge-hover);
+    --check-fill:var(--check-fill-hover);
+  }
+}
+.check-target:has(> input:disabled),label:has(> .check-target > input:disabled) {
+  color:var(--muted);cursor:not-allowed;
+}
+/* CHECK-04. Align two adjacent tracks to the first line without growing the hit box. */
+.check-line {display:flex;align-items:flex-start;gap:var(--field-label-gap);}
+.check-line > .check-caption {padding-block-start:max(0px,(var(--check-target-min) - 1lh) / 2);}
+.check-line > .check-target {margin-block-start:max(0px,(1lh - var(--check-target-min)) / 2);}
+@media (forced-colors:active) {
+  :root {
+    --check-edge:CanvasText;--check-edge-hover:CanvasText;
+    --check-fill:Highlight;--check-fill-hover:Highlight;--check-ink:HighlightText;
+    --check-focus:Highlight;
+  }
+  .check-face {forced-color-adjust:none;--check-perimeter:Highlight;}
+  .check-target > input:disabled + .check-face {--check-edge:GrayText;--check-perimeter:GrayText;}
+  label:has(> .check-target > input:disabled) {color:GrayText;}
+}

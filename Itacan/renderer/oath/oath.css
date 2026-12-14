@@ -8,7 +8,6 @@
 .oath-form .field { max-width:15rem; }
 .oath-form [hidden] { display: none; }
 .oath-tasks { display: grid; align-content: start; gap: 5px; max-height: 13rem; overflow: auto; padding: 8px; }
-.oath-tasks label { display: flex; gap: 8px; align-items: baseline; }
 .oath-review { gap:var(--s4); }
 .oath-terms { display:grid; gap:var(--s1); min-inline-size:0; }
 .oath-terms h3 { display:flex; align-items:center; gap:var(--s2); }

@@ -161,14 +161,14 @@ async function activeDialog(ctx,oath) {
     rendered=key;
     list.replaceChildren();
     for(const t of tasks) {
-      const row=el('label'),check=el('input');
+      const row=el('label','check-line'),check=el('input');
       check.type='checkbox';check.checked=!!t?.done;check.disabled=!t || current.status==='scheduled';
       check.onchange=async()=>{
         check.disabled=true;
         try {await ctx.tasks.setCompleted({id:t.id,done:check.checked});render();}
         catch(error){check.checked=t.done;check.disabled=false;report(error);}
       };
-      row.append(checkTarget(check,'span'),t?.title || 'Task unavailable');list.append(row);
+      row.append(checkTarget(check,'span'),el('span','check-caption',t?.title || 'Task unavailable'));list.append(row);
     }
     actions.replaceChildren();
     const candidates=taskCandidates(ctx,current.owner).filter(t=>!current.taskIds.includes(t.id));

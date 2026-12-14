@@ -1,5 +1,17 @@
 # UI convention registry
 
+## Global checkboxes
+
+Product approved [1A–8A and qualifications](checkboxes/approval.md) on 14 December 2026. Implementation acceptance pending. [Guide](ui.md#adjust-checkboxes) · [Checks](checkboxes/verification/README.md)
+
+| ID | Owner and rule |
+|---|---|
+| CHECK-01 · INPUT-06 | `ui/field.js` owns the native checkbox, a label or span target and an aria-hidden drawing. Keep one native activation, 24 px target and 2 px inset focus ring. |
+| CHECK-02 · ICON, BORDER | `ui/checkbox.css` owns the 16 px square with 4 px corners, 1 px neutral edge and transparent centre. The official Check uses its own intent, 14 px viewport and 3-unit stroke. |
+| CHECK-03 · COL | Checked means opaque accent fill and contrasting on-accent mark, including pending and disabled. Use the paired hover role only while enabled. Classic Dark default gets a local indicator perimeter. Unavailable labels are muted, unavailable pointer and native state retained. Forced colours substitute system colours for the drawing and focus. |
+| CHECK-04 · SPACE, TYPO | Centre the target on the first adjacent line. A description or extra lines cannot move it. Retain the stacked Settings exception at ≤25em and task controls above the title below 10rem. Recheck both thresholds when changing tracks or text. |
+| CHECK-05 · Context | Features own meaning and writes. Selection, membership and completion stay independent. The marker in Live Preview has no checkbox action. Keep dormant routes dormant. |
+
 This registry is the decision record for shared UI. The [architecture rules](design-system.md#governing-rules) govern development. Source owns the executable behavior and adjustable values. The [manual guide](ui.md) locates the current edit points. Phase 1 records what the application did on a particular build.
 
 ## Native Calendar · CAL-1 through CAL-4 approved
@@ -409,7 +421,7 @@ On 3 December 2026, Product gave final visual approval to INPUT-01 through INPUT
 | INPUT-03 | Shared editable surfaces use field/ink/control-line, placeholders muted, keyboard focus 1 px inset at −1 px. | Real field, select and segmented input with matched surface and focus measurements. |
 | INPUT-04 | Ordinary Body fields use 36 px minimum, 8 × 12 padding, 1 px frame, 6 px radius. Ordinary labeled textarea has a 78 px minimum and vertical resize. | T3 task title 0 × 4 padding with a compensated start inset, Quick Add 90, Report 60. Dated Planner uses the ordinary labeled textarea and retains its manual height through redraws. The legacy daily Plan note starts at 56 px with its existing resize range. |
 | INPUT-05 | Chromium owns native select, date, time, number and range affordances. Features own values, dependencies, bounds and persistence. | T3 changes the indicator placement and adds removal only in Add/Edit task. Keep keyboard select, both native pickers, disabled time, range overflow, sliders and read-only recorder. |
-| INPUT-06 | The native checkbox stays focusable. A bounded target around its intrinsic glyph receives the 2 px/−2 px keyboard ring. A larger text label remains clickable. | Task, step, Oath and Roadmap. Check accent, real pixels, forced colours and single activation. |
+| INPUT-06 | The native checkbox stays focusable. CHECK-01–03 supersede intrinsic paint. The target receives the 2 px/−2 px keyboard ring. A larger text label remains clickable. | Task, step, Calendar, Settings, Oath and Roadmap. Check accent, real pixels, forced colours and single activation. |
 | INPUT-07 | In the approved joined-field treatment the select exposes its outer radius and the input owns the single seam. Both constituents retain their own focus. Phase 5.1 supersedes its use on full dashboards with a single search field. | [Original Project and Resource evidence](phase-4g/implementation-review/README.md) · [Current search surface and keyboard checks](phase-5/implementation-5-1/README.md). |
 | INPUT-08 | Native constraints and the dialog/feature own validation, read-only, disabled, busy and retry. The existing form alert consumes semantic error paint. | Required Name, shortcut collision and Preset persistence failure/retry. |
 | INPUT-09 | Theme and foundation mappings serve both Classic schemes. Shared CSS and feature selectors own their respective geometry. | Production trials, preference matrix, corresponding launcher and developer specimen. |

@@ -1,0 +1,225 @@
+{
+  "phase": "fields",
+  "checks": [
+    "Light preference label, keyboard, All day edge, disabled paint, cancel",
+    "Dark preference label, keyboard, All day edge, disabled paint, cancel"
+  ],
+  "captures": [
+    "Light-preference.png",
+    "Light-event.png",
+    "Light-disabled.png",
+    "Dark-preference.png",
+    "Dark-event.png",
+    "Dark-disabled.png"
+  ],
+  "fields": [
+    {
+      "scheme": "Light",
+      "preference": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": true,
+        "offset": 0.65625
+      },
+      "open": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "edge": "rgb(136, 136, 136)",
+        "opacity": "1",
+        "mark": [
+          0,
+          0
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": false
+      },
+      "checked": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "2px",
+        "checked": true
+      },
+      "disabled": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(130, 84, 232)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": true
+      }
+    },
+    {
+      "scheme": "Dark",
+      "preference": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(173, 136, 255)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": true,
+        "offset": 0.65625
+      },
+      "open": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgba(0, 0, 0, 0)",
+        "edge": "rgb(121, 121, 121)",
+        "opacity": "1",
+        "mark": [
+          0,
+          0
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": false
+      },
+      "checked": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(173, 136, 255)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "2px",
+        "checked": true
+      },
+      "disabled": {
+        "target": [
+          24,
+          24
+        ],
+        "input": [
+          24,
+          24
+        ],
+        "size": [
+          16,
+          16
+        ],
+        "radius": "4px",
+        "background": "rgb(130, 84, 232)",
+        "edge": "rgb(173, 136, 255)",
+        "opacity": "1",
+        "mark": [
+          14,
+          14
+        ],
+        "tick": "rgb(255, 255, 255)",
+        "ring": "3px",
+        "checked": true
+      }
+    }
+  ]
+}

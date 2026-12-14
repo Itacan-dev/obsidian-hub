@@ -1,5 +1,5 @@
 import {el,button,icon} from '../ui/elements.js';
-import {checkTarget} from '../ui/field.js';
+import {nativeCheckTarget as checkTarget} from '../ui/field.js';
 import {taskDates,taskRoute} from './task-presentation.js';
 
 // Only the hovered action owns a preview. The full description stays inline
