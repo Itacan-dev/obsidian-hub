@@ -2,6 +2,14 @@
 
 [Approved decisions and baseline](../approval.md) · [Original comparison](../investigation/Review.html) · [Manual guide](../../ui.md#adjust-checkboxes)
 
+## Batch 4 · Passive tasks and document markers
+
+[Planner](passive/Light-planner.png) · [Oath](passive/Dark-oath.png) · [Open-only picker](passive/Light-picker.png). Task identity, membership and selection remain independent. Mixed lists show explicit states. The first review exposed compounded dimming on ineligible Oath rows. The title and object stay dimmed while the caption stays legible. The test also renders missing historical sources with open, completed and unknown snapshots and forbids a live lookup.
+
+[Light](markdown/Light-live.png) · [Dark](markdown/Dark-live.png) · [Source reveal](markdown/revealed.png) · [Read](markdown/read.png) · [Edit](markdown/edit.png) · [Measurements](markdown/markdown.json). Inactive markers have identical top offsets on adjacent lines. The test checks six markers, selection by click, saved bytes and unchanged task data.
+
+Run `node test/checkboxes.desktop.mjs passive` and `node test/checkboxes.desktop.mjs markdown` after rebuilding. Plan and Oath, commitments, desk-live (73 observations), live-editing (129), live-access and desk-sidebar also passed with disposable profiles.
+
 ## Batch 3 · Task execution and drafts
 
 The [task probe](tasks/tasks.json) measured parent/step centres at x20/x40 and executing text at x56. Two-line draft deltas were within 0.03 px of the first line at all three text sizes. First text fragments in the measured lists were within 1 px. The [standard list](tasks/Light-Standard-list.png), [draft](tasks/Light-Standard-draft.png), [Dark Amber draft](tasks/Dark-Extra-large-draft.png) and [expanded Plan](tasks/expanded-plan.png) use one drawing.

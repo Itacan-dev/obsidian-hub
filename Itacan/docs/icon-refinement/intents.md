@@ -13,6 +13,7 @@ The shared dashboard and desk tree also exposes seven independently editable obj
 | `panelCalendar` | `calendar` | Calendar panel heading |
 | `panelPlan` | `clipboard-list` | Plan header and switch strip, active Plan marker, Home cards, Files and desk membership, Oath selected-work section |
 | `panelTasks` | `list-todo` | Tasks header and switch strip, desk Tasks rail |
+| `planTask` | `list-todo` | CHECK-05 passive task object in Plan and Oath, aligned to the first line. Completion has its own text. |
 | `panelWorkspaces` | `folders` | Workspaces panel header and switch strip |
 | `panelProgress` | `clipboard-check` | Progress panel header and switch strip |
 | `panelFiles` | `files` | Files header and workspace switch strip |

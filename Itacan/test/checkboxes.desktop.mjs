@@ -252,6 +252,104 @@ try{
     await dialog().waitFor({state:'hidden'});assert.equal((await stored(0)).steps.length,3);
     passed('Label, step independence, pending fill and rollback, executing Plan, drag and keyboard reorder, multiline Save, reopen and remove');
   }
+  if(phase==='passive'){
+    await plan();
+    const area=page.locator('.plan-panel:visible').first();
+    const done=row(1,area).locator('.task-row-title input');
+    await done.press('Space');await page.locator('.plan-panel .task-row[data-id="'+id(1)+'"] .task-row-title input:checked').waitFor();
+    await stable();assert.ok((await stored(1)).done);
+    const before=(await state()).tasks;
+    for(const scheme of ['Light','Dark']){
+      await theme(scheme);
+      await button('Planner').click();
+      const entries=dialog().locator('.plan-editor-item > button');
+      await entries.first().waitFor();
+      for(const [i,status] of ['Open','Completed','Open'].entries()){
+        const entry=entries.nth(i);
+        assert.ok((await entry.locator('small').first().innerText()).startsWith(status));
+        assert.equal(await entry.getAttribute('aria-description'),status);
+        assert.equal(await entry.locator('[data-intent=planTask]').count(),1);
+        assert.equal(await entry.getByRole('checkbox').count(),0);
+      }
+      await shot(scheme+'-planner',dialog());await action('Add to Plan').first().click();
+      const eligible=dialog().locator('.plan-pick-row:enabled').first();
+      await eligible.click();
+      assert.equal(await eligible.getAttribute('aria-pressed'),'true');
+      assert.match(await eligible.innerText(),/New/);
+      assert.match(await dialog().locator('.plan-pick-row:disabled').first().innerText(),/In plan/);
+      assert.equal(await action(names[1]).count(),0);
+      await shot(scheme+'-picker',dialog());await eligible.press('Space');
+      assert.equal(await eligible.getAttribute('aria-pressed'),'false');
+      for(let i=0;i<3 && await dialog().count();i++){await page.keyboard.press('Escape');await stable();}
+      await button('The Oath').click();
+      const picks=dialog().locator('.oath-plan-card .plan-pick-row');
+      await picks.first().waitFor();await picks.first().press('Space');
+      assert.equal(await picks.first().getAttribute('aria-pressed'),'true');
+      assert.match(await picks.first().ariaSnapshot(),/Open/);
+      assert.match(await picks.nth(1).ariaSnapshot(),/Completed/);
+      assert.ok(await picks.nth(1).isDisabled());
+      assert.equal(await picks.nth(1).evaluate(n=>getComputedStyle(n).opacity),'1');
+      assert.equal(await picks.nth(1).locator('.plan-item-caption > span').evaluate(n=>getComputedStyle(n).opacity),'0.5');
+      await shot(scheme+'-oath',dialog());await picks.first().press('Space');
+      await close();
+    }
+    assert.deepEqual((await state()).tasks,before);
+    const {build}=await import('esbuild');
+    const fixture=await build({stdin:{resolveDir:process.cwd(),contents:`
+      import {planItem} from './renderer/plan/plan-card.js';
+      const list=document.createElement('div');list.id='snapshot-review';
+      for(const done of [false,true,null]){
+        const control=document.createElement('button');
+        control.append(planItem({tasks:{find:()=>{throw Error('Live task read')}}},
+          {kind:'task',ref:'missing',label:'Archived task',missing:true,done},{historical:true,control}));
+        list.append(control);
+      }
+      document.querySelector('.work-panel').prepend(list);`},bundle:true,format:'iife',write:false});
+    await page.evaluate(fixture.outputFiles[0].text);
+    for(const [i,status] of ['Open','Completed','Completion unknown'].entries()){
+      const item=page.locator('#snapshot-review button').nth(i);
+      assert.equal(await item.getAttribute('aria-description'),status+' · Source unavailable');
+      assert.equal(await item.locator('small').innerText(),status+' · Source unavailable');
+    }
+    passed('Mixed Planner and Oath, open-only picker, selection and membership without completion, missing historical snapshots');
+  }
+  if(phase==='markdown'){
+    const before=(await state()).tasks;
+    await r.locator('.task-row-location').press('Enter');
+    const pane=page.locator('.document-pane:visible').first(),marks=pane.locator('.live-task');
+    for(const scheme of ['Light','Dark']){
+      if(scheme==='Dark')await settings({theme:'Classic Dark'});
+      await marks.first().waitFor();await stable();
+      const sizes=await marks.evaluateAll(items=>items.map(node=>{
+        const face=node.firstElementChild,css=getComputedStyle(face),r=node.getBoundingClientRect();
+        return {width:r.width,height:r.height,em:parseFloat(css.fontSize),top:r.top-node.closest('.cm-line').getBoundingClientRect().top,
+          fill:css.backgroundColor,radius:css.borderRadius,tick:face.firstElementChild.getBoundingClientRect().width,
+          label:node.getAttribute('aria-label'),tab:node.tabIndex};
+      }));
+      assert.equal(sizes.length,6);assert.equal(await pane.getByRole('checkbox').count(),0);
+      for(const [i,item] of sizes.entries()){
+        assert.equal(item.label,i%2?'Open':'Completed');assert.equal(item.tab,-1);
+        assert.equal(item.radius,'3px');assert.ok(Math.abs(item.em*.92-item.width)<.02);
+        assert.equal(item.width,item.height);assert.equal(item.tick,i%2?0:item.width-2);
+        assert.equal(item.fill==='rgba(0, 0, 0, 0)',!!(i%2));
+      }
+      assert.ok(Math.abs(sizes[0].top-sizes[1].top)<.02);
+      record[scheme]=sizes;await shot(scheme+'-live',pane);
+    }
+    await marks.first().click();
+    await pane.locator('.cm-line').filter({hasText:'- [x] Record'}).waitFor();
+    await shot('revealed',pane);
+    for(const mode of ['Read','Edit']){
+      await pane.locator('.document-menu').click();
+      await page.getByRole('menuitemradio',{name:mode,exact:true}).click();
+      await marks.first().waitFor({state:'hidden'});await stable();
+      assert.equal(await pane.getByRole('checkbox').count(),0);
+      assert.match(await pane.innerText(),/\[x\] Record/);
+      await shot(mode.toLowerCase(),pane);
+    }
+    assert.deepEqual((await state()).tasks,before);assert.equal(await fs.readFile(path.join(dir,note),'utf8'),source);
+    passed('Inline x/X, nested, quoted, numbered, equal baselines, source click, literal modes, unchanged bytes and tasks');
+  }
   assert.ok(record.checks.length);
   assert.deepEqual(run.errors,[]);
   if(out)await fs.writeFile(path.join(out,phase+'.json'),JSON.stringify(record,null,2)+'\n');

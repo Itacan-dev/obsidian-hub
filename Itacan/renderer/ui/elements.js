@@ -17,6 +17,7 @@ const iconRoles = {
   panelFiles: 'panel',
   planFinished: 'object',
   planHistory: 'object',
+  planTask: 'object',
   planScheduled: 'object',
   capturedImage: 'object',
   capturedTable: 'object',

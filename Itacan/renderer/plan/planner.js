@@ -204,7 +204,6 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
     if(editable)reorderRows(list,'li[data-entry]',(node,to)=>run(()=>change('move',{id:node.dataset.entry,to})));
     for(const entry of p.entries) {
       const row=el('li','plan-entry plan-editor-item');row.dataset.entry=entry.id;
-      const presentation=planItem(ctx,entry,{historical:!!p.finished});
       const task=entry.kind==='task' && ctx.tasks.find(entry.ref);
       const allowed=entry.kind==='task'?!!task && ctx.allowsTask?.(task)!==false:ctx.allowsPath?.(entry.ref)!==false;
       const source=button('',async()=>{
@@ -215,7 +214,7 @@ export async function openPlanner(ctx,{day,selected,create=false,editTime=false}
       },{appearance:'quiet',variant:'type-body'});
       source.disabled=!!entry.missing || !allowed;
       source.setAttribute('aria-label',entry.label);
-      source.append(presentation);row.append(source);
+      source.append(planItem(ctx,entry,{historical:!!p.finished,control:source}));row.append(source);
       if(editable){
         const actions=el('span','actions');
         if(!p.proposed && ['note','file'].includes(entry.kind)){

@@ -1,0 +1,14 @@
+{
+  "phase": "passive",
+  "checks": [
+    "Mixed Planner and Oath, open-only picker, selection and membership without completion, missing historical snapshots"
+  ],
+  "captures": [
+    "Light-planner.png",
+    "Light-picker.png",
+    "Light-oath.png",
+    "Dark-planner.png",
+    "Dark-picker.png",
+    "Dark-oath.png"
+  ]
+}

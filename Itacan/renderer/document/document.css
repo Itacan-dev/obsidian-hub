@@ -112,11 +112,11 @@
 .live-syntax,.live-info,.live-marker,.live-quote {color:var(--muted);}
 .live-marker {display:inline-block;min-width:.85em;text-align:center;}
 .live-task {
-  display:inline-flex;vertical-align:-.08em;justify-content:center;align-items:center;
-  box-sizing:border-box;width:.92em;height:.92em;border:1.5px solid var(--muted);border-radius:3px;
-  color:var(--ink);font-weight:var(--semibold);cursor:text;
+  --check-size:.92em;--check-radius:3px;--check-mark-size:calc(var(--check-size) - 2 * var(--check-line));
+  display:inline-block;position:relative;vertical-align:-.08em;cursor:text;
+  inline-size:var(--check-size);block-size:var(--check-size);
 }
-.live-task.checked {background:var(--panel);}
+.live-task > .check-face {position:absolute;inset:0;}
 .source.is-live .live-quote {background:var(--panel);border-inline-start:3px solid var(--line);}
 .live-bar {display:inline-block;width:.25em;}
 .live-bar ~ .live-bar {height:1.35em;vertical-align:middle;border-inline-start:2px solid var(--muted);}

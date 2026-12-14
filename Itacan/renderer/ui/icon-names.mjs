@@ -4,6 +4,7 @@ export const iconNames = {
   panelCalendar: 'calendar',
   panelPlan: 'clipboard-list',
   panelTasks: 'list-todo',
+  planTask: 'list-todo',
   panelWorkspaces: 'folders',
   panelProgress: 'clipboard-check',
   panelFiles: 'files',

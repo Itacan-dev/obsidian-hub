@@ -10,6 +10,8 @@ Use the [convention registry](ui-conventions.md) to find an owner, the [manual g
 
 [field.js](../renderer/ui/field.js) creates one native input target. [checkbox.css](../renderer/ui/checkbox.css), imported by shared CSS, owns its noninteractive drawing, states and keyboard ring. The input covers the target, owns focus, checkedness and events, and drives the decorative sibling through CSS. Do not copy its state to a second control. The caller supplies the label, placement and operation. Inside an existing label, use a span target. The shared inline label rule aligns the first text line. Calendar retains its order, Settings owns its grid and the earlier Oath keeps its guards.
 
+Passive [Plan and Oath identities](../renderer/plan/plan-card.js) use the task object and explicit Open, Completed or Completion unknown text. Preserve recorded state even when a historical source disappears. Only the open-only candidate list can omit the state. Row selection, membership and task completion are independent. In [Live Preview](../renderer/document/live-widgets.js), the inert source marker calls the same drawing helper at prose scale. Its text editing gesture stays with the widget.
+
 ## Governing rules
 
 | Rule | What an implementer does |

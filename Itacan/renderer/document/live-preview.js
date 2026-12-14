@@ -150,7 +150,7 @@ function decorate(view,buffer,access) {
       if(task && task.to<=line.to && !state.sliceDoc(to,task.from).trim()){
         const checked=/x/i.test(state.sliceDoc(task.from,task.to));
         if(ordered)symbol(from,to,editing,new Marker('marker',raw));
-        symbol(ordered?task.from:from,task.to,editing,new Marker('task'+(checked?' checked':''),checked?'✓':''));
+        symbol(ordered?task.from:from,task.to,editing,new Marker('task',checked));
       }else symbol(from,to,editing,new Marker('marker',ordered?raw:'•'));
     }
     if(name==='Blockquote'){

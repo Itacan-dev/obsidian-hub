@@ -67,16 +67,21 @@ export function planCard(plan,{title=planTitle(plan),expanded=true,onToggle,onTi
   return {root,body};
 }
 
+// Completion belongs to the task (or its recorded snapshot), never to row selection.
+export function taskStatus(entry,task,historical) {
+  const done=historical?entry.done:task?.done;
+  const state=done==null?'Completion unknown':done?'Completed':'Open';
+  return entry.missing?state+' · Source unavailable':state;
+}
+
 // The same noninteractive identity sits inside a select button or a read-only item.
-export function planItem(ctx,entry,{historical=false,candidate=false}={}) {
+export function planItem(ctx,entry,{historical=false,candidate=false,control}={}) {
   const item=el('span','plan-item-identity'),lines=el('span','plan-item-caption');
   const task=entry.kind==='task' && !historical && ctx.tasks.find(entry.ref);
   let marker,detail=entry.route || entry.ref.split('/').slice(0,-1).join(' / ');
   let label=task?.title || entry.label || entry.ref;
   if(entry.kind==='task') {
-    const done=historical?entry.done:task?.done;
-    marker=el('span','plan-task-state',done?'✓':'');
-    marker.setAttribute('aria-hidden','true');
+    marker=icon('planTask');
     if(candidate && task && !entry.missing){
       const source=el('small','muted'),route=taskRoute(task);
       item.classList.add('task-candidate');
@@ -90,10 +95,12 @@ export function planItem(ctx,entry,{historical=false,candidate=false}={}) {
       item.append(marker,lines);
       return item;
     }
-    const state=done==null?'Completion unknown':done?'Completed':'Open';
+    const state=taskStatus(entry,task,historical);
+    item.classList.add('plan-task-identity');
+    control?.setAttribute('aria-description',state);
     const route=task && taskRoute(task).full;
     const dates=task && taskDates(task,new Date()).dateLines.join(' · ');
-    detail=[state,route || detail,dates].filter(Boolean).join(' · ');
+    detail=entry.missing?state:[state,route || detail,dates].filter(Boolean).join(' · ');
   } else if(entry.kind==='workspace') {
     const project=entry.ref.startsWith('Projects/');
     const name=workspaceName(entry.ref);
@@ -103,7 +110,8 @@ export function planItem(ctx,entry,{historical=false,candidate=false}={}) {
   }
   item.append(marker || icon(entry.kind==='workspace'?'folder':entry.kind==='note'?'note':'file'));
   lines.append(el('span','',label));
-  if(entry.missing || detail) lines.append(el('small','muted',entry.missing?'Source unavailable':detail));
+  if(entry.missing && entry.kind!=='task') detail='Source unavailable';
+  if(detail) lines.append(el('small','muted',detail));
   item.append(lines);
   return item;
 }

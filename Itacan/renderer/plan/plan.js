@@ -7,7 +7,7 @@ import { reorderRows,reorderHandle } from '../ui/reorder.js';
 import { planPicker } from './picker.js';
 import {openPlanner} from './planner.js';
 import {confirmPlanDeletion,planTarget} from './plan-actions.js';
-import {planCard,planInterval,planItem,planKey,planTime} from './plan-card.js';
+import {planCard,planInterval,planItem,planKey,planTime,taskStatus} from './plan-card.js';
 import {planBrowser,planSummary} from './plan-browser.js';
 export {addToCurrentPlan} from './plan-actions.js';
 export {openPlanner} from './planner.js';
@@ -43,13 +43,16 @@ function entryList(ctx,plan,{edit=false,historical=false,card=false,compactPlan=
         if(await openEntry(ctx,entry)) leave();
       },{appearance:'quiet', variant:'type-body'});
       open.disabled=!permitted || !!entry.missing || entry.kind==='task' && !task;
-      const status = entry.kind === 'task' ? entry.done == null ? 'State at day end unknown' : entry.done ? 'Completed' : 'Open' : '';
-      const route = entry.kind === 'workspace' ? entry.ref.startsWith('Projects/')?'Project':'Resource' : entry.ref.split('/').slice(0,-1).join(' / ');
-      const detail = historical ? [status,entry.route || route].filter(Boolean).join(' · ') : route;
       if(card) {
         open.setAttribute('aria-label',entry.label);
-        open.append(planItem(ctx,entry,{historical}));row.append(open);
-      }else row.append(open,el('small','muted',entry.missing?'Source unavailable':detail));
+        open.append(planItem(ctx,entry,{historical,control:open}));row.append(open);
+      }else {
+        const status=entry.kind==='task'?taskStatus(entry,task,historical):'';
+        const route=entry.kind==='workspace'?entry.ref.startsWith('Projects/')?'Project':'Resource':entry.ref.split('/').slice(0,-1).join(' / ');
+        const detail=entry.missing?status || 'Source unavailable':[status,historical && entry.route || route].filter(Boolean).join(' · ');
+        if(status)open.setAttribute('aria-description',status);
+        row.append(open,el('small','muted',detail));
+      }
     }
     if(edit){
       if(['note','file'].includes(entry.kind)){

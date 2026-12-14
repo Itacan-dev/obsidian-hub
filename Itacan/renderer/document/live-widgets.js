@@ -2,6 +2,7 @@ import {Facet} from '@codemirror/state';
 import {WidgetType} from '@codemirror/view';
 import katex from 'katex';
 import {tableHTML} from './preview.js';
+import {checkFace} from '../ui/field.js';
 
 export const liveBuffer=Facet.define({combine:values=>values[0]});
 export const followHint=(/Mac/.test(navigator.platform)?'Cmd':'Ctrl')+'+click or '+(/Mac/.test(navigator.platform)?'Cmd':'Ctrl')+'+Enter to follow · Click to edit';
@@ -91,12 +92,17 @@ export class Picture extends WidgetType {
 }
 
 export class Marker extends WidgetType {
-  constructor(kind,text){super();this.kind=kind;this.text=text;}
-  eq(other){return this.kind===other.kind && this.text===other.text;}
+  constructor(kind,value){super();this.kind=kind;this.value=value;}
+  eq(other){return this.kind===other.kind && this.value===other.value;}
   toDOM(view){
     const node=editable(document.createElement('span'),view);
     node.className='live-'+this.kind;
-    node.textContent=this.text;
+    if(this.kind==='task'){
+      node.classList.toggle('checked',this.value);
+      node.setAttribute('role','img');
+      node.setAttribute('aria-label',this.value?'Completed':'Open');
+      node.append(checkFace(this.value));
+    }else node.textContent=this.value;
     return node;
   }
 }
