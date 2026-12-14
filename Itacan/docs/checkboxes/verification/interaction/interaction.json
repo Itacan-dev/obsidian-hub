@@ -1,0 +1,31 @@
+{
+  "phase": "interaction",
+  "checks": [
+    "Reorder source retains an opaque checked step and the existing surrounding drag cue",
+    "Touch at both target edges, multiline Enter and Cancel",
+    "25em and +1px, failed preference rollback, Retry, restored defaults, independent session override and restart"
+  ],
+  "captures": [
+    "touch.png",
+    "drag.png",
+    "settings-stacked.png",
+    "settings-adjacent.png",
+    "settings-rollback.png"
+  ],
+  "drag": {
+    "row": "1",
+    "face": "1",
+    "text": "0.55",
+    "handle": "0.55"
+  },
+  "threshold": [
+    {
+      "delta": 0,
+      "stacked": true
+    },
+    {
+      "delta": 1,
+      "stacked": false
+    }
+  ]
+}

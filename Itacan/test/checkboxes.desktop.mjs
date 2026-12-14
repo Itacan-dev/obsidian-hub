@@ -55,10 +55,13 @@ try{
       startsAt:'2026-12-10T18:00:00.000Z',taskIds:[id(4),id(3)],selected:[],rests:[]};
     await fs.writeFile(path.join(dir,'itacan-work.json'),JSON.stringify(data));
   }
-  run=await desktop(temp,dir);
+  run=['narrator','contrast','display'].includes(phase)
+    ?await (await import('./checkbox-windows.mjs')).systemDesktop(temp,dir):await desktop(temp,dir);
   const {app,page,button,action,dialog}=run;
-  await page.setViewportSize({width:1440,height:940});
-  await page.emulateMedia({reducedMotion:'reduce'});
+  if(!['narrator','contrast','display'].includes(phase)){
+    await page.setViewportSize({width:1440,height:940});
+    await page.emulateMedia({reducedMotion:'reduce'});
+  }
   const stable=async()=>{
     await page.waitForFunction(()=>!document.querySelector('[data-panel-moving],.panel-motion-slot'));
     await page.evaluate(async()=>{await document.fonts.ready;await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))});
@@ -287,6 +290,12 @@ try{
       assert.equal(await picks.first().getAttribute('aria-pressed'),'true');
       assert.match(await picks.first().ariaSnapshot(),/Open/);
       assert.match(await picks.nth(1).ariaSnapshot(),/Completed/);
+      record[scheme]={
+        selected:await picks.first().ariaSnapshot(),
+        ineligible:await picks.nth(1).ariaSnapshot()
+      };
+      assert.match(record[scheme].selected,/pressed/);
+      assert.match(record[scheme].ineligible,/disabled/);
       assert.ok(await picks.nth(1).isDisabled());
       assert.equal(await picks.nth(1).evaluate(n=>getComputedStyle(n).opacity),'1');
       assert.equal(await picks.nth(1).locator('.plan-item-caption > span').evaluate(n=>getComputedStyle(n).opacity),'0.5');
@@ -349,6 +358,102 @@ try{
     }
     assert.deepEqual((await state()).tasks,before);assert.equal(await fs.readFile(path.join(dir,note),'utf8'),source);
     passed('Inline x/X, nested, quoted, numbered, equal baselines, source click, literal modes, unchanged bytes and tasks');
+  }
+  if(phase==='interaction'){
+    const saved=(await state()).tasks;
+    await title.press('Enter');
+    const fields=dialog().getByLabel('Step text',{exact:true}),checks=dialog().getByLabel('Step complete',{exact:true});
+    const session=await page.context().newCDPSession(page);
+    await session.send('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
+    await stable();
+    assert.ok(await page.evaluate(()=>matchMedia('(any-pointer:coarse)').matches));
+    const tap=async n=>{
+      const {x,y}=await n.boundingBox();
+      await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x:x+2,y:y+2}]});
+      await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+      await stable();
+    };
+    await tap(checks.nth(1));assert.ok(await checks.nth(1).isChecked());
+    await tap(dialog().getByLabel('Task complete',{exact:true}));
+    assert.ok(await dialog().getByLabel('Task complete',{exact:true}).isChecked());
+    await shot('touch',dialog().locator('.task-preview'));
+    await session.send('Emulation.setTouchEmulationEnabled',{enabled:false});await session.detach();
+    const handle=dialog().getByLabel('Reorder step').first();
+    await handle.evaluate(n=>n.dispatchEvent(new DragEvent('dragstart',{bubbles:true,dataTransfer:new DataTransfer()})));
+    const dragged=dialog().locator('.task-step.is-dragging');
+    await dragged.waitFor();await shot('drag',dialog().locator('.task-preview'));
+    record.drag=await dragged.evaluate(row=>{
+      const opacity=selector=>getComputedStyle(row.querySelector(selector)).opacity;
+      return {row:getComputedStyle(row).opacity,face:opacity('.check-face'),text:opacity('textarea'),handle:opacity('[data-reorder]')};
+    });
+    await handle.evaluate(n=>n.dispatchEvent(new DragEvent('dragend',{bubbles:true})));
+    assert.deepEqual(record.drag,{row:'1',face:'1',text:'0.55',handle:'0.55'});
+    passed('Reorder source retains an opaque checked step and the existing surrounding drag cue');
+    await fields.last().press('End');await fields.last().press('Enter');await page.keyboard.insertText('Check again');
+    assert.equal(await fields.last().inputValue(),'Record findings\nCheck again');
+    await action('Cancel').press('Enter');await dialog().waitFor({state:'hidden'});
+    assert.deepEqual((await state()).tasks,saved);
+    passed('Touch at both target edges, multiline Enter and Cancel');
+    const project=page.locator('.collection-card[data-path="Projects/Forest survey"]');
+    await project.click();await expand(true,'Files');
+    const preview=page.locator('.file-preview-pane').first();
+    await preview.waitFor();
+    await page.locator('.files .file-list').first().press('Shift+F10');
+    await page.getByRole('menuitem',{name:'Hide file preview'}).press('Enter');
+    await preview.waitFor({state:'hidden'});
+    await button('Settings').click();await action('Files & Data').click();
+    const pref=dialog().locator('.setting-row:has(input[type=checkbox])'),box=pref.locator('input');
+    const area=dialog().locator('.settings-page');
+    record.threshold=[];
+    for(const delta of [0,1]){
+      await area.evaluate((n,d)=>{
+        n.style.inlineSize='calc(25em + '+d+'px)';
+        n.style.boxSizing='content-box';n.style.scrollbarGutter='auto';
+      },delta);
+      await stable();
+      const stacked=await pref.evaluate(n=>n.querySelector('.check-target').getBoundingClientRect().top>=n.querySelector('.setting-copy').getBoundingClientRect().bottom);
+      assert.equal(stacked,delta===0);record.threshold.push({delta,stacked});
+      await shot('settings-'+(delta?'adjacent':'stacked'),pref);
+    }
+    await area.evaluate(n=>n.removeAttribute('style'));
+    assert.ok(await box.isChecked());
+    await app.evaluate(()=>{
+      const io=process.getBuiltinModule('node:fs/promises'),rename=io.rename;
+      io.rename=async function(source,dest){
+        if(dest.endsWith('itacan-work.json')){
+          io.rename=rename;
+          throw Error('Fixture rejected preference write');
+        }
+        return rename.call(this,source,dest);
+      };
+    });
+    await box.press('Space');await action('Retry').waitFor();
+    assert.ok(await box.isChecked());assert.notEqual((await state()).settings.filesPreviewOpen,false);
+    await shot('settings-rollback',pref);await action('Retry').press('Enter');
+    await action('Retry').waitFor({state:'hidden'});await stable();
+    await action('Close dialog').click();await dialog().waitFor({state:'hidden'});
+    assert.equal((await state()).settings.filesPreviewOpen,false);
+    await button('Settings').click();await action('Files & Data').click();
+    assert.ok(!(await box.isChecked()));
+    await action('Restore defaults').click();await action('Restore defaults').click();
+    await pref.locator('input:checked').waitFor();
+    await action('Close dialog').click();await dialog().waitFor({state:'hidden'});await stable();
+    assert.ok(await preview.isHidden());
+    assert.notEqual((await state()).settings.filesPreviewOpen,false);
+    assert.deepEqual(run.errors,[]);
+    await run.stop();run=await desktop(temp,dir,'restart');
+    await run.button('Settings').click();await run.action('Files & Data').click();
+    assert.ok(await run.dialog().getByLabel('Show preview in expanded Files').isChecked());
+    await run.action('Close dialog').click();
+    await run.page.locator('.collection-card[data-path="Projects/Forest survey"]').click();
+    await run.button('Expand Files').press('Enter');await run.page.locator('.file-preview-pane').first().waitFor();
+    passed('25em and +1px, failed preference rollback, Retry, restored defaults, independent session override and restart');
+  }
+  if(['matrix','display','contrast','narrator'].includes(phase)){
+    const context={app,page,dialog,shot,record,passed,measure,verifyBox,stable,away,temp,title,action,out};
+    await title.press('Enter');await dialog().locator('.task-preview .task-row').waitFor();
+    if(phase==='narrator')await (await import('./checkbox-windows.mjs')).reader(context);
+    else await (await import('./checkbox-matrix.mjs')).matrix(context);
   }
   assert.ok(record.checks.length);
   assert.deepEqual(run.errors,[]);

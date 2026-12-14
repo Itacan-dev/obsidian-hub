@@ -52,6 +52,11 @@
 .check-target:has(> input:disabled),label:has(> .check-target > input:disabled) {
   color:var(--muted);cursor:not-allowed;
 }
+/* An ancestor's opacity would also fade the mark. Dim only branches without a target. */
+.is-dragging:has(.check-target) {opacity:1;}
+:is(.is-dragging,.is-dragging *):has(.check-target) > :not(.check-target,:has(.check-target)) {
+  opacity:var(--drag-opacity);
+}
 /* CHECK-04. Align two adjacent tracks to the first line without growing the hit box. */
 .check-line {display:flex;align-items:flex-start;gap:var(--field-label-gap);}
 .check-line > .check-caption {padding-block-start:max(0px,(var(--check-target-min) - 1lh) / 2);}

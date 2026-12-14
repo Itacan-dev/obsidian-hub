@@ -10,5 +10,13 @@
     "Dark-planner.png",
     "Dark-picker.png",
     "Dark-oath.png"
-  ]
+  ],
+  "Light": {
+    "selected": "- button \"Compare canopy readings Open · Forest survey / Fieldwork / Canopy.md · Overdue 9 Dec\" [pressed]",
+    "ineligible": "- button \"Check the sample labels Completed · Forest survey / Fieldwork · Due Today, 16:30\" [disabled]"
+  },
+  "Dark": {
+    "selected": "- button \"Compare canopy readings Open · Forest survey / Fieldwork / Canopy.md · Overdue 9 Dec\" [pressed]",
+    "ineligible": "- button \"Check the sample labels Completed · Forest survey / Fieldwork · Due Today, 16:30\" [disabled]"
+  }
 }

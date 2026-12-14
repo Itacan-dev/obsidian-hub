@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itacan • Checkbox review</title>
+<style>
+:root {color-scheme:light dark;--paper:#f7f6f3;--ink:#252528;--quiet:#66636c;--rule:#d8d6d1;--panel:white;--accent:#6740b9}
+@media (prefers-color-scheme:dark) {
+ :root {--paper:#1d1d1f;--ink:#efeeee;--quiet:#b9b7c0;--rule:#48474f;--panel:#28282c;--accent:#c6afff}
+}
+* {box-sizing:border-box}
+body {font:16px/1.5 "Segoe UI",sans-serif;background:var(--paper);color:var(--ink);margin:0 auto;width:min(1240px,94%)}
+header,footer,.controls {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px}
+header,footer {padding:20px 0;font-size:14px}
+header {border-bottom:1px solid var(--rule)}
+a {color:var(--accent);text-underline-offset:3px}
+nav {display:flex;gap:18px;flex-wrap:wrap}
+h1 {font-size:clamp(26px,4vw,40px);line-height:1.2;font-weight:650;letter-spacing:-.03em;margin:28px 0 8px}
+p {margin:0;max-width:85ch}
+.controls {margin-top:24px;padding:14px 0;border-block:1px solid var(--rule)}
+label {font-weight:600;display:inline-flex;gap:10px;align-items:center;max-width:100%}
+select,button {border:1px solid var(--rule);border-radius:6px;color:inherit;background:var(--panel);padding:8px 12px;font:inherit;min-width:0}
+button {cursor:pointer;margin-inline-start:5px}
+button:hover {border-color:var(--accent)}
+:focus-visible {outline:2px solid var(--accent);outline-offset:3px}
+small,.quiet,footer {color:var(--quiet)}
+h2 {font-size:21px;letter-spacing:-.01em;margin:23px 0 5px}
+#examples {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-block:22px}
+figure {margin:0;min-width:0;border:1px solid var(--rule);background:var(--panel);border-radius:9px;overflow:hidden}
+figcaption {font-size:14px;font-weight:600;padding:11px 16px;border-bottom:1px solid var(--rule)}
+figure a {padding:16px;display:grid;justify-items:center;align-content:start;min-height:84px}
+figure a:focus-visible {outline-offset:-3px}
+img {max-inline-size:100%;height:auto;display:block}
+aside {font-size:14px;padding:12px 18px;border-inline-start:3px solid var(--accent);background:var(--panel)}
+@media(max-width:850px){#examples {grid-template-columns:1fr}.controls {justify-content:start}}
+</style>
+<header><strong>Itacan &nbsp; / &nbsp; Implementation review</strong>
+<nav><a href="../approval.md">Approved decisions</a><a href="../investigation/Review.html">Investigation</a><a href="README.md">Verification notes</a></nav></header>
+<main>
+<h1>Checkboxes throughout Itacan</h1>
+<p class="quiet">14 December 2026 &nbsp; · &nbsp; Local candidate &nbsp; · &nbsp; Awaiting final acceptance</p>
+<div class="controls">
+<label>View <select id="topic"></select></label>
+<label>Theme <select id="theme"><option>Light</option><option>Dark</option></select></label>
+<div><small id="count"></small> <button id="back">Previous</button><button id="next">Next</button></div>
+</div>
+<section aria-live="polite"><h2 id="heading"></h2><p id="caption"></p></section>
+<div id="examples"></div>
+<aside><strong>Windows accessibility</strong> &nbsp; Native high contrast and focused activation with Narrator passed. The spoken wording remains unconfirmed. See <a href="windows/contrast.json">system colours</a> and <a href="windows/narrator.json">Narrator evidence</a>.</aside>
+</main>
+<footer><span>Select an image to open its original pixels. All examples use disposable test data.</span>
+<nav><a href="matrix/matrix.json">60 appearances</a><a href="tasks/tasks.json">Task measurements</a><a href="markdown/markdown.json">Inline markers</a></nav></footer>
+<script>
+const views=[
+ ['Task completion','A 16 px square for tasks and a circle for steps. Each has a 24 px target. The step text begins 8 px after the circle.',
+ ['Prototype','../investigation/hub-@/compact'],['Implemented','tasks/~-Standard-list'],
+ ['Standalone before','../investigation/standalone-@/compact'],['Both levels checked · keyboard focus','matrix/~-Theme']],
+ ['First-line alignment','Compare the second step in each draft. The control follows its first line when the text wraps or contains line breaks.',
+ ...['Standard','Large','Extra-large'].flatMap((size,i)=>[
+  ['Before · '+size,'../investigation/standalone-@/draft-'+['normal','large','xl'][i]],
+  ['Implemented · '+size,'tasks/~-'+size+'-draft']])],
+ ['Accents','The two shapes share one mark. Tick contrast reached at least 4.59 to 1 across the ten supported pairs, including hover.',
+ ...['Theme','Forest','Blue','Plum','Amber'].map(a=>[a==='Theme'?'Theme default':a,'matrix/~-'+a])],
+ ['Pending and disabled','The tick and fill stay opaque. Unavailable labels remain muted. Pending requests keep the guard and existing focus.',
+ ['Waiting for a task write','tasks/pending-task'],['Waiting for a step write','tasks/pending-step'],
+ ['Disabled All day · Light','fields/Light-disabled'],['Disabled All day · Dark','fields/Dark-disabled'],
+ ['Earlier Oath · scheduled','fields/scheduled-oath'],['Touch · draft controls','interaction/touch'],
+ ['Moving a step · before correction','interaction/drag-before'],['Moving a step · corrected','interaction/drag']],
+ ['Calendar and Settings','The preference follows the first line of its title. All day retains its label, timing behaviour and native keyboard control.',
+ ['Before · preference','../investigation/standalone-@/setting'],['Implemented · preference','fields/~-preference'],
+ ['Before · event','../investigation/standalone-@/event'],['Implemented · event','fields/~-event']],
+ ['Responsive layouts','Settings stacks at 25em. Below 10rem of task content the commands stay together above the title.',
+ ['At 25em','interaction/settings-stacked'],['One pixel wider','interaction/settings-adjacent'],
+ ['170 px rail · standard','tasks/host-desk-170'],['170 px rail · extra large','tasks/host-desk-170-xl']],
+ ['Plan and Oath','Read the state below each title. The Oath selection can change without completing the task. The picker only offers open tasks and reports membership separately.',
+ ['Planner · mixed states','passive/~-planner'],['Oath · selected and unavailable','passive/~-oath'],
+ ['Add to Plan · existing and new','passive/~-picker'],['Executing Plan · live controls','tasks/expanded-plan']],
+ ['Markdown','The inline markers use the shared drawing at prose size. Clicking a marker exposes its source. Other modes keep literal Markdown.',
+ ['Before · Live Preview','../investigation/standalone-@/live'],['Implemented · Live Preview','markdown/~-live'],
+ ['Source revealed','markdown/revealed'],['Edit','markdown/edit'],['Read','markdown/read']],
+ ['Windows access','Windows supplied the fill and tick. The outline remains separate from the checked face. Narrator and UI Automation retained focus across the Off to On change.',
+ ['Native high contrast · focus','windows/system-focus'],['Native high contrast · disabled step','windows/system-disabled'],
+ ['Narrator · after Space','windows/narrator-focus'],['Failed write · restored setting and Retry','interaction/settings-rollback']],
+ ['Windows zoom','Captured directly at each Electron zoom setting on the Windows display. Open the full-size images to inspect the edges and tick.',
+ ...[100,125,150,200].map(z=>[z+'%','windows/zoom-'+z])],
+ ['Task hosts','Home, Project and Resource use the same executing controls. The expanded and compact layouts preserve the existing text, guide and disclosure tracks.',
+ ...['home','project','resource'].flatMap(a=>[[a+' · compact','tasks/host-'+a],[a+' · expanded','tasks/host-'+a+'-expanded']])]
+];
+const byId=id=>document.getElementById(id);
+const topic=byId('topic'),theme=byId('theme');
+views.forEach(([name],i)=>topic.add(new Option(name,i)));
+function show(){
+ const index=topic.selectedIndex;
+ const [heading,caption,...examples]=views[index];
+ byId('heading').textContent=heading;
+ byId('caption').textContent=caption;
+ byId('count').textContent=(index+1)+' / '+views.length;
+ theme.disabled=!examples.some(([,path])=>/[@~]/.test(path));
+ byId('examples').replaceChildren(...examples.map(([label,path])=>{
+   const fig=document.createElement('figure'),cap=document.createElement('figcaption');
+   const image=document.createElement('img'),link=document.createElement('a');
+   cap.textContent=label;image.alt=label+' · '+heading;
+   link.href=image.src=path.replace('@',theme.value.toLowerCase()).replace('~',theme.value)+'.png';
+   link.target='_blank';link.rel='noopener';
+   link.append(image);fig.append(cap,link);return fig;
+ }));
+}
+topic.onchange=theme.onchange=show;
+for(const [id,delta] of [['back',-1],['next',1]])byId(id).onclick=()=>{
+ topic.selectedIndex=(topic.selectedIndex+delta+views.length)%views.length;show();
+};
+show();
+</script>
+</html>

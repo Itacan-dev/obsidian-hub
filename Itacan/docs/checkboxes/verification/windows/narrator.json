@@ -1,0 +1,90 @@
+{
+  "phase": "narrator",
+  "checks": [
+    "Accessible checked and disabled states, three distinct step descriptions, Tab and Shift+Tab",
+    "Windows Narrator, native Space, UI Automation CheckBox Off to On on the same focus owner"
+  ],
+  "captures": [
+    "narrator-focus.png"
+  ],
+  "controls": [
+    {
+      "name": "Task complete",
+      "checked": "false"
+    },
+    {
+      "name": "Step complete",
+      "description": "Step 1 of 3 · Check the field log",
+      "disabled": true,
+      "checked": "true"
+    },
+    {
+      "name": "Step complete",
+      "description": "Step 2 of 3 · Compare the northern and southern stations before preparing the final summary",
+      "checked": "false"
+    },
+    {
+      "name": "Step complete",
+      "description": "Step 3 of 3 · Record findings",
+      "focused": true,
+      "checked": "false"
+    }
+  ],
+  "narrator": {
+    "unchecked": true,
+    "beforeSpace": {
+      "name": "Task complete",
+      "role": "ControlType.CheckBox",
+      "state": "Off"
+    },
+    "checked": true,
+    "afterSpace": {
+      "name": "Task complete",
+      "role": "ControlType.CheckBox",
+      "state": "On"
+    },
+    "spokenMatches": []
+  },
+  "events": [
+    [
+      "focusin",
+      "",
+      false
+    ],
+    [
+      "keydown",
+      "",
+      false
+    ],
+    [
+      "focusout",
+      "",
+      false
+    ],
+    [
+      "focusin",
+      "",
+      false
+    ],
+    [
+      "keyup",
+      "",
+      false
+    ],
+    [
+      "keyup",
+      "",
+      false
+    ],
+    [
+      "click",
+      "",
+      true
+    ],
+    [
+      "change",
+      "",
+      true
+    ]
+  ]
+}

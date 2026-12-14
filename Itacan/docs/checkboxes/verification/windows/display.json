@@ -1,0 +1,83 @@
+{
+  "phase": "display",
+  "checks": [
+    "Windows display scale with real Electron zoom and PNG sampling"
+  ],
+  "captures": [
+    "zoom-100.png",
+    "zoom-125.png",
+    "zoom-150.png",
+    "zoom-200.png"
+  ],
+  "native": {
+    "highContrast": false,
+    "scale": 1,
+    "media": false
+  },
+  "zoom": [
+    {
+      "factor": 1,
+      "dpr": 1,
+      "task": {
+        "width": 24,
+        "height": 24,
+        "solid": 200,
+        "tick": 10
+      },
+      "step": {
+        "width": 24,
+        "height": 24,
+        "solid": 129,
+        "tick": 10
+      }
+    },
+    {
+      "factor": 1.25,
+      "dpr": 1.25,
+      "task": {
+        "width": 30,
+        "height": 30,
+        "solid": 295,
+        "tick": 24
+      },
+      "step": {
+        "width": 30,
+        "height": 30,
+        "solid": 199,
+        "tick": 24
+      }
+    },
+    {
+      "factor": 1.5,
+      "dpr": 1.5,
+      "task": {
+        "width": 36,
+        "height": 36,
+        "solid": 442,
+        "tick": 30
+      },
+      "step": {
+        "width": 36,
+        "height": 36,
+        "solid": 338,
+        "tick": 30
+      }
+    },
+    {
+      "factor": 2,
+      "dpr": 2,
+      "task": {
+        "width": 48,
+        "height": 48,
+        "solid": 818,
+        "tick": 71
+      },
+      "step": {
+        "width": 48,
+        "height": 48,
+        "solid": 626,
+        "tick": 71
+      }
+    }
+  ]
+}

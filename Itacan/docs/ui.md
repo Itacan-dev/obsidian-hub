@@ -14,8 +14,11 @@ Use [checkbox.css](../renderer/ui/checkbox.css) for common drawing and [field.js
 | Tick | `--check-mark-size` 14 px and `--check-mark-stroke` 3 in the 24-unit viewBox. Change the official path mapping at `checkMark` in [icon-names.mjs](../renderer/ui/icon-names.mjs). Leave the global icon stroke alone. |
 | Paint | `--check-edge`, `--check-edge-hover`, `--check-fill`, `--check-fill-hover`, `--check-ink` and the optional `--check-perimeter` map the theme roles. Check foreground ≥4.5:1 and boundary ≥3:1 against hovered rows too. Keep unavailable marks opaque and check system colours separately. |
 | Keyboard | `--check-focus`, `--check-focus-width` and `--check-focus-offset` control the 2 px stroke at −2 px. Tab to both states, use Space once and click a label edge. |
+| Reordering | `--drag-opacity` on `.is-dragging` in [shared.css](../renderer/ui/shared.css) keeps the existing .55 cue. When the source includes a checkbox, apply it to the surrounding content only. Compare the [source](checkboxes/verification/interaction/drag-before.png) with the [corrected step](checkboxes/verification/interaction/drag.png). |
 | Inline captions | `.check-line` uses `--field-label-gap` and half the difference between the target and one line of type. [Settings](../renderer/settings/settings.css) positions only the two-column target against the first title line. Check both sides of 25em. |
 | Passive identities | In [Plan CSS](../renderer/plan/plan.css) `planTask` takes `--icon-object-size` and half the free space in the first line. Preserve the status on unavailable actions. Adjust the [Live Preview](#adjust-live-preview) footprint locally. |
+
+The [implementation gallery](checkboxes/verification/Review.html) shows both shapes under every supported accent. When editing an accent pair, test the small tick at rest and over the hover fill. If adding a future arbitrary colour, compare both black and white with the fill and check the inside perimeter independently. The [matrix probe](../test/checkbox-matrix.mjs) exercises these pairs and adjustments to size, stroke, radius and focus. No preference for arbitrary colours is introduced.
 
 ### Adjust the native event window
 

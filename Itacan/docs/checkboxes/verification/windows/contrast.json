@@ -1,0 +1,158 @@
+{
+  "phase": "contrast",
+  "checks": [
+    "Windows native High Contrast, system fill, tick, edge, focus, pending and disabled"
+  ],
+  "captures": [
+    "system-focus.png",
+    "system-disabled.png"
+  ],
+  "native": {
+    "highContrast": true,
+    "scale": 1,
+    "media": true
+  },
+  "palette": {
+    "Highlight": "rgb(142, 227, 240)",
+    "HighlightText": "rgb(38, 59, 80)",
+    "CanvasText": "rgb(255, 255, 255)",
+    "GrayText": "rgb(166, 166, 166)"
+  },
+  "task": {
+    "target": [
+      24,
+      24
+    ],
+    "input": [
+      24,
+      24
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "radius": "4px",
+    "background": "rgb(142, 227, 240)",
+    "edge": "rgb(142, 227, 240)",
+    "opacity": "1",
+    "mark": [
+      14,
+      14
+    ],
+    "tick": "rgb(38, 59, 80)",
+    "ring": "2px",
+    "checked": true,
+    "pixels": {
+      "width": 24,
+      "height": 25,
+      "solid": 376,
+      "tick": 10
+    }
+  },
+  "step": {
+    "target": [
+      24,
+      24
+    ],
+    "input": [
+      24,
+      24
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "radius": "50%",
+    "background": "rgb(142, 227, 240)",
+    "edge": "rgb(142, 227, 240)",
+    "opacity": "1",
+    "mark": [
+      14,
+      14
+    ],
+    "tick": "rgb(38, 59, 80)",
+    "ring": "3px",
+    "checked": true,
+    "pixels": {
+      "width": 24,
+      "height": 25,
+      "solid": 129,
+      "tick": 10
+    }
+  },
+  "open": {
+    "target": [
+      24,
+      24
+    ],
+    "input": [
+      24,
+      24
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "radius": "50%",
+    "background": "rgba(0, 0, 0, 0)",
+    "edge": "rgb(255, 255, 255)",
+    "opacity": "1",
+    "mark": [
+      0,
+      0
+    ],
+    "tick": "rgb(38, 59, 80)",
+    "ring": "3px",
+    "checked": false
+  },
+  "disabled": {
+    "target": [
+      24,
+      24
+    ],
+    "input": [
+      24,
+      24
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "radius": "50%",
+    "background": "rgb(142, 227, 240)",
+    "edge": "rgb(166, 166, 166)",
+    "opacity": "1",
+    "mark": [
+      14,
+      14
+    ],
+    "tick": "rgb(38, 59, 80)",
+    "ring": "3px",
+    "checked": true
+  },
+  "pending": {
+    "target": [
+      24,
+      24
+    ],
+    "input": [
+      24,
+      24
+    ],
+    "size": [
+      16,
+      16
+    ],
+    "radius": "4px",
+    "background": "rgb(142, 227, 240)",
+    "edge": "rgb(142, 227, 240)",
+    "opacity": "1",
+    "mark": [
+      14,
+      14
+    ],
+    "tick": "rgb(38, 59, 80)",
+    "ring": "2px",
+    "checked": true
+  }
+}

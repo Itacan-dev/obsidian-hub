@@ -1,6 +1,6 @@
 # Itacan verification
 
-**Global checkboxes · implementation review.** [Batch evidence, reproduction and limits](checkboxes/verification/README.md) · [Approved scope](checkboxes/approval.md). Check the shared face, first-line geometry, passive status, document behaviour and native access before final acceptance.
+**Global checkboxes · local candidate.** [Implementation gallery](checkboxes/verification/Review.html) · [Batch evidence, reproduction and limits](checkboxes/verification/README.md) · [Approved scope](checkboxes/approval.md). Run `node docs/checkboxes/verification/verify.mjs` to validate the retained results. Native Windows high contrast and focused activation with Narrator passed. Spoken wording and final owner acceptance remain open.
 
 **[Document Desk closure](document-desk-refinement/closure/README.md) · publication pending.** [Final series and fingerprints](document-desk-refinement/closure/verification.json) · [Initial preference](document-desk-refinement/closure/promotion.json) · [Working session](document-desk-refinement/closure/session.json) · [Final gallery](document-desk-refinement/closure/Gallery.html). After rebuilding run `node test/desk-default.desktop.mjs`, `node test/desk-session.desktop.mjs` and `node docs/document-desk-refinement/closure/verify.cjs`. The promotion fixture launches the ordinary development command on Windows. Run it separately from tests that require an uninterrupted build directory.
 
