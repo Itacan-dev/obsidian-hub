@@ -1,0 +1,46 @@
+    function readFaces(panel) {
+      const round=n=>+n.toFixed(3);
+      function rect(r){return [r.x,r.y,r.width,r.height].map(round);}
+      function sample(box) {
+        const c=getComputedStyle(box),mark=getComputedStyle(box,'::after');
+        const row=box.closest('.hub-task-step-item,.project-task-row,.home-task-row,.hub-planned-task-row') || box.parentElement;
+        const t=row.querySelector('.hub-task-step-text,.home-task-text,.project-task-text,.hub-task-title') || row.querySelector('textarea');
+        const r=document.createRange();
+        if(t)r.selectNodeContents(t);
+        const first=Array.from(r.getClientRects()).find(b=>b.width && b.height);
+        return {name:box.getAttribute('aria-label'),cls:box.className,box:rect(box.getBoundingClientRect()),row:rect(row.getBoundingClientRect()),text:t&&rect(t.getBoundingClientRect()),first:first&&rect(first),
+          hover:box.matches(':hover'),active:box.matches(':active'),focus:box.matches(':focus-visible'),checked:box.checked,disabled:box.disabled,
+          border:c.borderTop,radius:c.borderRadius,fill:c.backgroundColor,shadow:c.boxShadow,outline:c.outline,margin:c.margin,opacity:c.opacity,appearance:c.appearance,
+          tick:[mark.backgroundColor,mark.maskSize,mark.maskPosition,mark.left,mark.top,mark.maskImage]};
+      }
+      return [...panel.querySelectorAll('input[type=checkbox]')].filter(n=>n.getClientRects().length).map(sample);
+    }
+    async function record(name,selector=ht){
+      await delay(240);
+      const x=q(selector);
+      const rect=await evaluate('(()=>{const b=('+x+').getBoundingClientRect();return {x:Math.floor(b.x),y:Math.floor(b.y),width:Math.ceil(b.width),height:Math.ceil(b.height),scale:1}})()');
+      const faces=await evaluate('('+readFaces.toString()+')('+x+')');
+      const {data}=await call('Page.captureScreenshot',{format:'png',clip:rect});
+      fs.writeFileSync(path.join(out,name+'.png'),Buffer.from(data,'base64'));
+      measurements[name]={rect,faces};write();
+    }
+    await hit(steps);await away();await record('compact');
+    await hover(check);await record('hover');
+    const press=async x=>{
+      const point=await evaluate('(()=>{const b=('+x+').getBoundingClientRect();return {x:b.x+b.width/2,y:b.y+b.height/2}})()');
+      await call('Input.dispatchMouseEvent',{type:'mousePressed',...point,button:'left',buttons:1,clickCount:1});
+      await record('pressed');await away();
+      await call('Input.dispatchMouseEvent',{type:'mouseReleased',x:10,y:15,button:'left',clickCount:1});
+    };
+    await press(check);
+    await focus(expand);await key('Tab','Tab',9);await record('focus');
+    await hover(q(ht+' .hub-task-step-item input:checked'));await record('step-hover');await away();
+    await hit(edit);await away();await record('edit',modal);await esc();
+    await hit(byText(ht+' .hub-task-group-toggle','completed'));
+    await evaluate('('+q(ht+' .home-task-checkbox:checked')+').scrollIntoView({block:"nearest"});void 0');
+    await away();await record('completed');
+    await hit(expand);await away();await delay(400);
+    if(await exists(steps)&&await evaluate('('+steps+').getAttribute("aria-expanded")!=="true"'))await hit(steps);
+    await away();await record('expanded');
+    write();
+}

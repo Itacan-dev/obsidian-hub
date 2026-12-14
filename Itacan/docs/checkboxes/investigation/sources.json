@@ -1,0 +1,711 @@
+{
+  "renderer/app.js": {
+    "hash": "75e7c71144ed8428cac3c6aec57ef109bfde6df1e38eccb0bd03d02f63757f9e"
+  },
+  "renderer/calendar/event-editor.css": {
+    "hash": "d39e17a04a3a045d5275f438b0eb29388dd7d3b411fb5f535b23be016f9dd029"
+  },
+  "renderer/calendar/event-editor.js": {
+    "hash": "4e4f2ce479afd236f8d5c547dc3766897070cabaec4b897290f7818347c9ab78",
+    "lines": [
+      44,
+      76,
+      77,
+      89,
+      90,
+      101
+    ]
+  },
+  "renderer/capture/actions.js": {
+    "hash": "e2c569f4d8c470bf021799dfa2dd0a158d2c543cdb7cefbbef62981f7f722e4f"
+  },
+  "renderer/capture/capture.css": {
+    "hash": "21902519e73cf6ef9fdeef05476964d2e0ced28fd233d1eb8018506b4f5e8f3e",
+    "lines": [
+      51
+    ]
+  },
+  "renderer/capture/capture.js": {
+    "hash": "1c74b88c88217f986627395d837824638ad5360ae658997bbb6a37836c7c8eec"
+  },
+  "renderer/capture/inbox.js": {
+    "hash": "c9228d7483202b2e3814dee05a818b5b114a1277dca7c408b67a0963f881914c",
+    "lines": [
+      61,
+      104,
+      138
+    ]
+  },
+  "renderer/capture/positions.js": {
+    "hash": "81273a8af840521515505ecefe590e00896753530f091c331ccb6f4f05240212"
+  },
+  "renderer/capture/presentation.js": {
+    "hash": "65751f5ece6b9794b90d87aabd38a59956a12af1866d8574703ef7552cbb7c0d"
+  },
+  "renderer/document/buffers.js": {
+    "hash": "1ab212a793eb549b604a1655a91aa66f66b20d8a147e65e73d9353f1103cf8d7"
+  },
+  "renderer/document/document.css": {
+    "hash": "1e54fbb8d58db467b93a060d9baf3b8338fd66b495d9abd9667b7463a476de9c",
+    "lines": [
+      114,
+      119
+    ]
+  },
+  "renderer/document/document.js": {
+    "hash": "dfcef7900ba056681842a1ddaea787c8957e8b09b63ce79da02414d7d24c4454"
+  },
+  "renderer/document/editor.js": {
+    "hash": "ac61dc6d2fde98946d4f403f9acb258ad153e2c2a01863d6fec2b5962c16ea08"
+  },
+  "renderer/document/header.js": {
+    "hash": "c404683b6941a1b1e2afd4db6d2c8e48a6edb7003ea60125fca5a788875e9dc8",
+    "lines": [
+      33
+    ]
+  },
+  "renderer/document/live-preview.js": {
+    "hash": "73124be94c0b9197817289f47790069e36233094f81d99fc88be9f03239ab6c9",
+    "lines": [
+      144,
+      153
+    ]
+  },
+  "renderer/document/live-syntax.js": {
+    "hash": "260750d980bae00c895168b2019fba48941613ab20fefeb7cf0d7e51c0416fe7"
+  },
+  "renderer/document/live-widgets.js": {
+    "hash": "53327565eb504452b7e65298f3f467e05005fc4e6332188627c531916ffe8685"
+  },
+  "renderer/document/media.js": {
+    "hash": "98f99be03ad76dcec1382c2cfd385bf9eb431fa8acde973c2017bf7f822e47f2"
+  },
+  "renderer/document/preview.js": {
+    "hash": "f77fc00e4186f776bfd1c92e6225c92a68cb0658263164af456431add7509613"
+  },
+  "renderer/home/agenda-dates.js": {
+    "hash": "84230d50c954a7e6e5fcb35b64da9354b709345dc002719edc6103e8d03c56b2"
+  },
+  "renderer/home/calendar-projection.js": {
+    "hash": "cfb837f402900d88f5f9a812a5f4c8e83435437ddafa38d69fb797965586ff59"
+  },
+  "renderer/home/calendar.js": {
+    "hash": "08bd9913a839d7dcf215d08ec3f99989aa3325742f6835ccbdd3778be1b8b0d4"
+  },
+  "renderer/home/categories.js": {
+    "hash": "d915c09c182471a94eab0108a17d2f73fc7a27e326c8b9a3efc885e2881ac473"
+  },
+  "renderer/home/collection-scroll.js": {
+    "hash": "08a178883ac97b685bf280a36ee8f75fc89119529eaf56518cdf5f7fa919e096"
+  },
+  "renderer/home/event-agenda.css": {
+    "hash": "306cca0ac61e83d29c4cb1a411a6ae548c07e113f89328616a4eb4283af43e27"
+  },
+  "renderer/home/event-agenda.js": {
+    "hash": "636559bf9ca6a6f98b4f99253981a9a4264721776a821b47d6d66fc76b5ed690"
+  },
+  "renderer/home/home.css": {
+    "hash": "753fe971c1011ace5e3c74936ffdc5bd01bb11544c67565a2a7206b8388b3e96"
+  },
+  "renderer/home/home.js": {
+    "hash": "7410afbbcf7e737632fb3831e22a9bf24d1ad4d43b533041e4d0f154af8d3b4a",
+    "lines": [
+      207,
+      213,
+      249,
+      276
+    ]
+  },
+  "renderer/home/month-navigator.css": {
+    "hash": "823ba2a954479549322e49d2a05d94a01c6196220d3265717e8d4eda062fd2ca"
+  },
+  "renderer/home/month-navigator.js": {
+    "hash": "f175890d25c97539d71f8f7ca0f6e50de0beda3fced6f2407d2a2a8566c21624"
+  },
+  "renderer/home/project-card.js": {
+    "hash": "35601753ea060f29e350ce4df83e29b674fe1a6136898d75a1a3cd15033af2b0"
+  },
+  "renderer/home/project-reorder.js": {
+    "hash": "f2b69221fca42bc8da866d0a7a5eaa24ca733151de28321a51a71ddafbf85bee"
+  },
+  "renderer/index.html": {
+    "hash": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "renderer/music/music.js": {
+    "hash": "4ee7ff796310dd6cca958701e68e440be86e240afe503201db3f7988caabf84f",
+    "lines": [
+      77
+    ]
+  },
+  "renderer/oath/oath.css": {
+    "hash": "a8bc3358d37ac971b35ac3b6723c6f768298ad64e10778b43b0c28c7e1ed8617"
+  },
+  "renderer/oath/oath.js": {
+    "hash": "d90f84aaddf278c74cee681498f5f34b93f510dbf8dc270c2f19a143211eb4e8",
+    "lines": [
+      3,
+      5,
+      38,
+      85,
+      165,
+      168,
+      169,
+      171
+    ]
+  },
+  "renderer/plan/marker.js": {
+    "hash": "afd67a83e85cc2b8abe1fedef7b30373aae788eceb545e40632c544618b84559"
+  },
+  "renderer/plan/picker.js": {
+    "hash": "88f7cc500be491d8a3d7c6097d1d5473eba60e8ea03b39e961afb750099363dc",
+    "lines": [
+      86,
+      87,
+      91,
+      95,
+      103
+    ]
+  },
+  "renderer/plan/plan-actions.js": {
+    "hash": "b1848695a27a38991fe16679e94bef3935eb53844f3ef57b10a1b88508eef185"
+  },
+  "renderer/plan/plan-browser.js": {
+    "hash": "254e645e24288e137802e6e6ff474f4b12d9b7598673f2333fd0e3de702e3b48"
+  },
+  "renderer/plan/plan-card.js": {
+    "hash": "ec7aa4e5c083cd6a86fa1ed736845934514722893fc1f5bf5ceb79adbd374bfa",
+    "lines": [
+      71,
+      78,
+      111,
+      118,
+      122,
+      124,
+      127
+    ]
+  },
+  "renderer/plan/plan.css": {
+    "hash": "178ef4eaa855c7a1c4a3e810390e19a36eba117ed43a0f8c8e37d51538bde520",
+    "lines": [
+      16,
+      17,
+      36,
+      53,
+      70,
+      72,
+      106,
+      113,
+      115
+    ]
+  },
+  "renderer/plan/plan.js": {
+    "hash": "ee34958a59c27416219f271c7e56af1f49ab9d1b3e21f5784d685aaf39d31b71",
+    "lines": [
+      37,
+      51,
+      251
+    ]
+  },
+  "renderer/plan/planner.js": {
+    "hash": "d54553174ce1db6a705aac22cd12655d8de7685e739b581f7632a97178729d15",
+    "lines": [
+      207
+    ]
+  },
+  "renderer/plan/project.js": {
+    "hash": "ed92d657f60ad783069960005740f8b13b16c7c67f4ec808b3071c1acbca41fe",
+    "lines": [
+      3,
+      17,
+      18,
+      19,
+      23,
+      31,
+      49,
+      66
+    ]
+  },
+  "renderer/progress/heatmap.css": {
+    "hash": "1800826bd621040500e1a39e6edf2163078e11533c8dc2e30504048de8c994fc"
+  },
+  "renderer/progress/heatmap.js": {
+    "hash": "2da99c429bb0c14a52613f1284929f821ccb00876afdbcbe7650d8a72af01577"
+  },
+  "renderer/progress/panel.js": {
+    "hash": "9693ff6235be673e285df259f9a711dbeb9384556a36e0730e8d8acf0bc7a881"
+  },
+  "renderer/progress/progress.css": {
+    "hash": "33162a34754e897ae1ce88b4eaf004b2e749153c80a5b3bed87f94b8b6ec73a7"
+  },
+  "renderer/progress/report-card.js": {
+    "hash": "94cb8024532565b2fb9505a6009a0ab5f826f30a27b032a71afc68ef78151502"
+  },
+  "renderer/progress/report-projection.js": {
+    "hash": "2b2ad486f13932a45dd5cbb98cc116467f8e883d28c8b56a9fbc11ff2644ec15"
+  },
+  "renderer/progress/report.js": {
+    "hash": "929080fbbb53ccdae23abf8de21dff2ed34828340ae5b15ea3194032f749f4b4"
+  },
+  "renderer/progress/statistics.js": {
+    "hash": "f4b890075eb1d33877741aaa651eeb789a9d5fa9b1ae89ef13e3a7b3186adb84"
+  },
+  "renderer/settings/history.js": {
+    "hash": "3e4e8c93b12f59e856faa60c39fdc3116bb0ef34813cd1c2397963d0aecf8247",
+    "lines": [
+      95
+    ]
+  },
+  "renderer/settings/management.js": {
+    "hash": "6f151a04d8142023d6943817d2dda623fedee530ef48d7683b90ceeada3cf1be"
+  },
+  "renderer/settings/settings.css": {
+    "hash": "cd2a43b0bc2ce0b7d09c0002e866622ef7265424facc7e7de3213e5d37171c06",
+    "lines": [
+      38,
+      55
+    ]
+  },
+  "renderer/settings/settings.js": {
+    "hash": "2003658ca67d9282b6c2bbbcb2e880666fd774760eab35d5cef69f5ab44c6769",
+    "lines": [
+      5,
+      137,
+      170,
+      178,
+      179
+    ]
+  },
+  "renderer/tasks/task-editor.js": {
+    "hash": "bb2343e60a482e8441396a5486277feed5e3d0c4bcec6ce1fca05b9b9ce62208",
+    "lines": [
+      7,
+      45,
+      116,
+      122,
+      126,
+      131,
+      132,
+      174,
+      178
+    ]
+  },
+  "renderer/tasks/task-face.js": {
+    "hash": "43b98e5b1ec7d8003afc8d09819c161c44fa57feda35cec981015bb82e4303fc",
+    "lines": [
+      2,
+      40,
+      131,
+      132,
+      143,
+      156,
+      159,
+      160
+    ]
+  },
+  "renderer/tasks/task-presentation.js": {
+    "hash": "cc4e42d38b74fdfa57187b55aaa854f46e57ba17e52a747e0d4c251d4742739a"
+  },
+  "renderer/tasks/tasks.css": {
+    "hash": "c7353c4166295f4960276b63bcb9842dbbf26732f04a56ce439b56342c853bc9",
+    "lines": [
+      5,
+      50,
+      51,
+      59,
+      69,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      118,
+      120,
+      121,
+      122,
+      155,
+      176,
+      189
+    ]
+  },
+  "renderer/tasks/tasks.js": {
+    "hash": "0f6805e1aed99a367c9106dc50f08f228d6cd1e44b6dfd93465eb6ad8bd4dd33",
+    "lines": [
+      6,
+      17,
+      23,
+      27,
+      36,
+      41,
+      122,
+      126,
+      134,
+      135,
+      142,
+      152,
+      227
+    ]
+  },
+  "renderer/ui/appearance.js": {
+    "hash": "82708631c95dd3bcb64fc7fae99c5a3cac638ae387f2de1575bdf67b9972539b"
+  },
+  "renderer/ui/choice.js": {
+    "hash": "5c2c8a0fed37045532de6b548c35b8add63791d4fe099ca2f2be991721531b55",
+    "lines": [
+      38
+    ]
+  },
+  "renderer/ui/context-search.js": {
+    "hash": "9a53fdaf3ca72f7a42688ba8a48f778d28f441b5e4c657e3d91b88d8f9cfec76"
+  },
+  "renderer/ui/dialog.js": {
+    "hash": "71d335b5a4866d162a18a04b8010548dd99ea91e30240d86d4e546700ea04d3c"
+  },
+  "renderer/ui/elements.js": {
+    "hash": "b3cb8465748c8b962226f100a19a6bef8c23b8158b347480346044ddfa32fbdd",
+    "lines": [
+      43
+    ]
+  },
+  "renderer/ui/field.js": {
+    "hash": "f5a68ad034a9c3743e6ea78bb7228873ed102b443c86197957bb00dd94fce8cc",
+    "lines": [
+      4,
+      5,
+      22
+    ]
+  },
+  "renderer/ui/forms.js": {
+    "hash": "c69fdcf8bb0503d66db8c566b3a337a70b6dda105dc6ea0314a991f00e22f615",
+    "lines": [
+      84,
+      105
+    ]
+  },
+  "renderer/ui/foundations.css": {
+    "hash": "90be12b2582484ac4800d4376199cb742c7d5d30755b57e485c087702001a3ae"
+  },
+  "renderer/ui/icon-names.mjs": {
+    "hash": "7eeefaae2835c5f8dc738fe46c8bfd9d16b52184b77ccfb41b43dc5db82bb2db",
+    "lines": [
+      84,
+      85,
+      87
+    ]
+  },
+  "renderer/ui/menu.js": {
+    "hash": "d9f58e28cf07eaacbff6979f70f6e62c868c628dc8a5d77c0e21aa7ac19fda7f",
+    "lines": [
+      151,
+      152,
+      153
+    ]
+  },
+  "renderer/ui/panel-expansion.css": {
+    "hash": "11a5e1fffd66fe75fdb635de5041b9558e414dadc379189f3bc9577a03fe0aed"
+  },
+  "renderer/ui/panel-expansion.js": {
+    "hash": "da06c1e4dcd87d7930a1bcd884da6debaebbf90e8b29ac7bfe0e9dcdb8a33631"
+  },
+  "renderer/ui/panel-header.js": {
+    "hash": "515484cf4f4f25660d5d5d6f4645a7657c0cc785bda5bf720037c7beedca528c"
+  },
+  "renderer/ui/reorder.js": {
+    "hash": "9a6b9682edbc34ac1a866e3d4f473a42d3ca150bcf9b5fdb503aef27c4a74301"
+  },
+  "renderer/ui/shared.css": {
+    "hash": "21a1c22108c1ac30531feff74f5e6b936497b869b320fc3c97c2f37dc927524c",
+    "lines": [
+      8,
+      78,
+      109,
+      214,
+      216,
+      218,
+      219,
+      220,
+      221,
+      225,
+      379,
+      380,
+      394,
+      418,
+      421,
+      422,
+      423,
+      425,
+      436,
+      445,
+      454
+    ]
+  },
+  "renderer/ui/themes.css": {
+    "hash": "d7c9938007fffd3505ed69a743ff57a8976c0158b2f9e6054171934d17558d97"
+  },
+  "renderer/work-operations.js": {
+    "hash": "f861e4e57b3652217bc624993622be9db6fdb32e5194d4cbc8da8568e5554d16"
+  },
+  "renderer/workspace/artwork.js": {
+    "hash": "2aab9d0705cdc155cec4a3a075784e57bc3a6212984608752fe911f65cd695e1"
+  },
+  "renderer/workspace/context.js": {
+    "hash": "b99690e4e77c583eeeba9a847234d60a0aca5ff1edb581a2f50e095a5bf4f7c3"
+  },
+  "renderer/workspace/desk.css": {
+    "hash": "f51702b4379d081f3338ff1e62fae61cfc1198aa8018ac2ca5c6b9a05757b204",
+    "lines": [
+      40,
+      44,
+      45,
+      68
+    ]
+  },
+  "renderer/workspace/desk.js": {
+    "hash": "cebb2fe22d80be8976f3bc08fa46741ee770cb48973ee76477a92d448d785145",
+    "lines": [
+      49,
+      173,
+      211,
+      350
+    ]
+  },
+  "renderer/workspace/divider.js": {
+    "hash": "021210ae7a032665962b93a6aa8764e9b02ba34528eeba129bb06f1bde77e9ca"
+  },
+  "renderer/workspace/file-drag.js": {
+    "hash": "ef643f427479d29253a476cc6e75f771fc97d081eacc108c98f408a22f3f15b9"
+  },
+  "renderer/workspace/file-preview.js": {
+    "hash": "70f7b88cfe90a5fc69467f8ad14377e1f6365e4042915198519fa3ec32a9add7"
+  },
+  "renderer/workspace/pane-drop.js": {
+    "hash": "88d755c65b6d9c4ebb15ccdb426ffb481cf39407fdb4d2cdc089adc269272147"
+  },
+  "renderer/workspace/presets.js": {
+    "hash": "376b1a4bd32a72c025c07a664671777551b70e92ec8cd575e136633d6f5d4b25"
+  },
+  "renderer/workspace/rail-panels.js": {
+    "hash": "aa1a287f11827b88d5acbbfa57700714529a8db6e3e8aa61bd01c92e2cdea6ed"
+  },
+  "renderer/workspace/recovery.js": {
+    "hash": "ca17cf0e00fc8758814ae245aa045d304027d57c727cf4ed371687ffdbde982c"
+  },
+  "renderer/workspace/shared-folders.js": {
+    "hash": "5cc517eade48b01addf1acd652db7be11626de02b62dadb620308a5a1d0c7402"
+  },
+  "renderer/workspace/splits.js": {
+    "hash": "a57e7015b8f95f47458100066fa76888c55bcd7286d195099512e7ba9d228064"
+  },
+  "renderer/workspace/tab-labels.js": {
+    "hash": "0e3630cdd8f816849f15fc267b4d243e439fe545ce8a10682391c428563abd4c"
+  },
+  "renderer/workspace/tree-identity.js": {
+    "hash": "d4a56d414181351532e91302ecab9e1aec418f6c9de36444cc0c4962b8336365"
+  },
+  "renderer/workspace/tree-navigation.js": {
+    "hash": "686b17af5e9620701eac871c186aa903638bd31a156bff9796170ac21f212fde"
+  },
+  "renderer/workspace/tree.js": {
+    "hash": "caf680f7e71ed90c89054e618902dc57977078adc2561a84d9f093cf7a0c64d2",
+    "lines": [
+      109,
+      115,
+      129,
+      157
+    ]
+  },
+  "renderer/workspace/workspace.css": {
+    "hash": "ffb4728138076ee0d222fb50f63183bf6d997a658c24d2e75ba59a3f8c69de29"
+  },
+  "renderer/workspace/workspace.js": {
+    "hash": "e1d6affe17ffb033a15920280557e26496bdb49c9b2737c27e37a3d619858065",
+    "lines": [
+      369
+    ]
+  },
+  "main/app.cjs": {
+    "hash": "89c4ebbc3862ef98efb0669fa2242c77533d5ec608d5e4d5d352514f81f9a681"
+  },
+  "main/capture-attachment.cjs": {
+    "hash": "cffd0e45224e8a4a9f335b246bc431ca7aaaf6c808aa48f9830ac835c5c3203e"
+  },
+  "main/capture-state.cjs": {
+    "hash": "9fc25e7cad515537ea79c8285a7d92f737d8ae9040917f1f90b67bbb144ec9d8"
+  },
+  "main/category-artwork.cjs": {
+    "hash": "e3dac62934c8eaa321a99ac3e1e08996b553772bc5409e288aefe35a02adefde"
+  },
+  "main/drafts.cjs": {
+    "hash": "1cf09444e73690ea120fe904d4f03bc4cb8c5bb3f90dd575b29f4970a1e49ba8"
+  },
+  "main/events.cjs": {
+    "hash": "29a4df6d1ae47fc7cf531c49a3bd4695fdf2202df4ae6b7d7a590ff7417bf1b2"
+  },
+  "main/file-preview.cjs": {
+    "hash": "d9af0c4892f5153a1abf0dfe375ec839bbcbcce86d5c27778300785e8f8b7c2d"
+  },
+  "main/files.cjs": {
+    "hash": "4ad4299527818a41f63391d38699218a4438fb3c93209d7e540e39dc3e9619cd"
+  },
+  "main/library-format.cjs": {
+    "hash": "4b799ed112f76210389bd8a9b67488f5f50cd743db5bdeb275e450861278d1ad"
+  },
+  "main/library.cjs": {
+    "hash": "728c30c79d4cc2b7a695a44a84c1bb248e49e1a9793ebad923171be16769ef78"
+  },
+  "main/music.cjs": {
+    "hash": "886902a3aed1e896eef8cce5f78c8ae4a2296b3cb782a45b8e19611d853235e0"
+  },
+  "main/oath.cjs": {
+    "hash": "b91ed74d453bfb6a5f1449fb07d9470c2dc43f626fd3296b16a5b09b2c58267a"
+  },
+  "main/plan-relevance.cjs": {
+    "hash": "0c94da88f2481dbba1c1de9dcb092e6b0027a31ab0e9ed8819340ce60f1d9f24"
+  },
+  "main/plan.cjs": {
+    "hash": "730f00460b404012e34de5069f63c2ebc869f164201411938e13df9581bd98da"
+  },
+  "main/preload.cjs": {
+    "hash": "256584a2308f182211fab36bcc876873a5e125d3dce8a2738560a98101b3322c"
+  },
+  "main/presets.cjs": {
+    "hash": "11153dc742065bce05d14a6e83a22854eae8d8ec10039d2eb85604b72f8c558d"
+  },
+  "main/progress.cjs": {
+    "hash": "57a8e02ce62bb2dceb8c1e11b1f9db0271b014210f2e0c897a7add84e0c296e0"
+  },
+  "main/project-categories.cjs": {
+    "hash": "2a7130c54cf9112d1eeabccea6651f05b22d8b9e3e0b12c0f554970bb27daf6e"
+  },
+  "main/project-planning.cjs": {
+    "hash": "532a4e44b243b16e31f42ccbcba3fc1b8aca39bec2a4083d934bfb0bba356bfe"
+  },
+  "main/recovery.cjs": {
+    "hash": "1e7e4e58b4f9a8ff86110c62c72d8179faa4c08e830ba2f9947f86d2895cb35f"
+  },
+  "main/research-resource.cjs": {
+    "hash": "e6b2be21a47bf36982032ed5756de6a85121c8c20ee32174a357ed6e5e488a04"
+  },
+  "main/sample.cjs": {
+    "hash": "9b97f4e394064e24e506aa91a97acae30ef19821e24f9a74220b9b58e7b122b1"
+  },
+  "main/search.cjs": {
+    "hash": "61f8335131d041d475b530c5b2edb97305471142ae09ad0709603d43946f33e4"
+  },
+  "main/settings.cjs": {
+    "hash": "cc08dffc3e188bf9242363fc53a04c7985eb53ad4cab38fd7569799f022f0163"
+  },
+  "main/tasks.cjs": {
+    "hash": "525f48e0d38462fdfed083ee8ae40c270ec44472b3d60c357802a4ec341ee1d1"
+  },
+  "main/work-format.cjs": {
+    "hash": "9158b5ef8c12726374e94e66a84b2f166af9fb8fa12f387729a075e074af5f90"
+  },
+  "main/work.cjs": {
+    "hash": "e87274da28f70cabb736bb6d801096d7bab3ae2f930f691a9e8b4e33bdc075a6"
+  },
+  "main/workspaces.cjs": {
+    "hash": "9751c8726ffe6ec365a89b7ac7e83ac589b801f29f5fedb4d53682fdcf3a0ec1"
+  },
+  "contracts/calendar-time.cjs": {
+    "hash": "916f07cab4d5c104448645dbc129a758c19a104d7209564eeea7a683922f14d7"
+  },
+  "contracts/oath-layout.cjs": {
+    "hash": "80f87eb8c972432fce6e3a97a239a39a4493929d2f34f8e844141f08dc2cbbfe"
+  },
+  "contracts/oath-scope.cjs": {
+    "hash": "3088cafcb0ed545e18c2a54defbb52594d80c889efb3da191fc34668f4997805"
+  },
+  "contracts/plan-relevance.cjs": {
+    "hash": "234bd2b39416cef45ddbd17e7f8b941ede93ae4ab6d0c49ce47ada0059b01674"
+  },
+  "contracts/plan-time.cjs": {
+    "hash": "452e065ccb32d9f5affea80ca5c1a96b042913f1d9117d1d9368d38278c6a64e"
+  },
+  "contracts/preferences.cjs": {
+    "hash": "429faee9fbb384dbe40ca02171dee03ca0b837716f9eea36598c86373b4bdc4f"
+  },
+  "contracts/report-evidence.cjs": {
+    "hash": "480cb511cc52007716a1ba193a787cf663ef1b02160f22ef34465c3a8843b502"
+  },
+  "contracts/workspace.cjs": {
+    "hash": "9df15c8d7bd3311cebe2c9d3eb58763c1aad0e2af78fe18007431f5226b59050"
+  },
+  "scripts/build.mjs": {
+    "hash": "c23ef56d806e1c94f93c1a2b1ba3ab98ff6f26c0276ec1e07490dc699900bef4"
+  },
+  "scripts/demo-library.cjs": {
+    "hash": "c44b9760d0ac2d34bf69d8a4a0d5b821a35f23c649566db3376a539cfd154e42"
+  },
+  "test/design-lab/boundaries.js": {
+    "hash": "52db951046573f6a016e2689cbd89a358fad111a5d0fee2403e8362979d4cd87",
+    "lines": [
+      9,
+      10,
+      18,
+      19,
+      54,
+      60
+    ]
+  },
+  "test/design-lab/build.mjs": {
+    "hash": "b81a36770392bd3901a8c462bc08516cf59a95b3b3fb82b52648a2ed83a84131"
+  },
+  "test/design-lab/button-review.mjs": {
+    "hash": "62986e053f10187968d91e0a935a5de5412dde16f940dfbc9ddb247ec09dbc91",
+    "lines": [
+      18
+    ]
+  },
+  "test/design-lab/choices.js": {
+    "hash": "e5b2d7146f0aaba41ed1272322241d2f832cc96880c6535acd5f70fec77e8f1e",
+    "lines": [
+      3,
+      23,
+      24,
+      25
+    ]
+  },
+  "test/design-lab/contrast.mjs": {
+    "hash": "0ee857e1de7a05fcb7ebe864b7401ef50ad1cae0e5c2ba8e994f27df064da93d"
+  },
+  "test/design-lab/host.cjs": {
+    "hash": "0c16912a554e264cd9ea45b3e676a9ccf6e60472f17655bffb52365e538d436f"
+  },
+  "test/design-lab/icons.js": {
+    "hash": "388a2acbf39d8527a82cdf9a4e264b2158c8718ce143398658a65b75866a2b8d",
+    "lines": [
+      8,
+      25,
+      41
+    ]
+  },
+  "test/design-lab/index.html": {
+    "hash": "4bb216f74889ace92dcc6ef7cb5ccf4fca94fe43b7c549d98e5073eb617bcce7"
+  },
+  "test/design-lab/lab.css": {
+    "hash": "d25d1817a9bedebc0e41d60244c60e7def7b085419b2f49cc1746d274babc0af"
+  },
+  "test/design-lab/lab.js": {
+    "hash": "9ecf4f443d163ea831272483cc71c42b61b5a3ecaaa1c16d6962ba5c2862077b",
+    "lines": [
+      194,
+      195,
+      234,
+      257,
+      258,
+      266
+    ]
+  },
+  "test/design-lab/launch.mjs": {
+    "hash": "ceb9ed3a1ade98058afbb85184bcc84e3f8d12df1e18e449106f515c9187dfa6"
+  },
+  "test/design-lab/motion.js": {
+    "hash": "1cf86e972b5ff409b0be3d9f761e4b97c7298472342ba22c02e3726a21b75a0c",
+    "lines": [
+      27
+    ]
+  }
+}

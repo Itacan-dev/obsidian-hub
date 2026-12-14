@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkboxes throughout Itacan · Product review</title>
+<style>
+*{box-sizing:border-box}
+:root{--accent:#5533aa;--edge:#dbdce3;--dim:#595d6b;--base:#f8f8fb;--ink:#1d2030}
+body{margin:0;color:var(--ink);background:var(--base);font:16px/1.57 "Segoe UI",system-ui,sans-serif}
+main,header,nav>div,footer{max-width:1452px;margin:auto;padding-inline:clamp(18px,1.7vw,34px)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+article,#play{overflow-wrap:anywhere}
+.jump{font-size:14px;display:inline-block;font-weight:600;margin:2px 0 8px}
+.identities{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin-block:18px}
+.idrow{display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px;margin-top:8px;border:1px solid #ccc;padding:10px;border-radius:6px}
+.idrow small{font-size:12px;color:#565966;display:block}
+.idrow>svg,.idrow>.face{width:16px;height:16px;flex:none;margin-top:2px}
+.idrow.picked{background:#efebfa;border-color:#7850cb;color:#6540bd}
+.idrow .face{border:1px solid #888}
+.idrow.done .face{color:white;background:#8254e8;border-color:#8254e8}
+.idrow .tail{margin-left:auto;color:inherit;align-self:center}
+header{padding-top:46px;padding-bottom:24px}
+header p{max-width:850px;margin:.65em 0;font-size:18px}
+.eyebrow,figcaption,.stat small,footer{font-weight:600;letter-spacing:.065em;font-size:12px;text-transform:uppercase;color:var(--dim)}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--accent)}
+.logo{background:#8254e8;color:white;border-radius:6px;display:grid;place-items:center;width:22px;height:22px}
+.logo svg{width:18px}
+h1,h2,h3{line-height:1.2;letter-spacing:-.025em;text-wrap:balance}
+header h1{font-size:clamp(34px,4.1vw,60px);margin:14px 0}
+h1{font-size:34px;margin:0 0 20px}
+h2{font-size:23px;margin:36px 0 12px}
+h3{font-size:19px;margin:30px 0 10px}
+nav{z-index:5;position:sticky;top:0;background:#fff;border-block:1px solid var(--edge)}
+nav>div{display:flex;gap:26px;overflow:auto;align-items:center}
+nav a{font-size:14px;white-space:nowrap;font-weight:600;padding:14px 0;text-decoration:none}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration:underline}
+section,article{scroll-margin:72px;margin:34px 0 55px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin:14px 0}
+button,select,input{font:inherit}
+button,select{background:white;color:var(--ink);border:1px solid #aeb1bf;border-radius:7px;padding:7px 12px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:#492c91;border-color:#492c91}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid #6740bb;outline-offset:3px}
+.bar label{font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.bar select{font-weight:400;max-width:100%}
+.bar label:has(select){flex-wrap:wrap}
+.switch{display:flex;gap:5px;font-size:14px}
+.screens{display:grid;gap:16px;grid-template-columns:repeat(var(--count),minmax(0,1fr));align-items:start}
+figure{margin:0;min-width:0}
+figcaption{padding:0 0 8px;letter-spacing:.04em}
+figure:last-child figcaption{color:var(--accent)}
+figure button{display:flex;align-items:flex-start;justify-content:center;padding:0;width:100%;border:0;background:transparent;cursor:zoom-in}
+figure img{display:block;max-width:100%;height:auto;box-shadow:0 0 0 1px var(--edge);border-radius:4px}
+#caption{font-size:15px;max-width:870px;margin:17px 0 0}
+.subtle{font-size:14px;color:var(--dim);margin:.35em 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px;border-top:1px solid var(--edge);padding-top:20px}
+.stat b{font-size:25px;line-height:1.25;display:block;margin:4px 0;letter-spacing:-.03em}
+.stat{font-size:14px;max-width:410px}
+article,#play{background:white;border:1px solid var(--edge);border-radius:14px;padding:clamp(20px,3.8vw,60px);max-width:1180px;margin-inline:auto}
+article p,article li,#play p{max-width:88ch}
+article p{margin:10px 0}
+article li{margin-bottom:10px}
+article h2{border-top:1px solid var(--edge);padding-top:28px;scroll-margin-top:68px}
+#decisions h2{color:#352263}
+#decisions p:last-child{padding:16px;background:#f2effc;border-radius:7px;margin-top:24px}
+code{font: .89em/1.4 Consolas,monospace;overflow-wrap:anywhere;background:#f3f4f8;border-radius:3px;padding:1px 3px}
+.table{overflow:auto;margin:18px 0 24px}
+table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.52}
+td,th{padding:12px 14px;vertical-align:top;text-align:left;border-bottom:1px solid var(--edge);min-width:126px}
+th{background:#f1f1f7}
+td:first-child{font-weight:600;min-width:150px}
+#play td,#play th{padding:7px 12px;min-width:95px;white-space:nowrap;font-variant-numeric:tabular-nums}
+#play tr.current{background:#f0ecfc}
+#play h2{margin-top:0}
+#demo{background:var(--bg);color:var(--text);padding:24px;border-radius:10px;border:1px solid var(--edge);font-size:14px}
+.demoGrid{display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
+#demo small{font-size:12px;color:var(--soft)}
+#demo label,.example{display:flex;align-items:flex-start;gap:8px;min-height:26px;line-height:24px;width:fit-content}
+#demo label{cursor:pointer}
+#demo .sub{padding-left:20px;position:relative;font-size:13px;margin:6px 0 12px}
+#demo .sub:before{content:'';position:absolute;left:11.5px;top:0;bottom:0;border-left:1px solid var(--line)}
+#demo .sub label{line-height:19px;padding:2px 0;max-width:390px}
+#demo .sub .words{padding:2.5px 0}
+#demo .sub label:has(input:checked) .words{color:var(--soft);text-decoration:line-through}
+.hit{width:24px;height:24px;flex:none;display:grid;place-items:center;position:relative}
+.hit input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:inherit;margin:0}
+.hit:has(:focus-visible),.focus .hit{outline:2px solid var(--ring);outline-offset:-2px}
+.face{display:grid;place-items:center;width:16px;height:16px;border:1px solid var(--line);border-radius:4px;color:var(--tick);pointer-events:none}
+.face svg{display:none;width:14px;height:14px}
+.sub .face,.circle .face{border-radius:50%}
+.hit input:checked + .face,.done .face{background:var(--fill);border-color:var(--rim)}
+.hit input:checked + .face svg,.done .face svg{display:block}
+#demo label:hover input:checked + .face,.done.hover .face{background:var(--hover);color:var(--over);border-color:var(--rimHover)}
+#demo label:hover input:not(:checked) + .face{border-color:var(--soft)}
+#demo .status{color:var(--soft)}
+@media(forced-colors:active){
+ #demo .face{forced-color-adjust:none;border-color:CanvasText}
+ #demo .hit input:checked + .face,#demo .done .face,#demo label:hover input:checked + .face,#demo .done.hover .face {background:Highlight;border-color:Highlight;color:HighlightText}
+ #demo .hit:has(:focus-visible),#demo .focus .hit{outline-color:Highlight}
+}
+#result{font-variant-numeric:tabular-nums;font-size:14px;font-weight:600;margin:12px 0}
+input[type=color]{height:38px;width:54px;background:none;border:1px solid #aaa;border-radius:5px}
+details{margin-top:16px}summary{cursor:pointer;font-weight:600;color:var(--accent)}
+dialog{padding:0;max-width:96vw;max-height:96vh;overflow:auto;background:var(--base);border:0;border-radius:8px}
+dialog::backdrop{background:#0b0b16cc}
+dialog .bar{position:sticky;top:0;left:0;background:#fff;margin:0;padding:8px 14px;justify-content:space-between}
+dialog img{display:block;margin:auto}
+footer{padding-bottom:40px}
+@media(max-width:930px){.screens{grid-template-columns:1fr 1fr}.stats{gap:12px}.stat b{font-size:21px}}
+@media(max-width:680px){.screens,.stats,.demoGrid{grid-template-columns:1fr}.screens{gap:22px}.bar{gap:10px}header{padding-top:24px}body{font-size:15px}main{padding-inline:12px}article,#play{padding:18px}h1{font-size:28px}h2{font-size:21px}.bar label{max-width:100%}#demo{padding:15px}}
+@media print{nav,dialog,.bar,.subtle{display:none}article,#play{padding:0;border:0}section,article{break-before:page}#compare{break-before:auto}tr,figure,h2{break-inside:avoid}h2{break-after:avoid}.table{overflow:visible}td,th{min-width:0!important;padding:4px}body{font-size:12px}table{font-size:10px}}
+</style>
+<body><header>
+<div class="eyebrow"><span class="logo">@@tick@@</span>Itacan &nbsp; / &nbsp; Product review &nbsp; / &nbsp; 14 December 2026</div>
+<h1>Checkboxes throughout Itacan</h1>
+<p>Use a solid accent fill and a contrasting tick for completed tasks and steps. Keep the centre transparent and the outline neutral when open.</p>
+<p class="subtle">Investigation only. The new visuals below are isolated trials. No application changes have been made.</p>
+</header>
+<nav><div><a href="#compare">Compare</a><a href="#decisions">8 decisions</a><a href="#play">Contrast and interaction</a><a href="#audit">Control inventory</a><a href="#plan">Implementation plan</a><a href="#method">Evidence</a></div></nav>
+<main>
+<section id="compare">
+<div class="bar"><label>Compare <select id="scene"></select></label><div class="switch" aria-label="Screenshot theme" role="group"><button aria-pressed="true" data-theme="light">Light</button><button aria-pressed="false" data-theme="dark">Dark</button></div></div>
+<div class="screens"></div>
+<p id="caption" aria-live="polite"></p>
+<p class="subtle">Select an image for original pixels or 2× detail. Both apps used a 1440 × 940 viewport. Dates and grouping reflect separate synthetic libraries.</p>
+<div class="stats">
+<div class="stat"><small>Step in a two-line draft</small><b>9.42 px → 0.00 px</b>First-line offset at Standard. The editor keeps its height.</div>
+<div class="stat"><small>Tick against fill</small><b>4.59:1 minimum</b>Across both Classic themes, five accent choices and hover.</div>
+<div class="stat"><small>Target and visible face</small><b>24 px &nbsp; / &nbsp; 16 px</b>Keep the existing hit region while controlling the pixels inside it.</div>
+</div></section>
+<article id="decisions">@@decisions@@</article>
+<section id="play"><h2>Contrast and interaction</h2>
+<p>This isolated example uses the theme values measured from source. Tab through it, press Space or choose a colour. The sample has no connection to a library.</p>
+<div class="bar"><label>Theme <select id="scheme"><option value="light">Classic Light</option><option value="dark">Classic Dark</option></select></label>
+<label>Accent <select id="accent"><option>Theme default</option><option>Forest</option><option>Blue</option><option>Plum</option><option>Amber</option><option>Custom trial</option></select></label>
+<label>Try a colour <input type="color" id="custom" value="#f4d45a"></label></div>
+<div id="demo"><div class="demoGrid">
+<div>
+<label><span class="hit"><input type="checkbox" checked><span class="face">@@tick@@</span></span>Compare canopy readings</label>
+<small style="margin-left:32px">Forest survey &nbsp; › &nbsp; Fieldwork &nbsp; › &nbsp; Canopy.md</small>
+<div class="sub"><label><span class="hit"><input type="checkbox" checked><span class="face">@@tick@@</span></span><span class="words">Check the field log</span></label>
+<label><span class="hit"><input type="checkbox"><span class="face">@@tick@@</span></span><span class="words">Compare the northern and southern stations before preparing the final summary</span></label></div>
+<label><span class="hit"><input type="checkbox"><span class="face">@@tick@@</span></span>All day</label>
+</div>
+<div><small>Proposed state samples</small>
+<div class="example done hover"><span class="hit"><span class="face">@@tick@@</span></span>Hover or press</div>
+<div class="example done circle focus"><span class="hit"><span class="face">@@tick@@</span></span>Keyboard focus</div>
+<div class="example done"><span class="hit"><span class="face">@@tick@@</span></span>Saving…</div>
+<div class="example done circle status"><span class="hit"><span class="face">@@tick@@</span></span>Unavailable · already recorded</div></div></div>
+</div><div id="result" aria-live="polite"></div>
+<p class="subtle">Custom trial is a stress test. Settings currently offers four named overrides and the theme default. The trial chooses black or white by contrast, with a separate inside edge when needed. One selected colour is held across hover for this stress test.</p>
+<details><summary>All ten shipping combinations</summary><div class="table"><table><thead><tr><th>Theme</th><th>Accent</th><th>Fill</th><th>Tick</th><th>Rest</th><th>Hover</th><th>White tick</th><th>Fill vs hovered row</th></tr></thead><tbody id="matrix"></tbody></table></div></details>
+<p>Use the theme’s on-accent colour. White alone falls to 1.99:1 on Dark Amber. In Classic Dark, the default purple still needs an edge on a hovered task row. The proposed inset indicator preserves the chosen fill. Ratios here use opaque sRGB roles and modelled row backgrounds.</p>
+</section>
+<article id="audit">@@audit@@</article>
+<article id="plan">@@plan@@</article>
+<article id="method">@@method@@</article>
+</main><footer>Itacan &nbsp; / &nbsp; Local investigation &nbsp; / &nbsp; Product approval pending</footer>
+<dialog id="zoom"><div class="bar"><b id="detail"></b><button id="enlarge">2× detail</button><button id="close">Close</button></div><img alt=""></dialog>
+<script type="application/json" id="content">@@data@@</script><script>
+@@script@@
+</script></body></html>

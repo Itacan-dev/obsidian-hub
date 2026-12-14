@@ -1,0 +1,3481 @@
+{
+  "measurements": {
+    "compact": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            626.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            610.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            618.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            618.5,
+            155.453,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            691.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            686.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            689.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            689.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            715.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            710.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            713.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            713.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            756.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            751.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            754.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            754.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            807.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            791.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            799.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            799.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            860.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            843.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            852.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            852.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            913.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            896.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            905.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            905.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            998.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            981.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            990.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            990.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            1051.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            1034.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            1043.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            1043.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "hover": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            626.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            610.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            618.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            618.5,
+            155.453,
+            18
+          ],
+          "hover": true,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(92, 92, 92)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            691.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            686.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            689.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            689.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            715.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            710.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            713.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            713.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            756.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            751.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            754.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            754.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            807.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            791.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            799.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            799.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            860.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            843.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            852.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            852.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            913.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            896.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            905.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            905.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            998.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            981.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            990.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            990.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            1051.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            1034.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            1043.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            1043.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "pressed": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            626.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            610.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            618.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            618.5,
+            155.453,
+            18
+          ],
+          "hover": true,
+          "active": true,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(92, 92, 92)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            691.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            686.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            689.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            689.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            715.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            710.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            713.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            713.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            756.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            751.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            754.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            754.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            807.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            791.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            799.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            799.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            860.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            843.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            852.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            852.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            913.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            896.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            905.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            905.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            998.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            981.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            990.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            990.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            1051.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            1034.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            1043.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            1043.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "focus": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            626.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            610.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            618.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            618.5,
+            155.453,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": true,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(92, 92, 92)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "rgb(189, 189, 189) 0px 0px 0px 2px",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            691.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            686.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            689.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            689.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            715.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            710.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            713.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            713.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            756.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            751.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            754.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            754.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            807.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            791.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            799.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            799.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            860.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            843.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            852.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            852.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            913.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            896.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            905.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            905.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            998.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            981.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            990.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            990.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            1051.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            1034.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            1043.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            1043.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "step-hover": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            626.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            610.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            618.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            618.5,
+            155.453,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": true,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(92, 92, 92)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "rgb(189, 189, 189) 0px 0px 0px 2px",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            691.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            686.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            689.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            689.5,
+            102.875,
+            16
+          ],
+          "hover": true,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(166, 138, 249)",
+          "radius": "50%",
+          "fill": "rgb(166, 138, 249)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            715.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            710.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            713.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            713.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            756.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            751.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            754.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            754.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            807.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            791.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            799.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            799.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            860.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            843.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            852.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            852.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            913.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            896.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            905.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            905.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            998.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            981.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            990.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            990.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            1051.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            1034.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            1043.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            1043.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "edit": {
+      "rect": {
+        "x": 440,
+        "y": 190,
+        "width": 560,
+        "height": 560,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "project-task-checkbox",
+          "box": [
+            482,
+            328.344,
+            16,
+            16
+          ],
+          "row": [
+            470,
+            312.344,
+            500,
+            198.563
+          ],
+          "text": [
+            510,
+            320.344,
+            301.844,
+            18.156
+          ],
+          "first": [
+            510,
+            320.344,
+            301.844,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            502,
+            391.5,
+            16,
+            16
+          ],
+          "row": [
+            502,
+            386.5,
+            463,
+            26
+          ],
+          "text": [
+            526,
+            389.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            526,
+            389.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            502,
+            417.5,
+            16,
+            16
+          ],
+          "row": [
+            502,
+            412.5,
+            463,
+            40.938
+          ],
+          "text": [
+            526,
+            415.5,
+            371,
+            34.938
+          ],
+          "first": [
+            526,
+            415.5,
+            363.328,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            502,
+            458.438,
+            16,
+            16
+          ],
+          "row": [
+            502,
+            453.438,
+            463,
+            26
+          ],
+          "text": [
+            526,
+            456.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            526,
+            456.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        }
+      ]
+    },
+    "completed": {
+      "rect": {
+        "x": 949,
+        "y": 543,
+        "width": 447,
+        "height": 320,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "home-task-checkbox",
+          "box": [
+            985.328,
+            263.5,
+            16,
+            16
+          ],
+          "row": [
+            973.328,
+            247.5,
+            395.656,
+            172.938
+          ],
+          "text": [
+            1013.328,
+            255.5,
+            197.5,
+            18.156
+          ],
+          "first": [
+            1013.328,
+            255.5,
+            155.453,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            1005.328,
+            328.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            323.5,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            326.5,
+            102.875,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            326.5,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            1005.328,
+            352.5,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            347.5,
+            358.656,
+            40.938
+          ],
+          "text": [
+            1029.328,
+            350.5,
+            334.656,
+            34.938
+          ],
+          "first": [
+            1029.328,
+            350.5,
+            285,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            1005.328,
+            393.438,
+            16,
+            16
+          ],
+          "row": [
+            1005.328,
+            388.438,
+            358.656,
+            24
+          ],
+          "text": [
+            1029.328,
+            391.438,
+            85.891,
+            17.469
+          ],
+          "first": [
+            1029.328,
+            391.438,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            444.438,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            428.438,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            436.438,
+            298.469,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            436.438,
+            142.375,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            497.422,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            480.422,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            489.422,
+            278.719,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            489.422,
+            109.672,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            550.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            533.406,
+            404.656,
+            85
+          ],
+          "text": [
+            1004.328,
+            542.406,
+            227.531,
+            18.156
+          ],
+          "first": [
+            1004.328,
+            542.406,
+            216.438,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            635.406,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            618.406,
+            404.656,
+            52.984
+          ],
+          "text": [
+            1004.328,
+            627.406,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            627.406,
+            102.703,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            688.391,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            671.391,
+            404.656,
+            71.125
+          ],
+          "text": [
+            1004.328,
+            680.391,
+            359.656,
+            36.281
+          ],
+          "first": [
+            1004.328,
+            680.391,
+            338.266,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Prepare the field kit",
+          "cls": "home-task-checkbox",
+          "box": [
+            976.328,
+            832.516,
+            16,
+            16
+          ],
+          "row": [
+            964.328,
+            816.516,
+            404.656,
+            51.984
+          ],
+          "text": [
+            1004.328,
+            824.516,
+            359.656,
+            18.141
+          ],
+          "first": [
+            1004.328,
+            824.516,
+            116.063,
+            18
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "4px",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "8px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        }
+      ]
+    },
+    "expanded": {
+      "rect": {
+        "x": 32,
+        "y": 543,
+        "width": 1364,
+        "height": 349,
+        "scale": 1
+      },
+      "faces": [
+        {
+          "name": "Complete task: Compare canopy readings",
+          "cls": "project-task-checkbox",
+          "box": [
+            67,
+            622.5,
+            16,
+            16
+          ],
+          "row": [
+            56,
+            610.5,
+            1313,
+            176.734
+          ],
+          "text": [
+            91,
+            619.5,
+            1269,
+            17.469
+          ],
+          "first": [
+            91,
+            619.5,
+            144.344,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Check the field log",
+          "cls": "",
+          "box": [
+            111,
+            711.234,
+            16,
+            16
+          ],
+          "row": [
+            111,
+            706.234,
+            1249,
+            24
+          ],
+          "text": [
+            135,
+            709.234,
+            102.875,
+            17.469
+          ],
+          "first": [
+            135,
+            709.234,
+            102.875,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "50%",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        },
+        {
+          "name": "Complete Step: Compare the northern and southern stations before preparing the final summary",
+          "cls": "",
+          "box": [
+            111,
+            735.234,
+            16,
+            16
+          ],
+          "row": [
+            111,
+            730.234,
+            1249,
+            24
+          ],
+          "text": [
+            135,
+            733.234,
+            444.109,
+            17.469
+          ],
+          "first": [
+            135,
+            733.234,
+            444.109,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete Step: Record findings",
+          "cls": "",
+          "box": [
+            111,
+            759.234,
+            16,
+            16
+          ],
+          "row": [
+            111,
+            754.234,
+            1249,
+            24
+          ],
+          "text": [
+            135,
+            757.234,
+            85.891,
+            17.469
+          ],
+          "first": [
+            135,
+            757.234,
+            85.891,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "50%",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "2px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Check the sample labels",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            807.234,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            795.234,
+            1322,
+            73.734
+          ],
+          "text": [
+            82,
+            804.234,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            804.234,
+            132.203,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Archive field notes",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            887.969,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            875.969,
+            1322,
+            73.734
+          ],
+          "text": [
+            82,
+            884.969,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            884.969,
+            101.844,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Review the published measurements",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            968.703,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            956.703,
+            1322,
+            104.734
+          ],
+          "text": [
+            82,
+            965.703,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            965.703,
+            200.984,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Compare sources",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            1080.438,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            1068.438,
+            1322,
+            56.469
+          ],
+          "text": [
+            82,
+            1077.438,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            1077.438,
+            95.359,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Summarize seasonal changes in the northern canopy and compare the results with last year’s observations",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            1143.906,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            1131.906,
+            1322,
+            56.469
+          ],
+          "text": [
+            82,
+            1140.906,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            1140.906,
+            583.688,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": false,
+          "disabled": false,
+          "border": "1px solid rgb(171, 171, 171)",
+          "radius": "4px",
+          "fill": "rgba(0, 0, 0, 0)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgba(0, 0, 0, 0)",
+            "auto",
+            "0% 0%",
+            "auto",
+            "auto",
+            "none"
+          ]
+        },
+        {
+          "name": "Complete task: Prepare the field kit",
+          "cls": "project-task-checkbox",
+          "box": [
+            58,
+            1277.375,
+            16,
+            16
+          ],
+          "row": [
+            47,
+            1265.375,
+            1322,
+            56.469
+          ],
+          "text": [
+            82,
+            1274.375,
+            1278,
+            17.469
+          ],
+          "first": [
+            82,
+            1274.375,
+            107.766,
+            16
+          ],
+          "hover": false,
+          "active": false,
+          "focus": false,
+          "checked": true,
+          "disabled": false,
+          "border": "1px solid rgb(152, 115, 247)",
+          "radius": "4px",
+          "fill": "rgb(152, 115, 247)",
+          "shadow": "none",
+          "outline": "rgb(0, 0, 0) none 0px",
+          "margin": "3px 0px 0px",
+          "opacity": "1",
+          "appearance": "none",
+          "tick": [
+            "rgb(255, 255, 255)",
+            "65%",
+            "52% 52%",
+            "-1px",
+            "-1px",
+            "url(\"data:image/svg+xml; utf8, <svg width=\\\"12px\\\" height=\\\"10px\\\" viewBox=\\\"0 0 12 8\\\" version=\\\"1.1\\\" xmlns=\\\"http://www.w3.org/2000/svg\\\" xmlns:xlink=\\\"http://www.w3.org/1999/xlink\\\"><g stroke=\\\"none\\\" stroke-width=\\\"1\\\" fill=\\\"none\\\" fill-rule=\\\"evenodd\\\"><g transform=\\\"translate(-4.000000, -6.000000)\\\" fill=\\\"%23000000\\\"><path d=\\\"M8.1043257,14.0367999 L4.52468714,10.5420499 C4.32525014,10.3497722 4.32525014,10.0368095 4.52468714,9.8424863 L5.24777413,9.1439454 C5.44721114,8.95166768 5.77142411,8.95166768 5.97086112,9.1439454 L8.46638057,11.5903727 L14.0291389,6.1442083 C14.2285759,5.95193057 14.5527889,5.95193057 14.7522259,6.1442083 L15.4753129,6.84377194 C15.6747499,7.03604967 15.6747499,7.35003511 15.4753129,7.54129009 L8.82741268,14.0367999 C8.62797568,14.2290777 8.3037627,14.2290777 8.1043257,14.0367999\\\"></path></g></g></svg>\")"
+          ]
+        }
+      ]
+    }
+  },
+  "events": [
+    {
+      "root": "Resources/Research",
+      "resource": "literature",
+      "shared": "Resources/Research/Papers",
+      "day": "2026-12-14"
+    }
+  ]
+}
