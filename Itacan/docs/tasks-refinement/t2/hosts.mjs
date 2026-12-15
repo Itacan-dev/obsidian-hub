@@ -93,7 +93,8 @@ export async function hosts(h){
 
   proof.routes=[];proof.desk=[];
   for(const [i,path] of [[0,note],[7,attached]]){
-    const route=row(i).locator('.task-row-location'),full=await route.getAttribute('title');
+    const route=row(i).locator('.task-row-location'),full=await route.getAttribute('aria-description');
+    assert.equal(await route.getAttribute('title'),null);
     assert.ok(full.includes('Forest survey') && full.includes(path.split('/').at(-1)));
     if(i===7)assert.ok(full.includes('Research'));
     await route.press('Enter');

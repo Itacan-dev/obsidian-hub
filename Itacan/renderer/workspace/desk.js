@@ -560,7 +560,7 @@ export async function deskView(ctx, anchor) {
       if (!group || group==='workspace' || group==='oath' || scopeChanged) showContext();
       if (group==='files' || scopeChanged) void explorer?.refresh().catch(report);
       if (!group || scopeChanged || ['files','oath','task','plan'].includes(group)) void explorer?.refreshPlan().catch(report);
-      if (!group || scopeChanged || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh(group==='task'?id:undefined);
+      if (!group || scopeChanged || ['task','plan','oath','workspace'].includes(group)) tasks?.refresh();
     }, save: () => hosts.get(current())?.view?.save?.(),
     mounted: () => {
       for (const [pane,part] of hosts) {

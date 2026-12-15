@@ -82,7 +82,14 @@
 .task-preview .task-row-location:has(.task-route-prefix) {display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,max-content);}
 :is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location) {overflow-wrap:anywhere;}
 :is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location) > :is(.task-route-prefix,.task-route-part) {display:none;}
-:is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location)::after {content:attr(title);min-inline-size:0;grid-column:1/-1;}
+:is(.task-row-location:not(.task-panel-route):focus-visible,.plan-pick-row:focus-visible .task-row-location)::after {content:attr(title);min-inline-size:0;grid-column:1/-1;}
+/* Only Tasks panels select meaningful names. Let those names wrap at rest. */
+.task-row-meta .task-panel-route {
+  flex-wrap:wrap;row-gap:0;white-space:normal;overflow-wrap:anywhere;align-items:center;
+}
+.task-route-unit {display:inline-flex;align-items:center;gap:var(--task-route-gap);min-inline-size:0;max-inline-size:100%;}
+.task-route-unit .task-route-part {white-space:pre-wrap;overflow-wrap:anywhere;min-inline-size:0;overflow:visible;}
+.task-route-unit .icon {flex:none;}
 .task-preview .task-row-location:focus-visible::after {grid-column:2/-1;content:attr(data-route);}
 .task-preview .task-row-location > [data-intent=folder] {
   inline-size:var(--icon-compact-command-size);block-size:var(--icon-compact-command-size);
@@ -90,11 +97,15 @@
 .task-preview .task-row-location:hover > .task-route-part {text-decoration:underline;}
 .task-relevance {color:var(--accent-text);}
 .task-description {margin-block:var(--s1);overflow-wrap:anywhere;}
-.task-description-preview {
-  position:fixed;inset:auto;margin:0;pointer-events:none;inline-size:max-content;max-inline-size:min(24rem,94vw);
+.task-description-preview,.task-location-preview {
+  position:fixed;inset:auto;margin:0;inline-size:max-content;max-inline-size:min(24rem,94vw);
   max-block-size:min(10rem,40vh);overflow:hidden;padding:var(--s2) var(--s3);font:var(--type-support);
   color:var(--ink);background:var(--floating);border:1px solid var(--line);border-radius:var(--control-radius);box-shadow:0 2px 8px var(--menu-shadow);
 }
+.task-description-preview {pointer-events:none;}
+.task-location-preview {overflow:auto;max-block-size:calc(100vh - 12px);}
+.task-full-location {user-select:text;unicode-bidi:plaintext;}
+.task-row-meta .task-inspect {overflow-wrap:anywhere;white-space:normal;}
 .task-row-steps > summary {
   display:grid;grid-template-columns:var(--task-target) minmax(0,1fr);align-items:center;column-gap:var(--task-row-column-gap);
   min-block-size:var(--task-disclosure-height);cursor:pointer;color:var(--muted);font:var(--type-meta);list-style:none;

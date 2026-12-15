@@ -1,0 +1,1370 @@
+{
+  "system": [
+    "win32",
+    "x64",
+    "13th Gen Intel(R) Core(TM) i5-13600KF"
+  ],
+  "samples": [
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 1,
+      "select": 0.1,
+      "mount": {
+        "script": 11.5,
+        "layout": 14.6,
+        "total": 26.1,
+        "queued": 26.2,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.6,
+        "layout": 3,
+        "total": 3.6,
+        "queued": 7.3,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 2.1,
+        "total": 2.2,
+        "queued": 2.3,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 5.1,
+        "layout": 7.6,
+        "total": 12.7,
+        "queued": 15.5,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 1,
+      "select": 0.9,
+      "mount": {
+        "script": 5.6,
+        "layout": 4.1,
+        "total": 9.7,
+        "queued": 9.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 1.8,
+        "layout": 2.1,
+        "total": 3.9,
+        "queued": 5.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 1.6,
+        "layout": 0.6,
+        "total": 2.2,
+        "queued": 2.2,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1.1,
+        "layout": 2.2,
+        "total": 3.3,
+        "queued": 4.1,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 2,
+      "select": 0.1,
+      "mount": {
+        "script": 4.2,
+        "layout": 6.4,
+        "total": 10.6,
+        "queued": 10.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.5,
+        "layout": 2.9,
+        "total": 3.4,
+        "queued": 6.5,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 2.1,
+        "total": 2.1,
+        "queued": 2.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 5.1,
+        "layout": 7.4,
+        "total": 12.5,
+        "queued": 15.3,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 2,
+      "select": 0.2,
+      "mount": {
+        "script": 3.7,
+        "layout": 4.3,
+        "total": 8,
+        "queued": 8.1,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 1.9,
+        "layout": 2.1,
+        "total": 4,
+        "queued": 5.5,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 1.6,
+        "layout": 0.5,
+        "total": 2.1,
+        "queued": 2.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 0.9,
+        "layout": 2.3,
+        "total": 3.2,
+        "queued": 4,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 3,
+      "select": 0.1,
+      "mount": {
+        "script": 4.2,
+        "layout": 6.3,
+        "total": 10.5,
+        "queued": 10.5,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.5,
+        "layout": 3.2,
+        "total": 3.7,
+        "queued": 6.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 1.9,
+        "total": 2,
+        "queued": 2.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 4.9,
+        "layout": 7.6,
+        "total": 12.5,
+        "queued": 15.3,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 3,
+      "select": 0.1,
+      "mount": {
+        "script": 3.9,
+        "layout": 4.3,
+        "total": 8.2,
+        "queued": 8.2,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.8,
+        "layout": 2.1,
+        "total": 2.9,
+        "queued": 4.2,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 1.8,
+        "layout": 0.6,
+        "total": 2.4,
+        "queued": 2.4,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1,
+        "layout": 2.2,
+        "total": 3.2,
+        "queued": 3.9,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "before",
+      "sample": 1,
+      "select": 0.1,
+      "mount": {
+        "script": 4.5,
+        "layout": 7.8,
+        "total": 12.3,
+        "queued": 12.4,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.4,
+        "layout": 3.1,
+        "total": 3.5,
+        "queued": 6.8,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 2.1,
+        "total": 2.1,
+        "queued": 2.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 5.9,
+        "layout": 8.3,
+        "total": 14.2,
+        "queued": 18.7,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "after",
+      "sample": 1,
+      "select": 0.5,
+      "mount": {
+        "script": 4.7,
+        "layout": 5.8,
+        "total": 10.5,
+        "queued": 12.9,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 1.3,
+        "layout": 3.1,
+        "total": 4.4,
+        "queued": 4.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 2,
+        "layout": 0.9,
+        "total": 2.9,
+        "queued": 2.9,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1.5,
+        "layout": 2.9,
+        "total": 4.4,
+        "queued": 5.6,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "before",
+      "sample": 2,
+      "select": 0.1,
+      "mount": {
+        "script": 4.2,
+        "layout": 6.6,
+        "total": 10.8,
+        "queued": 10.9,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.6,
+        "layout": 3,
+        "total": 3.6,
+        "queued": 7,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 1.9,
+        "total": 2,
+        "queued": 2.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 5.8,
+        "layout": 7.6,
+        "total": 13.4,
+        "queued": 17,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "after",
+      "sample": 2,
+      "select": 0.6,
+      "mount": {
+        "script": 4.6,
+        "layout": 6.1,
+        "total": 10.7,
+        "queued": 10.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 1.1,
+        "layout": 2.9,
+        "total": 4,
+        "queued": 6.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 2.3,
+        "layout": 1.1,
+        "total": 3.4,
+        "queued": 3.4,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1.4,
+        "layout": 3.1,
+        "total": 4.5,
+        "queued": 5.6,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "before",
+      "sample": 3,
+      "select": 0,
+      "mount": {
+        "script": 4.2,
+        "layout": 6.5,
+        "total": 10.7,
+        "queued": 10.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 0.6,
+        "layout": 3,
+        "total": 3.6,
+        "queued": 6.8,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 2,
+        "total": 2.1,
+        "queued": 2.2,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 4.7,
+        "layout": 7.6,
+        "total": 12.3,
+        "queued": 16.2,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 100,
+      "kind": "common",
+      "mode": "after",
+      "sample": 3,
+      "select": 0.5,
+      "mount": {
+        "script": 4.5,
+        "layout": 5.7,
+        "total": 10.2,
+        "queued": 10.3,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 1.1,
+        "layout": 2.9,
+        "total": 4,
+        "queued": 6.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 2.2,
+        "layout": 0.9,
+        "total": 3.1,
+        "queued": 3.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1.4,
+        "layout": 3.1,
+        "total": 4.5,
+        "queued": 5.5,
+        "replaced": 10
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 1,
+      "select": 0.5,
+      "mount": {
+        "script": 37,
+        "layout": 79.2,
+        "total": 116.2,
+        "queued": 132.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 2.9,
+        "layout": 25.7,
+        "total": 28.6,
+        "queued": 29.1,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 15.5,
+        "total": 15.6,
+        "queued": 20.8,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 47.1,
+        "layout": 75.4,
+        "total": 122.5,
+        "queued": 140.3,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 1,
+      "select": 1.6,
+      "mount": {
+        "script": 30.1,
+        "layout": 35,
+        "total": 65.1,
+        "queued": 65.2,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 5.1,
+        "layout": 19.2,
+        "total": 24.3,
+        "queued": 32.7,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 12.7,
+        "layout": 4.1,
+        "total": 16.8,
+        "queued": 16.8,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 10.2,
+        "layout": 20.6,
+        "total": 30.8,
+        "queued": 36.6,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 2,
+      "select": 0.4,
+      "mount": {
+        "script": 36.3,
+        "layout": 58.6,
+        "total": 94.9,
+        "queued": 94.9,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 2.4,
+        "layout": 26.2,
+        "total": 28.6,
+        "queued": 47.1,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 19.4,
+        "total": 19.5,
+        "queued": 20.4,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 46.8,
+        "layout": 74.9,
+        "total": 121.7,
+        "queued": 139.9,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 2,
+      "select": 1.9,
+      "mount": {
+        "script": 28.8,
+        "layout": 57.9,
+        "total": 86.7,
+        "queued": 86.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 5.7,
+        "layout": 18.3,
+        "total": 24,
+        "queued": 32.8,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 11.3,
+        "layout": 3.4,
+        "total": 14.7,
+        "queued": 15.5,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 8.2,
+        "layout": 20.3,
+        "total": 28.5,
+        "queued": 32.5,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 3,
+      "select": 0.4,
+      "mount": {
+        "script": 32.3,
+        "layout": 50.3,
+        "total": 82.6,
+        "queued": 82.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 3.9,
+        "layout": 25.3,
+        "total": 29.2,
+        "queued": 42.7,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 14.5,
+        "total": 14.6,
+        "queued": 14.6,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 44,
+        "layout": 67,
+        "total": 111,
+        "queued": 128.2,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 3,
+      "select": 1.6,
+      "mount": {
+        "script": 26.1,
+        "layout": 31.7,
+        "total": 57.8,
+        "queued": 57.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 4.9,
+        "layout": 18.4,
+        "total": 23.3,
+        "queued": 29.6,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 10.7,
+        "layout": 3.4,
+        "total": 14.1,
+        "queued": 14.1,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 8.2,
+        "layout": 20.1,
+        "total": 28.3,
+        "queued": 32.5,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 1,
+      "select": 0.4,
+      "mount": {
+        "script": 36.8,
+        "layout": 58.7,
+        "total": 95.5,
+        "queued": 95.6,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 2.8,
+        "layout": 29.4,
+        "total": 32.2,
+        "queued": 49.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 17.6,
+        "total": 17.6,
+        "queued": 17.8,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 52,
+        "layout": 81.1,
+        "total": 133.1,
+        "queued": 161.9,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 1,
+      "select": 6.7,
+      "mount": {
+        "script": 48.7,
+        "layout": 129.2,
+        "total": 177.9,
+        "queued": 191.4,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 10.1,
+        "layout": 36.2,
+        "total": 46.3,
+        "queued": 48.3,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 17.5,
+        "layout": 8,
+        "total": 25.5,
+        "queued": 30.3,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 11.1,
+        "layout": 28.7,
+        "total": 39.8,
+        "queued": 39.8,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 2,
+      "select": 0.6,
+      "mount": {
+        "script": 38.8,
+        "layout": 60.3,
+        "total": 99.1,
+        "queued": 119.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 3.3,
+        "layout": 30.3,
+        "total": 33.6,
+        "queued": 35.1,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 18.8,
+        "total": 18.9,
+        "queued": 26.5,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 61,
+        "layout": 79.1,
+        "total": 140.1,
+        "queued": 160.9,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 2,
+      "select": 5.1,
+      "mount": {
+        "script": 41.3,
+        "layout": 50.7,
+        "total": 92,
+        "queued": 109,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 9.4,
+        "layout": 27.6,
+        "total": 37,
+        "queued": 37.1,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 15.6,
+        "layout": 7.8,
+        "total": 23.4,
+        "queued": 28.3,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 11.1,
+        "layout": 28.3,
+        "total": 39.4,
+        "queued": 39.5,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 3,
+      "select": 0.6,
+      "mount": {
+        "script": 40.5,
+        "layout": 114,
+        "total": 154.5,
+        "queued": 173.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 3.6,
+        "layout": 28.1,
+        "total": 31.7,
+        "queued": 31.8,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 15.9,
+        "total": 15.9,
+        "queued": 21.5,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 50.5,
+        "layout": 91,
+        "total": 141.5,
+        "queued": 163.3,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 1000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 3,
+      "select": 5.2,
+      "mount": {
+        "script": 39.4,
+        "layout": 54.5,
+        "total": 93.9,
+        "queued": 106.3,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 7.9,
+        "layout": 29.3,
+        "total": 37.2,
+        "queued": 37.2,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 16.9,
+        "layout": 7.8,
+        "total": 24.7,
+        "queued": 30,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 10.8,
+        "layout": 28.6,
+        "total": 39.4,
+        "queued": 39.6,
+        "replaced": 100
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 1,
+      "select": 6.6,
+      "mount": {
+        "script": 597.1,
+        "layout": 599.9,
+        "total": 1197,
+        "queued": 1343.6,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 37.3,
+        "layout": 279.9,
+        "total": 317.2,
+        "queued": 340.1,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.2,
+        "layout": 240.4,
+        "total": 240.6,
+        "queued": 312.9,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1182.1,
+        "layout": 757,
+        "total": 1939.1,
+        "queued": 2147.6,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 1,
+      "select": 19.5,
+      "mount": {
+        "script": 506.5,
+        "layout": 357.8,
+        "total": 864.3,
+        "queued": 933.7,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 44.1,
+        "layout": 194.9,
+        "total": 239,
+        "queued": 254.5,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 124.9,
+        "layout": 38.5,
+        "total": 163.4,
+        "queued": 225.5,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 152.6,
+        "layout": 215,
+        "total": 367.6,
+        "queued": 391.5,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 2,
+      "select": 4,
+      "mount": {
+        "script": 600.2,
+        "layout": 589.2,
+        "total": 1189.4,
+        "queued": 1324.6,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 24.7,
+        "layout": 260.6,
+        "total": 285.3,
+        "queued": 307.4,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 170.9,
+        "total": 171,
+        "queued": 245.7,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1015.2,
+        "layout": 1096.1,
+        "total": 2111.3,
+        "queued": 2296.8,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 2,
+      "select": 18.2,
+      "mount": {
+        "script": 506.9,
+        "layout": 335.1,
+        "total": 842,
+        "queued": 907.1,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 60.9,
+        "layout": 195.9,
+        "total": 256.8,
+        "queued": 270.6,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 120.2,
+        "layout": 34.3,
+        "total": 154.5,
+        "queued": 189.9,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 129.7,
+        "layout": 205.9,
+        "total": 335.6,
+        "queued": 381.6,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "before",
+      "sample": 3,
+      "select": 3.9,
+      "mount": {
+        "script": 820,
+        "layout": 583.2,
+        "total": 1403.2,
+        "queued": 1559,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 38.7,
+        "layout": 274.3,
+        "total": 313,
+        "queued": 337.2,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 180.9,
+        "total": 181,
+        "queued": 278.4,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1597.3,
+        "layout": 806.6,
+        "total": 2403.9,
+        "queued": 2632.5,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "mixed",
+      "mode": "after",
+      "sample": 3,
+      "select": 22.9,
+      "mount": {
+        "script": 500.2,
+        "layout": 361.7,
+        "total": 861.9,
+        "queued": 935.4,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 46.5,
+        "layout": 190.9,
+        "total": 237.4,
+        "queued": 250.6,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 122.7,
+        "layout": 36.7,
+        "total": 159.4,
+        "queued": 211.7,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 132.7,
+        "layout": 227.1,
+        "total": 359.8,
+        "queued": 387.5,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 1,
+      "select": 5,
+      "mount": {
+        "script": 647.8,
+        "layout": 700.9,
+        "total": 1348.7,
+        "queued": 1519.5,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 32.5,
+        "layout": 335.8,
+        "total": 368.3,
+        "queued": 393.2,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 200.3,
+        "total": 200.3,
+        "queued": 290.6,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1149.7,
+        "layout": 853.4,
+        "total": 2003.1,
+        "queued": 2207.7,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 1,
+      "select": 49.5,
+      "mount": {
+        "script": 698.5,
+        "layout": 645.2,
+        "total": 1343.7,
+        "queued": 1468.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 71.6,
+        "layout": 288.6,
+        "total": 360.2,
+        "queued": 378.2,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 164,
+        "layout": 85.7,
+        "total": 249.7,
+        "queued": 321,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 466.9,
+        "layout": 285.6,
+        "total": 752.5,
+        "queued": 783.6,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 2,
+      "select": 4.9,
+      "mount": {
+        "script": 656.5,
+        "layout": 639.4,
+        "total": 1295.9,
+        "queued": 1453.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 38.7,
+        "layout": 296.8,
+        "total": 335.5,
+        "queued": 357.7,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0,
+        "layout": 179.4,
+        "total": 179.4,
+        "queued": 247.8,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1066.1,
+        "layout": 808.5,
+        "total": 1874.6,
+        "queued": 2097.6,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 2,
+      "select": 48.4,
+      "mount": {
+        "script": 599.8,
+        "layout": 519.2,
+        "total": 1119,
+        "queued": 1240.5,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 74,
+        "layout": 283.4,
+        "total": 357.4,
+        "queued": 385.3,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 150.4,
+        "layout": 81.4,
+        "total": 231.8,
+        "queued": 290.5,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 174.7,
+        "layout": 299.1,
+        "total": 473.8,
+        "queued": 527,
+        "replaced": 1000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "before",
+      "sample": 3,
+      "select": 5.2,
+      "mount": {
+        "script": 699.7,
+        "layout": 653.8,
+        "total": 1353.5,
+        "queued": 1521.1,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 32.2,
+        "layout": 306.8,
+        "total": 339,
+        "queued": 363.7,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 0.1,
+        "layout": 194.1,
+        "total": 194.2,
+        "queued": 287.6,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 1677.5,
+        "layout": 853.2,
+        "total": 2530.7,
+        "queued": 2755.7,
+        "replaced": 10000
+      }
+    },
+    {
+      "count": 10000,
+      "kind": "common",
+      "mode": "after",
+      "sample": 3,
+      "select": 46.6,
+      "mount": {
+        "script": 863.1,
+        "layout": 571.1,
+        "total": 1434.2,
+        "queued": 1574.8,
+        "replaced": 0
+      },
+      "peer": {
+        "script": 80.6,
+        "layout": 298.1,
+        "total": 378.7,
+        "queued": 399,
+        "replaced": 1
+      },
+      "peerRetained": true,
+      "disclose": {
+        "script": 164.5,
+        "layout": 82.2,
+        "total": 246.7,
+        "queued": 339.4,
+        "replaced": 0
+      },
+      "rename": {
+        "script": 202.9,
+        "layout": 351.1,
+        "total": 554,
+        "queued": 604.7,
+        "replaced": 1000
+      }
+    }
+  ],
+  "app.js": "b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c",
+  "app.css": "679428980ca7a5d1992a3fa80edd7c7680753bf04b81f868a06a0a573bf35d35",
+  "electron": "45.4.1",
+  "disposal": [
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 0,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 13,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 13,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 13,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 13,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "documents": 1,
+      "nodes": 10,
+      "jsEventListeners": 13,
+      "globalListeners": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

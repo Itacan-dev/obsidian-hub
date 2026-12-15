@@ -1,0 +1,21 @@
+{
+  "theme": "light",
+  "before": true,
+  "images": {
+    "exceptional": {
+      "file": "before-light-exceptional.png",
+      "sha256": "be6a63a7019000640ffece9198ff054ab6cfaff65f3577d2ab0605a8d46cfdf6"
+    },
+    "exceptions": {
+      "file": "before-light-exceptions.png",
+      "sha256": "b46ccf140207450dc51026f86f6234570aaacdabbe773a9fc26b7bb8a375485a"
+    },
+    "long": {
+      "file": "before-light-long.png",
+      "sha256": "e686282e4de8bf62f0c0bec0d47973ef1eb29679e79184aaea36fea99c4a3456"
+    }
+  },
+  "app.js": "fd1a261655d1bed5bcf3a76cc13b5d01c70250b867e096aac7ed4dd75a771652",
+  "app.css": "ee863667267b3095f4b72dd04fd34c4cf610a644681d2bf5e74d6f21e00d7d0d",
+  "different": 2
+}

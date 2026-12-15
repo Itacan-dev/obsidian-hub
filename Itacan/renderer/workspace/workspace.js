@@ -438,6 +438,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     if(folder===owner) createButton.setAttribute('aria-description','Create notes inside a workspace folder');
     else createButton.removeAttribute('aria-description');
     if (options.refreshTree) {
+      // Same-workspace moves reuse this screen after installing rewritten
+      // records. Refresh the bound actions as well as the Files listing.
+      tasks.refresh();
       const saved=ctx.workspaces.explorer(owner);
       if(saved?.order)order.splice(0,order.length,...saved.order);
       if(saved?.expanded)expanded.splice(0,expanded.length,...saved.expanded);
@@ -486,7 +489,8 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     }
     if(!group || ['task','plan','oath','files'].includes(group) || associationChanged || scopeChanged)void tree.refreshPlan().catch(report);
     progress.refresh(group);
-    if (!group || group === 'task' || group === 'plan' || group === 'oath' || group === 'settings' || group === 'workspace' && ['attach','detach'].includes(action)) tasks.refresh(group==='task'?id:undefined);
+    if (!group || ['task','plan','oath','settings'].includes(group) || associationChanged || scopeChanged ||
+        group==='workspace' && action==='relink-document') tasks.refresh();
   },dispose,mounted(options, lostFocus) {
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();

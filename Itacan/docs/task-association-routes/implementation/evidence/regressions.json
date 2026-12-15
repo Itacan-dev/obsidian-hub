@@ -1,0 +1,197 @@
+{
+  "node": "v24.22.1",
+  "suites": [
+    {
+      "command": "node --test --test-reporter=spec test/*.test.mjs",
+      "code": 0,
+      "tests": 163,
+      "pass": 163,
+      "fail": 0,
+      "skipped": 0,
+      "cancelled": 0,
+      "todo": 0
+    },
+    {
+      "command": "node test/preset-save.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/commitments.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/plan-oath.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/navigation-desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/recovery.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/manuscript.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/checkboxes.desktop.mjs pending",
+      "code": 0,
+      "groups": [
+        "T1 cross-surface guards, rejected requests, concurrent completion, reopen and focus"
+      ]
+    },
+    {
+      "command": "node test/checkboxes.desktop.mjs hosts",
+      "code": 0,
+      "groups": [
+        "T2 Home, Project, Resource, rail thresholds, attachment, spacing and expansion"
+      ]
+    },
+    {
+      "command": "node test/checkboxes.desktop.mjs all",
+      "code": 0,
+      "groups": [
+        "Light preference label, keyboard, All day edge, disabled paint, cancel",
+        "Dark preference label, keyboard, All day edge, disabled paint, cancel",
+        "Both themes, all text sizes, first lines, 20px child indent, 8px visible gap, draft naming and Cancel",
+        "Label, step independence, pending fill and rollback, executing Plan, drag and keyboard reorder, multiline Save, reopen and remove"
+      ]
+    },
+    {
+      "command": "node test/checkboxes.desktop.mjs passive",
+      "code": 0,
+      "groups": [
+        "Mixed Planner and Oath, open-only picker, selection and membership without completion, missing historical snapshots"
+      ]
+    },
+    {
+      "command": "node test/checkboxes.desktop.mjs interaction",
+      "code": 0,
+      "groups": [
+        "Reorder source retains an opaque checked step and the existing surrounding drag cue",
+        "Touch at both target edges, multiline Enter and Cancel",
+        "25em and +1px, failed preference rollback, Retry, restored defaults, independent session override and restart"
+      ]
+    },
+    {
+      "command": "node test/move-scope.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/document-relocation.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/document-authorization.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs",
+      "code": 0,
+      "groups": [
+        "26 records 0 captures b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c"
+      ]
+    },
+    {
+      "command": "node test/desk-sidebar.desktop.mjs --oath",
+      "code": 0,
+      "groups": [
+        "2 records 0 captures b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c"
+      ]
+    },
+    {
+      "command": "node test/desk-presentation.desktop.mjs",
+      "code": 0,
+      "groups": [
+        "60 observations, 0 captures 679428980ca7a5d1992a3fa80edd7c7680753bf04b81f868a06a0a573bf35d35"
+      ]
+    },
+    {
+      "command": "node test/desk-session.desktop.mjs",
+      "code": 0,
+      "groups": [
+        "18 observations"
+      ]
+    },
+    {
+      "command": "node test/workspaces.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/calendar.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/design-appearance.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/design-lab.desktop.mjs",
+      "code": 0
+    },
+    {
+      "command": "node test/task-association-repair.desktop.mjs",
+      "code": 0,
+      "groups": [
+        "rename updates two records, labels, descriptions and active command",
+        "detach exposes Relink immediately, repair navigates, Resource source still opens",
+        "reattach, delete and create update surviving control in place",
+        "move updates three live records and opens correct note",
+        "cancel leaves bindings, trash exposes repair, status removes hidden and visible peers",
+        "rename updates two records, labels, descriptions and active command",
+        "detach exposes Relink immediately, repair navigates, Resource source still opens",
+        "reattach, delete and create update surviving control in place",
+        "move updates three live records and opens correct note",
+        "cancel leaves bindings, trash exposes repair, status removes hidden and visible peers"
+      ]
+    },
+    {
+      "command": "node test/task-association.desktop.mjs docs/task-association-routes/implementation/evidence",
+      "code": 0,
+      "groups": [
+        "light Home primary, repeated task, offscreen physical peer, no desktop extra button",
+        "light Mouse dwell and crossing, keyboard, Escape, cancellation, scroll, AX full description, dialog and focus return",
+        "light Open and close both disclosures, retain affected nodes, description, summary focus, no writes",
+        "light Workspace and Due grouping, roots, completion, reopening and compact scroll restoration",
+        "light Project and Desk, both arrangements, 12 rail fits, keyboard geometry and forced colours",
+        "light Resource compact and expanded, touch emulation inspects without navigating",
+        "light A pending step survives a competitor entering, rejection restores the same focused control",
+        "light Independent executing Plan, Home exception, workspace In Plan and active Oath exclusion",
+        "dark Home primary, repeated task, offscreen physical peer, no desktop extra button",
+        "dark Mouse dwell and crossing, keyboard, Escape, cancellation, scroll, AX full description, dialog and focus return",
+        "dark Open and close both disclosures, retain affected nodes, description, summary focus, no writes",
+        "dark Workspace and Due grouping, roots, completion, reopening and compact scroll restoration",
+        "dark Project and Desk, both arrangements, 12 rail fits, keyboard geometry and forced colours",
+        "dark Resource compact and expanded, touch emulation inspects without navigating",
+        "dark A pending step survives a competitor entering, rejection restores the same focused control",
+        "dark Permission change withdraws a now-forbidden detail on resume",
+        "dark Independent executing Plan, Home exception, workspace In Plan and active Oath exclusion"
+      ]
+    },
+    {
+      "command": "node test/task-association-cases.desktop.mjs docs/task-association-routes/implementation/evidence --before",
+      "code": 0,
+      "groups": [
+        "before-light- 2 distinct map labels, reversed ancestors, visually equivalent names, missing attachments, long names",
+        "before-dark- 2 distinct map labels, reversed ancestors, visually equivalent names, missing attachments, long names"
+      ]
+    },
+    {
+      "command": "node test/task-association-cases.desktop.mjs docs/task-association-routes/implementation/evidence",
+      "code": 0,
+      "groups": [
+        "light- 8 distinct map labels, reversed ancestors, visually equivalent names, missing attachments, long names",
+        "dark- 8 distinct map labels, reversed ancestors, visually equivalent names, missing attachments, long names"
+      ]
+    }
+  ],
+  "app.js": "b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c",
+  "app.css": "679428980ca7a5d1992a3fa80edd7c7680753bf04b81f868a06a0a573bf35d35",
+  "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+}

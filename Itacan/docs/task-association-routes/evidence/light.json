@@ -1,0 +1,5263 @@
+{
+  "theme": "light",
+  "electron": "45.4.1",
+  "viewport": [
+    1440,
+    940
+  ],
+  "tasks": [
+    {
+      "title": "Check the east footing",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/East/Plans/Drawings/Structure"
+    },
+    {
+      "title": "Compare the canopy readings",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/Fieldwork/Canopy.md"
+    },
+    {
+      "title": "Send the revised sampling dates",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/Fieldwork/Canopy.md"
+    },
+    {
+      "title": "Mark the west entrance",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/West/Plans/Drawings/Structure"
+    },
+    {
+      "title": "Review the sampling method",
+      "owner": "Projects/Forest survey",
+      "location": "Resources/Research/Papers/Methods.md"
+    },
+    {
+      "title": "Confirm the boat booking",
+      "owner": "Projects/River transects",
+      "location": "Projects/River transects/Logistics"
+    },
+    {
+      "title": "Record the water level",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/North/Log.md"
+    },
+    {
+      "title": "Archive the site map",
+      "owner": "Projects/Forest survey",
+      "location": ""
+    },
+    {
+      "title": "Check the published method",
+      "owner": "Resources/Research",
+      "location": "Resources/Research/Papers/Methods.md"
+    },
+    {
+      "title": "Schedule a second reading",
+      "owner": "Projects/Forest survey",
+      "location": "Projects/Forest survey/South/Log.md"
+    },
+    {
+      "title": "File the initial survey",
+      "owner": "Projects/River transects",
+      "location": "Projects/River transects/Fieldwork/Canopy.md"
+    }
+  ],
+  "shots": {
+    "home": {
+      "file": "light-home.png",
+      "sha256": "ce05cc0cea9e412b8d03950ee6e5e44bbc1c9737f8b7cb5b5b978ca00354c530",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 631,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            267.67,
+            24
+          ],
+          "label": "Forest survey › Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            139.73,
+            24
+          ],
+          "label": "River transects › Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            396,
+            173.66,
+            24
+          ],
+          "label": "Forest survey › North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            426,
+            400.66,
+            53.8
+          ],
+          "location": [
+            40,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            479.8,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            510.8,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            586.09,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            0,
+            631.39,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "home-trial": {
+      "file": "light-home-trial.png",
+      "sha256": "de1f727fc541bfee082f088e122271f5a2e7978f9379466ee7fdbbb99fda5d13",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 631,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            396,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            426,
+            400.66,
+            53.8
+          ],
+          "location": [
+            40,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            479.8,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            586.09,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            0,
+            631.39,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "preview-trial": {
+      "file": "light-preview-trial.png",
+      "sha256": "d578d631414867dce5ca58e5777952d18de01be88e4953a7d08a3c5685ce7831",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 631,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            396,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            426,
+            400.66,
+            53.8
+          ],
+          "location": [
+            40,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            479.8,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            586.09,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            0,
+            631.39,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "keyboard-trial": {
+      "file": "light-keyboard-trial.png",
+      "sha256": "6559b1cc287174bf8ade1cf1169dddb30eb0e69aa8d551f311c3db1aba01ddf5",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 631,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            396,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            426,
+            400.66,
+            53.8
+          ],
+          "location": [
+            40,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            479.8,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            586.09,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            0,
+            631.39,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "home-wide": {
+      "file": "light-home-wide.png",
+      "sha256": "e62054ad02d62637d53108e9c2ed01d6a65a06995a3ba91dd255691afd9b21f8",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            267.67,
+            24
+          ],
+          "label": "Forest survey › Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            139.73,
+            24
+          ],
+          "label": "River transects › Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            173.66,
+            24
+          ],
+          "label": "Forest survey › North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            631.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "home-wide-trial": {
+      "file": "light-home-wide-trial.png",
+      "sha256": "da06b786aaf67edae4cd2aff8442f439340cf6c597ba5a961e015816839b2ee5",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            631.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "future": {
+      "file": "light-future.png",
+      "sha256": "7b1464f40f81330b3fbafaf2289521a5ded7786ce9765d7add1da1a85b956866",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            267.67,
+            24
+          ],
+          "label": "Forest survey › Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            139.73,
+            24
+          ],
+          "label": "River transects › Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            173.66,
+            24
+          ],
+          "label": "Forest survey › North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": true,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            691.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            721.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "future-trial": {
+      "file": "light-future-trial.png",
+      "sha256": "71ed9c218368c89fad34ff782a54a23b747019f09bddf6bf75f38718316a7949",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": true,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            691.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            721.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "completed": {
+      "file": "light-completed.png",
+      "sha256": "ecb852008c44175cf64dda2a843d9cd9d3bf4bc6f45ac41208381bf7a0758d64",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            213.95,
+            24
+          ],
+          "label": "Forest survey › Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            224.34,
+            24
+          ],
+          "label": "Forest survey › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            267.67,
+            24
+          ],
+          "label": "Forest survey › Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            139.73,
+            24
+          ],
+          "label": "River transects › Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            173.66,
+            24
+          ],
+          "label": "Forest survey › North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": true,
+          "box": [
+            218,
+            631.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            661.39,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "completed-trial": {
+      "file": "light-completed-trial.png",
+      "sha256": "e3bf72609454c7d941c170af2f3f36578a3735faac04f41238d373c5f26135ae",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            171.89,
+            24
+          ],
+          "label": "Forest survey › … › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            171.89,
+            24
+          ],
+          "label": "Forest survey › … › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 5,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            396,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            426,
+            880,
+            53.8
+          ],
+          "location": [
+            258,
+            457,
+            69.67,
+            16.8
+          ],
+          "label": "Forest survey",
+          "full": "Forest survey",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            479.8,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            510.8,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            586.09,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            616.09,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": true,
+          "box": [
+            218,
+            631.39,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            661.39,
+            179,
+            24
+          ],
+          "label": "River transects › … › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "grouped": {
+      "file": "light-grouped.png",
+      "sha256": "a8d6d867d73f6aaec0601ed34159bd43d82859337f619582019c323c8f6eef12",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            26.89,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            56.89,
+            176.02,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            86.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            117.89,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            147.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            178.89,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            208.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            239.89,
+            180.86,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            269.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            300.89,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            330.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            361.89,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            391.89,
+            880,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 5,
+          "group": "Workspace/Projects/River transects",
+          "open": true,
+          "box": [
+            218,
+            464.78,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            494.78,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Workspace/Resources/Research",
+          "open": true,
+          "box": [
+            218,
+            560.67,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            590.67,
+            119.72,
+            24
+          ],
+          "label": "Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            665.97,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            695.97,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            711.27,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            741.27,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "grouped-trial": {
+      "file": "light-grouped-trial.png",
+      "sha256": "906f59e48f38fd6b1f9e22b38157b7f0a87f75ad809118a939ccf12c02212ec4",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            26.89,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            56.89,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            86.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            117.89,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            147.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            178.89,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            208.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            239.89,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            269.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            300.89,
+            69.11,
+            24
+          ],
+          "label": "Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            330.89,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            361.89,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Workspace/Projects/Forest survey",
+          "open": true,
+          "box": [
+            218,
+            391.89,
+            880,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 5,
+          "group": "Workspace/Projects/River transects",
+          "open": true,
+          "box": [
+            218,
+            464.78,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            494.78,
+            47.36,
+            24
+          ],
+          "label": "Logistics",
+          "full": "River transects / Logistics",
+          "clipped": false
+        },
+        {
+          "task": 8,
+          "group": "Workspace/Resources/Research",
+          "open": true,
+          "box": [
+            218,
+            560.67,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            590.67,
+            69.11,
+            24
+          ],
+          "label": "Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            665.97,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            695.97,
+            173.67,
+            24
+          ],
+          "label": "Forest survey › South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 10,
+          "group": "Completed",
+          "open": false,
+          "box": [
+            218,
+            711.27,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            741.27,
+            221.06,
+            24
+          ],
+          "label": "River transects › Fieldwork › Canopy.md",
+          "full": "River transects / Fieldwork / Canopy.md",
+          "clipped": false
+        }
+      ]
+    },
+    "workspace": {
+      "file": "light-workspace.png",
+      "sha256": "4ad09af02511a8e1c156e036988f3ffa0e97be1b31d30adcb1c5081a670ad6e2",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 508,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            176.02,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            180.86,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            402,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            433,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            508.3,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            538.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "workspace-trial": {
+      "file": "light-workspace-trial.png",
+      "sha256": "7cb9d42fd3cac8ec41f1041f3a0e6b09abb3b69f89d349a629ff78037539c51b",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 508,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            60,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            182,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            243,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            304,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            335,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            365,
+            400.66,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            402,
+            400.66,
+            61
+          ],
+          "location": [
+            40,
+            433,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            508.3,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            538.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "workspace-wide": {
+      "file": "light-workspace-wide.png",
+      "sha256": "f866c415954fd71ab29e27a2a0353ec0bcea8a18fac523651540e64422c3f637",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            176.02,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            180.86,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            402,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            433,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            508.3,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            538.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "workspace-wide-trial": {
+      "file": "light-workspace-wide-trial.png",
+      "sha256": "88ba34394ed729bdf3f751cbaa2caebc55e67630d416e0f69d0fd0c324cbefe4",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            60,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            91,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            121,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            152,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            182,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            213,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            243,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            274,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            304,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            335,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            365,
+            880,
+            37
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            402,
+            880,
+            61
+          ],
+          "location": [
+            258,
+            433,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            218,
+            508.3,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            538.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk": {
+      "file": "light-desk.png",
+      "sha256": "2fd42c9af5c9c4f1022924979063e75a16708643199aac11193c4308ac605165",
+      "presentation": "compact",
+      "width": 235,
+      "height": 136,
+      "scrollTop": 0,
+      "scrollHeight": 677,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            48.8,
+            176.02,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            78.8,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            128.59,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            158.59,
+            235,
+            98.39
+          ],
+          "location": [
+            40,
+            226.98,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            256.98,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            306.78,
+            180.86,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            336.78,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            386.58,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            416.58,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            466.38,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            496.38,
+            235,
+            55.8
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            552.17,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            601.97,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            677.27,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            726.06,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-trial": {
+      "file": "light-desk-trial.png",
+      "sha256": "5a987b2e47254e985cce0526b5008540ffee6cf4df766d60343bfddfff1a0f4e",
+      "presentation": "compact",
+      "width": 235,
+      "height": 136,
+      "scrollTop": 0,
+      "scrollHeight": 677,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            48.8,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            78.8,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            128.59,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            158.59,
+            235,
+            98.39
+          ],
+          "location": [
+            40,
+            226.98,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            256.98,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            306.78,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            336.78,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            386.58,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            416.58,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            466.38,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            496.38,
+            235,
+            55.8
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            552.17,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            601.97,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            677.27,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            726.06,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-tall": {
+      "file": "light-desk-tall.png",
+      "sha256": "f00ae899b8857d1befd562286421f4cd2983267d5e884063decdd4a8bf13d753",
+      "presentation": "compact",
+      "width": 235,
+      "height": 615,
+      "scrollTop": 0,
+      "scrollHeight": 677,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            48.8,
+            176.02,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            78.8,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            128.59,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            158.59,
+            235,
+            98.39
+          ],
+          "location": [
+            40,
+            226.98,
+            128.69,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            256.98,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            306.78,
+            180.86,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            336.78,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            386.58,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            416.58,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            466.38,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            496.38,
+            235,
+            55.8
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            552.17,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            601.97,
+            182.41,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            677.27,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            726.06,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-tall-trial": {
+      "file": "light-desk-tall-trial.png",
+      "sha256": "0c97f5ce62a99accfd4e69b1e8fb50a2d73b562205536e79e3488a893586fe33",
+      "presentation": "compact",
+      "width": 235,
+      "height": 615,
+      "scrollTop": 0,
+      "scrollHeight": 677,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            48.8,
+            111.2,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            78.8,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            128.59,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            158.59,
+            235,
+            98.39
+          ],
+          "location": [
+            40,
+            226.98,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            256.98,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            306.78,
+            116.05,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            336.78,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            386.58,
+            178.77,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            416.58,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            466.38,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            496.38,
+            235,
+            55.8
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            552.17,
+            235,
+            79.8
+          ],
+          "location": [
+            40,
+            601.97,
+            156.19,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            677.27,
+            235,
+            78.8
+          ],
+          "location": [
+            40,
+            726.06,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-narrow": {
+      "file": "light-desk-narrow.png",
+      "sha256": "d12181afc29db5c2d0fc879b51b333e0cebbd10625f6dbe04e38f90678c6f63c",
+      "presentation": "compact",
+      "width": 105,
+      "height": 575,
+      "scrollTop": 0,
+      "scrollHeight": 1081,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            105,
+            121.39
+          ],
+          "location": [
+            8,
+            91.39,
+            97,
+            24
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": true
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121.39,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            234.08,
+            97,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": true
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            264.08,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            376.77,
+            97,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": true
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            406.77,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            499.16,
+            97,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": true
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            529.16,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            641.84,
+            97,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            671.84,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            764.23,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            794.23,
+            105,
+            98.39
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            892.63,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            1005.31,
+            97,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            1080.61,
+            105,
+            141.69
+          ],
+          "location": [
+            8,
+            1192.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-narrow-trial": {
+      "file": "light-desk-narrow-trial.png",
+      "sha256": "0b73f0290f87a3c1a6063cf6bd0b1d45e4f65a9bc77dd7212342894ca734d3e2",
+      "presentation": "compact",
+      "width": 105,
+      "height": 575,
+      "scrollTop": 0,
+      "scrollHeight": 1081,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            105,
+            121.39
+          ],
+          "location": [
+            8,
+            91.39,
+            97,
+            24
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": true
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            121.39,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            234.08,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            264.08,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            376.77,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            406.77,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            499.16,
+            97,
+            24
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": true
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            529.16,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            641.84,
+            97,
+            24
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            671.84,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            764.23,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            794.23,
+            105,
+            98.39
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            892.63,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            1005.31,
+            97,
+            24
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            1080.61,
+            105,
+            141.69
+          ],
+          "location": [
+            8,
+            1192.3,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-wrap-trial": {
+      "file": "light-desk-wrap-trial.png",
+      "sha256": "79b98023560c5fee524fe9a68b1c36f3380d9163759c9a7e28fdd5e6d82dc132",
+      "presentation": "compact",
+      "width": 105,
+      "height": 575,
+      "scrollTop": 0,
+      "scrollHeight": 1160,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            105,
+            136.98
+          ],
+          "location": [
+            8,
+            91.39,
+            97,
+            39.59
+          ],
+          "label": "East › … › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            136.98,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            249.67,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            279.67,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            392.36,
+            62.23,
+            24
+          ],
+          "label": "Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": false
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            422.36,
+            105,
+            137.98
+          ],
+          "location": [
+            8,
+            514.75,
+            97,
+            39.59
+          ],
+          "label": "West › … › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            560.34,
+            105,
+            175.08
+          ],
+          "location": [
+            8,
+            673.03,
+            97,
+            56.39
+          ],
+          "label": "Forest survey › … › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            735.42,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            827.81,
+            41.75,
+            24
+          ],
+          "label": "Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            857.81,
+            105,
+            98.39
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            956.2,
+            105,
+            158.28
+          ],
+          "location": [
+            8,
+            1068.89,
+            97,
+            39.59
+          ],
+          "label": "Research › … › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            1159.78,
+            105,
+            141.69
+          ],
+          "location": [
+            8,
+            1271.47,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "desk-focus": {
+      "file": "light-desk-focus.png",
+      "sha256": "1fa3fba39834fc4a96fcbe22424c951e9b9213d086ea068906d55211a84464a5",
+      "presentation": "compact",
+      "width": 105,
+      "height": 575,
+      "scrollTop": 0,
+      "scrollHeight": 1126,
+      "rows": [
+        {
+          "task": 0,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            105,
+            166.58
+          ],
+          "location": [
+            8,
+            91.39,
+            97,
+            69.19
+          ],
+          "label": "East › … › Drawings › Structure",
+          "full": "Forest survey / East / Plans / Drawings / Structure",
+          "clipped": false
+        },
+        {
+          "task": 1,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            166.58,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            279.27,
+            97,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": true
+        },
+        {
+          "task": 2,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            309.27,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            421.95,
+            97,
+            24
+          ],
+          "label": "Fieldwork › Canopy.md",
+          "full": "Forest survey / Fieldwork / Canopy.md",
+          "clipped": true
+        },
+        {
+          "task": 3,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            451.95,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            544.34,
+            97,
+            24
+          ],
+          "label": "West › … › Drawings › Structure",
+          "full": "Forest survey / West / Plans / Drawings / Structure",
+          "clipped": true
+        },
+        {
+          "task": 4,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            574.34,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            687.03,
+            97,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Forest survey / Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 6,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            717.03,
+            105,
+            122.39
+          ],
+          "location": [
+            8,
+            809.42,
+            88.39,
+            24
+          ],
+          "label": "North › Log.md",
+          "full": "Forest survey / North / Log.md",
+          "clipped": false
+        },
+        {
+          "task": 7,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            839.42,
+            105,
+            98.39
+          ],
+          "location": null,
+          "label": null,
+          "full": "Forest survey",
+          "clipped": null
+        },
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            937.81,
+            105,
+            142.69
+          ],
+          "location": [
+            8,
+            1050.5,
+            97,
+            24
+          ],
+          "label": "Research › Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": true
+        },
+        {
+          "task": 9,
+          "group": "Future",
+          "open": false,
+          "box": [
+            0,
+            1125.8,
+            105,
+            141.69
+          ],
+          "location": [
+            8,
+            1237.48,
+            88.41,
+            24
+          ],
+          "label": "South › Log.md",
+          "full": "Forest survey / South / Log.md",
+          "clipped": false
+        }
+      ]
+    },
+    "resource": {
+      "file": "light-resource.png",
+      "sha256": "3a7b3e77e8fb081fbf4c0143348f7681af9931e13324d0ca6e14095cf66eeaf2",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 309,
+      "rows": [
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            119.72,
+            24
+          ],
+          "label": "Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        }
+      ]
+    },
+    "resource-trial": {
+      "file": "light-resource-trial.png",
+      "sha256": "fdc53a5dfa791bdda7a0fe6fdbc62b17430a9203500d16c1766bde688a4585d5",
+      "presentation": "compact",
+      "width": 401,
+      "height": 309,
+      "scrollTop": 0,
+      "scrollHeight": 309,
+      "rows": [
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            0,
+            0,
+            400.66,
+            60
+          ],
+          "location": [
+            40,
+            30,
+            69.11,
+            24
+          ],
+          "label": "Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        }
+      ]
+    },
+    "resource-wide": {
+      "file": "light-resource-wide.png",
+      "sha256": "5f1a3e913a66bc32e775e6b1904824b4fde682091721104bd2222980348338f4",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            119.72,
+            24
+          ],
+          "label": "Papers › Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        }
+      ]
+    },
+    "resource-wide-trial": {
+      "file": "light-resource-wide-trial.png",
+      "sha256": "6d08eb910dfad6f91f745e4ffe79192e31e7c5f6bcc569e4f77a4999a63f0e23",
+      "presentation": "expanded",
+      "width": 1316,
+      "height": 745,
+      "scrollTop": 0,
+      "scrollHeight": 745,
+      "rows": [
+        {
+          "task": 8,
+          "group": "Open",
+          "open": true,
+          "box": [
+            218,
+            0,
+            880,
+            60
+          ],
+          "location": [
+            258,
+            30,
+            69.11,
+            24
+          ],
+          "label": "Methods.md",
+          "full": "Research / Papers / Methods.md",
+          "clipped": false
+        }
+      ]
+    }
+  },
+  "app.js": "fd1a261655d1bed5bcf3a76cc13b5d01c70250b867e096aac7ed4dd75a771652",
+  "app.css": "ee863667267b3095f4b72dd04fd34c4cf610a644681d2bf5e74d6f21e00d7d0d",
+  "previewGeometryUnchanged": true,
+  "keyboardGeometryUnchanged": true,
+  "focusAX": [
+    {
+      "role": "RootWebArea",
+      "name": "Itacan"
+    },
+    {
+      "role": "button",
+      "name": "Location",
+      "description": "Forest survey / East / Plans / Drawings / Structure"
+    }
+  ],
+  "rename": {
+    "mounted": [
+      {
+        "owner": "Projects/Forest survey",
+        "location": "Projects/Forest survey/Fieldwork/Needles.md",
+        "display": "Forest survey / Fieldwork / Canopy.md",
+        "relink": false
+      },
+      {
+        "owner": "Projects/Forest survey",
+        "location": "Projects/Forest survey/Fieldwork/Needles.md",
+        "display": "Forest survey / Fieldwork / Canopy.md",
+        "relink": false
+      }
+    ],
+    "afterHome": [
+      {
+        "owner": "Projects/Forest survey",
+        "location": "Projects/Forest survey/Fieldwork/Needles.md",
+        "display": "Forest survey / Fieldwork / Needles.md",
+        "relink": false
+      },
+      {
+        "owner": "Projects/Forest survey",
+        "location": "Projects/Forest survey/Fieldwork/Needles.md",
+        "display": "Forest survey / Fieldwork / Needles.md",
+        "relink": false
+      }
+    ]
+  },
+  "detach": {
+    "mounted": [
+      {
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "missingLocation": "Resources/Research/Papers/Methods.md",
+        "display": "Forest survey / Research / Papers / Methods.md",
+        "relink": false
+      },
+      {
+        "owner": "Resources/Research",
+        "location": "Resources/Research/Papers/Methods.md",
+        "display": "Research / Papers / Methods.md",
+        "relink": false
+      }
+    ],
+    "afterHome": [
+      {
+        "owner": "Projects/Forest survey",
+        "location": "",
+        "missingLocation": "Resources/Research/Papers/Methods.md",
+        "display": "Location unavailable · Forest survey / Research / Papers / Methods.md",
+        "relink": true
+      },
+      {
+        "owner": "Resources/Research",
+        "location": "Resources/Research/Papers/Methods.md",
+        "display": "Research / Papers / Methods.md",
+        "relink": false
+      }
+    ]
+  },
+  "errors": []
+}

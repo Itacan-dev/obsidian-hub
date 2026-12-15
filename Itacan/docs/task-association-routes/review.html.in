@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Task association routes · Itacan</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172e32;--sub:#486064;--accent:#086655;--rule:#cdd8d3;--paper:#fbfaf6;--panel:#eef3ed;--white:#fff;--tone:#d6eae0;color-scheme:light}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+main,nav{max-width:1220px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,select{cursor:pointer;color:inherit;background:var(--white);font:inherit;border:1px solid var(--rule);border-radius:7px;min-height:38px;padding:5px 12px}
+button:hover,select:hover{border-color:var(--accent)}
+:focus-visible{outline:3px solid #bc531d;outline-offset:3px}
+nav,.cluster,.controls,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{padding-block:14px;font-size:14px;gap:8px 20px}
+nav a{text-decoration:none;font-weight:600}
+nav .brand{margin-inline-end:auto;font:700 23px Georgia,serif;letter-spacing:-.7px;color:var(--ink)}
+header{border-bottom:1px solid var(--rule)}
+h1,h2,h3,p,figure{margin:0}
+.intro{padding:34px 0 24px;display:grid;grid-template-columns:1fr minmax(210px,.28fr);gap:30px;align-items:end}
+h1,.chapter-title{font:normal clamp(38px,4.6vw,62px)/1.07 Georgia,serif;letter-spacing:-.035em;margin:10px 0 14px}
+.kicker,.stamp,figcaption{font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--accent)}
+.intro p{max-width:75ch;color:var(--sub);font-size:17px}
+.date{border-left:2px solid var(--accent);padding-left:16px;font-size:14px;line-height:1.75;color:var(--sub)}
+.date strong{display:block;color:var(--ink)}
+#gallery{padding-block:16px 27px;border-block:1px solid var(--rule);scroll-margin-top:12px}
+.controls{justify-content:space-between;font-size:14px}
+.controls label{font-weight:600}
+select{max-width:100%;font-weight:600}
+.theme{display:flex;gap:4px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--white)}
+#plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-block:16px}
+figure{min-width:0}
+figcaption{margin-bottom:8px;display:flex;justify-content:space-between;align-items:baseline;gap:5px}
+figcaption small{font-weight:400;text-transform:none;color:var(--sub);letter-spacing:0;font-size:12px}
+.frame{display:flex;background:var(--panel);border:1px solid var(--rule);border-radius:10px;justify-content:center;align-items:flex-start;padding:clamp(6px,1.3vw,16px);width:100%;cursor:zoom-in}
+.frame img{display:block;max-width:100%;height:auto;max-height:590px;object-fit:contain;box-shadow:0 2px 6px #153d3520}
+#gallery[data-theme=dark] .frame{background:#374144;border-color:#374144}
+#gallery[data-theme=dark] .frame:hover{border-color:var(--accent)}
+#insight{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;align-items:baseline}
+#insight h2{font:normal 26px/1.2 Georgia,serif}
+#insight p{font-size:15px;color:var(--sub)}
+.line{justify-content:space-between;margin-block:24px;color:var(--sub);font-size:14px}
+.line a{font-weight:600}
+article{border-top:1px solid var(--rule);padding:30px 0;overflow-wrap:anywhere;scroll-margin-top:6px}
+article h2{margin:30px 0 12px;line-height:1.25;font-weight:600;font-size:24px;letter-spacing:-.02em}
+article h2:first-child{margin-top:0}
+article .chapter-title{font-size:clamp(35px,4vw,49px)}
+article h3{margin-top:24px}
+article p,li{max-width:91ch;margin:12px 0}
+article>.chapter-title+p{font-size:14px}
+li{padding-inline-start:5px}
+li::marker{font-weight:600;color:var(--accent)}
+.table{border:1px solid var(--rule);border-radius:8px;overflow:auto;background:var(--white);margin-block:18px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.52}
+th,td{text-align:start;vertical-align:top;padding:12px 16px;min-width:9em}
+thead{background:var(--panel)}
+td{border-top:1px solid var(--rule)}
+td:first-child{font-weight:600}
+code,pre{font: .92em/1.5 Consolas,monospace;background:var(--panel);padding:2px 4px;border-radius:4px;white-space:pre-wrap}
+pre{padding:12px}
+dialog{max-width:96vw;max-height:95vh;background:var(--paper);color:var(--ink);border:none;border-radius:10px;padding:14px}
+dialog::backdrop{background:#132426cf}
+dialog .line{margin:0 0 10px}
+dialog img{display:block;max-width:none;margin:auto}
+#detail{overflow:auto;max-height:calc(95vh - 90px)}
+footer{margin-bottom:50px}
+@media(max-width:850px){.intro,#insight{grid-template-columns:1fr;gap:12px}.date{display:flex;flex-wrap:wrap;column-gap:12px}.intro{padding-top:22px}.controls{justify-content:start}nav{gap:7px 12px}nav .brand{width:100%}}
+@media(max-width:710px){#plates{grid-template-columns:1fr}#plates .frame{padding:10px}.cluster{gap:6px}select{width:100%}#gallery .controls{gap:8px}article{font-size:15px}th,td{font-size:14px;padding:9px;min-width:7em}.table{border-radius:4px}ol,ul{padding-left:22px}}
+@media print{body{background:white;color:black}header,button:not(.frame),.controls,.line,footer{display:none}.table{overflow:visible}td,th{min-width:0;font-size:11px;padding:5px}tr,figure,h2{break-inside:avoid}h2{break-after:avoid}.frame{border:none}.intro{display:block}.date{margin-top:12px}}
+</style>
+</head>
+<body id="top">
+<header><nav aria-label="Investigation"><a href="#top" class="brand">Itacan</a><a href="#gallery">Comparisons</a><a href="#Decisions">Decisions</a><a href="#Architecture">Source trace</a><a href="#Algorithm">Label selection</a><a href="#Strategy">Delivery</a><a href="#README">Evidence</a></nav></header>
+<main>
+<section class="intro">
+<div><div class="kicker">Tasks &nbsp; / &nbsp; Standalone investigation</div>
+<h1>Adaptive association routes</h1>
+<p>Show the destination first. When two places share a name, keep the parent that tells them apart. On Home, the words that matter are <strong>East</strong> and <strong>West</strong>.</p></div>
+<div class="date"><strong>15 December 2026</strong>For Product review<br>AR-01–10 approved<br>No production changes</div>
+</section>
+<section id="gallery" aria-label="Renderer comparisons">
+<div class="controls">
+<div class="cluster"><label for="view">Compare</label><select id="view"></select><button id="prev" aria-label="Previous comparison">←</button><button id="next" aria-label="Next comparison">→</button><span id="index"></span></div>
+<div class="theme" role="group" aria-label="Capture theme"><button id="light" aria-pressed="true">Classic Light</button><button id="dark" aria-pressed="false">Classic Dark</button></div>
+</div>
+<div id="plates"></div>
+<div id="insight" aria-live="polite" aria-atomic="true"><h2 id="point"></h2><p id="caption"></p></div>
+</section>
+<div class="line"><span>Offline Electron captures · Select an image for original size. Trials change temporary renderer content only.</span><a href="#Decisions">Review the six choices ↓</a></div>
+<!--chapters-->
+<footer><a href="#top">Back to the comparisons ↑</a></footer>
+</main>
+<dialog aria-labelledby="picture-name"><div class="line"><strong id="picture-name"></strong><button id="close" autofocus>Close</button></div><div id="detail" tabindex="0"><img id="image" alt=""></div></dialog>
+<script id="data" type="application/json">/*pictures*/</script>
+<script>
+const pics=JSON.parse(document.getElementById('data').textContent);
+const cases=[
+ ['Home · compact','home','Two places, one repeated file','The current route hides East and West. The proposal keeps each distinguishing ancestor. Both canopy tasks refer to a single file, so neither needs a parent. The second Methods.md owner is below the fold.'],
+ ['Home · expanded','home-wide','Two owners of Methods.md','The full collection shows why Methods.md needs an owner on Home. Compare the Project task on row five with the Research task on row nine. Their physical path is identical.'],
+ ['Home · Future opened','future','North appears on an unchanged row','Opening Future introduces South / Log.md. In the proposed display the earlier Log.md gains North even though the task itself did not change. Switch to Home · expanded to compare the closed state.'],
+ ['Home · Completed opened','completed','Two existing rows change together','A completed River transects task introduces a different Canopy.md. Both Forest survey tasks now need their owner. Reclosing Completed removes the extra information from both.'],
+ ['Home · workspace headings','grouped','The heading does useful work','Forest survey and Research identify the two Methods.md owners. The trial removes both repeated origins. East and West still compete within Forest survey. Its root task keeps just the title.'],
+ ['Project · compact','workspace','The host already supplies context','Inside Forest survey, the current abbreviation retains East and West. The trial also removes the repeated Fieldwork parent from both canopy tasks.'],
+ ['Project · expanded','workspace-wide','Shared folders expose a collision','Two current Methods.md rows say Research › Papers › Methods.md. Only one is Research-owned. The trial names the logical owners. A Project header alone cannot distinguish them.'],
+ ['Resource · compact','resource','Only one owner remains','The Research workspace includes the Research task. The Forest survey task on the same physical file belongs to the Project. With the second owner absent, Methods.md is enough.'],
+ ['Resource · expanded','resource-wide','The same answer at full width','The expanded Resource collection still has one eligible task. A wider row is no reason to repeat the folder. Compare with Project · expanded to see the same file with both owners.'],
+ ['Desk · both panels','desk','One workspace in a short rail','The 300 px rail gives Tasks a 235 × 136 px scrollport. West is below it. The comparison still needs East. The active document seeds creation without filtering the list.'],
+ ['Desk · Tasks expanded','desk-tall','More height, same comparison','Expansion keeps the same compact collection and the same eligible associations. The scrollport grows to 615 px tall. No independent expanded grouping is introduced.'],
+ ['Desk · minimum width','desk-narrow','Shortening can still hide the answer','At 170 px, six current routes and four trial routes have a clipped segment. Keeping the last name at any cost can make distinguishing text unreadable.'],
+ ['Desk · essential names wrap','desk-narrow-trial','A visible distinction costs height','The two trials use identical names. Wrapping avoids detected segment clipping in this fixture. Total content height increases by 79 px. This happens at rest, never in response to hover.','desk-wrap-trial','Single line trial','Wrapping trial'],
+ ['Home · hover','home-trial','Keep the cue when adding context','A reversible manual popover adds Drawings and preserves East. All measured row and route boxes remained identical in this placement. This tests composition only. D6 covers the proposed keyboard and full-path behaviour.','preview-trial','Persistent trial','Preview trial'],
+ ['Home · preview by keyboard','preview-trial','Same information, visible focus','The second capture uses Tab and a temporary focus style in the current renderer. The same three names appear beside the focused route. The trigger, rows and neighbouring labels retain their measured rectangles. The study placed the preview manually.','keyboard-trial','Mouse trial','Keyboard trial'],
+ ['Desk · current keyboard focus','desk-narrow','Full focus changes the row today','Tab currently reveals every name inline. In this sample the first row grows from 121.39 to 166.58 px. Chromium exposes the button name Location and the complete route as its description.','desk-focus','Current at rest','Current on focus']
+];
+const $=id=>document.getElementById(id);
+const view=$('view'),dlg=document.querySelector('dialog');
+let theme='light';
+for(const [title] of cases)view.add(new Option(title));
+function zoom(key,label){
+  $('picture-name').textContent=label;$('image').alt=label;$('image').src=pics[key];
+  dlg.showModal();$('detail').scrollTo(0,0);
+}
+function render(){
+  const [title,key,point,caption,right=key+'-trial',leftLabel='Current',rightLabel='Label trial']=cases[view.selectedIndex];
+  $('index').textContent=(view.selectedIndex+1)+' / '+cases.length;
+  $('gallery').dataset.theme=theme;
+  for(const name of ['light','dark'])$(name).setAttribute('aria-pressed',String(theme===name));
+  $('plates').replaceChildren();$('point').textContent=point;$('caption').textContent=caption;
+  for(const [id,label] of [[key,leftLabel],[right,rightLabel]]){
+    const fig=document.createElement('figure'),cap=document.createElement('figcaption'),small=document.createElement('small');
+    const btn=document.createElement('button'),img=new Image(),src=theme+'-'+id;
+    const desc=title+' · '+label+' · Classic '+(theme==='light'?'Light':'Dark');
+    img.alt=desc;btn.setAttribute('aria-label','Enlarge '+desc);
+    img.onload=()=>small.textContent=img.naturalWidth+' × '+img.naturalHeight+' px';
+    img.src=pics[src];btn.className='frame';btn.onclick=()=>zoom(src,desc);
+    cap.append(label,small);btn.append(img);fig.append(cap,btn);$('plates').append(fig);
+  }
+}
+view.onchange=render;
+for(const name of ['light','dark'])$(name).onclick=()=>{theme=name;render()};
+for(const [id,d] of [['prev',-1],['next',1]])$(id).onclick=()=>{view.selectedIndex=(view.selectedIndex+cases.length+d)%cases.length;render()};
+$('close').onclick=()=>dlg.close();
+for(const link of document.querySelectorAll('[data-picture]'))link.onclick=e=>{e.preventDefault();zoom(link.dataset.picture,link.textContent)};
+for(const table of document.querySelectorAll('.table')){table.tabIndex=0;table.setAttribute('role','region');table.setAttribute('aria-label',table.querySelector('th')?.textContent+' comparison')};
+render();
+</script>
+</body>
+</html>

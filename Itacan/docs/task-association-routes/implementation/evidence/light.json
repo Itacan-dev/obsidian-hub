@@ -1,0 +1,216 @@
+{
+  "electron": "45.4.1",
+  "theme": "light",
+  "checks": [
+    "Home primary, repeated task, offscreen physical peer, no desktop extra button",
+    "Mouse dwell and crossing, keyboard, Escape, cancellation, scroll, AX full description, dialog and focus return",
+    "Open and close both disclosures, retain affected nodes, description, summary focus, no writes",
+    "Workspace and Due grouping, roots, completion, reopening and compact scroll restoration",
+    "Project and Desk, both arrangements, 12 rail fits, keyboard geometry and forced colours",
+    "Resource compact and expanded, touch emulation inspects without navigating",
+    "A pending step survives a competitor entering, rejection restores the same focused control",
+    "Independent executing Plan, Home exception, workspace In Plan and active Oath exclusion"
+  ],
+  "captures": {
+    "home": {
+      "file": "light-home.png",
+      "sha256": "de41f27f99d0875ea55ee01326b5d3f92909de3547a2eb76ebc3170f6c2a8ecf"
+    },
+    "preview": {
+      "file": "light-preview.png",
+      "sha256": "79ef6ff1ebc2d9765362fc6e1d4df9e5dcbd5c2a41195c82761c71a15ab48f6f"
+    },
+    "keyboard": {
+      "file": "light-keyboard.png",
+      "sha256": "8a2cd4ca0ec0d15abd492905754be1139080f465d25913136b16ce67f31304d6"
+    },
+    "detail": {
+      "file": "light-detail.png",
+      "sha256": "6ec934be5f250e05d838a5793d2b5d19f9845009a1d35db19f94a7362f7b40b5"
+    },
+    "home-wide": {
+      "file": "light-home-wide.png",
+      "sha256": "cb448786ca8fa4538a2004cacdec01d652c5aefa464ce23faa683e60a34322c8"
+    },
+    "future": {
+      "file": "light-future.png",
+      "sha256": "e07afbbe5018dde3092c7346a20ac1127e18e691bd506df16e61ba8d223915a2"
+    },
+    "completed": {
+      "file": "light-completed.png",
+      "sha256": "a47561bc47a101c9d66200d5f2bfe5606e787497541041102968bc50a18dab67"
+    },
+    "grouped": {
+      "file": "light-grouped.png",
+      "sha256": "ea9b261b01799afde07532f2189e618c9f03e103b6c68d745eb23c6b0091c6db"
+    },
+    "workspace": {
+      "file": "light-workspace.png",
+      "sha256": "3cd27ce46465f2d5b1ee5324e851b4d845148272b610a08089116c99f48da7eb"
+    },
+    "workspace-preview": {
+      "file": "light-workspace-preview.png",
+      "sha256": "9ea7becd974ee1061f33f01aaf487eb10e7eb5cd86fefa9989924bf2aba74eed"
+    },
+    "workspace-wide": {
+      "file": "light-workspace-wide.png",
+      "sha256": "fbfaa9750c36bcd1595d5ebf2a03047f271e0daaa8bb627ffed204a7ad176b52"
+    },
+    "desk": {
+      "file": "light-desk.png",
+      "sha256": "f67fd1cfc5898d37ba86965408ddfae7680683cc10b19019ef42a23b438c23a1"
+    },
+    "desk-tall": {
+      "file": "light-desk-tall.png",
+      "sha256": "a20703cd8a0639ee6c530420a8dd5175c7e2450086ecc165198dc766df48ab3f"
+    },
+    "desk-narrow": {
+      "file": "light-desk-narrow.png",
+      "sha256": "68a73efc41eb840adf39620bcb3067a2ecf06332b4e4a06a6b8d72882a8e49f0"
+    },
+    "desk-focus": {
+      "file": "light-desk-focus.png",
+      "sha256": "020974cdb9236f420c4413e3534f421e0f9d47397f21824f72fab6bb891d4a23"
+    },
+    "desk-Large": {
+      "file": "light-desk-Large.png",
+      "sha256": "ec381d598f183471aa1aaa9dcf3ceec06fe65fc609949b0ff021f5fb8f5bb554"
+    },
+    "desk-Extra-large": {
+      "file": "light-desk-Extra-large.png",
+      "sha256": "0c307035ca248d320d73a502c51746b19d576f2b800ec09dc6851c3daa3db522"
+    },
+    "resource": {
+      "file": "light-resource.png",
+      "sha256": "fdc53a5dfa791bdda7a0fe6fdbc62b17430a9203500d16c1766bde688a4585d5"
+    },
+    "resource-wide": {
+      "file": "light-resource-wide.png",
+      "sha256": "6d08eb910dfad6f91f745e4ffe79192e31e7c5f6bcc569e4f77a4999a63f0e23"
+    },
+    "touch": {
+      "file": "light-touch.png",
+      "sha256": "73dfb2f0125ac5ed9fb696244076fe0643d2b53468cdc34f27b36b0ffc3dd822"
+    }
+  },
+  "rails": [
+    {
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 677,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1127,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Standard",
+      "density": "Compact",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 645,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Standard",
+      "density": "Compact",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1095,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Large",
+      "density": "Comfortable",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 795,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Large",
+      "density": "Comfortable",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1326,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Large",
+      "density": "Compact",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 763,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Large",
+      "density": "Compact",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1294,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 899,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1475,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Compact",
+      "width": 300,
+      "listWidth": 235,
+      "scroll": 867,
+      "overflow": 0,
+      "clipped": []
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Compact",
+      "width": 170,
+      "listWidth": 105,
+      "scroll": 1443,
+      "overflow": 0,
+      "clipped": []
+    }
+  ],
+  "app.js": "b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c",
+  "app.css": "679428980ca7a5d1992a3fa80edd7c7680753bf04b81f868a06a0a573bf35d35",
+  "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+  "pointerMs": 357,
+  "keyboardMs": 3,
+  "ax": {
+    "name": "Location",
+    "description": "Project Forest survey / East / Plans / Drawings / Structure"
+  },
+  "anchorDelta": 0
+}

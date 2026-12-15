@@ -1,5 +1,7 @@
 # Tasks · Product decision register
 
+**15 December 2026 · association display.** [AR-01–10 and the subsequent approvals](../task-association-routes/Decisions.md) supersede the fixed route abbreviation in 13B and extend contextual suppression in 26B for Home, workspace and Desk Tasks. Keep 32A’s single action, the editor in 39A, the shared face in 44A and 47B’s independent selection treatment. [Production examples and verification](../task-association-routes/implementation/README.md)
+
 ## Final Product decisions · 11 December 2026
 
 Product approved the [four-batch sequence](strategy.md) and the selections below. This register takes precedence over the original recommendations, including their suggested trials. The comparative measurements, images and alternatives below describe the pre-T0 baseline.

@@ -1,0 +1,127 @@
+{
+  "theme": "light",
+  "before": false,
+  "images": {
+    "exceptional": {
+      "file": "light-exceptional.png",
+      "sha256": "9ab9177ca4a4e5dfa2c7675588c6c50325c57d146829169dc20e54377e694e1b"
+    },
+    "exceptions": {
+      "file": "light-exceptions.png",
+      "sha256": "64c518ea4c25303d229020fd3f79da532dff812dd3d2f99fc78b3163f76fac25"
+    },
+    "long": {
+      "file": "light-long.png",
+      "sha256": "6502478eb4d8cdc4bff2a0dd59c2aec1efaa6bef5cba5857f5f0696d0ebe061a"
+    },
+    "long-detail": {
+      "file": "light-long-detail.png",
+      "sha256": "e71f88a2b15b61677b03d018b08969f668a4fb4d29f9aec27f03fa7be00b6fa2"
+    }
+  },
+  "app.js": "b530a936666c11e1f6470ba4dad9b6ea6c8b501239df98a9de7a9a3f4769546c",
+  "app.css": "679428980ca7a5d1992a3fa80edd7c7680753bf04b81f868a06a0a573bf35d35",
+  "different": 8,
+  "fit": {
+    "extra": 0,
+    "clipped": 0
+  },
+  "rails": [
+    {
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Standard",
+      "density": "Compact",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Standard",
+      "density": "Compact",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Large",
+      "density": "Comfortable",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Large",
+      "density": "Comfortable",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Large",
+      "density": "Compact",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Large",
+      "density": "Compact",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Comfortable",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Compact",
+      "rail": 170,
+      "width": 105,
+      "overflow": 0,
+      "clipped": 0
+    },
+    {
+      "textSize": "Extra large",
+      "density": "Compact",
+      "rail": 300,
+      "width": 235,
+      "overflow": 0,
+      "clipped": 0
+    }
+  ]
+}

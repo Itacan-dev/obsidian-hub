@@ -337,9 +337,10 @@ export function homeView(library, ctx) {
       resourceScroll.refresh();
       for(const control of extraButtons)control.disabled=!ctx.allowsPath(control.dataset.path);
     }
-    if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();
+    if (['oath','plan','settings','category'].includes(group) ||
+        group==='workspace' && ['project-order','attach','detach','relink-document'].includes(action))tasks.refresh();
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
-      tasks.refresh(id); refreshContext();
+      tasks.refresh(); refreshContext();
     }
     if (!group || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
   } };

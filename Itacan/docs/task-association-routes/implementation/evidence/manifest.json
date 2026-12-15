@@ -1,0 +1,557 @@
+{
+  "views": [
+    [
+      "Home · compact",
+      "before-home",
+      "East and West tell them apart",
+      "Structure appears in two places. Their shared Drawings parent used to hide the difference. Two tasks on the same Canopy.md now need just the filename.",
+      "home",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Home · expanded",
+      "before-home-wide",
+      "Two owners of one file",
+      "Forest survey and Research both have work on Methods.md. Compare the compact view to see how a row below the visible area still affects the first owner.",
+      "home-wide",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Home · grouped",
+      "before-grouped",
+      "Headings carry the owner",
+      "The workspace headings already distinguish the two Methods.md associations. A task for the Project itself has its full location on the title.",
+      "grouped",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Home · Future open",
+      "before-future",
+      "North and South",
+      "Opening Future brings South’s Log.md into the list. North appears on the existing row. Closing the section restores Log.md.",
+      "future",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Home · Completed open",
+      "before-completed",
+      "Both copies update",
+      "A completed River transects task uses a different Canopy.md. Both Forest survey tasks now show their shared owner.",
+      "completed",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Home · mouse and keyboard",
+      "preview",
+      "One short preview",
+      "Mouse dwell and keyboard focus show the same three names. Forest survey gives context on Home. Neither disclosure moves the row.",
+      "keyboard",
+      "Mouse",
+      "Keyboard"
+    ],
+    [
+      "Home · complete location",
+      "keyboard",
+      "Every name is available",
+      "Shift+F10 opens the task menu. Show full location gives selectable text in a read-only dialog. Escape returns focus to the caller.",
+      "detail",
+      "Keyboard preview",
+      "Full location"
+    ],
+    [
+      "Project · compact",
+      "before-workspace",
+      "One Project, several sources",
+      "The Project panel retains work from its attached Resource. The same file can belong to both the Project task and the Resource task.",
+      "workspace",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Project · expanded",
+      "before-workspace-wide",
+      "The comparison set stays local",
+      "Panel expansion changes available space. It keeps the same associations, disclosure states and task controls.",
+      "workspace-wide",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Preview · different contexts",
+      "preview",
+      "Orientation follows the context",
+      "On Home the spare slot goes to Forest survey. Inside that Project the preview can instead show Drawings while preserving East.",
+      "workspace-preview",
+      "Home",
+      "Project"
+    ],
+    [
+      "Resource · compact",
+      "before-resource",
+      "One association remains",
+      "Research contains its own task. A Project task pointing at that file stays in its Project.",
+      "resource",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Resource · expanded",
+      "before-resource-wide",
+      "The same single name",
+      "Expanding the Resource panel keeps Methods.md sufficient.",
+      "resource-wide",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · ordinary",
+      "before-desk",
+      "Workspace scope in the rail",
+      "The current file supplies the default for a new task. It does not filter this collection.",
+      "desk",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · taller",
+      "before-desk-tall",
+      "More rows in view",
+      "Vertical expansion retains compact Tasks presentation and the same comparison set.",
+      "desk-tall",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · 170 px",
+      "before-desk-narrow",
+      "Keep the distinction legible",
+      "Meaningful names wrap in the existing narrow rail. The rail itself and the surrounding document keep their dimensions.",
+      "desk-narrow",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · keyboard",
+      "before-desk-focus",
+      "Keep the row still",
+      "The old full-path focus text grew the first row. The anchored preview now sits outside the route and keeps the full accessible description.",
+      "desk-focus",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · larger text",
+      "desk-Large",
+      "Text size changes the line breaks",
+      "Both 170 px rails use Comfortable density. Each was also measured in Compact density and at 300 px.",
+      "desk-Extra-large",
+      "Large",
+      "Extra large"
+    ],
+    [
+      "Eight maps · three distinctions",
+      "before-exceptional",
+      "Eight places, eight labels",
+      "East or West, Red or Blue and Draft or Final all matter. The old labels gave two combinations. Four persistent names now explain each location without a number. The two Notes.md rows below use only their immediate parents.",
+      "exceptional",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Lost sources and similar names",
+      "before-exceptions",
+      "Two different remedies",
+      "Outer and Inner identify the former sources and retain Relink. Only the two Minutes.md spellings still compare alike after the complete typed route. Their local numbers keep them separate.",
+      "exceptions",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Desk · long name",
+      "before-long",
+      "The filename stays readable",
+      "The long destination wraps within the available width. The final extension and the separate repair action remain visible as the list scrolls.",
+      "long",
+      "Before",
+      "Implemented"
+    ],
+    [
+      "Inspection · long name",
+      "long",
+      "Read or select the full text",
+      "The dialog keeps the exact filename, including punctuation and extension. The route itself continues to open the existing destination.",
+      "long-detail",
+      "Narrow rail",
+      "Full location"
+    ],
+    [
+      "Touch · in-panel access",
+      "home",
+      "A separate touch action",
+      "On a device reporting a coarse pointer, Show full location is a separate task action. The ordinary desktop row has no extra inspection button.",
+      "touch",
+      "Desktop",
+      "Touch emulation"
+    ]
+  ],
+  "inputs": {
+    "README.md": "1d3288f41a689c391a68ece79a6f5aa67dfeeb837e0fa9f4fce2c6aa0546743a",
+    "assemble.mjs": "78d844ec9671c7b6cbc784204540bf8070ad8bb7a0bef80a36f3566add22e61c",
+    "verify.mjs": "6812a4505a82140ae272dcfd8bb58e99d9b4083797a76b5724f116812bcfb7a5",
+    "regression.mjs": "8368fbfba23adec1406d2214e995f1ea3494108bce07a29bb0e4eab792f9c07e",
+    "baseline.mjs": "03740819fc860749c13d4be74f1f084203ebe287a80910a91aeb4c60913b3460",
+    "../review.html.in": "cbedcdc0c999ad17bf9ca9ef5d366c40a77451e45abcd7df8d341e5d66019e0f",
+    "../Decisions.md": "1107cd99553caad1aa47b88f99b99764fa8fab3c226e441c4f64a877fb21831d",
+    "evidence/dark.json": "de8f574673234a1b40728bf213c94ebb998655124b107789b717eb682ad2d1de",
+    "evidence/light.json": "7f70c04436a40a9705a6a3ab95ce510637e6f95eb432dcc0ca93fcd6fa11dc03",
+    "evidence/dark-cases.json": "c23040d0a6f83c441d54a8404147aa40662926e9a214d550c490d1ff1fe36717",
+    "evidence/light-cases.json": "473121231cf0f591d17e0979f4919e9ce6ac82a145234f7fc7d346f8d7affc88",
+    "evidence/before-dark-cases.json": "7767a1bf0084582f9ae7e4991d704b58335e65fede54c97fbc96a8bdfb8d3a42",
+    "evidence/before-light-cases.json": "4c17556498409f3ae8890c31ab01588c9cd94117ff47ecc66010c94460bdd4e4",
+    "evidence/performance.json": "6438cde53308c9071539badfac97d3827905cd0805d1375e26ca6b83d95d8958",
+    "evidence/regressions.json": "12077529002f9da5e62757cb78b33d6ab95a3fca1947be008e36c4c48cb4d818",
+    "../../../renderer/app.js": "5ecfb9629e4d7beae98c9daf6a16ab285b234f7dc9e14bf961376dba7bdf6653",
+    "../../../renderer/tasks/association.js": "337479d4b73a3a3a04f0d6495173278ffabdac152d8746a60029d245d7c3c790",
+    "../../../renderer/tasks/tasks.js": "ba859af29f716fc8aa7b014941dec92afd2209a16e5750fb85d5fecd3a6f7c9b",
+    "../../../renderer/tasks/task-face.js": "cf9b81f8c219adfd341a6531a38f23d8fbbdc81837e4419fe8fdc28b58b67cef",
+    "../../../renderer/tasks/tasks.css": "0ec582c1f68d188f73eb1ca5e28ffacf4a03801fe5b7dc35b605e1cd0147e6ae",
+    "../../../renderer/tasks/location-detail.js": "d5db680414888237f479ea9a50d30661d2f01e763a62d3a473ad9d81d5ddc5d7",
+    "../../../renderer/tasks/task-presentation.js": "cc4e42d38b74fdfa57187b55aaa854f46e57ba17e52a747e0d4c251d4742739a",
+    "../../../renderer/workspace/workspace.js": "55a1b62bb1db558dc23594b86e4e0868d3beef94b28dfe10e2d74893af74d5df",
+    "../../../renderer/workspace/desk.js": "0bbae9a4e62b4fdedacc1ae1c97a50d68a3ada4e6d9a32e085c4e24243e3dfa6",
+    "../../../renderer/home/home.js": "584523b597bf19abd698040ce09396854dc3978c5a402b37bd12dec1d6a816ec",
+    "../../../test/task-association.test.mjs": "a55d2e52141e2f027ae385cbed649f188071e5a76398b705af1ee5879845b792",
+    "../../../test/task-association.desktop.mjs": "255758f5281d9546eb35d282345b41a1bb0777fda3195ef4342b8dab0c5370d2",
+    "../../../test/task-association-repair.desktop.mjs": "cb14dd67376a8415dd318dc705a8faaa1c6062cc81628405f42310c64fa767e1",
+    "../../../test/task-association-cases.desktop.mjs": "7c12f079b346ee53201a4f7ef5bf389bb83d895bd0fddd0c381bf294ef8c4fff",
+    "../../../test/task-association-performance.mjs": "3d529c49a19575dc8e51df795098e6e6a4ac419fdd85b5edd44bfc151fbaff84"
+  },
+  "pngs": {
+    "light-before-home": {
+      "file": "../evidence/light-home.png",
+      "sha256": "ce05cc0cea9e412b8d03950ee6e5e44bbc1c9737f8b7cb5b5b978ca00354c530"
+    },
+    "light-home": {
+      "file": "evidence/light-home.png",
+      "sha256": "de41f27f99d0875ea55ee01326b5d3f92909de3547a2eb76ebc3170f6c2a8ecf"
+    },
+    "light-before-home-wide": {
+      "file": "../evidence/light-home-wide.png",
+      "sha256": "e62054ad02d62637d53108e9c2ed01d6a65a06995a3ba91dd255691afd9b21f8"
+    },
+    "light-home-wide": {
+      "file": "evidence/light-home-wide.png",
+      "sha256": "cb448786ca8fa4538a2004cacdec01d652c5aefa464ce23faa683e60a34322c8"
+    },
+    "light-before-grouped": {
+      "file": "../evidence/light-grouped.png",
+      "sha256": "a8d6d867d73f6aaec0601ed34159bd43d82859337f619582019c323c8f6eef12"
+    },
+    "light-grouped": {
+      "file": "evidence/light-grouped.png",
+      "sha256": "ea9b261b01799afde07532f2189e618c9f03e103b6c68d745eb23c6b0091c6db"
+    },
+    "light-before-future": {
+      "file": "../evidence/light-future.png",
+      "sha256": "7b1464f40f81330b3fbafaf2289521a5ded7786ce9765d7add1da1a85b956866"
+    },
+    "light-future": {
+      "file": "evidence/light-future.png",
+      "sha256": "e07afbbe5018dde3092c7346a20ac1127e18e691bd506df16e61ba8d223915a2"
+    },
+    "light-before-completed": {
+      "file": "../evidence/light-completed.png",
+      "sha256": "ecb852008c44175cf64dda2a843d9cd9d3bf4bc6f45ac41208381bf7a0758d64"
+    },
+    "light-completed": {
+      "file": "evidence/light-completed.png",
+      "sha256": "a47561bc47a101c9d66200d5f2bfe5606e787497541041102968bc50a18dab67"
+    },
+    "light-preview": {
+      "file": "evidence/light-preview.png",
+      "sha256": "79ef6ff1ebc2d9765362fc6e1d4df9e5dcbd5c2a41195c82761c71a15ab48f6f"
+    },
+    "light-keyboard": {
+      "file": "evidence/light-keyboard.png",
+      "sha256": "8a2cd4ca0ec0d15abd492905754be1139080f465d25913136b16ce67f31304d6"
+    },
+    "light-detail": {
+      "file": "evidence/light-detail.png",
+      "sha256": "6ec934be5f250e05d838a5793d2b5d19f9845009a1d35db19f94a7362f7b40b5"
+    },
+    "light-before-workspace": {
+      "file": "../evidence/light-workspace.png",
+      "sha256": "4ad09af02511a8e1c156e036988f3ffa0e97be1b31d30adcb1c5081a670ad6e2"
+    },
+    "light-workspace": {
+      "file": "evidence/light-workspace.png",
+      "sha256": "3cd27ce46465f2d5b1ee5324e851b4d845148272b610a08089116c99f48da7eb"
+    },
+    "light-before-workspace-wide": {
+      "file": "../evidence/light-workspace-wide.png",
+      "sha256": "f866c415954fd71ab29e27a2a0353ec0bcea8a18fac523651540e64422c3f637"
+    },
+    "light-workspace-wide": {
+      "file": "evidence/light-workspace-wide.png",
+      "sha256": "fbfaa9750c36bcd1595d5ebf2a03047f271e0daaa8bb627ffed204a7ad176b52"
+    },
+    "light-workspace-preview": {
+      "file": "evidence/light-workspace-preview.png",
+      "sha256": "9ea7becd974ee1061f33f01aaf487eb10e7eb5cd86fefa9989924bf2aba74eed"
+    },
+    "light-before-resource": {
+      "file": "../evidence/light-resource.png",
+      "sha256": "3a7b3e77e8fb081fbf4c0143348f7681af9931e13324d0ca6e14095cf66eeaf2"
+    },
+    "light-resource": {
+      "file": "evidence/light-resource.png",
+      "sha256": "fdc53a5dfa791bdda7a0fe6fdbc62b17430a9203500d16c1766bde688a4585d5"
+    },
+    "light-before-resource-wide": {
+      "file": "../evidence/light-resource-wide.png",
+      "sha256": "5f1a3e913a66bc32e775e6b1904824b4fde682091721104bd2222980348338f4"
+    },
+    "light-resource-wide": {
+      "file": "evidence/light-resource-wide.png",
+      "sha256": "6d08eb910dfad6f91f745e4ffe79192e31e7c5f6bcc569e4f77a4999a63f0e23"
+    },
+    "light-before-desk": {
+      "file": "../evidence/light-desk.png",
+      "sha256": "2fd42c9af5c9c4f1022924979063e75a16708643199aac11193c4308ac605165"
+    },
+    "light-desk": {
+      "file": "evidence/light-desk.png",
+      "sha256": "f67fd1cfc5898d37ba86965408ddfae7680683cc10b19019ef42a23b438c23a1"
+    },
+    "light-before-desk-tall": {
+      "file": "../evidence/light-desk-tall.png",
+      "sha256": "f00ae899b8857d1befd562286421f4cd2983267d5e884063decdd4a8bf13d753"
+    },
+    "light-desk-tall": {
+      "file": "evidence/light-desk-tall.png",
+      "sha256": "a20703cd8a0639ee6c530420a8dd5175c7e2450086ecc165198dc766df48ab3f"
+    },
+    "light-before-desk-narrow": {
+      "file": "../evidence/light-desk-narrow.png",
+      "sha256": "d12181afc29db5c2d0fc879b51b333e0cebbd10625f6dbe04e38f90678c6f63c"
+    },
+    "light-desk-narrow": {
+      "file": "evidence/light-desk-narrow.png",
+      "sha256": "68a73efc41eb840adf39620bcb3067a2ecf06332b4e4a06a6b8d72882a8e49f0"
+    },
+    "light-before-desk-focus": {
+      "file": "../evidence/light-desk-focus.png",
+      "sha256": "1fa3fba39834fc4a96fcbe22424c951e9b9213d086ea068906d55211a84464a5"
+    },
+    "light-desk-focus": {
+      "file": "evidence/light-desk-focus.png",
+      "sha256": "020974cdb9236f420c4413e3534f421e0f9d47397f21824f72fab6bb891d4a23"
+    },
+    "light-desk-Large": {
+      "file": "evidence/light-desk-Large.png",
+      "sha256": "ec381d598f183471aa1aaa9dcf3ceec06fe65fc609949b0ff021f5fb8f5bb554"
+    },
+    "light-desk-Extra-large": {
+      "file": "evidence/light-desk-Extra-large.png",
+      "sha256": "0c307035ca248d320d73a502c51746b19d576f2b800ec09dc6851c3daa3db522"
+    },
+    "light-before-exceptional": {
+      "file": "evidence/before-light-exceptional.png",
+      "sha256": "be6a63a7019000640ffece9198ff054ab6cfaff65f3577d2ab0605a8d46cfdf6"
+    },
+    "light-exceptional": {
+      "file": "evidence/light-exceptional.png",
+      "sha256": "9ab9177ca4a4e5dfa2c7675588c6c50325c57d146829169dc20e54377e694e1b"
+    },
+    "light-before-exceptions": {
+      "file": "evidence/before-light-exceptions.png",
+      "sha256": "b46ccf140207450dc51026f86f6234570aaacdabbe773a9fc26b7bb8a375485a"
+    },
+    "light-exceptions": {
+      "file": "evidence/light-exceptions.png",
+      "sha256": "64c518ea4c25303d229020fd3f79da532dff812dd3d2f99fc78b3163f76fac25"
+    },
+    "light-before-long": {
+      "file": "evidence/before-light-long.png",
+      "sha256": "e686282e4de8bf62f0c0bec0d47973ef1eb29679e79184aaea36fea99c4a3456"
+    },
+    "light-long": {
+      "file": "evidence/light-long.png",
+      "sha256": "6502478eb4d8cdc4bff2a0dd59c2aec1efaa6bef5cba5857f5f0696d0ebe061a"
+    },
+    "light-long-detail": {
+      "file": "evidence/light-long-detail.png",
+      "sha256": "e71f88a2b15b61677b03d018b08969f668a4fb4d29f9aec27f03fa7be00b6fa2"
+    },
+    "light-touch": {
+      "file": "evidence/light-touch.png",
+      "sha256": "73dfb2f0125ac5ed9fb696244076fe0643d2b53468cdc34f27b36b0ffc3dd822"
+    },
+    "dark-before-home": {
+      "file": "../evidence/dark-home.png",
+      "sha256": "b8f75ed12535dde9f2694c66cd46ee95b219af200be200dcb76a3854a7faccc8"
+    },
+    "dark-home": {
+      "file": "evidence/dark-home.png",
+      "sha256": "d7135de09bdc671d20c6b78bb2af83a871b648f5ac89e0517d71c5b88a3c2f53"
+    },
+    "dark-before-home-wide": {
+      "file": "../evidence/dark-home-wide.png",
+      "sha256": "bfa60577a797367122f39e2225278930802a0cd171e6b1dd459c5b62b001d8b3"
+    },
+    "dark-home-wide": {
+      "file": "evidence/dark-home-wide.png",
+      "sha256": "27d76978e763e1edd3833d899647bf8a86e25afca02bdc1d0317a868d6611cbe"
+    },
+    "dark-before-grouped": {
+      "file": "../evidence/dark-grouped.png",
+      "sha256": "31cd9f96191df9f91e04063479a62b2cef341cb6f3df642ebbf5d7ab8d262edd"
+    },
+    "dark-grouped": {
+      "file": "evidence/dark-grouped.png",
+      "sha256": "71c023c7165110f31d4b80346cbf30e73765af63f624438750ef8f007fc2cac6"
+    },
+    "dark-before-future": {
+      "file": "../evidence/dark-future.png",
+      "sha256": "f27a87d97d79ae158190bdc1c41fd43c58c9a1ebacfaded66074482d8c053a44"
+    },
+    "dark-future": {
+      "file": "evidence/dark-future.png",
+      "sha256": "bdea5ab9362c23735e12f4ef80fffc439275e4028beef08278e7a3ecdc57c017"
+    },
+    "dark-before-completed": {
+      "file": "../evidence/dark-completed.png",
+      "sha256": "f904a5efccd52c1248a010df1824d525efa33cb5302bb31ac528a7ff1abb5823"
+    },
+    "dark-completed": {
+      "file": "evidence/dark-completed.png",
+      "sha256": "07ae1629cd4ab3a158d5ce53932bcbcc3c40aeb749b8863909e79832fe13269a"
+    },
+    "dark-preview": {
+      "file": "evidence/dark-preview.png",
+      "sha256": "9e2905a969d5320412c214e22b18a33b4fc8c16b24b7965c94e56e7821564799"
+    },
+    "dark-keyboard": {
+      "file": "evidence/dark-keyboard.png",
+      "sha256": "717e53e2a801ed7d0dbff91d255d0896cb7a71107838824ada5da1a0c2579498"
+    },
+    "dark-detail": {
+      "file": "evidence/dark-detail.png",
+      "sha256": "d11e1acf46a8d222d6e239adace0f847deb52a186a1bed479d9ca45c059954f0"
+    },
+    "dark-before-workspace": {
+      "file": "../evidence/dark-workspace.png",
+      "sha256": "77ba0ad91bbc7e1dbd095b6b8ebe004888f098a8e51f28a22950054dd1ecc9d5"
+    },
+    "dark-workspace": {
+      "file": "evidence/dark-workspace.png",
+      "sha256": "b5e57ed1a86ca13429d5d9a5419ae924d3b60bcee93787731d24b3e72136236c"
+    },
+    "dark-before-workspace-wide": {
+      "file": "../evidence/dark-workspace-wide.png",
+      "sha256": "f3d7ed5bb2f696f8e4d2f5681579de8765eedde35c916da94b1440125d6d3e51"
+    },
+    "dark-workspace-wide": {
+      "file": "evidence/dark-workspace-wide.png",
+      "sha256": "2252c72eb02a217ca62a9e84863fe0532fbc1e99f8c3dcdad604a88805127d45"
+    },
+    "dark-workspace-preview": {
+      "file": "evidence/dark-workspace-preview.png",
+      "sha256": "397e779b8fabf8a35323f59d2a575bc4028c4787535a1f1029f4766eda4c7637"
+    },
+    "dark-before-resource": {
+      "file": "../evidence/dark-resource.png",
+      "sha256": "40fdb413b5a1aaf14cebf31969c7ef19a6d78e4ead86409d5ec0f61f98173c2d"
+    },
+    "dark-resource": {
+      "file": "evidence/dark-resource.png",
+      "sha256": "eb96a4f800e147e2c925137a5a07ae49943dd9bd5ca63def9ab63daf1ba46c54"
+    },
+    "dark-before-resource-wide": {
+      "file": "../evidence/dark-resource-wide.png",
+      "sha256": "8c91cf2aaabce522d564bb5026d5e62db3549c73985fd608170769b019d8a79c"
+    },
+    "dark-resource-wide": {
+      "file": "evidence/dark-resource-wide.png",
+      "sha256": "21f0cc9228a03c79d028cd9d36f2afb015e31f61aca90e22e73f11dc000d8925"
+    },
+    "dark-before-desk": {
+      "file": "../evidence/dark-desk.png",
+      "sha256": "76353cde3168f0ced56357beae88b29cd2e79323e7c0e5a50a6eab6419a3c0d7"
+    },
+    "dark-desk": {
+      "file": "evidence/dark-desk.png",
+      "sha256": "351f064af9815815414f1f6c12fc0d1a3377b56edb62138afe50d27b48020121"
+    },
+    "dark-before-desk-tall": {
+      "file": "../evidence/dark-desk-tall.png",
+      "sha256": "c9f9fe620f6de3430d56382c4169d4ed2f90e5f769b6989be44f105fbae5eebc"
+    },
+    "dark-desk-tall": {
+      "file": "evidence/dark-desk-tall.png",
+      "sha256": "76ddd076b6aaf6695d199a472dd589afcc4167d5baeef6fb79b9c77ea1c38256"
+    },
+    "dark-before-desk-narrow": {
+      "file": "../evidence/dark-desk-narrow.png",
+      "sha256": "68af21c5d8ee87d72646eee15aac8df87b1d7cc13d7f84842999fed2b816e703"
+    },
+    "dark-desk-narrow": {
+      "file": "evidence/dark-desk-narrow.png",
+      "sha256": "893166d7e8b893e7fe43481089a7dbf1fa9c84037b6b7546e415ff3464ee59a9"
+    },
+    "dark-before-desk-focus": {
+      "file": "../evidence/dark-desk-focus.png",
+      "sha256": "b5a092d71d2dd4060eabe1f4f1b0622c4d27288247098346669c1316169b798c"
+    },
+    "dark-desk-focus": {
+      "file": "evidence/dark-desk-focus.png",
+      "sha256": "837eb7fbbc4da583dc96c690e9ac9b1ba379304b3e038c47b1baf3522f6800c3"
+    },
+    "dark-desk-Large": {
+      "file": "evidence/dark-desk-Large.png",
+      "sha256": "ad1cffb5610597115efbcf460562d5f18a61dd34e867dbd0dc4fdea9918f39a4"
+    },
+    "dark-desk-Extra-large": {
+      "file": "evidence/dark-desk-Extra-large.png",
+      "sha256": "0eeae4d54d81b89756c7eb196edf6406fac6a180a5b6dc4e5621a7998c37a23d"
+    },
+    "dark-before-exceptional": {
+      "file": "evidence/before-dark-exceptional.png",
+      "sha256": "9e8ecf838cd59ca97f87404e5fd002abeb024efb2ec49fdfc0c7669412131648"
+    },
+    "dark-exceptional": {
+      "file": "evidence/dark-exceptional.png",
+      "sha256": "3473cb53a1c26a660389845c0e0d3c2e44ca7e6599927d62e0cc69c250993134"
+    },
+    "dark-before-exceptions": {
+      "file": "evidence/before-dark-exceptions.png",
+      "sha256": "c357beb882d1d02c0a9af791b1e1794961f9accc8d7ac50ab62750ce22dc898b"
+    },
+    "dark-exceptions": {
+      "file": "evidence/dark-exceptions.png",
+      "sha256": "3a2547a99519c3a22da7a0f37390b322df964041f0ef224259880dd7b65ee7ef"
+    },
+    "dark-before-long": {
+      "file": "evidence/before-dark-long.png",
+      "sha256": "f7ca13d2660ff5b516729d1b426244c4729d1f1b68d0a420b189d0b8a552079f"
+    },
+    "dark-long": {
+      "file": "evidence/dark-long.png",
+      "sha256": "6e1ff3ca5b8bf08d847ff5464a453239f5e46a0b35359bd4cf5ec482e45b899b"
+    },
+    "dark-long-detail": {
+      "file": "evidence/dark-long-detail.png",
+      "sha256": "5dd75ebd92c2000c4e00ff81945dbfcd7d109e939cb18ece079c73bd7c38e309"
+    },
+    "dark-touch": {
+      "file": "evidence/dark-touch.png",
+      "sha256": "a82551ad0f1ffbcafc430e4f809904a2c52aba52a17ab132bc8584115fafe0ba"
+    }
+  },
+  "review": "1f6b3456d3a676d5bea0103c01ad689110b68e777aa0d770bee68d7c638252e7"
+}

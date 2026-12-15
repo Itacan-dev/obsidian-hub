@@ -41,6 +41,12 @@ function receiveWork(next) {
   state=next;
   documents?.refreshSaving();
 }
+// An unrelated write can cross a scheduled boundary, including an Oath
+// entering or leaving its restricted phase without changing its ID.
+function commitmentChanged(next) {
+  return state?.plan?.id!==next.plan?.id || state?.oath?.id!==next.oath?.id ||
+    state?.oath?.status!==next.oath?.status;
+}
 
 const ctx = {
   get library() { return library; },
@@ -63,10 +69,10 @@ const ctx = {
     if ((next.revision || 0) < (state?.revision || 0)) return;
     const previousOath = state?.oath;
     // Even an event or layout write may reconcile a due or ending Plan.
-    const transition=state?.plan?.id!==next.plan?.id || previousOath?.id!==next.oath?.id;
+    const transition=commitmentChanged(next);
     receiveWork(next);
     if (group === 'settings' || !group) applyPreferences(state.settings,library.session);
-    if(mode==='home' && transition)screen?.refresh?.();
+    if(transition)screen?.refresh?.();
     else screen?.refresh?.(group, action, id);
     if (mode) navigation(mode);
     document.dispatchEvent(new Event('itacan-work-updated'));
@@ -108,7 +114,7 @@ const ctx = {
       const owner=data.owner || data.path || state.tasks.find(t=>t.id===data.id)?.owner;
       ctx.observeWorkspace(owner);
     }
-    if (group === 'layout' && mode!=='home') receiveWork(next);
+    if (group === 'layout' && mode!=='home' && !commitmentChanged(next)) receiveWork(next);
     else ctx.install(next, group, action, data.id);
     return next;
   }, () => state),

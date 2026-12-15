@@ -1,0 +1,343 @@
+{
+  "node": "v24.22.1",
+  "platform": "win32",
+  "baseline": {
+    "samples": [
+      {
+        "owner": "Projects/Survey",
+        "inProject": true,
+        "inResource": false,
+        "underProject": {
+          "segments": [
+            "Research",
+            "Shared",
+            "Data.md"
+          ],
+          "full": "Survey / Research / Shared / Data.md"
+        },
+        "permitted": true,
+        "projectContext": "Projects/Survey"
+      },
+      {
+        "owner": "Resources/Research",
+        "inProject": true,
+        "inResource": true,
+        "underProject": {
+          "segments": [
+            "Research",
+            "Shared",
+            "Data.md"
+          ],
+          "full": "Research / Shared / Data.md"
+        },
+        "permitted": true,
+        "projectContext": "Projects/Survey"
+      }
+    ],
+    "deleted": {
+      "id": "p",
+      "owner": "",
+      "location": "Resources/Research/Shared/Data.md",
+      "missingOwner": "Projects/Survey"
+    },
+    "settings": false,
+    "common": [
+      "In Plan",
+      "Open"
+    ],
+    "home": [
+      "Workspace/Resources/Research",
+      "Workspace/Projects/Survey"
+    ],
+    "example": [
+      {
+        "segments": [
+          "P",
+          "…",
+          "Drawings",
+          "Structure"
+        ],
+        "full": "P / East / Plans / Drawings / Structure"
+      },
+      {
+        "segments": [
+          "P",
+          "…",
+          "Drawings",
+          "Structure"
+        ],
+        "full": "P / West / Plans / Drawings / Structure"
+      }
+    ]
+  },
+  "examples": [
+    [
+      {
+        "path": "Project A/Structure",
+        "label": "Structure"
+      }
+    ],
+    [
+      {
+        "path": "Project A/Structure",
+        "label": "Structure"
+      },
+      {
+        "path": "Project A/Structure",
+        "label": "Structure"
+      }
+    ],
+    [
+      {
+        "path": "Project A/Structure",
+        "label": "Project A › Structure"
+      },
+      {
+        "path": "Project B/Structure",
+        "label": "Project B › Structure"
+      }
+    ],
+    [
+      {
+        "path": "Household/Flat/Notes.md",
+        "label": "Flat › Notes.md"
+      },
+      {
+        "path": "Household/Cabin/Notes.md",
+        "label": "Cabin › Notes.md"
+      }
+    ],
+    [
+      {
+        "path": "P/East/Plans/Drawings/Structure",
+        "label": "East › … › Structure"
+      },
+      {
+        "path": "P/West/Plans/Drawings/Structure",
+        "label": "West › … › Structure"
+      }
+    ],
+    [
+      {
+        "path": "A/Flat/Notes.md",
+        "label": "A › … › Notes.md"
+      },
+      {
+        "path": "B/Flat/Notes.md",
+        "label": "B › … › Notes.md"
+      },
+      {
+        "path": "C/Cabin/Notes.md",
+        "label": "Cabin › Notes.md"
+      }
+    ],
+    [
+      {
+        "path": "A/Flat/Notes.md",
+        "label": "A › Flat › Notes.md"
+      },
+      {
+        "path": "B/Flat/Notes.md",
+        "label": "B › Flat › Notes.md"
+      },
+      {
+        "path": "A/Cabin/Notes.md",
+        "label": "A › Cabin › Notes.md"
+      },
+      {
+        "path": "B/Cabin/Notes.md",
+        "label": "B › Cabin › Notes.md"
+      }
+    ],
+    [
+      {
+        "path": "P/East/Logs/Notes.md",
+        "label": "East › … › Notes.md"
+      },
+      {
+        "path": "P/West/Notes.md",
+        "label": "West › Notes.md"
+      },
+      {
+        "path": "Q/North/Station/Logs/Notes.md",
+        "label": "Station › … › Notes.md"
+      }
+    ],
+    [
+      {
+        "path": "P/East/Notes.md",
+        "label": "East › Notes.md"
+      },
+      {
+        "path": "P/West/NOTES.md",
+        "label": "West › NOTES.md"
+      }
+    ],
+    [
+      {
+        "path": "P/A/Notes.md",
+        "label": null
+      },
+      {
+        "path": "P/A/Ｎｏｔｅｓ.md",
+        "label": null
+      }
+    ],
+    [
+      {
+        "path": "P/East/Red/Draft/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/East/Red/Final/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/East/Blue/Draft/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/East/Blue/Final/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/West/Red/Draft/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/West/Red/Final/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/West/Blue/Draft/Map.md",
+        "label": null
+      },
+      {
+        "path": "P/West/Blue/Final/Map.md",
+        "label": null
+      }
+    ]
+  ],
+  "cost": [
+    {
+      "profile": "different leaves",
+      "n": 1000,
+      "unique": 1000,
+      "medianMs": 0.81,
+      "timings": [
+        1.9,
+        1.25,
+        1.06,
+        0.57,
+        0.81,
+        0.62,
+        0.75
+      ]
+    },
+    {
+      "profile": "different leaves",
+      "n": 10000,
+      "unique": 10000,
+      "medianMs": 7.31,
+      "timings": [
+        6.79,
+        9.46,
+        7.38,
+        7.31,
+        8.68,
+        6.07,
+        7.11
+      ]
+    },
+    {
+      "profile": "repeat 100 paths",
+      "n": 1000,
+      "unique": 100,
+      "medianMs": 0.23,
+      "timings": [
+        0.23,
+        0.23,
+        0.23,
+        0.23,
+        0.23,
+        0.25,
+        0.23
+      ]
+    },
+    {
+      "profile": "repeat 100 paths",
+      "n": 10000,
+      "unique": 100,
+      "medianMs": 0.37,
+      "timings": [
+        0.35,
+        0.35,
+        0.4,
+        0.37,
+        0.34,
+        1.6,
+        0.43
+      ]
+    },
+    {
+      "profile": "one common leaf",
+      "n": 1000,
+      "unique": 1000,
+      "medianMs": 1.89,
+      "timings": [
+        1.56,
+        1.54,
+        1.89,
+        1.87,
+        1.97,
+        1.95,
+        2.35
+      ]
+    },
+    {
+      "profile": "one common leaf",
+      "n": 10000,
+      "unique": 10000,
+      "medianMs": 22.3,
+      "timings": [
+        24.95,
+        24.13,
+        25.15,
+        17.98,
+        21.07,
+        13.82,
+        22.3
+      ]
+    },
+    {
+      "profile": "two ancestors needed",
+      "n": 1000,
+      "unique": 1000,
+      "medianMs": 2.81,
+      "timings": [
+        3.07,
+        2.98,
+        2.73,
+        4.04,
+        2.65,
+        2.81,
+        2.61
+      ]
+    },
+    {
+      "profile": "two ancestors needed",
+      "n": 10000,
+      "unique": 10000,
+      "medianMs": 32.35,
+      "timings": [
+        32.81,
+        29.83,
+        32.35,
+        27.4,
+        34.04,
+        30.12,
+        33.98
+      ]
+    }
+  ]
+}

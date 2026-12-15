@@ -50,9 +50,21 @@ export function taskIndicator(importance) {
   return stripe;
 }
 
-export function renderTaskRoute(source,{segments,full},editable=false) {
+export function renderTaskRoute(source,{segments,full,preview,cue},editable=false) {
   source.classList.add('task-row-location');
   source.replaceChildren();
+  source.setAttribute('aria-description',full);
+  if(preview){
+    source.classList.add('task-panel-route');
+    for(const [index,name] of segments.entries()){
+      const part=el('span','task-route-unit');
+      part.append(el('bdi','task-route-part',name??'…'));
+      if(index<segments.length-1)part.append(icon('discloseClosed'));
+      source.append(part);
+    }
+    if(cue)source.append(el('span','task-location-cue','· '+cue));
+    return;
+  }
   if(editable)source.append(icon('folder'));
   if(segments.length>1){
     const prefix=el('span','task-route-prefix');
@@ -62,11 +74,11 @@ export function renderTaskRoute(source,{segments,full},editable=false) {
     source.append(prefix);
   }
   if(segments.length)source.append(el('span','task-route-part',segments.at(-1)));
-  source.title=full;source.setAttribute('aria-description',full);
+  source.title=full;
 }
 
 // The caller owns title editing, navigation and writes. The face owns their placement.
-export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=false,showImportance=true,groupedDue=false,editLocation,openLocation}) {
+export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=false,showImportance=true,groupedDue=false,editLocation,openLocation,panelRoute}) {
   const row=el('div','task-row'),entry=taskHeading(title,check);
   const meta=el('div','task-row-meta');
   row.append(entry,meta);
@@ -84,8 +96,8 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
   descriptionPreview(info,description);
   const action=editLocation || (task.location && openLocation);
   const source=action?button('',action,{appearance:'quiet',variant:'type-meta'}):el('small','muted');
-  function location() {
-    const route=taskRoute(task,owner);
+  function location(route=taskRoute(task,owner)) {
+    title.removeAttribute('aria-description');
     if(!route.segments.length && editLocation)route.segments.push(task.owner?.split('/').at(-1) || 'Choose workspace');
     if(!route.segments.length){
       source.remove();
@@ -124,7 +136,7 @@ export function taskFace(task,{title,check,owner,now=new Date(),compactPlan=fals
       description.hidden=true;info.setAttribute('aria-expanded','false');description.remove();info.remove();
     }
   }
-  location();refresh();
+  location(panelRoute);refresh();
   return {row,meta,refresh,location};
 }
 
