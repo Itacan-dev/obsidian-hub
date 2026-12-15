@@ -327,7 +327,9 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, calendarUnavailable:calendar.unavailable, dispose(){projectScroll.dispose();resourceScroll.dispose();layout.dispose();labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, planNeedsRead:plan.needsRead,
+    workUnavailable(){calendar.unavailable();plan.unavailable();},
+    dispose(){projectScroll.dispose();resourceScroll.dispose();layout.dispose();labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
     calendar.refresh();
     progress.refresh(group);
     if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
@@ -342,6 +344,6 @@ export function homeView(library, ctx) {
     if (!group || group === 'task' || group === 'workspace' && action === 'status') {
       tasks.refresh(); refreshContext();
     }
-    if (!group || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
+    if (!group || plan.needsRead() || ['plan','oath','task','category','settings','files','workspace'].includes(group)) plan.refresh(group==='task'?id:undefined);
   } };
 }

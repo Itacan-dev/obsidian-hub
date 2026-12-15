@@ -74,7 +74,7 @@ async function launch(){
   page.on('pageerror',err=>errors.push(err.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url());});
   await page.context().setOffline(true);
-  await page.getByRole('button',{name:'Planner',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Expand Plan',exact:true}).waitFor();
   session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
   await page.setViewportSize({width:1280,height:840});
   await page.getByRole('button',{name:'Last File',exact:true}).click();

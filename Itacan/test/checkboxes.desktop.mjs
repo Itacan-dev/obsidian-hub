@@ -264,7 +264,7 @@ try{
     const before=(await state()).tasks;
     for(const scheme of ['Light','Dark']){
       await theme(scheme);
-      await button('Planner').click();
+      await button('Edit plan').click();
       const entries=dialog().locator('.plan-editor-item > button');
       await entries.first().waitFor();
       for(const [i,status] of ['Open','Completed','Open'].entries()){

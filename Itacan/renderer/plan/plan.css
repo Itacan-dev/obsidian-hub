@@ -1,7 +1,7 @@
 .daily-plan { display:grid; gap:var(--related-gap); }
 .daily-plan .actions { flex-wrap: wrap; }
 .plan-list { padding-left: var(--s5); margin: 0; }
-.plan-list li, .plan-history { border-top: var(--separator-width) solid var(--line); padding: var(--list-row-padding) 0; }
+.plan-list li { border-top: var(--separator-width) solid var(--line); padding: var(--list-row-padding) 0; }
 .plan-list li > .actions { display: inline-flex; margin-left: var(--s2); }
 .plan-preview { margin: 0; padding-left: var(--s5); }
 .plan-preview .empty { list-style: none; padding: var(--s2) 0; }
@@ -27,9 +27,6 @@
 
 .plan-footer {display:flex;flex:none;justify-content:center;border-block-start:var(--separator-width) solid var(--line);padding-block-start:var(--s1);}
 .historical-plan {display:flex;flex-direction:column;overflow:auto;}
-
-.plan-history summary:focus-visible .plan-history-note, .plan-history[open] .plan-history-note {white-space:normal;overflow-wrap:anywhere;}
-.plan-history-note {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
 .plan-picker-path {display:flex;align-items:center;gap:var(--s1);overflow-x:auto;}
 .plan-picker-path:empty {display:none;}
@@ -93,9 +90,52 @@ button:disabled > .plan-task-identity :is(.icon,.plan-item-caption > span) {opac
 .plan-panel-body {container:plan-panel / inline-size;}
 .plan-compact-list {scrollbar-gutter:auto;}
 .plan-compact-card {padding:0;border:0;border-radius:0;background:transparent;}
-.plan-compact-card .plan-card-note {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
+.plan-compact[data-state=preview] .plan-card-note {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
 .plan-execution-items .plan-entry {display:block;}
-.plan-history .plan-execution-items {margin-block:var(--s2);}
+
+.plan-center {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  gap:var(--related-gap);min-block-size:100%;
+}
+.plan-center > .icon {--icon-size:var(--s6);color:var(--muted);}
+.plan-center .button {padding-inline:var(--s4);}
+.plan-compact[data-state=upcoming] .plan-footer > .button {width:100%;font:var(--type-support);}
+
+/* Home execution only. Preview, expanded browsing and Planner retain the card rail. */
+.plan-compact[data-state=active] {
+  --plan-row-padding:2px;
+  .plan-compact-list.has-overflow {scrollbar-gutter:stable both-edges;}
+  .plan-card-body {margin-block-start:0;gap:var(--related-gap);grid-template-columns:minmax(0,1fr);}
+  .plan-card-note {text-align:center;margin-block-start:var(--s2);}
+  .plan-card-items {
+    border:var(--surface-frame-width) solid var(--line);border-radius:var(--control-radius);
+    background:var(--card);padding:var(--separator-width) var(--s2);grid-template-columns:minmax(0,1fr);
+  }
+  .plan-entry + .plan-entry {border-block-start:var(--separator-width) solid var(--line);}
+  .task-row {--task-padding:var(--plan-row-padding);padding-inline:var(--s1);}
+  .plan-entry > .button {width:100%;padding:var(--plan-row-padding) var(--s1);border:0;font:var(--type-body);}
+  .task-row :is(.task-row-title,.task-row-meta) > .button,
+  .task-row-title .task-heading-text > .button {border-width:0;}
+  .task-row-title > .check-target {margin-block-start:max(0px,(1lh - var(--task-target)) / 2);}
+  .task-row-title .button.type-body,
+  .plan-item-caption > span {padding-block:max(0px,(var(--task-target) - 1lh) / 2);}
+  .plan-item-identity {
+    display:grid;grid-template-columns:var(--task-target) minmax(0,1fr);align-items:start;gap:var(--task-row-column-gap);
+  }
+  .plan-item-identity > svg {
+    justify-self:center;--icon-size:var(--panel-identity-icon-size);
+    margin-block-start:calc((max(1lh,var(--task-target)) - var(--icon-size)) / 2);
+  }
+  .plan-item-caption > small {align-content:center;min-block-size:var(--task-target);}
+  .plan-footer {
+    border:0;gap:var(--s2);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+    align-self:center;inline-size:max-content;max-inline-size:100%;
+  }
+  .plan-footer .button {width:100%;font:var(--type-support);padding-inline:var(--s2);}
+  .plan-footer .icon {--icon-size:var(--icon-command-size);}
+}
+:root[data-density=Compact] .plan-compact[data-state=active] {--plan-row-padding:1px;}
+
 .plan-columns {
   --plan-side-share:1fr;--plan-center-share:2.3fr;
   --plan-side-min:145px;--plan-center-min:270px;--plan-column-gap:var(--s3);

@@ -307,7 +307,7 @@ async function extended(image){
   assert.deepEqual([duringPdf.page,duringPdf.scrollX,duringPdf.scrollY],[2,183,139]);
   await select(pdf);assert.deepEqual(await metrics(),pdfView);
   await hold(jpg);
-  await button('Home').click();await button('Planner').waitFor();
+  await button('Home').click();await button('Expand Plan').waitFor();
   await release();
   assert.equal(await loc('.media-image').count(),0);
   const duringImage=await stored(jpg);
@@ -363,7 +363,7 @@ async function extended(image){
   await button('Settings').click();
   const dialog=loc('dialog[open]');
   await button('Files & Data',dialog).click();await button('Switch library',dialog).click();
-  await button('Planner').waitFor();await finishReveal('Library replacement');await release();
+  await button('Expand Plan').waitFor();await finishReveal('Library replacement');await release();
   assert.equal(await loc('.media-area,.document-tab').count(),0);
   assert.doesNotMatch(await loc('body').innerText(),/Sampling\.pdf|canopy\.jpg|Sampling methods/);
   log('Held PDF response released after Library replacement',{oldMediaVisible:false});

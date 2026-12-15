@@ -152,7 +152,7 @@ require(process.env.LIVE_APP+'/main/app.cjs');`);
   page.on('pageerror',error=>errors.push(error.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url());});
   await page.context().setOffline(true);await page.setViewportSize({width:1360,height:960});
-  await page.getByRole('button',{name:'Planner',exact:true}).waitFor();
+  await page.getByRole('button',{name:'Expand Plan',exact:true}).waitFor();
   session=(await call('home')).library.session;
 }
 async function stop(){
@@ -391,7 +391,7 @@ async function delayedImages(){
       await app.evaluate(({dialog},selected)=>{dialog.showOpenDialog=async()=>({canceled:false,filePaths:[selected]});},next);
       await click('Settings');const dialog=loc('dialog[open]');
       await click('Files & Data',dialog);await click('Switch library',dialog);
-      await page.getByRole('button',{name:'Planner',exact:true}).waitFor();await idle();
+      await page.getByRole('button',{name:'Expand Plan',exact:true}).waitFor();await idle();
       session=(await call('home')).library.session;
       assert.notEqual(session,previous);
       await release();assert.equal(await loc('.desk,.cm-content,.live-image').count(),0);

@@ -18,17 +18,19 @@ export async function beforePlugin(){
   const manifest=JSON.parse(await read(base+'sources.json'));
   const publishedBaseline='d9783df2cf4e8833b03f255f79d36d65f0ecb0f8';
   const old=new Map();
-  for(const file of ['app.js','tasks/tasks.css','tasks/task-face.js','workspace/workspace.js','workspace/desk.js','tasks/tasks.js','home/home.js']){
+  for(const file of ['app.js','tasks/tasks.css','tasks/task-face.js','workspace/workspace.js','workspace/desk.js','tasks/tasks.js','home/home.js',
+    'plan/plan-card.js','plan/plan.css','plan/plan.js','plan/plan-actions.js','ui/elements.js','ui/icon-names.mjs','work-operations.js']){
     const rel='renderer/'+file;
     let input=execFileSync('git',['show',publishedBaseline+':Itacan/'+rel],{encoding:'utf8'});
     input=input.replaceAll('\r\n','\n');
     if(file==='tasks/tasks.js')input=input.replace('const now=new Date(),priorities=taskPriorities(ctx);',
       "const now=new Date(),actualPriorities=taskPriorities(ctx);\n    const priorities=owner\n      ? actualPriorities\n      : {...actualPriorities,plan:new Set()};");
-    const exact=[input,input.replaceAll('\n','\r\n')].find(v=>digest(v)===manifest.sha256['../../'+rel]);
+    // The survey omitted plan-actions.js. The final bundle digests cover it too.
+    const exact=file==='plan/plan-actions.js'?input:[input,input.replaceAll('\n','\r\n')].find(v=>digest(v)===manifest.sha256['../../'+rel]);
     assert.ok(exact,rel+' differs from the original review');
     old.set(path.resolve(rel),exact);
   }
-  return {name:'prior',setup(api){api.onLoad({filter:/\.(js|css)$/},({path:file})=>{
+  return {name:'prior',setup(api){api.onLoad({filter:/\.(m?js|css)$/},({path:file})=>{
     if(old.has(file))return {contents:old.get(file),loader:file.endsWith('.css')?'css':'js'};
   });}};
 }

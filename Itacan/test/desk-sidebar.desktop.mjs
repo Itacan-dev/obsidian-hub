@@ -111,7 +111,7 @@ require(process.env.REVIEW_APP+'/main/app.cjs');`);
   page=await app.firstWindow();page.setDefaultTimeout(5000);
   page.on('pageerror',err=>errors.push(err.message));await page.context().setOffline(true);
   if(scoped)await page.clock.setFixedTime(new Date(at(0)));
-  await btn('Planner').waitFor();
+  await btn('Expand Plan').waitFor();
   await app.evaluate(({BrowserWindow})=>{
     const win=BrowserWindow.getAllWindows()[0];
     if(!win.isVisible())return new Promise(resolve=>win.once('show',()=>resolve(true)));

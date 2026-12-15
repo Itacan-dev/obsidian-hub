@@ -158,11 +158,11 @@ async function exercise(scenario){
       await page.locator('.collection-card[data-path="Projects/Laboratory"]').click();
       await row('Alpha.md').dblclick();await source().waitFor();await settle();
     }
-    await btn('Planner').waitFor();
+    await btn('Expand Plan').waitFor();
     const session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
     async function hidden(){
       await page.locator('.desk').waitFor({state:'detached'});
-      await btn('Planner').waitFor();
+      await btn('Expand Plan').waitFor();
       assert.equal(await source().count(),0);
       assert.doesNotMatch(await page.locator('body').innerText(),/Alpha\.md|private draft/i);
     }

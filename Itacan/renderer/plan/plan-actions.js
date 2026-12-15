@@ -12,6 +12,9 @@ export function addToCurrentPlan(ctx,item,active=ctx.plans.current()) {
   if(ctx.plans.dated()) return ctx.plans.start({newId:crypto.randomUUID(),operationId:crypto.randomUUID(),items});
   return ctx.plans.addMany({expectEmpty:true,items});
 }
+export function confirmPlanFinish() {
+  return confirmAction('Finish this plan?','Unfinished tasks will stay open.','Finish plan');
+}
 export function confirmPlanDeletion(plan,scheduled) {
   const label=scheduled?'Cancel scheduled Plan':'Delete Plan';
   const identity=[plan.day,planTime(plan),plan.note?.trim().split('\n')[0]].filter(Boolean).join(' · ');

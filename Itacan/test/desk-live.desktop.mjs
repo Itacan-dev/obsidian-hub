@@ -517,7 +517,7 @@ try{
   page=await app.firstWindow();page.setDefaultTimeout(7500);
   page.on('pageerror',e=>errors.push(e.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url());});
-  await page.context().setOffline(true);await page.getByRole('button',{name:'Planner',exact:true}).waitFor();
+  await page.context().setOffline(true);await page.getByRole('button',{name:'Expand Plan',exact:true}).waitFor();
   session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
   await views();
   if(!process.argv.includes('--before'))checkFidelity();

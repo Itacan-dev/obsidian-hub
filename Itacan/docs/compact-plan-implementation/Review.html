@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compact Home Plan · Itacan</title>
+<style>
+  :root {color-scheme:dark;font:16px/1.55 system-ui,sans-serif;background:#19191b;color:#f1f0f3}
+  body {margin:0 auto;padding:clamp(16px,4vw,60px);max-width:1160px}
+  header {padding-block:12px 28px}
+  small {font-weight:600;letter-spacing:.06em;color:#c7b8ff}
+  h1,h2 {line-height:1.15;letter-spacing:-.03em;margin:12px 0}
+  h1 {font-size:clamp(2rem,4vw,3.2rem)}
+  h2 {font-size:1.7rem}
+  a {color:#cdbfff;text-underline-offset:4px}
+  a:hover {color:white}
+  a:focus-visible {outline:3px solid #cdbfff;outline-offset:4px}
+  p,aside {max-width:76ch;color:#c6c5cc;margin:12px 0 24px}
+  nav,.captures {display:flex;flex-wrap:wrap;gap:12px 26px}
+  section {padding:30px 0 38px;border-top:1px solid #3b3b40}
+  .captures {gap:24px;align-items:flex-start}
+  figure {margin:0;max-width:100%}
+  figcaption {font-size:.92rem;font-weight:600;margin-bottom:8px;color:#dedde4}
+  figure a,img {display:block;max-width:100%}
+  img {height:auto}
+  aside {padding-left:16px;border-left:3px solid #c7b8ff;margin-top:24px}
+  footer {border-top:1px solid #3b3b40;padding:24px 0}
+</style>
+</head>
+<body>
+<header id="top">
+  <small>ITACAN &nbsp; / &nbsp; 15 DECEMBER 2026</small>
+  <h1>Compact Home Plan</h1>
+  <p>Production renderer · Electron 45.4.1 · Stockholm · 100% scale. Panel captures use their original CSS size where space allows. Select an image to open its original PNG.</p>
+  <nav aria-label="Review sections"><a href="#active">Working now</a>
+    <a href="#today">What comes next today</a>
+    <a href="#tomorrow">A booking tomorrow</a>
+    <a href="#layout">Reading and scrolling</a>
+    <a href="#access">Access and recovery</a>
+    <a href="#routes">Where the actions lead</a>
+    <a href="#home">Home in context</a></nav>
+</header>
+<main>
+  <section id="active">
+    <h2>Working now</h2>
+    <p>The title and secondary line of each entry start 60 CSS px from the left panel edge. A short note leaves room for four complete rows. Removing it frees the fifth row.</p>
+    <div class="captures">
+      <figure><figcaption>Four ordered entries with a note</figcaption><a href="evidence/mixed.png"><img loading="lazy" src="evidence/mixed.png" alt="Four ordered entries with a note"></a></figure>
+      <figure><figcaption>Five entries without a note</figcaption><a href="evidence/no-note.png"><img loading="lazy" src="evidence/no-note.png" alt="Five entries without a note"></a></figure>
+      <figure><figcaption>Tasks only · Compact density</figcaption><a href="evidence/tasks.png"><img loading="lazy" src="evidence/tasks.png" alt="Tasks only · Compact density"></a></figure>
+      <figure><figcaption>Note only · no enclosure</figcaption><a href="evidence/note-only.png"><img loading="lazy" src="evidence/note-only.png" alt="Note only · no enclosure"></a></figure>
+      <figure><figcaption>Mixed entries · Classic Light</figcaption><a href="evidence/light.png"><img loading="lazy" src="evidence/light.png" alt="Mixed entries · Classic Light"></a></figure>
+      <figure><figcaption>Keyboard completion · focus on the new checkbox</figcaption><a href="evidence/checked.png"><img loading="lazy" src="evidence/checked.png" alt="Keyboard completion · focus on the new checkbox"></a></figure>
+    </div>
+  </section>
+  <section id="today">
+    <h2>What comes next today</h2>
+    <p>Only a strictly later start today offers the upcoming action. The button extends across the full width between the panel insets.</p>
+    <div class="captures">
+      <figure><figcaption>Open day</figcaption><a href="evidence/open.png"><img loading="lazy" src="evidence/open.png" alt="Open day"></a></figure>
+      <figure><figcaption>Later today · 14:30</figcaption><a href="evidence/next.png"><img loading="lazy" src="evidence/next.png" alt="Later today · 14:30"></a></figure>
+      <figure><figcaption>Finished snapshot · before Hide</figcaption><a href="evidence/preview.png"><img loading="lazy" src="evidence/preview.png" alt="Finished snapshot · before Hide"></a></figure>
+      <figure><figcaption>After Hide · next start at 16:00</figcaption><a href="evidence/between.png"><img loading="lazy" src="evidence/between.png" alt="After Hide · next start at 16:00"></a></figure>
+      <figure><figcaption>After the final Hide</figcaption><a href="evidence/after.png"><img loading="lazy" src="evidence/after.png" alt="After the final Hide"></a></figure>
+      <figure><figcaption>After midnight · the next booking now falls today</figcaption><a href="evidence/rollover.png"><img loading="lazy" src="evidence/rollover.png" alt="After midnight · the next booking now falls today"></a></figure>
+    </div>
+  </section>
+  <section id="tomorrow">
+    <h2>A booking tomorrow</h2>
+    <p>CP-01 B keeps the invitation on an open day. CP-02 A keeps the single message after the last interval. Compare each pair at the same size.</p>
+    <div class="captures">
+      <figure><figcaption>Open · no later booking</figcaption><a href="evidence/open.png"><img loading="lazy" src="evidence/open.png" alt="Open · no later booking"></a></figure>
+      <figure><figcaption>Open · tomorrow booked</figcaption><a href="evidence/open-tomorrow.png"><img loading="lazy" src="evidence/open-tomorrow.png" alt="Open · tomorrow booked"></a></figure>
+      <figure><figcaption>Earlier activity · no later booking</figcaption><a href="evidence/after.png"><img loading="lazy" src="evidence/after.png" alt="Earlier activity · no later booking"></a></figure>
+      <figure><figcaption>Earlier activity · tomorrow booked</figcaption><a href="evidence/after-tomorrow.png"><img loading="lazy" src="evidence/after-tomorrow.png" alt="Earlier activity · tomorrow booked"></a></figure>
+    </div>
+  </section>
+  <section id="layout">
+    <h2>Reading and scrolling</h2>
+    <p>At 1070 × 810 with Extra large text, overflow adds a 15 px gutter at each edge. The note and items move together while both actions stay in place.</p>
+    <div class="captures">
+      <figure><figcaption>Comfortable · wrapped note</figcaption><a href="evidence/narrow.png"><img loading="lazy" src="evidence/narrow.png" alt="Comfortable · wrapped note"></a></figure>
+      <figure><figcaption>Keyboard focus · full Plan route</figcaption><a href="evidence/route-focus.png"><img loading="lazy" src="evidence/route-focus.png" alt="Keyboard focus · full Plan route"></a></figure>
+      <figure><figcaption>Compact · top of the long note</figcaption><a href="evidence/long.png"><img loading="lazy" src="evidence/long.png" alt="Compact · top of the long note"></a></figure>
+      <figure><figcaption>Compact · final row reached</figcaption><a href="evidence/long-end.png"><img loading="lazy" src="evidence/long-end.png" alt="Compact · final row reached"></a></figure>
+      <figure><figcaption>Large text · Comfortable</figcaption><a href="evidence/large.png"><img loading="lazy" src="evidence/large.png" alt="Large text · Comfortable"></a></figure>
+      <figure><figcaption>556 px wide · with note</figcaption><a href="evidence/wide.png"><img loading="lazy" src="evidence/wide.png" alt="556 px wide · with note"></a></figure>
+      <figure><figcaption>556 px wide · without note</figcaption><a href="evidence/wide-five.png"><img loading="lazy" src="evidence/wide-five.png" alt="556 px wide · without note"></a></figure>
+    </div>
+  </section>
+  <section id="access">
+    <h2>Access and recovery</h2>
+    <p>A partially permitted Plan retains the available checkbox. Timing-only access disables Edit, and an ongoing Oath protects Finish. An unreadable work file withdraws the schedule.</p>
+    <div class="captures">
+      <figure><figcaption>Partial Oath · one permitted task</figcaption><a href="evidence/protected.png"><img loading="lazy" src="evidence/protected.png" alt="Partial Oath · one permitted task"></a></figure>
+      <figure><figcaption>Missing file · Relink lives in Planner</figcaption><a href="evidence/missing.png"><img loading="lazy" src="evidence/missing.png" alt="Missing file · Relink lives in Planner"></a></figure>
+      <figure><figcaption>Failed read · New plan disabled</figcaption><a href="evidence/unavailable.png"><img loading="lazy" src="evidence/unavailable.png" alt="Failed read · New plan disabled"></a></figure>
+    </div>
+  </section>
+  <section id="routes">
+    <h2>Where the actions lead</h2>
+    <p>The compact time is local. Planner uses the saved appointment date and zone. The expanded browser retains its time and management commands.</p>
+    <div class="captures">
+      <figure><figcaption>Stockholm · 16 December, 16:30 CET</figcaption><a href="evidence/zone.png"><img loading="lazy" src="evidence/zone.png" alt="Stockholm · 16 December, 16:30 CET"></a></figure>
+      <figure><figcaption>Selected in Planner · 17 December, 00:30 in Tokyo</figcaption><a href="evidence/zone-destination.png"><img loading="lazy" src="evidence/zone-destination.png" alt="Selected in Planner · 17 December, 00:30 in Tokyo"></a></figure>
+      <figure><figcaption>Edit plan · selected interval with time editor closed</figcaption><a href="evidence/edit.png"><img loading="lazy" src="evidence/edit.png" alt="Edit plan · selected interval with time editor closed"></a></figure>
+      <figure><figcaption>Expanded Plan · active card, management and rail</figcaption><a href="evidence/expanded.png"><img loading="lazy" src="evidence/expanded.png" alt="Expanded Plan · active card, management and rail"></a></figure>
+      <figure><figcaption>Timed handoff · original note saved, new interval intact</figcaption><a href="evidence/handoff.png"><img loading="lazy" src="evidence/handoff.png" alt="Timed handoff · original note saved, new interval intact"></a></figure>
+    </div>
+    <aside><strong>Known Planner issue.</strong> When a scheduled Plan took over during a pending note save, keyboard focus moved to the document body while Planner stayed open. Closing Planner returned focus to the Home + button.</aside>
+  </section>
+  <section id="home">
+    <h2>Home in context</h2>
+    <p>Calendar, Plan and Tasks share the existing upper row. Open either image for the full-size capture.</p>
+    <div class="captures">
+      <figure><figcaption>1440 × 980 · measurement viewport</figcaption><a href="evidence/home.png"><img loading="lazy" src="evidence/home.png" alt="1440 × 980 · measurement viewport"></a></figure>
+      <figure><figcaption>1440 × 1460 · both Home rows</figcaption><a href="evidence/home-full.png"><img loading="lazy" src="evidence/home-full.png" alt="1440 × 1460 · both Home rows"></a></figure>
+    </div>
+  </section>
+</main>
+<footer><nav aria-label="Evidence"><a href="#top">Back to top</a><a href="README.md">Verification notes</a><a href="decisions.md">Product decisions</a><a href="evidence/measurements.json">Measurements</a><a href="evidence/regressions.json">Regression results</a></nav></footer>
+</body>
+</html>

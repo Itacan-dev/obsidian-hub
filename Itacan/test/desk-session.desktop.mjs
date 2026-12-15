@@ -63,7 +63,7 @@ async function launch(){
   page=await app.firstWindow();page.setDefaultTimeout(5000);
   page.on('pageerror',error=>errors.push(error.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url());});
-  await page.context().setOffline(true);await button('Planner').waitFor();
+  await page.context().setOffline(true);await button('Expand Plan').waitFor();
   await size(1440,962);
 }
 async function stop(){

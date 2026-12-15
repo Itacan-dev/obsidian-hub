@@ -37,7 +37,7 @@ async function launch(now){
   page.on('pageerror',error=>results.errors.push(error.message));
   await page.context().setOffline(true);await page.clock.setFixedTime(new Date(now));
   await page.setViewportSize({width:1260,height:950});
-  await btn('Planner').waitFor();
+  await btn('Expand Plan').waitFor();
   await app.evaluate(({powerMonitor})=>powerMonitor.emit('resume'));
 }
 async function interrupt(){
@@ -96,7 +96,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   await launch(base);
   const {electron,zoom,served}=await identity(page,app);
   Object.assign(results,{electron,zoom,served});
-  await click('Planner',page);await click('New Plan');
+  await click('New plan',page);
   await dlg().getByLabel('Plan note').fill('Morning field observations');
   await until(async()=>(await disk()).plan?.note==='Morning field observations','active note save');
   await click('Add to Plan');
@@ -127,7 +127,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   assert.equal(await dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}).getByLabel('Plan note').inputValue(),'Uncommitted replacement');
   await click('Cancel',dlg().locator('article.plan-card').filter({has:page.getByRole('button',{name:'Start now',exact:true})}));
   await dlg().press('Escape');await chooseTheme();
-  await page.setViewportSize({width:710,height:565});await click('Planner',page);
+  await page.setViewportSize({width:710,height:565});await click('Edit plan',page);
   await dlg().locator('.plan-card-toggle[aria-expanded=false]').first().press('Enter');await shot('planner-constrained-dark');
   const bounds=await dlg().evaluate(el=>({width:el.clientWidth,scrollWidth:el.scrollWidth,height:el.clientHeight,
     footerBottom:el.querySelector('footer').getBoundingClientRect().bottom,viewport:innerHeight}));
@@ -191,7 +191,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   await click('Settings',page);await click('History');await click('Oaths');await dlg().locator('.history-records summary').first().click();await shot('oath-history');
   await click('Close dialog');
   // A second enrollment exercises deliberate window close all the way to process exit.
-  await click('Planner',page);
+  await click('Edit plan',page);
   const activeCard=dlg().locator('article.plan-card').filter({hasText:'Active Plan'});
   if(await activeCard.locator('.plan-card-toggle').getAttribute('aria-expanded')==='false')await activeCard.locator('.plan-card-toggle').click();
   await click('Add to Plan');await click('Workspaces');await click('Fieldwork');await click('Add selected (1)');
@@ -217,7 +217,7 @@ app.setAppPath(process.env.ITACAN_REVIEW_APP);require(process.env.ITACAN_REVIEW_
   await btn('Expand Workspaces').waitFor({state:'detached'});
   await rename(path.join(library,project),path.join(library,'Projects','External rename'));
   await app.evaluate(({powerMonitor})=>powerMonitor.emit('resume'));
-  await btn('Planner').waitFor();await until(async()=>(await disk()).oath.owners.length===0,'missing source released its scope');
+  await btn('Expand Plan').waitFor();await until(async()=>(await disk()).oath.owners.length===0,'missing source released its scope');
   results.events.push('An observed missing sole source returned its mounted workspace to Home with safe exit available');
   const exit=once(child,'exit');
   await closeWindow();

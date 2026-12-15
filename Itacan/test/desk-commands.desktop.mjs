@@ -95,7 +95,7 @@ require(process.env.COMMAND_APP+'/main/app.cjs');`);
   page=await app.firstWindow();page.setDefaultTimeout(6500);
   page.on('pageerror',error=>errors.push(error.message));
   page.on('request',req=>{if(/^https?:/.test(req.url()))external.push(req.url());});
-  await page.context().setOffline(true);await button('Planner').waitFor();
+  await page.context().setOffline(true);await button('Expand Plan').waitFor();
   session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
   await size(1360,900);
 }

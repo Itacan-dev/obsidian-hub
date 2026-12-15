@@ -81,7 +81,7 @@ require(process.env.REVIEW_APP+'/main/app.cjs');`);
   const click=name=>button(name).click(),action=name=>button(name,page.locator('dialog[open]').last()).click();
   const row=name=>page.getByRole('option').filter({has:page.getByText(name,{exact:true})});
   const settle=()=>page.waitForFunction(()=>!document.querySelector('#application').inert && !document.querySelector('dialog[open]'));
-  await button('Planner').waitFor();
+  await button('Expand Plan').waitFor();
   const session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
   const call=(method,...args)=>page.evaluate(([method,...args])=>window.itacan[method](...args),[method,session,...args]);
   const move=(from,to)=>call('moveItem',from,path.posix.dirname(to),path.posix.basename(to),false);

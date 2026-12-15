@@ -75,7 +75,7 @@ export function taskStatus(entry,task,historical) {
 }
 
 // The same noninteractive identity sits inside a select button or a read-only item.
-export function planItem(ctx,entry,{historical=false,candidate=false,control}={}) {
+export function planItem(ctx,entry,{historical=false,candidate=false,compact=false,control}={}) {
   const item=el('span','plan-item-identity'),lines=el('span','plan-item-caption');
   const task=entry.kind==='task' && !historical && ctx.tasks.find(entry.ref);
   let marker,detail=entry.route || entry.ref.split('/').slice(0,-1).join(' / ');
@@ -105,12 +105,16 @@ export function planItem(ctx,entry,{historical=false,candidate=false,control}={}
     const project=entry.ref.startsWith('Projects/');
     const name=workspaceName(entry.ref);
     label=historical?label:name;
-    marker=project ? projectImage(ctx.categories?.forProject(entry.ref),ctx.library.session) : resourceImage(name);
+    marker=compact ? icon('planWorkspace') : project ? projectImage(ctx.categories?.forProject(entry.ref),ctx.library.session) : resourceImage(name);
     detail=project?'Project':'Resource';
+  } else if(compact) {
+    marker=icon('note');
+    detail=control?.disabled?'Source unavailable':entry.ref.split('/').slice(0,-1).join(' › ');
   }
   item.append(marker || icon(entry.kind==='workspace'?'folder':entry.kind==='note'?'note':'file'));
   lines.append(el('span','',label));
   if(entry.missing && entry.kind!=='task') detail='Source unavailable';
+  if(compact && entry.kind!=='task')control?.setAttribute('aria-description',control.disabled?detail:entry.ref);
   if(detail) lines.append(el('small','muted',detail));
   item.append(lines);
   return item;

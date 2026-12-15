@@ -364,8 +364,12 @@ try {
   await btn('Expand Progress').click();
   await page.locator('.progress-reports').getByText('Verified reflection').waitFor();
   await btn('Collapse Progress').click();
-  await btn('Hide').click(); await btn('Show earlier plans').click();
-  await page.locator('.plan-history summary').click(); await page.locator('.plan-history').getByText('Repeat the measurements').waitFor();
+  const previewKey=await page.locator('.plan-compact article').getAttribute('data-plan-key');
+  await btn('Hide').click();
+  await page.getByText('Nothing else scheduled today',{exact:true}).waitFor();
+  await btn('Expand Plan').click();
+  await page.locator('.plan-columns article[data-plan-key="'+previewKey+'"]').getByText('Repeat the measurements',{exact:true}).waitFor();
+  await btn('Collapse Plan').click();
   const search=page.getByRole('combobox',{name:'Search Itacan'});
   await search.fill('Edited abstract'); await page.getByRole('option',{name:/Abstract.md/}).waitFor();
   await search.press('ArrowDown'); await search.press('Enter'); await title('Abstract').waitFor();

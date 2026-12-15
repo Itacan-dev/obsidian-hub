@@ -3,6 +3,7 @@ import oathScope from '../contracts/oath-scope.cjs';
 import preferences from '../contracts/preferences.cjs';
 import relevance from '../contracts/plan-relevance.cjs';
 import {calendarProjection} from './home/calendar-projection.js';
+import {compactPlanState} from './plan/compact-state.js';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
 /** @template Result
@@ -86,6 +87,7 @@ export function workOperations(dispatch,getState) {
       moveDown: operation('layout','down')
     },
     plans: {
+      compact: () => compactPlanState(getState()),
       dated: () => getState()?.version === 2,
       access: plan => oathScope.oathPlanAccess(getState(),plan),
       current: () => getState()?.plan,

@@ -332,6 +332,7 @@ try {
   await presentation({cdp,page,editor,record,label,shot,button,action,open,preferences,cancel,viewport,settle,result});
   passed('Reversible geometry, both densities, native segment fit, long input, fixed edges and Task editor regression');
 
+  await button('Expand Plan').click();
   await button('Planner').click();
   await dialog().getByLabel('Planner date').fill('2027-10-31');await click('New Plan');
   const plannerTime=dialog().getByLabel('Starting time',{exact:true}),offset=dialog().getByLabel('Clock offset');
@@ -341,6 +342,7 @@ try {
   await plannerTime.fill('03:30');await offset.waitFor({state:'hidden'});
   await click('Cancel');await page.keyboard.press('Escape');
   await page.locator('.planner-body').waitFor({state:'detached'});
+  await button('Collapse Plan').click();
   assert.equal((await disk()).scheduledPlans.length,0);
   passed('Planner kept its own inputs and selected the second repeated hour without committing a draft');
 

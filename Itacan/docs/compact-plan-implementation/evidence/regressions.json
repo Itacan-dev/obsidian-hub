@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-15",
+  "branch": "implementation/global-checkboxes",
+  "head": "8ddb710fc42a902b3ca226883fd67f9a66440de4",
+  "workingTree": true,
+  "productionBundleSHA256": {
+    "app.js": "22c1b13bb8ddd6a1795b862197bacda77b5006d2cf4345202b222b05c0b9087c",
+    "app.css": "cd1a79a09d5da604bf7c20d0f6658d2bab73145a29bb7c61aadad807d81bb084",
+    "index.html": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522"
+  },
+  "domain": {
+    "command": "node --test test/*.test.mjs",
+    "passed": 171,
+    "failed": 0,
+    "skipped": 0,
+    "compactTests": 8
+  },
+  "compact": {
+    "command": "node test/compact-plan.desktop.mjs --evidence",
+    "groupsPassed": 18,
+    "results": "measurements.json"
+  },
+  "existing": {
+    "preload": "node --import ./test/hidden-desktop.mjs",
+    "runs": [
+      {
+        "suite": "test/desktop.mjs",
+        "ITACAN_TEST_NATIVE": "1",
+        "exit": 0
+      },
+      {
+        "suite": "test/calendar-editor.desktop.mjs",
+        "ITACAN_TEST_NATIVE": "1",
+        "exit": 0
+      },
+      {
+        "suite": "test/plan-oath.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/commitments.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/calendar-agenda.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/checkboxes.desktop.mjs tasks",
+        "exit": 0
+      },
+      {
+        "suite": "test/checkboxes.desktop.mjs pending",
+        "exit": 0
+      },
+      {
+        "suite": "test/checkboxes.desktop.mjs passive",
+        "exit": 0
+      },
+      {
+        "suite": "test/checkboxes.desktop.mjs hosts",
+        "exit": 0
+      },
+      {
+        "suite": "test/task-association.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/task-association-cases.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/task-association-repair.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/workspaces.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/recovery.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/design-appearance.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/design-lab.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-commands.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-controls.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-live.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-media.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-presentation.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-session.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/desk-sidebar.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/document-authorization.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/live-access.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/live-editing.desktop.mjs",
+        "exit": 0
+      },
+      {
+        "suite": "test/move-scope.desktop.mjs",
+        "exit": 0
+      }
+    ],
+    "planOath": [
+      "An unreadable work file during use retained the last known Oath access rules",
+      "Unexpected interruption before deadline retained Oath and permissions",
+      "Recovered fifteen seconds after deadline with original fulfillment instant, retained Continue across restart, updated to note-only successor",
+      "Edited active start in Planner, retained prior interval, observed automatic timed activation of the same ID",
+      "An observed missing sole source returned its mounted workspace to Home with safe exit available",
+      "Confirmed Break persisted before requested exit"
+    ],
+    "calendarEditor": [
+      "Defaults, keyboard, native picker selection, Escape, partial fields, clearing, reversible modes and Cancel",
+      "Timed and all-day creation, past and future edits, overnight and midnight conversions, inclusive ends, gaps and positive durations",
+      "Independent repeated-hour choices, invalidation, retained instants and original-zone editing after travel",
+      "Pre-commit failure, changed draft, lost create and edit acknowledgements, pending exclusion, stale and deleted records",
+      "Confirmed whole-event deletion, safe focus, cancellation, Escape, focus return and retry after lost acknowledgement",
+      "Reversible geometry, both densities, native segment fit, long input, fixed edges and Task editor regression",
+      "Planner kept its own inputs and selected the second repeated hour without committing a draft",
+      "Oath scope withdrawal including nested confirmation, selectable details, active and continuing write denial and release",
+      "Add draft withdrawal, long all-day inspection, no unintended event, activity or report, ordinary Home retained",
+      "Superseded library session rejected, second library untouched and cold ordinary restart with the original events"
+    ],
+    "calendarAgenda": [
+      "One, two and zero upcoming positions, distant second fallback, taller viewport, return action, live deadline timer and focused neighbor after deletion",
+      "Empty, Start only, optional Due, undated task, abandoned provisional and ordinary Task and Plan creation defaults",
+      "Past-only default, browsing, Today draft, cancellation, write failure, retry, keyboard edit, focus restoration and confirmed deletion",
+      "Immediate Plan, discarded and committed schedules, expanded creation, timed task, Edit task, completion, reopening and stale deletion",
+      "Failed authoritative read withdraws the list, successful resume recovers it",
+      "Simultaneous entries, exclusive midnight, spans, keyboard inspection, five Home destinations, default and browsing anchors, insertion, reversal and reduced motion",
+      "Measured compact and expanded layouts across two themes, three text sizes and both densities at a constrained window width",
+      "Exact historical and live same-ID routing, active appointment, assigned Tokyo date, timed and all-day occurrence routes and return focus",
+      "Unchanged Project and Resource switch strips and fresh Home default",
+      "Home preset rename installs a reconciled Plan activation without a Plan command or resume",
+      "Renderer zone correction, civil deadlines, resume, reverse clock, event end, activation, rescheduling, Never activated and midnight",
+      "Active Oath, invalidated menu, restricted DOM and accessibility, neutral Planner siblings, permitted creation, event inspection and denied writes",
+      "Fulfillment, Continue current Plan, deferred inspection, Update Plan with changed scope, explicit release and historical restoration"
+    ],
+    "checkboxes": [
+      "PASS Both themes, all text sizes, first lines, 20px child indent, 8px visible gap, draft naming and Cancel",
+      "PASS Label, step independence, pending fill and rollback, executing Plan, drag and keyboard reorder, multiline Save, reopen and remove",
+      "PASS T1 cross-surface guards, rejected requests, concurrent completion, reopen and focus",
+      "PASS Mixed Planner and Oath, open-only picker, selection and membership without completion, missing historical snapshots",
+      "PASS T2 Home, Project, Resource, rail thresholds, attachment, spacing and expansion"
+    ]
+  }
+}

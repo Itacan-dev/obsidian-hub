@@ -1,0 +1,32 @@
+/* Disposable overlay, mounted only by trial.mjs. */
+.plan-compact[data-demo=active] .plan-card-body {margin-block-start:var(--s2);gap:var(--related-gap)}
+.plan-compact[data-demo=active] .plan-card-note {display:block;text-align:center;overflow:visible}
+.plan-compact[data-demo=active] .plan-card-items:not(:empty) {
+  border:var(--surface-frame-width) solid var(--line);border-radius:var(--control-radius);
+  background:var(--card);padding:var(--separator-width) var(--s2);grid-template-columns:minmax(0,1fr);
+}
+.plan-compact[data-demo=active] .plan-entry + .plan-entry {border-block-start:var(--separator-width) solid var(--line)}
+.plan-compact[data-demo=active] .plan-entry {--demo-pad:calc(var(--s1) / 2)}
+.plan-compact[data-demo=active] .plan-card-body:not(:has(.plan-card-note)) {margin-block-start:0}
+:root[data-density=Compact] .plan-compact[data-demo=active] .plan-entry {--demo-pad:var(--separator-width)}
+.plan-compact[data-demo=active] .task-row {--task-padding:var(--demo-pad);padding-inline:var(--s1)}
+.plan-compact[data-demo=active] .plan-entry > .button {
+  width:100%;padding:var(--demo-pad) var(--s1);border:0;font:var(--type-body)
+}
+.plan-compact[data-demo=active] .task-row :is(.task-row-title,.task-row-meta) > .button,
+.plan-compact[data-demo=active] .task-row-title .task-heading-text > .button {border-width:0}
+.plan-compact[data-demo=active] .task-row-title > .check-target {margin-block-start:max(0px,(1lh - var(--task-target)) / 2)}
+.plan-compact[data-demo=active] .task-row-title .button.type-body {padding-block:max(0px,(var(--task-target) - 1lh) / 2)}
+.plan-compact[data-demo=active] .plan-item-identity {display:grid;grid-template-columns:var(--task-target) minmax(0,1fr);align-items:start;gap:var(--task-row-column-gap)}
+.plan-compact[data-demo=active] .plan-item-identity > svg {justify-self:center;--icon-size:var(--panel-identity-icon-size);margin-block-start:calc((max(1lh,var(--task-target)) - var(--icon-size)) / 2)}
+.plan-compact[data-demo=active] .plan-item-caption > span {padding-block:max(0px,(var(--task-target) - 1lh) / 2)}
+.plan-compact[data-demo=active] .plan-item-caption > small {align-content:center;min-block-size:var(--task-target)}
+.plan-compact[data-demo=active] .plan-footer {border:0;gap:var(--action-gap);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-self:center;inline-size:max-content;max-inline-size:100%}
+.plan-compact[data-demo=active] .plan-footer .button {width:100%;font:var(--type-support);color:var(--ink);padding-inline:var(--s2)}
+.plan-compact[data-demo=active] .plan-footer .icon {--icon-size:var(--icon-command-size)}
+.plan-compact[data-demo=active] .plan-compact-list {scrollbar-gutter: auto}
+.plan-compact[data-demo=active] .plan-compact-list.demo-overflow {scrollbar-gutter:stable both-edges}
+.demo-center {display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:var(--related-gap);min-block-size:100%}
+.demo-center > .icon {--icon-size:var(--s6);color:var(--muted)}
+.demo-center .button {padding-inline:var(--s4)}
+.plan-compact[data-demo=idle] .plan-footer > .button {width:100%;font:var(--type-support)}

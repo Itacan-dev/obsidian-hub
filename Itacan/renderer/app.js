@@ -90,12 +90,14 @@ const ctx = {
     }
   },
   async reloadWork() {
-    const session = library.session;
+    const session = library.session,previous=state;
     try {
       const next = await api.work(session);
-      if (session === library?.session && !recovering) ctx.install(next);
+      if(session!==library?.session || recovering || (next.revision || 0)<(state?.revision || 0))return false;
+      ctx.install(next);
+      return true;
     } catch (error) {
-      if(session===library?.session)screen?.calendarUnavailable?.();
+      if(session===library?.session && state===previous)screen?.workUnavailable?.();
       throw error;
     }
   },
@@ -457,16 +459,28 @@ api.onRequestClose(async () => {
   } catch(error){report(error);await api.answerClose(false);}
   finally { navigating = false; frame.inert = false; }
 });
-// Refresh a day-bound dashboard at local midnight or after the machine wakes.
-let shownDay=localDay();
+// Reuse the midnight check for travel and wall-clock changes, including while
+// Home stays mounted. Ordinary ticks need no library read.
+function deviceClock(){
+  return {day:localDay(),zone:Intl.DateTimeFormat().resolvedOptions().timeZone,
+    offset:new Date().getTimezoneOffset(),wall:Date.now(),elapsed:performance.now()};
+}
+let shown=deviceClock(),checkingDay=false;
 async function checkDay() {
-  const ended=state?.plan?.endsAt && Date.parse(state.plan.endsAt)<=Date.now();
-  if (!library || navigating || recovering || (!ended && localDay()===shownDay) || document.querySelector('dialog[open]')) return;
-  await ctx.reloadWork(); shownDay=localDay();
+  if(!library || navigating || recovering || checkingDay || document.querySelector('dialog[open]'))return;
+  const now=deviceClock(),bound=state?.oath?.model==='plan-time';
+  const due=!bound && (Date.parse(state?.plan?.endsAt)<=now.wall ||
+    state?.scheduledPlans?.some(p=>Date.parse(p.assignedAt)<=now.wall));
+  const drift=now.wall-shown.wall-(now.elapsed-shown.elapsed);
+  if(!due && !screen?.planNeedsRead?.() && now.day===shown.day && now.zone===shown.zone &&
+      now.offset===shown.offset && now.wall>=shown.wall && Math.abs(drift)<2000)return;
+  checkingDay=true;
+  try {if(await ctx.reloadWork())shown=now;}
+  finally {checkingDay=false;}
 }
 function scheduleDay(){
   const next=new Date();next.setHours(24,0,0,0);
-  setTimeout(()=>{checkDay().catch(report);scheduleDay();},next-Date.now()+100);
+  setTimeout(()=>{checkDay().catch(report);scheduleDay();},Math.min(60000,next-Date.now()+100));
 }
 scheduleDay();
 window.addEventListener('focus',()=>{
