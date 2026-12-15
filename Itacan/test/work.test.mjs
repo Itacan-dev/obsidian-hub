@@ -390,11 +390,33 @@ test('daily ratings, reflections and report evidence survive later task and file
   await assert.rejects(store.command('progress','save',{day:'2001-02-29',entries:[entry]}), /earlier date/);
 });
 
+test('manual reports require a valid live workspace and civil day, never supplied evidence',async t=>{
+  const {store,library}=await fixture(t);
+  const owner='Resources/Research',day='0001-01-01';
+  const entry={owner,expected:null,score:null,summary:'Recalled fieldwork',evidence:[{action:'edited'}]};
+  const save=(date,...entries)=>store.command('progress','save',{day:date,entries});
+  for(const date of ['0000-01-01','1900-02-29','2026-13-01','9999-12-31'])await assert.rejects(save(date,entry),/earlier date/);
+  for(const path of ['Resources/research','Resources/Missing','Resources/Research/Subfolder','Other/Fake']){
+    await assert.rejects(save(day,{...entry,owner:path}));
+  }
+  await assert.rejects(save(day,entry,entry),/Duplicate/);
+  const past=await save(day,entry);
+  assert.equal(past.reports[0].score,null);
+  assert.deepEqual(past.reports[0].evidence,[]);
+  await assert.rejects(save(day,entry),/changed/);
+  const zero={...entry,summary:'',score:0};
+  await save('1896-02-29',zero);
+  await save(new Date().toLocaleDateString('sv-SE'),zero);
+  const reopened=await new work.LibraryWork(library).transaction();
+  assert.deepEqual(reopened.reports.map(r=>r.score),[null,0,0]);
+  assert.ok(reopened.reports.every(r=>!r.evidence.length));
+  assert.equal(reopened.activity?.length || 0,0);
+});
+
 test('previous days can be reported independently and a failed multi-workspace save is atomic', async t => {
   const {store}=await fixture(t);
   const entry={owner:'Resources/Research',score:2,summary:'Field observations',expected:null};
   const save=entries=>store.command('progress','save',{day:'2020-02-29',entries});
-  await assert.rejects(save([entry]),/no recorded work/);
   const event={day:'2020-02-29',at:'2020-02-29T11:30:00Z',owner:entry.owner,action:'edited',path:entry.owner+'/Field notes.md',title:'Field notes.md'};
   await store.transaction(state=>{state.activity=[event];});
   await assert.rejects(save([entry,{...entry,owner:'Resources/Missing'}]));

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {heatLevel,projectReports,rollingStart} from '../renderer/progress/report-projection.js';
+import {heatLevel,projectReports,monthlySummary} from '../renderer/progress/report-projection.js';
 
 test('one Home report per saved owner/day record, including the archive of a subsequently reused path',()=>{
   const day='2024-02-29',owner='Projects/Survey';
@@ -17,9 +17,21 @@ test('one Home report per saved owner/day record, including the archive of a sub
   assert.deepEqual(records,[archived,live,reflected]);
 });
 
-test('the rolling grid takes thirty consecutive local calendar dates across leap years and year boundaries',()=>{
-  assert.equal(rollingStart('2024-03-01'),'2024-02-01');
-  assert.equal(rollingStart('2025-03-01'),'2025-01-31');
-  assert.equal(rollingStart('2027-01-01'),'2026-12-03');
-  assert.equal(rollingStart('2026-04-04'),'2026-03-06');
+test('calendar summaries count each eligible report through today, including neutral records',()=>{
+  const project='Projects/Survey',resource='Resources/Research';
+  const saved=[
+    {owner:project,day:'2024-01-31',score:4},
+    {owner:project,day:'2024-02-01',score:0},
+    {owner:resource,day:'2024-02-01',score:null,summary:'Winter notes'},
+    {owner:project,day:'2024-02-29',score:2},
+    {owner:project,day:'2024-02-29',score:0,removed:true}
+  ];
+  const february=new Date(2024,1,1).toLocaleString(undefined,{calendar:'gregory',month:'long'});
+  const summary=(day,owner)=>monthlySummary(projectReports(saved,owner).reports,day);
+  assert.equal(summary('2024-02-01'),'2 reports in '+february);
+  assert.equal(summary('2024-02-28',project),'1 report in '+february);
+  assert.equal(summary('2024-02-29',project),'2 reports in '+february);
+  assert.equal(summary('2024-02-29'),'4 reports in '+february);
+  assert.match(summary('2024-03-01'),/^0 reports in /);
+  assert.match(summary('2025-01-01'),/^0 reports in /);
 });

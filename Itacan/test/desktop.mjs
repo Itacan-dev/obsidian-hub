@@ -337,11 +337,17 @@ try {
   await dialog().getByRole('group',{name:'Rating for Resources/Research'}).getByRole('button',{name:'2',exact:true}).click();
   await dialog().getByLabel('Reflection for Resources/Research').fill('Reviewed earlier notes');
   await db('Save progress').click();
+  // Yesterday is outside the compact grid on the first day of a month.
+  const priorMonth=prior.slice(0,7)!==today.slice(0,7);
+  async function expandYear(){
+    await btn('Expand Progress').click();await btn('Collapse Progress').waitFor();
+    if(prior.slice(0,4)!==today.slice(0,4))await progress.getByRole('button',{name:'Previous year'}).click();
+  }
+  if(priorMonth)await expandYear();
   await progress.locator('.heat-day[data-day="'+prior+'"]').click();
   await dialog().getByText('Reviewed earlier notes').waitFor();await db('Edit progress').click();
   await dialog().getByLabel('Reflection for Resources/Research').fill('Reviewed earlier field notes');await db('Save progress').click();
-  await btn('Expand Progress').click();await btn('Collapse Progress').waitFor();
-  if(previousDay.getFullYear()!==new Date().getFullYear())await progress.getByRole('button',{name:'Previous year'}).click();
+  if(!priorMonth)await expandYear();
   await progress.getByText('Reviewed earlier field notes').waitFor();
   await btn('Settings').click();await db('History').click();
   await dialog().getByText('Review results',{exact:true}).waitFor();

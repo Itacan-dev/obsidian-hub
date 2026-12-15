@@ -15,7 +15,7 @@ R1–R3 are approved. Apply these amendments with the corresponding owners in th
 
 **Owner.** [Shared layout](../../renderer/ui/shared.css), [expansion host](../../renderer/ui/panel-expansion.css), [full workspace spans](../../renderer/workspace/workspace.css). One `--dashboard-row-reference` replaces the 204 px collection allowance, the 84 px offset and the doubled growth path. Retain the semantic upper and lower consumers as derived values where useful. Leave the 36em narrow allowance, panel gaps and 1000/700 placement rules with their current owner. Do not edit global height through a gallery variable.
 
-**Consumers and proof.** All three dashboards necessarily change. Check compact rolling Progress, spanning Files, every Home expansion plus Files, Tasks and Progress in each full workspace. Calendar, Plan and Tasks ordinary upper heights stay fixed. Annual report capacity, narrow tree/list fallback, panel transitions and scroll restoration need verification. The document desk, dialogs and reader geometry have independent owners. See [measurements](geometry.md#4--consequences-for-unrelated-dashboard-consumers).
+**Consumers and proof.** All three dashboards necessarily change. Check [compact monthly Progress](../monthly-progress/README.md), spanning Files, every Home expansion plus Files, Tasks and Progress in each full workspace. Calendar, Plan and Tasks ordinary upper heights stay fixed. Annual report capacity, narrow tree/list fallback, panel transitions and scroll restoration need verification. The document desk, dialogs and reader geometry have independent owners. See [measurements](geometry.md#4--consequences-for-unrelated-dashboard-consumers).
 
 ## B · Workspaces row and boundary variation
 

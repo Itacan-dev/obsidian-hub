@@ -1,10 +1,10 @@
 import {button,el,icon,quietIconCommand} from '../ui/elements.js';
-import {monthDays,moveMonth,moveDate} from './agenda-dates.js';
+import {monthDays,weekdayLabels} from '../calendar/month.js';
+import {moveMonth,moveDate} from './agenda-dates.js';
 import './month-navigator.css';
 
 const format=options=>new Intl.DateTimeFormat(undefined,{calendar:'gregory',timeZone:'UTC',...options});
 const title=format({month:'long',year:'numeric'}),full=format({dateStyle:'full'});
-const weekday=format({weekday:'short'}),weekdayName=format({weekday:'long'});
 const number=format({day:'numeric'});
 const date=day=>new Date(day+'T00:00:00Z');
 
@@ -23,11 +23,10 @@ export function monthNavigator(jump,changed){
   disclosure.setAttribute('aria-controls',grid.id);
   const names=el('div','month-week type-meta muted');
   names.setAttribute('role','row');
-  for(let i=0;i<7;i++){
-    const mondayWeek=new Date(Date.UTC(2024,0,1+i));
-    const label=el('span','',weekday.format(mondayWeek));
+  for(const name of weekdayLabels){
+    const label=el('span','',name.short);
     label.setAttribute('role','columnheader');
-    label.setAttribute('aria-label',weekdayName.format(mondayWeek));
+    label.setAttribute('aria-label',name.long);
     names.append(label);
   }
   bar.append(previous,heading,disclosure,next);

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {moveItem} from '../../../main/files.cjs';
-import {projectReports,rollingStart} from '../../../renderer/progress/report-projection.js';
+import {projectReports} from '../../../renderer/progress/report-projection.js';
 
 const today='2026-12-05',forest='Projects/Forest survey',coast='Projects/Coastal survey',research='Resources/Research';
 const local=(day,delta)=>{const date=new Date(day+'T12:00:00');date.setDate(date.getDate()+delta);return date.toLocaleDateString('sv-SE');};
@@ -39,12 +39,13 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
   const viewport=page.viewportSize();
   const saved=(await disk()).reports;
   const newest=projectReports(saved).reports;
-  const windowReports=newest.filter(r=>r.day>=rollingStart(today) && r.day<=today);
+  const first=today.slice(0,7)+'-01';
+  const windowReports=newest.filter(r=>r.day>=first && r.day<=today);
   const count=windowReports.length;
-  const record=results.progress={countPolicy:'Each eligible saved workspace/day record',rolling:{records:count,
-    populatedDates:new Set(windowReports.map(r=>r.day)).size,range:[rollingStart(today),today]},themes:{}};
-  async function checkSummary(n){
-    await summary.getByText(n+' report'+(n===1?'':'s')+' in the last 30 days',{exact:true}).waitFor();
+  const record=results.progress={countPolicy:'Each eligible saved workspace/day record',monthly:{records:count,
+    populatedDates:new Set(windowReports.map(r=>r.day)).size,range:[first,today]},themes:{}};
+  async function checkSummary(n,month='December'){
+    await summary.getByText(n+' report'+(n===1?'':'s')+' in '+month,{exact:true}).waitFor();
   }
   async function checkDate(){
     return cells.evaluateAll(nodes=>nodes.map(node=>{
@@ -53,17 +54,18 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
     }));
   }
   const zero=cell(today),empty=cell(local(today,-3));
-  await checkSummary(count);assert.equal(await cells.count(),30);
-  const positions=await checkDate();assert.deepEqual(positions.map(r=>r.day),Array.from({length:30},(_,i)=>local(today,i-29)));
+  await checkSummary(count);assert.equal(await cells.count(),31);
+  const positions=await checkDate();assert.deepEqual(positions.map(r=>r.day),Array.from({length:31},(_,i)=>local(first,i)));
   assert.ok(positions.every(r=>Math.abs(r.width-r.height)<.02 && Math.abs(r.width-positions[0].width)<.02));
-  assert.equal(positions[4].x,positions[0].x);assert.equal(positions[5].y,positions[0].y);
-  assert.ok(positions[5].x>positions[0].x && positions[29].x===positions[28].x && positions[29].y>positions[28].y);
+  assert.equal(positions[7].x,positions[0].x);assert.equal(positions[5].y,positions[0].y);
+  assert.ok(positions[5].x>positions[0].x && positions[6].x<positions[0].x && positions[6].y>positions[0].y);
   assert.equal(await zero.getAttribute('aria-current'),'date');assert.equal(await zero.getAttribute('data-level'),'0');
-  assert.equal(await zero.getAttribute('aria-disabled'),'false');assert.equal(await empty.getAttribute('aria-disabled'),'true');
-  await empty.press('Enter');assert.equal(await page.locator('dialog[open]').count(),0);
-  await zero.focus();await zero.press('ArrowLeft');assert.equal(await page.evaluate(()=>document.activeElement.dataset.day),local(today,-5));
-  await zero.press('Enter');await dlg().getByRole('heading',{name:forest,exact:true}).waitFor();
-  assert.deepEqual((await dlg().locator('.report-card h3').allTextContents()).sort(),[forest,research].sort());
+  assert.ok(await zero.isEnabled() && await empty.isEnabled());
+  await empty.press('Enter');await dlg().getByLabel('Workspace',{exact:true}).waitFor();await reportBtn('Cancel').click();
+  await zero.focus();await zero.press('ArrowLeft');assert.equal(await page.evaluate(()=>document.activeElement.dataset.day),local(today,-1));
+  const viewerOwners=()=>dlg().locator('.report-card').evaluateAll(nodes=>nodes.map(n=>n.dataset.owner).sort());
+  await zero.press('Enter');await reportBtn('Edit progress').waitFor();
+  assert.deepEqual(await viewerOwners(),[forest,research].sort());
   await reportBtn('Close').click();assert.ok(await zero.evaluate(n=>n===document.activeElement));
   record.multiWorkspaceDay={day:today,owners:[forest,research],count:2,level:0};
 
@@ -107,8 +109,8 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
       assert.equal(await list.getByRole('button',{name:'Show more',exact:true}).count(),0);
       assert.ok(await list.locator('.progress-row button').nth(50).evaluate(n=>n===document.activeElement));
       const archived=list.getByRole('button',{name:'Earlier wetland microphone survey',exact:true});
-      await archived.click();await dlg().getByRole('heading',{name:reused+' (removed)',exact:true}).waitFor();
-      assert.deepEqual(await dlg().locator('.report-card h3').allTextContents(),[reused+' (removed)']);
+      await archived.click();await dlg().getByText(/Archived workspace/).waitFor();
+      assert.deepEqual(await viewerOwners(),[reused]);
       assert.equal(await reportBtn('Edit progress').count(),0);assert.equal(await reportBtn('Save progress').count(),0);
       await reportBtn('Close').click();
       assert.ok(await archived.evaluate(n=>n===document.activeElement));
@@ -149,7 +151,7 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
   };
   await chooseDate(backfill);await reportBtn('Cancel').click();assert.equal(await dlg().getByLabel(reflection).inputValue(),'Unsaved field note');
   await chooseDate(backfill);await reportBtn('Discard edits').click();
-  await reportBtn('Add workspace').click();await reportBtn('Research').click();
+  await dlg().getByLabel('Workspace',{exact:true}).selectOption(research);
   await dlg().getByLabel(reflection).fill('Recovered coastal observations');await reportBtn('Save progress').click();
   await checkSummary(count+1);assert.equal(await cell(backfill).getAttribute('data-level'),'0');
   await command('Expand Progress');
@@ -167,8 +169,8 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
   for(const [kind,path] of [['Project',forest],['Resource',research]]){
     await page.locator('.home .collection-card[data-path="'+path+'"]').click();
     const grid=page.locator('.workspace .progress-panel'),day=grid.locator('.heat-day[data-day="'+today+'"]');
-    await day.press('Enter');await dlg().getByRole('heading',{name:path,exact:true}).waitFor();
-    assert.deepEqual(await dlg().locator('.report-card h3').allTextContents(),[path]);
+    await day.press('Enter');await reportBtn('Edit progress').waitFor();
+    assert.deepEqual(await viewerOwners(),[path]);
     await reportBtn('Close').click();await btn('Home').click();await checkSummary(count);
     (record.scoped ||= {})[kind]={owner:path,countOnMultiWorkspaceDay:1};
   }
@@ -178,16 +180,16 @@ export async function progressChecks({page,btn,dlg,theme,results,paints,command,
     await page.evaluate(()=>window.dispatchEvent(new Event('focus')));
     await page.waitForFunction(expected=>document.querySelector('.home .progress-panel .heat-day[aria-current="date"]')?.dataset.day===expected,day);
   }
-  await dateChange('2024-03-01');let rolling=await checkDate();
-  assert.equal(rolling[0].day,'2024-02-01');assert.equal(rolling[28].day,'2024-02-29');await checkSummary(1);
-  await dateChange('2027-01-01');rolling=await checkDate();assert.equal(rolling[0].day,'2026-12-03');
-  const before=rolling.map(r=>r.day);
-  await dateChange('2027-01-02');assert.deepEqual((await checkDate()).slice(0,29).map(r=>r.day),before.slice(1));
-  await dateChange('2027-02-08');await checkSummary(0);
+  await dateChange('2024-02-29');const leap=await checkDate();
+  assert.equal(leap[0].day,'2024-02-01');assert.equal(leap.at(-1).day,'2024-02-29');await checkSummary(1,'February');
+  await dateChange('2024-03-01');await checkSummary(0,'March');
+  await dateChange('2027-01-01');const january=await checkDate();assert.equal(january[0].day,'2027-01-01');
+  await dateChange('2027-01-02');assert.deepEqual(await checkDate(),january);
+  await dateChange('2027-02-08');await checkSummary(0,'February');
   for(const scheme of ['Classic Light','Classic Dark']){
     await theme(scheme);await shot('progress-empty-compact-'+(scheme==='Classic Light'?'light':'dark'),root);
   }
-  record.calendarBoundaries={leapDate:'2024-02-29',nextDayShift:1,newYearStart:'2026-12-03',emptyDates:30};
+  record.calendarBoundaries={leapDate:'2024-02-29',nextDayShift:0,newYearStart:'2027-01-01',emptyDates:28};
   await resetClock();await page.evaluate(()=>window.dispatchEvent(new Event('focus')));await checkSummary(count);
   await page.setViewportSize({width:540,height:820});
   await theme('Classic Dark','Compact','Extra large');await command('Expand Progress');

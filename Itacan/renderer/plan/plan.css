@@ -120,7 +120,11 @@ button:disabled > .plan-task-identity :is(.icon,.plan-item-caption > span) {opac
   --plan-row-padding:2px;
   .plan-compact-list.has-overflow {scrollbar-gutter:stable both-edges;}
   .plan-card-body {margin-block-start:0;gap:var(--related-gap);grid-template-columns:minmax(0,1fr);}
-  .plan-card-note {text-align:center;margin-block-start:var(--s2);}
+  .plan-card-note {
+    text-align:center;
+    margin-block-start:var(--s2);
+    font:var(--type-section);
+  }
   .plan-card-items {
     border:var(--surface-frame-width) solid var(--line);border-radius:var(--control-radius);
     background:var(--card);padding:var(--separator-width) var(--s2);grid-template-columns:minmax(0,1fr);

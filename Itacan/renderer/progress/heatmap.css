@@ -1,26 +1,41 @@
-/* Home's tracks allocate the panel. These controls affect only the visualization. */
+/* Compact Progress on all three dashboards. See docs/ui.md for adjustment paths. */
 :root {
   --progress-square-max:68px;
   --progress-square-gap:var(--s2);
   --progress-square-radius:var(--control-radius);
   --progress-grid-align:center;
+  --progress-weekday-font:var(--type-meta);
+  --progress-weekday-color:var(--muted);
+  --progress-weekday-clearance:var(--s2);
   --progress-summary-clearance:var(--s3);
+  --progress-summary-font:var(--type-meta);
+  --progress-summary-color:var(--muted);
+  /* Shared day states, then independent annual geometry. */
   --progress-today-stroke:2px;
+  --progress-future-intensity:40%;
   --annual-square-min:9px;
   --annual-square-max:none; /* Set a length to cap the width-driven square. */
   --annual-square-gap:1px;
 }
 .heatmap {min-inline-size:0;}
-.heat-days {display:grid;grid-auto-flow:column;}
-.heatmap[data-period="rolling"] {
-  /* The enclosing plot has the remaining height after the centered summary. */
-  --square-side:max(1px,min(var(--progress-square-max),calc((100cqi - 5 * var(--progress-square-gap)) / 6),
-    calc((100cqb - 4 * var(--progress-square-gap)) / 5)));
+.heat-days {display:grid;}
+.heatmap[data-period="monthly"] {
+  display:grid;row-gap:var(--progress-weekday-clearance);
+  font:var(--progress-weekday-font);
+  /* The plot already excludes the summary. Reserve one heading line and size
+     for six weeks, but let the real weeks alone determine the block height. */
+  --square-side:max(1px,min(var(--progress-square-max),calc((100cqi - 6 * var(--progress-square-gap)) / 7),
+    calc((100cqb - 1lh - var(--progress-weekday-clearance) - 5 * var(--progress-square-gap)) / 6)));
 }
-.heatmap[data-period="rolling"] .heat-days {
-  grid-template-rows:repeat(5,var(--square-side));grid-template-columns:repeat(6,var(--square-side));
+.heatmap[data-period="monthly"] :is(.heat-weekdays,.heat-days) {
+  display:grid;grid-template-columns:repeat(7,var(--square-side));
   gap:var(--progress-square-gap);
 }
+.heatmap[data-period="monthly"] .heat-weekdays {
+  color:var(--progress-weekday-color);justify-items:center;white-space:nowrap;
+}
+.heatmap[data-period="monthly"] .heat-days {grid-auto-rows:var(--square-side);}
+.heatmap[data-period="monthly"] .heat-day {border-radius:var(--progress-square-radius);}
 .heatmap[data-period="annual"] {
   --weekday-width:3ch;
   --label-gap:var(--s2);
@@ -39,11 +54,11 @@
 .heat-months,.heatmap[data-period="annual"] .heat-days {grid-template-columns:repeat(var(--heat-columns),var(--square-side));column-gap:var(--annual-square-gap);}
 .heat-months {grid-column:2;display:grid;color:var(--muted);}
 .heat-months small {line-height:1;}
-.heat-weekdays,.heatmap[data-period="annual"] .heat-days {grid-template-rows:repeat(7,var(--square-side));row-gap:var(--annual-square-gap);}
-.heat-weekdays {display:grid;grid-column:1;color:var(--muted);align-items:center;}
+.heatmap[data-period="annual"] :is(.heat-weekdays,.heat-days) {grid-template-rows:repeat(7,var(--square-side));row-gap:var(--annual-square-gap);}
+.heatmap[data-period="annual"] .heat-days {grid-auto-flow:column;}
+.heatmap[data-period="annual"] .heat-weekdays {display:grid;grid-column:1;color:var(--muted);align-items:center;}
 .heat-weekdays small {line-height:1;}
 .heat-day {min-width:0;min-height:0;border:0;padding:0;--heat-fill:var(--heat-0);background:var(--heat-fill);border-radius:1px;}
-.heatmap[data-period="rolling"] .heat-day {border-radius:var(--progress-square-radius);}
 .heat-day[data-level="1"] {--heat-fill:var(--heat-1);}
 .heat-day[data-level="2"] {--heat-fill:var(--heat-2);}
 .heat-day[data-level="3"] {--heat-fill:var(--heat-3);}
@@ -51,4 +66,4 @@
 .heat-day[aria-current="date"] {box-shadow:inset 0 0 0 var(--progress-today-stroke) var(--accent-indicator);}
 .heat-day[aria-disabled="false"]:hover {outline:1px solid var(--accent-indicator);outline-offset:-1px;cursor:pointer;}
 .heat-day:focus-visible {outline:2px solid var(--focus-ring);outline-offset:-3px;}
-.heat-day:disabled {opacity:1;background:color-mix(in srgb,var(--heat-fill) 40%,var(--panel));}
+.heat-day:disabled {opacity:1;background:color-mix(in srgb,var(--heat-fill) var(--progress-future-intensity),var(--panel));}

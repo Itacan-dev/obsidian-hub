@@ -9,7 +9,7 @@ import reporting from '../../contracts/report-evidence.cjs';
 export {eventLabel} from './report-card.js';
 export const localDay = (date=new Date()) => date.toLocaleDateString('sv-SE');
 function reportDate(day) {
-  const full=new Date(day+'T12:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  const full=new Date(day+'T00:00:00Z').toLocaleDateString('en-GB',{timeZone:'UTC',day:'numeric',month:'long',year:'numeric'});
   const date=el('time','report-date',full);
   date.dateTime=day;
   return date;
@@ -68,6 +68,13 @@ const ratingTitles={
   Resources:['No work','Showed up','Meaningful engagement','Substantial engagement','Major engagement']
 };
 
+// Only an explicit creation command can start a card without activity or a
+// previous report. Finish Plan and exit retain their existing offers.
+export async function createProgressReport(ctx,scope,day) {
+  if(!day)await ctx.reloadWork();
+  return progressEditor(ctx,day || localDay(),scope,{manual:true,chooseDay:!day});
+}
+
 export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
   const body=el('div','report-body'),cards=el('div','report-cards'),rows=new Map();
   body.append(cards);
@@ -121,25 +128,65 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
     note.oninput=update;
     content.append(controls.element,note,work);cards.append(card);
   }
+  let picker,selection='';
+  function chooseWorkspace(available,initial) {
+    if(!picker){
+      selection=initial || '';
+      picker=field(body,'Workspace','select','',[]);
+      body.prepend(picker.parentElement);
+      picker.onchange=async()=>{
+        const previous=rows.get(selection),next=picker.value;
+        if(previous && changed(previous) && !await confirmAction('Discard report edits?',
+          'The unsaved changes for '+selection+' will be discarded.','Discard edits',{destructive:true})){
+          picker.value=selection;
+          return;
+        }
+        if(previous){rows.delete(selection);previous.card.remove();}
+        selection=next;
+        refreshRows();
+      };
+    }
+    const owners=[...available.keys()];
+    if(picker.length!==owners.length+1 || owners.some((owner,i)=>picker.options[i+1].value!==owner)){
+      const prompt=new Option('Choose a workspace','');
+      prompt.disabled=true;
+      picker.replaceChildren(prompt,...owners.map(owner=>new Option(owner,owner)));
+      picker.value=available.has(selection)?selection:'';
+    }
+    picker.parentElement.hidden=false;
+  }
   function refreshRows() {
-    const events=recorded();
-    const available=workspaces(ctx);
+    const available=new Map(workspaces(ctx)
+      .filter(w=>(!scope || w.path===scope) && (!options.pending || options.pending.includes(w.path)))
+      .map(w=>[w.path,w]));
+    const events=recorded().filter(e=>available.has(e.owner));
     const reports=projectReports(visibleReports(ctx),scope).byDay.get(day) || [];
-    const live=reports.filter(r=>!isArchivedReport(r));
-    const eligible=new Set([...live.map(r=>r.owner),...events.map(e=>e.owner)]);
-    for (const owner of [options.current,...eligible]) {
-      if (!eligible.has(owner) || scope && owner!==scope || options.pending && !options.pending.includes(owner)) continue;
-      const workspace=available.find(w=>w.path===owner);
-      if (workspace && !rows.has(owner)) add(workspace,live.find(r=>r.owner===owner));
+    const live=new Map(reports.filter(r=>!isArchivedReport(r) && available.has(r.owner)).map(r=>[r.owner,r]));
+    // On a quiet day the Home creation field switches a single card. Edit
+    // still opens all eligible saved reports together.
+    const choose=options.manual && !scope && !events.length && available.size>0;
+    const eligible=new Set();
+    if(choose){
+      chooseWorkspace(available,live.keys().next().value);
+      if(available.has(selection))eligible.add(selection);
+    }else{
+      if(picker)picker.parentElement.hidden=true;
+      if(options.manual && available.has(scope))eligible.add(scope);
+      for(const owner of live.keys())eligible.add(owner);
+      for(const event of events)eligible.add(event.owner);
+    }
+    for (const owner of eligible) {
+      if (!rows.has(owner)) add(available.get(owner),live.get(owner));
     }
     for (const row of rows.values()) {
       if (!eligible.has(row.owner) && !changed(row)) {
         rows.delete(row.owner);row.card.remove();
       } else row.refreshEvidence(events);
     }
-    empty.hidden=rows.size>0;
+    empty.hidden=choose || rows.size>0;
+    update();
   }
-  const empty=el('p','empty','No recorded work or saved progress reports for this date.');
+  const empty=el('p','empty',options.manual?'No workspace is available.':'No recorded work or saved progress reports for this date.');
   body.append(empty);refreshRows();
   const actions=options.pending?[{label:'Keep working',value:false},{label:'Close without reporting',value:true}]:[{label:'Cancel',value:false}];
   actions.push({label:options.pending?'Save and close':'Save progress',primary:true,value:true,run:async()=>{

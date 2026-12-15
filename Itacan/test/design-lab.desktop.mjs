@@ -176,12 +176,12 @@ try {
     for (let level=0;level<=4;level++) {
       const cell=specimen.locator('.heat-day[data-level="'+level+'"]').first();
       const day=await cell.getAttribute('data-day');
-      const label=level ? 'Field station '+level : 'No progress recorded';
+      const label=level ? 'Field station '+level : 'Create progress report';
       assert.ok((await cell.getAttribute('aria-label')).includes(day));
       assert.ok((await cell.getAttribute('aria-label')).includes(label));
       await cell.press('Enter');
       assert.ok(await cell.evaluate(node=>node.matches(':focus-visible') && getComputedStyle(node).outlineStyle==='solid'));
-      assert.ok((await specimen.getByRole('status').textContent()).includes(level ? level+'/4' : label));
+      assert.ok((await specimen.getByRole('status').textContent()).includes(level ? level+'/4' : 'No progress recorded'));
     }
     await tab('Components');
     await capture(stem+'-components');
@@ -399,7 +399,7 @@ try {
   await name.fill('Field notes');
   await button('Save').click();
   await page.getByRole('alert').filter({hasText:'A note with this name already exists.'}).waitFor();
-  assert.ok(await page.getByLabel('Observations').evaluate(node=>node.scrollHeight>node.clientHeight));
+  assert.ok(await page.getByLabel('Observations',{exact:true}).evaluate(node=>node.scrollHeight>node.clientHeight));
   await capture('light-dialog-error');
   await page.keyboard.press('Escape');
   assert.ok(await trigger.evaluate(node=>node===document.activeElement));

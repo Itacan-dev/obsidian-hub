@@ -1,5 +1,7 @@
 # Phase 7.5 · Progress reports
 
+The [monthly Progress amendment](../../monthly-progress/README.md) supersedes the original compact range and manual entry rules. The evidence below retains the Phase 7.5 results.
+
 ## Final Product approval
 
 Product approved the report editor, viewer, offer behavior and reference dimensions. The final refinement promotes the right-aligned date and keeps the reflection editable at zero. In both Classic themes the date measured 16 px at weight 700 and ended flush with its title region. A reversible local trial reached 21 px. All five ratings toggled to unset with the reflection intact. Cancel preserved the saved row. Explicit Save persisted zero, an unrated reflection and finally removal of the emptied row. Historical evidence matched throughout the edit and the date chooser opened the requested day. [Light viewer](refinement/light-viewer.png) · [Dark viewer](refinement/dark-viewer.png) · [Light zero rating](refinement/light-zero.png) · [Dark zero rating](refinement/dark-zero.png) · [Measurements](refinement/results.json) · [Focused driver](refinement/review.mjs)

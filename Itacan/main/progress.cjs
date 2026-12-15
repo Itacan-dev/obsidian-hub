@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const { today } = require('./plan.cjs');
+const { validDay } = require('../contracts/calendar-time.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
 const { isArchivedReport, recordedWork, snapshot } = require('../contracts/report-evidence.cjs');
 
@@ -45,10 +46,10 @@ async function saveReports(state, {day,entries}, library) {
   if (entries.some(entry=>!oathAllows(state,entry.owner))) {
     throw Error('This report includes a workspace outside the active Oath.');
   }
-  const date = new Date(day+'T12:00:00');
-  if (!/^\d{4}-\d\d-\d\d$/.test(day) || today(date)!==day || day>today()) throw Error('Choose today or an earlier date.');
+  const current=today();
+  if (!validDay(day) || day<'0001-01-01' || day>current) throw Error('Choose today or an earlier date.');
   const reports = state.reports ||= [];
-  const isToday=day===today();
+  const isToday=day===current;
   let recorded;
   const owners=new Set();
   for (const {owner,score,summary,expected} of entries) {
@@ -60,7 +61,12 @@ async function saveReports(state, {day,entries}, library) {
     const occurrences=reports.filter(r=>r.owner===owner && r.day===day);
     const previous=occurrences.find(r=>!isArchivedReport(r));
     if ((previous?.updated || null) !== expected) throw Error('This report changed. Reopen it to review the latest version.');
-    if (!(await fs.stat(await library.resolve(owner))).isDirectory()) throw Error('The workspace is unavailable.');
+    const folder=await library.resolve(owner);
+    // On case-insensitive volumes a spelling alias must not create another
+    // report identity for the same live workspace.
+    if (!(await fs.stat(folder)).isDirectory() || library.relativePath(await fs.realpath(folder))!==owner) {
+      throw Error('The workspace is unavailable.');
+    }
     const note = summary.trim();
     if (score === null && !note) {
       if (previous) reports.splice(reports.indexOf(previous),1);
@@ -70,9 +76,7 @@ async function saveReports(state, {day,entries}, library) {
       // Editing an older snapshot, including one without evidence, never reads current activity.
       if (!previous || isToday) {
         recorded ??= recordedWork(state.activity || [],day);
-        const evidence=recorded.filter(event=>event.owner===owner).map(snapshot);
-        if (!previous && !evidence.length) throw Error('There is no recorded work for this workspace on this date.');
-        report.evidence=evidence;
+        report.evidence=recorded.filter(event=>event.owner===owner).map(snapshot);
       }
       Object.assign(report,{score,summary:note,updated:stamp});
       if (!previous) reports.push(report);

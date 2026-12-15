@@ -1,0 +1,337 @@
+{
+  "months": [
+    {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 4,
+      "slots": 28,
+      "first": "2027-02-01",
+      "last": "2027-02-28",
+      "count": 28,
+      "summary": "13 reports in February",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 5,
+      "slots": 35,
+      "first": "2027-03-01",
+      "last": "2027-03-31",
+      "count": 31,
+      "summary": "13 reports in March",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    }
+  ],
+  "sizes": [
+    {
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "width": 1440,
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.175686 0.175686 0.175686)"
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "width": 1080,
+      "panel": [
+        329,
+        424
+      ],
+      "plot": [
+        299,
+        326.96875
+      ],
+      "side": [
+        35.84375,
+        35.84375
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 19.03125,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "width": 380,
+      "panel": [
+        333,
+        476
+      ],
+      "plot": [
+        303,
+        376.71875
+      ],
+      "side": [
+        36.421875,
+        36.421875
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 21.28125,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.175686 0.175686 0.175686)"
+    }
+  ],
+  "trials": {
+    "spaced": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        321.203125
+      ],
+      "side": [
+        39.234375,
+        39.234375
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "gap": "11px",
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 14,
+      "summaryGap": 20,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    "type": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        325.703125
+      ],
+      "side": [
+        43.125,
+        43.125
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        0,
+        0
+      ],
+      "gap": "8px",
+      "radius": "6px",
+      "heading": 18.890625,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    "capped": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        31,
+        31
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "offset": [
+        -75.328125,
+        -39.203125
+      ],
+      "gap": "8px",
+      "radius": "9px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 4px inset",
+      "future": "color(srgb 0.95098 0.95098 0.95098)"
+    },
+    "restored": true
+  },
+  "zone": "Europe/Stockholm"
+}

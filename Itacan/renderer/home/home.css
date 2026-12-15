@@ -10,6 +10,7 @@
 :root {
   /* Manual Workspaces adjustment. Both headings and both galleries follow this row. */
   --workspaces-section-row:30px;
+  --workspaces-subtitle-offset:calc(var(--s1));
   --gallery-clearance:3px;
   --gallery-gap:var(--s2);
   --heading-gap:var(--s1);
@@ -38,12 +39,22 @@
 }
 .home-section.panel {scrollbar-width:thin;}
 .dashboard-panels > .home-section.panel.resources-hidden {padding-block-end:0;}
-.home-section .section-heading {block-size:var(--section-row);}
+.home-section .section-heading {
+  block-size:var(--section-row);
+  padding-inline:var(--gallery-clearance);
+}
+.home-section .section-heading > h3.type-section {
+  position:relative;
+  inset-block-start:var(--workspaces-subtitle-offset);
+}
+
 .home-section.panel > .section-heading {
   display:grid; grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
 }
 .home-section.panel > .section-heading h3 {inline-size:max-content;}
-.home-section.panel .secondary-choices {block-size:var(--section-row);}
+.home-section.panel .secondary-choices {
+  block-size:calc(var(--section-row) - var(--s1));
+}
 .home-section.panel > .section-heading.stacked {
   grid-template-columns:minmax(0,1fr); grid-template-rows:repeat(2,var(--section-row));
   block-size:auto; gap:0 var(--s4);
@@ -64,7 +75,8 @@
   grid-auto-flow:column; grid-auto-columns:var(--project-column);
   grid-template-rows:var(--project-card-height);
   block-size:calc(var(--project-card-height) + 2 * var(--gallery-clearance));
-  margin-block-end:calc(var(--gallery-gap) - var(--gallery-clearance));
+  margin-block-start:calc(var(--gallery-gap) - var(--gallery-clearance));
+  margin-block-end:calc(var(--heading-gap) - var(--gallery-clearance));
 }
 @container dashboard (max-width:1000px) {
   .project-grid {--compact-panel:100cqi;}
@@ -188,5 +200,5 @@ button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 
 }
 .resource-grid .card-title {inline-size:max-content;}
 .home-section > .home-section {
-  border-block-start:var(--separator-width) solid var(--line);
+  border-block-start:var(--separator-width) solid transparent;
 }

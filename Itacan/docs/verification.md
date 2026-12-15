@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Monthly Progress and manual reports · 15 December 2026
+
+The [focused Electron check](../test/progress.desktop.mjs) supersedes the earlier rolling-grid and activity-required checks. It measures four, five and six weeks at identical dimensions and verifies both orientations, manual saves, existing reports, scope, Oaths, historical edits, revision retry and restoration of the production styling controls. [Screenshots and measurements](monthly-progress/README.md) · [Summary tests](../test/progress-view.test.mjs) · [Writer tests](../test/work.test.mjs)
+
 ## Scrollbars · 15 December 2026
 
 [SCROLL-01 implementation and evidence](scrollbars/README.md) records the approved scope, real Home comparisons against the [investigation baseline](scrollbars/investigation/Evidence.md), thresholds, scaled rendering, native input, shared windows and retained exceptions. The [Windows proof](scrollbars/platform.md) separates actual development and temporary packaged startup from simulated live changes and physical-device qualification. Run the focused commands in the implementation guide after rebuilding.

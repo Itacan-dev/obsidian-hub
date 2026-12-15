@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import {agendaHeading,monthDays,moveMonth,moveDate} from '../renderer/home/agenda-dates.js';
+import {agendaHeading,moveMonth,moveDate} from '../renderer/home/agenda-dates.js';
+import {monthDays} from '../renderer/calendar/month.js';
 import {calendarProjection} from '../renderer/home/calendar-projection.js';
 import {workOperations} from '../renderer/work-operations.js';
 

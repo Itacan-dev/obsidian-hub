@@ -31,6 +31,8 @@ Production Electron panel captures use disposable Project and Resource reports. 
 
 ## Verification
 
+These measurements describe the annual refinement at the time of review. For the current compact comparison and the new empty-day action on both grids, see [monthly Progress](../monthly-progress/README.md).
+
 The production build passed. Across 18 combinations, compact Progress matched the pre-change renderer in square dimensions, row tracks, cell count, gap and report summary. Each layout expanded and collapsed through its production control. The annual list retained its vertical position and the heatmap retained its horizontal position on re-expansion. The constrained heatmap could scroll to the final column independently of the list.
 
 In each refined layout, the right arrow moved from 9 to 16 January, Enter opened the recorded day, Escape closed it, and the year controls navigated back and forward. Project and Resource lists contained only their scoped reports. The focused run recorded no uncaught renderer errors. [Baseline measurements](before.json) · [Refined measurements](after.json) · [Renderer check](review.mjs)

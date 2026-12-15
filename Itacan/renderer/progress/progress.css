@@ -1,10 +1,10 @@
 .progress-panel {overflow:hidden;}
 .progress-body {min-inline-size:0;min-block-size:0;flex:1;display:grid;gap:var(--progress-summary-clearance);}
-.progress-body[data-presentation="rolling"] {grid-template-rows:minmax(0,1fr) auto;}
+.progress-body[data-presentation="monthly"] {grid-template-rows:minmax(0,1fr) auto;}
 .progress-body[data-presentation="annual"] {grid-template-rows:auto minmax(0,1fr);gap:var(--s4);}
 .progress-plot {min-inline-size:0;min-block-size:0;}
-.progress-body[data-presentation="rolling"] .progress-plot {container-type:size;display:grid;place-items:var(--progress-grid-align);}
-.progress-summary {text-align:center;}
+.progress-body[data-presentation="monthly"] .progress-plot {container-type:size;display:grid;place-items:var(--progress-grid-align);}
+.progress-summary {text-align:center;font:var(--progress-summary-font);color:var(--progress-summary-color);}
 .progress-reports {overflow:auto;min-block-size:0;scrollbar-gutter:stable;}
 .progress-years {justify-content:center;}
 .progress-row {display:grid;gap:2px;border-top:var(--separator-width) solid var(--line);padding:var(--list-row-padding) 0;overflow-wrap:anywhere;}
@@ -21,6 +21,7 @@
   --report-reflection-height:60px;
 }
 .report-date {font:var(--report-date-font);}
+.report-body > .field:not([hidden]) + .report-cards:not(:empty) {margin-block-start:var(--report-card-gap);}
 .report-cards,.report-card-content,.report-evidence-section {display:grid;grid-template-columns:minmax(0,1fr);}
 .report-cards {gap:var(--report-card-gap);}
 .report-card {min-width:0;padding:var(--report-inset);background:var(--card);}

@@ -33,12 +33,12 @@ try {
   const paints=()=>page.evaluate(async()=>{await document.fonts.ready;await new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));});
   async function toggle(open){
     await button((open?'Expand':'Collapse')+' Progress').press('Enter');
-    await panel.locator('[data-period="'+(open?'annual':'rolling')+'"]').waitFor();
+    await panel.locator('[data-period="'+(open?'annual':'monthly')+'"]').waitFor();
     await page.waitForFunction(()=>!document.querySelector('[data-panel-moving],.panel-motion-copy,.panel-motion-slot'));await paints();
   }
   const compact=()=>plot.evaluate(h=>{
     const d=h.querySelector('.heat-days'),c=d.querySelector('button').getBoundingClientRect();
-    return {period:h.dataset.period,count:d.children.length,rows:getComputedStyle(d).gridTemplateRows,side:c.width,height:c.height,gap:getComputedStyle(d).gap,
+    return {period:h.dataset.period,count:d.querySelectorAll('button').length,rows:getComputedStyle(d).gridTemplateRows,side:c.width,height:c.height,gap:getComputedStyle(d).gap,
       summary:h.closest('.progress-body').querySelector('.progress-summary').textContent};
   });
   const measure=()=>plot.evaluate(h=>{
@@ -62,10 +62,10 @@ try {
       for(const [kind,width,height] of [['ordinary',1440,940],['wide',2100,1080],['constrained',480,720]]){
         const id=[scope,scheme,kind].join('-');
         await page.setViewportSize({width,height});await paints();
-        const rolling=await compact();assert.equal(rolling.period,'rolling');assert.equal(rolling.count,30);
-        if(previous)assert.deepEqual(rolling,previous[id].rolling,id+' compact baseline');
+        const monthly=await compact();assert.equal(monthly.period,'monthly');assert.equal(monthly.count,31);
+        assert.equal(monthly.side,monthly.height);assert.equal(monthly.rows.split(' ').length,5);
         await toggle(true);await plot.evaluate(h=>h.scrollLeft=0);
-        const m=await measure();samples[id]={width,height,theme,textSize,rolling,...m};
+        const m=await measure();samples[id]={width,height,theme,textSize,monthly,...m};
         assert.ok(m.square&&m.monthsAligned&&m.rows===7,id);assert.equal(m.rowGap,'1px');assert.equal(m.columnGap,'1px');
         assert.ok(m.listHeight>=100&&m.listScrollRange>0,id+' scrolling list');
         if(stage==='after'){
@@ -102,7 +102,7 @@ try {
         }
         await list.evaluate(l=>l.scrollTop=142);await plot.evaluate(h=>h.scrollLeft=64);
         const top=await list.evaluate(l=>l.scrollTop),left=await plot.evaluate(h=>h.scrollLeft);
-        await toggle(false);assert.deepEqual(await compact(),rolling);
+        await toggle(false);assert.deepEqual(await compact(),monthly);
         await toggle(true);assert.equal(await list.evaluate(l=>l.scrollTop),top);assert.equal(await plot.evaluate(h=>h.scrollLeft),left);
         await toggle(false);
       }

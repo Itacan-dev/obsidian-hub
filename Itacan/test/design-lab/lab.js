@@ -104,9 +104,6 @@ for (let i=0;i<365;i++) {
   if (score) reports.push({day:new Date(Date.UTC(2025,0,1+i)).toISOString().slice(0,10),score,owner:'Field station'});
 }
 heatmap.refresh(2025,'2025-12-31',projectReports(reports));
-heatmap.root.addEventListener('focusin',event=>{
-  if(event.target.matches('.heat-day[aria-disabled=true]'))selectedDay.textContent=event.target.title;
-});
 preview.append(el('strong','','Field station · 2025'),heatmap.root,selectedDay);
 data.append(activityColor,table,preview);
 updateRatios();

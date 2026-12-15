@@ -138,8 +138,8 @@ async function checkContent(){
   results.checks.preview=['text','Markdown source','image','unsupported','oversized','missing','unreadable','delayed older selection discarded','browser text select/copy, file clipboard retained, Escape collapse'];
 }
 async function reportReview(){
-  await workspace(project);const summary=page.locator('.progress-summary');assert.match(await summary.innerText(),/^2 reports/);
-  assert.equal(await page.locator('.heat-day').count(),30);
+  await workspace(project);const summary=page.locator('.progress-summary');assert.match(await summary.innerText(),/^1 report in December$/);
+  assert.equal(await page.locator('.heat-day').count(),31);
   assert.ok(await page.locator('.task-row').filter({hasText:fixture.pledge}).isVisible());
   assert.equal(await page.locator('.task-row').filter({hasText:'Catalogue seasonal observations'}).count(),0);
   const steps=page.locator('.task-row').filter({hasText:fixture.pledge}).locator('.task-row-steps');await steps.locator('summary').click();

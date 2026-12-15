@@ -1,6 +1,6 @@
 import {workOperations} from './work-operations.js';
 import {installScrollbars} from './ui/scrollbar.js';
-import { progressEditor,localDay,observeWorkspace,pendingWorkspaces,startReportSession } from './progress/report.js';
+import { createProgressReport,progressEditor,localDay,observeWorkspace,pendingWorkspaces,startReportSession } from './progress/report.js';
 import { homeView } from './home/home.js';
 import { workspaceView } from './workspace/workspace.js';
 import { Documents } from './document/buffers.js';
@@ -203,10 +203,9 @@ function allowed(path) {
   return oathScope.oathAllows(state || {},path);
 }
 tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
-  quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',async()=>{
-  await ctx.reloadWork();
-  return progressEditor(ctx,localDay(),null,{chooseDay:true,current:mode==='home'?null:screen?.owner || ctx.layout?.workspace || ctx.workspaces.lastWorkspace()});
-}),quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
+  quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',()=>
+    createProgressReport(ctx,mode==='desk'?deskWorkspaceRoute()?.workspace:ctx.dashboardWorkspace)),
+  quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
 const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());
 function deskWorkspaceRoute() {

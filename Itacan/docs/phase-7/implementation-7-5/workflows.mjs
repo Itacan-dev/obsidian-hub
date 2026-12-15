@@ -9,7 +9,7 @@ import {now,project,research,knowledge,marsh,former,today,historical,backfill,ar
 export async function workflowChecks({page,app,fixture,results,stored,btn,db,dlg,panel,cell,card,score,note,close,date,expand,disclosure,workspace,home,focused,frames,directory,askClose}) {
   const digest=v=>createHash('sha256').update(JSON.stringify(v)).digest('hex');
   const reports=async(day,owner)=>(await stored()).reports.filter(r=>r.day===day && (!owner || r.owner===owner));
-  const summary=async count=>{await panel().getByText(count+' report'+(count===1?'':'s')+' in the last 30 days',{exact:true}).waitFor();};
+  const summary=async count=>{await panel().getByText(count+' report'+(count===1?'':'s')+' in December',{exact:true}).waitFor();};
   const dayChooser=async day=>{
     await btn('Create progress report').click();await date(day);await dlg().locator('header time[datetime="'+day+'"]').waitFor();
   };
@@ -41,7 +41,7 @@ export async function workflowChecks({page,app,fixture,results,stored,btn,db,dlg
 
   for(const owner of [project,research]){
     await workspace(owner);const count=(await stored()).reports.filter(r=>r.owner===owner && !r.removed).length;await summary(count);
-    await btn('Create progress report').click();assert.equal((await ids())[0],owner);await close('Cancel');
+    await btn('Create progress report').click();assert.deepEqual(await ids(),[owner]);await close('Cancel');
     await cell(today).press('Enter');assert.deepEqual(await ids(),[owner]);await db('Edit progress').click();assert.deepEqual(await ids(),[owner]);
     await close('Cancel');assert.ok(await focused(cell(today)));await home();
   }
@@ -86,9 +86,9 @@ export async function workflowChecks({page,app,fixture,results,stored,btn,db,dlg
   await card(research).getByText('Check the chart scale',{exact:true}).waitFor();
   await note(research).fill('Rechecked the original estuary chart.');await date('2026-01-02');
   await db('Cancel').click();assert.equal(await note(research).inputValue(),'Rechecked the original estuary chart.');
-  await date('2026-01-02');await db('Discard edits').click();await dlg().getByText('No recorded work or saved progress reports for this date.').waitFor();
+  await date('2026-01-02');await db('Discard edits').click();await dlg().getByLabel('Workspace',{exact:true}).waitFor();
   assert.ok(await db('Save progress').isDisabled());await close('Cancel');assert.equal((await reports(backfill)).length,0);
-  await dayChooser(backfill);await score(research,0).press('Space');assert.ok(await note(research).isDisabled());await close('Save progress');
+  await dayChooser(backfill);await score(research,0).press('Space');assert.ok(await note(research).isEditable());await close('Save progress');
   await summary(base+3);assert.equal(await cell(backfill).getAttribute('data-level'),'0');assert.equal(await cell(backfill).getAttribute('aria-disabled'),'false');
   let saved=(await reports(backfill,research))[0];assert.ok(saved.evidence.some(e=>e.path===fixture.backFile));assert.ok(saved.evidence.some(e=>e.taskId===fixture.backTask));
   await workspace(research);await summary((await stored()).reports.filter(r=>r.owner===research && !r.removed).length);
@@ -117,8 +117,8 @@ export async function workflowChecks({page,app,fixture,results,stored,btn,db,dlg
   await close('Save progress');assert.equal((await reports(backfill,research))[0].summary,'Saved after the library returned.');
   await entry.press('Enter');await note(research).fill('');await close('Save progress');
   assert.equal(await entry.count(),0);assert.equal((await reports(backfill)).length,0);
-  assert.equal(await cell(backfill).getAttribute('aria-disabled'),'true');await compact();await summary(base+2);
-  await workspace(research);assert.equal(await cell(backfill).getAttribute('aria-disabled'),'true');
+  assert.match(await cell(backfill).getAttribute('aria-label'),/Create progress report/);await compact();await summary(base+2);
+  await workspace(research);assert.match(await cell(backfill).getAttribute('aria-label'),/Create progress report/);
   await annual();assert.equal(await panel().locator('.progress-row[data-day="'+backfill+'"]').count(),0);await compact();await home();
   results.checks.backfill={recordedPath:fixture.backFile,countWithZero:base+3,countAfterClear:base+2,explicitZero:true,unrated:true,discard:true,conflictRetry:true,failedWriteRetry:true,removedFromAnnual:true};
 

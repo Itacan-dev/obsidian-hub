@@ -23,7 +23,7 @@ export async function dashboardChecks({page,btn,command,settle,paints,shot,schem
   const view=page.locator('#view');
   const ordinary=await page.evaluate(dashboardDimensions);
   assert.equal(ordinary.tracks,'376px 460px');
-  assert.equal(ordinary.heatCells,30);assert.ok(ordinary.heatFits);
+  assert.equal(ordinary.heatCells,31);assert.ok(ordinary.heatFits);
   assert.ok(Math.abs(ordinary.projectCoverage-56)<1);
   assert.ok(ordinary.resources.every(r=>r.image[0]===r.image[1] && r.image[0]===ordinary.resources[0].image[0] && Math.max(...r.insets)-Math.min(...r.insets)<.12));
   await view.evaluate(n=>n.scrollTop=0);await shot('home');

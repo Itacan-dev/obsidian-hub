@@ -21,9 +21,9 @@ export function heatLevel(reports) {
   return Math.round(best+(4-best)*0.5*(1-others.reduce((product,score)=>product*(1-score/4),1)));
 }
 
-// Noon and calendar-date arithmetic keep local days contiguous through DST.
-export function rollingStart(today) {
-  const first=new Date(today+'T12:00:00');
-  first.setDate(first.getDate()-29);
-  return first.toLocaleDateString('sv-SE');
+const monthName=new Intl.DateTimeFormat(undefined,{calendar:'gregory',timeZone:'UTC',month:'long'});
+export function monthlySummary(reports,today) {
+  const first=today.slice(0,7)+'-01';
+  const count=reports.filter(r=>r.day>=first && r.day<=today).length;
+  return count+' report'+(count===1?'':'s')+' in '+monthName.format(new Date(first+'T00:00:00Z'));
 }

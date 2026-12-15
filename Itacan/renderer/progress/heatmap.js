@@ -1,60 +1,84 @@
 import {el,button} from '../ui/elements.js';
-import {heatLevel,rollingStart} from './report-projection.js';
+import {mondayIndex,monthDays,weekdayLabels} from '../calendar/month.js';
+import {heatLevel} from './report-projection.js';
 import './heatmap.css';
+
+const monthName=new Intl.DateTimeFormat(undefined,{calendar:'gregory',timeZone:'UTC',month:'short'});
 
 // Both layouts use the same accessible cells, intensity scale and roving keys.
 export function createHeatmap(openDay) {
   const heat=el('div','heatmap scroll-measure'),months=el('div','heat-months'),days=el('div','heat-days');
   const weekdays=el('div','heat-weekdays');
   heat.dataset.panelScroll='';
-  for (const [i,name] of ['Mon','Wed','Fri'].entries()) {
-    const label=el('small','',name);
-    label.style.gridRow=i*2+1;
-    weekdays.append(label);
-  }
   heat.append(months,weekdays,days);
-  let dateRange,rows=7,byDay;
+  let dateRange,byDay;
 
-  function refresh(year,today,projection,rolling=false,preferredDay) {
+  function dayCell(day) {
+    if(!day){
+      const gap=el('span');
+      gap.setAttribute('aria-hidden','true');
+      return gap;
+    }
+    const cell=button('',()=>openDay(day,byDay.has(day)));
+    cell.className='heat-day';cell.dataset.day=day;
+    return cell;
+  }
+  function buildMonth(first) {
+    heat.style.removeProperty('--heat-columns');
+    for(const name of weekdayLabels){
+      const label=el('span','',name.short);
+      label.setAttribute('aria-label',name.long);
+      weekdays.append(label);
+    }
+    days.replaceChildren(...monthDays(first).flat().map(dayCell));
+  }
+  function buildYear(first) {
+    for (const [i,name] of ['Mon','Wed','Fri'].entries()) {
+      const label=el('small','',name);
+      label.style.gridRow=i*2+1;
+      weekdays.append(label);
+    }
+    const fragment=document.createDocumentFragment(),date=new Date(first+'T00:00:00Z');
+    let index=mondayIndex(first);
+    for(let i=0;i<index;i++) fragment.append(dayCell(null));
+    const year=date.getUTCFullYear();
+    for(;date.getUTCFullYear()===year;date.setUTCDate(date.getUTCDate()+1)){
+      if(date.getUTCDate()===1){
+        const month=el('small','',monthName.format(date));
+        month.style.gridColumn=Math.floor(index/7)+1;
+        months.append(month);
+      }
+      index++;
+      fragment.append(dayCell(date.toISOString().slice(0,10)));
+    }
+    heat.style.setProperty('--heat-columns',Math.ceil(index/7));
+    days.replaceChildren(fragment);
+  }
+  function refresh(year,today,projection,monthly=false,preferredDay) {
     byDay=projection.byDay;
-    const first=rolling?rollingStart(today):year+'-01-01',last=rolling?today:year+'-12-31';
-    const key=first+'/'+last;
+    const key=monthly?today.slice(0,7):String(year).padStart(4,'0');
     const wasFocused=days.contains(document.activeElement);
     const selected=preferredDay || days.querySelector('[tabindex="0"]')?.dataset.day;
     if (dateRange!==key) {
       dateRange=key;
-      heat.dataset.period=rolling?'rolling':'annual';
-      heat.classList.toggle('scrollport',!rolling);
-      rows=rolling?5:7;
-      months.hidden=weekdays.hidden=rolling;
-      months.replaceChildren();
-      const fragment=document.createDocumentFragment(),start=new Date(first+'T12:00:00'),end=new Date(last+'T12:00:00');
-      let index=rolling?0:(start.getDay()+6)%7;
-      for(let i=0;i<index;i++) fragment.append(el('span'));
-      for(const date=new Date(start);date<=end;date.setDate(date.getDate()+1)){
-        const day=date.toLocaleDateString('sv-SE');
-        if(!rolling && date.getDate()===1){
-          const month=el('small','',date.toLocaleString(undefined,{month:'short'}));
-          month.style.gridColumn=Math.floor(index/7)+1;
-          months.append(month);
-        }
-        index++;
-        const cell=button('',()=>byDay.has(day) && openDay(day));
-        cell.className='heat-day';cell.dataset.day=day;
-        fragment.append(cell);
-      }
-      heat.style.setProperty('--heat-columns',Math.ceil(index/rows));
-      days.replaceChildren(fragment);
+      heat.dataset.period=monthly?'monthly':'annual';
+      heat.classList.toggle('scrollport',!monthly);
+      months.hidden=monthly;
+      months.replaceChildren();weekdays.replaceChildren();
+      if(monthly)buildMonth(key+'-01');
+      else buildYear(key+'-01-01');
     }
     let active,lastAvailable;
     for (const cell of days.querySelectorAll('.heat-day')) {
       const day=cell.dataset.day,records=byDay.get(day) || [];
       cell.dataset.level=heatLevel(records);
-      cell.title=day+' · '+(records.length?records.map(r=>r.owner+' '+(r.score??'Unrated')).join(', '):'No progress recorded');
+      cell.disabled=day>today;
+      const description=cell.disabled?'Future date · Reporting unavailable':records.length?
+        'View progress report'+(records.length>1?'s':'')+' · '+records.map(r=>r.owner+' '+(r.score??'Unrated')).join(', '):'Create progress report';
+      cell.title=day+' · '+description;
       cell.setAttribute('aria-label',cell.title);
       if (day===today) cell.setAttribute('aria-current','date'); else cell.removeAttribute('aria-current');
-      cell.disabled=day>today;
-      cell.setAttribute('aria-disabled',String(cell.disabled || !records.length));
+      cell.setAttribute('aria-disabled',String(cell.disabled));
       cell.tabIndex=-1;
       if(!cell.disabled){
         lastAvailable=cell;
@@ -73,11 +97,13 @@ export function createHeatmap(openDay) {
     e.target.tabIndex=0;
   });
   days.onkeydown=e=>{
-    const offsets={ArrowDown:1,ArrowUp:-1,ArrowRight:rows,ArrowLeft:-rows};
+    const monthly=heat.dataset.period==='monthly';
+    const offsets=monthly?{ArrowDown:7,ArrowUp:-7,ArrowRight:1,ArrowLeft:-1}:{ArrowDown:1,ArrowUp:-1,ArrowRight:7,ArrowLeft:-7};
     if(!(e.key in offsets))return;
     e.preventDefault();
     const cells=[...days.querySelectorAll('button:enabled')];
-    cells[Math.max(0,Math.min(cells.length-1,cells.indexOf(e.target)+offsets[e.key]))]?.focus();
+    const index=cells.indexOf(e.target)+offsets[e.key];
+    cells[monthly?index:Math.max(0,Math.min(cells.length-1,index))]?.focus();
   };
   return {root:heat,refresh,activeDay:()=>days.querySelector('[tabindex="0"]')?.dataset.day};
 }

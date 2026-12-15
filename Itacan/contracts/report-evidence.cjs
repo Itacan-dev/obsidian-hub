@@ -1,4 +1,4 @@
-// Only actions recorded by the task, document and workspace writers can seed a report.
+// Only actions recorded by the task, document and workspace writers can supply evidence.
 const actions = new Set(['task','step','created','edited','renamed','moved','deleted','project-created','project-renamed','project-deleted']);
 
 const isArchivedReport = report => !!(report.removed || report.removedWorkspace);

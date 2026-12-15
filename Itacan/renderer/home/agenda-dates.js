@@ -1,4 +1,5 @@
 import calendarTime from '../../contracts/calendar-time.cjs';
+import {mondayIndex} from '../calendar/month.js';
 
 const weekday=new Intl.DateTimeFormat('en-GB',{weekday:'long',timeZone:'UTC'});
 const month=new Intl.DateTimeFormat('en-GB',{month:'short',timeZone:'UTC'});
@@ -17,20 +18,6 @@ export function agendaHeading(day,today) {
   const name=weekday.format(date);
   if(delta>=2 && delta<=6)return name;
   return name+', '+date.getUTCDate()+' '+month.format(date)+(day.slice(0,4)===today.slice(0,4)?'':' '+day.slice(0,4));
-}
-
-// Civil arithmetic uses UTC components so a device offset or DST gap cannot
-// shift a weekday. Weeks start on Monday, as in the annual Progress grid.
-const mondayIndex=day=>(new Date(utcDay(day)).getUTCDay()+6)%7;
-export function monthDays(first){
-  const end=new Date(utcDay(first));
-  end.setUTCMonth(end.getUTCMonth()+1,0);
-  const count=end.getUTCDate(),skip=mondayIndex(first);
-  return Array.from({length:Math.ceil((skip+count)/7)},(_,week)=>
-    Array.from({length:7},(_,column)=>{
-      const offset=week*7+column-skip;
-      return offset<0 || offset>=count ? null : calendarTime.shiftDay(first,offset);
-    }));
 }
 
 export function moveMonth(day,amount){
