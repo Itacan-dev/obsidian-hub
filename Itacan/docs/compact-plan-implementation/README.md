@@ -1,6 +1,6 @@
 # Compact Home Plan · production review
 
-**15 December 2026 · local working tree**  
+**15 December 2026 · local working tree**\
 [Open the screenshot gallery](Review.html) · [Full Home](evidence/home-full.png) · [Product decisions](decisions.md) · [Measurements](evidence/measurements.json) · [Regression results and bundle hashes](evidence/regressions.json)
 
 **CP-01 B** reserves “See upcoming plans” for a strictly later start today. **CP-02 A** leaves only “Nothing else scheduled today” after the last finished preview closes. Tomorrow’s bookings change neither the open day nor the earlier-only day. The header keeps + and Expand. The expanded browser retains Planner.

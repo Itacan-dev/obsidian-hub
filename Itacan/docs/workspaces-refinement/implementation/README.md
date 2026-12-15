@@ -1,6 +1,6 @@
 # Workspaces · local implementation review
 
-**13 December 2026 · Awaiting visual and functional acceptance**  
+**13 December 2026 · Awaiting visual and functional acceptance**\
 [Open the six comparison sheets](Gallery.html) · [Before](before.png) · [Candidate](future.png) · [Recovered column](recovered.png) · [Full dashboard](home-1440Dark.png)
 
 R1, R2 and R3 are approved. No publication or push. The implementation uses the ordinary Itacan checkout on `implementation/workspaces-refinement`, based on `547a55e366f188731a3b09968d634e2eaeacd15c`. [Decisions](../investigation/Decisions.md) · [Plan](../implementation-plan.md) · [Scoped amendments](../convention-amendments.md) · [Registry](../../ui-conventions.md#workspaces-refinement--13-december-2026) · [Manual guide](../../ui.md#adjust-the-phase-51-dashboard) · [Architecture](../../design-system.md) · [Verification](../../verification.md)

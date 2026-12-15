@@ -2,7 +2,7 @@
 
 [Local implementation and verification](implementation/README.md) · Final visual and functional approval pending.
 
-**Approved scope · local implementation · 13 December 2026**  
+**Approved scope · local implementation · 13 December 2026**\
 [Binding Product decisions](investigation/Decisions.md) · [Measured constraints](geometry.md) · [Batch plan](implementation-plan.md)
 
 R1–R3 are approved. Apply these amendments with the corresponding owners in the [registry](../ui-conventions.md), [design system](../design-system.md), [manual adjustment guide](../ui.md) and [verification guide](../verification.md). Historical phase evidence retains its original measurements.

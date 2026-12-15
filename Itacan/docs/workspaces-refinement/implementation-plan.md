@@ -2,7 +2,7 @@
 
 [Local implementation and verification](implementation/README.md) · Final visual and functional approval pending.
 
-**13 December 2026 · Approved sequence · Local implementation**  
+**13 December 2026 · Approved sequence · Local implementation**\
 [Current decisions](investigation/Decisions.md) · [Geometry and input report](geometry.md) · [Convention amendments](convention-amendments.md)
 
 Product approved R1–R3 and authorized B0–B5. Publication and push require final visual and functional approval. Use the existing standalone checkout, a checked baseline, disposable profiles and verified copies of the populated library. Leave unrelated modifications alone. No new settings, migration, dashboard redesign or Obsidian dependency.

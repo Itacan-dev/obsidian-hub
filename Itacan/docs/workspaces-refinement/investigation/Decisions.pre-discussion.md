@@ -2,7 +2,7 @@
 
 # Workspaces · product decision register
 
-**13 December 2026 · Open for Product review · 20 pending decisions**  
+**13 December 2026 · Open for Product review · 20 pending decisions**\
 [Investigation and source map](README.md) · [Home baseline](evidence/home-row.png) · [Prototype replay](evidence/prototype.json) · [Standalone input](evidence/interaction.json)
 
 Use this file to record approval. Each question is independently decidable. Option A is recommended for each question. Record the chosen letter or replacement wording, date and conditions under that ID. A recommendation, illustration or calculation grants no implementation authority. If a parent choice changes, revisit the dependent numbers before treating them as approved.

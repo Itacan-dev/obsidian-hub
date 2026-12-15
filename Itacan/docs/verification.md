@@ -1,5 +1,23 @@
 # Itacan verification
 
+## Standalone publication checks for 15 December 2026
+
+The clean candidate `12cf7ff` descends from `c19a50c`. The publication request supersedes earlier instructions to hold the local work for review. Dated reviews retain their original scope and approval status. The [Planner focus issue](compact-plan-implementation/README.md#known-issue) remains open for technical evaluation.
+
+The Desk selector and checkbox commits were replayed with a no-reply address. Two checkbox host records omit machine-specific paths and process IDs. Older investigation references correspond to the following revisions in this history.
+
+| Work | Original | Publication |
+|---|---|---|
+| Desk selector and verification | `9f2a1a0`, `547a55e` | `d0f50b5`, `816274d` |
+| Checkbox decisions and shared control | `c7720ba`, `2d664ad` | `35703e0`, `0425240` |
+| Task checks, passive markers and verification | `8f13295`, `7322e14`, `8ddb710` | `9ec377b`, `b8c0eaa`, `688239e` |
+
+Workspaces (`d9783df`) supplies the Home baseline for adaptive task associations (`7e58bcd`). The [comparison helper](task-association-routes/implementation/baseline.mjs) reproduced the investigation JavaScript and CSS hashes after compact Plan integration (`1c71308`). Shared guidance follows in `12cf7ff`.
+
+With unrelated local files set aside and a clean Git status, the production build matched all three [recorded bundle hashes](compact-plan-implementation/evidence/regressions.json). All 171 Node tests passed. The 27 desktop runs listed in that record, the 18-group compact Plan suite and the preset save, navigation and manuscript suites passed. The [offline checkbox verifier](checkboxes/verification/verify.mjs) checked 12 reports, 11 views at two widths with both themes and 84 local links.
+
+## Feature verification
+
 **Compact Home Plan · 15 December 2026.** [Production review](compact-plan-implementation/README.md) · [Actual-size gallery](compact-plan-implementation/Review.html) · [CP-01 B and CP-02 A](compact-plan-implementation/decisions.md). Run `node scripts/build.mjs`, `node --test test/*.test.mjs` and `node test/compact-plan.desktop.mjs` from Itacan. Append `--evidence` to the last command to regenerate the captures and measurements in the implementation folder. Check both day outcomes with and without tomorrow, stale triggers, protected access, handoff, keyboard return, body overflow and header transitions. The [earlier investigation](compact-plan-investigation/Review.md) remains dated evidence.
 
 **Adaptive task associations · 15 December 2026.** [Production comparisons](task-association-routes/implementation/Review.html) · [Decision coverage, timings and limitations](task-association-routes/implementation/README.md) · [Regression results](task-association-routes/implementation/evidence/regressions.json). From `Itacan` build with `node scripts/build.mjs`. Run `node docs/task-association-routes/implementation/regression.mjs` for the domain suite, desktop regressions and two-theme captures. Run `node test/task-association-performance.mjs docs/task-association-routes/implementation/evidence/performance.json` separately, then the [assembly and verification steps](task-association-routes/implementation/README.md#reproduction). Preserve the earlier investigation and its fixed source manifest.

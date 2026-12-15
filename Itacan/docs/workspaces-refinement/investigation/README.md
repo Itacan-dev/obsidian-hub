@@ -1,6 +1,6 @@
 # Workspaces · layout investigation
 
-**13 December 2026 · Standalone Itacan · Investigation only**  
+**13 December 2026 · Standalone Itacan · Investigation only**\
 [Product decisions](Decisions.md) · [Measured geometry](evidence/geometry.json) · [Input and state traces](evidence/interaction.json) · [Boundary checks](evidence/supplement.json)
 
 **The limiting case is two rows with Resources closed.** At 1440 × 1000 the open layout finishes with 38 px below its Resource faces. Closing it asks for 462 px inside a 460 px frame. Windows then allocates a 15 px scrollbar for just 2 px of travel, narrows every Project by 5 px and shifts the status group left. The two horizontal lanes also reserve space when empty. Reclaim those allowances before sizing the cards. Shrinking the panel in isolation would increase overflow.

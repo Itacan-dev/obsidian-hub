@@ -1,6 +1,6 @@
 # Workspaces · supplementary geometry and input trials
 
-**13 December 2026 · Planning evidence for the [reconciled register](investigation/Decisions.md)**  
+**13 December 2026 · Planning evidence for the [reconciled register](investigation/Decisions.md)**\
 [Proposed amendments](convention-amendments.md) · [Verification plan](implementation-plan.md) · [Original measurements](investigation/README.md)
 
 **At 1440 × 980, 100% and Comfortable density, the common Project face measured 283.77 × 121 px.** The 376 px compact panel fits two such rows exactly. With Resources open it fits one row and a 108 px Resource strip. Expansion fits four of the same Projects across. These results depend on the design inputs and frame geometry. Do not copy the resulting dimensions into fixed CSS.
@@ -24,7 +24,7 @@ The geometry `gaps` tuple records Projects heading → face, Project x/y, Resour
 
 Use **L** for the ordinary compact allocation, **M** for its header end from the outside, **S** for the common effective subsection row, **T** for heading-to-face clearance, **G** for row gap, **K** for allocated grid-to-rule clearance, **B** for separator stroke, **E** for outer bottom frame. The first 52 includes the top edge, 6 top inset, 36 header line, 4 above, 1 rule, 4 below. Count the lower edge once.
 
-`P = (L − M − 2S − T − G − K − B − E) / 2`  
+`P = (L − M − 2S − T − G − K − B − E) / 2`\
 `P = (376 − 52 − 60 − 4 − 8 − 8 − 1 − 1) / 2 = 121`
 
 The illustrative 121.5 would put 243 px of Projects into a **242 px** space. Omitting the last edge would repeat the small vertical-overflow defect. The closed Resources row uses its full 30 including centered subtitle and disclosure. The ordinary 14 bottom inset is explicitly removed here only. There is no 12 px upper padding or extra 15 px footer.
