@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="968" height="282" viewBox="0 0 968 282" role="img" aria-labelledby="title desc">
+<title id="title">Project status, selected appearance</title>
+<desc id="desc">Classic Light and Dark. Current 257 by 36 solid fill, proposed A and B at 233 by 30. A retains a tint. B uses the normal surface. Both keep an indicator frame and accent text.</desc>
+<rect width="968" height="282" rx="8" fill="#141820"/>
+<g font-family="Segoe UI, system-ui, sans-serif">
+<text x="24" y="29" fill="#e2e8f0" font-weight="600" font-size="16">Project status  /  Resting selection</text>
+<text x="946" y="29" text-anchor="end" fill="#c1ccdc" font-size="13">Schematic · Proposed treatments pending approval</text>
+<text x="180" y="64" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">Current · solid fill</text>
+<text x="480" y="64" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">A · tint and frame</text>
+<text x="780" y="64" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">B · neutral and frame</text>
+<rect x="14" y="76" width="940" height="82" fill="#f6f6f6"/>
+<g transform="translate(51.5 98)">
+<rect x=".5" y=".5" width="256" height="35" rx="5.5" fill="#fff" stroke="#e2e2e2"/>
+<path d="M81.5 .5 H6 Q.5 .5 .5 6 V30 Q.5 35.5 6 35.5 H81.5 Z" fill="#8254e8" stroke="#7850cb"/>
+<path d="M165.5 .5 V35.5" stroke="#e2e2e2"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#fff" x="41" y="22.5">Active (3)</text>
+<text fill="#222" x="124" y="22.5">Future (4)</text>
+<text fill="#222" x="211.5" y="22.5">Shelved (0)</text>
+</g></g>
+<g transform="translate(363.5 101)">
+<rect x=".5" y=".5" width="232" height="29" rx="5.5" fill="#fff" stroke="#e2e2e2"/>
+<path d="M73.5 .5 H6 Q.5 .5 .5 6 V24 Q.5 29.5 6 29.5 H73.5 Z" fill="#efebfa" stroke="#7850cb"/>
+<path d="M149.5 .5 V29.5" stroke="#e2e2e2"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#6540bd" x="37" y="19.5">Active (3)</text>
+<text fill="#222" x="112" y="19.5">Future (4)</text>
+<text fill="#222" x="191.5" y="19.5">Shelved (0)</text>
+</g></g>
+<g transform="translate(663.5 101)">
+<rect x=".5" y=".5" width="232" height="29" rx="5.5" fill="#fff" stroke="#e2e2e2"/>
+<path d="M73.5 .5 H6 Q.5 .5 .5 6 V24 Q.5 29.5 6 29.5 H73.5 Z" fill="#fff" stroke="#7850cb"/>
+<path d="M149.5 .5 V29.5" stroke="#e2e2e2"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#6540bd" x="37" y="19.5">Active (3)</text>
+<text fill="#222" x="112" y="19.5">Future (4)</text>
+<text fill="#222" x="191.5" y="19.5">Shelved (0)</text>
+</g></g>
+<rect x="14" y="159" width="940" height="82" fill="#282828"/>
+<g transform="translate(51.5 181)">
+<rect x=".5" y=".5" width="256" height="35" rx="5.5" fill="#303030" stroke="#353535"/>
+<path d="M81.5 .5 H6 Q.5 .5 .5 6 V30 Q.5 35.5 6 35.5 H81.5 Z" fill="#8254e8" stroke="#ad88ff"/>
+<path d="M165.5 .5 V35.5" stroke="#353535"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#fff" x="41" y="22.5">Active (3)</text>
+<text fill="#e0e0e0" x="124" y="22.5">Future (4)</text>
+<text fill="#e0e0e0" x="211.5" y="22.5">Shelved (0)</text>
+</g></g>
+<g transform="translate(363.5 184)">
+<rect x=".5" y=".5" width="232" height="29" rx="5.5" fill="#303030" stroke="#353535"/>
+<path d="M73.5 .5 H6 Q.5 .5 .5 6 V24 Q.5 29.5 6 29.5 H73.5 Z" fill="#302c38" stroke="#ad88ff"/>
+<path d="M149.5 .5 V29.5" stroke="#353535"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#c3a7ff" x="37" y="19.5">Active (3)</text>
+<text fill="#e0e0e0" x="112" y="19.5">Future (4)</text>
+<text fill="#e0e0e0" x="191.5" y="19.5">Shelved (0)</text>
+</g></g>
+<g transform="translate(663.5 184)">
+<rect x=".5" y=".5" width="232" height="29" rx="5.5" fill="#303030" stroke="#353535"/>
+<path d="M73.5 .5 H6 Q.5 .5 .5 6 V24 Q.5 29.5 6 29.5 H73.5 Z" fill="#303030" stroke="#ad88ff"/>
+<path d="M149.5 .5 V29.5" stroke="#353535"/>
+<g font-weight="600" font-size="13" text-anchor="middle">
+<text fill="#c3a7ff" x="37" y="19.5">Active (3)</text>
+<text fill="#e0e0e0" x="112" y="19.5">Future (4)</text>
+<text fill="#e0e0e0" x="191.5" y="19.5">Shelved (0)</text>
+</g></g>
+<text x="24" y="264" fill="#c1ccdc" font-size="13">Classic Light and Dark · Default accent · Current 257 × 36 px · A and B illustrated at approximately 233 × 30 px</text>
+</g></svg>

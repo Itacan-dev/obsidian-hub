@@ -1,0 +1,1158 @@
+[
+  {
+    "k": "Home 1920",
+    "renderer": 1920,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        558.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            528.66,
+            309,
+            0,
+            4536
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        558.67,
+        376,
+        0,
+        0,
+        [
+          [
+            "plan-compact-list scroll-body",
+            528.67,
+            268,
+            0,
+            241
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        558.67,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            528.67,
+            309,
+            0,
+            550
+          ]
+        ]
+      ],
+      [
+        "home-section",
+        1129.33,
+        376,
+        0,
+        0,
+        [
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        558.67,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home 1440",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        445.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            415.66,
+            309,
+            0,
+            4536
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        445.67,
+        376,
+        0,
+        0,
+        [
+          [
+            "plan-compact-list scroll-body",
+            415.67,
+            268,
+            0,
+            262
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        445.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            415.66,
+            309,
+            0,
+            550
+          ]
+        ]
+      ],
+      [
+        "home-section",
+        903.33,
+        376,
+        0,
+        0,
+        [
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        445.66,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home 1160",
+    "renderer": 1160,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        354.33,
+        376,
+        0,
+        0,
+        [
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            324.33,
+            309,
+            0,
+            4536
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        354.33,
+        376,
+        0,
+        0,
+        [
+          [
+            "plan-compact-list scroll-body",
+            324.33,
+            268,
+            0,
+            317
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        354.34,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            324.34,
+            309,
+            0,
+            587
+          ]
+        ]
+      ],
+      [
+        "home-section",
+        720.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        354.34,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 47.39
+  },
+  {
+    "k": "Home 1068",
+    "renderer": 1068,
+    "height": 1540,
+    "tracks": "376px 376px 376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        493.81,
+        376,
+        0,
+        0,
+        [
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            463.81,
+            309,
+            0,
+            4536
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        493.81,
+        376,
+        0,
+        0,
+        [
+          [
+            "plan-compact-list scroll-body",
+            463.81,
+            268,
+            0,
+            241
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        493.81,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            463.81,
+            309,
+            0,
+            550
+          ]
+        ]
+      ],
+      [
+        "home-section",
+        999.63,
+        376,
+        0,
+        0,
+        [
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        493.81,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home 700",
+    "renderer": 700,
+    "height": 1928,
+    "tracks": "376px 376px 376px 376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            620,
+            309,
+            0,
+            4536
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "plan-compact-list scroll-body",
+            620,
+            268,
+            0,
+            221
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            620,
+            309,
+            0,
+            550
+          ]
+        ]
+      ],
+      [
+        "home-section",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        650,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home Progress",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "bounded-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            292.97,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "progress-reports scroll-body",
+            1331,
+            485.67,
+            0,
+            2398
+          ]
+        ]
+      ]
+    ],
+    "cell": 23.55
+  },
+  {
+    "k": "Home Workspaces",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "home-section",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            320.73,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "segmented-controls mode-choices secondary-choices",
+            261.55,
+            30,
+            0,
+            0
+          ],
+          [
+            "project-grid",
+            1331,
+            514,
+            0,
+            0
+          ],
+          [
+            "home-section",
+            1331,
+            146,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home Calendar",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "calendar-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            294.66,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "month-navigator",
+            276,
+            316.8,
+            0,
+            0
+          ],
+          [
+            "calendar-agenda event-agenda-list scroll-body",
+            735,
+            696.5,
+            0,
+            4148
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home Plan",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "work-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            256.75,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "plan-column-list",
+            285.95,
+            651.61,
+            0,
+            340
+          ],
+          [
+            "plan-column-list",
+            681.08,
+            651.61,
+            0,
+            0
+          ],
+          [
+            "plan-column-list",
+            285.95,
+            651.61,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Home Tasks",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "work-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            264.61,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "task-list scroll-body",
+            1331,
+            696.5,
+            0,
+            162
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Project 1440",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "files",
+        903.33,
+        764,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            291.09,
+            652,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            581.23,
+            616,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        445.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            415.66,
+            309,
+            0,
+            87
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        445.66,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Project 1068",
+    "renderer": 1068,
+    "height": 1540,
+    "tracks": "376px 376px 376px 376px",
+    "panels": [
+      [
+        "files",
+        493.81,
+        1540,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            463.81,
+            459.33,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            463.81,
+            886.67,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        493.81,
+        764,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            463.81,
+            697,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        493.81,
+        764,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 68
+  },
+  {
+    "k": "Project 700",
+    "renderer": 700,
+    "height": 1928,
+    "tracks": "376px 376px 376px 376px 376px",
+    "panels": [
+      [
+        "files",
+        650,
+        764,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            206.66,
+            652,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            412.34,
+            616,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            620,
+            309,
+            0,
+            87
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        650,
+        764,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 68
+  },
+  {
+    "k": "Project Files",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "files",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            169.25,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "tree-rows",
+            332.75,
+            651.5,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            571.34,
+            615.5,
+            0,
+            0
+          ],
+          [
+            "file-preview-content",
+            424.91,
+            651.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Project Tasks",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "work-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            176.61,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "task-list scroll-body",
+            1331,
+            696.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Project Progress",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "bounded-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            204.97,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "progress-reports scroll-body",
+            1331,
+            485.67,
+            0,
+            19
+          ]
+        ]
+      ]
+    ],
+    "cell": 23.55
+  },
+  {
+    "k": "Resource 1440",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "files",
+        903.33,
+        764,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            291.09,
+            652,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            581.23,
+            616,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        445.66,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            415.66,
+            309,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        445.66,
+        376,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Resource 1068",
+    "renderer": 1068,
+    "height": 1540,
+    "tracks": "376px 376px 376px 376px",
+    "panels": [
+      [
+        "files",
+        493.81,
+        1540,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            463.81,
+            459.33,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            463.81,
+            886.67,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        493.81,
+        764,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            463.81,
+            697,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        493.81,
+        764,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 68
+  },
+  {
+    "k": "Resource 700",
+    "renderer": 700,
+    "height": 1928,
+    "tracks": "376px 376px 376px 376px 376px",
+    "panels": [
+      [
+        "files",
+        650,
+        764,
+        0,
+        0,
+        [
+          [
+            "tree-rows",
+            206.66,
+            652,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            412.34,
+            616,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "work-panel",
+        650,
+        376,
+        0,
+        0,
+        [
+          [
+            "task-list scroll-body",
+            620,
+            309,
+            0,
+            0
+          ]
+        ]
+      ],
+      [
+        "bounded-panel",
+        650,
+        764,
+        0,
+        0,
+        []
+      ]
+    ],
+    "cell": 68
+  },
+  {
+    "k": "Resource Files",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "files",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            169.25,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "tree-rows",
+            332.75,
+            651.5,
+            0,
+            0
+          ],
+          [
+            "file-list",
+            571.34,
+            615.5,
+            0,
+            0
+          ],
+          [
+            "file-preview-content",
+            424.91,
+            651.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Resource Tasks",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "work-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            176.61,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "task-list scroll-body",
+            1331,
+            696.5,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 49.64
+  },
+  {
+    "k": "Resource Progress",
+    "renderer": 1440,
+    "height": 764,
+    "tracks": "376px 376px",
+    "panels": [
+      [
+        "bounded-panel",
+        1361,
+        764,
+        0,
+        0,
+        [
+          [
+            "panel-switcher panel-identity",
+            204.97,
+            36.5,
+            0,
+            0
+          ],
+          [
+            "progress-reports scroll-body",
+            1331,
+            485.67,
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "cell": 23.55
+  }
+]

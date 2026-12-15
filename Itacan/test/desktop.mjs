@@ -386,7 +386,11 @@ try {
   await db('Delete').click(); await row('Abstract.md').waitFor({state:'hidden'}); await assert.rejects(readFile(moved),{code:'ENOENT'});
   await btn('Home').click();await createTestProject(page,'Interaction lab');
   const labCard=btn('Interaction lab');await labCard.waitFor();
-  await labCard.dragTo(btn('Experiment'),{targetPosition:{x:3,y:24}});
+  await labCard.click({modifiers:['Alt']});
+  assert.equal(await labCard.isVisible(),true);
+  await page.keyboard.down('Alt');
+  try { await labCard.dragTo(btn('Experiment'),{targetPosition:{x:3,y:24}}); }
+  finally { await page.keyboard.up('Alt'); }
   await page.waitForFunction(()=>document.querySelector('.project-grid .collection-card')?.dataset.path==='Projects/Interaction lab');
   await labCard.click();
   const labPath=path.join(fresh,'Projects','Interaction lab');

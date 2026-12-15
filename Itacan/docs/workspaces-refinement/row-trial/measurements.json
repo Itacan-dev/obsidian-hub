@@ -1,0 +1,1082 @@
+{
+  "Home-376-376": {
+    "tracks": "376px 376px",
+    "height": 764,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        376
+      ],
+      [
+        "panel",
+        376
+      ]
+    ]
+  },
+  "Home-400-400": {
+    "tracks": "400px 400px",
+    "height": 812,
+    "panels": [
+      [
+        "calendar-panel",
+        400
+      ],
+      [
+        "panel",
+        400
+      ],
+      [
+        "panel",
+        400
+      ],
+      [
+        "home-section",
+        400
+      ],
+      [
+        "panel",
+        400
+      ]
+    ]
+  },
+  "Home-376-424": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        424
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "open": {
+    "key": "open",
+    "viewport": [
+      1440,
+      980,
+      1
+    ],
+    "setting": [
+      "Standard",
+      "Comfortable",
+      "Classic Dark"
+    ],
+    "layout": [
+      1361,
+      "445.656px 445.672px 445.656px",
+      "376px 424px",
+      812,
+      false
+    ],
+    "counts": [
+      "Active (1)",
+      "Future (6)",
+      "Shelved (0)"
+    ],
+    "selected": "Future (6)",
+    "box": {
+      "panel": [
+        0,
+        0,
+        903.33,
+        424
+      ],
+      "header": [
+        1,
+        7,
+        901.33,
+        45
+      ],
+      "rule": [
+        15,
+        47,
+        873.33,
+        1
+      ],
+      "projects": [
+        15,
+        52,
+        873.33,
+        30
+      ],
+      "pLabel": [
+        15,
+        57.55,
+        50.38,
+        18.89
+      ],
+      "group": [
+        320.89,
+        52,
+        261.55,
+        30
+      ],
+      "pGrid": [
+        15,
+        83,
+        873.33,
+        151
+      ],
+      "first": [
+        18,
+        86,
+        283.77,
+        145
+      ],
+      "empty": null,
+      "art": [
+        142.98,
+        87,
+        157.78,
+        143
+      ],
+      "caption": [
+        19,
+        87,
+        123.97,
+        143
+      ],
+      "title": [
+        35,
+        98,
+        103.97,
+        41.59
+      ],
+      "category": [
+        35,
+        143.59,
+        52.02,
+        15
+      ],
+      "resources": [
+        15,
+        239,
+        873.33,
+        170
+      ],
+      "rHead": [
+        15,
+        240,
+        873.33,
+        30
+      ],
+      "rLabel": [
+        15,
+        245.55,
+        63.47,
+        18.89
+      ],
+      "toggle": [
+        856.33,
+        243,
+        32,
+        24
+      ],
+      "rGrid": [
+        15,
+        271,
+        873.33,
+        138
+      ],
+      "resource": [
+        18,
+        274,
+        210.83,
+        132
+      ],
+      "square": [
+        50.03,
+        306.03,
+        67.94,
+        67.94
+      ],
+      "progress": [
+        915.33,
+        0,
+        445.66,
+        424
+      ],
+      "plot": [
+        930.33,
+        52,
+        415.66,
+        328.2
+      ],
+      "cell": [
+        940.45,
+        52.02,
+        59.23,
+        59.23
+      ],
+      "summary": [
+        930.33,
+        392.2,
+        415.66,
+        16.8
+      ]
+    },
+    "scroll": {
+      "page": [
+        1425,
+        935,
+        0,
+        350,
+        15,
+        0
+      ],
+      "panel": [
+        901,
+        422,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": [
+        260,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projects": [
+        873,
+        151,
+        876,
+        0,
+        0,
+        0
+      ],
+      "resources": [
+        873,
+        138,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resourceSection": [
+        873,
+        169,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "gaps": {
+      "pX": 8,
+      "pY": null,
+      "rX": 8,
+      "groupCenterError": 0,
+      "pLabelToFace": 9.56,
+      "faceToRule": 8,
+      "rLabelToFace": 9.56,
+      "lastToPanel": 18,
+      "contentToPanel": 15
+    },
+    "positions": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "closed": {
+    "key": "closed",
+    "viewport": [
+      1440,
+      980,
+      1
+    ],
+    "setting": [
+      "Standard",
+      "Comfortable",
+      "Classic Dark"
+    ],
+    "layout": [
+      1361,
+      "445.656px 445.672px 445.656px",
+      "376px 424px",
+      812,
+      false
+    ],
+    "counts": [
+      "Active (1)",
+      "Future (6)",
+      "Shelved (0)"
+    ],
+    "selected": "Future (6)",
+    "box": {
+      "panel": [
+        0,
+        0,
+        903.33,
+        424
+      ],
+      "header": [
+        1,
+        7,
+        901.33,
+        45
+      ],
+      "rule": [
+        15,
+        47,
+        873.33,
+        1
+      ],
+      "projects": [
+        15,
+        52,
+        873.33,
+        30
+      ],
+      "pLabel": [
+        15,
+        57.55,
+        50.38,
+        18.89
+      ],
+      "group": [
+        320.89,
+        52,
+        261.55,
+        30
+      ],
+      "pGrid": [
+        15,
+        83,
+        873.33,
+        304
+      ],
+      "first": [
+        18,
+        86,
+        283.77,
+        145
+      ],
+      "empty": null,
+      "art": [
+        142.98,
+        87,
+        157.78,
+        143
+      ],
+      "caption": [
+        19,
+        87,
+        123.97,
+        143
+      ],
+      "title": [
+        35,
+        98,
+        103.97,
+        41.59
+      ],
+      "category": [
+        35,
+        143.59,
+        52.02,
+        15
+      ],
+      "resources": [
+        15,
+        392,
+        873.33,
+        31
+      ],
+      "rHead": [
+        15,
+        393,
+        873.33,
+        30
+      ],
+      "rLabel": [
+        15,
+        398.55,
+        63.47,
+        18.89
+      ],
+      "toggle": [
+        856.33,
+        396,
+        32,
+        24
+      ],
+      "rGrid": null,
+      "resource": null,
+      "square": null,
+      "progress": [
+        915.33,
+        0,
+        445.66,
+        424
+      ],
+      "plot": [
+        930.33,
+        52,
+        415.66,
+        328.2
+      ],
+      "cell": [
+        940.45,
+        52.02,
+        59.23,
+        59.23
+      ],
+      "summary": [
+        930.33,
+        392.2,
+        415.66,
+        16.8
+      ]
+    },
+    "scroll": {
+      "page": [
+        1425,
+        935,
+        0,
+        350,
+        15,
+        0
+      ],
+      "panel": [
+        901,
+        422,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": [
+        260,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projects": [
+        873,
+        304,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resources": null,
+      "resourceSection": [
+        873,
+        30,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "gaps": {
+      "pX": 8,
+      "pY": 8,
+      "rX": null,
+      "groupCenterError": 0,
+      "pLabelToFace": 9.56,
+      "faceToRule": 8,
+      "rLabelToFace": null,
+      "lastToPanel": 1,
+      "contentToPanel": 1
+    },
+    "positions": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "expanded": {
+    "key": "expanded",
+    "viewport": [
+      1440,
+      980,
+      1
+    ],
+    "setting": [
+      "Standard",
+      "Comfortable",
+      "Classic Dark"
+    ],
+    "layout": [
+      1361,
+      "445.656px 445.672px 445.656px",
+      "376px 424px",
+      812,
+      true
+    ],
+    "counts": [
+      "Active (1)",
+      "Future (6)",
+      "Shelved (0)"
+    ],
+    "selected": "Future (6)",
+    "box": {
+      "panel": [
+        0,
+        0,
+        1361,
+        812
+      ],
+      "header": [
+        1,
+        7,
+        1359,
+        45.5
+      ],
+      "rule": [
+        15,
+        47.5,
+        1331,
+        1
+      ],
+      "projects": [
+        15,
+        53,
+        1331,
+        30
+      ],
+      "pLabel": [
+        15,
+        58.55,
+        50.38,
+        18.89
+      ],
+      "group": [
+        549.72,
+        53,
+        261.55,
+        30
+      ],
+      "pGrid": [
+        15,
+        84,
+        1331,
+        538
+      ],
+      "first": [
+        18,
+        87,
+        283.77,
+        145
+      ],
+      "empty": null,
+      "art": [
+        142.98,
+        88,
+        157.78,
+        143
+      ],
+      "caption": [
+        19,
+        88,
+        123.97,
+        143
+      ],
+      "title": [
+        35,
+        99,
+        103.97,
+        41.59
+      ],
+      "category": [
+        35,
+        144.59,
+        52.02,
+        15
+      ],
+      "resources": [
+        15,
+        627,
+        1331,
+        170
+      ],
+      "rHead": [
+        15,
+        628,
+        1331,
+        30
+      ],
+      "rLabel": [
+        15,
+        633.55,
+        63.47,
+        18.89
+      ],
+      "toggle": [
+        1314,
+        631,
+        32,
+        24
+      ],
+      "rGrid": [
+        15,
+        659,
+        1331,
+        138
+      ],
+      "resource": [
+        18,
+        662,
+        325.25,
+        132
+      ],
+      "square": [
+        39,
+        683,
+        90,
+        90
+      ],
+      "progress": [
+        0,
+        388,
+        445.66,
+        424
+      ],
+      "plot": [
+        15,
+        440,
+        415.66,
+        328.2
+      ],
+      "cell": [
+        25.13,
+        440.02,
+        59.23,
+        59.23
+      ],
+      "summary": [
+        15,
+        780.2,
+        415.66,
+        16.8
+      ]
+    },
+    "scroll": {
+      "page": [
+        1425,
+        935,
+        0,
+        350,
+        15,
+        0
+      ],
+      "panel": [
+        1359,
+        810,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": [
+        260,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projects": [
+        1321,
+        538,
+        0,
+        0,
+        10,
+        0
+      ],
+      "resources": [
+        1331,
+        138,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resourceSection": [
+        1331,
+        169,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "gaps": {
+      "pX": 8,
+      "pY": 8,
+      "rX": 8,
+      "groupCenterError": -0.01,
+      "pLabelToFace": 9.56,
+      "faceToRule": 242,
+      "rLabelToFace": 9.56,
+      "lastToPanel": 18,
+      "contentToPanel": 15
+    },
+    "positions": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "Home1440": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        424
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "Home1068": {
+    "tracks": "376px 376px 424px 424px",
+    "height": 1636,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        424
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "Home700": {
+    "tracks": "376px 376px 376px 424px 424px",
+    "height": 2024,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        424
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "HomeCalendar": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "calendar-panel",
+        812
+      ]
+    ]
+  },
+  "HomePlan": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "HomeTasks": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "HomeWorkspaces": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "home-section",
+        812
+      ]
+    ]
+  },
+  "HomeProgress": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "Project1440": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "files",
+        812
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "Project1068": {
+    "tracks": "376px 376px 424px 424px",
+    "height": 1636,
+    "panels": [
+      [
+        "files",
+        1636
+      ],
+      [
+        "panel",
+        764
+      ],
+      [
+        "panel",
+        860
+      ]
+    ]
+  },
+  "Project700": {
+    "tracks": "376px 376px 376px 424px 424px",
+    "height": 2024,
+    "panels": [
+      [
+        "files",
+        764
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        860
+      ]
+    ]
+  },
+  "ProjectFiles": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "files",
+        812
+      ]
+    ]
+  },
+  "ProjectTasks": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "ProjectProgress": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "Resource1440": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "files",
+        812
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  },
+  "Resource1068": {
+    "tracks": "376px 376px 424px 424px",
+    "height": 1636,
+    "panels": [
+      [
+        "files",
+        1636
+      ],
+      [
+        "panel",
+        764
+      ],
+      [
+        "panel",
+        860
+      ]
+    ]
+  },
+  "Resource700": {
+    "tracks": "376px 376px 376px 424px 424px",
+    "height": 2024,
+    "panels": [
+      [
+        "files",
+        764
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        860
+      ]
+    ]
+  },
+  "ResourceFiles": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "files",
+        812
+      ]
+    ]
+  },
+  "ResourceTasks": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "ResourceProgress": {
+    "tracks": "376px 424px",
+    "height": 812,
+    "panels": [
+      [
+        "panel",
+        812
+      ]
+    ]
+  },
+  "Compact": {
+    "tracks": "376px 424px",
+    "height": 809,
+    "panels": [
+      [
+        "calendar-panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "panel",
+        376
+      ],
+      [
+        "home-section",
+        424
+      ],
+      [
+        "panel",
+        424
+      ]
+    ]
+  }
+}

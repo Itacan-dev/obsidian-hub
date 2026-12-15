@@ -1,0 +1,317 @@
+{
+  "wheel": [
+    {
+      "name": "forward",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          120,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "test",
+        "b": [
+          30,
+          458
+        ],
+        "limit": 4904,
+        "used": 120
+      },
+      "after": [
+        150,
+        458
+      ]
+    },
+    {
+      "name": "reverse",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          -120,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "test",
+        "b": [
+          30,
+          458
+        ],
+        "limit": 4904,
+        "used": -30
+      },
+      "after": [
+        0,
+        368
+      ]
+    },
+    {
+      "name": "left edge",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          -100,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "native",
+        "b": [
+          0,
+          458
+        ],
+        "limit": 4904,
+        "used": 0
+      },
+      "after": [
+        0,
+        358
+      ]
+    },
+    {
+      "name": "right cross",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          120,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "test",
+        "b": [
+          4879,
+          458
+        ],
+        "limit": 4904,
+        "used": 25
+      },
+      "after": [
+        4904,
+        553
+      ]
+    },
+    {
+      "name": "right edge",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          100,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "native",
+        "b": [
+          4904,
+          458
+        ],
+        "limit": 4904,
+        "used": 0
+      },
+      "after": [
+        4904,
+        556
+      ]
+    },
+    {
+      "name": "native x",
+      "event": {
+        "trusted": true,
+        "delta": [
+          105,
+          0,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "native",
+        "b": [
+          0,
+          458
+        ],
+        "limit": 4904,
+        "used": 0
+      },
+      "after": [
+        105,
+        458
+      ]
+    },
+    {
+      "name": "shift",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          105,
+          0
+        ],
+        "shift": true,
+        "cancelable": true,
+        "via": "native",
+        "b": [
+          0,
+          458
+        ],
+        "limit": 4904,
+        "used": 0
+      },
+      "after": [
+        105,
+        458
+      ]
+    },
+    {
+      "name": "diagonal",
+      "event": {
+        "trusted": true,
+        "delta": [
+          65,
+          20,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "native",
+        "b": [
+          0,
+          458
+        ],
+        "limit": 4904,
+        "used": 0
+      },
+      "after": [
+        65,
+        458
+      ]
+    },
+    {
+      "name": "resource",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          80,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "test",
+        "b": [
+          0,
+          458
+        ],
+        "limit": 138,
+        "used": 80
+      },
+      "after": [
+        80,
+        458
+      ]
+    },
+    {
+      "name": "resource cross",
+      "event": {
+        "trusted": true,
+        "delta": [
+          0,
+          100,
+          0
+        ],
+        "shift": false,
+        "cancelable": true,
+        "via": "test",
+        "b": [
+          98,
+          458
+        ],
+        "limit": 138,
+        "used": 40
+      },
+      "after": [
+        138,
+        518
+      ]
+    }
+  ],
+  "alt": {
+    "states": [
+      [
+        0,
+        0
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        30,
+        1
+      ],
+      [
+        210,
+        1
+      ]
+    ],
+    "events": [
+      [
+        "pointerdown",
+        "card-title",
+        true,
+        0,
+        0
+      ],
+      [
+        "gotpointercapture",
+        "project-grid",
+        false,
+        -1,
+        0
+      ],
+      [
+        "lostpointercapture",
+        "project-grid",
+        false,
+        -1,
+        0
+      ],
+      [
+        "pointerup",
+        "heat-day",
+        true,
+        0,
+        0
+      ]
+    ],
+    "home": true
+  },
+  "context": [
+    1,
+    true
+  ],
+  "extra": {
+    "before": [
+      123,
+      69,
+      418
+    ],
+    "after": [
+      153,
+      89,
+      488
+    ],
+    "delta": 120,
+    "residual": 0
+  }
+}

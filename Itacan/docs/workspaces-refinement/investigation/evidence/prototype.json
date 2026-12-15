@@ -1,0 +1,266 @@
+{
+  "hashes": [
+    "394aaf3a6c510aca6b13f553387144c2b8f73731a5c391c330e01e9b321a2462",
+    "9217f9d95edac9c726263a2285661434643388bfac66ee2a21880092592fa10c"
+  ],
+  "lines": "Home view.js 1150-1229, view.css 267-366, standalone geometry 873.33 x 144, 278.44 x 138, gap 16, 3 inset, 18 synthetic buttons. No Obsidian host or plugin.",
+  "checks": [
+    {
+      "name": "rest",
+      "frames": 10,
+      "ms": 124,
+      "start": 0,
+      "end": 0,
+      "max": 4417,
+      "cues": [
+        false,
+        true
+      ],
+      "height": 144,
+      "firstVisible": true
+    },
+    {
+      "name": "outside 100",
+      "frames": 55,
+      "ms": 382,
+      "start": 0,
+      "end": 0,
+      "max": 4417,
+      "cues": [
+        false,
+        true
+      ],
+      "height": 144,
+      "firstVisible": true
+    },
+    {
+      "name": "inside 72",
+      "frames": 55,
+      "ms": 382,
+      "start": 0,
+      "end": 1,
+      "max": 4417,
+      "cues": [
+        false,
+        true
+      ],
+      "height": 144,
+      "firstVisible": true
+    },
+    {
+      "name": "inside 48",
+      "frames": 55,
+      "ms": 382,
+      "start": 1,
+      "end": 111,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": true
+    },
+    {
+      "name": "inside 12",
+      "frames": 55,
+      "ms": 382,
+      "start": 111,
+      "end": 386,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "stationary continuation",
+      "frames": 55,
+      "ms": 382,
+      "start": 386,
+      "end": 661,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "center",
+      "frames": 55,
+      "ms": 382,
+      "start": 661,
+      "end": 661,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "reverse 12",
+      "frames": 55,
+      "ms": 382,
+      "start": 661,
+      "end": 379,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "leave",
+      "frames": 53,
+      "ms": 382,
+      "start": 379,
+      "end": 379,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "touch",
+      "frames": 55,
+      "ms": 382,
+      "start": 379,
+      "end": 379,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "pen",
+      "frames": 54,
+      "ms": 381,
+      "start": 379,
+      "end": 379,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "held button",
+      "frames": 56,
+      "ms": 383,
+      "start": 379,
+      "end": 666,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "focus first while held at edge",
+      "frames": 87,
+      "ms": 604,
+      "start": 666,
+      "end": 435,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "inert",
+      "frames": 55,
+      "ms": 383,
+      "start": 435,
+      "end": 435,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "expanded flag",
+      "frames": 55,
+      "ms": 381,
+      "start": 435,
+      "end": 435,
+      "max": 4417,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 144,
+      "firstVisible": false
+    },
+    {
+      "name": "collapsed two rows",
+      "frames": 56,
+      "ms": 384,
+      "start": 0,
+      "end": 287,
+      "max": 1767,
+      "cues": [
+        true,
+        true
+      ],
+      "height": 298,
+      "firstVisible": false
+    },
+    {
+      "name": "end",
+      "frames": 55,
+      "ms": 381,
+      "start": 287,
+      "end": 1767,
+      "max": 1767,
+      "cues": [
+        true,
+        false
+      ],
+      "height": 298,
+      "firstVisible": false
+    },
+    {
+      "name": "resize to fit",
+      "frames": 21,
+      "ms": 153,
+      "start": 1767,
+      "end": 0,
+      "max": 0,
+      "cues": [
+        false,
+        false
+      ],
+      "height": 298,
+      "firstVisible": true
+    }
+  ],
+  "reduced": {
+    "media": true,
+    "end": 262,
+    "afterAbort": 262
+  }
+}

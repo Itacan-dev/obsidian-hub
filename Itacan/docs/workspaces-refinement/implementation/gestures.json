@@ -1,0 +1,470 @@
+[
+  {
+    "key": "stationary edge",
+    "ms": 1041,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 224,
+    "left": false,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "5",
+    "ms": 1166,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 224,
+    "left": false,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "7",
+    "ms": 1291,
+    "revision": 402,
+    "x": 7,
+    "y": 0,
+    "page": 224,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": true,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "180 Alt late",
+    "ms": 1415,
+    "revision": 402,
+    "x": 180,
+    "y": 0,
+    "page": 224,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "no coast",
+    "ms": 2292,
+    "revision": 402,
+    "x": 180,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "vertical back",
+    "ms": 2526,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 267,
+    "left": false,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "modified click",
+    "ms": 2651,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 267,
+    "left": false,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "latched",
+    "ms": 2854,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 267,
+    "left": false,
+    "right": true,
+    "proxy": true,
+    "pan": false,
+    "order": [
+      "Household",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "A",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "escape",
+    "ms": 3058,
+    "revision": 402,
+    "x": 0,
+    "y": 0,
+    "page": 267,
+    "left": false,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "wheel",
+    "ms": 3197,
+    "revision": 402,
+    "x": 120,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "native x",
+    "ms": 3322,
+    "revision": 402,
+    "x": 200,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "shift",
+    "ms": 3454,
+    "revision": 402,
+    "x": 320,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "diagonal",
+    "ms": 3588,
+    "revision": 402,
+    "x": 320,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "zoom",
+    "ms": 3714,
+    "revision": 402,
+    "x": 320,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "lines",
+    "ms": 3853,
+    "revision": 402,
+    "x": 361,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "page",
+    "ms": 3978,
+    "revision": 402,
+    "x": 1234,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "fractions",
+    "ms": 4116,
+    "revision": 402,
+    "x": 1238,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "anchor",
+    "ms": 4246,
+    "revision": 402,
+    "x": 1460,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "expanded",
+    "ms": 4840,
+    "revision": 402,
+    "x": 0,
+    "y": 132,
+    "page": 224,
+    "left": false,
+    "right": false,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "vertical 155",
+    "ms": 4966,
+    "revision": 402,
+    "x": 0,
+    "y": 155,
+    "page": 224,
+    "left": false,
+    "right": false,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "compact return",
+    "ms": 5485,
+    "revision": 402,
+    "x": 1460,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "expanded return",
+    "ms": 6000,
+    "revision": 402,
+    "x": 0,
+    "y": 155,
+    "page": 267,
+    "left": false,
+    "right": false,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "end",
+    "ms": 6878,
+    "revision": 402,
+    "x": 6127,
+    "y": 0,
+    "page": 267,
+    "left": true,
+    "right": false,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "closed drag",
+    "ms": 7334,
+    "revision": 402,
+    "x": 110,
+    "y": 0,
+    "page": 224,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night"
+    ]
+  },
+  {
+    "key": "resource pan",
+    "ms": 7786,
+    "revision": 402,
+    "x": 96,
+    "y": 0,
+    "page": 1408,
+    "left": true,
+    "right": true,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Knowledge",
+      "Research",
+      "Explorations",
+      "Inspiration"
+    ]
+  },
+  {
+    "key": "resource keyboard",
+    "ms": 8271,
+    "revision": 402,
+    "x": 165,
+    "y": 0,
+    "page": 1408,
+    "left": true,
+    "right": false,
+    "proxy": false,
+    "pan": false,
+    "order": [
+      "Knowledge",
+      "Research",
+      "Explorations",
+      "Inspiration"
+    ]
+  }
+]

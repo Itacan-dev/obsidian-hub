@@ -1,0 +1,56 @@
+{
+  "base": "547a55e366f188731a3b09968d634e2eaeacd15c",
+  "platform": "win32",
+  "node": "v24.22.1",
+  "electron": "45.4.1",
+  "logs": {
+    "unit2": [
+      "ℹ tests 149",
+      "ℹ suites 0",
+      "ℹ pass 149",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 4057.8864"
+    ],
+    "finaldesk": [
+      "ℹ tests 1",
+      "ℹ suites 0",
+      "ℹ pass 1",
+      "ℹ fail 0",
+      "ℹ cancelled 0",
+      "ℹ skipped 0",
+      "ℹ todo 0",
+      "ℹ duration_ms 1992.6761",
+      "Passed offline Plan, Progress, Statistics, split editing, presets, files, tasks, capture and restart workflows. {",
+      "Passed shared image/PDF task source, relink, retained roadmap data, immediate Regular Oath, scoped History and deliberate Break.",
+      "Verified relocated shared folders, mixed preferences, local audio, screen geometry, portable covers, sample-copy onboarding and keyboard focus. Layouts: [{\"client\":744,\"columns\":1,\"pageWidth\":744,\"navWidth\":386.875},{\"client\":1304,\"columns\":3,\"pageWidth\":1304,\"navWidth\":386.875}]",
+      "Passed read-only recovery and offline 1000-note search. Query to visible result (ms): { body: 876, filename: 212, repeatBody: 839, repeatFilename: 210 }",
+      "Long manuscript 897196 bytes, 3000 sections, 75 equations: open through Live Preview 299 ms; input through two mounted panes 26 ms. Cross-pane undo and independent scrolling passed."
+    ],
+    "finallab": [
+      "Passed 120 appearance combinations, fixed theme under OS changes, shared controls, keyboard, dialog validation, focus return and narrow layouts."
+    ],
+    "finalapp": [
+      "Inspected production Home and New project across 10 saved appearance combinations.",
+      "Reopened saved appearance in a fresh Electron profile, preserved its concrete theme across OS changes, and checked all three widths in a real document.",
+      "Legacy System resolved to Classic Dark on first open and survived reopening on a light OS with its Forest accent."
+    ],
+    "finalcal": [
+      "Passed event create, edit, persistent identity and stale deletion through the built bridge.",
+      "Passed session isolation, fulfilled Oath inspection, denied writes, scoped tasks and release.",
+      "Passed library return and native Home Calendar with zero renderer errors."
+    ],
+    "extended": [
+      "{",
+      "  compact: [ 283.765625, 121, 0 ],",
+      "  narrow: [ 315.875, 121, 0 ],",
+      "  columns: 3,",
+      "  split: [ 30, 20, 70 ],",
+      "  revisionDelta: 1",
+      "}"
+    ]
+  },
+  "images": 63
+}

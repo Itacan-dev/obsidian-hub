@@ -1,0 +1,42 @@
+[
+  {
+    "key": "mouse hover right",
+    "x": 0,
+    "y": 0,
+    "selected": 0,
+    "proxies": 0,
+    "original": true
+  },
+  {
+    "key": "closed hover right",
+    "x": 0,
+    "y": 0,
+    "selected": 0,
+    "proxies": 0,
+    "original": true
+  },
+  {
+    "key": "drag right",
+    "x": 533,
+    "y": 0,
+    "selected": 1,
+    "proxies": 1,
+    "original": false
+  },
+  {
+    "key": "escape",
+    "x": 542,
+    "y": 0,
+    "selected": 0,
+    "proxies": 0,
+    "original": true
+  },
+  {
+    "key": "expanded bottom hover",
+    "x": 0,
+    "y": 3,
+    "selected": 0,
+    "proxies": 0,
+    "original": true
+  }
+]

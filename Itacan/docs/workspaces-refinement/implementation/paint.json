@@ -1,0 +1,1622 @@
+[
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Theme default",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Blue",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Forest",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Amber",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "light",
+    "accent": "Plum",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 12.28,
+    "ordinary": 5.74,
+    "edge": 4.43,
+    "focus": 5.2,
+    "railFocus": 6.74,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Theme default",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Blue",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Forest",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Amber",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Standard",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Standard",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      91.703125,
+      91.703125,
+      91.703125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      101.515625,
+      101.515625,
+      101.515625
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Extra large",
+    "density": "Comfortable",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  },
+  {
+    "scheme": "dark",
+    "accent": "Plum",
+    "textSize": "Extra large",
+    "density": "Compact",
+    "selected": 9.29,
+    "ordinary": 6.52,
+    "edge": 4.69,
+    "focus": 5.6,
+    "railFocus": 7.78,
+    "widths": [
+      111.328125,
+      111.328125,
+      111.328125
+    ],
+    "heights": [
+      26,
+      26,
+      26
+    ],
+    "clip": [
+      0,
+      0,
+      0
+    ],
+    "next": "rgba(0, 0, 0, 0)"
+  }
+]

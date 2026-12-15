@@ -1,0 +1,63 @@
+{
+  "before": {
+    "revision": 402,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night",
+      "Station 1",
+      "Station 2",
+      "Station 3",
+      "Station 4",
+      "Station 5",
+      "Station 6",
+      "Station 7",
+      "Station 8",
+      "Station 9",
+      "Station 10",
+      "Station 11",
+      "Station 12",
+      "Station 13",
+      "Station 14",
+      "Station 15",
+      "Station 16",
+      "Station 17",
+      "Station 18",
+      "Station 19",
+      "Station 20"
+    ],
+    "proxy": 0
+  },
+  "after": {
+    "revision": 402,
+    "order": [
+      "Household",
+      "A",
+      "LongUnbrokenProjectNameWithManyLettersAndNoSpacesForTesting",
+      "Rivers and crossings along the northern shore and the walk home at night",
+      "Station 1",
+      "Station 2",
+      "Station 3",
+      "Station 4",
+      "Station 5",
+      "Station 6",
+      "Station 7",
+      "Station 8",
+      "Station 9",
+      "Station 10",
+      "Station 11",
+      "Station 12",
+      "Station 13",
+      "Station 14",
+      "Station 15",
+      "Station 16",
+      "Station 17",
+      "Station 18",
+      "Station 19",
+      "Station 20"
+    ],
+    "proxy": 0
+  },
+  "message": "Workspaces disposable save rejection"
+}

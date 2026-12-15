@@ -1,0 +1,468 @@
+{
+  "pixels": {
+    "size": {
+      "width": 904,
+      "height": 461
+    },
+    "projects": [
+      65,
+      77
+    ],
+    "resources": [
+      276,
+      285
+    ]
+  },
+  "inert": {
+    "auto": 15,
+    "thin": 10,
+    "none": 0
+  },
+  "threshold": [
+    [
+      1194,
+      224.72,
+      74.83,
+      147.88,
+      117
+    ],
+    [
+      1195,
+      224.94,
+      74.91,
+      148.02,
+      116
+    ],
+    [
+      1196,
+      225.14,
+      124.95,
+      98.17,
+      116
+    ],
+    [
+      1197,
+      225.36,
+      125.08,
+      98.27,
+      115
+    ],
+    [
+      1198,
+      225.58,
+      125.2,
+      98.36,
+      114
+    ],
+    [
+      1199,
+      225.78,
+      125.31,
+      98.45,
+      114
+    ],
+    [
+      1200,
+      225.98,
+      125.42,
+      98.55,
+      113
+    ],
+    [
+      1373,
+      263.55,
+      146.45,
+      115.08,
+      0
+    ],
+    [
+      1374,
+      263.77,
+      146.58,
+      115.17,
+      0
+    ],
+    [
+      1375,
+      264,
+      146.72,
+      115.27,
+      0
+    ]
+  ],
+  "group": [
+    {
+      "z": 1.25,
+      "direction": "last",
+      "viewport": [
+        544,
+        600
+      ],
+      "width": 304,
+      "total": 304,
+      "offset": 0,
+      "focus": "Shelved (0)",
+      "left": 195.3125,
+      "right": 0,
+      "focusVisible": true,
+      "centerError": 0.0000019073486328125
+    },
+    {
+      "z": 1.25,
+      "direction": "first",
+      "viewport": [
+        544,
+        600
+      ],
+      "width": 304,
+      "total": 304,
+      "offset": 0,
+      "focus": "Active (3)",
+      "left": 0,
+      "right": 207.5749969482422,
+      "focusVisible": true,
+      "centerError": 0.0000019073486328125
+    },
+    {
+      "z": 1.5,
+      "direction": "last",
+      "viewport": [
+        453,
+        500
+      ],
+      "width": 286.1875,
+      "total": 304,
+      "offset": 17.33333396911621,
+      "focus": "Shelved (0)",
+      "left": 177.7291717529297,
+      "right": 0.0208282470703125,
+      "focusVisible": true,
+      "centerError": 31.906253814697266
+    },
+    {
+      "z": 1.5,
+      "direction": "first",
+      "viewport": [
+        453,
+        500
+      ],
+      "width": 286.1875,
+      "total": 304,
+      "offset": 0,
+      "focus": "Active (3)",
+      "left": 0,
+      "right": 189.88541412353516,
+      "focusVisible": true,
+      "centerError": 31.906253814697266
+    },
+    {
+      "z": 1.75,
+      "direction": "last",
+      "viewport": [
+        388,
+        428
+      ],
+      "width": 223.0535888671875,
+      "total": 303,
+      "offset": 80,
+      "focus": "Shelved (0)",
+      "left": 114.83036041259766,
+      "right": 0.00000762939453125,
+      "focusVisible": true,
+      "centerError": 31.901798248291016
+    },
+    {
+      "z": 1.75,
+      "direction": "first",
+      "viewport": [
+        388,
+        428
+      ],
+      "width": 223.0535888671875,
+      "total": 303,
+      "offset": 0,
+      "focus": "Active (3)",
+      "left": 0,
+      "right": 126.86608123779297,
+      "focusVisible": true,
+      "centerError": 31.901798248291016
+    }
+  ],
+  "project": {
+    "width": 1361,
+    "tracks": "376px 460px",
+    "children": [
+      [
+        "files panel",
+        903.328125,
+        848
+      ],
+      [
+        "panel work-panel bounded-panel",
+        445.65625,
+        376
+      ],
+      [
+        "panel bounded-panel progress-panel",
+        445.65625,
+        460
+      ]
+    ]
+  },
+  "resource": {
+    "width": 1361,
+    "tracks": "376px 460px",
+    "children": [
+      [
+        "files panel",
+        903.328125,
+        848
+      ],
+      [
+        "panel work-panel bounded-panel",
+        445.65625,
+        376
+      ],
+      [
+        "panel bounded-panel progress-panel",
+        445.65625,
+        460
+      ]
+    ]
+  },
+  "shelved": {
+    "key": "nonempty-shelved",
+    "viewport": [
+      1440,
+      950,
+      1
+    ],
+    "setting": [
+      "Standard",
+      "Comfortable",
+      "Classic Dark"
+    ],
+    "layout": [
+      1361,
+      "445.656px 445.672px 445.656px",
+      "376px 460px",
+      848,
+      false
+    ],
+    "counts": [
+      "Active (3)",
+      "Future (3)",
+      "Shelved (1)"
+    ],
+    "selected": "Shelved (1)",
+    "box": {
+      "panel": [
+        0,
+        0,
+        903.33,
+        460
+      ],
+      "header": [
+        1,
+        7,
+        901.33,
+        45
+      ],
+      "rule": [
+        15,
+        47,
+        873.33,
+        1
+      ],
+      "projects": [
+        15,
+        52,
+        873.33,
+        36
+      ],
+      "pLabel": [
+        15,
+        60.55,
+        293.25,
+        18.89
+      ],
+      "group": [
+        324.25,
+        52,
+        254.83,
+        36
+      ],
+      "pGrid": [
+        15,
+        96,
+        873.33,
+        160
+      ],
+      "first": [
+        18,
+        99,
+        278.44,
+        138
+      ],
+      "empty": null,
+      "art": [
+        140.64,
+        100,
+        154.8,
+        136
+      ],
+      "caption": [
+        19,
+        100,
+        121.63,
+        136
+      ],
+      "title": [
+        35,
+        111,
+        96.73,
+        20.8
+      ],
+      "category": [
+        35,
+        135.8,
+        101.63,
+        15
+      ],
+      "resources": [
+        15,
+        256,
+        873.33,
+        185
+      ],
+      "rHead": [
+        15,
+        269,
+        873.33,
+        24
+      ],
+      "rLabel": [
+        15,
+        271.55,
+        63.47,
+        18.89
+      ],
+      "toggle": [
+        856.33,
+        269,
+        32,
+        24
+      ],
+      "rGrid": [
+        15,
+        301,
+        873.33,
+        140
+      ],
+      "resource": [
+        18,
+        304,
+        204.83,
+        118
+      ],
+      "square": [
+        42.03,
+        328.03,
+        69.94,
+        69.94
+      ],
+      "progress": [
+        915.33,
+        0,
+        445.66,
+        460
+      ],
+      "plot": [
+        930.33,
+        52,
+        415.66,
+        364.2
+      ],
+      "cell": [
+        930.33,
+        61.58,
+        62.61,
+        62.61
+      ],
+      "summary": [
+        930.33,
+        428.2,
+        415.66,
+        16.8
+      ]
+    },
+    "scroll": {
+      "page": [
+        1425,
+        905,
+        0,
+        416,
+        15,
+        0
+      ],
+      "panel": [
+        901,
+        458,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": [
+        255,
+        36,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projects": [
+        873,
+        160,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resources": [
+        873,
+        140,
+        0,
+        0,
+        0,
+        0
+      ],
+      "resourceSection": [
+        873,
+        184,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "gaps": {
+      "pX": null,
+      "pY": null,
+      "rX": 16,
+      "groupCenterError": 0,
+      "pLabelToFace": 19.56,
+      "faceToRule": 19,
+      "rLabelToFace": 13.56,
+      "lastToPanel": 38,
+      "contentToPanel": 19
+    },
+    "positions": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "filter": "grayscale(1)"
+}

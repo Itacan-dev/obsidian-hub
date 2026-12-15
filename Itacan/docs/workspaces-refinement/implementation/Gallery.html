@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itacan · Workspaces review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:32px 4vw 10vh;background:#171719;color:#eee;font:16px/1.5 system-ui;max-width:1800px}
+header{margin-bottom:20px}small,figcaption{color:#c1bdcc}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;margin:4px 0}
+nav{display:flex;flex-wrap:wrap;gap:6px;position:sticky;top:0;z-index:2;background:#171719ed;padding:12px 0;border-bottom:1px solid #47454d}
+a{color:#cbbaff}nav a{font-size:14px;border:1px solid #54505c;border-radius:6px;padding:6px 12px;text-decoration:none}
+nav a:hover,nav a:focus-visible{background:#45345f;color:#fff}
+section{padding-top:36px;scroll-margin-top:100px}h2{font-size:26px;margin:0}p{color:#ccc;max-width:85ch;margin:6px 0 18px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}
+figure{margin:0;min-width:0}figcaption{font-size:14px;padding-bottom:7px}figure a{display:block;position:relative}
+img{display:block;width:100%;height:auto}button{background:#35313f;color:white;border:1px solid #706787;border-radius:6px;padding:8px 12px;margin:0 0 14px;cursor:pointer}
+.marked .target:after{content:'';position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);outline:2px solid #f5bf54;pointer-events:none}
+@media(max-width:900px){.pair{grid-template-columns:1fr}nav{position:static}}
+</style>
+<header><small>ITACAN &nbsp; / &nbsp; 13 DECEMBER 2026 &nbsp; / &nbsp; LOCAL REVIEW</small><h1>Workspaces</h1>
+<p>Windows · Electron 45.4.1 · Populated demo and isolated test cases. Open an image to inspect the full capture. All measurements use CSS pixels.</p></header>
+<nav><a href="#s0">01 &nbsp; Dashboard context</a><a href="#s1">02 &nbsp; Project dimensions</a><a href="#s2">03 &nbsp; Selection</a><a href="#s3">04 &nbsp; Browsing and reorder</a><a href="#s4">05 &nbsp; Sizing and readability</a><a href="#s5">06 &nbsp; Neighbors and motion</a></nav>
+<section id="s0"><h2>01 &nbsp; Dashboard context</h2><p>The same Future selection at 1440 × 900. The two rows now share one height. Open any capture for its original pixels.</p>
+
+<div class="pair">
+<figure><figcaption>Before · 460 px</figcaption><a href="before.png"><img loading="lazy" src="before.png" alt="Before · 460 px"></a></figure>
+<figure><figcaption>Candidate · 376 px</figcaption><a href="future.png"><img loading="lazy" src="future.png" alt="Candidate · 376 px"></a></figure>
+<figure><figcaption>Home · 1440 · Classic Dark</figcaption><a href="home-1440Dark.png"><img loading="lazy" src="home-1440Dark.png" alt="Home · 1440 · Classic Dark"></a></figure>
+<figure><figcaption>Home · 1440 · Classic Light</figcaption><a href="home-1440Light.png"><img loading="lazy" src="home-1440Light.png" alt="Home · 1440 · Classic Light"></a></figure>
+<figure><figcaption>Home · 1920 · Classic Dark</figcaption><a href="home-1920Dark.png"><img loading="lazy" src="home-1920Dark.png" alt="Home · 1920 · Classic Dark"></a></figure>
+<figure><figcaption>Home · 1920 · Classic Light</figcaption><a href="home-1920Light.png"><img loading="lazy" src="home-1920Light.png" alt="Home · 1920 · Classic Light"></a></figure>
+<figure><figcaption>1160 · three-column minimum approaches</figcaption><a href="width-1160.png"><img loading="lazy" src="width-1160.png" alt="1160 · three-column minimum approaches"></a></figure>
+<figure><figcaption>1069 · two dashboard tracks occupied</figcaption><a href="width-1069.png"><img loading="lazy" src="width-1069.png" alt="1069 · two dashboard tracks occupied"></a></figure>
+<figure><figcaption>1068 · full dashboard width</figcaption><a href="width-1068.png"><img loading="lazy" src="width-1068.png" alt="1068 · full dashboard width"></a></figure>
+<figure><figcaption>1068 expanded · three columns retained</figcaption><a href="recovered.png"><img loading="lazy" src="recovered.png" alt="1068 expanded · three columns retained"></a></figure>
+</div></section>
+<section id="s1"><h2>02 &nbsp; Project dimensions</h2><p>Compare the same first Future Project at each endpoint. Each face measures 283.77 × 121 CSS px. The separate outline marks the shared bounds.</p>
+<button type="button" aria-pressed="false" onclick="this.setAttribute('aria-pressed',this.parentElement.classList.toggle('marked'))">Toggle first Project outline</button>
+<div class="pair">
+<figure><figcaption>Compact · Resources open</figcaption><a class="target" style="--x:1.991150442477876%;--y:22.872340425531913%;--w:31.390486725663717%;--h:32.180851063829785%" href="future.png"><img loading="lazy" src="future.png" alt="Compact · Resources open"></a></figure>
+<figure><figcaption>Compact · Resources closed</figcaption><a class="target" style="--x:1.991150442477876%;--y:22.872340425531913%;--w:31.390486725663717%;--h:32.180851063829785%" href="future-closed.png"><img loading="lazy" src="future-closed.png" alt="Compact · Resources closed"></a></figure>
+<figure><figcaption>Expanded · Resources open</figcaption><a class="target" style="--x:1.322556943423953%;--y:11.387434554973822%;--w:20.85011021307862%;--h:15.837696335078535%" href="expanded.png"><img loading="lazy" src="expanded.png" alt="Expanded · Resources open"></a></figure>
+<figure><figcaption>Expanded · Resources closed</figcaption><a class="target" style="--x:1.322556943423953%;--y:11.387434554973822%;--w:20.85011021307862%;--h:15.837696335078535%" href="expanded-closed.png"><img loading="lazy" src="expanded-closed.png" alt="Expanded · Resources closed"></a></figure>
+<figure><figcaption>Single active Project</figcaption><a href="active.png"><img loading="lazy" src="active.png" alt="Single active Project"></a></figure>
+<figure><figcaption>Empty · reserved capacity</figcaption><a href="empty-closed.png"><img loading="lazy" src="empty-closed.png" alt="Empty · reserved capacity"></a></figure>
+<figure><figcaption>Two items · column-major</figcaption><a href="pair-closed.png"><img loading="lazy" src="pair-closed.png" alt="Two items · column-major"></a></figure>
+<figure><figcaption>Three items · sparse last column</figcaption><a href="three-closed.png"><img loading="lazy" src="three-closed.png" alt="Three items · sparse last column"></a></figure>
+<figure><figcaption>Six · fitting</figcaption><a href="six-closed.png"><img loading="lazy" src="six-closed.png" alt="Six · fitting"></a></figure>
+<figure><figcaption>Seven · overflowing</figcaption><a href="seven-closed.png"><img loading="lazy" src="seven-closed.png" alt="Seven · overflowing"></a></figure>
+<figure><figcaption>24 · expanded</figcaption><a href="many-expanded.png"><img loading="lazy" src="many-expanded.png" alt="24 · expanded"></a></figure>
+<figure><figcaption>Last row · 8 px above rule</figcaption><a href="many-expanded-end.png"><img loading="lazy" src="many-expanded-end.png" alt="Last row · 8 px above rule"></a></figure>
+</div></section>
+<section id="s2"><h2>03 &nbsp; Selection</h2><p>Neutral status selection persists through hover, press and independent focus. The route buttons retain accent selection.</p>
+
+<div class="pair">
+<figure><figcaption>Active · 105 Projects</figcaption><a href="row-30.png"><img loading="lazy" src="row-30.png" alt="Active · 105 Projects"></a></figure>
+<figure><figcaption>Classic Light · Blue</figcaption><a href="light-blue.png"><img loading="lazy" src="light-blue.png" alt="Classic Light · Blue"></a></figure>
+<figure><figcaption>Future</figcaption><a href="future.png"><img loading="lazy" src="future.png" alt="Future"></a></figure>
+<figure><figcaption>Shelved · grayscale</figcaption><a href="shelved.png"><img loading="lazy" src="shelved.png" alt="Shelved · grayscale"></a></figure>
+<figure><figcaption>Future hovered, Active selected</figcaption><a href="hover.png"><img loading="lazy" src="hover.png" alt="Future hovered, Active selected"></a></figure>
+<figure><figcaption>Future held</figcaption><a href="held.png"><img loading="lazy" src="held.png" alt="Future held"></a></figure>
+<figure><figcaption>Future focused after release outside</figcaption><a href="keyboard.png"><img loading="lazy" src="keyboard.png" alt="Future focused after release outside"></a></figure>
+<figure><figcaption>Extra large · collision at 540 CSS px</figcaption><a href="stacked.png"><img loading="lazy" src="stacked.png" alt="Extra large · collision at 540 CSS px"></a></figure>
+</div></section>
+<section id="s3"><h2>04 &nbsp; Browsing and reorder</h2><p>Shading follows the available directions. Only an eligible modified Project drag initiates reordering.</p>
+
+<div class="pair">
+<figure><figcaption>Projects · start</figcaption><a href="row-30.png"><img loading="lazy" src="row-30.png" alt="Projects · start"></a></figure>
+<figure><figcaption>Projects · both directions</figcaption><a href="pan.png"><img loading="lazy" src="pan.png" alt="Projects · both directions"></a></figure>
+<figure><figcaption>Projects · end</figcaption><a href="end.png"><img loading="lazy" src="end.png" alt="Projects · end"></a></figure>
+<figure><figcaption>Projects · fit</figcaption><a href="three-closed.png"><img loading="lazy" src="three-closed.png" alt="Projects · fit"></a></figure>
+<figure><figcaption>Resources · both directions</figcaption><a href="resource-pan.png"><img loading="lazy" src="resource-pan.png" alt="Resources · both directions"></a></figure>
+<figure><figcaption>Resources · last card reached by Tab</figcaption><a href="resource-keyboard.png"><img loading="lazy" src="resource-keyboard.png" alt="Resources · last card reached by Tab"></a></figure>
+<figure><figcaption>Active Oath · restricted peers</figcaption><a href="active-oath.png"><img loading="lazy" src="active-oath.png" alt="Active Oath · restricted peers"></a></figure>
+<figure><figcaption>Alt at pickup · modifier released</figcaption><a href="proxy.png"><img loading="lazy" src="proxy.png" alt="Alt at pickup · modifier released"></a></figure>
+<figure><figcaption>Additional folders · compact overflow</figcaption><a href="other.png"><img loading="lazy" src="other.png" alt="Additional folders · compact overflow"></a></figure>
+<figure><figcaption>Additional folders · expanded</figcaption><a href="other-expanded.png"><img loading="lazy" src="other-expanded.png" alt="Additional folders · expanded"></a></figure>
+</div></section>
+<section id="s4"><h2>05 &nbsp; Sizing and readability</h2><p>The guide exposes the row values. Reducing the subsection row enlarges both card types within the fixed dashboard allocation.</p>
+
+<div class="pair">
+<figure><figcaption>26 px · 125 / 112</figcaption><a href="row-26.png"><img loading="lazy" src="row-26.png" alt="26 px · 125 / 112"></a></figure>
+<figure><figcaption>30 px · 121 / 108</figcaption><a href="row-30.png"><img loading="lazy" src="row-30.png" alt="30 px · 121 / 108"></a></figure>
+<figure><figcaption>36 px · 115 / 102</figcaption><a href="row-36.png"><img loading="lazy" src="row-36.png" alt="36 px · 115 / 102"></a></figure>
+<figure><figcaption>700 · Extra large</figcaption><a href="narrow-xl.png"><img loading="lazy" src="narrow-xl.png" alt="700 · Extra large"></a></figure>
+<figure><figcaption>1195 · long text</figcaption><a href="lane-1195.png"><img loading="lazy" src="lane-1195.png" alt="1195 · long text"></a></figure>
+<figure><figcaption>1196 · continuous artwork</figcaption><a href="lane-1196.png"><img loading="lazy" src="lane-1196.png" alt="1196 · continuous artwork"></a></figure>
+<figure><figcaption>Narrow expanded · Extra large</figcaption><a href="many-expanded-narrow.png"><img loading="lazy" src="many-expanded-narrow.png" alt="Narrow expanded · Extra large"></a></figure>
+<figure><figcaption>Category preview from New project</figcaption><a href="new-preview.png"><img loading="lazy" src="new-preview.png" alt="Category preview from New project"></a></figure>
+<figure><figcaption>Category preview from Settings</figcaption><a href="settings-preview.png"><img loading="lazy" src="settings-preview.png" alt="Category preview from Settings"></a></figure>
+</div></section>
+<section id="s5"><h2>06 &nbsp; Neighbors and motion</h2><p>The document desk keeps independent dimensions. These captures show the three full dashboards and each expansion.</p>
+
+<div class="pair">
+<figure><figcaption>Opening · in-flight sample</figcaption><a href="opening.png"><img loading="lazy" src="opening.png" alt="Opening · in-flight sample"></a></figure>
+<figure><figcaption>Closing · in-flight sample</figcaption><a href="closing.png"><img loading="lazy" src="closing.png" alt="Closing · in-flight sample"></a></figure>
+<figure><figcaption>Home · Calendar</figcaption><a href="view-Home-Calendar.png"><img loading="lazy" src="view-Home-Calendar.png" alt="Home · Calendar"></a></figure>
+<figure><figcaption>Home · Plan</figcaption><a href="view-Home-Plan.png"><img loading="lazy" src="view-Home-Plan.png" alt="Home · Plan"></a></figure>
+<figure><figcaption>Home · Tasks</figcaption><a href="view-Home-Tasks.png"><img loading="lazy" src="view-Home-Tasks.png" alt="Home · Tasks"></a></figure>
+<figure><figcaption>Home · Workspaces</figcaption><a href="view-Home-Workspaces.png"><img loading="lazy" src="view-Home-Workspaces.png" alt="Home · Workspaces"></a></figure>
+<figure><figcaption>Home · Progress</figcaption><a href="view-Home-Progress.png"><img loading="lazy" src="view-Home-Progress.png" alt="Home · Progress"></a></figure>
+<figure><figcaption>Project · 1440</figcaption><a href="view-Project-1440.png"><img loading="lazy" src="view-Project-1440.png" alt="Project · 1440"></a></figure>
+<figure><figcaption>Project · 1068</figcaption><a href="view-Project-1068.png"><img loading="lazy" src="view-Project-1068.png" alt="Project · 1068"></a></figure>
+<figure><figcaption>Project · 700</figcaption><a href="view-Project-700.png"><img loading="lazy" src="view-Project-700.png" alt="Project · 700"></a></figure>
+<figure><figcaption>Project · Files</figcaption><a href="view-Project-Files.png"><img loading="lazy" src="view-Project-Files.png" alt="Project · Files"></a></figure>
+<figure><figcaption>Project · Tasks</figcaption><a href="view-Project-Tasks.png"><img loading="lazy" src="view-Project-Tasks.png" alt="Project · Tasks"></a></figure>
+<figure><figcaption>Project · Progress</figcaption><a href="view-Project-Progress.png"><img loading="lazy" src="view-Project-Progress.png" alt="Project · Progress"></a></figure>
+<figure><figcaption>Resource · 1440</figcaption><a href="view-Resource-1440.png"><img loading="lazy" src="view-Resource-1440.png" alt="Resource · 1440"></a></figure>
+<figure><figcaption>Resource · 1068</figcaption><a href="view-Resource-1068.png"><img loading="lazy" src="view-Resource-1068.png" alt="Resource · 1068"></a></figure>
+<figure><figcaption>Resource · 700</figcaption><a href="view-Resource-700.png"><img loading="lazy" src="view-Resource-700.png" alt="Resource · 700"></a></figure>
+<figure><figcaption>Resource · Files</figcaption><a href="view-Resource-Files.png"><img loading="lazy" src="view-Resource-Files.png" alt="Resource · Files"></a></figure>
+<figure><figcaption>Resource · Tasks</figcaption><a href="view-Resource-Tasks.png"><img loading="lazy" src="view-Resource-Tasks.png" alt="Resource · Tasks"></a></figure>
+<figure><figcaption>Resource · Progress</figcaption><a href="view-Resource-Progress.png"><img loading="lazy" src="view-Resource-Progress.png" alt="Resource · Progress"></a></figure>
+</div></section>
+</html>

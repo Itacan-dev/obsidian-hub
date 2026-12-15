@@ -42,11 +42,11 @@
   --dashboard-title-min: 54px;
   --dashboard-search-min: 44px;
   --panel-gap: 12px;
-  /* Full dashboards only. A taller Project must also fit twice with Resources hidden. */
-  --project-card-growth: 0px;
-  --project-card-height: calc(138px + var(--project-card-growth));
-  --resource-card-height: 118px;
-  --resource-art-preferred: 90px;
+  /* Visual calibration trial. Shared by Home and full Project and Resource dashboards. */
+  --dashboard-upper-row: 376px;
+  --dashboard-lower-row: 424px;
+  --dashboard-frame: 1px;
+  --resource-art-preferred: 98px;
   --dashboard-nav-align: end;
   --bar-height: 45px;
   --bar-target: 36px;
@@ -313,11 +313,9 @@ h1, h2, h3, p { margin: 0; }
   border:var(--surface-frame-width) solid var(--line); border-radius:var(--panel-radius);
 }
 .dashboard-panels {
-  /* The 204px covers the collection chrome and the commissioned header allowance.
-     The extra Project increment protects the second row in the collapsed layout. */
   --wrapped-header-room:0px;
-  --bottom-row:calc(var(--project-card-height) + var(--resource-card-height) + 204px + max(0px,var(--project-card-growth)) + var(--wrapped-header-room));
-  --top-row:calc(var(--bottom-row) - 84px);
+  --top-row:calc(var(--dashboard-upper-row) + var(--wrapped-header-room));
+  --bottom-row:calc(var(--dashboard-lower-row) + var(--wrapped-header-room));
   display:grid; grid-template-columns:repeat(3,minmax(0,1fr));
   grid-template-rows:var(--top-row) var(--bottom-row);
   gap:var(--panel-gap); margin-block-start:var(--panel-gap);
@@ -333,7 +331,7 @@ h1, h2, h3, p { margin: 0; }
 }
 /* SPACE-02: the 1px layout edge and 14px interior share a protected 15px inset. */
 .dashboard-panels :is(.bounded-panel,.home-section.panel,.files) {
-  min-width:0; min-height:0; border-width:1px; border-radius:var(--panel-radius);
+  min-width:0; min-height:0; border-width:var(--dashboard-frame); border-radius:var(--panel-radius);
 }
 .dashboard-panels :is(.bounded-panel,.home-section.panel) {
   margin:0; padding:var(--panel-header-top) var(--panel-inset) var(--panel-inset);
@@ -418,6 +416,32 @@ h1, h2, h3, p { margin: 0; }
 .mode-choices > .button[aria-pressed=true]:focus-visible {outline-color:var(--choice-focus);}
 .segmented-controls > .button + .button {border-inline-start-width:var(--control-frame-width);}
 .segmented-controls > [aria-pressed=true] + .button {border-inline-start-color:var(--accent-indicator);}
+
+/* Secondary joined choice. An enclosing rail replaces the shared accent seams. */
+.mode-choices.secondary-choices {
+  display:grid; grid-auto-flow:column; grid-auto-columns:1fr;
+  inline-size:max-content; scrollbar-width:none;
+  background:var(--card); border:var(--control-frame-width) solid var(--control-line);
+  --choice-focus:var(--focus-ring);
+  --choice-hover:color-mix(in srgb,var(--card),var(--ink) 9%);
+  --choice-held:color-mix(in srgb,var(--card),var(--ink) 18%);
+}
+.mode-choices.secondary-choices > .button[aria-pressed] {
+  display:grid; grid-template-rows:auto 0; gap:0;
+  padding:0 var(--s2); min-width:max-content; min-height:var(--command-compact-min);
+  border:var(--control-frame-width) solid transparent; border-radius:3px;
+  background:transparent; color:var(--muted);
+}
+.secondary-choices > .button::after {
+  content:attr(aria-label); visibility:hidden; font-weight:var(--bold); height:0; overflow:hidden;
+}
+.mode-choices.secondary-choices > .button[aria-pressed=true] {
+  background:color-mix(in srgb,var(--card),var(--ink) 13%);
+  color:var(--ink); font-weight:var(--bold); border-color:var(--muted);
+}
+.mode-choices.secondary-choices > .button:hover:enabled {background:var(--choice-hover);color:var(--ink);}
+.mode-choices.secondary-choices > .button:active:enabled {background:var(--choice-held);color:var(--ink);}
+.mode-choices.secondary-choices > .button:focus-visible {outline:2px solid var(--choice-focus);outline-offset:-3px;}
 
 :root { accent-color: var(--accent-fill); }
 .button:where(.context-choice,.document-tab *,.picker-list *)[aria-pressed="true"] { border-color:var(--accent-indicator); }

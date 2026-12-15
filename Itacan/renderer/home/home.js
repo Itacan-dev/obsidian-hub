@@ -3,6 +3,7 @@ import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {panelExpansion} from '../ui/panel-expansion.js';
 import { el, button, icon, dashboardDate, report } from '../ui/elements.js';
 import { inSavedOrder } from '../ui/reorder.js';
+import {collectionScroll} from './collection-scroll.js';
 import {projectReorder} from './project-reorder.js';
 import {projectCard} from './project-card.js';
 import {createProjectDialog,changeProjectCategory} from './categories.js';
@@ -20,6 +21,40 @@ import { attachFolder } from '../workspace/shared-folders.js';
 import { planMarker } from '../plan/marker.js';
 
 const byName=new Intl.Collator(undefined,{numeric:true,sensitivity:'base'});
+
+// Measure intrinsic controls and the actual native gutter, never the active
+// card as an input to its own size. The dashboard owns the reference width.
+function workspacesLayout(panel,header,heading,grid) {
+  const title=heading.firstElementChild, group=heading.lastElementChild;
+  function fit() {
+    const width=heading.getBoundingClientRect().width;
+    if(!width)return;
+    const flank=title.getBoundingClientRect().width+parseFloat(getComputedStyle(heading).columnGap);
+    heading.classList.toggle('stacked',group.getBoundingClientRect().width+2*flank>width);
+    const expanded=panel.matches('[data-expanded],[data-continuous-closing]');
+    if(!expanded){
+      heading.style.removeProperty('margin-block-start');
+      grid.style.removeProperty('--gutter-offset');
+      return;
+    }
+
+    // Align the scrollport origin to a device pixel when switcher text makes
+    // the header fractional. Preserve the full end clearance at maximum scroll.
+    const height=header.getBoundingClientRect().height, scale=devicePixelRatio;
+    heading.style.marginBlockStart=(Math.ceil(height*scale)/scale-height)+'px';
+    const style=getComputedStyle(grid);
+    const gap=parseFloat(style.columnGap), column=parseFloat(style.gridAutoColumns);
+    const gutter=grid.offsetWidth-grid.clientWidth;
+    const available=width-parseFloat(style.paddingLeft)-parseFloat(style.paddingRight);
+    const columns=w=>Math.floor((w+gap+.01)/(column+gap));
+    const recover=gutter>0 && gutter<=parseFloat(getComputedStyle(panel).paddingRight)
+      && columns(available)>columns(available-gutter);
+    grid.style.setProperty('--gutter-offset',recover?-gutter+'px':'0px');
+  }
+  const observer=new ResizeObserver(fit);
+  for(const node of [header,heading,title,group,grid])observer.observe(node);
+  return {fit,dispose:()=>observer.disconnect()};
+}
 
 function libraryGuide() {
   const body = el('section','settings-fields');
@@ -107,16 +142,16 @@ export function homeView(library, ctx) {
   })});
   projects.append(workspacesHeader.root,projectHeader);
   const projectGrid = el('div', 'project-grid');
-  const collectionScroll=new Map();
+  const positions=new Map();
   const statuses = ['Active','Future','Shelved'];
   let status = 'Active';
   const choices = choiceGroup('Project status', value => {
     if (status === value) return;
     status = value;
-    for(const position of collectionScroll.values()) position.projects=0;
+    for(const position of positions.values()) position.projects=0;
     projectGrid.scrollTo({left:0,top:0,behavior:'instant'});
     renderProjects();
-  });
+  },{secondary:true});
   let tiers=ctx.plans.workspaceTiers();
   const tier=path=>tiers.get(path) ?? 2;
   function sortedProjects(value){
@@ -140,6 +175,7 @@ export function homeView(library, ctx) {
     const order=saved.map(path=>members.has(path)?moved[i++]:path);
     await ctx.workspaces.orderProjects({path:tile.dataset.path,status,order});
   });
+  const projectScroll=collectionScroll(projectGrid,reorder);
   const cardActions = entry => {
     const target = ctx.plans.current() || null;
     return [
@@ -178,14 +214,19 @@ export function homeView(library, ctx) {
       projectGrid.append(tile);
     }
     if (!matching.length) projectGrid.append(el('p','empty','No '+status.toLowerCase()+' projects.'));
+    projectScroll.refresh();
     if(focused)projectGrid.querySelector('[data-path="'+CSS.escape(focused)+'"]')?.focus({preventScroll:true});
   }
   renderProjects(); projectHeader.append(choices.element); projects.append(projectGrid);
+  const layout=workspacesLayout(projects,workspacesHeader.root,projectHeader,projectGrid);
   const resources = el('section', 'home-section');
   const resourceHeading = el('header','section-heading');
   const collection = el('div');
   collection.id='home-resources';
   const disclosure=button('',()=>{
+    reorder.cancel();
+    projectScroll.cancel();
+    resourceScroll.cancel();
     collection.hidden=!collection.hidden;
     projects.classList.toggle('resources-hidden',collection.hidden);
     updateDisclosure();
@@ -208,6 +249,8 @@ export function homeView(library, ctx) {
     onContext(tile,()=>cardActions(resource),{name:resource.name+' actions',fallback:()=>choices.element.querySelector('[aria-pressed=true]')});grid.append(tile);
   }
   collection.append(grid);
+  const resourceScroll=collectionScroll(grid);
+  resourceScroll.refresh();
   // Give every art lane the space left by the widest actual label, including
   // after font loading or a text-size change. CSS owns the square and insets.
   const resourceLabels=[...grid.querySelectorAll('.card-title')];
@@ -240,12 +283,14 @@ export function homeView(library, ctx) {
   root.append(contextSearch(ctx),panels);
   function workspacesExpanded(expanded){
     reorder.cancel();
+    projectScroll.cancel();
+    resourceScroll.cancel();
     const previous=expanded?'compact':'expanded',next=expanded?'expanded':'compact';
     const bounds=projectGrid.getBoundingClientRect();
     let anchor;
     if(bounds.width){
-      collectionScroll.set(previous,{projects:expanded?projectGrid.scrollLeft:projectGrid.scrollTop,resources:grid.scrollLeft,panel:projects.scrollTop});
-      if(!collectionScroll.has(next) && (projectGrid.scrollLeft || projectGrid.scrollTop)){
+      positions.set(previous,{projects:expanded?projectGrid.scrollLeft:projectGrid.scrollTop,resources:grid.scrollLeft,panel:projects.scrollTop});
+      if(!positions.has(next) && (projectGrid.scrollLeft || projectGrid.scrollTop)){
         anchor=[...projectGrid.children].find(card=>{
           const box=card.getBoundingClientRect();
           return expanded ? box.right>bounds.left : box.bottom>bounds.top;
@@ -256,7 +301,8 @@ export function homeView(library, ctx) {
     // Restore the outgoing expanded scrollers after that measurement and before paint.
     return (outgoing=false)=>{
       const mode=outgoing?previous:next;
-      const saved=collectionScroll.get(mode);
+      layout.fit();
+      const saved=positions.get(mode);
       const position=saved?.projects ?? 0;
       projectGrid.scrollTo({left:mode==='compact'?position:0,top:mode==='expanded'?position:0,behavior:'instant'});
       if(anchor && !outgoing){
@@ -281,13 +327,14 @@ export function homeView(library, ctx) {
     context.textContent = count ? 'You have '+count+' task'+(count===1?'':'s')+' to do.' : 'Your task list is empty — add something to work on.';
   }
   refreshContext();
-  return { root, mounted:calendar.goToToday, calendarUnavailable:calendar.unavailable, dispose(){labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
+  return { root, mounted:calendar.goToToday, calendarUnavailable:calendar.unavailable, dispose(){projectScroll.dispose();resourceScroll.dispose();layout.dispose();labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {
     calendar.refresh();
     progress.refresh(group);
     if (!group || ['task','oath','plan','settings','category'].includes(group) || group==='workspace' && action==='status'){
       tiers=ctx.plans.workspaceTiers();
       renderProjects();
       for(const tile of grid.children)cardState(tile,tier(tile.dataset.path),ctx);
+      resourceScroll.refresh();
       for(const control of extraButtons)control.disabled=!ctx.allowsPath(control.dataset.path);
     }
     if (['oath','plan','settings','category'].includes(group) || group==='workspace' && action==='project-order')tasks.refresh();

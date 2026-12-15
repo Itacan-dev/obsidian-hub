@@ -7,59 +7,96 @@
   .home-panels > .home-section {grid-column:auto;}
 }
 
-.home-section.panel {
-  --strip-scroll-clearance:16px;
+:root {
+  /* Manual Workspaces adjustment. Both headings and both galleries follow this row. */
+  --workspaces-section-row:30px;
   --gallery-clearance:3px;
+  --gallery-gap:var(--s2);
+  --heading-gap:var(--s1);
+  --section-row:max(var(--workspaces-section-row), calc(var(--command-compact-min) + 2 * var(--control-frame-width)),
+    calc(1.4 * var(--size-13) + 4 * var(--control-frame-width)), calc(1.35 * var(--size-14)));
+
+  /* Ordinary compact allocation, also used by the category preview and drag proxy.
+     Closed fits two equal rows. Open assigns the remainder to Resources. */
+  --workspaces-header:calc(var(--dashboard-frame) + var(--panel-header-top) + var(--panel-header-min)
+    + var(--panel-rule-above) + var(--panel-rule-thickness) + var(--panel-rule-below));
+  --gallery-budget:calc(var(--dashboard-lower-row) - var(--workspaces-header) - 2 * var(--section-row)
+    - var(--heading-gap) - var(--gallery-gap) - var(--separator-width) - var(--dashboard-frame));
+  --project-card-height:calc((var(--gallery-budget) - var(--gallery-gap)) / 2);
+  --resource-card-height:calc(var(--gallery-budget) - var(--project-card-height) - var(--heading-gap)
+    - var(--gallery-clearance) - var(--panel-inset));
+
   --project-column-min:14.5rem;
   --resource-art-min:48px;
   --resource-art-crop:50% 50%;
-}
-/* Shared by the gallery and the live preview in the category editor. */
-:root {
+  --project-title-lane:6.5rem;
   --project-art-coverage:56%;
   --project-diagonal-cut:30%;
   --project-art-crop:50% 50%;
   --project-text-inset:16px;
   --project-text-block:11px;
 }
-.project-grid, .resource-grid { display:grid; overflow:auto hidden; align-content:start; gap:var(--s4); padding:var(--gallery-clearance); }
+.home-section.panel {scrollbar-width:thin;}
+.dashboard-panels > .home-section.panel.resources-hidden {padding-block-end:0;}
+.home-section .section-heading {block-size:var(--section-row);}
 .home-section.panel > .section-heading {
-    margin-block-end: var(--s2);
-    display: grid;
-    grid-template-columns:
-        minmax(max-content, 1fr)
-        minmax(0, max-content)
-        minmax(0, 1fr);
+  display:grid; grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);
 }
+.home-section.panel > .section-heading h3 {inline-size:max-content;}
+.home-section.panel .secondary-choices {block-size:var(--section-row);}
+.home-section.panel > .section-heading.stacked {
+  grid-template-columns:minmax(0,1fr); grid-template-rows:repeat(2,var(--section-row));
+  block-size:auto; gap:0 var(--s4);
+}
+.home-section .stacked .secondary-choices {grid-row:1;justify-self:center;}
 
-.home-section.panel > .section-heading > .segmented-controls {
-    min-inline-size: 0;
-    margin-inline-start: 0;
+.project-grid, .resource-grid {
+  display:grid; overflow:auto hidden; align-content:start; scrollbar-width:none;
+  gap:var(--gallery-gap); padding:var(--gallery-clearance);
+  margin-block-start:calc(var(--heading-gap) - var(--gallery-clearance));
 }
-.project-grid { grid-auto-flow:column; grid-auto-columns:max(var(--project-column-min), calc((100% - 2 * var(--s4)) / 3)); grid-template-rows:var(--project-card-height); block-size:calc(var(--project-card-height) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance)); }
-.resources-hidden .project-grid {grid-template-rows:repeat(2,var(--project-card-height)); block-size:calc(2 * var(--project-card-height) + var(--s4) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance));}
+/* The dashboard is the query container in BOTH modes. Keep the compact track
+   even when the host expands or the collection holds a single card. */
+.project-grid {
+  --compact-panel:calc((200cqi - var(--panel-gap)) / 3);
+  --card-inset:calc(var(--dashboard-frame) + var(--panel-inset) + var(--gallery-clearance));
+  --project-column:max(var(--project-column-min),calc((var(--compact-panel) - 2 * var(--card-inset) - 2 * var(--gallery-gap)) / 3));
+  grid-auto-flow:column; grid-auto-columns:var(--project-column);
+  grid-template-rows:var(--project-card-height);
+  block-size:calc(var(--project-card-height) + 2 * var(--gallery-clearance));
+  margin-block-end:calc(var(--gallery-gap) - var(--gallery-clearance));
+}
+@container dashboard (max-width:1000px) {
+  .project-grid {--compact-panel:100cqi;}
+}
+.resources-hidden .project-grid {
+  grid-template-rows:repeat(2,var(--project-card-height));
+  block-size:calc(2 * var(--project-card-height) + var(--gallery-gap) + 2 * var(--gallery-clearance));
+}
 .project-grid:has(.empty) {grid-auto-columns:100%;}
 .project-grid .empty {grid-row:1 / -1; border:var(--surface-frame-width) dashed var(--line); border-radius:var(--card-radius);}
 /* Keep the same cards live. Only the Project grid takes the spare vertical space. */
 .home-panels > .home-section:is([data-expanded],[data-continuous-closing]) {display:flex;flex-direction:column;overflow:clip;}
 .home-section:is([data-expanded],[data-continuous-closing]) > :is(.section-heading,.home-section) {flex:none;}
-/* Legacy libraries can have many additional Resource folders beneath their fixed strip. */
-.home-section:is([data-expanded],[data-continuous-closing]) > .home-section:has(details[open]) {max-block-size:50%;overflow:auto;}
+.home-section:is([data-expanded],[data-continuous-closing]) > .home-section {
+  max-block-size:50%; overflow:auto; scrollbar-width:thin;
+}
 .home-section:is([data-expanded],[data-continuous-closing]) > .project-grid {
-  flex:1;min-block-size:0;block-size:auto;overflow:hidden auto;scrollbar-gutter:stable;
-  grid-auto-flow:row;grid-auto-columns:auto;grid-template-rows:none;grid-auto-rows:var(--project-card-height);
-  grid-template-columns:repeat(auto-fill,minmax(min(100%,max(var(--project-column-min),calc((100% - 3 * var(--s4)) / 4))),1fr));
+  flex:1; min-block-size:0; block-size:auto; overflow:hidden auto;
+  scrollbar-gutter:stable; scrollbar-width:thin; margin-inline-end:var(--gutter-offset,0px);
+  grid-auto-flow:row; grid-template-rows:none; grid-auto-rows:var(--project-card-height);
+  grid-template-columns:repeat(auto-fill,var(--project-column));
 }
 .home-section:is([data-expanded],[data-continuous-closing]) .project-grid .empty {grid-column:1 / -1;}
 .resource-grid {
-  margin-top:var(--s2); grid-template-columns:repeat(4,minmax(min-content,1fr));
-  grid-auto-rows:var(--resource-card-height); block-size:calc(var(--resource-card-height) + var(--strip-scroll-clearance) + 2 * var(--gallery-clearance));
+  grid-template-columns:repeat(4,minmax(min-content,1fr));
+  grid-auto-rows:var(--resource-card-height); block-size:calc(var(--resource-card-height) + 2 * var(--gallery-clearance));
   container-type:inline-size;
   --resource-caption-min:calc(var(--resource-label-width,0px) + 2 * var(--s2));
 }
 .collection-card {
   position:relative;display:grid;min-inline-size:0;padding:0;border:0;border-radius:var(--card-radius);
-  text-align:start;color:var(--ink);background:transparent;cursor:pointer;
+  text-align:start;color:var(--ink);background:transparent;cursor:pointer;user-select:none;
 }
 .card-face {
   position:relative;min-inline-size:0;min-block-size:0;overflow:hidden;
@@ -69,10 +106,21 @@
 .collection-card:is(:hover,:focus-visible) {z-index:1;}
 .collection-card:focus-visible {outline:2px solid var(--focus-ring);outline-offset:1px;}
 button.collection-card:hover > .card-face {border-color:var(--accent-indicator);}
-.project-card {container:project-card / inline-size;}
-.project-card[data-reorder] {cursor:grab;user-select:none;}
+.project-card {contain:inline-size;}
+.project-grid, .resource-grid {
+  --shade-left:black;
+  --shade-right:black;
+}
+:is(.project-grid,.resource-grid):is([data-more-left],[data-more-right]) {
+  mask-image:linear-gradient(to right,var(--shade-left),black 24px,black calc(100% - 24px),var(--shade-right));
+}
+:is(.project-grid,.resource-grid)[data-more-left] {--shade-left:rgb(0 0 0 / 48%);}
+:is(.project-grid,.resource-grid)[data-more-right] {--shade-right:rgb(0 0 0 / 48%);}
+:is([data-more-left],[data-more-right]) .collection-card:enabled {cursor:grab;}
+[data-panning], [data-panning] .collection-card:enabled {cursor:grabbing;}
+.collection-card img {-webkit-user-drag:none;}
 button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 18px var(--notice-shadow);}
-.project-card .card-face {--art-width:var(--project-art-coverage);}
+.project-card .card-face {--art-width:clamp(calc(.6 * var(--project-art-coverage)),calc(100% - var(--project-title-lane) - var(--project-text-inset) - var(--s1)),var(--project-art-coverage));}
 .project-image {
   position:absolute;inset:0 0 0 auto;inline-size:var(--art-width);block-size:100%;
   object-fit:cover;object-position:var(--project-art-crop);
@@ -91,9 +139,6 @@ button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 
   -webkit-line-clamp:max(1,round(down,calc(var(--title-room) / 1lh),1));
 }
 .project-category {flex:none;max-inline-size:100%;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
-@container project-card (max-width:15rem) {
-  .project-card .card-face {--art-width:calc(var(--project-art-coverage) * .6);}
-}
 .collection-card[data-plan-tier="0"] .card-face {border-color:var(--accent-indicator);}
 .card-plan-marker,.card-oath-state {position:absolute;inset:6px 6px auto auto;display:grid;place-items:center;border-radius:4px;background:var(--card);color:var(--accent-text);pointer-events:none;}
 .card-plan-marker {inline-size:21px;block-size:21px;}
@@ -124,7 +169,7 @@ button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 
 /* Use the strip's content width so fractional grid-track rounding cannot give
    the last card a different square. The lane holds (height - side)/2 + side. */
 .resource-art {
-  --tile-width:calc((100cqi - 3 * var(--s4)) / 4);
+  --tile-width:calc((100cqi - 3 * var(--gallery-gap)) / 4);
   --art-cap:min(max(var(--resource-art-min),var(--resource-art-preferred)),calc(var(--resource-card-height) - 2 * var(--surface-frame-width)));
   --fitting-side:calc(2 * (var(--tile-width) - var(--resource-caption-min) - var(--surface-frame-width)) - var(--resource-card-height));
   --art-side:clamp(min(var(--resource-art-min),var(--art-cap)),var(--fitting-side),var(--art-cap));
@@ -144,5 +189,4 @@ button.project-card:hover > .card-face {transform:scale(1.015);box-shadow:0 6px 
 .resource-grid .card-title {inline-size:max-content;}
 .home-section > .home-section {
   border-block-start:var(--separator-width) solid var(--line);
-  padding-block-start:var(--related-gap);
 }

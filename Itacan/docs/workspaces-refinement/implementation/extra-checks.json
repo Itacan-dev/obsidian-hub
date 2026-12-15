@@ -1,0 +1,237 @@
+{
+  "motion": [
+    {
+      "key": "system",
+      "destination": "Workspaces",
+      "moving": false,
+      "focus": "Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "collapse",
+      "destination": "compact",
+      "moving": false,
+      "focus": "Expand Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "reverse",
+      "destination": "compact",
+      "moving": false,
+      "focus": "Expand Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "resize",
+      "destination": "Workspaces",
+      "moving": false,
+      "focus": "Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "Progress",
+      "destination": "Progress",
+      "moving": false,
+      "focus": "Progress",
+      "dayCount": 365
+    },
+    {
+      "key": "Calendar",
+      "destination": "Calendar",
+      "moving": false,
+      "focus": "Calendar",
+      "dayCount": 30
+    },
+    {
+      "key": "Plan",
+      "destination": "Plan",
+      "moving": false,
+      "focus": "Plan",
+      "dayCount": 30
+    },
+    {
+      "key": "Tasks",
+      "destination": "Tasks",
+      "moving": false,
+      "focus": "Tasks",
+      "dayCount": 30
+    },
+    {
+      "key": "Workspaces",
+      "destination": "Workspaces",
+      "moving": false,
+      "focus": "Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "restore",
+      "destination": "compact",
+      "moving": false,
+      "focus": "Expand Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "system reduce",
+      "destination": "Workspaces",
+      "moving": false,
+      "focus": "Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "system reduce close",
+      "destination": "compact",
+      "moving": false,
+      "focus": "Expand Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "live reduction",
+      "destination": "Workspaces",
+      "moving": false,
+      "focus": "Workspaces",
+      "dayCount": 30
+    },
+    {
+      "key": "explicit reduced",
+      "destination": "compact",
+      "moving": false,
+      "focus": "Expand Workspaces",
+      "dayCount": 30
+    }
+  ],
+  "sorts": [
+    {
+      "sort": "Recently accessed",
+      "before": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "after": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "keyboard": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "revisionChange": 0
+    },
+    {
+      "sort": "Alphabetical",
+      "before": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "after": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "keyboard": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "revisionChange": 0
+    },
+    {
+      "sort": "Category",
+      "before": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "after": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "keyboard": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "revisionChange": 0
+    },
+    {
+      "sort": "Custom",
+      "before": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "after": [
+        "Test 002",
+        "Test 001",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "keyboard": [
+        "Test 001",
+        "Test 002",
+        "Test 003",
+        "Test 004",
+        "Test 005",
+        "Test 006",
+        "Test 007"
+      ],
+      "revisionChange": 2
+    }
+  ],
+  "active-oath": {
+    "label": "Oathbound",
+    "disabled": 11,
+    "access": [
+      0,
+      0
+    ]
+  },
+  "keyboardDisabled": 40
+}

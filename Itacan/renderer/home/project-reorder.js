@@ -1,3 +1,4 @@
+import {pickupDistance} from './collection-scroll.js';
 import {report} from '../ui/elements.js';
 
 // Each coordinate is a slot center in the scroller's content space. Crossing a
@@ -10,7 +11,7 @@ function crossedCenter(centers,origin,position){
 }
 
 export function projectReorder(grid,save){
-  let drag,pending=false,suppressClick=false;
+  let drag,pending=false;
   const cards=()=>[...grid.querySelectorAll(':scope > .collection-card')];
   const effects=new Map();
   const media=matchMedia('(prefers-reduced-motion: reduce)');
@@ -93,7 +94,7 @@ export function projectReorder(grid,save){
     if(grid.closest('[inert]') || grid.closest('[data-panel-moving]'))return finish();
     drag.x=event.clientX;drag.y=event.clientY;
     if(!drag.proxy){
-      if(Math.hypot(drag.x-drag.downX,drag.y-drag.downY)<7)return;
+      if(Math.hypot(drag.x-drag.downX,drag.y-drag.downY)<pickupDistance)return;
       const {slot,box,original}=drag,area=grid.getBoundingClientRect();
       drag.slots=original.map(card=>{
         const r=card.getBoundingClientRect();
@@ -134,16 +135,14 @@ export function projectReorder(grid,save){
     const release=proxy.getBoundingClientRect();
     cancelAnimationFrame(frame);proxy.remove();clearEffects();
     slot.classList.remove('invalid-drop','drop-placeholder');
-    suppressClick=true;
     if(accepted)void commit(slot,original);else grid.append(...original);
     if(event?.type==='pointerup')slide(slot,release,150);
     if(slot.isConnected && !slot.closest('[inert]'))slot.focus({preventScroll:true});
   }
   function escape(event){if(event.key==='Escape'){event.preventDefault();event.stopPropagation();finish();}}
-  grid.addEventListener('pointerdown',event=>{
-    suppressClick=false;
+  function begin(event){
     const slot=event.target.closest('.collection-card[data-reorder]');
-    if(!slot || event.button!==0 || event.pointerType!=='mouse' || pending || grid.closest('[data-panel-moving]'))return;
+    if(!slot || slot.disabled || pending || grid.closest('[data-panel-moving]'))return;
     finish();clearEffects();
     const original=cards();
     if(!original.some(card=>card!==slot && card.dataset.planTier===slot.dataset.planTier))return;
@@ -153,11 +152,8 @@ export function projectReorder(grid,save){
     window.addEventListener('pointercancel',finish,true);window.addEventListener('blur',finish);
     window.addEventListener('resize',finish);
     window.addEventListener('keydown',escape,true);
-  });
+  }
   grid.addEventListener('lostpointercapture',finish);
-  grid.addEventListener('click',event=>{
-    if(suppressClick && event.detail){event.preventDefault();event.stopImmediatePropagation();suppressClick=false;}
-  },true);
   grid.addEventListener('keydown',event=>{
     const slot=event.target.closest('.collection-card[data-reorder]');
     if(!event.altKey || !slot || pending || drag)return;
@@ -168,5 +164,5 @@ export function projectReorder(grid,save){
     event.preventDefault();const destination=tier[offsets[event.key]];
     if(destination){move(slot,original.indexOf(destination));slot.focus({preventScroll:true});void commit(slot,original);}
   });
-  return {cancel:finish,dispose(){finish();clearEffects();preference.disconnect();media.removeEventListener('change',onReduction);}};
+  return {begin,cancel:finish,dispose(){finish();clearEffects();preference.disconnect();media.removeEventListener('change',onReduction);}};
 }

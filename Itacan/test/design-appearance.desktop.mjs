@@ -5,6 +5,7 @@ import {tmpdir} from 'node:os';
 import path from 'node:path';
 import {createRequire} from 'node:module';
 import {_electron} from 'playwright-core';
+import {selectMode} from './document-ui.mjs';
 import preferences from '../contracts/preferences.cjs';
 
 const scratch = await mkdtemp(path.join(tmpdir(), 'itacan-appearance-'));
@@ -82,7 +83,9 @@ try {
     assert.equal(saved[key],value);
   await button('Research').click();
   await page.getByRole('option').filter({hasText:'Field log.md'}).dblclick();
-  const title = page.locator('.reading-title');
+  await selectMode(page,'Read');
+  // A matching Markdown heading replaces the generated reading title.
+  const title = page.locator('.prose > h1').filter({hasText:'Field log'});
   await title.waitFor();
   for (const [width,pixels] of [['Narrow','600px'],['Wide','900px'],['Standard','700px']]) {
     if (width!=='Narrow') {

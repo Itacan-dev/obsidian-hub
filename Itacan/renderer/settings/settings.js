@@ -102,7 +102,7 @@ const preferenceRows={
   editorMode:['Default document mode','Applies to new Markdown views. Open views keep their selected mode.'],
   saveMode:['Saving','Automatic saving writes after a short pause.'],
   readingWidth:['Reading width','Sets the maximum line width of document prose.'],
-  projectSort:['Project sorting','Custom preserves your order within each Project status.'],
+  projectSort:['Project sorting','Custom preserves order within each status and Plan tier. Drag to browse. Hold '+(navigator.platform.startsWith('Mac')?'Option':'Alt')+' before dragging a Project to reorder it.'],
   homeTaskGrouping:['Home task grouping','Workspace grouping requires open tasks in multiple workspaces.'],
   workspaceTaskGrouping:['Workspace task grouping','Shared by Project and Resource dashboards.'],
   filesPreviewOpen:['Show preview in expanded Files','Each workspace can override this default for the current session.'],

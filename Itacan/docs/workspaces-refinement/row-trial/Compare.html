@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Itacan · Dashboard row trial</title>
+<style>
+body{margin:0;background:#151515;color:#eee;font:16px/1.5 system-ui}header{position:sticky;top:0;background:#202020;padding:12px 3vw;border-bottom:1px solid #444}fieldset{border:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0;padding:0}legend{float:left;margin-right:16px;font-weight:600}label{padding:5px 12px;border:1px solid #555;border-radius:6px;cursor:pointer}label:has(:checked){background:#44345b;border-color:#c1a6ff}input{accent-color:#c1a6ff}img{width:100%;display:block}main{max-width:1440px;margin:auto}figure{display:none;margin:0}body:has(#trial:checked) .trial,body:has(#equal:checked) .equal,body:has(#local:checked) .local{display:block}a{color:#d8caff}p{margin:8px 3vw}footer{padding:22px 0}
+</style>
+<header><fieldset><legend>Upper / lower · CSS px</legend>
+<label><input type="radio" name="size" id="trial" checked> 376 / 424 · Trial</label>
+<label><input type="radio" name="size" id="local"> 400 / 400 · Same total</label>
+<label><input type="radio" name="size" id="equal"> 376 / 376 · Equal baseline</label>
+</fieldset></header>
+<main><figure class="trial"><a href="Home-376-424.png"><img width="1440" style="height:auto" src="Home-376-424.png" alt="Home with 376 and 424 pixel rows"></a></figure>
+<figure class="local"><a href="Home-400-400.png"><img width="1440" style="height:auto" src="Home-400-400.png" alt="Home with 400 and 400 pixel rows"></a></figure>
+<figure class="equal"><a href="Home-376-376.png"><img width="1440" style="height:auto" src="Home-376-376.png" alt="Home with 376 and 376 pixel rows"></a></figure>
+<footer><p>Switch rows while scrolled to Workspaces. Open the image for original pixels.</p>
+<p>Trial details &nbsp; <a href="open.png">Open</a> · <a href="closed.png">Closed</a> · <a href="expanded.png">Expanded</a> · <a href="Project.png">Project</a> · <a href="Resource.png">Resource</a></p></footer></main></html>

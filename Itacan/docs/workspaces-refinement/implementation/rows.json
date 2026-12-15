@@ -1,0 +1,508 @@
+{
+  "rows": [
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "height": 26,
+      "effective": 26,
+      "card": 125,
+      "resource": 112,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Standard",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "height": 26,
+      "effective": 26,
+      "card": 125,
+      "resource": 112,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Large",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "height": 26,
+      "effective": 27.05,
+      "card": 123.94,
+      "resource": 110.94,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Comfortable",
+      "textSize": "Extra large",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "height": 26,
+      "effective": 26,
+      "card": 125,
+      "resource": 112,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Standard",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "height": 26,
+      "effective": 26,
+      "card": 125,
+      "resource": 112,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Large",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "height": 26,
+      "effective": 27.05,
+      "card": 123.94,
+      "resource": 110.94,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "height": 28,
+      "effective": 28,
+      "card": 123,
+      "resource": 110,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "height": 30,
+      "effective": 30,
+      "card": 121,
+      "resource": 108,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "height": 32,
+      "effective": 32,
+      "card": 119,
+      "resource": 106,
+      "travel": 0
+    },
+    {
+      "density": "Compact",
+      "textSize": "Extra large",
+      "height": 36,
+      "effective": 36,
+      "card": 115,
+      "resource": 102,
+      "travel": 0
+    }
+  ],
+  "changed": {
+    "key": "380",
+    "viewport": [
+      1440,
+      980,
+      1
+    ],
+    "setting": [
+      "Extra large",
+      "Compact",
+      "Classic Dark"
+    ],
+    "layout": [
+      1361,
+      "447.656px 447.672px 447.656px",
+      "380px 380px",
+      769,
+      false
+    ],
+    "counts": [
+      "Active (105)",
+      "Future (0)",
+      "Shelved (0)"
+    ],
+    "selected": "Active (105)",
+    "box": {
+      "panel": [
+        0,
+        0,
+        904.33,
+        380
+      ],
+      "header": [
+        1,
+        7,
+        902.33,
+        45
+      ],
+      "rule": [
+        15,
+        47,
+        874.33,
+        1
+      ],
+      "projects": [
+        15,
+        52,
+        874.33,
+        30
+      ],
+      "pLabel": [
+        15,
+        55.03,
+        63.8,
+        23.94
+      ],
+      "group": [
+        284.17,
+        52,
+        335.98,
+        30
+      ],
+      "pGrid": [
+        15,
+        83,
+        874.33,
+        129
+      ],
+      "first": [
+        18,
+        86,
+        284.11,
+        123
+      ],
+      "empty": null,
+      "art": [
+        162.5,
+        87,
+        138.61,
+        121
+      ],
+      "caption": [
+        19,
+        87,
+        143.5,
+        121
+      ],
+      "title": [
+        35,
+        98,
+        78.36,
+        26.34
+      ],
+      "category": [
+        35,
+        128.34,
+        82.8,
+        19
+      ],
+      "resources": [
+        15,
+        217,
+        874.33,
+        148
+      ],
+      "rHead": [
+        15,
+        218,
+        874.33,
+        30
+      ],
+      "rLabel": [
+        15,
+        221.03,
+        80.38,
+        23.94
+      ],
+      "toggle": [
+        857.33,
+        221,
+        32,
+        24
+      ],
+      "rGrid": [
+        15,
+        249,
+        874.33,
+        116
+      ],
+      "resource": [
+        18,
+        252,
+        214.84,
+        110
+      ],
+      "square": [
+        49,
+        283,
+        48,
+        48
+      ],
+      "progress": [
+        913.33,
+        0,
+        447.66,
+        380
+      ],
+      "plot": [
+        928.33,
+        52,
+        417.66,
+        279.72
+      ],
+      "cell": [
+        968.56,
+        52.03,
+        49.53,
+        49.53
+      ],
+      "summary": [
+        928.33,
+        343.72,
+        417.66,
+        21.28
+      ]
+    },
+    "scroll": {
+      "page": [
+        1425,
+        935,
+        0,
+        317,
+        15,
+        0
+      ],
+      "panel": [
+        902,
+        378,
+        0,
+        0,
+        0,
+        0
+      ],
+      "group": [
+        334,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      "projects": [
+        874,
+        129,
+        29795,
+        0,
+        0,
+        0
+      ],
+      "resources": [
+        874,
+        116,
+        15,
+        0,
+        0,
+        0
+      ],
+      "resourceSection": [
+        874,
+        147,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "gaps": {
+      "pX": 8,
+      "pY": null,
+      "rX": 8,
+      "groupCenterError": 0,
+      "pLabelToFace": 7.03,
+      "faceToRule": 8,
+      "rLabelToFace": 7.03,
+      "lastToPanel": 18,
+      "contentToPanel": 15
+    },
+    "positions": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}

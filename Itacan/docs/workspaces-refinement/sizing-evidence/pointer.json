@@ -1,0 +1,230 @@
+{
+  "pointer": {
+    "click": {
+      "events": [
+        [
+          "pointerdown",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "pointerup",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "click",
+          "BUTTON",
+          1,
+          false,
+          0
+        ]
+      ],
+      "final": 0
+    },
+    "jitter": {
+      "events": [
+        [
+          "pointerdown",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "pointerup",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "click",
+          "BUTTON",
+          1,
+          false,
+          0
+        ]
+      ],
+      "final": 0
+    },
+    "threshold": {
+      "events": [
+        [
+          "pointerdown",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "gotpointercapture",
+          "DIV",
+          0,
+          false,
+          7
+        ],
+        [
+          "pointerup",
+          "DIV",
+          0,
+          false,
+          7
+        ],
+        [
+          "lostpointercapture",
+          "DIV",
+          0,
+          false,
+          7
+        ],
+        [
+          "click",
+          "DIV",
+          1,
+          false,
+          7
+        ]
+      ],
+      "final": 7
+    },
+    "pan": {
+      "events": [
+        [
+          "pointerdown",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "gotpointercapture",
+          "DIV",
+          0,
+          false,
+          24
+        ],
+        [
+          "pointerup",
+          "DIV",
+          0,
+          false,
+          95
+        ],
+        [
+          "lostpointercapture",
+          "DIV",
+          0,
+          false,
+          95
+        ],
+        [
+          "click",
+          "DIV",
+          1,
+          false,
+          95
+        ]
+      ],
+      "final": 95
+    },
+    "past edge": {
+      "events": [
+        [
+          "pointerdown",
+          "BUTTON",
+          0,
+          false,
+          0
+        ],
+        [
+          "gotpointercapture",
+          "DIV",
+          0,
+          false,
+          48
+        ],
+        [
+          "pointerup",
+          "DIV",
+          0,
+          false,
+          190
+        ],
+        [
+          "lostpointercapture",
+          "DIV",
+          0,
+          false,
+          190
+        ],
+        [
+          "click",
+          "DIV",
+          1,
+          false,
+          190
+        ]
+      ],
+      "final": 190
+    },
+    "keyboard": [
+      [
+        "click",
+        "BUTTON",
+        0,
+        false,
+        0
+      ],
+      [
+        "click",
+        "BUTTON",
+        0,
+        false,
+        0
+      ]
+    ]
+  },
+  "metrics": [
+    {
+      "textSize": "Standard",
+      "widths": [
+        58.75,
+        60.375,
+        68.515625,
+        73.703125,
+        75.328125,
+        83.46875
+      ],
+      "title": 50.375
+    },
+    {
+      "textSize": "Large",
+      "widths": [
+        66.578125,
+        68.40625,
+        77.625,
+        83.515625,
+        85.359375,
+        94.578125
+      ],
+      "title": 57.078125
+    },
+    {
+      "textSize": "Extra large",
+      "widths": [
+        74.390625,
+        76.4375,
+        86.75,
+        93.328125,
+        95.375,
+        105.671875
+      ],
+      "title": 63.796875
+    }
+  ]
+}

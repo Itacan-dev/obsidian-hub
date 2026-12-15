@@ -4,7 +4,8 @@ import {checkTarget} from '../../renderer/ui/field.js';
 
 export function showChoices(host) {
   let selected = 'Active', count = 2;
-  const group = choiceGroup('Project status', id => {
+  const secondary = choiceGroup('Project status', id => { selected = id; render(); }, {secondary:true});
+  const group = choiceGroup('Default selection', id => {
     selected = id;
     render();
   });
@@ -13,17 +14,18 @@ export function showChoices(host) {
       id, label: id + ' (' + (id === 'Active' ? count : 0) + ')'
     }));
     group.update(options, selected);
+    secondary.update(options, selected);
   }
   render();
 
   const narrow = el('label', 'actions');
   const check = el('input');
   check.type = 'checkbox';
-  check.onchange = () => { group.element.style.maxWidth = check.checked ? '195px' : ''; };
+  check.onchange = () => { secondary.element.style.maxWidth = group.element.style.maxWidth = check.checked ? '195px' : ''; };
   narrow.append(checkTarget(check, 'span'), document.createTextNode('Constrain group width'));
   const actions = el('div', 'actions');
   actions.append(button('Add sample project', () => { count++; render(); }), narrow);
-  host.append(group.element, actions);
+  host.append(group.element, secondary.element, actions);
 
   const captures = el('details'), image = el('img');
   image.src = 'choice-consumers.png';

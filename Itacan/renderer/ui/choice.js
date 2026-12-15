@@ -1,8 +1,9 @@
 import {button, el} from './elements.js';
 
 // The caller commits the value, then presents its current options with update().
-export function choiceGroup(label, choose, {allowUnset = false} = {}) {
+export function choiceGroup(label, choose, {allowUnset = false, secondary = false} = {}) {
   const element = el('div', 'segmented-controls mode-choices');
+  if (secondary) element.classList.add('secondary-choices');
   element.setAttribute('role', 'group');
   element.setAttribute('aria-label', label);
   const buttons = new Map();
@@ -31,6 +32,8 @@ export function choiceGroup(label, choose, {allowUnset = false} = {}) {
         buttons.set(id, control);
       }
       if (control.textContent !== label) control.textContent = label;
+      // Reserve the bold label's width even when another option is selected.
+      if (secondary) control.setAttribute('aria-label', label);
       control.disabled = disabled;
       control.setAttribute('aria-pressed', String(id === selected));
       const next = element.children[index];
