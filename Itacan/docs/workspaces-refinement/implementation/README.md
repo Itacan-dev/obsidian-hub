@@ -13,6 +13,8 @@ Each session used a separate temporary Electron profile and a copy or test libra
 
 ## B1 · Project status
 
+**15 December 2026 update.** The [approved revision](../investigation/Decisions.md#2--project-status) supersedes the neutral styling and measurements below. In development Electron, compact and expanded groups centered at 30 px with equal widths and a 2 px inset. Checks covered both Classic themes, five accents, pointer and keyboard states, disabled selection, adjustable rows and stacking at 540 px with Extra large text. Minimum measured enabled text contrast was 4.59∶1 and selected fill against the container was 3.56∶1.
+
 The shared [secondary choice](../../../renderer/ui/choice.js) keeps native Tab stops, pressed semantics and the full count. Only Home opts in. A rectangular frame contains neutral 3 px corners. Width includes the bold label in every state. The [stacked example](stacked.png) is a 540 CSS px diagnostic viewport with 105 active Projects. The real button stays mounted across collision and count changes.
 
 [60 production combinations](paint.json) cover both Classic themes, five accents, three text sizes and two densities. Equal segment widths, no label overflow and transparent successor seams in all samples. Minimum computed contrast ratios at rest were 9.29 for the selected label, 5.74 for ordinary text, 4.43 for the selected edge against its fill and 5.20 for the focus role against that fill. [Hover](hover.png) · [Hold](held.png) · [Focus after outside release](keyboard.png). The default variant remains in [the laboratory](../../../test/design-lab/choices.js).

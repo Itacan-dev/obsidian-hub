@@ -64,15 +64,15 @@ Top-align Projects in row order. Keep Resources bottom-anchored and independent 
 
 ### WS-02 · Shared family, local use — approved
 
-Extend the shared segmented choice family with one secondary appearance. Initially only Project status in both Workspaces presentations opts in. Keep the other joined groups and accent-selected primary navigation unchanged. The secondary filter must not compete with navigation. **Governs** WS-10–12.
+Extend the shared segmented choice family with one secondary appearance. Initially only Project status in both Workspaces presentations opts in. Keep the other joined groups and accent-selected primary navigation unchanged. **Governs** WS-10–12.
 
-### WS-10 · Neutral persistent selection — replacement approved
+### WS-10 · Accent selection in a rounded group — revision approved
 
-Use a contrasting neutral selected surface, neutral labels with stronger selected emphasis, a rectangular outer container and subtly rounded inner segments. **No resting accent fill, text or edge**, including a neighbor's seam. Use theme roles, retain distinguishable hover and momentary press, and preserve accessible keyboard focus. Selection persists after blur. Neither old accent-framed option is current. Exact role mapping and inner radius are visual calibration work. **Depends on** WS-02.
+This replaces WS-10C’s neutral selection and rectangular frame in both Workspaces presentations. Use the prototype’s rounded, borderless group with a subtle neutral background and 2 px padding. Round each segment. Match Home’s full accent fill and on-accent text on the selected segment. Keep unselected faces transparent with muted text. Preserve hover, press, keyboard focus, disabled states and selection after blur. **Depends on** WS-02.
 
 ### WS-11 · Equal segments and targets — revised and approved
 
-Retain Active / Future / Shelved and their counts. Use equal widths based on the widest complete label, allowing for stronger text and frame geometry. Keep native buttons, the shared group and the existing Tab, Space and Enter behavior. Size within WS-13's row with a shared accessible floor. No separate selector height setting. **Depends on** WS-02 and WS-10.
+Retain Active / Future / Shelved and their counts. Use equal widths based on the widest complete label, allowing for stronger text and padding. Keep native buttons, the shared group and the existing Tab, Space and Enter behavior. Size within WS-13's row with a shared accessible floor. No separate selector height setting. **Depends on** WS-02 and WS-10.
 
 ### WS-12 · Genuine centering under pressure — approved
 
@@ -112,4 +112,4 @@ Eliminate incidental outer overflow in ordinary compact Workspaces. Keep thin na
 - **R2 · Approved.** Latch Alt on Windows or Option on macOS at primary pointer-down. Modified clicks and unsuccessful modified drags never open a Project. Retain all eligibility checks and keyboard access. Report platform conflicts to Product before considering another chord.
 - **R3 · Approved scoped exception.** Only in expanded Workspaces, borrow available trailing padding for the measured scrollbar when it restores at least one full column while preserving card dimensions, alignment, focus clearance and outer frame. Otherwise keep ordinary placement.
 
-The initial displacement threshold, exact shade strength, neutral paint and fractional snapping remain verification and calibration tasks within this direction. Re-escalate only if a measured constraint requires a change in behavior, accessibility or approved geometry. See the [batch acceptance checks](../implementation-plan.md).
+The initial displacement threshold, exact shade strength and fractional snapping remain verification and calibration tasks within this direction. Re-escalate only if a measured constraint requires a change in behavior, accessibility or approved geometry. See the [batch acceptance checks](../implementation-plan.md).

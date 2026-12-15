@@ -417,31 +417,34 @@ h1, h2, h3, p { margin: 0; }
 .segmented-controls > .button + .button {border-inline-start-width:var(--control-frame-width);}
 .segmented-controls > [aria-pressed=true] + .button {border-inline-start-color:var(--accent-indicator);}
 
-/* Secondary joined choice. An enclosing rail replaces the shared accent seams. */
+/* Secondary choices share the selected paint but have separate rounded faces. */
 .mode-choices.secondary-choices {
+  --choice-inset:2px;
   display:grid; grid-auto-flow:column; grid-auto-columns:1fr;
   inline-size:max-content; scrollbar-width:none;
-  background:var(--card); border:var(--control-frame-width) solid var(--control-line);
-  --choice-focus:var(--focus-ring);
-  --choice-hover:color-mix(in srgb,var(--card),var(--ink) 9%);
-  --choice-held:color-mix(in srgb,var(--card),var(--ink) 18%);
+  padding:var(--choice-inset); border-radius:var(--control-radius); background:var(--card);
 }
-.mode-choices.secondary-choices > .button[aria-pressed] {
-  display:grid; grid-template-rows:auto 0; gap:0;
-  padding:0 var(--s2); min-width:max-content; min-height:var(--command-compact-min);
-  border:var(--control-frame-width) solid transparent; border-radius:3px;
-  background:transparent; color:var(--muted);
+.mode-choices.secondary-choices > .button {
+  position:relative; display:grid; grid-template-rows:auto 0; gap:0;
+  padding:0 var(--s2); min-width:max-content; min-height:0;
+  border:0; border-radius:calc(var(--control-radius) - var(--choice-inset));
+}
+/* Keep the inset clickable even at the smallest adjustable section height. */
+.secondary-choices > .button::before {
+  content:''; position:absolute; inset:calc(-1 * var(--choice-inset)) 0;
 }
 .secondary-choices > .button::after {
   content:attr(aria-label); visibility:hidden; font-weight:var(--bold); height:0; overflow:hidden;
 }
-.mode-choices.secondary-choices > .button[aria-pressed=true] {
-  background:color-mix(in srgb,var(--card),var(--ink) 13%);
-  color:var(--ink); font-weight:var(--bold); border-color:var(--muted);
+.secondary-choices > .button[aria-pressed=true] {font-weight:var(--bold);}
+.secondary-choices > .button[aria-pressed=false] {background:transparent; color:var(--muted);}
+.secondary-choices > .button[aria-pressed=false]:hover:enabled {
+  background:color-mix(in srgb,var(--card),var(--ink) 9%); color:var(--ink);
 }
-.mode-choices.secondary-choices > .button:hover:enabled {background:var(--choice-hover);color:var(--ink);}
-.mode-choices.secondary-choices > .button:active:enabled {background:var(--choice-held);color:var(--ink);}
-.mode-choices.secondary-choices > .button:focus-visible {outline:2px solid var(--choice-focus);outline-offset:-3px;}
+.secondary-choices > .button[aria-pressed=false]:active:enabled {
+  background:color-mix(in srgb,var(--card),var(--ink) 18%); color:var(--ink);
+}
+.secondary-choices > .button:focus-visible {outline-offset:-3px;}
 
 :root { accent-color: var(--accent-fill); }
 .button:where(.context-choice,.document-tab *,.picker-list *)[aria-pressed="true"] { border-color:var(--accent-indicator); }

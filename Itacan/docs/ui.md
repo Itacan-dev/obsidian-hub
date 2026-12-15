@@ -166,7 +166,7 @@ DD-1 uses the [approved sidebar scope](document-desk-refinement/decisions.md). P
 
 See the [dashboard adjustment table](#adjust-the-phase-51-dashboard). The lower row and the Workspaces subsection height determine both card heights. The upper row changes the available expansion height independently.
 
-**Status placement.** The Home heading centers the complete secondary choice between equal tracks. [workspacesLayout](../renderer/home/home.js) measures the label, column gap and intrinsic group. When either flank would collide, the same control moves above the subtitle. Check three-digit counts, Extra large text and focus at both ends. [choiceGroup](../renderer/ui/choice.js) supplies the secondary option. Edit `.mode-choices.secondary-choices` in shared CSS for its neutral rail, emphasis, state paint, focus and 3 px inner corners. The widest bold label sets each segment. Keep the primary routes and default joined controls independent.
+**Status placement.** The Home heading centers the complete secondary choice between equal tracks. [workspacesLayout](../renderer/home/home.js) measures the label, column gap and intrinsic group. When either flank would collide, the same control moves above the subtitle. Check three-digit counts, Extra large text and focus at both ends. [choiceGroup](../renderer/ui/choice.js) supplies the secondary option. In [shared CSS](../renderer/ui/shared.css), `.mode-choices.secondary-choices` uses `--card`, `--control-radius` and a 2 px inset. Subtract the inset from the radius for the borderless segments. Keep the inset clickable at the smallest row setting. The selection inherits the shared accent, hover, press and on-accent focus colors. The widest bold label sets each segment. Keep the primary routes and default joined controls independent.
 
 | What to adjust | Local edit point |
 | --- | --- |
@@ -531,7 +531,7 @@ Run `npm run design-lab`, open **Components → Selection** and change the theme
 | To adjust | Edit the production owner | Check in the app |
 |---|---|---|
 | Resting fill and text | In `renderer/ui/shared.css`, change `--choice-fill` or `--choice-ink` on `.mode-choices`. The shipped mappings use `--accent-fill` and `--on-accent`. | Home status and other joined choices after pointer exit. Markdown modes use checked menu commands. Compare principal Save and Create. |
-| Secondary Project status | See [Home adjustments](#adjust-project-and-resource-cards) for the neutral exception to default fill, seams and focus. | Check selected, hovered neighbor, held and independent focus across both themes. |
+| Secondary Project status | See [Home adjustments](#adjust-project-and-resource-cards) for the rounded, borderless group with Home’s accent selection. | Check selected, hovered neighbor, held and independent focus across both themes. |
 | Selected hover or hold | Adjust `--choice-hover` or `--choice-held` separately. Both ship with `--accent-hover`. | Hover, mouse down, release outside and keyboard Space. |
 | Selected focus | Adjust `--choice-focus`, initially `--on-accent`. Use the shared 2 px outline with −2 px offset. | Tab to active and inactive faces and compare a focused native field and checkbox. |
 | Selected row stripe | Adjust the shared inset shadow on selected file rows, result options and pressed Inbox rows in `renderer/ui/shared.css`. Their feature styles own their surfaces. | Check a Ctrl-selected pair, the focused Inbox row and a result with input focus. |
