@@ -87,7 +87,7 @@ async function editor(ctx) {
   const notes=el('textarea','text-input'); notes.setAttribute('aria-label','Plan notes');
   notes.rows=2; notes.value=ctx.plans.current().note; body.append(notes);
   notes.placeholder='Add a note for today…';
-  const collection=el('div','plan-collection');
+  const collection=el('div','plan-collection scrollport scroll-edge');
   async function flush(){if(current() && notes.value!==ctx.plans.current().note)await ctx.plans.saveNote({planId:id,note:notes.value});}
   notes.oninput=()=>{clearTimeout(pending);pending=setTimeout(()=>flush().catch(report),350);};
   function refresh(){

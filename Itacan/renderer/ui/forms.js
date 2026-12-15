@@ -30,7 +30,7 @@ export async function pickPath(ctx,title,kind,start='',{
   body.append(crumbs);
   const search=el('input','text-input');search.type='search';
   search.setAttribute('aria-label','Filter');search.placeholder='Filter destinations…';body.append(search);
-  const list=el('div','picker-list');
+  const list=el('div','picker-list scrollport scroll-measure scroll-vertical');
   list.setAttribute('role','group');list.setAttribute('aria-label','Destinations');
   body.append(list);
   if (fields) body.append(fields);

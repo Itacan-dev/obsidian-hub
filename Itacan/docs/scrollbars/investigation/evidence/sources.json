@@ -1,0 +1,2694 @@
+[
+  {
+    "file": "app.js",
+    "sha256": "b610e246e60312f14f9cc1558c4c63cd1152402dfd1894124f9d25e365edbccd",
+    "hits": [
+      [
+        388,
+        "if (previousFocus?.isConnected) previousFocus.focus({preventScroll:true});"
+      ],
+      [
+        407,
+        "view.scrollTop = 0;"
+      ],
+      [
+        412,
+        "if ((sameScreen || route.fromDesk && previousFocus===workspaceButton) && previousFocus?.isConnected) previousFocus.focus({preventScroll:true});"
+      ],
+      [
+        413,
+        "else view.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "calendar/event-editor.css",
+    "sha256": "33047398a0e27c60a5748a6f741980842dd2f77f5dcb5a21bb99369d97448471",
+    "hits": [
+      [
+        3,
+        "gap:var(--form-group-gap);overflow-wrap:anywhere;"
+      ]
+    ]
+  },
+  {
+    "file": "calendar/event-editor.js",
+    "sha256": "c450f66bfaab106f21da01fea1639ef2826a21b3489594837fbefccfb64f3dce",
+    "hits": [
+      [
+        85,
+        "const description=field(body,'Description','textarea',event?.description);"
+      ]
+    ]
+  },
+  {
+    "file": "capture/actions.js",
+    "sha256": "e2c569f4d8c470bf021799dfa2dd0a158d2c543cdb7cefbbef62981f7f722e4f",
+    "hits": []
+  },
+  {
+    "file": "capture/capture.css",
+    "sha256": "21902519e73cf6ef9fdeef05476964d2e0ced28fd233d1eb8018506b4f5e8f3e",
+    "hits": [
+      [
+        12,
+        ".capture-editor,.capture-files,.inbox-detail {display:grid;align-content:start;gap:var(--related-gap);min-width:0;min-height:0;overflow:auto;}"
+      ],
+      [
+        13,
+        ".capture-editor textarea {height:var(--capture-input-height);resize:none;}"
+      ],
+      [
+        23,
+        ".attachment-info {min-width:0;display:grid;gap:var(--s1);overflow-wrap:anywhere;}"
+      ],
+      [
+        38,
+        ".inbox-list,.inbox-detail {border:var(--capture-frame);min-width:0;min-height:0;overflow:auto;}"
+      ],
+      [
+        48,
+        ".inbox-item-title {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}"
+      ],
+      [
+        50,
+        ".inbox-row time {font:var(--type-meta);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "capture/capture.js",
+    "sha256": "1c74b88c88217f986627395d837824638ad5360ae658997bbb6a37836c7c8eec",
+    "hits": [
+      [
+        10,
+        "const input = el('textarea','text-input'); input.setAttribute('aria-label','Capture text');"
+      ],
+      [
+        31,
+        "if(body.isConnected)(records().length?choose:input).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "capture/inbox.js",
+    "sha256": "c9228d7483202b2e3814dee05a818b5b114a1277dca7c408b67a0963f881914c",
+    "hits": [
+      [
+        55,
+        "listTop=list.scrollTop;page='detail';layout();"
+      ],
+      [
+        56,
+        "detail.scrollTop=detailTop;"
+      ],
+      [
+        57,
+        "(detail.querySelector('textarea,button:enabled') || back).focus({preventScroll:true});"
+      ],
+      [
+        60,
+        "detailTop=detail.scrollTop;page='list';layout();list.scrollTop=listTop;"
+      ],
+      [
+        61,
+        "(rowFor(returnId) || list.querySelector('[aria-pressed=true]') || search).focus({preventScroll:true});"
+      ],
+      [
+        70,
+        "listTop=list.scrollTop;detailTop=detail.scrollTop;"
+      ],
+      [
+        74,
+        "if(page==='detail')list.scrollTop=listTop;"
+      ],
+      [
+        75,
+        "if(focused===back)(detail.querySelector('textarea,button:enabled') || search).focus({preventScroll:true});"
+      ],
+      [
+        76,
+        "if(focused===view)(rowFor(returnId) || search).focus({preventScroll:true});"
+      ],
+      [
+        103,
+        "const equivalent=wasInDetail && [...detail.querySelectorAll('button:enabled,textarea')].find(b=>(b.getAttribute('aria-label') || b.textContent)===command);"
+      ],
+      [
+        106,
+        "target?.focus({preventScroll:true});"
+      ],
+      [
+        132,
+        "else (detail.querySelector('button:enabled') || back).focus({preventScroll:true});"
+      ],
+      [
+        135,
+        "const top=list.scrollTop,focused=list.contains(document.activeElement) && document.activeElement.dataset.id;"
+      ],
+      [
+        167,
+        "if(focused)rowFor(focused)?.focus({preventScroll:true});"
+      ],
+      [
+        168,
+        "list.scrollTop=top;"
+      ],
+      [
+        182,
+        "const oldEditor=detail.querySelector('textarea'),oldDraft=oldEditor && drafts.get(oldEditor.dataset.id);"
+      ],
+      [
+        183,
+        "if(oldDraft)oldDraft.position=[oldEditor.selectionStart,oldEditor.selectionEnd,oldEditor.scrollTop];"
+      ],
+      [
+        184,
+        "const top=previous===ids?detail.scrollTop:0;"
+      ],
+      [
+        216,
+        "const edit=el('textarea','text-input inbox-text');edit.setAttribute('aria-label','Captured text');"
+      ],
+      [
+        220,
+        "if(position){edit.setSelectionRange(position[0],position[1]);edit.scrollTop=position[2];}"
+      ],
+      [
+        243,
+        "detail.scrollTop=top;"
+      ],
+      [
+        250,
+        "const editor=detail.querySelector('textarea'),focused=editor && editor===document.activeElement;"
+      ],
+      [
+        253,
+        "if(focused){const next=detail.querySelector('textarea');next?.focus({preventScroll:true});next?.setSelectionRange(start,end);}"
+      ],
+      [
+        265,
+        "requestAnimationFrame(()=>detail.querySelector('textarea')?.focus());throw error;"
+      ]
+    ]
+  },
+  {
+    "file": "capture/positions.js",
+    "sha256": "81273a8af840521515505ecefe590e00896753530f091c331ccb6f4f05240212",
+    "hits": []
+  },
+  {
+    "file": "capture/presentation.js",
+    "sha256": "65751f5ece6b9794b90d87aabd38a59956a12af1866d8574703ef7552cbb7c0d",
+    "hits": []
+  },
+  {
+    "file": "document/buffers.js",
+    "sha256": "1ab212a793eb549b604a1655a91aa66f66b20d8a147e65e73d9353f1103cf8d7",
+    "hits": [
+      [
+        269,
+        "view.dispatch({selection:transaction.newSelection,scrollIntoView:true});"
+      ]
+    ]
+  },
+  {
+    "file": "document/document.css",
+    "sha256": "8daf052e0cd125d1741f3c7498a0c9b53be6b83e0d33b2c9b3651912521210b6",
+    "hits": [
+      [
+        14,
+        ".document-pane { container:document / inline-size; border-radius:13px; display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:minmax(38px,max-content) minmax(min(50%,calc(2 * var(--command-min))),1fr); min-height:0; min-width:0; overflow:hidden; }"
+      ],
+      [
+        15,
+        ".note-name { flex:1 1 12em;text-align:start;min-width:0;font:var(--type-meta); color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }"
+      ],
+      [
+        19,
+        ".note-name:not(:focus-visible) > span {overflow:hidden;text-overflow:ellipsis;}"
+      ],
+      [
+        24,
+        ".document-tools { overflow:auto; display:flex; flex-wrap:wrap; align-items:center; gap:var(--s1) var(--s2); padding:var(--s1) var(--s2); border-bottom:var(--separator-width) solid var(--line); }"
+      ],
+      [
+        27,
+        ".note-name:focus-visible { flex-basis:100%; white-space:normal; overflow-wrap:anywhere; }"
+      ],
+      [
+        28,
+        ".save-status { overflow-wrap:anywhere; text-align:end; font:var(--type-meta); color: var(--muted); }"
+      ],
+      [
+        33,
+        ".prose { overflow:auto; scrollbar-gutter:stable; padding:var(--s6) var(--s4); }"
+      ],
+      [
+        34,
+        ".prose { font:var(--doc-prose); overflow-wrap: anywhere; }"
+      ],
+      [
+        45,
+        ".prose pre, .prose .katex-display { overflow-x: auto; }"
+      ],
+      [
+        51,
+        ".source .cm-scroller { overflow:auto; scrollbar-gutter:stable; padding:var(--s2); font:var(--doc-source); }"
+      ],
+      [
+        92,
+        ".media-area {min-width:0;min-height:0;overflow:auto;padding:10px;background:var(--paper);}"
+      ],
+      [
+        93,
+        "/* A Fit page near the vertical limit must measure the same width with or without a scrollbar. */"
+      ],
+      [
+        94,
+        ".pdf-viewport {scrollbar-gutter:stable;}"
+      ],
+      [
+        97,
+        ".pdf-text-layer {position:absolute;inset:0;overflow:clip;line-height:1;letter-spacing:normal;word-spacing:normal;text-align:initial;--min-font-size:1;--text-scale-factor:calc(var(--total-scale-factor) * var(--min-font-size));}"
+      ],
+      [
+        106,
+        ".source.is-live .cm-scroller {font:var(--doc-prose);}"
+      ],
+      [
+        131,
+        ".live-tex,.live-literal {font-family:var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;}"
+      ],
+      [
+        133,
+        ".live-table,.live-display,.live-math {color:var(--ink);max-width:100%;overflow-x:auto;cursor:text;}"
+      ],
+      [
+        138,
+        "overflow-y:hidden;margin:-.45em -.25em;white-space:nowrap;"
+      ],
+      [
+        141,
+        ".live-display {overflow-y:hidden;}"
+      ],
+      [
+        143,
+        ".live-table :is(td,th) {border:1px solid var(--line);padding:.32em .7em;min-width:5em;max-width:26em;overflow-wrap:anywhere;}"
+      ],
+      [
+        146,
+        ".source:has(.cm-content:focus-visible) .cm-scroller {box-shadow:inset 2px 0 var(--focus-ring);}"
+      ],
+      [
+        151,
+        ".source .cm-gutters { background:var(--panel); color:var(--muted); border-color:var(--line); }"
+      ],
+      [
+        152,
+        ".source :is(.cm-activeLine,.cm-activeLineGutter) { background:var(--tint); }"
+      ]
+    ]
+  },
+  {
+    "file": "document/document.js",
+    "sha256": "dfcef7900ba056681842a1ddaea787c8957e8b09b63ce79da02414d7d24c4454",
+    "hits": [
+      [
+        3,
+        "import { renderPreview, scrollToHeading, followLink } from './preview.js';"
+      ],
+      [
+        132,
+        "if (!preview.hidden) position.read = preview.scrollTop;"
+      ],
+      [
+        134,
+        "position.edit = editor.scrollSnapshot();"
+      ],
+      [
+        135,
+        "position.editTop = editor.scrollDOM.scrollTop;"
+      ],
+      [
+        141,
+        "if (!pane.edit) preview.scrollTop = position.read;"
+      ],
+      [
+        143,
+        "else if (position.editTop) editor.requestMeasure({read:()=>position.editTop,write:top=>{editor.scrollDOM.scrollTop=top;}});"
+      ],
+      [
+        168,
+        "editor.dispatch({selection:{anchor:line.from,head:line.to},scrollIntoView:true});"
+      ],
+      [
+        169,
+        "} else if(fragment)scrollToHeading(preview,fragment);"
+      ]
+    ]
+  },
+  {
+    "file": "document/editor.js",
+    "sha256": "ac61dc6d2fde98946d4f403f9acb258ad153e2c2a01863d6fec2b5962c16ea08",
+    "hits": []
+  },
+  {
+    "file": "document/header.js",
+    "sha256": "c404683b6941a1b1e2afd4db6d2c8e48a6edb7003ea60125fca5a788875e9dc8",
+    "hits": []
+  },
+  {
+    "file": "document/live-preview.js",
+    "sha256": "b879e570784f79e50ed3efb37533d70449f4e4c38ae450f676710b29c8d7cc49",
+    "hits": [
+      [
+        29,
+        "view.dispatch({selection:{anchor:Math.min(row.to,row.from+range.head-line.from)},scrollIntoView:true,userEvent:'select'});"
+      ]
+    ]
+  },
+  {
+    "file": "document/live-syntax.js",
+    "sha256": "260750d980bae00c895168b2019fba48941613ab20fefeb7cf0d7e51c0416fe7",
+    "hits": []
+  },
+  {
+    "file": "document/live-widgets.js",
+    "sha256": "b5184ddf010de973ebab4578f69cc8915bf29345981eb761df6ee3094fd3a1a5",
+    "hits": [
+      [
+        20,
+        "if(node.clientHeight && node.scrollWidth>node.clientWidth && event.clientY>node.getBoundingClientRect().top+node.clientHeight)return;"
+      ],
+      [
+        24,
+        "view.dispatch({selection:{anchor:event.shiftKey?view.state.selection.main.anchor:head,head},scrollIntoView:true});"
+      ]
+    ]
+  },
+  {
+    "file": "document/media.js",
+    "sha256": "98f99be03ad76dcec1382c2cfd385bf9eb431fa8acde973c2017bf7f822e47f2",
+    "hits": [
+      [
+        17,
+        "let scrollX=position.scrollX||0,scrollY=position.scrollY||0;"
+      ],
+      [
+        26,
+        "scrollY=scrollX=0;return render();"
+      ],
+      [
+        30,
+        "function magnify(value){rememberScroll();zoom=value;return render();}"
+      ],
+      [
+        55,
+        "function rememberScroll(){"
+      ],
+      [
+        57,
+        "scrollX=area.scrollLeft;scrollY=area.scrollTop;"
+      ],
+      [
+        61,
+        "area.scrollLeft=scrollX;area.scrollTop=scrollY;"
+      ],
+      [
+        100,
+        "// must not scroll the user back after they have started browsing."
+      ],
+      [
+        116,
+        "rememberScroll();"
+      ],
+      [
+        147,
+        "rememberScroll();"
+      ],
+      [
+        167,
+        "rememberScroll();render().catch(unavailable);"
+      ],
+      [
+        173,
+        "// Moving a retained pane under a new split resets browser scrolling."
+      ],
+      [
+        174,
+        "preserveScroll(){"
+      ],
+      [
+        176,
+        "rememberScroll();"
+      ],
+      [
+        180,
+        "snapshot(){rememberScroll();return {page,zoom,scrollX,scrollY};},"
+      ]
+    ]
+  },
+  {
+    "file": "document/preview.js",
+    "sha256": "f77fc00e4186f776bfd1c92e6225c92a68cb0658263164af456431add7509613",
+    "hits": [
+      [
+        47,
+        "await followLink(link.getAttribute('href'),note,session,openNote,anchor=>scrollToHeading(container,anchor));"
+      ],
+      [
+        91,
+        "export function scrollToHeading(container, anchor) {"
+      ],
+      [
+        92,
+        "container.querySelector('#' + CSS.escape('heading-' + anchor.toLowerCase().trim().replace(/\\s+/g,'-')))?.scrollIntoView();"
+      ]
+    ]
+  },
+  {
+    "file": "home/agenda-dates.js",
+    "sha256": "84230d50c954a7e6e5fcb35b64da9354b709345dc002719edc6103e8d03c56b2",
+    "hits": []
+  },
+  {
+    "file": "home/calendar-projection.js",
+    "sha256": "cfb837f402900d88f5f9a812a5f4c8e83435437ddafa38d69fb797965586ff59",
+    "hits": []
+  },
+  {
+    "file": "home/calendar.js",
+    "sha256": "08bd9913a839d7dcf215d08ec3f99989aa3325742f6835ccbdd3778be1b8b0d4",
+    "hits": [
+      [
+        21,
+        "if(!list?.matches(':popover-open'))return;"
+      ],
+      [
+        23,
+        "list.hidePopover();"
+      ],
+      [
+        24,
+        "if(restore && mounted())create.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "home/categories.js",
+    "sha256": "d915c09c182471a94eab0108a17d2f73fc7a27e326c8b9a3efc885e2881ac473",
+    "hits": [
+      [
+        194,
+        "if (category.id===focusId) edit.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "home/collection-scroll.js",
+    "sha256": "e981d4c8081e4cc05cde864c870ce59a6c6db7fecc2a3678cbca2774aac9a31f",
+    "hits": [
+      [
+        8,
+        "if(/^(auto|scroll)$/.test(style.overflowY) && parent.scrollHeight>parent.clientHeight){"
+      ],
+      [
+        9,
+        "const start=parent.scrollTop;"
+      ],
+      [
+        10,
+        "parent.scrollTop+=remaining;"
+      ],
+      [
+        11,
+        "remaining-=parent.scrollTop-start;"
+      ],
+      [
+        12,
+        "if(style.overscrollBehaviorY!=='auto')break;"
+      ],
+      [
+        18,
+        "export function collectionScroll(grid,reorder) {"
+      ],
+      [
+        21,
+        "const extent=()=>getComputedStyle(grid).overflowX==='auto'?grid.scrollWidth-grid.clientWidth:0;"
+      ],
+      [
+        25,
+        "grid.toggleAttribute('data-more-left',end>0 && grid.scrollLeft>.5);"
+      ],
+      [
+        26,
+        "grid.toggleAttribute('data-more-right',grid.scrollLeft<end-.5);"
+      ],
+      [
+        44,
+        "grid.addEventListener('scroll',shade,{passive:true,signal});"
+      ],
+      [
+        50,
+        "grid.scrollBy({left:reveal(box.left-area.left,box.right-area.left,grid.clientWidth),"
+      ],
+      [
+        57,
+        "const end=extent(),start=grid.scrollLeft;"
+      ],
+      [
+        63,
+        "// Blink can round scroll offsets to device pixels. Retain the fraction"
+      ],
+      [
+        67,
+        "grid.scrollLeft=target;"
+      ],
+      [
+        68,
+        "lastPosition=grid.scrollLeft;"
+      ],
+      [
+        95,
+        "grid.scrollLeft=pan.start-dx;"
+      ],
+      [
+        112,
+        "pan={id:event.pointerId,x:event.clientX,y:event.clientY,start:grid.scrollLeft,canPan:extent()>0,listeners};"
+      ]
+    ]
+  },
+  {
+    "file": "home/event-agenda.css",
+    "sha256": "306cca0ac61e83d29c4cb1a411a6ae548c07e113f89328616a4eb4283af43e27",
+    "hits": [
+      [
+        8,
+        ".event-agenda-list {overflow-anchor:none;container:agenda / inline-size;}"
+      ],
+      [
+        23,
+        "white-space:nowrap;scroll-margin-block-start:calc(1.5em + 2 * var(--agenda-day-clearance));"
+      ],
+      [
+        27,
+        ".agenda-title {min-inline-size:0;overflow:hidden;text-overflow:ellipsis;}"
+      ],
+      [
+        35,
+        ".agenda-full-title:popover-open {"
+      ],
+      [
+        37,
+        "max-inline-size:min(32rem,100vw);overflow-wrap:anywhere;white-space:normal;"
+      ]
+    ]
+  },
+  {
+    "file": "home/event-agenda.js",
+    "sha256": "636559bf9ca6a6f98b4f99253981a9a4264721776a821b47d6d66fc76b5ed690",
+    "hits": [
+      [
+        11,
+        "const body=el('div','calendar-agenda event-agenda-list scroll-body');"
+      ],
+      [
+        18,
+        "inspection.popover='manual';inspection.setAttribute('aria-hidden','true');"
+      ],
+      [
+        24,
+        "let temporary,lastTop=0,lastGutter;"
+      ],
+      [
+        28,
+        "const relativeTop=node=>node.getBoundingClientRect().top-body.getBoundingClientRect().top+body.scrollTop;"
+      ],
+      [
+        29,
+        "const limit=value=>Math.max(0,Math.min(value,body.scrollHeight-body.clientHeight));"
+      ],
+      [
+        69,
+        "return {day:group.dataset.day,...(row && identity(row)),atHeading:Math.abs(relativeTop(group)-body.scrollTop)<=1,"
+      ],
+      [
+        70,
+        "offset:relativeTop(row || group)-body.scrollTop};"
+      ],
+      [
+        81,
+        "if(top>body.scrollHeight-body.clientHeight)tail.style.blockSize=Math.max(0,top+body.clientHeight-relativeTop(tail))+'px';"
+      ],
+      [
+        82,
+        "body.scrollTop=top;"
+      ],
+      [
+        85,
+        "if(inspection.matches(':popover-open'))inspection.hidePopover();"
+      ],
+      [
+        91,
+        "if(!label || !body.contains(row) || !row.matches(':focus-visible') || label.scrollWidth<=label.clientWidth){"
+      ],
+      [
+        94,
+        "const box=label.getBoundingClientRect(),scroll=body.getBoundingClientRect();"
+      ],
+      [
+        95,
+        "if(box.bottom<=scroll.top || box.top>=scroll.bottom){hideInspection();return;}"
+      ],
+      [
+        97,
+        "if(!inspection.matches(':popover-open'))inspection.showPopover();"
+      ],
+      [
+        104,
+        "if(hidden && document.activeElement===todayButton)body.focus({preventScroll:true});"
+      ],
+      [
+        108,
+        "lastTop=body.scrollTop;"
+      ],
+      [
+        117,
+        "const gutter=body.offsetWidth-body.clientWidth;"
+      ],
+      [
+        118,
+        "if(gutter!==lastGutter){"
+      ],
+      [
+        119,
+        "lastGutter=gutter;"
+      ],
+      [
+        120,
+        "content.style.setProperty('--agenda-scrollbar',gutter+'px');"
+      ],
+      [
+        122,
+        "month.fit(content,gutter);"
+      ],
+      [
+        125,
+        "if(follow)body.scrollTop=defaultTop;"
+      ],
+      [
+        148,
+        "body.scrollTo({top:body.scrollTop,behavior:'smooth'});"
+      ],
+      [
+        157,
+        "// Supersede Chromium's in-flight keyboard scroll. An instant jump alone"
+      ],
+      [
+        159,
+        "body.scrollTo({top:body.scrollTop,behavior:'smooth'});"
+      ],
+      [
+        164,
+        "// WAAPI changes the available scroller height on every frame. Scroll events"
+      ],
+      [
+        184,
+        "(findRow(saved) || body).focus({preventScroll:true});"
+      ],
+      [
+        241,
+        "if(focused && body.isConnected)(findRow(focused) || body).focus({preventScroll:true});"
+      ],
+      [
+        269,
+        "body.addEventListener('scroll',()=>{"
+      ],
+      [
+        271,
+        "// Only a new scroll in a settled viewport ends independent month browsing."
+      ],
+      [
+        272,
+        "if(motionPosition || lastHeight!==body.clientHeight || lastWidth!==body.clientWidth || body.scrollTop===lastTop)return;"
+      ],
+      [
+        289,
+        "if(event.key==='Escape' && inspection.matches(':popover-open')){"
+      ],
+      [
+        295,
+        "// Showing Back to today can wrap the header. Inspecting a month must not scroll the list."
+      ]
+    ]
+  },
+  {
+    "file": "home/home.css",
+    "sha256": "30b14dc36d99df92d93097d0742e0de6600b2abf5dc2527998c72bf7046f1fef",
+    "hits": [
+      [
+        5,
+        ".home-panels > .home-section {grid-column:span 2;overflow:auto;}"
+      ],
+      [
+        40,
+        ".home-section.panel {scrollbar-width:thin;}"
+      ],
+      [
+        65,
+        "display:grid; overflow:auto hidden; align-content:start; scrollbar-width:none;"
+      ],
+      [
+        91,
+        ".home-panels > .home-section:is([data-expanded],[data-continuous-closing]) {display:flex;flex-direction:column;overflow:clip;}"
+      ],
+      [
+        94,
+        "max-block-size:50%; overflow:auto; scrollbar-width:thin;"
+      ],
+      [
+        97,
+        "flex:1; min-block-size:0; block-size:auto; overflow:hidden auto;"
+      ],
+      [
+        98,
+        "scrollbar-gutter:stable; scrollbar-width:thin; margin-inline-end:var(--gutter-offset,0px);"
+      ],
+      [
+        114,
+        "position:relative;min-inline-size:0;min-block-size:0;overflow:hidden;"
+      ],
+      [
+        147,
+        "min-block-size:0;overflow:hidden;overflow-wrap:anywhere;line-height:1.3;"
+      ],
+      [
+        153,
+        ".project-category {flex:none;max-inline-size:100%;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}"
+      ],
+      [
+        171,
+        ".category-setting-info {display:grid;flex:1;min-inline-size:min(12rem,100%);gap:var(--s1);overflow-wrap:anywhere;}"
+      ],
+      [
+        172,
+        ".category-folder-path {min-inline-size:0;overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "home/home.js",
+    "sha256": "f6ceaaa5d61f5227bc7432016a98ae925e6b7fb0dde104e241e9a88584651f72",
+    "hits": [
+      [
+        6,
+        "import {collectionScroll} from './collection-scroll.js';"
+      ],
+      [
+        25,
+        "// Measure intrinsic controls and the actual native gutter, never the active"
+      ],
+      [
+        37,
+        "grid.style.removeProperty('--gutter-offset');"
+      ],
+      [
+        41,
+        "// Align the scrollport origin to a device pixel when switcher text makes"
+      ],
+      [
+        42,
+        "// the header fractional. Preserve the full end clearance at maximum scroll."
+      ],
+      [
+        47,
+        "const gutter=grid.offsetWidth-grid.clientWidth;"
+      ],
+      [
+        50,
+        "const recover=gutter>0 && gutter<=parseFloat(getComputedStyle(panel).paddingRight)"
+      ],
+      [
+        51,
+        "&& columns(available)>columns(available-gutter);"
+      ],
+      [
+        52,
+        "grid.style.setProperty('--gutter-offset',recover?-gutter+'px':'0px');"
+      ],
+      [
+        152,
+        "projectGrid.scrollTo({left:0,top:0,behavior:'instant'});"
+      ],
+      [
+        178,
+        "const projectScroll=collectionScroll(projectGrid,reorder);"
+      ],
+      [
+        201,
+        "projectGrid.querySelector('[data-path=\"'+CSS.escape(p.path)+'\"]')?.focus({preventScroll:true});"
+      ],
+      [
+        207,
+        "label:'Move to '+s, run:async () => { await ctx.workspaces.setStatus({path:p.path,status:s}); renderProjects();choices.element.querySelector('[aria-pressed=true]').focus({preventScroll:true}); }"
+      ],
+      [
+        217,
+        "projectScroll.refresh();"
+      ],
+      [
+        218,
+        "if(focused)projectGrid.querySelector('[data-path=\"'+CSS.escape(focused)+'\"]')?.focus({preventScroll:true});"
+      ],
+      [
+        228,
+        "projectScroll.cancel();"
+      ],
+      [
+        229,
+        "resourceScroll.cancel();"
+      ],
+      [
+        252,
+        "const resourceScroll=collectionScroll(grid);"
+      ],
+      [
+        253,
+        "resourceScroll.refresh();"
+      ],
+      [
+        286,
+        "projectScroll.cancel();"
+      ],
+      [
+        287,
+        "resourceScroll.cancel();"
+      ],
+      [
+        292,
+        "positions.set(previous,{projects:expanded?projectGrid.scrollLeft:projectGrid.scrollTop,resources:grid.scrollLeft,panel:projects.scrollTop});"
+      ],
+      [
+        293,
+        "if(!positions.has(next) && (projectGrid.scrollLeft || projectGrid.scrollTop)){"
+      ],
+      [
+        301,
+        "// Restore the outgoing expanded scrollers after that measurement and before paint."
+      ],
+      [
+        307,
+        "projectGrid.scrollTo({left:mode==='compact'?position:0,top:mode==='expanded'?position:0,behavior:'instant'});"
+      ],
+      [
+        310,
+        "if(expanded) projectGrid.scrollTop+=box.top-area.top;"
+      ],
+      [
+        311,
+        "else projectGrid.scrollLeft+=box.left-area.left;"
+      ],
+      [
+        313,
+        "grid.scrollLeft=saved?.resources ?? 0;"
+      ],
+      [
+        314,
+        "projects.scrollTop=saved?.panel ?? 0;"
+      ],
+      [
+        332,
+        "dispose(){projectScroll.dispose();resourceScroll.dispose();layout.dispose();labelObserver.disconnect();reorder.dispose();expansion.dispose();calendar.dispose();progress.dispose();tasks.dispose();plan.dispose?.();}, refresh(group, action, id) {"
+      ],
+      [
+        339,
+        "resourceScroll.refresh();"
+      ]
+    ]
+  },
+  {
+    "file": "home/month-navigator.css",
+    "sha256": "823ba2a954479549322e49d2a05d94a01c6196220d3265717e8d4eda062fd2ca",
+    "hits": [
+      [
+        14,
+        "max-inline-size:calc(var(--agenda-expanded-width) + var(--agenda-scrollbar,0px));"
+      ],
+      [
+        18,
+        "max-inline-size:100%;max-block-size:100%;overflow:auto;"
+      ],
+      [
+        25,
+        ".month-bar h3 {text-align:center;min-inline-size:0;overflow-wrap:anywhere;}"
+      ],
+      [
+        29,
+        ".month-bar .month-disclosure {font:var(--type-section);margin-inline:auto;min-inline-size:0;overflow-wrap:anywhere;}"
+      ],
+      [
+        38,
+        ".month-week > span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}"
+      ]
+    ]
+  },
+  {
+    "file": "home/month-navigator.js",
+    "sha256": "f175890d25c97539d71f8f7ca0f6e50de0beda3fced6f2407d2a2a8566c21624",
+    "hits": [
+      [
+        46,
+        "if(collapsed && (grid.contains(active) || active===previous || active===next))disclosure.focus({preventScroll:true});"
+      ],
+      [
+        47,
+        "else if(!stacked && active===disclosure)cells.get(stop)?.focus({preventScroll:true});"
+      ],
+      [
+        49,
+        "function fit(content,gutter){"
+      ],
+      [
+        52,
+        "// Keep at least 22 body em for the Agenda, plus its actual scrollbar."
+      ],
+      [
+        53,
+        "const minimum=22*parseFloat(style.fontSize)+gutter;"
+      ],
+      [
+        76,
+        "if(above<0)root.scrollTop+=above;"
+      ],
+      [
+        77,
+        "else if(below>0)root.scrollTop+=below;"
+      ],
+      [
+        80,
+        "root.scrollTop=0;"
+      ],
+      [
+        128,
+        "if(focused && replaced)cells.get(stop).focus({preventScroll:true});"
+      ],
+      [
+        151,
+        "cells.get(target).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "home/project-card.js",
+    "sha256": "35601753ea060f29e350ce4df83e29b674fe1a6136898d75a1a3cd15033af2b0",
+    "hits": []
+  },
+  {
+    "file": "home/project-reorder.js",
+    "sha256": "470bd7d25a9556b36a3130ec103b40b6ce8e95dab51049853795f3d3eb275bea",
+    "hits": [
+      [
+        1,
+        "import {pickupDistance} from './collection-scroll.js';"
+      ],
+      [
+        4,
+        "// Each coordinate is a slot center in the scroller's content space. Crossing a"
+      ],
+      [
+        53,
+        "if(keepFocus)slot.focus({preventScroll:true});"
+      ],
+      [
+        67,
+        "const column=crossedCenter(cols,center.x,left+box.width/2-area.left+grid.scrollLeft);"
+      ],
+      [
+        68,
+        "const row=crossedCenter(rows,center.y,top+box.height/2-area.top+grid.scrollTop);"
+      ],
+      [
+        77,
+        "function scroll(){"
+      ],
+      [
+        85,
+        "const left=grid.scrollLeft,top=grid.scrollTop;"
+      ],
+      [
+        86,
+        "grid.scrollBy({left:speed(x,area.left,area.right),top:speed(y,area.top,area.bottom),behavior:'instant'});"
+      ],
+      [
+        88,
+        "if(grid.scrollLeft===left && grid.scrollTop===top)return;"
+      ],
+      [
+        90,
+        "drag.frame=requestAnimationFrame(scroll);"
+      ],
+      [
+        101,
+        "return {x:r.left+r.width/2-area.left+grid.scrollLeft,y:r.top+r.height/2-area.top+grid.scrollTop};"
+      ],
+      [
+        117,
+        "if(drag.frame==null)drag.frame=requestAnimationFrame(scroll);"
+      ],
+      [
+        140,
+        "if(slot.isConnected && !slot.closest('[inert]'))slot.focus({preventScroll:true});"
+      ],
+      [
+        165,
+        "if(destination){move(slot,original.indexOf(destination));slot.focus({preventScroll:true});void commit(slot,original);}"
+      ]
+    ]
+  },
+  {
+    "file": "index.html",
+    "sha256": "d5876568b475f538d613a92bc12900973b5aed8310280ec9b20cd9d09c8fe522",
+    "hits": []
+  },
+  {
+    "file": "music/music.js",
+    "sha256": "4ee7ff796310dd6cca958701e68e440be86e240afe503201db3f7988caabf84f",
+    "hits": []
+  },
+  {
+    "file": "oath/oath.css",
+    "sha256": "4b79ba5fd54feda3ebfc4702a79a41994126332d36cd63f316cfaf995c41bf16",
+    "hits": [
+      [
+        10,
+        ".oath-tasks { display: grid; align-content: start; gap: 5px; max-height: 13rem; overflow: auto; padding: 8px; }"
+      ],
+      [
+        16,
+        ".oath-places {overflow-wrap:anywhere;}"
+      ],
+      [
+        24,
+        ".oath-pledge p {font:italic 1.15rem/1.5 var(--baskervville);overflow-wrap:anywhere;}"
+      ],
+      [
+        32,
+        "max-width:min(36rem,calc(100vw - 2 * var(--s2))); max-height:40vh; overflow:auto;"
+      ]
+    ]
+  },
+  {
+    "file": "oath/oath.js",
+    "sha256": "13211788b34e3bdfb454c3def8d82b006a8405638c6b91567c5f97ce8b303fce",
+    "hits": []
+  },
+  {
+    "file": "plan/compact-panel.js",
+    "sha256": "79b3f98a55e49df04df66d4b7986f91fe70c0601f91881c6ed012b086034e84e",
+    "hits": [
+      [
+        11,
+        "const root=el('div','plan-compact'),list=el('div','plan-compact-list scroll-body');"
+      ],
+      [
+        65,
+        "(equivalent || create).focus({preventScroll:true});"
+      ],
+      [
+        108,
+        "// Reserve matching gutters only while the whole note and list overflow."
+      ],
+      [
+        110,
+        "const overflow=list.scrollHeight>list.clientHeight;"
+      ],
+      [
+        111,
+        "list.classList.toggle('has-overflow',overflow);"
+      ],
+      [
+        112,
+        "if(overflow)list.tabIndex=0;"
+      ],
+      [
+        133,
+        "list.classList.remove('has-overflow');"
+      ]
+    ]
+  },
+  {
+    "file": "plan/compact-state.js",
+    "sha256": "b8688d11173e287f0f4a03578751d720a594e4dab16bab1c876224b6b54c1541",
+    "hits": []
+  },
+  {
+    "file": "plan/marker.js",
+    "sha256": "afd67a83e85cc2b8abe1fedef7b30373aae788eceb545e40632c544618b84559",
+    "hits": []
+  },
+  {
+    "file": "plan/picker.js",
+    "sha256": "88f7cc500be491d8a3d7c6097d1d5473eba60e8ea03b39e961afb750099363dc",
+    "hits": [
+      [
+        149,
+        "trail.querySelector('[aria-current]')?.focus({preventScroll:true});"
+      ],
+      [
+        166,
+        "(list.querySelector('button:enabled') || trail.querySelector('[aria-current]') || search).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "plan/plan-actions.js",
+    "sha256": "755ff62f45357edb4b16b36624392117c4c570b3ef02f1801cc63969f89a6376",
+    "hits": []
+  },
+  {
+    "file": "plan/plan-browser.js",
+    "sha256": "254e645e24288e137802e6e6ff474f4b12d9b7598673f2333fd0e3de702e3b48",
+    "hits": [
+      [
+        35,
+        "list.dataset.panelScroll='';list.tabIndex=0;"
+      ],
+      [
+        54,
+        "center.list.scrollTop=0;"
+      ],
+      [
+        55,
+        "if(card)center.list.scrollTop+=card.getBoundingClientRect().top-center.list.getBoundingClientRect().top;"
+      ],
+      [
+        56,
+        "center.heading.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "plan/plan-card.js",
+    "sha256": "5c6faf125d1966e25e05407f7beec38249047a17d45ae6b7eda78f8f7614cfec",
+    "hits": []
+  },
+  {
+    "file": "plan/plan.css",
+    "sha256": "f1f2dfd6d23bbb59337b48d2cb2add2c48f938402d81b7affd1895c8dd62726e",
+    "hits": [
+      [
+        9,
+        ".plan-entry small {overflow-wrap:anywhere;}"
+      ],
+      [
+        13,
+        ".plan-collection {min-height:0;overflow:auto;scrollbar-gutter:stable;}"
+      ],
+      [
+        18,
+        ".plan-review {max-height:24vh;overflow:auto;}"
+      ],
+      [
+        20,
+        ".daily-plan > textarea {height:56px;min-height:48px;max-height:180px;resize:vertical;}"
+      ],
+      [
+        26,
+        ".plan-picker .actions {flex-wrap:nowrap;overflow-x:auto;}"
+      ],
+      [
+        29,
+        ".historical-plan {display:flex;flex-direction:column;overflow:auto;}"
+      ],
+      [
+        31,
+        ".plan-picker-path {display:flex;align-items:center;gap:var(--s1);overflow-x:auto;}"
+      ],
+      [
+        36,
+        "/* The window owns its outer scroll. Each disclosed Plan stays in that same flow. */"
+      ],
+      [
+        44,
+        ".planner-body {display:flex;flex-direction:column;gap:var(--related-gap);scrollbar-gutter:stable;}"
+      ],
+      [
+        46,
+        ".plan-card-heading h3 {min-inline-size:0;overflow-wrap:anywhere;}"
+      ],
+      [
+        52,
+        ".plan-card-summary {display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}"
+      ],
+      [
+        54,
+        ".plan-card-note {overflow-wrap:anywhere;}"
+      ],
+      [
+        63,
+        ".plan-item-caption {display:grid;overflow-wrap:anywhere;text-align:start;}"
+      ],
+      [
+        88,
+        "/* The expansion host replaces this one body. The columns and their scroll positions belong to Plan. */"
+      ],
+      [
+        89,
+        ".plan-panel-body,.plan-compact {display:flex;flex-direction:column;flex:1;min-inline-size:0;min-block-size:0;overflow:hidden;}"
+      ],
+      [
+        91,
+        ".plan-compact-list {scrollbar-gutter:auto;}"
+      ],
+      [
+        93,
+        ".plan-compact[data-state=preview] .plan-card-note {display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}"
+      ],
+      [
+        107,
+        ".plan-compact-list.has-overflow {scrollbar-gutter:stable both-edges;}"
+      ],
+      [
+        151,
+        ".plan-column > h3 {margin-inline:var(--s1);text-align:center;overflow-wrap:anywhere;}"
+      ],
+      [
+        152,
+        ".plan-column-list {display:flex;flex-direction:column;gap:var(--s2);overflow:auto;overscroll-behavior:contain;min-height:0;flex:1;}"
+      ],
+      [
+        159,
+        ".plan-browse > :first-child {white-space:nowrap;text-overflow:ellipsis;overflow:hidden;}"
+      ],
+      [
+        160,
+        ".plan-summary-meta {grid-column:1 / -1;overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "plan/plan.js",
+    "sha256": "14a42c8c6ab4c2dabf481f09f215977182cd4585536098ee55354ea1ee0a7ce3",
+    "hits": [
+      [
+        87,
+        "const notes=el('textarea','text-input'); notes.setAttribute('aria-label','Plan notes');"
+      ],
+      [
+        99,
+        "if (focused && label) [...collection.querySelectorAll('[aria-label]')].find(b=>b.closest('[data-entry]')?.dataset.entry===focused && b.getAttribute('aria-label')===label)?.focus({preventScroll:true});"
+      ],
+      [
+        144,
+        "let expanded=false,initialKey,compactScroll=0,expandedScroll;"
+      ],
+      [
+        186,
+        "(command || planner).focus({preventScroll:true});"
+      ],
+      [
+        203,
+        "if (root.isConnected && document.activeElement===document.body) planner.focus({preventScroll:true});"
+      ],
+      [
+        223,
+        "if(previous && task && ctx.allowsTask(task)){replaceTaskRow(ctx,task,previous,document.activeElement,{planView:'compact'}).focus?.focus({preventScroll:true});return;}"
+      ],
+      [
+        231,
+        "const positions=[...body.querySelectorAll('.scroll-body,[data-panel-scroll]')].map(n=>n.scrollTop);"
+      ],
+      [
+        236,
+        "body.querySelectorAll('.scroll-body,[data-panel-scroll]').forEach((n,i)=>{n.scrollTop=same ? positions[i] || 0 : 0;});"
+      ],
+      [
+        243,
+        "(same && control && !control.disabled ? control : header.root.querySelector('.panel-actions button:enabled:not([hidden])'))?.focus({preventScroll:true});"
+      ],
+      [
+        249,
+        "const scrollers=()=>[...browser.root.querySelectorAll('[data-panel-scroll]')];"
+      ],
+      [
+        252,
+        "compactScroll=compactList.scrollTop;"
+      ],
+      [
+        254,
+        "if(!expandedScroll || key!==initialKey || fromCompact && key && (!browsed || planKey(browsed)!==key)){"
+      ],
+      [
+        255,
+        "browser.reset(record);expandedScroll=null;"
+      ],
+      [
+        260,
+        "expandedScroll=scrollers().map(n=>n.scrollTop);"
+      ],
+      [
+        261,
+        "if(!compact.draw())compactScroll=0;"
+      ],
+      [
+        267,
+        "if(!value){compactList.scrollTop=compactScroll;return;}"
+      ],
+      [
+        268,
+        "if(expandedScroll)scrollers().forEach((n,i)=>{n.scrollTop=expandedScroll[i];});"
+      ],
+      [
+        271,
+        "if(target)browser.center.scrollTop+=target.getBoundingClientRect().top-browser.center.getBoundingClientRect().top;"
+      ]
+    ]
+  },
+  {
+    "file": "plan/planner.js",
+    "sha256": "b75d508ed7e3fa9edb6565a316ba7da72a2bf825ff1047536a18d77a7a6fbed0",
+    "hits": [
+      [
+        28,
+        "const visit=new Set(),drafts=new Map(),notes=new Map(),starts=new Map(),expanded=new Set(),scroll=new Map();"
+      ],
+      [
+        50,
+        "scroll.set(day,body.scrollTop);day=other; draw();"
+      ],
+      [
+        51,
+        "body.scrollTop=scroll.get(day) || 0;"
+      ],
+      [
+        276,
+        "const note=field(content,'Plan note','textarea',notes.get(id)?.value ?? p.note);"
+      ],
+      [
+        327,
+        "const offset=focus?.tagName==='TEXTAREA'?[focus.selectionStart,focus.selectionEnd]:null;"
+      ],
+      [
+        328,
+        "const anchor=body.scrollTop;"
+      ],
+      [
+        330,
+        "for(const input of body.querySelectorAll('textarea[data-control=note]')) {"
+      ],
+      [
+        342,
+        "body.scrollTop=anchor;"
+      ],
+      [
+        349,
+        "control?.focus({preventScroll:!requested});if(offset && control?.tagName==='TEXTAREA')control.setSelectionRange(...offset);"
+      ],
+      [
+        385,
+        "card?.querySelector('.plan-card-toggle')?.focus({preventScroll:true});"
+      ],
+      [
+        386,
+        "card?.scrollIntoView({block:'start',container:'nearest'});"
+      ],
+      [
+        387,
+        "}else if(!create && !body.querySelector('.plan-card-toggle[aria-expanded=true]')) (newPlan.disabled?date:newPlan).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "plan/project.js",
+    "sha256": "ed92d657f60ad783069960005740f8b13b16c7c67f4ec808b3071c1acbca41fe",
+    "hits": []
+  },
+  {
+    "file": "progress/heatmap.css",
+    "sha256": "1800826bd621040500e1a39e6edf2163078e11533c8dc2e30504048de8c994fc",
+    "hits": [
+      [
+        28,
+        "gap:var(--s1) var(--label-gap);overflow-x:auto;overflow-y:hidden;padding-block:var(--s1);"
+      ]
+    ]
+  },
+  {
+    "file": "progress/heatmap.js",
+    "sha256": "2da99c429bb0c14a52613f1284929f821ccb00876afdbcbe7650d8a72af01577",
+    "hits": [
+      [
+        9,
+        "heat.dataset.panelScroll='';"
+      ],
+      [
+        66,
+        "if(wasFocused && !days.contains(document.activeElement)) active.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "progress/panel.js",
+    "sha256": "9693ff6235be673e285df259f9a711dbeb9384556a36e0730e8d8acf0bc7a881",
+    "hits": [
+      [
+        19,
+        "const list=el('div','progress-reports scroll-body');"
+      ],
+      [
+        26,
+        "let annualScroll=0,annualLeft=0,annualDay,rollingDay,limit=50;"
+      ],
+      [
+        28,
+        "year+=delta;limit=50;annualScroll=0;list.scrollTop=0;annualDay=undefined;"
+      ],
+      [
+        32,
+        "const fragment=document.createDocumentFragment(),top=list.scrollTop,focused=document.activeElement;"
+      ],
+      [
+        45,
+        "(target?.querySelector('button') || header.root.querySelector('.panel-actions button')).focus({preventScroll:true});"
+      ],
+      [
+        54,
+        "list.children[nextRow]?.querySelector('button')?.focus({preventScroll:true});"
+      ],
+      [
+        57,
+        "list.replaceChildren(fragment);list.scrollTop=top;"
+      ],
+      [
+        58,
+        "if(focusIndex>=0)list.querySelectorAll('button')[focusIndex]?.focus({preventScroll:true});"
+      ],
+      [
+        84,
+        "annualScroll=list.scrollTop;annualLeft=heat.root.scrollLeft;annualDay=heat.activeDay();"
+      ],
+      [
+        89,
+        "if(expanded)return ()=>{list.scrollTop=annualScroll;heat.root.scrollLeft=annualLeft;};"
+      ]
+    ]
+  },
+  {
+    "file": "progress/progress.css",
+    "sha256": "33162a34754e897ae1ce88b4eaf004b2e749153c80a5b3bed87f94b8b6ec73a7",
+    "hits": [
+      [
+        1,
+        ".progress-panel {overflow:hidden;}"
+      ],
+      [
+        8,
+        ".progress-reports {overflow:auto;min-block-size:0;scrollbar-gutter:stable;}"
+      ],
+      [
+        10,
+        ".progress-row {display:grid;gap:2px;border-top:var(--separator-width) solid var(--line);padding:var(--list-row-padding) 0;overflow-wrap:anywhere;}"
+      ],
+      [
+        31,
+        ".report-art {display:grid;place-items:center;flex:none;width:var(--report-art);aspect-ratio:1;background:var(--panel);border-radius:var(--card-radius);overflow:hidden;}"
+      ],
+      [
+        33,
+        ".report-identity {flex:1;min-width:0;display:grid;overflow-wrap:anywhere;}"
+      ],
+      [
+        43,
+        ".report-event {display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:baseline;gap:var(--s2);padding-block:var(--report-event-padding);overflow-wrap:anywhere;}"
+      ],
+      [
+        47,
+        ".report-source.button {padding:0;min-height:0;justify-self:start;white-space:normal;text-align:start;overflow-wrap:anywhere;}"
+      ],
+      [
+        60,
+        ".report-reflection {overflow-wrap:anywhere;}"
+      ],
+      [
+        69,
+        ".stat-card {overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "progress/report-card.js",
+    "sha256": "94cb8024532565b2fb9505a6009a0ab5f826f30a27b032a71afc68ef78151502",
+    "hits": []
+  },
+  {
+    "file": "progress/report-projection.js",
+    "sha256": "2b2ad486f13932a45dd5cbb98cc116467f8e883d28c8b56a9fbc11ff2644ec15",
+    "hits": []
+  },
+  {
+    "file": "progress/report.js",
+    "sha256": "929080fbbb53ccdae23abf8de21dff2ed34828340ae5b15ea3194032f749f4b4",
+    "hits": [
+      [
+        92,
+        "const note=el('textarea','text-input report-reflection-input');"
+      ],
+      [
+        110,
+        "if (focused) next.firstElementChild.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "progress/statistics.js",
+    "sha256": "f4b890075eb1d33877741aaa651eeb789a9d5fa9b1ae89ef13e3a7b3186adb84",
+    "hits": [
+      [
+        42,
+        "const grid=el('div','statistics-grid scroll-body');body.append(filters,grid);"
+      ]
+    ]
+  },
+  {
+    "file": "settings/history.js",
+    "sha256": "3e4e8c93b12f59e856faa60c39fdc3116bb0ef34813cd1c2397963d0aecf8247",
+    "hits": [
+      [
+        58,
+        "function reset() {limit=50;panel.scrollTop=0;render();}"
+      ],
+      [
+        95,
+        "(list.querySelectorAll('.progress-row button')[index] || choices.element.querySelector('[aria-pressed=true]')).focus({preventScroll:true});"
+      ],
+      [
+        106,
+        "const next=limit,top=panel.scrollTop;"
+      ],
+      [
+        107,
+        "limit+=50;render();panel.scrollTop=top;"
+      ],
+      [
+        108,
+        "list.querySelectorAll('.progress-row')[next]?.querySelector('button,summary')?.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "settings/management.js",
+    "sha256": "6f151a04d8142023d6943817d2dda623fedee530ef48d7683b90ceeada3cf1be",
+    "hits": []
+  },
+  {
+    "file": "settings/settings.css",
+    "sha256": "316b0147b6dbad48707f90a1b26d39d59883d75dfa4d0e3136e7d6a157c3f868",
+    "hits": [
+      [
+        11,
+        ".settings-panel {display:grid;grid-template-columns:min(var(--settings-sidebar),32%) minmax(0,1fr);overflow:hidden;}"
+      ],
+      [
+        13,
+        "display:flex;flex-direction:column;align-items:stretch;gap:2px;min-height:0;overflow:auto;"
+      ],
+      [
+        17,
+        "justify-content:flex-start;text-align:start;white-space:normal;overflow-wrap:anywhere;flex:none;padding-inline:min(10px,1.3vw);"
+      ],
+      [
+        21,
+        "min-width:0;min-height:0;overflow:auto;scrollbar-gutter:stable;container:settings-page / inline-size;"
+      ],
+      [
+        23,
+        "overflow-wrap:anywhere;"
+      ]
+    ]
+  },
+  {
+    "file": "settings/settings.js",
+    "sha256": "0fbc2026b70d2145cd2e1f264c542981c9fc21add39805457e24d051536b66ab",
+    "hits": [
+      [
+        183,
+        "error.append(message,button('Retry',()=>{input.focus({preventScroll:true});return change(key,failures.get(key).value);}));"
+      ],
+      [
+        265,
+        "finally{switching=false;form.inert=false;if(dialog.open)trigger.focus({preventScroll:true});}"
+      ],
+      [
+        274,
+        "page=name;fields.clear();panel.replaceChildren();panel.scrollTop=0;"
+      ]
+    ]
+  },
+  {
+    "file": "tasks/association.js",
+    "sha256": "992ec9552b38b1a5978ec3381669fbee200497a30fcdb5465d537ad74e9e953b",
+    "hits": []
+  },
+  {
+    "file": "tasks/location-detail.js",
+    "sha256": "374eeca2b83a091b5f6a0915d73b9db00627f83b82a98d6dae609367a3dcff38",
+    "hits": [
+      [
+        64,
+        "document.querySelector('dialog[open],.action-menu:popover-open'))return dismiss();"
+      ],
+      [
+        66,
+        "preview.popover='manual';"
+      ],
+      [
+        74,
+        "document.body.append(preview);preview.showPopover();"
+      ],
+      [
+        83,
+        "for(const type of ['scroll','resize','blur','pointerdown','contextmenu','itacan-work-updated']){"
+      ],
+      [
+        85,
+        "if(type==='scroll' && (event.target===preview || keyboard && !preview))return;"
+      ],
+      [
+        90,
+        "// Focus can return during a native menu's own popover transition."
+      ],
+      [
+        91,
+        "// Wait for that transition and focus scrolling to settle before paint."
+      ],
+      [
+        134,
+        "if(document.activeElement===item.touch)item.title.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "tasks/task-editor.js",
+    "sha256": "f87b5d43587e220597c68c18ff0f618f29435200f996273e8e7c71dfef649512",
+    "hits": [
+      [
+        45,
+        "if(focus)fields.querySelector('input,textarea,select,[aria-pressed=true]')?.focus();"
+      ],
+      [
+        104,
+        "'Description','textarea',task.description || '');"
+      ],
+      [
+        130,
+        "const input=el('textarea','text-input task-step-text');"
+      ],
+      [
+        173,
+        "const title=el('textarea','text-input type-body task-edit-title');"
+      ]
+    ]
+  },
+  {
+    "file": "tasks/task-face.js",
+    "sha256": "cf9b81f8c219adfd341a6531a38f23d8fbbdc81837e4419fe8fdc28b58b67cef",
+    "hits": [
+      [
+        13,
+        "preview.popover='manual';"
+      ],
+      [
+        19,
+        "preview.showPopover();"
+      ],
+      [
+        31,
+        "for(const type of ['scroll','resize','blur','pointerdown','keydown','itacan-work-updated']){"
+      ]
+    ]
+  },
+  {
+    "file": "tasks/task-presentation.js",
+    "sha256": "cc4e42d38b74fdfa57187b55aaa854f46e57ba17e52a747e0d4c251d4742739a",
+    "hits": []
+  },
+  {
+    "file": "tasks/tasks.css",
+    "sha256": "0ec582c1f68d188f73eb1ca5e28ffacf4a03801fe5b7dc35b605e1cd0147e6ae",
+    "hits": [
+      [
+        58,
+        "display:block;inline-size:100%;min-inline-size:0;min-block-size:var(--task-target);overflow-wrap:anywhere;"
+      ],
+      [
+        66,
+        ".task-row-date {min-inline-size:0;max-inline-size:45%;padding-block-start:2px;text-align:end;overflow-wrap:anywhere;font-variant-numeric:tabular-nums;}"
+      ],
+      [
+        71,
+        ".task-row-meta {display:flex;align-items:center;flex-wrap:wrap;gap:0 var(--s2);overflow-wrap:anywhere;}"
+      ],
+      [
+        77,
+        ".task-route-prefix {display:flex;align-items:center;gap:var(--task-route-gap);min-inline-size:0;overflow:hidden;}"
+      ],
+      [
+        78,
+        ".task-route-part {overflow:hidden;white-space:nowrap;text-overflow:ellipsis;}"
+      ],
+      [
+        83,
+        ":is(.task-row-location:focus-visible,.plan-pick-row:focus-visible .task-row-location) {overflow-wrap:anywhere;}"
+      ],
+      [
+        88,
+        "flex-wrap:wrap;row-gap:0;white-space:normal;overflow-wrap:anywhere;align-items:center;"
+      ],
+      [
+        91,
+        ".task-route-unit .task-route-part {white-space:pre-wrap;overflow-wrap:anywhere;min-inline-size:0;overflow:visible;}"
+      ],
+      [
+        99,
+        ".task-description {margin-block:var(--s1);overflow-wrap:anywhere;}"
+      ],
+      [
+        102,
+        "max-block-size:min(10rem,40vh);overflow:hidden;padding:var(--s2) var(--s3);font:var(--type-support);"
+      ],
+      [
+        106,
+        ".task-location-preview {overflow:auto;max-block-size:calc(100vh - 12px);}"
+      ],
+      [
+        108,
+        ".task-row-meta .task-inspect {overflow-wrap:anywhere;white-space:normal;}"
+      ],
+      [
+        129,
+        ".task-step-list .task-step-text {font:var(--type-support);overflow-wrap:anywhere;min-inline-size:0;}"
+      ],
+      [
+        153,
+        "cursor:pointer;padding:var(--s2);overflow-wrap:anywhere;"
+      ],
+      [
+        159,
+        "overflow:auto;scrollbar-gutter:stable;"
+      ],
+      [
+        165,
+        "display:block;field-sizing:content;min-block-size:var(--check-target-min);resize:none;overflow:hidden;"
+      ],
+      [
+        181,
+        "field-sizing:content;resize:none;overflow:hidden;min-height:var(--command-compact-min);padding:var(--task-step-inset) var(--s1);"
+      ]
+    ]
+  },
+  {
+    "file": "tasks/tasks.js",
+    "sha256": "ba859af29f716fc8aa7b014941dec92afd2209a16e5750fb85d5fecd3a6f7c9b",
+    "hits": [
+      [
+        76,
+        "target?.focus({preventScroll:true});"
+      ],
+      [
+        170,
+        "const list = el('div','task-list scroll-body'); root.append(header.root,list);"
+      ],
+      [
+        184,
+        "const scrollPositions=new Map();"
+      ],
+      [
+        191,
+        "scrollPositions.set(previous.dataset.presentation,list.scrollTop);"
+      ],
+      [
+        192,
+        "if(!scrollPositions.has(next) && list.scrollTop){"
+      ],
+      [
+        202,
+        "list.scrollTop=scrollPositions.get(next) ?? 0;"
+      ],
+      [
+        203,
+        "if(anchor?.isConnected) list.scrollTop+=anchor.getBoundingClientRect().top-list.getBoundingClientRect().top-offset;"
+      ],
+      [
+        207,
+        "if(!list.scrollTop || !list.clientHeight)return;"
+      ],
+      [
+        219,
+        "if(box.height)list.scrollTop+=box.top-list.getBoundingClientRect().top-anchor.offset;"
+      ],
+      [
+        232,
+        "if(focused && !route.segments.length)item.title.focus({preventScroll:true});"
+      ],
+      [
+        321,
+        "nextFocus?.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "ui/appearance.js",
+    "sha256": "82708631c95dd3bcb64fc7fae99c5a3cac638ae387f2de1575bdf67b9972539b",
+    "hits": []
+  },
+  {
+    "file": "ui/checkbox.css",
+    "sha256": "87abafb5c7a3c3dc87b3e6efd454f5bbe02f890ddf1280079a036697bd870711",
+    "hits": []
+  },
+  {
+    "file": "ui/choice.js",
+    "sha256": "977e280e5ca9d9b7449db041658170900705bcacb0ab04a86146c12d6ac8c543",
+    "hits": [
+      [
+        12,
+        "if (!target.matches(':focus-visible') || element.scrollWidth <= element.clientWidth) return;"
+      ],
+      [
+        17,
+        "if (distance) element.scrollBy({left: distance, behavior: 'instant'});"
+      ]
+    ]
+  },
+  {
+    "file": "ui/context-search.js",
+    "sha256": "9a53fdaf3ca72f7a42688ba8a48f778d28f441b5e4c657e3d91b88d8f9cfec76",
+    "hits": [
+      [
+        113,
+        "input.setAttribute('aria-activedescendant',rows[index].id); rows[index].scrollIntoView({block:'nearest',container:'nearest'});"
+      ]
+    ]
+  },
+  {
+    "file": "ui/dialog.js",
+    "sha256": "71d335b5a4866d162a18a04b8010548dd99ea91e30240d86d4e546700ea04d3c",
+    "hits": [
+      [
+        113,
+        "(form.contains(trigger) ? trigger : close).focus({preventScroll:true});"
+      ],
+      [
+        136,
+        "const first = [...(content?.querySelectorAll('input:enabled, textarea:enabled, select:enabled') || [])].find(control => control.getClientRects().length);"
+      ],
+      [
+        140,
+        "(content?.querySelector('[autofocus]') || first || safeDefault || footer.lastElementChild || close).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "ui/elements.js",
+    "sha256": "8f528daaf471da91e4e8f1912c995eee3e42e04e9a901fd56964230ed9707a97",
+    "hits": []
+  },
+  {
+    "file": "ui/field.js",
+    "sha256": "8309c0d4d51e5cf380d4d7d48a735db38f17672812a0a05a24d5cd5caa6bfdbe",
+    "hits": [
+      [
+        19,
+        "const input = el(choices ? 'select' : type === 'textarea' ? 'textarea' : 'input');"
+      ]
+    ]
+  },
+  {
+    "file": "ui/forms.js",
+    "sha256": "c69fdcf8bb0503d66db8c566b3a337a70b6dda105dc6ea0314a991f00e22f615",
+    "hits": [
+      [
+        81,
+        "crumbs.scrollLeft=crumbs.scrollWidth;"
+      ],
+      [
+        127,
+        "showWorkspace();showRoute();drawList();list.scrollTop=0;"
+      ],
+      [
+        140,
+        "if(restore)(list.querySelector('button') || search).focus({preventScroll:true});"
+      ],
+      [
+        176,
+        "if(workspaceMenu?.matches(':popover-open'))workspaceMenu.hidePopover();"
+      ]
+    ]
+  },
+  {
+    "file": "ui/foundations.css",
+    "sha256": "90be12b2582484ac4800d4376199cb742c7d5d30755b57e485c087702001a3ae",
+    "hits": [
+      [
+        56,
+        "scroll-behavior: auto !important;"
+      ],
+      [
+        67,
+        "scroll-behavior: auto !important;"
+      ]
+    ]
+  },
+  {
+    "file": "ui/icon-names.mjs",
+    "sha256": "43da4d0c4fac3a22f6bd2b851ef806807b38356f4c22e0f76b55dccc847635a1",
+    "hits": [
+      [
+        102,
+        "oathDeclaration: 'scroll',"
+      ]
+    ]
+  },
+  {
+    "file": "ui/menu.js",
+    "sha256": "d9f58e28cf07eaacbff6979f70f6e62c868c628dc8a5d77c0e21aa7ac19fda7f",
+    "hits": [
+      [
+        45,
+        "list.popover = 'auto';"
+      ],
+      [
+        76,
+        "target.focus({preventScroll:true});"
+      ],
+      [
+        91,
+        "if (list.matches(':popover-open')) list.hidePopover();"
+      ],
+      [
+        101,
+        "(first || anchor).focus({preventScroll:true});"
+      ],
+      [
+        106,
+        "parent = {nodes:[...list.children],control,top:list.scrollTop};"
+      ],
+      [
+        124,
+        "list.scrollTop = top;"
+      ],
+      [
+        182,
+        "list.scrollTop = 0;"
+      ],
+      [
+        214,
+        "list.showPopover();"
+      ],
+      [
+        225,
+        "// Chromium can adjust an ancestor's scroll offset during the same viewport reflow."
+      ],
+      [
+        228,
+        "document.addEventListener('scroll',e => {"
+      ],
+      [
+        235,
+        "list.addEventListener('toggle',() => { if (!list.matches(':popover-open')) cleanup(); },listen);"
+      ]
+    ]
+  },
+  {
+    "file": "ui/panel-expansion.css",
+    "sha256": "11a5e1fffd66fe75fdb635de5041b9558e414dadc379189f3bc9577a03fe0aed",
+    "hits": [
+      [
+        8,
+        "overflow:clip;"
+      ],
+      [
+        19,
+        ".panel-expansion[data-panel-moving] {overflow:clip;overflow-anchor:none;}"
+      ],
+      [
+        21,
+        "z-index:2; overflow:clip; isolation:isolate;"
+      ],
+      [
+        32,
+        "/* Let the switch strip scroll within its track before pushing header actions off screen. */"
+      ],
+      [
+        34,
+        ".panel-switcher {display:flex; align-items:center; max-inline-size:100%; min-inline-size:0; overflow-x:auto;}"
+      ]
+    ]
+  },
+  {
+    "file": "ui/panel-expansion.js",
+    "sha256": "da06c1e4dcd87d7930a1bcd884da6debaebbf90e8b29ac7bfe0e9dcdb8a33631",
+    "hits": [
+      [
+        26,
+        "// cloneNode copies markup but drops the list and annual map's scroll positions."
+      ],
+      [
+        27,
+        "const selector='.scroll-body, .panel-switcher, [data-panel-scroll]';"
+      ],
+      [
+        29,
+        "const offsets=[node,...originals].map((source,i)=>({node:i?nested[i-1]:copy,left:source.scrollLeft,top:source.scrollTop}))"
+      ],
+      [
+        39,
+        "let active=null, motion=null, disposed=false, compactScroll=0;"
+      ],
+      [
+        65,
+        "control?.focus({preventScroll:true});"
+      ],
+      [
+        71,
+        "if(box.top+offset<top) viewport.scrollTop+=box.top+offset-top;"
+      ],
+      [
+        72,
+        "else if(box.bottom+offset>bounds.bottom) viewport.scrollTop+=box.bottom+offset-bounds.bottom;"
+      ],
+      [
+        94,
+        "if (!active && !motion && viewport) compactScroll=viewport.scrollTop;"
+      ],
+      [
+        117,
+        "// The compact measurement can clamp an expanded scroller. Put back the feature's"
+      ],
+      [
+        136,
+        "if(!slot) for(const restoreScroll of restore) restoreScroll?.();"
+      ],
+      [
+        137,
+        "if(!next && viewport) viewport.scrollTop=compactScroll;"
+      ],
+      [
+        142,
+        "// Keep endpoint typography and scroll contents at natural scale. The surface only translates"
+      ],
+      [
+        165,
+        "// Let the Project scroller yield this space so the Resource row stays inside the clip."
+      ],
+      [
+        182,
+        "for(const {node,left,top} of item.offsets)node.scrollTo(left,top);"
+      ],
+      [
+        200,
+        "!event.target.closest('input,textarea,select,[contenteditable=true]') && !document.querySelector('dialog[open],:popover-open')){"
+      ]
+    ]
+  },
+  {
+    "file": "ui/panel-header.js",
+    "sha256": "515484cf4f4f25660d5d5d6f4645a7657c0cc785bda5bf720037c7beedca528c",
+    "hits": [
+      [
+        22,
+        "if(destination!==undefined){event.preventDefault();buttons[destination].focus({preventScroll:true});}"
+      ],
+      [
+        64,
+        "const required=width(center)+2*(Math.max(width(left),left.scrollWidth,width(actions))+gap);"
+      ]
+    ]
+  },
+  {
+    "file": "ui/reorder.js",
+    "sha256": "9a6b9682edbc34ac1a866e3d4f473a42d3ca150bcf9b5fdb503aef27c4a74301",
+    "hits": []
+  },
+  {
+    "file": "ui/shared.css",
+    "sha256": "93ef575a32824f106d4fb6ec81fd2e1223da98926ba2430f9efe49a845d01524",
+    "hits": [
+      [
+        56,
+        "--gutter: clamp(16px, 2.5vw, 32px);"
+      ],
+      [
+        75,
+        "button, input, select, textarea { font:var(--type-body); letter-spacing:inherit; color:inherit; }"
+      ],
+      [
+        78,
+        ":is(input:not([type=checkbox]),textarea,select):focus-visible {outline:1px solid var(--focus-ring);outline-offset:-1px;}"
+      ],
+      [
+        105,
+        ".app-bar { z-index:3; display: flex; align-items: center; gap: var(--s5); min-height: 46px; padding: var(--s2) var(--gutter); justify-content: space-between; border-bottom: var(--separator-width) solid var(--line); background: var(--panel); }"
+      ],
+      [
+        106,
+        ".view-width { display:flex; flex-direction:column; gap:14px; container:dashboard / inline-size; max-width: calc(var(--content-width) + 2 * var(--gutter)); margin: 0 auto; padding: var(--s4) var(--gutter) 14px; }"
+      ],
+      [
+        108,
+        ".button { display: inline-flex; align-items: center; justify-content: center; gap: var(--s2); padding: 6px var(--s3); min-height: var(--command-min); border: var(--control-frame-width) solid var(--line); border-radius: var(--control-radius); background: var(--button); font:var(--type-control); max-width:100%; white-space:normal; overflow-wrap:normal; }"
+      ],
+      [
+        138,
+        "The feature owns the scroll regions within its body. */"
+      ],
+      [
+        143,
+        "height:var(--dialog-height,fit-content); max-height:var(--dialog-limit); overflow:hidden;"
+      ],
+      [
+        166,
+        ".dialog-body {flex:1 1 auto;min-width:0;min-height:0;overflow:auto;}"
+      ],
+      [
+        173,
+        ".dialog-titles {min-width:0;overflow-wrap:anywhere;}"
+      ],
+      [
+        177,
+        ".dialog-description {margin-block-start:var(--dialog-subtitle-gap);max-height:25dvh;overflow:auto;}"
+      ],
+      [
+        183,
+        ".dialog form > .form-error {flex:none;max-height:min(4.5em,20dvh);margin-block-start:var(--form-group-gap);overflow:auto;overflow-wrap:anywhere;}"
+      ],
+      [
+        184,
+        ".dialog-actions > .button { flex:none; padding-inline:var(--s4); overflow-wrap:anywhere; }"
+      ],
+      [
+        193,
+        ".path-picker .picker-list {flex:1;overflow:auto;}"
+      ],
+      [
+        195,
+        "flex:1 0 64px;max-height:none;overflow:auto;align-content:start;grid-template-columns:minmax(0,1fr);"
+      ],
+      [
+        205,
+        ".destination-identity {display:grid;min-width:0;overflow-wrap:anywhere;}"
+      ],
+      [
+        211,
+        ".dialog .picker-list { align-content:start; min-height:0; scrollbar-gutter:stable; }"
+      ],
+      [
+        214,
+        ".field :where(input:not([type=checkbox]),select,textarea), .text-input {"
+      ],
+      [
+        219,
+        ".field textarea { min-height:78px; resize:vertical; }"
+      ],
+      [
+        268,
+        ".picker-list { max-height:42vh; overflow:auto; }"
+      ],
+      [
+        273,
+        ".multiline { white-space:pre-wrap; overflow-wrap:anywhere; }"
+      ],
+      [
+        278,
+        "#capture-bar { inline-size:100%; min-block-size:var(--bar-height); flex-wrap:wrap; justify-content:flex-start; gap:var(--bar-gap); background:var(--panel); border-top:var(--separator-width) solid var(--line); padding:var(--s1) var(--gutter); }"
+      ],
+      [
+        286,
+        "#view { min-height:0; overflow:auto; scrollbar-gutter:stable; }"
+      ],
+      [
+        289,
+        ".scroll-body { flex:1; min-width:0; min-height:0; overflow:auto; scrollbar-gutter:stable; }"
+      ],
+      [
+        307,
+        "grid-template-rows:auto minmax(1lh,auto); gap:var(--title-subtitle-gap); overflow-wrap:anywhere;"
+      ],
+      [
+        369,
+        ".action-menu { --menu-clearance:4px; position:fixed; inset:0 auto auto 0; margin:0; width:max-content; max-width:min(30rem, calc(100vw - 2 * var(--menu-clearance))); max-height:75vh; overflow:auto; padding:var(--s2); border:var(--floating-frame-width) solid var(--line); border-radius:var(--menu-radius); background:var(--menu); color:var(--ink); box-shadow:0 6px 20px var(--menu-shadow); }"
+      ],
+      [
+        370,
+        ".action-menu:popover-open { display:grid; gap:var(--s1); }"
+      ],
+      [
+        383,
+        ".type-body, .button.type-body, .action-menu .button:not(.menu-manage), .picker-list .button, .search-results .button { font:var(--type-body); text-align:start; white-space:normal; overflow-wrap:anywhere; }"
+      ],
+      [
+        396,
+        ".search-results {border-width:var(--floating-frame-width);border-radius:var(--menu-radius);background:var(--menu);position:absolute; inset:100% 0 auto; max-height:50vh; overflow:auto; padding:var(--s2); z-index:3;}"
+      ],
+      [
+        399,
+        ".segmented-controls {display:flex;align-items:stretch;max-width:100%;overflow-x:auto;}"
+      ],
+      [
+        427,
+        "inline-size:max-content; scrollbar-width:none;"
+      ],
+      [
+        451,
+        "input::placeholder, textarea::placeholder { color:var(--muted); opacity:1; }"
+      ]
+    ]
+  },
+  {
+    "file": "ui/themes.css",
+    "sha256": "d7c9938007fffd3505ed69a743ff57a8976c0158b2f9e6054171934d17558d97",
+    "hits": []
+  },
+  {
+    "file": "work-operations.js",
+    "sha256": "c050481c5dace8508bb25e1107eed0db0f82db7268cabe2b025d6041a62dcecd",
+    "hits": []
+  },
+  {
+    "file": "workspace/artwork.js",
+    "sha256": "2aab9d0705cdc155cec4a3a075784e57bc3a6212984608752fe911f65cd695e1",
+    "hits": []
+  },
+  {
+    "file": "workspace/context.js",
+    "sha256": "b99690e4e77c583eeeba9a847234d60a0aca5ff1edb581a2f50e095a5bf4f7c3",
+    "hits": []
+  },
+  {
+    "file": "workspace/desk.css",
+    "sha256": "f51702b4379d081f3338ff1e62fae61cfc1198aa8018ac2ca5c6b9a05757b204",
+    "hits": [
+      [
+        20,
+        ".panes { display:flex; min-width:0; min-height:0; gap:0; overflow:auto; }"
+      ],
+      [
+        31,
+        "display:flex;min-width:0;overflow:auto hidden;scrollbar-width:thin;"
+      ],
+      [
+        49,
+        "white-space:nowrap;overflow:hidden;font:inherit;"
+      ],
+      [
+        53,
+        ".tab-label,.tab-folder {overflow:hidden;text-overflow:ellipsis;pointer-events:none;}"
+      ],
+      [
+        72,
+        "overflow-wrap:anywhere;padding:var(--s1) var(--s2);font:var(--type-meta);"
+      ],
+      [
+        108,
+        ".rail-name {display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;overflow-wrap:anywhere;}"
+      ],
+      [
+        110,
+        "/* Once the minimum browsable bodies no longer fit, scroll the whole stack"
+      ],
+      [
+        111,
+        "below the identity. Each list keeps its own normal scrolling viewport. */"
+      ],
+      [
+        112,
+        ".rail-content {display:flex;flex-direction:column;flex:1;min-height:0;overflow:auto;gap:var(--rail-gap);}"
+      ],
+      [
+        117,
+        ".rail-navigation #routes .button {min-width:0;padding:5px 8px;white-space:normal;overflow-wrap:anywhere;}"
+      ],
+      [
+        127,
+        "the remaining space to its sibling. Scroll only when both reach that floor. */"
+      ],
+      [
+        131,
+        "border-radius:var(--rail-panel-radius);overflow:hidden;"
+      ],
+      [
+        138,
+        ".rail-panels :is(.tree-rows,.task-list) {contain:size;min-height:calc(2 * var(--command-min));overflow-anchor:none;}"
+      ],
+      [
+        144,
+        ".rail-create strong,.rail-destination {overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/desk.js",
+    "sha256": "0bbae9a4e62b4fdedacc1ae1c97a50d68a3ada4e6d9a32e085c4e24243e3dfa6",
+    "hits": [
+      [
+        55,
+        "if (box.left<left) tabs.scrollLeft+=Math.floor(box.left-left);"
+      ],
+      [
+        56,
+        "else if (box.right>right) tabs.scrollLeft+=Math.ceil(box.right-right);"
+      ],
+      [
+        211,
+        "if(!origin.isConnected && root.isConnected) hosts.get(current())?.tabs.querySelector('[aria-pressed=true]')?.focus({preventScroll:true});"
+      ],
+      [
+        433,
+        "// Reparenting disconnects live hosts and Chromium resets their scrollers."
+      ],
+      [
+        435,
+        "const left=tabs.scrollLeft,place=view?.preserveScroll?.();"
+      ],
+      [
+        436,
+        "return ()=>{tabs.scrollLeft=left;place?.();};"
+      ],
+      [
+        458,
+        "if (railClosed && rail.contains(document.activeElement)) railToggle.focus({preventScroll:true});"
+      ],
+      [
+        488,
+        "focus.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/divider.js",
+    "sha256": "021210ae7a032665962b93a6aa8764e9b02ba34528eeba129bb06f1bde77e9ca",
+    "hits": []
+  },
+  {
+    "file": "workspace/file-drag.js",
+    "sha256": "ef643f427479d29253a476cc6e75f771fc97d081eacc108c98f408a22f3f15b9",
+    "hits": []
+  },
+  {
+    "file": "workspace/file-preview.js",
+    "sha256": "70f7b88cfe90a5fc69467f8ad14377e1f6365e4042915198519fa3ec32a9add7",
+    "hits": [
+      [
+        36,
+        "body.scrollTop=0;"
+      ],
+      [
+        81,
+        "if(filename.clientWidth && filename.scrollWidth>filename.clientWidth) {"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/pane-drop.js",
+    "sha256": "88d755c65b6d9c4ebb15ccdb426ffb481cf39407fdb4d2cdc089adc269272147",
+    "hits": []
+  },
+  {
+    "file": "workspace/presets.js",
+    "sha256": "376b1a4bd32a72c025c07a664671777551b70e92ec8cd575e136633d6f5d4b25",
+    "hits": [
+      [
+        46,
+        "const controls=document.querySelectorAll('.action-menu:popover-open [role=menuitem]');"
+      ],
+      [
+        47,
+        "[...controls].find(b=>b.textContent===name)?.focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/rail-panels.js",
+    "sha256": "aa1a287f11827b88d5acbbfa57700714529a8db6e3e8aa61bd01c92e2cdea6ed",
+    "hits": [
+      [
+        12,
+        "if (!list.clientHeight || anchor && list.scrollTop===applied) return;"
+      ],
+      [
+        13,
+        "if (!list.scrollTop) {anchor=null;return;}"
+      ],
+      [
+        18,
+        "applied=list.scrollTop;"
+      ],
+      [
+        25,
+        "list.scrollTop+=row.getBoundingClientRect().top-list.getBoundingClientRect().top-anchor.offset;"
+      ],
+      [
+        26,
+        "applied=list.scrollTop;"
+      ],
+      [
+        57,
+        "if (other.root.contains(document.activeElement)) chosen.command.focus({preventScroll:true});"
+      ],
+      [
+        73,
+        "if (switching) current.focus({preventScroll:true});"
+      ],
+      [
+        74,
+        "} else if (returnFocus) previous.command.focus({preventScroll:true});"
+      ],
+      [
+        78,
+        "document.activeElement.scrollIntoView({block:'nearest',inline:'nearest'});"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/recovery.js",
+    "sha256": "ca17cf0e00fc8758814ae245aa045d304027d57c727cf4ed371687ffdbde982c",
+    "hits": []
+  },
+  {
+    "file": "workspace/shared-folders.js",
+    "sha256": "5cc517eade48b01addf1acd652db7be11626de02b62dadb620308a5a1d0c7402",
+    "hits": []
+  },
+  {
+    "file": "workspace/splits.js",
+    "sha256": "a57e7015b8f95f47458100066fa76888c55bcd7286d195099512e7ba9d228064",
+    "hits": []
+  },
+  {
+    "file": "workspace/tab-labels.js",
+    "sha256": "0e3630cdd8f816849f15fc267b4d243e439fe545ce8a10682391c428563abd4c",
+    "hits": []
+  },
+  {
+    "file": "workspace/tree-identity.js",
+    "sha256": "d4a56d414181351532e91302ecab9e1aec418f6c9de36444cc0c4962b8336365",
+    "hits": []
+  },
+  {
+    "file": "workspace/tree-navigation.js",
+    "sha256": "686b17af5e9620701eac871c186aa903638bd31a156bff9796170ac21f212fde",
+    "hits": [
+      [
+        17,
+        "row.focus({preventScroll:true});"
+      ],
+      [
+        18,
+        "row.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});"
+      ],
+      [
+        27,
+        "if (row !== event.target) row.focus({preventScroll:true});"
+      ],
+      [
+        31,
+        "if (row?.contains(document.activeElement)) row.focus({preventScroll:true});"
+      ],
+      [
+        69,
+        "const top = tree.scrollTop, left = tree.scrollLeft;"
+      ],
+      [
+        83,
+        "tree.scrollTop = top;"
+      ],
+      [
+        84,
+        "tree.scrollLeft = left;"
+      ],
+      [
+        85,
+        "if (restore) (stop || fallback()).focus({preventScroll:true});"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/tree.js",
+    "sha256": "caf680f7e71ed90c89054e618902dc57977078adc2561a84d9f093cf7a0c64d2",
+    "hits": [
+      [
+        105,
+        "if (creationMenu?.matches(':popover-open')) creationMenu.hidePopover();"
+      ],
+      [
+        188,
+        "// the list, or the short rail adds a second vertical scroll boundary."
+      ],
+      [
+        191,
+        "event.target.querySelector('.tree-entry').scrollIntoView({block:'nearest',inline:'nearest'});"
+      ],
+      [
+        442,
+        "tree.scrollTo(0,0);"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/workspace.css",
+    "sha256": "ffb4728138076ee0d222fb50f63183bf6d997a658c24d2e75ba59a3f8c69de29",
+    "hits": [
+      [
+        36,
+        "+ var(--files-list-gutter,0px) + var(--files-divider-width)));"
+      ],
+      [
+        41,
+        "flex:1;min-height:0;min-width:0;overflow:hidden;"
+      ],
+      [
+        50,
+        "min-width:0;min-height:0;overflow:hidden;padding:0;"
+      ],
+      [
+        85,
+        "grid-template-rows:auto minmax(0,1fr);min-height:0;overflow:auto hidden;"
+      ],
+      [
+        101,
+        ".file-preview-heading > span {min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}"
+      ],
+      [
+        104,
+        "align-content:center;padding:var(--s1) var(--files-pane-inset);overflow-wrap:anywhere;"
+      ],
+      [
+        107,
+        ".folder-crumbs {overflow:auto hidden;white-space:nowrap;min-inline-size:0;}"
+      ],
+      [
+        110,
+        ".file-preview-content {min-height:0;overflow:auto;scrollbar-gutter:stable;padding:var(--files-preview-block-padding,var(--s2)) var(--files-preview-inline-padding,var(--s3));}"
+      ],
+      [
+        112,
+        ".file-preview-text {white-space:pre-wrap;overflow-wrap:anywhere;user-select:text;}"
+      ],
+      [
+        118,
+        "/* Match the list's real scrollbar without creating a second horizontal scroller. */"
+      ],
+      [
+        119,
+        ".file-columns {overflow:clip;padding-inline-end:calc(var(--files-pane-inset) + var(--files-list-gutter,0px));}"
+      ],
+      [
+        133,
+        ".file-name > span {min-inline-size:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}"
+      ],
+      [
+        136,
+        ".file-row:focus-visible .file-name > span {white-space:normal;overflow-wrap:anywhere;}"
+      ],
+      [
+        138,
+        ".file-row small {overflow-wrap:anywhere;}"
+      ],
+      [
+        174,
+        ".file-list {min-height:0; overflow:auto; scrollbar-gutter:stable;}"
+      ],
+      [
+        176,
+        ".file-tree {display:flex;flex-direction:column;padding:var(--s2);min-height:0;overflow:auto;}"
+      ],
+      [
+        177,
+        ".file-tree > .button,.file-tree .tree-rows .button { display:flex; max-width:100%; justify-content:flex-start; overflow:hidden; text-overflow:ellipsis; border:0; }"
+      ],
+      [
+        178,
+        ".tree-label {min-inline-size:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}"
+      ],
+      [
+        194,
+        "flex:1;min-inline-size:0;min-block-size:0;overflow:auto;scrollbar-gutter:stable;"
+      ],
+      [
+        210,
+        "/* At exceptional depths keep a readable label and allow the tree itself to scroll. */"
+      ],
+      [
+        232,
+        "flex:1 0 0;min-inline-size:min(30%,6ch);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"
+      ],
+      [
+        238,
+        ".tree-line:is(:focus-visible,:has(> :focus-visible)) .tree-caption {display:block;overflow-wrap:anywhere;}"
+      ]
+    ]
+  },
+  {
+    "file": "workspace/workspace.js",
+    "sha256": "55a1b62bb1db558dc23594b86e4e0868d3beef94b28dfe10e2d74893af74d5df",
+    "hits": [
+      [
+        66,
+        "const gutter=(list.offsetWidth-list.clientWidth)+'px';"
+      ],
+      [
+        67,
+        "if(browser.style.getPropertyValue('--files-list-gutter')!==gutter)browser.style.setProperty('--files-list-gutter',gutter);"
+      ],
+      [
+        364,
+        "if(target.matches(':focus-visible') && table.scrollWidth>table.clientWidth)"
+      ],
+      [
+        365,
+        "target.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});"
+      ],
+      [
+        450,
+        "const top=list.scrollTop;"
+      ],
+      [
+        454,
+        "list.scrollTop=changed?0:top;"
+      ],
+      [
+        497,
+        "else if (options.fromDesk) list.querySelector('[aria-selected=true]')?.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});"
+      ],
+      [
+        498,
+        "else if (lostFocus) (location.querySelector('[aria-current]') || tree.header).focus({preventScroll:true});"
+      ],
+      [
+        499,
+        "if(revealRoute || options.reveal) location.querySelector('[aria-current]')?.scrollIntoView({block:'nearest',inline:'end',container:'nearest'});"
+      ]
+    ]
+  }
+]

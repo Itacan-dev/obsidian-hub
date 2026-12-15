@@ -49,6 +49,14 @@
 .prose eqn { display: block; }
 .source .cm-editor { height:100%; outline: none; }
 .source .cm-scroller { overflow:auto; scrollbar-gutter:stable; padding:var(--s2); font:var(--doc-source); }
+/* The exposed editor scroller and the reader each own a stable gutter.
+   Preserve the writing measure and leave embedded widgets to their owners. */
+:root[data-scrollbars] .document-pane > .prose.scrollport:not(.scroll-native) {
+  padding-inline-end:calc(var(--s4) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .source .cm-scroller.scrollport:not(.scroll-native) {
+  padding-inline-end:calc(var(--s2) - var(--scrollbar-extra));
+}
 .document-tools .button {min-height:28px;padding:3px 8px;}
 .source .cm-content {width:100%;max-width:var(--reading-width);margin-inline:auto; caret-color: var(--accent-text); }
 
@@ -89,7 +97,13 @@
 }
 
 .media-page-number {width:5em;}
-.media-area {min-width:0;min-height:0;overflow:auto;padding:10px;background:var(--paper);}
+.media-area {--media-inset:10px;min-width:0;min-height:0;overflow:auto;padding:var(--media-inset);background:var(--paper);}
+:root[data-scrollbars] .media-area.scrollport:not(.scroll-native):is(.pdf-viewport,.scroll-y) {
+  padding-inline-end:calc(var(--media-inset) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .media-area.scrollport:not(.scroll-native).scroll-x {
+  padding-block-end:calc(var(--media-inset) - var(--scrollbar-extra));
+}
 /* A Fit page near the vertical limit must measure the same width with or without a scrollbar. */
 .pdf-viewport {scrollbar-gutter:stable;}
 .media-paper {position:relative;margin:0 auto;background:var(--pdf-paper);}

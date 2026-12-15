@@ -1,5 +1,16 @@
 # UI convention registry
 
+## Scrollbars
+
+Product approved [SB-01 A, SB-02 A, SB-03 A, immediate width, 650 ms and architecture B](scrollbars/approval.md) on 15 December 2026. [Adjustment guide](ui.md#adjust-scrollbars) · [Adoption, native exceptions and checks](scrollbars/README.md)
+
+| ID | Owner and rule |
+|---|---|
+| SCROLL-01 · LAYOUT | Place the native lane at the available edge of each eligible viewport. Keep content, targets, alignment, thresholds, scroll offsets and existing conditional or stable allocations. Verify the full target gap, including internal button padding. |
+| SCROLL-01 · COLOR, MOTION | `ui/scrollbar.css` owns both axes. Paint only the rounded neutral face. Grow inward on direct hover and hold. Respect effective motion and keep high contrast native. |
+| SCROLL-01 · INPUT | `ui/scrollbar.js` coordinates visibility on the actual scrollports. Chromium retains input, chaining, scrolling and accessibility. Confirm a platform preference through the narrow [main and preload path](scrollbars/platform.md) before enabling paint. |
+| SCROLL-01 · Scope | Apply to eligible new owners by default. Keep approved Workspaces, Desk tabs, native controls, special interactions and unqualified layouts under [EX-SB-01–05](scrollbars/README.md#exception-register). Record the reason and review condition for additions. |
+
 ## Global checkboxes
 
 Product approved [1A–8A and qualifications](checkboxes/approval.md) on 14 December 2026. Implementation acceptance pending. [Guide](ui.md#adjust-checkboxes) · [Checks](checkboxes/verification/README.md)

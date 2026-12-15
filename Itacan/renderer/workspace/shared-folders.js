@@ -11,7 +11,7 @@ export async function pickResourceFolder(ctx, {title, confirm, commit}) {
     resource.add(new Option(duplicate?item.name+' ('+item.path+')':item.name,item.path));
   }
   const trail = el('nav', 'actions');
-  const list = el('div', 'picker-list');
+  const list = el('div', 'picker-list scrollport scroll-edge');
   body.append(trail, list);
   let path, request = 0;
   const source = () => resources.find(item => item.path === resource.value);

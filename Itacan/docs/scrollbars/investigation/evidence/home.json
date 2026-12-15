@@ -1,0 +1,8017 @@
+{
+  "samples": [
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "current",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "match",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "raw",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          399.65625,
+          36.296875
+        ],
+        "end": 31,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          520.65625,
+          548.921875,
+          383.671875,
+          586
+        ],
+        "end": 31,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1271.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 31,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "rest",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "hover",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "held",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "rest",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "hover",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "held",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "none",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          415.65625,
+          36.296875
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          504.65625,
+          548.921875,
+          415.671875,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1287.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-meta",
+          "task-row",
+          "task-group-rows"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "all-none",
+      "state": "visible",
+      "view": [
+        1440,
+        0,
+        0
+      ],
+      "columns": "450.656px 450.672px 450.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          450.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          420.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          420.65625,
+          36.296875
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          494.65625,
+          459.03125,
+          450.671875,
+          376
+        ],
+        "list": [
+          509.65625,
+          510.03125,
+          420.671875,
+          270
+        ],
+        "child": [
+          509.65625,
+          548.921875,
+          420.671875,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          612.78125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          957.328125,
+          459.03125,
+          450.65625,
+          376
+        ],
+        "list": [
+          972.328125,
+          510.03125,
+          420.65625,
+          310
+        ],
+        "child": [
+          1302.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-meta",
+          "task-row",
+          "task-group-rows"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1328.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "current",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "match",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "raw",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          399.65625,
+          36.296875
+        ],
+        "end": 31,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          520.65625,
+          548.921875,
+          383.671875,
+          586
+        ],
+        "end": 31,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1271.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 31,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "rest",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "hover",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "held",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          503.65625,
+          510.03125,
+          417.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          416.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "rest",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "hover",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "held",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          400.65625,
+          36.296875
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          490.65625,
+          510.03125,
+          443.671875,
+          270
+        ],
+        "child": [
+          519.65625,
+          548.921875,
+          385.671875,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          429.65625,
+          310
+        ],
+        "child": [
+          1272.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "none",
+      "state": "visible",
+      "view": [
+        1425,
+        0,
+        0
+      ],
+      "columns": "445.656px 445.672px 445.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          415.65625,
+          36.296875
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          489.65625,
+          459.03125,
+          445.671875,
+          376
+        ],
+        "list": [
+          504.65625,
+          510.03125,
+          415.671875,
+          270
+        ],
+        "child": [
+          504.65625,
+          548.921875,
+          415.671875,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          605.28125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          947.328125,
+          459.03125,
+          445.65625,
+          376
+        ],
+        "list": [
+          962.328125,
+          510.03125,
+          415.65625,
+          310
+        ],
+        "child": [
+          1287.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-meta",
+          "task-row",
+          "task-group-rows"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1313.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "trial": "all-none",
+      "state": "visible",
+      "view": [
+        1440,
+        0,
+        0
+      ],
+      "columns": "450.656px 450.672px 450.656px",
+      "agenda": {
+        "panel": [
+          32,
+          459.03125,
+          450.65625,
+          376
+        ],
+        "list": [
+          47,
+          510.03125,
+          420.65625,
+          310
+        ],
+        "child": [
+          47,
+          552.921875,
+          420.65625,
+          36.296875
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 326,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          494.65625,
+          459.03125,
+          450.671875,
+          376
+        ],
+        "list": [
+          509.65625,
+          510.03125,
+          420.671875,
+          270
+        ],
+        "child": [
+          509.65625,
+          548.921875,
+          420.671875,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 355,
+        "top": 0,
+        "footer": [
+          612.78125,
+          780.03125,
+          214.40625,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          957.328125,
+          459.03125,
+          450.65625,
+          376
+        ],
+        "list": [
+          972.328125,
+          510.03125,
+          420.65625,
+          310
+        ],
+        "child": [
+          1302.71875,
+          516.03125,
+          90.265625,
+          18.796875
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-meta",
+          "task-row",
+          "task-group-rows"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 604,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        1328.984375,
+        466.03125,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "current",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          297.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          378.578125,
+          520.390625,
+          297.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          297.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "match",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          297.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          378.578125,
+          520.390625,
+          297.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          297.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "raw",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          297.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          281.828125,
+          33.703125
+        ],
+        "end": 31,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          378.578125,
+          520.390625,
+          297.828125,
+          268.125
+        ],
+        "child": [
+          394.578125,
+          560.328125,
+          265.828125,
+          685.546875
+        ],
+        "end": 31,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 457,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          297.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          241.84375,
+          23.28125
+        ],
+        "end": 31,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          298.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          377.578125,
+          520.390625,
+          299.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          298.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "rest",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          298.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          377.578125,
+          520.390625,
+          299.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          298.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "hover",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          298.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          377.578125,
+          520.390625,
+          299.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          298.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "held",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          298.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          377.578125,
+          520.390625,
+          299.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          298.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          311.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          364.578125,
+          520.390625,
+          325.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          311.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "rest",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          311.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          364.578125,
+          520.390625,
+          325.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          311.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "hover",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          311.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          364.578125,
+          520.390625,
+          325.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          311.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "held",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          311.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          282.828125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          364.578125,
+          520.390625,
+          325.828125,
+          268.125
+        ],
+        "child": [
+          393.578125,
+          560.328125,
+          267.828125,
+          634.140625
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          311.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          242.84375,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [
+          "task-list scroll-body",
+          "panel work-panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 1000,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "none",
+      "state": "visible",
+      "view": [
+        1055,
+        0,
+        0
+      ],
+      "columns": "327.828px 327.828px 327.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          297.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          297.828125,
+          33.703125
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          363.578125,
+          469.390625,
+          327.828125,
+          376
+        ],
+        "list": [
+          378.578125,
+          520.390625,
+          297.828125,
+          268.125
+        ],
+        "child": [
+          378.578125,
+          560.328125,
+          297.828125,
+          634.140625
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 406,
+        "top": 0,
+        "footer": [
+          403.984375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          700.40625,
+          469.390625,
+          327.84375,
+          376
+        ],
+        "list": [
+          715.40625,
+          520.390625,
+          297.84375,
+          310
+        ],
+        "child": [
+          755.40625,
+          552.09375,
+          257.84375,
+          23.28125
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-date muted",
+          "task-row-title",
+          "task-row"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 974,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        949.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "all-none",
+      "state": "visible",
+      "view": [
+        1070,
+        0,
+        0
+      ],
+      "columns": "332.828px 332.828px 332.844px",
+      "agenda": {
+        "panel": [
+          26.75,
+          469.390625,
+          332.828125,
+          376
+        ],
+        "list": [
+          41.75,
+          520.390625,
+          302.828125,
+          310
+        ],
+        "child": [
+          41.75,
+          560.328125,
+          302.828125,
+          33.703125
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 277,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          368.578125,
+          469.390625,
+          332.828125,
+          376
+        ],
+        "list": [
+          383.578125,
+          520.390625,
+          302.828125,
+          268.125
+        ],
+        "child": [
+          383.578125,
+          560.328125,
+          302.828125,
+          608.4375
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 380,
+        "top": 0,
+        "footer": [
+          411.484375,
+          788.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          710.40625,
+          469.390625,
+          332.84375,
+          376
+        ],
+        "list": [
+          725.40625,
+          520.390625,
+          302.84375,
+          310
+        ],
+        "child": [
+          765.40625,
+          552.09375,
+          262.84375,
+          23.28125
+        ],
+        "end": 15,
+        "hit": [
+          "task-row-date muted",
+          "task-row-title",
+          "task-row"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 974,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        964.25,
+        476.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "current",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          904.71875,
+          669.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "match",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          904.71875,
+          669.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "raw",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          653.40625,
+          38.984375
+        ],
+        "end": 31,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          904.71875,
+          669.40625,
+          270
+        ],
+        "child": [
+          49.796875,
+          946.125,
+          637.40625,
+          586
+        ],
+        "end": 31,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          584.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 31,
+        "hit": [],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          32.796875,
+          904.71875,
+          671.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "rest",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          32.796875,
+          904.71875,
+          671.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "hover",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          32.796875,
+          904.71875,
+          671.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "pay",
+      "state": "held",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          32.796875,
+          904.71875,
+          671.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          670.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          19.796875,
+          904.71875,
+          697.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "rest",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          19.796875,
+          904.71875,
+          697.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "hover",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          19.796875,
+          904.71875,
+          697.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "edge",
+      "state": "held",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          654.40625,
+          38.984375
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          19.796875,
+          904.71875,
+          697.40625,
+          270
+        ],
+        "child": [
+          48.796875,
+          946.125,
+          639.40625,
+          586
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          683.40625,
+          310
+        ],
+        "child": [
+          585.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "none",
+      "state": "visible",
+      "view": [
+        737,
+        0,
+        0
+      ],
+      "columns": "699.406px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          669.40625,
+          38.984375
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          18.796875,
+          853.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          904.71875,
+          669.40625,
+          270
+        ],
+        "child": [
+          33.796875,
+          946.125,
+          669.40625,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          253.15625,
+          1174.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          1241.71875,
+          699.40625,
+          376
+        ],
+        "list": [
+          33.796875,
+          1292.71875,
+          669.40625,
+          310
+        ],
+        "child": [
+          600.90625,
+          1298.71875,
+          102.296875,
+          21.03125
+        ],
+        "end": 15,
+        "hit": [],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 619,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        639.203125,
+        1248.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "trial": "all-none",
+      "state": "visible",
+      "view": [
+        752,
+        0,
+        0
+      ],
+      "columns": "351.203px 351.203px",
+      "agenda": {
+        "panel": [
+          18.796875,
+          465.71875,
+          351.203125,
+          376
+        ],
+        "list": [
+          33.796875,
+          516.71875,
+          321.203125,
+          310
+        ],
+        "child": [
+          33.796875,
+          562.125,
+          321.203125,
+          38.984375
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 371,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          382,
+          465.71875,
+          351.203125,
+          376
+        ],
+        "list": [
+          397,
+          516.71875,
+          321.203125,
+          270
+        ],
+        "child": [
+          397,
+          558.125,
+          321.203125,
+          586
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 357,
+        "top": 0,
+        "footer": [
+          442.25,
+          786.71875,
+          230.6875,
+          40
+        ]
+      },
+      "tasks": {
+        "panel": [
+          18.796875,
+          853.71875,
+          351.203125,
+          376
+        ],
+        "list": [
+          33.796875,
+          904.71875,
+          321.203125,
+          310
+        ],
+        "child": [
+          73.796875,
+          935.703125,
+          281.203125,
+          21.03125
+        ],
+        "end": 15,
+        "hit": [
+          "",
+          "task-row-date muted",
+          "task-row-title"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 934,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        291,
+        860.71875,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "current",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          957.390625,
+          585.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "match",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          957.390625,
+          585.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 30,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 15,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "raw",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          569.8125,
+          33.703125
+        ],
+        "end": 31,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          957.390625,
+          585.8125,
+          320.125
+        ],
+        "child": [
+          47.59375,
+          997.328125,
+          553.8125,
+          582.734375
+        ],
+        "end": 31,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          487.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 31,
+        "hit": [],
+        "gutter": 16,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          30.59375,
+          957.390625,
+          587.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "rest",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          30.59375,
+          957.390625,
+          587.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "hover",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          30.59375,
+          957.390625,
+          587.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "pay",
+      "state": "held",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-content",
+          "calendar-panel event-agenda panel bounded-panel"
+        ],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          30.59375,
+          957.390625,
+          587.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 13,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          586.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 13,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          17.59375,
+          957.390625,
+          613.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "rest",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          17.59375,
+          957.390625,
+          613.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "hover",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          17.59375,
+          957.390625,
+          613.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "edge",
+      "state": "held",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          570.8125,
+          33.703125
+        ],
+        "end": 30,
+        "hit": [
+          "calendar-agenda event-agenda-list scroll-body",
+          "calendar-panel event-agenda panel bounded-panel",
+          "home-panels dashboard-panels panel-expansion"
+        ],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          17.59375,
+          957.390625,
+          613.8125,
+          320.125
+        ],
+        "child": [
+          46.59375,
+          997.328125,
+          555.8125,
+          582.734375
+        ],
+        "end": 30,
+        "hit": [
+          "plan-compact-list scroll-body has-overflow",
+          "plan-compact",
+          "plan-panel-body"
+        ],
+        "gutter": 32,
+        "inner": 0,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          599.8125,
+          362
+        ],
+        "child": [
+          488.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 30,
+        "hit": [],
+        "gutter": 16,
+        "inner": 0,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "none",
+      "state": "visible",
+      "view": [
+        649,
+        0,
+        0
+      ],
+      "columns": "615.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          585.8125,
+          33.703125
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          957.390625,
+          585.8125,
+          320.125
+        ],
+        "child": [
+          31.59375,
+          997.328125,
+          585.8125,
+          582.734375
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          201,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          615.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          585.8125,
+          362
+        ],
+        "child": [
+          503.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 15,
+        "hit": [],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        553.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "trial": "all-none",
+      "state": "visible",
+      "view": [
+        664,
+        0,
+        0
+      ],
+      "columns": "630.812px",
+      "agenda": {
+        "panel": [
+          16.59375,
+          469.390625,
+          630.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          520.390625,
+          600.8125,
+          362
+        ],
+        "child": [
+          31.59375,
+          560.328125,
+          600.8125,
+          33.703125
+        ],
+        "end": 15,
+        "hit": [
+          "agenda-heading type-section",
+          "agenda-day",
+          "calendar-agenda event-agenda-list scroll-body"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 225,
+        "top": 0,
+        "footer": null
+      },
+      "plan": {
+        "panel": [
+          16.59375,
+          906.390625,
+          630.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          957.390625,
+          600.8125,
+          320.125
+        ],
+        "child": [
+          31.59375,
+          997.328125,
+          600.8125,
+          582.734375
+        ],
+        "end": 15,
+        "hit": [
+          "plan-card-body",
+          "plan-card plan-compact-card",
+          "plan-compact-list scroll-body has-overflow"
+        ],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable both-edges",
+        "x": 0,
+        "y": 303,
+        "top": 0,
+        "footer": [
+          208.5,
+          1277.515625,
+          247,
+          41.875
+        ]
+      },
+      "tasks": {
+        "panel": [
+          16.59375,
+          1343.390625,
+          630.8125,
+          428
+        ],
+        "list": [
+          31.59375,
+          1394.390625,
+          600.8125,
+          362
+        ],
+        "child": [
+          518.078125,
+          1398.390625,
+          114.328125,
+          23.28125
+        ],
+        "end": 15,
+        "hit": [],
+        "gutter": 0,
+        "inner": 14,
+        "style": "stable",
+        "x": 0,
+        "y": 548,
+        "top": 0,
+        "footer": null
+      },
+      "head": [
+        568.40625,
+        1350.390625,
+        72,
+        36
+      ]
+    }
+  ],
+  "errors": [],
+  "runtime": [
+    "45.4.1",
+    "156.0.8078.100",
+    {
+      "visible": true,
+      "focused": false,
+      "focusable": false,
+      "opacity": 0
+    }
+  ],
+  "dynamic": [
+    {
+      "change": "scrolled",
+      "overflow": true,
+      "client": 412,
+      "gutter": 32,
+      "card": 385.671875,
+      "range": 355,
+      "tab": 0,
+      "top": 101
+    },
+    {
+      "change": "held",
+      "overflow": true,
+      "client": 412,
+      "gutter": 32,
+      "card": 385.671875,
+      "range": 355,
+      "tab": 0,
+      "top": 101
+    },
+    {
+      "change": "two rows",
+      "overflow": false,
+      "client": 416,
+      "gutter": 0,
+      "card": 415.671875,
+      "range": 0,
+      "tab": -1,
+      "top": 0
+    },
+    {
+      "change": "restored",
+      "overflow": true,
+      "client": 412,
+      "gutter": 32,
+      "card": 385.671875,
+      "range": 355,
+      "tab": 0,
+      "top": 0
+    }
+  ]
+}

@@ -9,7 +9,8 @@ export function inbox(ctx) {
   const search=el('input','text-input');search.type='search';search.placeholder='Search Inbox…';search.setAttribute('aria-label','Search Inbox');
   const summary=el('div','inbox-selection'),status=el('span','muted');
   status.setAttribute('role','status');
-  const columns=el('div','inbox-columns'),list=el('section','inbox-list'),detail=el('section','inbox-detail');
+  const columns=el('div','inbox-columns'),list=el('section','inbox-list scrollport scroll-measure scroll-vertical'),
+    detail=el('section','inbox-detail scrollport scroll-measure scroll-vertical');
   list.setAttribute('aria-label','Captured items');detail.setAttribute('aria-label','Item details');
   const selected=new Set(),drafts=new Map();
   let filter='All',sort=ctx.inbox.sort(),anchor,busy=false;

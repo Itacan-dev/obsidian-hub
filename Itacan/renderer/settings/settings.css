@@ -13,6 +13,18 @@
   display:flex;flex-direction:column;align-items:stretch;gap:2px;min-height:0;overflow:auto;
   padding:2px min(var(--related-gap),1.6vw) 2px 0;border-inline-end:var(--separator-width) solid var(--line);
 }
+/* Keep the original sidebar share and container query width. The page's
+   stable lane ends at the window edge, beyond the aligned form controls. */
+:root[data-scrollbars] .settings-panel {
+  margin-inline-end:calc(-1 * var(--dialog-inline-inset));
+  grid-template-columns:min(var(--settings-sidebar),calc((100% - var(--dialog-inline-inset)) * .32)) minmax(0,1fr);
+}
+:root[data-scrollbars] .settings-page {
+  padding-inline-end:calc(2px + var(--dialog-inline-inset) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .settings-navigation.scroll-y:not(.scroll-native) {
+  padding-inline-end:calc(min(var(--related-gap),1.6vw) - var(--scrollbar-extra));
+}
 .settings-navigation .button {
   justify-content:flex-start;text-align:start;white-space:normal;overflow-wrap:anywhere;flex:none;padding-inline:min(10px,1.3vw);
 }

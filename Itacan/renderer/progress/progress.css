@@ -50,6 +50,7 @@
 .statistics {display:flex;flex-direction:column;}
 .statistics-filters {display:flex;align-items:end;justify-content:space-between;flex-wrap:wrap;gap:var(--s2);}
 .statistics-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--related-gap);align-content:start;}
+.statistics-grid.scroll-edge {--scroll-edge:calc(var(--scrollbar-clearance) + var(--scrollbar-extra));}
 .stat-card {background:var(--card);padding:var(--s3);min-width:0;}
 .stat-bars {display:flex;gap:1px;height:70px;align-items:end;border-bottom:1px solid var(--line);}
 .stat-bin {height:100%;flex:1;min-width:0;display:flex;flex-direction:column-reverse;justify-content:start;}

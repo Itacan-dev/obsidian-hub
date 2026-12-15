@@ -1,0 +1,655 @@
+[
+  {
+    "dpr": 1,
+    "initialPolicy": "auto"
+  },
+  {
+    "key": "Compact modal",
+    "layout": "columns",
+    "after": {
+      "dialog[open]": [
+        380,
+        270,
+        680,
+        900
+      ],
+      ".dialog-body .file-preview-text": [
+        409,
+        382,
+        607,
+        6718.265625
+      ]
+    }
+  },
+  {
+    "selector": ".dialog-body.file-preview-content",
+    "gutter": 16,
+    "range": 6038,
+    "gap": 11,
+    "excess": 0
+  },
+  {
+    "key": "Compact Files",
+    "layout": "columns",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.03125,
+        873.328125,
+        746
+      ],
+      ".file-tree": [
+        47,
+        510.03125,
+        291.09375,
+        746
+      ],
+      ".folder-contents": [
+        338.09375,
+        510.03125,
+        582.234375,
+        746
+      ],
+      ".file-columns > button:last-child": [
+        777.328125,
+        555.03125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        347.09375,
+        599.03125,
+        302.234375,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        777.328125,
+        600.78125,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "selector": ".file-list",
+    "gutter": 16,
+    "range": 864,
+    "gap": 4,
+    "excess": 0
+  },
+  {
+    "key": "Expanded Files",
+    "layout": "columns",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        1331,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        332.75,
+        745.5
+      ],
+      ".folder-contents": [
+        379.75,
+        510.53125,
+        572.34375,
+        745.5
+      ],
+      ".file-columns > button:last-child": [
+        809.09375,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        388.75,
+        599.53125,
+        292.34375,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        809.09375,
+        601.28125,
+        120,
+        16.796875
+      ],
+      ".file-preview-heading": [
+        953.09375,
+        510.53125,
+        424.90625,
+        36
+      ],
+      ".file-preview-text": [
+        965.09375,
+        563.53125,
+        385.90625,
+        8950.921875
+      ]
+    }
+  },
+  {
+    "selector": ".file-preview-content",
+    "gutter": 16,
+    "range": 8280,
+    "gap": 11,
+    "excess": 0
+  },
+  {
+    "key": "Files threshold 530",
+    "layout": "stacked",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        530,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        530,
+        178.875
+      ],
+      ".folder-contents": [
+        47,
+        689.40625,
+        530,
+        317.78125
+      ],
+      ".file-columns > button:last-child": [
+        434,
+        735.40625,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        55,
+        -84.59375,
+        251,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        434,
+        -82.84375,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 531",
+    "layout": "stacked",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        531,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        531,
+        178.875
+      ],
+      ".folder-contents": [
+        47,
+        689.40625,
+        531,
+        317.78125
+      ],
+      ".file-columns > button:last-child": [
+        435,
+        735.40625,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        55,
+        -84.59375,
+        252,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        435,
+        -82.84375,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 532",
+    "layout": "preview-below",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        532,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        168,
+        438.5
+      ],
+      ".folder-contents": [
+        215,
+        510.53125,
+        364,
+        438.5
+      ],
+      ".file-columns > button:last-child": [
+        436,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        224,
+        -264.46875,
+        84,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        436,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 533",
+    "layout": "preview-below",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        533,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        168,
+        438.5
+      ],
+      ".folder-contents": [
+        215,
+        510.53125,
+        365,
+        438.5
+      ],
+      ".file-columns > button:last-child": [
+        437,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        224,
+        -264.46875,
+        85,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        437,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 712",
+    "layout": "preview-below",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        712,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        178,
+        438.5
+      ],
+      ".folder-contents": [
+        225,
+        510.53125,
+        534,
+        438.5
+      ],
+      ".file-columns > button:last-child": [
+        616,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        234,
+        -264.46875,
+        254,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        616,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 713",
+    "layout": "preview-below",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        713,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        178.25,
+        438.5
+      ],
+      ".folder-contents": [
+        225.25,
+        510.53125,
+        534.75,
+        438.5
+      ],
+      ".file-columns > button:last-child": [
+        617,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        234.25,
+        -264.46875,
+        254.75,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        617,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 714",
+    "layout": "columns",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        714,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        168,
+        745.5
+      ],
+      ".folder-contents": [
+        215,
+        510.53125,
+        364,
+        745.5
+      ],
+      ".file-columns > button:last-child": [
+        436,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        224,
+        -264.46875,
+        84,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        436,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Files threshold 715",
+    "layout": "columns",
+    "after": {
+      ".folder-browser": [
+        47,
+        510.53125,
+        715,
+        745.5
+      ],
+      ".file-tree": [
+        47,
+        510.53125,
+        169,
+        745.5
+      ],
+      ".folder-contents": [
+        216,
+        510.53125,
+        364,
+        745.5
+      ],
+      ".file-columns > button:last-child": [
+        437,
+        555.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        225,
+        -264.46875,
+        84,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        437,
+        -262.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Stacked Files",
+    "layout": "stacked",
+    "after": {
+      ".folder-browser": [
+        31,
+        510.53125,
+        383,
+        849.5
+      ],
+      ".file-tree": [
+        31,
+        510.53125,
+        383,
+        202
+      ],
+      ".folder-contents": [
+        31,
+        712.53125,
+        383,
+        364
+      ],
+      ".file-columns > button:last-child": [
+        271,
+        758.53125,
+        120,
+        36
+      ],
+      ".file-row .file-name": [
+        39,
+        -61.46875,
+        104,
+        20.296875
+      ],
+      ".file-row small:last-child": [
+        271,
+        -59.71875,
+        120,
+        16.796875
+      ]
+    }
+  },
+  {
+    "key": "Desk",
+    "after": {
+      ".desk-rail": [
+        0,
+        0,
+        564,
+        855
+      ],
+      ".rail-panels .tree-line": [
+        21,
+        211.296875,
+        507,
+        32
+      ],
+      ".task-collection": [
+        25,
+        692.78125,
+        499,
+        731
+      ],
+      ".document-pane": [
+        569,
+        40,
+        856,
+        815
+      ],
+      ".prose p": [
+        639.5,
+        224,
+        700,
+        51.1875
+      ]
+    }
+  },
+  {
+    "selector": ".tree-rows",
+    "gutter": 16,
+    "range": 2183,
+    "gap": 7,
+    "excess": 0
+  },
+  {
+    "selector": ".task-list",
+    "gutter": 16,
+    "range": 594,
+    "gap": 11,
+    "excess": 0
+  },
+  {
+    "selector": ".prose",
+    "gutter": 16,
+    "range": 6776,
+    "gap": 69.5,
+    "excess": 0
+  },
+  {
+    "key": "Edit",
+    "after": {
+      ".cm-content": [
+        657.203125,
+        93,
+        700,
+        7686.125
+      ],
+      ".cm-line": [
+        657.203125,
+        97,
+        700,
+        25.59375
+      ]
+    }
+  },
+  {
+    "selector": ".cm-scroller",
+    "gutter": 16,
+    "range": 6932,
+    "gap": 51.796875,
+    "excess": 0
+  },
+  {
+    "key": "Live",
+    "after": {
+      ".cm-content": [
+        639.5,
+        -6982,
+        700,
+        7863.6875
+      ],
+      ".cm-line": [
+        639.5,
+        -414,
+        700,
+        51.1875
+      ]
+    }
+  },
+  {
+    "railWidth": 204,
+    "outerTravel": 82
+  },
+  {
+    "key": "Fit PDF",
+    "after": {
+      ".media-paper": [
+        561.25,
+        131,
+        297,
+        207.890625
+      ]
+    }
+  },
+  {
+    "key": "Zoom PDF",
+    "after": {
+      ".media-paper": [
+        559.5,
+        167,
+        585.9375,
+        410.15625
+      ]
+    }
+  },
+  {
+    "media": [
+      285,
+      137,
+      "media-area pdf-viewport scroll-measure scrollport scroll-x scroll-y"
+    ],
+    "fit": {
+      "x": 561.25,
+      "y": 131,
+      "width": 297,
+      "height": 207.890625
+    }
+  }
+]

@@ -172,6 +172,17 @@
 }
 .files {display:flex;flex-direction:column; min-height:0;}
 .file-list {min-height:0; overflow:auto; scrollbar-gutter:stable;}
+/* Keep the same column starts and stacking thresholds. Take the lane increase
+   and a clear gap outside the row button from its existing end inset. */
+:root[data-scrollbars] .folder-browser .file-list.scrollport:not(.scroll-native) {
+  padding-inline-end:var(--scrollbar-clearance);
+}
+:root[data-scrollbars] .file-list.scrollport:not(.scroll-native) > .file-row {
+  padding-inline-end:calc(var(--files-pane-inset) - var(--scrollbar-clearance) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .file-preview-content.scrollport:not(.scroll-native) {
+  padding-inline-end:calc(var(--files-preview-inline-padding,var(--s3)) - var(--scrollbar-extra));
+}
 .file-tree > :not(.tree-rows) {flex:none;}
 .file-tree {display:flex;flex-direction:column;padding:var(--s2);min-height:0;overflow:auto;}
 .file-tree > .button,.file-tree .tree-rows .button { display:flex; max-width:100%; justify-content:flex-start; overflow:hidden; text-overflow:ellipsis; border:0; }

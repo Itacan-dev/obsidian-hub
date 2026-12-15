@@ -50,7 +50,7 @@ async function openAttachment(ctx,item,url,type) {
     catch {throw Error('This file cannot be displayed as UTF-8 text.');}
     if(!valid())throw Error('This stored copy is unavailable.');
     if(type==='text/markdown') {
-      body.classList.add('prose');renderCapturedMarkdown(body,text);
+      body.classList.add('prose','scrollport','scroll-measure','scroll-vertical');renderCapturedMarkdown(body,text);
     } else body.append(el('pre','file-preview-text',text));
   }
   const done=showDialog({title:item.name,symbol:'windowFilePreview',description:'Stored Inbox attachment · Read only',

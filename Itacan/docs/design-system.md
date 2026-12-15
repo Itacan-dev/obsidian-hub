@@ -4,6 +4,14 @@ The Phase 2 decision of 28 November 2026 establishes how standalone Itacan UI wo
 
 Use the [convention registry](ui-conventions.md) to find an owner, the [manual guide](ui.md) to find an edit point, and the [source map](architecture.md) to trace application services.
 
+## Scrollbars
+
+[SCROLL-01](ui-conventions.md#scrollbars) assigns appearance and visibility to [shared CSS](../renderer/ui/scrollbar.css) and [one window controller](../renderer/ui/scrollbar.js). [Main](../main/scrollbar-policy.cjs) reads platform policy. Preload exposes only a subscription to `auto`, `always` or `native`. The renderer measures available space separately. It never writes a user preference. The developer laboratory exposes the production family under **Components → Scrollbars**.
+
+On a new scrollable surface, mark the actual viewport `scrollport`. Keep its original overflow axes, layout and focus semantics. Give a stable owner its local inset or use `scroll-edge` for the shared end-margin and padding calculation. For conditional layouts use `scroll-measure`, which supplies `scroll-y` and `scroll-x` from actual overflow, and `scroll-vertical` where cross-axis scroll requires the native fallback. Reserve `--scrollbar-safe:0` for a local geometry veto on a measured owner. Leave specialized native controls unmarked. A dialog builder supplies the common body treatment once. Do not mark the same content again in a wrapper.
+
+Verify both themes, stable and overflowing states, the full target gap, thresholds, keyboard and pointer handoff, forced colors and system fallback. [Adjustments](ui.md#adjust-scrollbars) · [Family ownership and exception register](scrollbars/README.md)
+
 ## Global checkboxes
 
 [Approved 1A–8A](checkboxes/approval.md) · [CHECK-01–05](ui-conventions.md#global-checkboxes) · [Manual adjustment](ui.md#adjust-checkboxes) · [Verification](checkboxes/verification/README.md)

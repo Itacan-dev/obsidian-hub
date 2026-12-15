@@ -30,7 +30,8 @@ export function planSummary(plan,{date,active,onBrowse,onTime,onDelete,deleteLab
 export function planBrowser(ctx,renderCard,onBrowse) {
   const root=el('div','plan-columns');
   function column(name) {
-    const region=el('section','plan-column'),heading=el('h3','type-section',name),list=el('div','plan-column-list');
+    const region=el('section','plan-column'),heading=el('h3','type-section',name);
+    const list=el('div','plan-column-list scrollport scroll-edge scroll-measure scroll-vertical');
     region.setAttribute('aria-label',name);
     list.dataset.panelScroll='';list.tabIndex=0;
     list.setAttribute('role','region');list.setAttribute('aria-label',name+' Plans');

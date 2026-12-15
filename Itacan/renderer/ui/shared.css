@@ -1,6 +1,7 @@
 @import './foundations.css';
 @import './themes.css';
 @import './checkbox.css';
+@import './scrollbar.css';
 
 :root {
   --content-width: 1700px;
@@ -164,6 +165,16 @@ h1, h2, h3, p { margin: 0; }
 .dialog form { flex:1; display:flex; flex-direction:column; max-height:100%; min-height:0; }
 .dialog form > :is(header, footer) { flex:none; }
 .dialog-body {flex:1 1 auto;min-width:0;min-height:0;overflow:auto;}
+.dialog-body.scroll-edge,.dialog form > .form-error {--scroll-edge:var(--dialog-inline-inset);}
+:root[data-scrollbars] .dialog-description.scroll-y:not(.scroll-native) {
+  margin-inline-end:calc(-1 * var(--scrollbar-extra));
+}
+/* Keep the outside inset available for a nested list even when the
+   containing dialog has no range of its own. */
+:root[data-scrollbars] .dialog-body.scroll-edge.scroll-measure:not(.scroll-y,.scroll-native) {
+  margin-inline-end:calc(-1 * var(--scroll-edge));
+  padding-inline-end:var(--scroll-edge);
+}
 .dialog-header {
   display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:var(--s2) var(--form-group-gap);
   padding-inline-end:24px; min-height:38px;
@@ -191,11 +202,15 @@ h1, h2, h3, p { margin: 0; }
 .dialog-body.path-picker {display:flex;flex-direction:column;}
 .path-picker > :not(.picker-list) {flex:none;}
 .path-picker .picker-list {flex:1;overflow:auto;}
+.path-picker .picker-list.scroll-edge {--scroll-edge:calc(var(--scrollbar-clearance) + var(--scrollbar-extra));}
 .destination-picker .picker-list {
   flex:1 0 64px;max-height:none;overflow:auto;align-content:start;grid-template-columns:minmax(0,1fr);
   gap:0;padding:4px;border:var(--surface-frame-width) solid var(--line);border-radius:7px;
 }
 .destination-picker .picker-list > .button {justify-content:start;padding-inline:var(--s2);}
+:root[data-scrollbars] .destination-picker .picker-list:not(.scroll-native) > .button {
+  padding-inline-end:calc(var(--s2) - var(--scrollbar-extra));
+}
 .destination-picker .picker-list > .button > [data-intent=discloseClosed] {margin-inline-start:auto;}
 .destination-picker .destination-workspace {
   display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;text-align:start;
@@ -284,6 +299,10 @@ h1, h2, h3, p { margin: 0; }
 .view-width > .app-bar .button {min-height:33px;padding-block:3px;}
 
 #view { min-height:0; overflow:auto; scrollbar-gutter:stable; }
+:root[data-scrollbars] #view.scrollport > .view-width {
+  max-width:calc(var(--content-width) + 2 * var(--gutter) - var(--scrollbar-extra));
+  padding-inline-end:calc(var(--gutter) - var(--scrollbar-extra));
+}
 .bounded-panel { display:flex; flex-direction:column; min-width:0; min-height:0; }
 .bounded-panel > header { flex:none; }
 .scroll-body { flex:1; min-width:0; min-height:0; overflow:auto; scrollbar-gutter:stable; }
@@ -365,6 +384,9 @@ h1, h2, h3, p { margin: 0; }
 .dashboard-cover { flex:none; background-size:cover; background-position:center; min-height:var(--cover-height); border-radius:10px; }
 .action-menu { --menu-clearance:4px; position:fixed; inset:0 auto auto 0; margin:0; width:max-content; max-width:min(30rem, calc(100vw - 2 * var(--menu-clearance))); max-height:75vh; overflow:auto; padding:var(--s2); border:var(--floating-frame-width) solid var(--line); border-radius:var(--menu-radius); background:var(--menu); color:var(--ink); box-shadow:0 6px 20px var(--menu-shadow); }
 .action-menu:popover-open { display:grid; gap:var(--s1); }
+:root[data-scrollbars] :is(.action-menu,.search-results).scroll-y:not(.scroll-native) {
+  padding-inline-end:calc(var(--s2) - var(--scrollbar-extra));
+}
 .action-menu .button { justify-content:flex-start; text-align:start; color:inherit; }
 .action-menu .button:hover:enabled { color:var(--accent-text); background:var(--tint); }
 .action-menu .button:active:enabled { color:var(--accent-text); background:var(--tint); }

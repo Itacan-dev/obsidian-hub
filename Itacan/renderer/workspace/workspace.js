@@ -50,7 +50,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const location = el('nav','folder-crumbs');
   location.setAttribute('aria-label','Folder location');
 
-  const list = el('div','file-list');
+  const list = el('div','file-list scrollport scroll-measure scroll-vertical');
   list.setAttribute('role','listbox'); list.setAttribute('aria-label','Folder contents'); list.setAttribute('aria-multiselectable','true');
   list.tabIndex=0;
   const selected = new Set();
@@ -63,9 +63,13 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   const preview=filePreview(ctx,library.session,owner,()=>({path:chosenFile(),count:changingFolder?0:selected.size}),permitted,layoutPanes);
   function layoutPanes(){
     if(!browser.clientWidth)return;
-    const gutter=(list.offsetWidth-list.clientWidth)+'px';
-    if(browser.style.getPropertyValue('--files-list-gutter')!==gutter)browser.style.setProperty('--files-list-gutter',gutter);
     const style=getComputedStyle(browser), em=parseFloat(style.fontSize);
+    // Keep the native allocation for the grid and heading. Chromium rounds
+    // the outer and inner widths separately at fractional display scales.
+    const nativeWidth=parseFloat(style.getPropertyValue('--scrollbar-native'));
+    const inner=Number.isFinite(nativeWidth) ? Math.round(list.getBoundingClientRect().width-nativeWidth) : list.clientWidth;
+    const gutter=(list.offsetWidth-inner)+'px';
+    if(browser.style.getPropertyValue('--files-list-gutter')!==gutter)browser.style.setProperty('--files-list-gutter',gutter);
     const min=part=>parseFloat(style.getPropertyValue('--files-'+part+'-min-em'))*em;
     const pair=min('tree')+parseFloat(style.getPropertyValue('--files-contents-min'));
     browser.dataset.layout=browser.clientWidth<pair?'stacked':

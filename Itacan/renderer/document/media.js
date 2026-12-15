@@ -9,6 +9,7 @@ export function mediaView(record,position,sourceURL,command) {
   const {toolbar,controls}=header;
   toolbar.classList.add('media-tools');
   const area=el('div',pdf && !sourceURL ? 'media-area pdf-viewport' : 'media-area');
+  area.classList.add('scroll-measure');
   const pageInput=el('input','media-page-number');
   pageInput.type='number';pageInput.min='1';pageInput.setAttribute('aria-label','PDF page');
   const pageCount=el('span','muted');
@@ -65,6 +66,9 @@ export function mediaView(record,position,sourceURL,command) {
     if(disposed)return;
     const ticket=++serial;
     surface='loading';
+    // Fit derives page scale from the native client width. Fixed zoom has
+    // independent dimensions and can use both shared scrollbar lanes.
+    area.classList.toggle('scrollport',!!zoom);
     fit.textContent=zoom ? Math.round(zoom*100)+'% · Fit' : 'Fit';
     if(etag===undefined)return;
     if (!pdf) {

@@ -4,6 +4,7 @@ import '../../renderer/tasks/tasks.css';
 import './lab.css';
 import {showIcons} from './icons.js';
 import {showChoices} from './choices.js';
+import {installScrollbars} from '../../renderer/ui/scrollbar.js';
 import {showBoundaries} from './boundaries.js';
 import {createHeatmap} from '../../renderer/progress/heatmap.js';
 import {projectReports} from '../../renderer/progress/report-projection.js';
@@ -312,6 +313,37 @@ dialogButtons.append(button('Open note dialog',editNote),button('Open wide dialo
   }));
 dialogs.append(dialogButtons,el('p','muted','Try an empty or duplicate name to inspect validation and error feedback.'));
 showIcons(components);
+
+// Use the production owner without giving the laboratory access to app services.
+const stopScrollbars=installScrollbars(receive=>{receive('auto');return ()=>{};});
+window.addEventListener('pagehide',stopScrollbars,{once:true});
+const scrollbars=specimen(components,'Scrollbars');
+scrollbars.id='scrollbar-specimen';
+function sampleList(name,axis,items){
+  const list=el('ol','panel scrollport scroll-measure '+axis);
+  list.setAttribute('aria-label',name);
+  list.tabIndex=0;
+  for(const item of items)list.append(el('li','',item));
+  return list;
+}
+const readingsList=sampleList('Field observations','observations',
+  ['North bank','Footbridge','Mill pond','Floodplain','Reed bed','East bank','Marsh','River mouth']);
+const datesList=sampleList('Survey dates','survey-dates',Array.from({length:16},(_,i)=>(i+1)+' May'));
+const toggleList=button('Show one observation',()=>{
+  const shorten=!readingsList.lastElementChild.hidden;
+  for(const row of readingsList.children)row.hidden=shorten && row!==readingsList.firstElementChild;
+  toggleList.textContent=shorten?'Show all observations':'Show one observation';
+});
+const survey=el('section','panel scrollport scroll-measure survey');
+survey.tabIndex=0;
+survey.setAttribute('aria-label','Survey schedule');
+survey.append(el('strong','','Survey schedule'),datesList);
+for(const name of ['Morning observations','Afternoon observations','Evening observations']){
+  survey.append(el('p','',name+' · North bank, footbridge, mill pond, reed bed and river mouth'));
+}
+scrollbars.append(el('p','muted','Hover, scroll or tab into a list. Try the arrow keys and drag the thumb.'),
+  readingsList,toggleList,survey);
+
 function navigate(){
   const id=location.hash==='#components'?'components':'foundations';
   for(const section of document.querySelectorAll('main > section'))section.hidden=section.id!==id;

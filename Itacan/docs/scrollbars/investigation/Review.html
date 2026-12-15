@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en" data-tone="light" data-mode="live" data-place="edge">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scrollbar review · Itacan</title>
+<style>
+*{box-sizing:border-box}
+:root{
+ color-scheme:light;--ink:#222;--muted:#666;--paper:#fff;--panel:#f6f6f6;--line:#e2e2e2;--control:#888;--focus:#6843bc;
+ --lane:16px;--normal:4px;--wide:7px;--inset:6px;--minimum:24px;
+ --enter:100ms;--exit:150ms;
+ --ordinary:var(--control);--over:var(--muted);--held:color-mix(in srgb,var(--muted),var(--ink));
+ font:14px/1.45 system-ui,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper)
+}
+:root[data-tone=dark]{color-scheme:dark;--ink:#e0e0e0;--muted:#a0a0a0;--paper:#1c1c1c;--panel:#282828;--line:#353535;--control:#797979;--focus:#bba0ff}
+body{max-width:1512px;margin:0 auto;padding:24px clamp(14px,3vw,48px) 48px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3vw,44px);line-height:1.15;letter-spacing:-.04em;margin:19px 0 8px}h2{font-size:21px;letter-spacing:-.025em}
+p{max-width:84ch;color:var(--muted)}a{color:inherit;text-underline-offset:3px}
+nav,.row,.tools,.group,.switch,header,footer,.status{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav,.row,header,.status{justify-content:space-between}
+nav{padding-bottom:18px;border-bottom:1px solid var(--line);font-size:13px;font-weight:600}
+details{margin-top:12px}
+summary{font-size:13px;font-weight:600;cursor:pointer}
+details p{margin-top:8px;font-size:13px}
+nav .group{gap:16px}nav a{font-weight:400}
+button,select{font-family:inherit;font-weight:600;font-size:13px;color:inherit;background:var(--paper);border:1px solid var(--line);border-radius:6px;min-height:33px;padding:5px 10px;cursor:pointer}
+button:hover,select:hover{background:color-mix(in srgb,var(--ink) 8%,var(--paper))}
+button[aria-pressed=true]{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.switch{gap:2px;background:var(--panel);padding:3px;border-radius:8px}
+.switch button{border:0;background:transparent;min-height:28px}
+.switch button[aria-pressed=true]{background:var(--ink)}
+label,.small,.status{font-size:13px;color:var(--muted)}
+label{display:flex;align-items:center;gap:7px}select{color:var(--ink)}input{accent-color:var(--ink)}
+.tools{margin:22px 0 12px;gap:10px 24px}
+.tools .group{gap:6px}.key{font-size:12px;font-weight:600;letter-spacing:.04em}
+#hint{margin-bottom:15px}
+.panels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.panel{display:flex;flex-direction:column;min-width:0;height:376px;background:var(--panel);border-radius:8px;border:1px solid var(--line);overflow:hidden}
+header{height:50px;flex:none;padding:6px 14px 8px;flex-wrap:nowrap}
+header h3{display:flex;align-items:center;gap:8px;font-size:18px;line-height:1.25}
+svg{height:18px;width:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+header .group{gap:18px}
+footer{justify-content:center;min-height:40px;padding-top:4px;font-size:13px;font-weight:600}
+.pad{height:14px;flex:none}
+@property --sample-ink{syntax:"<color>";inherits:true;initial-value:transparent}
+.scroll{overflow:auto;min-width:0;min-height:0;flex:1;scrollbar-gutter:stable;outline-offset:-2px;--sample-ink:transparent;--size:var(--normal);transition:--sample-ink var(--exit) linear}
+[data-mode=live] .scroll:is(.inside,.reading,.moving),[data-mode=shown] .scroll{--sample-ink:var(--ordinary);transition-duration:var(--enter)}
+[data-mode=hover] .scroll{--sample-ink:var(--over);--size:var(--wide)}
+[data-mode=held] .scroll{--sample-ink:var(--held);--size:var(--wide)}
+[data-mode=hover] .scroll,[data-mode=held] .scroll{transition:none}
+.scroll{--caps:8px / 2px;--h-caps:2px / 8px}
+:is([data-mode=held],[data-mode=hover]) .scroll{--caps:6.5px 9.5px 9.5px 6.5px / 3.5px;--h-caps:3.5px / 6.5px 6.5px 9.5px 9.5px}
+.panels .scroll{padding-right:13px;padding-left:14px}
+.panels #plan{scrollbar-gutter:stable both-edges;padding-left:13px}
+[data-place=inside] .panels .scroll{margin-right:13px;padding-right:0}
+[data-place=inside] .panels #plan{margin-left:13px;padding-left:0}
+[data-mode=native] .panels .scroll{padding-right:0;margin-right:14px}
+[data-mode=native] .panels #plan{padding-left:0;margin-left:14px}
+@media (forced-colors:none){
+  :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar{width:var(--lane);height:var(--lane);background:transparent}
+  :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar-button{width:0;height:0;display:none}
+  :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar-track, :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar-corner{background:transparent}
+  :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar-thumb{
+  min-height:var(--minimum);min-width:var(--minimum);background-color:var(--sample-ink);background-clip:padding-box;
+  border:solid transparent;border-width:0 var(--inset) 0 calc(var(--lane) - var(--inset) - var(--size));border-radius:var(--caps)}
+  :where(:root:not([data-mode=native])) .scroll::-webkit-scrollbar-thumb:horizontal{border-width:calc(var(--lane) - var(--inset) - var(--size)) 0 var(--inset);border-radius:var(--h-caps)}
+ .scroll.live::-webkit-scrollbar-thumb:hover,.scroll.live::-webkit-scrollbar-thumb:active{background-color:var(--over);border-left-width:3px;border-radius:6.5px 9.5px 9.5px 6.5px / 3.5px}
+ .scroll.live::-webkit-scrollbar-thumb:horizontal:hover,.scroll.live::-webkit-scrollbar-thumb:horizontal:active{border-width:3px 0 6px;border-radius:3.5px / 6.5px 6.5px 9.5px 9.5px}
+ .scroll.live::-webkit-scrollbar-thumb:active{background-color:var(--held)}
+}
+@media(prefers-reduced-motion:reduce){.scroll{transition:none!important}}
+[data-reduce=true] .scroll{transition:none!important}
+.agenda h4{position:sticky;top:0;background:var(--panel);padding:12px 0;margin:0;font-size:14px;font-weight:600}
+.meeting{display:grid;grid-template-columns:6ch 17px minmax(0,1fr) auto;gap:8px;padding:8px 4px;align-items:center}
+.meeting span,.summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meeting svg{width:17px;height:17px}
+.note{text-align:center;font-weight:600;margin:8px 0 12px}
+.sheet{background:var(--paper);border-radius:6px;border:1px solid var(--line);padding:1px 8px}
+.task{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:start;gap:0 8px;padding:6px 0 6px 8px}
+.sheet .task{padding:2px 4px}
+.task+.task{border-top:1px solid var(--line)}
+.square{display:block;width:16px;height:16px;margin:4px;border:1px solid var(--control);border-radius:4px}
+.summary{line-height:24px}
+.location,.date{font-size:12px;color:var(--muted);line-height:24px}
+.date{font-variant-numeric:tabular-nums}
+.location{grid-column:2/-1}
+.status{margin:12px 0 18px;font-variant-numeric:tabular-nums}
+section{border-top:1px solid var(--line);padding-top:22px;margin-top:24px}
+.samples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.samples h2+p,section .row+p{margin:5px 0 15px}
+.box{border:1px solid var(--line);border-radius:8px;height:197px;background:var(--panel);padding:12px 0 0 14px}
+#wide{padding:0 12px 8px 0;font-size:13px}
+table{width:100%;border-spacing:0;text-align:left;white-space:nowrap}th,td{padding:6px 24px 6px 8px;border-bottom:1px solid var(--line)}
+th{position:sticky;top:0;background:var(--panel)}
+#nest{padding:10px 12px 10px 14px}#nest p{padding:7px 0}
+#inner{height:91px;line-height:24px;padding:6px 8px 6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper)}
+.gallery{display:block;width:100%;margin-top:12px}
+.gallery img{display:block;width:100%;height:auto}
+.options{display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin:12px 0}
+#capture{max-width:100%}#warning:empty{display:none}#warning{border:1px solid currentColor;padding:12px;margin:12px 0}
+.recs{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:16px}.recs h3{font-size:15px;margin-bottom:5px}
+@media(max-width:1100px){.panels{grid-template-columns:repeat(2,minmax(0,1fr))}.panel:last-child{grid-column:1/-1}.recs{grid-template-columns:1fr}}
+@media(max-width:760px){.panels,.samples{grid-template-columns:minmax(0,1fr)}.panel{height:320px}nav .group{gap:10px}.task{padding-left:0}.tools{gap:10px}.samples{gap:22px}.row{align-items:flex-start}}
+@media(max-width:430px){.date{grid-column:2}.location,.date{line-height:19px}.meeting{padding-inline:0;gap:4px}.switch button{padding-inline:7px}}
+</style>
+<body>
+<nav><div class="group"><strong>Itacan</strong> <span class="small">Design review &nbsp;/&nbsp; 15 Dec 2026</span></div>
+<div class="group"><a href="#proof">Renderer captures</a><a href="Decisions.md">Decisions</a><div class="switch" id="theme" role="group" aria-label="Theme"><button data-value="light" aria-pressed="true">Light</button><button data-value="dark" aria-pressed="false">Dark</button></div></div></nav>
+<h1>Scrollbars in context</h1>
+<p>Move between panels, drag a thumb beyond its panel or press Tab and Page Down. Each list scrolls independently. The content is illustrative. Only the review controls and scrolling are active.</p>
+<p id="warning" role="status"></p>
+<div class="tools">
+<div class="switch" id="modes" role="group" aria-label="Preview state">
+<button data-value="live" aria-pressed="true">Live</button><button data-value="native" aria-pressed="false">System</button><button data-value="rest" aria-pressed="false">Rest</button><button data-value="shown" aria-pressed="false">Visible</button><button data-value="hover" aria-pressed="false">Hover</button><button data-value="held" aria-pressed="false">Drag</button>
+</div>
+<label>Position<select id="place"><option value="edge">Panel edge · 6 px</option><option value="inside">List edge · 19 px from panel</option></select></label>
+<label>After scrolling<select id="hold"><option value="350">350 ms</option><option value="650" selected>650 ms</option><option value="1000">1 second</option></select></label>
+<label><input type="checkbox" id="reduce">Reduced motion</label>
+</div>
+<p class="small" id="hint">Live uses the proposed timing. To see the delay, scroll and move out of the panel. Choose a fixed state to compare all three thumbs.</p>
+<div class="panels">
+<div class="panel"><header><h3>Calendar</h3></header><div class="scroll agenda" id="agenda" tabindex="0" role="region" aria-label="Calendar agenda"></div><div class="pad"></div></div>
+<div class="panel"><header><h3>Plan</h3></header><div class="scroll" id="plan" tabindex="0" role="region" aria-label="Plan items"><div class="note">Morning fieldwork</div><div class="sheet"></div></div><footer><span>Edit plan</span>&nbsp; <span>Finish plan</span></footer><div class="pad"></div></div>
+<div class="panel"><header><h3>Tasks</h3></header><div class="scroll" id="tasks" tabindex="0" role="region" aria-label="Tasks"></div><div class="pad"></div></div>
+</div>
+<div class="status"><span id="feedback"></span><button id="sparse" aria-pressed="false">Show two rows</button></div>
+<section class="samples">
+<div><h2>Two axes</h2><p>A wide table tests the bottom rail, the corner and a sticky header. Try Shift+wheel or drag horizontally.</p>
+<div class="box scroll" id="wide" role="region" aria-label="Wide reading table" tabindex="0"><table></table></div></div>
+<div><h2>Nested lists</h2><p>Move from the body into the list, then scroll through its boundary. Watch which thumb responds.</p>
+<div class="box scroll" id="nest" role="region" tabindex="0" aria-label="Workspace sidebar"><strong>Field notes</strong><p>Files</p><div class="scroll" id="inner" tabindex="0" role="region" aria-label="File list"></div><p>Tasks</p>Review the December map<br>Confirm the meeting point<br>Prepare the afternoon visit<br>Order new prints<br>Check the winter timetable<br>Return the keys</div></div>
+</section>
+<section id="proof">
+<div class="row"><h2>Inside the current renderer</h2>
+<label>Capture<select id="capture"><option value="current">Current Home</option><option value="edge-rest">At rest</option><option value="edge">6 px · visible</option><option value="edge-hover">6 px · hover</option><option value="edge-held">6 px · drag</option><option value="pay">19 px · visible</option><option value="pay-hover">19 px · hover</option><option value="pay-held">19 px · drag</option></select></label></div>
+<p>Actual Home at 1,440 px with synthetic records. Trial styles are forced across the row for comparison. Open the image for full size.</p>
+<a class="gallery" id="link" href="evidence/home-light-current.png"><img alt="Calendar, Plan and Tasks in the working renderer" id="photo" src="evidence/home-light-current.png"></a>
+</section>
+<section><div class="row"><h2>For product review</h2><a href="README.md">Open investigation</a></div>
+<div class="recs">
+<div><h3>SB-01 A · Use the panel edge</h3><p>The 6 px placement keeps the thumb clear of dates and full-width rows. Use the local viewport edge inside a split.</p>
+<details><summary>Compare SB-01 B</summary><p>Keep the bar near the list. The visible thumb ends 19 px from the panel frame, and the hit area can touch full-width buttons. Compare Position above. On this Windows setup both choices keep the same text width.</p></details></div>
+<div><h3>SB-02 A · Protect tight controls</h3><p>Keep native controls where a full interaction area would crowd a target or change a layout. Preserve specialised strips.</p>
+<details><summary>Compare SB-02 B</summary><p>Make room for the same scrollbar on more surfaces. This could reduce usable row width or list height. Each affected layout would need separate review. Existing Workspaces gestures and Desk tabs remain intact either way.</p></details></div>
+<div><h3>SB-03 A · Follow the system</h3><p>Read the platform preference where reliable. Keep system scrollbars when the preference or geometry is uncertain.</p>
+<details><summary>Compare SB-03 B</summary><p>Add an accessibility setting on devices where the preference cannot be read. This would give users direct control, with an additional setting to explain and maintain. Known system accessibility needs still take priority.</p></details></div>
+</div><p style="margin-top:22px">Use the decision IDs when replying. The three A choices are recommendations. Implementation requires a separate instruction.</p></section>
+<script>
+const $=s=>document.querySelector(s), root=document.documentElement
+const svg=d=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+d+'"/></svg>'
+const calendar="M3 6 Q3 4 5 4 H19 Q21 4 21 6 V20 Q21 22 19 22 H5 Q3 22 3 20 Z M3 10H21 M8 2V6 M16 2V6"
+const plan="M9 5H6Q4 5 4 7V20Q4 22 6 22H18Q20 22 20 20V7Q20 5 18 5H15 M9 3H15V7H9Z M9 12H15 M9 16H13"
+const check="M3 6L5 8L9 4 M3 16L5 18L9 14 M13 6H21 M13 16H21"
+document.querySelectorAll('header').forEach((el,i)=>{
+ el.querySelector('h3').insertAdjacentHTML('afterbegin',svg([calendar,plan,check][i]))
+ el.insertAdjacentHTML('beforeend','<div class="group">'+(i===2?'':svg('M12 5V19 M5 12H19'))+svg('M3 15V21H9 M3 21L10 14 M15 3H21V9 M21 3L14 10')+'</div>')
+})
+const names=['Confirm the meeting point','Check the route along the river','Reserve the reading room','Call the survey team','Review the December map','Send the visit schedule','Collect the archive prints','Check the map references','Prepare notes for the afternoon visit','Sort the field photographs','Label the samples','Return the keys','Update the reading list','Review the field notes','Record travel expenses']
+const tm=i=>String(10+Math.floor(i/2))+':'+(i%2?'30':'00')
+function fill(sparse){
+ const all=sparse?names.slice(0,2):names
+ const row=(t,i,detail)=>'<div class="task"><span class="square"></span><span class="summary">'+t+'</span>'+(detail?'<span class="date">Due Today, '+tm(i)+'</span>':'')+'<span class="location">'+(detail?'':'Field notes &nbsp;›&nbsp; ')+'Winter survey.md</span></div>'
+ $('#agenda').innerHTML='<h4>Today</h4><div class="meeting">09:00'+svg(plan)+'<span>Morning fieldwork</span><small>Active</small></div>'+all.map((t,i)=>'<div class="meeting">'+tm(i)+svg(check)+'<span>'+t+'</span></div>').join('')
+ $('#tasks').innerHTML=all.map((t,i)=>row(t,i,true)).join('')
+ $('.sheet').innerHTML=all.slice(0,11).map((t,i)=>row(t,i,false)).join('')
+}
+fill(false)
+$('table').innerHTML='<thead><tr>'+['Source','Location','Format','Visit','Last updated','Follow-up','Reference'].map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+names.map((t,i)=>'<tr><td>'+t+'</td><td>Winter survey</td><td>Notes</td><td>'+tm(i)+'</td><td>15 December</td><td>January</td><td>FN-'+(101+i)+'</td></tr>').join('')+'</tbody>'
+$('#inner').innerHTML=names.map(t=>'<div>'+t+'.md</div>').join('')
+const areas=[...document.querySelectorAll('.scroll')], timers=new Map()
+for(const area of areas)area.classList.add('live')
+let pointer=null,keyboard=false,reading=null
+const fits=e=>e.scrollHeight>e.clientHeight||e.scrollWidth>e.clientWidth
+function owner(e){for(let n=e?.closest('.scroll');n;n=n.parentElement.closest('.scroll'))if(fits(n))return n;return null}
+function highlight(e){
+ if(pointer!==e){pointer?.classList.remove('inside');pointer=e;repaint()}
+}
+function repaint(){
+ const moving=areas.find(a=>a.classList.contains('moving'))
+ for(const a of areas){
+   a.classList.toggle('inside',a===pointer&&!moving&&!reading)
+   a.classList.toggle('reading',a===reading&&!moving)
+ }
+}
+function focus(e){
+ reading?.classList.remove('reading')
+ reading=e;repaint()
+}
+function stats(){
+ const sample=$('#tasks'), r=sample.getBoundingClientRect(), end=sample.closest('.panel').getBoundingClientRect().right
+ $('#feedback').textContent='Tasks  ·  '+(fits(sample)?'Scroll '+Math.round(sample.scrollTop)+' / '+(sample.scrollHeight-sample.clientHeight)+' px':'No overflow')+'  ·  '+(sample.offsetWidth-sample.clientWidth)+' px reserved  ·  '+(Math.round(end-r.right)-1)+' px from list edge to inner frame'
+}
+document.addEventListener('pointerover',e=>{
+ if(e.pointerType==='touch'||e.buttons)return
+ const target=owner(e.target)
+ if(target&&target!==pointer&&!target.classList.contains('moving')){
+   for(const a of areas)a.classList.remove('moving')
+   keyboard=false;focus(null)
+ }
+ highlight(target)
+})
+document.addEventListener('pointerout',e=>{if(!e.relatedTarget&&!e.buttons)highlight(null)})
+document.addEventListener('pointerup',e=>highlight(e.pointerType==='touch'?null:owner(document.elementFromPoint(e.clientX,e.clientY))))
+document.addEventListener('pointerdown',()=>{keyboard=false;focus(null)})
+document.addEventListener('keydown',()=>{keyboard=true;focus(owner(document.activeElement))})
+document.addEventListener('focusin',e=>focus(keyboard?owner(e.target):null))
+document.addEventListener('focusout',()=>focus(null))
+window.addEventListener('blur',()=>{highlight(null);focus(null)})
+for(const area of areas)area.addEventListener('scroll',()=>{
+ for(const a of areas)if(a!==area)a.classList.remove('moving')
+ area.classList.add('moving');repaint()
+ clearTimeout(timers.get(area))
+ timers.set(area,setTimeout(()=>{area.classList.remove('moving');repaint()},Number($('#hold').value)))
+ stats()
+},{passive:true})
+function capture(){
+ const url='evidence/home-'+root.dataset.tone+'-'+$('#capture').value+'.png'
+ $('#photo').src=url;$('#link').href=url
+}
+function group(id,key){
+ const buttons=document.querySelectorAll('#'+id+' button')
+ for(const button of buttons)button.onclick=()=>{
+  for(const other of buttons)other.setAttribute('aria-pressed',String(other===button))
+  root.dataset[key]=button.dataset.value
+  for(const area of areas)area.classList.toggle('live',root.dataset.mode==='live')
+  $('#place').disabled=root.dataset.mode==='native'
+  capture();stats()
+ }
+}
+group('theme','tone');group('modes','mode')
+$('#place').onchange=e=>{root.dataset.place=e.target.value;stats()}
+$('#reduce').onchange=e=>root.dataset.reduce=e.target.checked
+$('#sparse').onclick=e=>{
+ const b=e.target,state=b.getAttribute('aria-pressed')!=='true'
+ b.setAttribute('aria-pressed',String(state));b.textContent=state?'Restore full lists':'Show two rows'
+ fill(state);stats()
+}
+$('#capture').onchange=capture
+const forced=matchMedia('(forced-colors:active)')
+function warn(){
+ $('#warning').textContent=forced.matches?'System colours are active. This review leaves scrollbar painting to the browser.':!CSS.supports('selector(::-webkit-scrollbar-thumb)')?'This browser uses system scrollbars. Open the renderer captures below to compare the proposed states.':''
+}
+forced.addEventListener('change',warn);warn()
+window.addEventListener('resize',stats);stats()
+</script>
+</body></html>

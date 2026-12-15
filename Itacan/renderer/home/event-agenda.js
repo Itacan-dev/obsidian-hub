@@ -8,7 +8,7 @@ const zone=now=>Intl.DateTimeFormat().resolvedOptions().timeZone+':'+now.getTime
 
 export function eventAgenda({create,symbols,project,open,canOpen}) {
   const root=el('section','calendar-panel event-agenda panel bounded-panel');
-  const body=el('div','calendar-agenda event-agenda-list scroll-body');
+  const body=el('div','calendar-agenda event-agenda-list scroll-body scrollport scroll-edge');
   body.tabIndex=0;
   body.setAttribute('role','region');
   body.setAttribute('aria-label','Calendar agenda');
@@ -114,7 +114,10 @@ export function eventAgenda({create,symbols,project,open,canOpen}) {
   }
   function layout(follow,saved,deliberate=false){
     if(!content.clientHeight)return;
-    const gutter=body.offsetWidth-body.clientWidth;
+    // The shared lane borrows panel padding. Count only the width it costs
+    // the Agenda, so the 720 px reading measure and stack boundary stay fixed.
+    const style=getComputedStyle(body);
+    const gutter=Math.round(body.offsetWidth-body.clientWidth+parseFloat(style.paddingInlineEnd)+parseFloat(style.marginInlineEnd));
     if(gutter!==lastGutter){
       lastGutter=gutter;
       content.style.setProperty('--agenda-scrollbar',gutter+'px');

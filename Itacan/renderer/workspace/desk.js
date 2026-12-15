@@ -63,7 +63,7 @@ export async function deskView(ctx, anchor) {
   const { layout, documents } = ctx;
   const root = el('section', 'desk');
   const grid = el('div', 'desk-grid');
-  const panes = el('div', 'panes');
+  const panes = el('div', 'panes scrollport scroll-measure scroll-native');
   const hosts = new Map();
   const tabSubscriptions=[];
   function stopWatchingTabs(){
@@ -109,7 +109,7 @@ export async function deskView(ctx, anchor) {
   rail.setAttribute('aria-label','Workspace rail');
   const railHeading = el('header','rail-heading');
   const navigationHost = el('div','rail-navigation');
-  const content = el('div','rail-content');
+  const content = el('div','rail-content scrollport scroll-measure scroll-native');
   const panels = el('div','rail-panels');
   rail.append(railHeading,content);
   let region,tasks,explorer,workspace,attachments,scope=explorerScope(ctx);

@@ -54,7 +54,7 @@ export function showDialog({ title, symbol, description, metadata, headerControl
     titles.append(line);
   } else titles.append(heading);
   if (description) {
-    const sub = el('p', 'dialog-description muted', description);
+    const sub = el('p', 'dialog-description muted scrollport scroll-measure scroll-vertical', description);
     sub.id = heading.id + '-description';
     dialog.setAttribute('aria-describedby',sub.id);
     titles.append(sub);
@@ -73,6 +73,10 @@ export function showDialog({ title, symbol, description, metadata, headerControl
     const rule = el('hr','dialog-header-rule');
     rule.setAttribute('aria-hidden','true');
     content.classList.add('dialog-body');
+    if(!content.matches('.scrollport,.system-scroll,.settings-panel,.inbox,.capture-form,.prose,.file-preview-content')){
+      content.classList.add('scrollport','scroll-edge');
+      if(!content.matches('.planner-body,.task-form'))content.classList.add('scroll-measure','scroll-vertical');
+    }
     form.append(rule,content);
   }
   const footer = el('footer', 'dialog-actions');
@@ -91,7 +95,7 @@ export function showDialog({ title, symbol, description, metadata, headerControl
     resolve(value);
   }
   const primary = actions.find(action => action.primary);
-  const error = el('p', 'form-error');
+  const error = el('p', 'form-error scrollport scroll-measure scroll-vertical scroll-edge');
   error.setAttribute('role', 'alert');
   form.append(error);
   async function submit(action) {

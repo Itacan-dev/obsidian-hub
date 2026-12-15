@@ -1,4 +1,5 @@
 import {workOperations} from './work-operations.js';
+import {installScrollbars} from './ui/scrollbar.js';
 import { progressEditor,localDay,observeWorkspace,pendingWorkspaces,startReportSession } from './progress/report.js';
 import { homeView } from './home/home.js';
 import { workspaceView } from './workspace/workspace.js';
@@ -29,6 +30,8 @@ import oathScope from '../contracts/oath-scope.cjs';
 import oathLayouts from '../contracts/oath-layout.cjs';
 
 const api = window.itacan;
+const disposeScrollbars=installScrollbars(api.onScrollbarPolicy);
+window.addEventListener('pagehide',disposeScrollbars,{once:true});
 const frame = document.querySelector('#application');
 const view = document.querySelector('#view');
 const bar = document.querySelector('#navigation');
@@ -301,6 +304,7 @@ async function navigate(route) {
           screen = recoveryView(library,error,ctx.chooseLibrary);
           screen.navigationHost.append(bar);
           view.replaceChildren(screen.root);
+          view.classList.add('scrollport');
           navigation('recovery');
           return true;
         }
@@ -404,6 +408,7 @@ async function navigate(route) {
       if (cover) cover.after(bar);
       else next.navigationHost.append(bar);
       view.replaceChildren(next.root);
+      view.classList.toggle('scrollport',next.root.classList.contains('view-width'));
       view.scrollTop = 0;
     }
     if (route.kind!=='home') ctx.observeWorkspace(route.path);

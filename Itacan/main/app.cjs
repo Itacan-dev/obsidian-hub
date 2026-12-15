@@ -15,6 +15,7 @@ const { audioPath, audioTypes } = require('./music.cjs');
 const { createReadStream } = require('node:fs');
 const { Readable } = require('node:stream');
 const { installDeviceShortcuts, readWindowBounds, rememberWindowBounds } = require('./settings.cjs');
+const { watchScrollbarPolicy } = require('./scrollbar-policy.cjs');
 const search = new LibrarySearch();
 
 const appURL = 'itacan://app/index.html';
@@ -391,10 +392,15 @@ async function start() {
       preload: path.join(__dirname, 'preload.cjs'), sandbox: true, contextIsolation: true, nodeIntegration: false, webviewTag: false
     } });
   rememberWindowBounds(app,win);
+  const scrollbars = watchScrollbarPolicy(require('electron'), path.resolve(publicDir, '../main'), value => {
+    if (!win.isDestroyed() && win.webContents.getURL() === appURL) win.webContents.send('scrollbar-policy', value);
+  });
+  handle('scrollbar-policy', scrollbars.read);
   win.on('leave-full-screen',()=>{ if (oathFullscreen) win.setFullScreen(true); });
   powerMonitor.on('resume',wake);
   win.on('focus',wake);
   win.on('closed',()=>{
+    scrollbars.close();
     clearTimeout(deadlineTimer);
     powerMonitor.removeListener('resume',wake);
   });

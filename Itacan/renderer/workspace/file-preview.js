@@ -10,7 +10,7 @@ const messages={
 };
 
 function previewBody(ctx,session,permitted) {
-  const body=el('div','file-preview-content');
+  const body=el('div','file-preview-content scrollport scroll-measure scroll-vertical');
   body.tabIndex=0;
   body.setAttribute('role','region');
   body.setAttribute('aria-label','File preview content');

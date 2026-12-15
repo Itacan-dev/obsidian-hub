@@ -1,0 +1,611 @@
+{
+  "samples": [
+    {
+      "name": "light-rest",
+      "row": [
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ],
+      "width": 0,
+      "state": [
+        "auto",
+        "1px",
+        []
+      ]
+    },
+    {
+      "name": "light-visible",
+      "row": [
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        136,
+        136,
+        136,
+        136,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ],
+      "width": 4,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "light-hover",
+      "row": [
+        246,
+        246,
+        246,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "light-held",
+      "row": [
+        246,
+        246,
+        246,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "light-drag",
+      "row": [
+        246,
+        246,
+        246,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "dark-rest",
+      "row": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 0,
+      "state": [
+        "auto",
+        "1px",
+        []
+      ]
+    },
+    {
+      "name": "dark-visible",
+      "row": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        121,
+        121,
+        121,
+        121,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 4,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "dark-hover",
+      "row": [
+        40,
+        40,
+        40,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        160,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "dark-held",
+      "row": [
+        40,
+        40,
+        40,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "dark-drag",
+      "row": [
+        40,
+        40,
+        40,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 7,
+      "state": [
+        "auto",
+        "1px",
+        [
+          "task-list scroll-body scrollport scroll-edge scroll-visible"
+        ]
+      ]
+    },
+    {
+      "name": "dark-always",
+      "row": [
+        40,
+        40,
+        40,
+        40,
+        40,
+        40,
+        121,
+        121,
+        121,
+        121,
+        40,
+        40,
+        40,
+        40,
+        40,
+        40
+      ],
+      "width": 4,
+      "state": [
+        "always",
+        "1px",
+        []
+      ]
+    }
+  ],
+  "errors": [],
+  "runtime": [
+    "45.4.1",
+    "156.0.8078.100",
+    {
+      "visible": true,
+      "focused": false,
+      "focusable": false,
+      "opacity": 0
+    }
+  ],
+  "initial": [
+    "auto",
+    "1px",
+    []
+  ],
+  "lightDrag": 383,
+  "afterDrag": [
+    "scrollport"
+  ],
+  "darkDrag": 383,
+  "minimum": 24,
+  "track": 272,
+  "hold": 652,
+  "keyboard": {
+    "top": 271,
+    "owner": [
+      "task-list"
+    ]
+  },
+  "geometry": [
+    {
+      "width": 1440,
+      "theme": "Classic Light",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "delta": 0,
+      "columns": "445.656px 445.672px 445.656px",
+      "lanes": [
+        16,
+        16,
+        32
+      ],
+      "inside": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 1440,
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "delta": 0,
+      "columns": "445.656px 445.672px 445.656px",
+      "lanes": [
+        16,
+        16,
+        32
+      ],
+      "inside": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 1070,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "delta": 0,
+      "columns": "327.828px 327.828px 327.844px",
+      "lanes": [
+        16,
+        16,
+        32
+      ],
+      "inside": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 752,
+      "theme": "Classic Dark",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "delta": 0,
+      "columns": "699.406px",
+      "lanes": [
+        16,
+        16,
+        32
+      ],
+      "inside": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "width": 664,
+      "theme": "Classic Light",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "delta": 0,
+      "columns": "615.812px",
+      "lanes": [
+        16,
+        16,
+        32
+      ],
+      "inside": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "selector": ".search-results",
+      "delta": 0,
+      "range": 597,
+      "lane": 16,
+      "clearance": 7,
+      "targets": 21
+    },
+    {
+      "selector": ".settings-page",
+      "delta": 0,
+      "range": 468,
+      "lane": 16,
+      "clearance": 17,
+      "targets": 7
+    },
+    {
+      "selector": ".settings-navigation",
+      "delta": 0,
+      "range": 89,
+      "lane": 16,
+      "clearance": 7,
+      "targets": 10
+    },
+    {
+      "selector": ".settings-page",
+      "delta": 0,
+      "range": 976,
+      "lane": 16,
+      "clearance": 167.703125,
+      "targets": 7
+    },
+    {
+      "selector": ".settings-navigation",
+      "delta": 0,
+      "range": 217,
+      "lane": 16,
+      "clearance": 7,
+      "targets": 10
+    },
+    {
+      "selector": ".settings-page",
+      "delta": 0,
+      "range": 156,
+      "lane": 16,
+      "clearance": 17,
+      "targets": 7
+    },
+    {
+      "selector": ".settings-navigation",
+      "delta": 0,
+      "range": 0,
+      "lane": 0,
+      "clearance": 8,
+      "targets": 10
+    },
+    {
+      "selector": ".destination-picker .picker-list",
+      "delta": 0,
+      "range": 265,
+      "lane": 16,
+      "clearance": 4,
+      "targets": 13
+    },
+    {
+      "selector": ".capture-editor",
+      "delta": 0,
+      "range": 103,
+      "lane": 16,
+      "clearance": 19,
+      "targets": 4
+    },
+    {
+      "selector": ".inbox-detail",
+      "delta": 0,
+      "range": 257,
+      "lane": 16,
+      "clearance": 11,
+      "targets": 5
+    },
+    {
+      "selector": ".inbox-list",
+      "delta": 0,
+      "range": 582,
+      "lane": 16,
+      "clearance": 4,
+      "targets": 11
+    },
+    {
+      "selector": ".action-menu",
+      "delta": 0,
+      "range": 55,
+      "lane": 16,
+      "clearance": 7,
+      "targets": 3
+    }
+  ],
+  "searchDrag": 193,
+  "draft": [
+    72,
+    47,
+    10,
+    25,
+    32
+  ],
+  "horizontal": [
+    {
+      "name": "visible",
+      "row": [
+        246,
+        246,
+        246,
+        246,
+        246,
+        246,
+        136,
+        136,
+        136,
+        136,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ]
+    },
+    {
+      "name": "hover",
+      "row": [
+        246,
+        246,
+        246,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102,
+        102,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ]
+    },
+    {
+      "name": "held",
+      "row": [
+        246,
+        246,
+        246,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        68,
+        246,
+        246,
+        246,
+        246,
+        246,
+        246
+      ]
+    }
+  ],
+  "horizontalDrag": 65
+}

@@ -167,7 +167,9 @@ export function taskPanel(ctx,owner,source,projectOrder) {
   }
   const create=panelCreate('Add task',addTask);
   const header=panelHeader('Tasks',{create});
-  const list = el('div','task-list scroll-body'); root.append(header.root,list);
+  const list = el('div','task-list scroll-body scrollport');
+  list.classList.add(source?'scroll-measure':'scroll-edge');
+  root.append(header.root,list);
   const disclosures = new Map();
   const dormant={segments:[],preview:[],full:''};
   let items=new Map(),groups=[],disposed=false;

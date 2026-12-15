@@ -1,0 +1,86 @@
+/* SCROLL-01. Only the native thumb is painted. All dimensions in CSS px.
+   Transparent borders mask the face inside the full-size native hit area. */
+:root {
+  --scrollbar-thumb:4px;
+  --scrollbar-thumb-over:7px;
+  --scrollbar-target:16px;
+  --scrollbar-inset:6px;
+  --scrollbar-min-length:24px;
+  --scrollbar-clearance:max(0px,calc((var(--command-compact-min) - var(--scrollbar-target)) / 2));
+  --scrollbar-ink:var(--control-line);
+  --scrollbar-over-ink:var(--muted);
+  --scrollbar-held-ink:color-mix(in srgb,var(--muted),var(--ink));
+  --scrollbar-in:100ms;
+  --scrollbar-out:150ms;
+  --scrollbar-hold-ms:650;
+  --scrollbar-extra:0px;
+}
+@property --scrollbar-paint {
+  syntax:"<color>";
+  inherits:true;
+  initial-value:transparent;
+}
+
+/* Compare the two real gutter allocations at this display scale. */
+.scroll-metric {position:fixed;inset:0 auto auto 0;visibility:hidden;pointer-events:none;overflow:scroll;width:100px;height:100px;}
+.scroll-metric > div {width:100%;height:100%;}
+.scroll-metric.styled::-webkit-scrollbar {width:var(--scrollbar-target);height:var(--scrollbar-target);}
+
+/* An auto gutter needs compensation only on overflow. A stable gutter
+   already occupies its space. Features own the available edge. */
+:root[data-scrollbars] .scrollport.scroll-edge:not(.scroll-native):is(:not(.scroll-measure),.scroll-y) {
+  margin-inline-end:calc(-1 * var(--scroll-edge,var(--panel-inset)));
+  padding-inline-end:calc(var(--scroll-edge,var(--panel-inset)) - var(--scrollbar-extra));
+}
+.scrollport {--scrollbar-paint:transparent;--scrollbar-safe:1;}
+:where(:root[data-scrollbars]) .scrollport:not(.scroll-native) {
+  scrollbar-width:auto;
+  scrollbar-color:auto;
+  transition:--scrollbar-paint var(--scrollbar-out) linear;
+}
+:where(:root[data-scrollbars]) .scrollport.scroll-visible,
+:where(:root[data-scrollbars="always"]) .scrollport {
+  --scrollbar-paint:var(--scrollbar-ink);
+  transition-duration:var(--scrollbar-in);
+}
+:where(:root[data-scrollbars]) :is([inert],.panel-motion-copy,[data-panel-moving]) .scrollport {
+  --scrollbar-paint:transparent;transition:none;
+}
+
+@media (forced-colors:none) {
+  :where(:root[data-scrollbars]) .scrollport:not(.scroll-native)::-webkit-scrollbar {
+    width:var(--scrollbar-target);height:var(--scrollbar-target);background:transparent;
+  }
+  :where(:root[data-scrollbars]) .scrollport:not(.scroll-native)::-webkit-scrollbar-button {
+    display:none;width:0;height:0;
+  }
+  :where(:root[data-scrollbars]) .scrollport:not(.scroll-native)::-webkit-scrollbar-track,
+  :where(:root[data-scrollbars]) .scrollport:not(.scroll-native)::-webkit-scrollbar-corner {background:transparent;}
+  :where(:root[data-scrollbars]) .scrollport:not(.scroll-native)::-webkit-scrollbar-thumb {
+    --face:var(--part-face,var(--scrollbar-thumb));
+    --scrollbar-radius:calc(var(--face) / 2);
+    --inner-mask:calc(var(--scrollbar-target) - var(--scrollbar-inset) - var(--face));
+    --inner-cap:calc(var(--inner-mask) + var(--scrollbar-radius));
+    --outer-cap:calc(var(--scrollbar-inset) + var(--scrollbar-radius));
+    min-height:var(--scrollbar-min-length);min-width:var(--scrollbar-min-length);
+    background-color:var(--part-ink,var(--scrollbar-paint));background-clip:padding-box;
+    border:solid transparent;
+    border-width:var(--part-mask,0 var(--scrollbar-inset) 0 var(--inner-mask));
+    border-radius:var(--part-caps,var(--inner-cap) var(--outer-cap) var(--outer-cap) var(--inner-cap) / var(--scrollbar-radius));
+  }
+  /* Chromium only updates these part states reliably on direct selectors.
+     They set private inputs only. The gated rule above owns all paint. */
+  .scrollport:not(.scroll-native)::-webkit-scrollbar-thumb:horizontal {
+    --part-mask:var(--inner-mask) 0 var(--scrollbar-inset);
+    --part-caps:var(--scrollbar-radius) / var(--inner-cap) var(--inner-cap) var(--outer-cap) var(--outer-cap);
+  }
+  .scrollport:not(.scroll-native)::-webkit-scrollbar-thumb:hover,
+  .scrollport:not(.scroll-native)::-webkit-scrollbar-thumb:active {
+    --part-face:var(--scrollbar-thumb-over);--part-ink:var(--scrollbar-over-ink);
+  }
+  .scrollport:not(.scroll-native)::-webkit-scrollbar-thumb:active {
+    --part-ink:var(--scrollbar-held-ink);
+  }
+}
+.scroll-refresh-y {overflow-y:scroll!important;}
+.scroll-refresh-x {overflow-x:scroll!important;}

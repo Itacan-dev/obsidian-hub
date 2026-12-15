@@ -11,11 +11,16 @@
 .month-navigator[hidden] + .calendar-divider {display:none;}
 .calendar-divider {flex:none;inline-size:var(--calendar-rule-width);background:var(--line);}
 .event-agenda:is([data-expanded],[data-continuous-closing]) .event-agenda-list {
-  max-inline-size:calc(var(--agenda-expanded-width) + var(--agenda-scrollbar,0px));
+  max-inline-size:calc(var(--agenda-expanded-width) + var(--agenda-scrollbar,0px) + var(--calendar-edge,0px));
+}
+/* Fixed widths include the space borrowed by the native lane. The flex
+   margin pays it back to the centered month and Agenda pair. */
+:root[data-scrollbars] .calendar-content .scroll-edge:not(.scroll-native):is(.event-agenda-list,.month-navigator.scroll-y) {
+  --calendar-edge:var(--panel-inset);
 }
 .month-navigator {
-  flex:none;align-self:start;inline-size:calc(7 * var(--month-cell) + 6 * var(--month-gap));
-  max-inline-size:100%;max-block-size:100%;overflow:auto;
+  flex:none;align-self:start;inline-size:calc(7 * var(--month-cell) + 6 * var(--month-gap) + var(--calendar-edge,0px));
+  max-inline-size:calc(100% + var(--calendar-edge,0px));max-block-size:100%;overflow:auto;
 }
 .month-bar {
   display:flex;align-items:center;justify-content:space-between;gap:var(--s1);
@@ -50,4 +55,4 @@
 .calendar-content[data-stacked] {flex-direction:column;justify-content:start;align-items:center;}
 .calendar-content[data-stacked] .calendar-divider {inline-size:100%;block-size:var(--calendar-rule-width);}
 .calendar-content[data-stacked] .month-navigator {align-self:center;max-block-size:50%;}
-.calendar-content[data-stacked] .event-agenda-list {inline-size:100%;}
+.calendar-content[data-stacked] .event-agenda-list {inline-size:calc(100% + var(--calendar-edge,0px));}

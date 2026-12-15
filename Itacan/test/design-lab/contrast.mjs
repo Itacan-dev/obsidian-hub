@@ -36,7 +36,8 @@ export function measureContrast(root) {
   for (const surface of ['paper','panel','card','field','button','floating','menu','tint']) {
     for (const text of ['ink','muted','accent-text','error','warning','success','priority-should','priority-must'])
       check(text,surface,4.5);
-    for (const mark of ['focus-ring','accent-indicator','control-line'])
+    for (const mark of ['focus-ring','accent-indicator','control-line',
+      'scrollbar-ink','scrollbar-over-ink','scrollbar-held-ink'])
       check(mark,surface,3);
   }
   for (const surface of ['button','tint']) check('danger',surface,4.5);

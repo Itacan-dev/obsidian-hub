@@ -39,7 +39,7 @@ export async function statistics(ctx) {
   const all='All workspaces';
   const owners=workspaces(ctx).map(w=>w.path);
   const scope=field(filters,'Statistics workspace','select',all,[all,...owners]);
-  const grid=el('div','statistics-grid scroll-body');body.append(filters,grid);
+  const grid=el('div','statistics-grid scroll-body scrollport scroll-edge');body.append(filters,grid);
   let range='All time',notes;
   const options=['7 days','30 days','3 months','1 year','All time'].map(id=>({id}));
   const ranges=choiceGroup('Statistics range',name=>{if(range!==name){range=name;render();}});

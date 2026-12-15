@@ -4,7 +4,7 @@ import { taskEditor } from '../tasks/tasks.js';
 export function contextSearch(ctx, scope) {
   const region = el('div','dashboard-context context-search');
   const input = el('input','text-input');
-  const results = el('div','search-results panel');
+  const results = el('div','search-results panel scrollport scroll-measure scroll-vertical');
   const label = !scope ? 'Search Itacan' : scope.startsWith('Projects/') ? 'Search this project' : 'Search this resource';
   input.type = 'search';
   input.placeholder = label+'…';
@@ -12,6 +12,11 @@ export function contextSearch(ctx, scope) {
   input.setAttribute('role','combobox');
   results.id = 'results-'+crypto.randomUUID();
   results.setAttribute('role','listbox');
+  // A native track press otherwise focuses #view and dismisses this list
+  // before the drag. Suppress the focus transfer, leaving scrolling native.
+  results.onmousedown=event=>{
+    if(event.target===results && event.button===0)event.preventDefault();
+  };
   input.setAttribute('aria-controls',results.id);
   region.append(input,results);
   let generation = 0, timer, index, token;

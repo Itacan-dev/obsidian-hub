@@ -1,5 +1,9 @@
 # Itacan verification
 
+## Scrollbars · 15 December 2026
+
+[SCROLL-01 implementation and evidence](scrollbars/README.md) records the approved scope, real Home comparisons against the [investigation baseline](scrollbars/investigation/Evidence.md), thresholds, scaled rendering, native input, shared windows and retained exceptions. The [Windows proof](scrollbars/platform.md) separates actual development and temporary packaged startup from simulated live changes and physical-device qualification. Run the focused commands in the implementation guide after rebuilding.
+
 ## Standalone publication checks for 15 December 2026
 
 The clean candidate `12cf7ff` descends from `c19a50c`. The publication request supersedes earlier instructions to hold the local work for review. Dated reviews retain their original scope and approval status. The [Planner focus issue](compact-plan-implementation/README.md#known-issue) remains open for technical evaluation.

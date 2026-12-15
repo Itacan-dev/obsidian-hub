@@ -4,7 +4,7 @@ import './heatmap.css';
 
 // Both layouts use the same accessible cells, intensity scale and roving keys.
 export function createHeatmap(openDay) {
-  const heat=el('div','heatmap'),months=el('div','heat-months'),days=el('div','heat-days');
+  const heat=el('div','heatmap scroll-measure'),months=el('div','heat-months'),days=el('div','heat-days');
   const weekdays=el('div','heat-weekdays');
   heat.dataset.panelScroll='';
   for (const [i,name] of ['Mon','Wed','Fri'].entries()) {
@@ -24,6 +24,7 @@ export function createHeatmap(openDay) {
     if (dateRange!==key) {
       dateRange=key;
       heat.dataset.period=rolling?'rolling':'annual';
+      heat.classList.toggle('scrollport',!rolling);
       rows=rolling?5:7;
       months.hidden=weekdays.hidden=rolling;
       months.replaceChildren();

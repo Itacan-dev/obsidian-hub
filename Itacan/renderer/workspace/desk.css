@@ -138,8 +138,19 @@
 .rail-panels :is(.tree-rows,.task-list) {contain:size;min-height:calc(2 * var(--command-min));overflow-anchor:none;}
 /* Keep both lists' browsing allowance when a single panel is visible. */
 .rail-panels.one-panel :is(.tree-rows,.task-list) {min-height:calc(4 * var(--command-min));}
-.rail-panels .tree-rows {margin:0 var(--s2) var(--s2);}
-.rail-panels .task-list {margin:0 var(--rail-inset) var(--rail-inset);}
+.rail-panels .tree-rows {--rail-list-inset:var(--s2);}
+.rail-panels .task-list {--rail-list-inset:var(--rail-inset);}
+.rail-panels :is(.tree-rows,.task-list) {margin:0 var(--rail-list-inset) var(--rail-list-inset);}
+/* These outer scroll boundaries keep their native controls. A second lane
+   beside an outer scrollbar or a vertical divider has no outside clearance. */
+.desk :is(.panes,.rail-content),
+.rail-content.scroll-y .rail-panels :is(.tree-rows,.task-list),
+.panes.scroll-y .document-pane .scrollport,
+.split-group:not(.stacked) > :first-child .document-pane .scrollport {--scrollbar-safe:0;}
+:root[data-scrollbars] .rail-panels :is(.tree-rows,.task-list).scrollport:not(.scroll-native) {
+  margin-inline-end:0;
+  padding-inline-end:calc(var(--rail-list-inset) - var(--scrollbar-extra));
+}
 .rail-create:not(:empty) {display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s1);padding:var(--s1) var(--s2);}
 .rail-create strong,.rail-destination {overflow-wrap:anywhere;}
 .rail-destination {padding:var(--s1) var(--s2);}
@@ -150,7 +161,7 @@
   .rail-heading {padding-inline:0 var(--command-compact-min);justify-items:start;text-align:start;}
   .rail-navigation #routes {display:flex;flex-wrap:wrap;width:100%;}
   .rail-navigation #routes .button {flex:1 0 40%;min-width:min-content;white-space:nowrap;padding-inline:var(--s1);}
-  .rail-panels .tree-rows {margin-inline:var(--s1);}
+  .rail-panels .tree-rows {margin-inline:var(--s1);--scrollbar-safe:0;}
   .rail-navigation #navigation {flex-direction:column;gap:2px;}
 }
 /* At minimum rail widths let the two icon targets use the header insets.

@@ -8,7 +8,7 @@ import {sameCompactView} from './compact-state.js';
 
 export function compactPanel(ctx,{entryList,dashboardCard,editor}) {
   const session=ctx.library.session;
-  const root=el('div','plan-compact'),list=el('div','plan-compact-list scroll-body');
+  const root=el('div','plan-compact'),list=el('div','plan-compact-list scroll-body scrollport');
   const footer=el('footer','plan-footer');
   list.setAttribute('role','region');
   list.setAttribute('aria-label','Plan contents');
@@ -105,10 +105,11 @@ export function compactPanel(ctx,{entryList,dashboardCard,editor}) {
     return group;
   }
 
-  // Reserve matching gutters only while the whole note and list overflow.
+  // Only the active Plan balances both sides. All states can overflow.
   const resize=new ResizeObserver(()=>{
     const overflow=list.scrollHeight>list.clientHeight;
     list.classList.toggle('has-overflow',overflow);
+    list.classList.toggle('scroll-edge',overflow);
     if(overflow)list.tabIndex=0;
     else list.removeAttribute('tabindex');
   });
@@ -126,13 +127,8 @@ export function compactPanel(ctx,{entryList,dashboardCard,editor}) {
     footer.replaceChildren();
     list.replaceChildren(content());
     footer.hidden=!footer.childElementCount;
-    if(view.kind==='active'){
-      resize.observe(list);
-      resize.observe(list.firstElementChild);
-    }else{
-      list.classList.remove('has-overflow');
-      list.removeAttribute('tabindex');
-    }
+    resize.observe(list);
+    resize.observe(list.firstElementChild);
     return same;
   }
   return {root,create,list,draw,read,syncHeader,needsRead,

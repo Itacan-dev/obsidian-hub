@@ -25,6 +25,15 @@
 .sample-type small { color:var(--muted); }
 .lab .examples > .row { overflow:auto; padding:2px; }
 .dialog .lab-form { display:grid; gap:var(--s3); }
+#scrollbar-specimen {grid-template-columns:minmax(0,1fr);}
+#scrollbar-specimen ol {margin:0;min-inline-size:0;padding:var(--s2);list-style:inside decimal;overflow:auto;}
+#scrollbar-specimen .observations {block-size:8rem;scrollbar-gutter:stable;}
+#scrollbar-specimen .observations li {padding-block:var(--list-row-padding);}
+#scrollbar-specimen .button {justify-self:start;}
+#scrollbar-specimen .survey {min-inline-size:0;block-size:10rem;padding:var(--s3);overflow:auto;}
+#scrollbar-specimen .survey > * + * {margin-block-start:var(--s3);}
+#scrollbar-specimen .survey > p {white-space:nowrap;inline-size:max-content;}
+#scrollbar-specimen .survey-dates {display:flex;gap:var(--s4);list-style:none;white-space:nowrap;}
 @media(max-width:720px) {
   .specimens { grid-template-columns:minmax(0,1fr); gap:var(--s2); }
   .mast nav { margin-inline-start:0; }

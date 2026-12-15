@@ -41,7 +41,7 @@ function available(node) {
 export function menu(anchor, items, {name, event, resolveFocus, fallback} = {}) {
   dismissActive?.();
   if (!available(anchor)) return;
-  const list = el('div','action-menu');
+  const list = el('div','action-menu scrollport scroll-measure scroll-vertical');
   list.popover = 'auto';
   list.setAttribute('role','menu');
   const dialog = anchor.closest('dialog');

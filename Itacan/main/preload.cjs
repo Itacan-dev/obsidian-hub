@@ -10,6 +10,24 @@ function droppedFiles(files) {
     {name:file.name,bytes:new Uint8Array(await file.arrayBuffer())}));
 }
 contextBridge.exposeInMainWorld('itacan', {
+  onScrollbarPolicy:handler=>{
+    let closed = false, current;
+    function deliver(value) {
+      if (value !== 'auto' && value !== 'always') value = 'native';
+      if (closed || value === current) return;
+      current = value;
+      handler(value);
+    }
+    const listener = (_event,value) => deliver(value);
+    ipcRenderer.on('scrollbar-policy',listener);
+    // A live change can overtake the initial read.
+    const initial = value => { if (!current) deliver(value); };
+    call('scrollbar-policy').then(initial,() => initial('native'));
+    return () => {
+      closed = true;
+      ipcRenderer.removeListener('scrollbar-policy',listener);
+    };
+  },
   statisticsNotes: id => call('statistics-notes',id),
   work: id => call('work-read', id),
   explorerPlanRelevance: (id,workspace) => call('explorer-plan-relevance',id,workspace),

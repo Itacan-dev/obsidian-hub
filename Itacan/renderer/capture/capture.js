@@ -6,14 +6,14 @@ export { inbox } from './inbox.js';
 
 export function quickAdd(ctx) {
   const body = el('div','capture-form');
-  const editor = el('div','capture-editor');
+  const editor = el('div','capture-editor scrollport scroll-measure scroll-vertical scroll-edge');
   const input = el('textarea','text-input'); input.setAttribute('aria-label','Capture text');
   input.value=ctx.capture.text(); editor.append(input);
   input.placeholder = 'Start typing…';
   const actions=captureTiles(1,kind=>run(async ()=>{
     if(await fileCapturedText(ctx,kind,[{text:input.value}],true))input.value='';
   }));
-  const files = el('div','capture-files');
+  const files = el('div','capture-files scrollport scroll-measure scroll-vertical');
   const feedback = el('small','muted'); feedback.setAttribute('role','status');
   let busy = false;
   const records = () => ctx.capture.files();

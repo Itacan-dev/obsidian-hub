@@ -23,8 +23,8 @@ export async function planPicker(ctx, plan, relink, addLocal) {
   search.placeholder = 'Search';
   const trail = el('nav','plan-picker-path');
   trail.setAttribute('aria-label','Folder path');
-  const list = el('div', 'picker-list');
-  const review = el('details', 'plan-review');
+  const list = el('div', 'picker-list scrollport scroll-edge');
+  const review = el('details', 'plan-review scrollport scroll-edge scroll-measure scroll-vertical');
   body.prepend(tabs.element);
   body.append(trail, list, review);
 

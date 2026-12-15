@@ -16,7 +16,7 @@ export function progressPanel(ctx,owner) {
     return progressEditor(ctx,localDay(),null,{current:owner,chooseDay:true});
   })});
   const body=el('div','progress-body'),plot=el('div','progress-plot'),summary=el('small','progress-summary muted');
-  const list=el('div','progress-reports scroll-body');
+  const list=el('div','progress-reports scroll-body scrollport scroll-edge');
   list.setAttribute('role','region');list.setAttribute('aria-label','Progress reports');
   const heat=createHeatmap(day=>dailyReport(ctx,day,owner));
   plot.append(heat.root);

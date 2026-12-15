@@ -47,6 +47,7 @@
 :root[data-text-size="Extra large"] { font-size: 19px; }
 
 /* CodeMirror owns its caret blink inside the editor. */
+:root[data-motion="Reduced"] .cm-scroller.scrollport {transition:none!important;}
 @scope (:root[data-motion="Reduced"]) to (.cm-editor) {
   :scope, :scope::before, :scope::after, *, ::before, ::after {
     animation: none !important;
@@ -58,6 +59,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  :root[data-motion="System"] .cm-scroller.scrollport {transition:none!important;}
   @scope (:root[data-motion="System"]) to (.cm-editor) {
     :scope, :scope::before, :scope::after, *, ::before, ::after {
       animation: none !important;

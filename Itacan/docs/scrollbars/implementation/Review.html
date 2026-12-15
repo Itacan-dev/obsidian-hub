@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Itacan · Scrollbar review</title>
+<style>
+  :root {color-scheme:light; font:16px/1.5 system-ui,sans-serif; background:#f6f5f2; color:#232322}
+  * {box-sizing:border-box}
+  body {margin:0 auto; max-width:1100px; padding:2rem clamp(14px,4vw,48px) 4rem}
+  header {border-top:3px solid; padding-top:.7rem; display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap}
+  h1 {font-size:clamp(2rem,4vw,3rem); letter-spacing:-.04em; line-height:1.12; margin:2rem 0 1rem}
+  h2 {font-size:1.15rem; margin:2rem 0 .6rem}
+  p {margin:.3rem 0 1rem; max-width:75ch; color:#51504c}
+  header,figcaption,footer {font-size:.875rem}
+  a {color:inherit; text-underline-offset:3px}
+  fieldset {border:0; margin:1.25rem 0 .35rem; padding:0; display:flex; gap:5px; flex-wrap:wrap}
+  legend {position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden}
+  label {position:relative; cursor:pointer; padding:.45rem 1rem; border:1px solid #a9a8a4; border-radius:5px; font-size:.94rem}
+  input {position:absolute; width:1px; height:1px; opacity:0}
+  label:has(:checked) {background:#232322; color:white; border-color:#232322}
+  label:has(:focus-visible),a:focus-visible {outline:3px solid #2260ba; outline-offset:3px}
+  .pair {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem}
+  figure {margin:0; min-width:0}
+  figcaption {margin:0 0 .45rem; display:flex; justify-content:space-between; gap:.3rem}
+  .clip {display:flex; justify-content:flex-end; overflow:hidden; max-width:457px}
+  .clip img {flex:none; display:block; width:300%; max-width:1367px; height:auto}
+  .plots {display:grid; gap:1rem; grid-template-columns:repeat(3,minmax(0,1fr))}
+  .plots img {width:100%; display:block}
+  footer {border-top:1px solid #bbb9b3; padding-top:1rem; margin-top:2rem; display:flex; flex-wrap:wrap; gap:1.3rem}
+  @media(max-width:850px){.pair,.plots{grid-template-columns:1fr}.plots img{max-width:420px}figure{max-width:457px}}
+</style>
+<header><strong>Itacan / Standalone</strong><span>Windows · 100% scale · 15 December 2026</span></header>
+<main>
+<h1>Scrollbar review</h1>
+<p>These are captures from the running application. Compare the right edge of Tasks in both themes. Open a full image to see the neighboring Calendar and Plan panels at the original scale.</p>
+<fieldset>
+  <legend>Captured state</legend>
+  <label><input type="radio" name="state" value="rest">At rest</label>
+  <label><input type="radio" name="state" value="visible">Inside list</label>
+  <label><input type="radio" name="state" value="hover" checked>Thumb hover</label>
+  <label><input type="radio" name="state" value="held">Pressed</label>
+  <label><input type="radio" name="state" value="drag">Drag outside</label>
+</fieldset>
+<p id="reading" aria-live="polite">7 px · The face grows inward. The outer 6 px stay clear.</p>
+<div class="pair">
+  <figure data-scheme="light"><figcaption><strong>Classic Light</strong><a href="light-hover.png">Full light image ↗</a></figcaption>
+    <div class="clip"><img alt="Tasks in Classic Light with the thumb hovered" src="light-hover.png"></div></figure>
+  <figure data-scheme="dark"><figcaption><strong>Classic Dark</strong><a href="dark-hover.png">Full dark image ↗</a></figcaption>
+    <div class="clip"><img alt="Tasks in Classic Dark with the thumb hovered" src="dark-hover.png"></div></figure>
+</div>
+<h2>Horizontal scrolling</h2>
+<p>In the annual Progress view the thumb grows upward from the same 6 px inset.</p>
+<div class="plots">
+  <figure><figcaption>Inside plot · 4 px</figcaption><a href="horizontal-visible.png"><img alt="Ordinary horizontal thumb" src="horizontal-visible.png"></a></figure>
+  <figure><figcaption>Thumb hover · 7 px</figcaption><a href="horizontal-hover.png"><img alt="Hovered horizontal thumb" src="horizontal-hover.png"></a></figure>
+  <figure><figcaption>Pressed · 7 px</figcaption><a href="horizontal-held.png"><img alt="Pressed horizontal thumb" src="horizontal-held.png"></a></figure>
+</div>
+</main>
+<footer><a href="dark-always.png">Always visible</a><a href="desk-files.png">Files</a><a href="desk-reading.png">Document Desk</a><a href="results.json">Measurements</a><a href="../README.md">Implementation record</a></footer>
+<script>
+  const notes={
+    rest:'0 px · No thumb is visible. The allocated space stays in place.',
+    visible:'4 px · Moving into the list reveals the ordinary thumb.',
+    hover:'7 px · The face grows inward. The outer 6 px stay clear.',
+    held:'7 px · The pressed thumb uses the strongest neutral tone.',
+    drag:'7 px · The pointer is beyond the panel. The list has moved 383 px and the thumb remains pressed.'
+  }
+  function show(){
+    const option=document.querySelector('input:checked')
+    document.getElementById('reading').textContent=notes[option.value]
+    for(const frame of document.querySelectorAll('[data-scheme]')){
+      const file=frame.dataset.scheme+'-'+option.value+'.png'
+      frame.querySelector('a').href=file
+      const image=frame.querySelector('img')
+      image.src=file
+      image.alt=frame.querySelector('strong').textContent+' Tasks, '+option.parentElement.textContent
+    }
+  }
+  document.querySelector('fieldset').addEventListener('change',show)
+  show()
+</script>
+</html>

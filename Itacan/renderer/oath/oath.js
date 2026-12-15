@@ -139,7 +139,7 @@ async function activeDialog(ctx,oath) {
   const body=el('div','oath-form');
   const heading=el('strong','',conditions[oath.condition]);
   const status=el('p','muted');
-  const list=el('div','oath-tasks');
+  const list=el('div','oath-tasks scrollport scroll-measure scroll-vertical');
   const actions=el('div','actions');
   body.append(heading,status,list,actions);
   function changed(operation,data={}) { return operation({id:oath.id,...data}); }
@@ -201,7 +201,7 @@ async function activeDialog(ctx,oath) {
 }
 
 function dueChoices(ctx) {
-  const root=el('section','oath-due');
+  const root=el('section','oath-due scrollport scroll-measure scroll-vertical');
   root.setAttribute('aria-label','Scheduled Plans ready');
   let displayed;
   function refresh() {

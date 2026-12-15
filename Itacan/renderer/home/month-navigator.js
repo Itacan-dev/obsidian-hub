@@ -11,7 +11,7 @@ const date=day=>new Date(day+'T00:00:00Z');
 // Only a month being explored independently can override the Agenda's actual anchor.
 // The focus stop is local to the grid. It never selects an Agenda day on its own.
 export function monthNavigator(jump,changed){
-  const root=el('nav','month-navigator');
+  const root=el('nav','month-navigator scrollport scroll-edge scroll-measure scroll-vertical');
   root.setAttribute('aria-label','Month navigator');
   const bar=el('div','month-bar'),heading=el('h3','type-section');
   const previous=quietIconCommand('Previous month','previousPeriod',()=>browse(-1));
@@ -51,7 +51,7 @@ export function monthNavigator(jump,changed){
     const style=getComputedStyle(content);
     // Keep at least 22 body em for the Agenda, plus its actual scrollbar.
     const minimum=22*parseFloat(style.fontSize)+gutter;
-    const needed=root.getBoundingClientRect().width+2*parseFloat(style.columnGap)+
+    const needed=root.getBoundingClientRect().width+parseFloat(getComputedStyle(root).marginInlineEnd)+2*parseFloat(style.columnGap)+
       parseFloat(style.getPropertyValue('--calendar-rule-width'))+minimum;
     const narrow=content.clientWidth<needed;
     if(stacked!==narrow){

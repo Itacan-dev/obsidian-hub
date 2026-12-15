@@ -1,6 +1,7 @@
 import { build } from 'esbuild';
 import { cp, mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import { iconNames } from '../renderer/ui/icon-names.mjs';
+import { buildScrollbarPolicy, releaseScrollbarPolicy } from './scrollbar-policy.mjs';
 
 // Catch a typo even when its feature is closed, before replacing the previous build.
 const iconModules = new Set(await readdir('node_modules/lucide/dist/esm/icons'));
@@ -11,12 +12,13 @@ for (const [intent, name] of Object.entries(iconNames)) {
 }
 
 const out = 'build/app';
+await releaseScrollbarPolicy(out);
 await rm(out, { recursive: true, force: true });
 await mkdir(out + '/public', { recursive: true });
 const { name, productName, version, main, description } = JSON.parse(await readFile('package.json', 'utf8'));
 await writeFile(out + '/package.json', JSON.stringify({ name, productName, version, main, description }, null, 2));
 await Promise.all([
-  cp('main', out + '/main', { recursive: true }),
+  cp('main', out + '/main', { recursive: true }).then(() => buildScrollbarPolicy(out + '/main')),
   cp('contracts', out + '/contracts', { recursive:true }),
   cp('examples/Field Library', out + '/examples/Field Library', { recursive:true }),
   cp('node_modules/pdfjs-dist/build/pdf.worker.min.mjs',out+'/public/pdf/pdf.worker.min.js'),

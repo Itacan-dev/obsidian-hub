@@ -115,8 +115,8 @@ export async function settingsDialog(ctx,initial='Appearance') {
   // A damaged device file must not prevent use of the portable settings or library switch.
   await loadDevice().catch(()=>{});
   const body=el('div','settings-panel');
-  const nav=el('nav','settings-navigation');nav.setAttribute('aria-label','Settings sections');
-  const panel=el('section','settings-page');panel.tabIndex=-1;
+  const nav=el('nav','settings-navigation scrollport scroll-measure scroll-vertical');nav.setAttribute('aria-label','Settings sections');
+  const panel=el('section','settings-page scrollport');panel.tabIndex=-1;
   body.append(nav,panel);
   const controls=new Map(),fields=new Map(),pending=new Map(),failures=new Map();
   let page,section,switching=false,tail=Promise.resolve();

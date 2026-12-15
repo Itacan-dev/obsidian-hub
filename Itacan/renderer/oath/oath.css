@@ -23,6 +23,8 @@
 .oath-seal {display:grid;place-items:center;align-self:stretch;padding-inline-end:var(--s4);border-inline-end:var(--separator-width) solid var(--accent-indicator);color:var(--accent-text);}
 .oath-pledge p {font:italic 1.15rem/1.5 var(--baskervville);overflow-wrap:anywhere;}
 .oath-due { display:grid; gap:var(--s2); }
+:root[data-scrollbars] .oath-tasks.scroll-y:not(.scroll-native) {padding-inline-end:calc(var(--s2) - var(--scrollbar-extra));}
+:root[data-scrollbars] #capture-bar .oath-due.scroll-y:not(.scroll-native) {padding-inline-end:calc(var(--s3) - var(--scrollbar-extra));}
 .oath-due[hidden] {display:none;}
 .oath-due-row { display:flex; align-items:center; flex-wrap:wrap; gap:var(--s2); }
 .oath-due-row strong { flex:1 1 100%; }

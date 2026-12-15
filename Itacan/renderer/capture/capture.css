@@ -11,6 +11,20 @@
 }
 .capture-editor,.capture-files,.inbox-detail {display:grid;align-content:start;gap:var(--related-gap);min-width:0;min-height:0;overflow:auto;}
 .capture-editor textarea {height:var(--capture-input-height);resize:none;}
+:root[data-scrollbars] .capture-form {
+  margin-inline-end:calc(-1 * var(--dialog-inline-inset));
+  padding-inline-end:calc(var(--dialog-inline-inset) + var(--s1));
+}
+.capture-editor {--scroll-edge:calc(var(--dialog-inline-inset) + var(--s1));}
+:root[data-scrollbars] .capture-files.scroll-y:not(.scroll-native) {
+  padding-inline-end:calc(var(--s2) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .inbox-detail.scroll-y:not(.scroll-native) {
+  padding-inline-end:calc(var(--s3) - var(--scrollbar-extra));
+}
+:root[data-scrollbars] .capture-reader.prose:not(.scroll-native) {
+  padding-inline-end:calc(var(--s4) - var(--scrollbar-extra));
+}
 .capture-form > .button {width:100%;min-height:44px;}
 .capture-form > [role=status]:empty {display:none;}
 .capture-files {border:var(--capture-frame);padding:var(--s2);}
@@ -47,6 +61,14 @@
 }
 .inbox-item-title {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
 .inbox-row > .icon {grid-row:span 2;align-self:center;}
+/* As in Files, move the target boundary into the existing row inset.
+   The title, timestamp, leading icon and frame stay in place. */
+:root[data-scrollbars] .inbox-list.scroll-y:not(.scroll-native) {
+  padding-inline-end:var(--scrollbar-clearance);
+}
+:root[data-scrollbars] .inbox-list.scroll-y:not(.scroll-native) > .inbox-row {
+  padding-inline-end:calc(var(--s3) - var(--scrollbar-clearance) - var(--scrollbar-extra));
+}
 .inbox-row time {font:var(--type-meta);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;}
 .inbox-row[aria-pressed=true] {background:var(--tint);color:var(--accent-text);}
 .dialog:has(.capture-reader) {--dialog-width:760px;--dialog-height:620px;}

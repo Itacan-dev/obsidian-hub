@@ -24,7 +24,7 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
   const inlineTitle = el('div','reading-title',name);
   inlineTitle.setAttribute('aria-hidden','true');
   const actions = el('div', 'actions');
-  const preview = el('article', 'prose');
+  const preview = el('article', 'prose scrollport scroll-measure scroll-vertical');
   const source = el('div', 'source');
   let editor;
   let disposed = false;
@@ -152,7 +152,10 @@ export function documentView(buffer, pane, { openNote, anchor, position, changed
     source.hidden = !editing;
     preview.hidden = editing;
     if (editing) {
-      if (!editor) editor=makeEditor(source,buffer,position.selection,editing==='live',follow);
+      if (!editor) {
+        editor=makeEditor(source,buffer,position.selection,editing==='live',follow);
+        editor.scrollDOM.classList.add('scrollport','scroll-measure','scroll-vertical');
+      }
       else if ((editing==='live')!==editorIsLive) setPresentation(editor,buffer,editing==='live',follow);
       editorIsLive=editing==='live';
     }

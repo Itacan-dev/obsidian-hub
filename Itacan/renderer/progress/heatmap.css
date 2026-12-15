@@ -28,6 +28,9 @@
   gap:var(--s1) var(--label-gap);overflow-x:auto;overflow-y:hidden;padding-block:var(--s1);
   justify-content: safe center;
 }
+/* Keep the last row's padding and the report list origin when the bottom
+   lane is thicker than the native strip it replaces. */
+:root[data-scrollbars] .heatmap.scrollport.scroll-x:not(.scroll-native) {margin-block-end:calc(-1 * var(--scrollbar-extra));}
 .heatmap[data-period="annual"] > * {
   --square-side:clamp(var(--annual-square-min),
     calc((100cqi - var(--weekday-width) - var(--label-gap) - (var(--heat-columns) - 1) * var(--annual-square-gap)) / var(--heat-columns)),

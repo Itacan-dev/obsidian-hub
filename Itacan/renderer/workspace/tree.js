@@ -38,6 +38,8 @@ export function fileTree(ctx, workspace, {
   filter.placeholder = 'Filter files...';
   filter.setAttribute('aria-label','Filter workspace files and folders by name');
   const tree = el('div','tree-rows');
+  // Only the Desk supplies a dedicated inset outside the tree controls.
+  if (!foldersOnly) tree.classList.add('scrollport','scroll-measure','scroll-vertical');
   tree.setAttribute('role','tree');
   tree.setAttribute('aria-label',label);
   const header = foldersOnly ? button('',()=>ctx.openFolder(workspace,{workspace}),{

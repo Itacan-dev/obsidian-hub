@@ -4,6 +4,27 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust scrollbars
+
+Edit the `:root` block at the top of [renderer/ui/scrollbar.css](../renderer/ui/scrollbar.css) for both axes. The [approved values](scrollbars/approval.md) apply to all eligible scrollports. A change to the shared convention needs product review. No appearance preference or per-theme dimension table is involved.
+
+| Property | Initial value | What to check |
+|---|---|---|
+| `--scrollbar-thumb` | 4px | Ordinary visible face. |
+| `--scrollbar-thumb-over` | 7px | Direct thumb hover and held face. Width changes immediately. There is no width duration. |
+| `--scrollbar-target` | 16px | Full native lane including transparent pixels. Test both vertical width and horizontal height. |
+| `--scrollbar-inset` | 6px | Keep this many pixels clear at the outside edge in every state. The remaining inner mask is target minus inset minus face. It must be nonnegative. |
+| `--scrollbar-min-length` | 24px | Lower bound along the travel axis. The controller reads the same pixel value for short measured viewports. |
+| `--scrollbar-ink` | `var(--control-line)` | Ordinary Light / Dark `#888888` / `#797979`. |
+| `--scrollbar-over-ink` | `var(--muted)` | Hover `#666666` / `#a0a0a0`. |
+| `--scrollbar-held-ink` | Equal sRGB mix of `--muted` and `--ink` | Press and drag `#444444` / `#c0c0c0`. Check the [theme roles](../renderer/ui/themes.css) on all backings, independently of accent. |
+| `--scrollbar-in` and `--scrollbar-out` | 100ms and 150ms | Linear reveal and fade. The [effective motion rules](../renderer/ui/foundations.css) remove both transitions when reduced. |
+| `--scrollbar-hold-ms` | 650 | Unitless milliseconds after the last movement or native scroll end. [The controller](../renderer/ui/scrollbar.js) reads it on configuration. Reload after editing. |
+
+Cap radius is half the face width. Corner radii include the masks. Keep native track and corner clear and buttons absent. The minimum clear gap outside a target derives from half the difference between `--command-compact-min` and the lane. At 24 and 16 px this is 4 px. `--scrollbar-native` and `--scrollbar-extra` are measured outputs. Never set them manually. For an eligible panel change the local `--scroll-edge` allocation at its [layout owner](scrollbars/README.md), then recheck content positions and full target rectangles.
+
+Rebuild and inspect **Components → Scrollbars** in the [developer lab](design-system.md#laboratory-development). Test direct press, drag out, track clicks, keyboard, short and long content, both axes and both Classic schemes. Repeat [production checks](scrollbars/README.md#verification) for the affected families and review the native exceptions before changing the lane.
+
 ### Adjust checkboxes
 
 Use [checkbox.css](../renderer/ui/checkbox.css) for common drawing and [field.js](../renderer/ui/field.js) for native targets. [CHECK-01–05](ui-conventions.md#global-checkboxes) · [Evidence](checkboxes/verification/README.md)
