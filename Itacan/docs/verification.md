@@ -1,6 +1,14 @@
 # Itacan verification
 
+**Compact Home Plan · 15 December 2026.** [Production review](compact-plan-implementation/README.md) · [Actual-size gallery](compact-plan-implementation/Review.html) · [CP-01 B and CP-02 A](compact-plan-implementation/decisions.md). Run `node scripts/build.mjs`, `node --test test/*.test.mjs` and `node test/compact-plan.desktop.mjs` from Itacan. Append `--evidence` to the last command to regenerate the captures and measurements in the implementation folder. Check both day outcomes with and without tomorrow, stale triggers, protected access, handoff, keyboard return, body overflow and header transitions. The [earlier investigation](compact-plan-investigation/Review.md) remains dated evidence.
+
+**Adaptive task associations · 15 December 2026.** [Production comparisons](task-association-routes/implementation/Review.html) · [Decision coverage, timings and limitations](task-association-routes/implementation/README.md) · [Regression results](task-association-routes/implementation/evidence/regressions.json). From `Itacan` build with `node scripts/build.mjs`. Run `node docs/task-association-routes/implementation/regression.mjs` for the domain suite, desktop regressions and two-theme captures. Run `node test/task-association-performance.mjs docs/task-association-routes/implementation/evidence/performance.json` separately, then the [assembly and verification steps](task-association-routes/implementation/README.md#reproduction). Preserve the earlier investigation and its fixed source manifest.
+
 **Global checkboxes · local candidate.** [Implementation gallery](checkboxes/verification/Review.html) · [Batch evidence, reproduction and limits](checkboxes/verification/README.md) · [Approved scope](checkboxes/approval.md). Run `node docs/checkboxes/verification/verify.mjs` to validate the retained results. Native Windows high contrast and focused activation with Narrator passed. Spoken wording and final owner acceptance remain open.
+
+**[Unequal-row visual trial](workspaces-refinement/row-trial/README.md).** Run the focused Workspaces test after rebuilding. It changes each row independently and checks the card and expansion calculations. The earlier review below records equal rows.
+
+**Workspaces refinement · local candidate.** [Batch checks](workspaces-refinement/implementation-plan.md) · [Evidence and qualifications](workspaces-refinement/implementation/README.md). Run `npm test` and `npm run test:desktop`, then `node test/workspaces.desktop.mjs`, `node test/calendar.desktop.mjs`, `node test/design-appearance.desktop.mjs` and `node test/design-lab.desktop.mjs`. The focused test uses a disposable library for geometry, modifier latching, cancellation, one persistence revision and partial wheel transfer. On Windows use the canonical long temp path for TMP and TEMP if interrupted-writer fixtures time out matching paths. Recheck the [manual dimensions](ui.md#adjust-the-phase-51-dashboard), both themes, all three dashboards and independent desk before acceptance.
 
 **[Document Desk closure](document-desk-refinement/closure/README.md) · publication pending.** [Final series and fingerprints](document-desk-refinement/closure/verification.json) · [Initial preference](document-desk-refinement/closure/promotion.json) · [Working session](document-desk-refinement/closure/session.json) · [Final gallery](document-desk-refinement/closure/Gallery.html). After rebuilding run `node test/desk-default.desktop.mjs`, `node test/desk-session.desktop.mjs` and `node docs/document-desk-refinement/closure/verify.cjs`. The promotion fixture launches the ordinary development command on Windows. Run it separately from tests that require an uninterrupted build directory.
 
@@ -52,7 +60,7 @@ Product approved the final presentation, constrained navigation and reference di
 
 ## Phase 7.3 Destinations and task editing
 
-Product approved the final presentation, the 680 × 680 px destination reference and the 560 px task editor. The original task, destination, recovery and permission results and their accessibility qualifications continue to apply. The compact Plan horizontal scrollbar is recorded for later responsive verification. [Final Phase 7.3 approval and evidence](phase-7/implementation-7-3/refinement/README.md)
+Product approved the final presentation, the 680 × 680 px destination reference and the 560 px task editor. The original task, destination, recovery and permission results and their accessibility qualifications continue to apply. The earlier compact Plan horizontal scrollbar was rechecked with the [compact implementation](compact-plan-implementation/README.md). [Final Phase 7.3 approval and evidence](phase-7/implementation-7-3/refinement/README.md)
 
 ## Phase 7.2 Desk and editor
 

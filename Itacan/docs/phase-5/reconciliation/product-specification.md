@@ -113,7 +113,7 @@ The **only** main panel header icon buttons are quiet Lucide `plus` (creation, w
 | Panel | Main center region | Main right region |
 |---|---|---|
 | Calendar | Contextual **Back to today** only when away from calculated default | Expand/collapse |
-| Plan | **Planner** (retain for now, readily removable) | Plus; expand/collapse |
+| Plan | **Planner** on expansion only under [CP-01 B / CP-02 A](../../compact-plan-implementation/decisions.md) | Plus; expand/collapse |
 | Tasks | None | Plus; expand/collapse |
 | Workspaces | None | Plus (Project creation only); expand/collapse |
 | Progress | None for compact; year-navigation placement in expanded to be calibrated | Plus (report creation); expand/collapse |
@@ -134,7 +134,7 @@ Every compact and expanded main dashboard panel has a horizontal separator immed
 
 ## B3. Workspaces subheader
 
-The panel title is **Workspaces**, with its globally meaningful identity icon. Projects and Resources are separate text-only section headings. Move Active / Future / Shelved (with counts) to the right of the Projects subheader because they filter Projects, not Resources. Preserve existing single-selection fill and choice semantics. Retain the Resources disclosure at the right of its own heading. Introduce the necessary vertical room through coordinated dashboard sizing, not a taller isolated Workspaces panel. The Planner remains a centered Plan header action for now; its possible future removal must not require rewriting the header.
+The panel title is **Workspaces**, with its globally meaningful identity icon. Projects and Resources are separate text-only section headings. Move Active / Future / Shelved (with counts) to the right of the Projects subheader because they filter Projects, not Resources. Preserve existing single-selection fill and choice semantics. Retain the Resources disclosure at the right of its own heading. Introduce the necessary vertical room through coordinated dashboard sizing, not a taller isolated Workspaces panel. The optional center holds Planner only while Plan is expanded. Compact Home keeps the title, plus and Expand.
 
 ---
 
@@ -222,7 +222,7 @@ Expanded Tasks uses the full available panel width (no arbitrary max-width cente
 
 ## C4. Plan
 
-Preserve the actual prototype's expanded three-column composition: **Earlier | selected/current date | Later**. Central region substantially wider than the two equal-width side regions; clear adjustable proportions, minima and spacing, independent scrolling. Earlier and Later show compact existing Plan entries; central region displays selected/current Plan card(s) according to the established chronological browser. Ordinary expansion retains the current compact object centrally. Earlier/Later navigation and historical/scheduled snapshot semantics belong to the Plan feature, not the host. Recover prototype anatomy/status/actions; reconcile with D4's revised lifecycle. Do not replace it with a vertical Earlier/Current/Upcoming stack or resurrect Days mode. The centered Planner and right-side plus remain for now. Plus follows the ordinary new-Plan rules for today rather than implicitly changing the date based on a browsed historical card; Planner's footer date has its own explicit creation context.
+Preserve the actual prototype's expanded three-column composition: **Earlier | selected/current date | Later**. Central region substantially wider than the two equal-width side regions; clear adjustable proportions, minima and spacing, independent scrolling. Earlier and Later show compact existing Plan entries; central region displays selected/current Plan card(s) according to the established chronological browser. Ordinary expansion retains the current compact object centrally. Earlier/Later navigation and historical/scheduled snapshot semantics belong to the Plan feature, not the host. Recover prototype anatomy/status/actions; reconcile with D4's revised lifecycle. Do not replace it with a vertical Earlier/Current/Upcoming stack or resurrect Days mode. The expanded header retains Planner and plus. [Compact Home decisions](../../compact-plan-implementation/decisions.md) govern execution, the finished preview and today’s remaining starts. Plus follows the ordinary new-Plan rules for today rather than implicitly changing the date based on a browsed historical card; Planner's footer date has its own explicit creation context.
 
 ## C5. Calendar — Appendix A governs
 
