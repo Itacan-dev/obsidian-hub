@@ -98,7 +98,7 @@ export function panelExpansion(grid,entries) {
     let slot,release,toGap;
     let focus;
     if(previous){
-      restore.push(previous.setExpanded?.(false));
+      restore.push(previous.setExpanded?.(false,{switching:!!next}));
       delete previous.root.dataset.expanded;
       focus=header(previous,false);
       if(continuousClose){

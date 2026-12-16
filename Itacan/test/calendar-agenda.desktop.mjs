@@ -319,10 +319,10 @@ async function mixed(){
     passed('Exact historical and live same-ID routing, active appointment, assigned Tokyo date, timed and all-day occurrence routes and return focus');
     for(const name of ['Shoreline','Research']){
       await scroll(0);await button(name).click();await button('Expand Files').click();await motionDone();
-      assert.deepEqual(await destinations(),['Files','Tasks','Progress']);
+      assert.deepEqual(await destinations(),['Files','Tasks',name==='Shoreline'?'Roadmap':'Progress']);
       await button('Home').click();await body.waitFor();await settle();assert.ok(!await back.isVisible());assert.ok(await position()>0);
     }
-    passed('Unchanged Project and Resource switch strips and fresh Home default');
+    passed('Distinct Project and Resource switch strips and fresh Home default');
     const cdp=await page.context().newCDPSession(page);
     const changeZone=async timezoneId=>{
       await cdp.send('Emulation.setTimezoneOverride',{timezoneId});

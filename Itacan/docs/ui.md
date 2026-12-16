@@ -4,6 +4,19 @@ Start with the [convention registry](ui-conventions.md) to check scope and appro
 
 ## Manual adjustments
 
+### Adjust Project Roadmap
+
+Start with the [renderer gallery](roadmap/Review.html). The dashboard grid and `panelHeader` own the outer dimensions, header and actions. Local values below live in [renderer/roadmap](../renderer/roadmap/). Rebuild with `node scripts/build.mjs` and repeat the [Roadmap checks](roadmap/README.md#verification) after changes.
+
+| Adjust | Edit point and check |
+|---|---|
+| Starters and connector | [compact.css](../renderer/roadmap/compact.css) sets `--rm-starter-width`, `--rm-start-row`, `--rm-symbol-track` and `--rm-stem-ink`. The two `.rm-sign` pseudo-elements stop at the outline. Check both trailing plus signs and the centered group with four preview rows. |
+| Point budget and preview | [compact.js](../renderer/roadmap/compact.js) owns `pointBudget` (5), `previewBudget` (4) and `sequence`. Adjust `--rm-point-height` and `--rm-preview-height` together with the Compact density override. Keep the current phase and next pending milestone reachable during disclosure. |
+| Reversible motion | Edit `--rm-disclosure` (190 ms) and `--rm-fade` (120 ms) on `.roadmap-panel`. `--rm-travel` takes the host curve. Check [effective reduction and the local exception](ui-conventions.md#project-roadmap). The 220 ms host remains shared. |
+| Timeline geometry | [timeline.css](../renderer/roadmap/timeline.css) owns `--rm-rail`, `--rm-row`, `--rm-axis`, `--rm-lane`, `--rm-bar`, `--rm-min-bar` and the 720 / 510 px rail overrides. `--rm-range-gap` reserves clearance on the caption line only. Check both edges of every date track against the activity strip. |
+| Colour and collisions | Edit both theme palettes `--rm-phase-0` through `--rm-phase-7` and [phaseHues](../renderer/roadmap/timeline-geometry.js) together. The same file owns `captionLanes`, `captionGap`, `markerGap` and `maxCaption`. [timeline.js](../renderer/roadmap/timeline.js) owns `minimumTickSpacing`, `scales` and the 5 CSS px `gestureThreshold`. |
+| History and editors | [history.css](../renderer/roadmap/history.css) controls `--rm-history-rail`, `--rm-history-gap`, `--rm-history-row-gap`, `--rm-history-day-gap` and the 39rem stacking point. [history.js](../renderer/roadmap/history.js) owns `pageSize` (50). Use [editors.css](../renderer/roadmap/editors.css) for date tracks and anchored detail. Keep native fields and the shared dialog footer. |
+
 ### Adjust scrollbars
 
 Edit the `:root` block at the top of [renderer/ui/scrollbar.css](../renderer/ui/scrollbar.css) for both axes. The [approved values](scrollbars/approval.md) apply to all eligible scrollports. A change to the shared convention needs product review. No appearance preference or per-theme dimension table is involved.
@@ -393,7 +406,7 @@ Change the theme's default action and its hover fill together with `--on-accent`
 | Date states and dot | `.month-date[aria-current=date].quiet` uses the accent indicator outline and accent text. The viewed date takes the shared primary fill, including when both dates coincide. Preserve the inset `:focus-visible` ring. `--month-dot` controls both dimensions and label clearance. The occupied pseudo-element sits `--s1` from the bottom and uses muted or on-accent ink. Test Today, viewed, focused and empty separately. |
 | Combined placement and divider | On `.calendar-content`, `justify-content:center` balances spare width. Trial `start`, then clear it. `--calendar-space` uses `--s5` on both sides of `.calendar-divider`. Its `--calendar-rule-width` comes from `--separator-width` and its color from `--line`. The stacked row gap is `--s2`. |
 | Stacking and disclosure | [fit and arrange](../renderer/home/month-navigator.js) compare measured content with the navigator, both gaps, rule, scrollbar and 22 times the actual body font size. Adjust that last allowance to change minimum readable Agenda space. The local `opened` flag starts false. `[data-stacked]` places the month above the list. Its 50% height ceiling, sticky bar and overflow are in the same stylesheet. Test both sides of the measured threshold, keyboard focus and repeated widening. [Renderer checks](../test/calendar-month.desktop.mjs) · [Trial results](calendar-refinement/cal-4/README.md) |
-| Compact monthly Progress | [Adjust the progress heatmap](#adjust-the-progress-heatmap) covers the common Home, Project and Resource sizing formula, weekday line, report summary and day states. [Four, five and six weeks](monthly-progress/README.md) |
+| Compact monthly Progress | [Adjust the progress heatmap](#adjust-the-progress-heatmap) covers the common Home and Resource sizing formula, weekday line, report summary and day states. [Four, five and six weeks](monthly-progress/grouped/README.md) · [Project history](#adjust-project-roadmap) |
 | Annual width and square limits | In [heatmap.css](../renderer/progress/heatmap.css), `.heatmap[data-period="annual"]` fills the plot and supplies its inline size. Its direct-child `--square-side` calculation starts with `100cqi` (the plot’s content width), subtracts the weekday lane, label gap and inter-column gaps, then divides by the actual week-column count. For a smaller centered plot, set `--annual-square-max` to a length such as `20px`. Restore `none` for full width. `--annual-square-min` sets the 9 px floor. |
 | Annual alignment and gaps | In the same annual selector, `justify-content: safe center` centers the weekday lane, month labels and days together. When the grid overflows it starts at the scroll origin. `--annual-square-gap` sets both row and column gaps (1 px). `--weekday-width` and `--label-gap` control the weekday lane separately. |
 | Report-list clearance | In [progress.css](../renderer/progress/progress.css), `.progress-body[data-presentation="annual"]` uses `gap:var(--s4)` for the 16 px clearance from the annual plot box to the report list. The plot’s own block padding is inside that box. The first grid row takes the plot’s natural height and the second gives remaining space to `.progress-reports`, which scrolls independently. [Three-dashboard measurements and screenshots](annual-progress/README.md) |
@@ -431,24 +444,26 @@ Rating descriptions live beside the choices in the editor. The existing category
 
 ### Adjust the progress heatmap
 
-The first `:root` block in [renderer/progress/heatmap.css](../renderer/progress/heatmap.css) groups the controls for Home, Project and Resource. Use these properties for local changes. [Foundations](../renderer/ui/foundations.css) supplies shared spacing and corner sizes. [Themes](../renderer/ui/themes.css) supplies typography and semantic colors.
+Edit the first `:root` block in [renderer/progress/heatmap.css](../renderer/progress/heatmap.css#L2-L15) for Home, Project and Resource. For example, set `--progress-square-gap` to `10px` to change both axes. Restore `var(--s2)` for the default. [Foundations](../renderer/ui/foundations.css) supplies shared spacing and corner sizes. [Themes](../renderer/ui/themes.css) supplies typography and semantic colors.
 
 | Property | Default | Scope and effect |
 | --- | --- | --- |
 | `--progress-square-max` | `68px` | Caps both dimensions of every monthly square. Lower it for smaller squares. |
 | `--progress-square-gap` | `var(--s2)` (8 px) | Monthly row and column gap. The headings use the same columns. A larger gap leaves less room for squares. |
 | `--progress-square-radius` | `var(--control-radius)` (6 px) | Rounds monthly squares without changing their size. |
-| `--progress-grid-align` | `center` | Places the monthly headings and real weeks together in the plot. A single value applies to both axes. With two values, vertical alignment comes first. |
+| `--progress-grid-align` | `center` | Places the headings, weeks and count as one group below the header. One value sets both axes. Use `start center` to align the group at the top and keep it horizontally centered. |
 | `--progress-weekday-font`, `--progress-weekday-color` | `var(--type-meta)`, `var(--muted)` | Monthly heading font and ink. The live line height reserves the heading row, including when text size changes. |
 | `--progress-weekday-clearance` | `var(--s2)` (8 px) | Distance from the weekday line to the first week. Increasing it reduces the available height. |
-| `--progress-summary-clearance` | `var(--s3)` (12 px) | Minimum separation between the monthly plot and the centered summary. Shorter months leave additional space inside the centered plot. |
-| `--progress-summary-font`, `--progress-summary-color` | `var(--type-meta)`, `var(--muted)` | Monthly summary font and ink. The footer takes its natural height before the plot is sized. |
+| `--progress-summary-clearance` | `var(--s3)` (12 px) | Exact gap from the last week to the report count line in every month. Increasing it leaves less height for squares. |
+| `--progress-summary-font`, `--progress-summary-color` | `var(--type-meta)`, `var(--muted)` | Report count font and ink. Its line height updates the available square size independently of the weekday font. |
 | `--progress-today-stroke` | `2px` | Inset indicator thickness on both grids. Its color follows `--accent-indicator`. |
 | `--progress-future-intensity` | `40%` | Share of the day fill mixed with `--panel` for disabled future days on both grids. A lower percentage brings them closer to the panel color. |
 
-[progress.css](../renderer/progress/progress.css) allocates the summary and its gap, then makes `.progress-plot` a size container. In [heatmap.css](../renderer/progress/heatmap.css), the monthly `--square-side` takes the smallest of the cap, the width after six gaps divided by seven, and the height after one weekday line (`1lh`), its clearance and five gaps divided by six. Keep these divisors fixed. The grid creates only the four to six rows returned by [monthDays](../renderer/calendar/month.js). The actual row count affects centering alone.
+[progress.css](../renderer/progress/progress.css#L2-L13) uses the space below the header as the monthly size container. Its grid centers two natural rows together with `place-content`. The first holds the headings and the actual weeks from [monthDays](../renderer/calendar/month.js). The second holds the count. Shorter months leave equal extra space above and below the group. The gap inside the group stays fixed.
 
-Annual dimensions use `--annual-square-min`, `--annual-square-max` and `--annual-square-gap` independently. See [annual placement](#adjust-calendar-and-progress). The [desktop check](../test/progress.desktop.mjs) varies the monthly cap, gap, alignment, typography, clearances and day states, then verifies [restored measurements](monthly-progress/README.md).
+[heatmap.css](../renderer/progress/heatmap.css#L22-L39) chooses the smallest of the cap, the width after six gaps divided by seven, and the height after both text lines, their clearances and five gaps divided by six. Keep the seven columns and six-week sizing limit fixed. Only real weeks render. The internal `--progress-summary-line` resolves one line in the count font before the weekday font supplies its own `1lh`. Adjust the two font properties in the table to change these heights.
+
+Annual dimensions use `--annual-square-min`, `--annual-square-max` and `--annual-square-gap` independently. See [annual placement](#adjust-calendar-and-progress). The [desktop check](../test/progress.desktop.mjs) varies the monthly cap, gap, alignment, typography, clearances and day states, then verifies [restored measurements](monthly-progress/grouped/README.md).
 
 #### Activity colors shared by both grids
 
@@ -562,7 +577,7 @@ Use Components → Fields in the developer lab for ordinary controls. Tab betwee
 | Native checkbox | [Adjust checkboxes](#adjust-checkboxes) at the shared owner. The focus target stays 24 × 24 and its containing label can be wider. | Keyboard and label-edge activation, completed/available states, all offered accents and forced colours. |
 | Connected fields and dashboard search | INPUT-07 records the geometry for a select joined to an input. Full dashboards now use one native input styled by `.dashboard-context input` in shared CSS. | Check the panel surface, focus, full row width and results anchor on all three dashboards. The original seam trials remain in the Phase 4G record. |
 | Validation | `.form-error` binds to `--error`. `showDialog()` owns calling native validity, async inertness, announced failures and focus restoration. Features own correction timing and constraints. | Native empty Name, Settings shortcut collision, Preset failure/retry and destructive commands. |
-| Feature allocation | `.daily-plan.roadmap-fields` in Plan CSS supplies intrinsic tracks and start alignment for milestone and phase editing. The Task date pair, working/historical Plan and other dialog allocations belong to their existing feature. | Date height, field order, modal body and footer at ordinary and constrained sizes. |
+| Feature allocation | `.rm-editor-dates` in [Roadmap CSS](../renderer/roadmap/editors.css) supplies intrinsic tracks for milestone and phase editing. The Task date pair, working/historical Plan and other dialog allocations belong to their existing feature. | Date height, field order, modal body and footer at ordinary and constrained sizes. |
 
 [Reversible measurements and production captures](phase-4g/implementation-review/README.md)
 

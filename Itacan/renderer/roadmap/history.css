@@ -1,0 +1,97 @@
+/* Keep the calendar rail and the work list independently scrollable.
+   At narrow widths they share one scrollport, in reading order. */
+.rm-history {
+  --rm-history-rail:clamp(236px,29%,304px);
+  --rm-history-gap:clamp(var(--s3),2cqi,var(--s6));
+  --rm-history-row-gap:var(--related-gap);
+  --rm-history-day-gap:var(--form-group-gap);
+  display:grid;grid-template-rows:auto minmax(0,1fr);flex:1;min-width:0;min-height:0;
+  width:100%;height:100%;container:rm-history / inline-size;
+}
+.rm-history-header,.rm-history-scope,.rm-day-header,.rm-history-month {
+  display:flex;align-items:center;gap:var(--action-gap);min-inline-size:0;
+}
+.rm-history-header {
+  justify-content:space-between;flex-wrap:wrap;border-block-end:var(--separator-width) solid var(--line);
+  padding-block:var(--s1) var(--s2);margin-block-end:var(--separator-clearance);
+}
+.rm-history-header .mode-choices {margin-inline-start:auto;flex:none;}
+.rm-history-scope {flex:1 1 14rem;}
+.rm-history-scope h3 {overflow:hidden;white-space:nowrap;text-overflow:ellipsis;margin:0;}
+.rm-history-scope small {flex:none;white-space:nowrap;}
+.rm-history-scope>.button,.rm-history-month .button {padding:var(--s1);min-inline-size:var(--command-min);}
+.rm-history-columns {
+  display:grid;grid-template-columns:var(--rm-history-rail) minmax(0,1fr);
+  gap:var(--rm-history-gap);min-width:0;min-height:0;
+}
+.rm-history-rail,.rm-history-feed {min-width:0;overflow:auto;overscroll-behavior:contain;}
+.rm-history-rail {container:rm-history-rail / inline-size;--scroll-edge:var(--s2);}
+.rm-history-feed {border-inline-start:var(--separator-width) solid var(--line);padding-inline-start:var(--rm-history-gap);}
+.rm-history-month {justify-content:space-between;margin-block-end:var(--s2);}
+.rm-history-month .button:nth-child(2) {gap:var(--s1);font:var(--type-section);}
+.rm-history-rail .heatmap[data-period="monthly"] {
+  --square-side:calc((100cqi - 6 * var(--progress-square-gap)) / 7);
+  --progress-square-gap:var(--s1);
+}
+.rm-history-rail .heat-day {
+  position:relative;display:grid;align-items:center;justify-items:center;
+  font:var(--type-meta);font-variant-numeric:tabular-nums;
+}
+.rm-history-rail .heatmap[data-period="monthly"] .heat-day {padding-block-end:var(--s1);}
+.rm-history-rail .heat-day:disabled {color:var(--muted);cursor:default;}
+.rm-history-rail .heat-day:is([data-level="3"],[data-level="4"]) {color:contrast-color(var(--heat-fill));}
+.rm-history-rail .heat-day[aria-pressed=true] {outline:2px solid currentColor;outline-offset:-2px;}
+.rm-history-rail .heat-day:focus-visible {outline:2px solid currentColor;outline-offset:-3px;}
+.rm-history-marks {
+  display:flex;justify-content:center;align-items:center;gap:2px;position:absolute;inset:auto 0 3px;color:inherit;
+}
+.rm-history-marks span {width:5px;height:4px;}
+.rm-history-marks .rm-work-dot {width:4px;background:currentColor;border-radius:50%;}
+.rm-history-marks .rm-unrated,.rm-history-marks .rm-zero {border:1px solid currentColor;}
+.rm-history-marks .rm-zero {border-inline:0;}
+.rm-history-marks .rm-rated {background:currentColor;}
+.rm-history-rail .heatmap[data-period="annual"] .rm-history-marks {inset:0;gap:1px;}
+.rm-history-rail .heatmap[data-period="annual"] .rm-history-marks span {width:3px;height:3px;}
+.rm-history-rail .heatmap[data-period="annual"] {scroll-padding-inline-start:calc(var(--weekday-width) + var(--label-gap));}
+.rm-history-rail .heatmap[data-period="annual"] .heat-weekdays {
+  position:sticky;inset-inline-start:0;z-index:1;background:var(--panel);box-shadow:var(--s1) 0 var(--panel);
+}
+.rm-month-count {display:block;text-align:center;margin-top:var(--progress-summary-clearance);}
+.rm-history-rail .section-heading {margin:var(--s5) var(--s1) var(--s1);}
+.rm-history-phase.button {
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s2);width:100%;padding:var(--list-row-padding) var(--s1);
+  font:var(--type-body);text-align:start;overflow-wrap:anywhere;min-height:var(--command-compact-min);
+}
+.rm-history-point {width:9px;height:9px;border-radius:50%;background:var(--rm-point);}
+.rm-history-phase[aria-pressed=true] .rm-history-point {outline:1px solid currentColor;outline-offset:2px;}
+.rm-day-header {flex-wrap:wrap;gap:var(--s1);}
+.rm-day-header .button {padding-inline:var(--s1);gap:var(--s1);}
+.rm-day-header .button:first-child {font:var(--type-section);gap:var(--s2);}
+.rm-day-header .button:nth-child(3) {margin-inline-start:auto;}
+.rm-day-group+.rm-day-group,.rm-unknown {margin-block-start:var(--rm-history-day-gap);}
+.rm-unknown summary {cursor:pointer;padding:var(--s2) var(--s1);}
+.rm-history .rm-history-row {
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--rm-history-row-gap);
+  width:100%;min-height:var(--command-min);align-items:center;font:var(--type-body);
+  overflow-wrap:anywhere;text-align:start;padding:var(--list-row-padding) var(--s2);
+}
+.rm-history-row>.icon {color:var(--muted);}
+.rm-history-row>.rm-entry-title small {display:block;}
+.rm-history-row>small {text-align:end;max-width:18ch;}
+.rm-history-row+.rm-history-row {position:relative;}
+.rm-history-row+.rm-history-row::before {content:'';position:absolute;inset:0 var(--s2) auto;height:var(--separator-width);background:var(--line);}
+.rm-history-feed>.button,.rm-unknown .button:has([data-intent="discloseOpen"]) {margin-block-start:var(--s2);}
+@container rm-history (max-width:39rem) {
+  .rm-history-columns {display:block;overflow:auto;}
+  .rm-history-rail,.rm-history-feed {overflow:visible;}
+  .rm-history-rail {max-inline-size:21rem;margin:auto;}
+  .rm-history-feed {margin-block-start:var(--s4);padding:0;border:0;}
+  .rm-history-scope {flex-basis:auto;max-width:100%;}
+  .rm-history .rm-history-row {gap:var(--s2);grid-template-columns:auto minmax(0,1fr);}
+  .rm-history-row>small {grid-column:2;max-width:none;text-align:start;}
+}
+@container rm-history (max-width:23rem) {
+  .rm-history-scope {display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:var(--s1);}
+  .rm-history-scope small {grid-area:2/2;white-space:normal;}
+  .rm-history-scope .button:last-child {grid-area:1/3;}
+}

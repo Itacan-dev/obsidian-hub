@@ -1,10 +1,16 @@
 .progress-panel {overflow:hidden;}
 .progress-body {min-inline-size:0;min-block-size:0;flex:1;display:grid;gap:var(--progress-summary-clearance);}
-.progress-body[data-presentation="monthly"] {grid-template-rows:minmax(0,1fr) auto;}
+/* Resolve the count's line height before the heatmap switches to its weekday font. */
+@property --progress-summary-line {
+  syntax:"<length>";inherits:true;initial-value:0px;
+}
+.progress-body[data-presentation="monthly"] {
+  container-type:size;place-content:var(--progress-grid-align);justify-items:center;
+  font:var(--progress-summary-font);--progress-summary-line:1lh;
+}
 .progress-body[data-presentation="annual"] {grid-template-rows:auto minmax(0,1fr);gap:var(--s4);}
 .progress-plot {min-inline-size:0;min-block-size:0;}
-.progress-body[data-presentation="monthly"] .progress-plot {container-type:size;display:grid;place-items:var(--progress-grid-align);}
-.progress-summary {text-align:center;font:var(--progress-summary-font);color:var(--progress-summary-color);}
+.progress-summary {text-align:center;font:inherit;color:var(--progress-summary-color);}
 .progress-reports {overflow:auto;min-block-size:0;scrollbar-gutter:stable;}
 .progress-years {justify-content:center;}
 .progress-row {display:grid;gap:2px;border-top:var(--separator-width) solid var(--line);padding:var(--list-row-padding) 0;overflow-wrap:anywhere;}

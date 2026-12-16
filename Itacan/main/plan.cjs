@@ -3,12 +3,24 @@ const { findTask } = require('./tasks.cjs');
 const fs = require('node:fs/promises');
 const {civilDay,localInstants} = require('../contracts/plan-time.cjs');
 const {oathAllows,oathAllowsTask} = require('../contracts/oath-scope.cjs');
+const {physicalWorkspace} = require('../contracts/workspace.cjs');
 
 function today(now = new Date()) {
   return [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
 }
 function expired(plan,now=Date.now()) {
   return plan && (plan.endsAt ? now >= Date.parse(plan.endsAt) : plan.day !== today(new Date(now)));
+}
+// An attached task's route can be in a Resource. Only the logical owner
+// observed at Finish can establish its Project. Never infer it on a later read.
+function capturedEntries(state,plan,known,finished) {
+  return plan.entries.map(entry => {
+    const task = !entry.missing && entry.kind === 'task' && state.tasks.find(item => item.id === entry.ref);
+    const owner=entry.kind==='task' ? task?.owner : !entry.missing && physicalWorkspace(entry.ref);
+    return {...entry,label:task?.title || entry.label,route:task?.location || task?.owner || entry.ref,
+      ...(known && task ? {done:task.done} : {}),
+      ...(finished && owner ? {owner} : {})};
+  });
 }
 function finish(state, manual = false,now=Date.now()) {
   if (!state.plan) return;
@@ -19,12 +31,10 @@ function finish(state, manual = false,now=Date.now()) {
   const ended = new Date(state.plan.day+'T00:00:00');
   ended.setDate(ended.getDate()+1);
   const dayEnd = state.plan.endsAt || ended.toISOString();
-  const entries = state.plan.entries.map(entry => {
-    const task = entry.kind === 'task' && state.tasks.find(t => t.id === entry.ref);
-    return { ...entry, label: task ? task.title : entry.label, route:task?.location || task?.owner || entry.ref, ...(task && manual ? { done: task.done } : {}) };
-  });
+  const entries = capturedEntries(state,state.plan,manual,manual);
   state.finishedPreview = manual ? state.plan.id : null;
-  state.history.unshift({ ...state.plan, entries, reason: manual ? 'Finished' : 'Day ended', finished: manual ? new Date(now).toISOString() : dayEnd });
+  state.history.unshift({ ...state.plan, entries, reason: manual ? 'Finished' : 'Day ended',
+    ...(manual ? {finishedDay:today(new Date(now))} : {}), finished: manual ? new Date(now).toISOString() : dayEnd });
   state.plan = null;
 }
 function active(state,time=Date.now()) {
@@ -141,12 +151,9 @@ function activate(state,plan,now) {
   state.finishedPreview = null;
 }
 function archive(state,plan,reason,end,now,known) {
-  const entries = plan.entries.map(entry => {
-    const task = !entry.missing && entry.kind === 'task' && state.tasks.find(item => item.id === entry.ref);
-    return {...entry,label:task?.title || entry.label,route:task?.location || task?.owner || entry.ref,
-      ...(known && task ? {done:task.done} : {})};
-  });
+  const entries = capturedEntries(state,plan,known,reason==='Finished');
   const record = {...plan,occurrenceId:randomUUID(),entries,reason,finished:stamp(end),recordedAt:stamp(now)};
+  if (reason==='Finished') record.finishedDay=today(new Date(now));
   delete record.provisional;
   delete record.deferredOathId;
   state.history.unshift(record);

@@ -156,10 +156,10 @@ async function ordinary(){
       n.scrollIntoView({block:'start'});
       document.querySelector('#view').scrollBy(0,-160);
     });
-    await capture('workspace','Full workspace · Files, Tasks and Progress');
+    await capture('workspace','Full workspace · Files, Tasks and Roadmap');
     await click('Expand Files');
     const choices=loc('.panel-switcher:visible');
-    assert.deepEqual(await choices.locator('button').evaluateAll(nodes=>nodes.map(n=>n.title)),['Files','Tasks','Progress']);
+    assert.deepEqual(await choices.locator('button').evaluateAll(nodes=>nodes.map(n=>n.title)),['Files','Tasks','Roadmap']);
     await click('Tasks',choices);await btn('Collapse Tasks').waitFor();
     await click('Files',choices);await click('Collapse Files');await btn('Expand Files').waitFor();
   }
@@ -391,7 +391,8 @@ function checkGeometry(g,ratio=true){
     const [create,expand]=p.buttons;
     assert.ok(create[0]<expand[0]&&create[1]===expand[1]);
     assert.ok(p.buttons.every(r=>r[2]>=36&&r[3]>=36&&r[0]>=p.box[0]&&r[0]+r[2]<=p.box[0]+p.box[2]));
-    assert.ok(p.body[3]>=71.9&&p.rule[1]>expand[1]+expand[3]&&p.rule[3]===1);
+    // The current shared panel header keeps its spacing with a zero-width rule.
+    assert.ok(p.body[3]>=71.9&&p.rule[1]>expand[1]+expand[3]&&p.rule[3]===0);
     assert.equal(p.stacked,p.row[2]+.01<p.required);
     if(ratio)assert.equal(p.bodyOverflow,0);
   }

@@ -2,7 +2,11 @@
 
 The 15 December 2026 amendment replaces the compact rolling grid and the recorded-work requirement for deliberate report creation. Home, Project and Resource use the same [panel](../../renderer/progress/panel.js), [day controls](../../renderer/progress/heatmap.js) and [report projection](../../renderer/progress/report-projection.js).
 
-## Measured compact panels
+## Current compact layout
+
+The [centered group measurements and screenshots](grouped/README.md) cover the approved arrangement. The report count follows the final week. The [adaptive sizing investigation](sizing-review/Review.html) remains a historical comparison. The production grid retains six-week sizing.
+
+## Earlier measurements with a separate footer
 
 The hidden Windows Electron run used the built application, an offline temporary library, a 1440 × 1000 CSS px viewport, Classic Light, Standard text and Comfortable density. Each panel measured 445.65625 × 424 CSS px. The plot after the footer measured 415.65625 × 329.203125 CSS px. The selected local day was the 20th of each month in Europe/Stockholm.
 
@@ -36,4 +40,4 @@ The annual check exercised directional keys, a manual save, a competing revision
 
 ## Reproduce
 
-From the standalone directory, run `npm run build` then `node test/progress.desktop.mjs`. Pass `--evidence` to refresh these captures and measurements. Use `--layout` or `--reports` for one portion. The [driver](../../test/progress.desktop.mjs) uses the existing hidden launch helper and a disposable clock, profile and library. [Projection tests](../../test/progress-view.test.mjs) and [writer tests](../../test/work.test.mjs) cover counts, record identity, dates, validation, evidence and persistence. The [design laboratory](../../test/design-lab.desktop.mjs) checks the shared heat scale and accessible keyboard controls.
+From the standalone directory, run `npm run build` then `node test/progress.desktop.mjs`. Pass `--evidence` to write current captures and measurements under `grouped/`. Use `--layout` or `--reports` for one portion. The [driver](../../test/progress.desktop.mjs) uses the existing hidden launch helper and a disposable clock, profile and library. [Projection tests](../../test/progress-view.test.mjs) and [writer tests](../../test/work.test.mjs) cover counts, record identity, dates, validation, evidence and persistence. The [design laboratory](../../test/design-lab.desktop.mjs) checks the shared heat scale and accessible keyboard controls.

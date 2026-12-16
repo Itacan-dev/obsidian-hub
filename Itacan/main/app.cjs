@@ -8,7 +8,8 @@ const { LibrarySearch } = require('./search.cjs');
 const { readFilePreview } = require('./file-preview.cjs');
 const { captureResponse } = require('./capture-attachment.cjs');
 const { DeviceDrafts } = require('./drafts.cjs');
-const { oathAllows, oathOwners, historicalOathOwners, oathAllowsTask } = require('../contracts/oath-scope.cjs');
+const { oathAllows, oathOwners } = require('../contracts/oath-scope.cjs');
+const { visibleWork } = require('./visible-work.cjs');
 const { allowsLayout } = require('../contracts/oath-layout.cjs');
 const { nextPlanBoundary } = require('./plan.cjs');
 const { audioPath, audioTypes } = require('./music.cjs');
@@ -120,25 +121,27 @@ async function serve(request) {
   } catch { return new Response(null, { status: 404 }); }
 }
 
-function visibleWork(state) {
-  if (state?.oath?.status !== 'active') return state;
-  const allowedRecord = record=>oathAllows(state,record.owner);
-  return {...state,tasks:state.tasks.filter(task=>oathAllowsTask(state,task)),
-    reports:state.reports?.filter(allowedRecord),activity:state.activity?.filter(allowedRecord),
-    presets:state.presets?.filter(p=>allowsLayout(state,p.layout)),
-    history:[],oathHistory:state.oathHistory?.filter(record=>
-      historicalOathOwners(record).every(owner=>owner && oathAllows(state,owner)))};
-}
-
 function handle(channel, action) {
   ipcMain.handle(channel, async (event, ...args) => {
     if (event.sender !== win?.webContents || event.senderFrame !== win.webContents.mainFrame ||
         event.senderFrame.url !== appURL) throw Error('Unknown window.');
-    const previousStore=work, previousRevision=work?.latest?.revision;
+    const previousStore=work, previousRevision=work?.latest?.revision, previousScope=scopeGeneration;
     try {
       const value = await action(...args);
-      if (value?.state?.oath) return {value:{...value,state:visibleWork(value.state)}};
-      return {value:value?.oath ? visibleWork(value) : value};
+      const state=value?.state || value;
+      if(Array.isArray(state?.tasks) && Array.isArray(state?.inbox)) {
+        const selected=current(args[0]);
+        // A delayed file response can cross an Oath boundary. Never send
+        // an older, less restricted work snapshot, even for an instant.
+        let generation,payload;
+        do {
+          generation=scopeGeneration;
+          payload=await visibleWork(generation===previousScope ? state : work.latest,selected);
+          current(args[0]);
+        } while(generation!==scopeGeneration);
+        return {value:value.state ? {...value,state:payload} : payload};
+      }
+      return {value};
     }
     catch (error) {
       if (work && work===previousStore && work.latest?.revision!==previousRevision && !win.isDestroyed()) {
@@ -341,7 +344,7 @@ async function start() {
   handle('entries', (id, folder, times) => readableSource(id,folder).entries(folder,2,times));
   handle('explorer-plan-relevance',async(id,workspace)=>{
     const selected=checked(id,workspace),generation=scopeGeneration;
-    const markers=await explorerPlanRelevance(visibleWork(work.latest),selected,workspace);
+    const markers=await explorerPlanRelevance(await visibleWork(work.latest,selected),selected,workspace);
     return library===selected && generation===scopeGeneration ? markers : [];
   });
   handle('create', (id, parent, name, kind, text, source, destination) =>

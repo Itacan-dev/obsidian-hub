@@ -63,7 +63,7 @@ function geometry(n){
   const rect=e=>{const c=box(e);return [c.x-b.x,c.y-b.y,c.width,c.height];};
   // The Plan summary's pseudo-element extends its button across the card.
   const targets=[...n.querySelectorAll('button,input,summary,textarea,select,.plan-summary,.task-row-date,.stat-card')].filter(e=>e.getClientRects().length);
-  if(n.matches('.heatmap'))content.push(host.querySelector('.progress-reports .progress-row'));
+  if(n.matches('.heatmap'))content.push(host.querySelector('.progress-reports .progress-row,.rm-history-feed .rm-history-row'));
   const x=n.scrollWidth-n.clientWidth,y=n.scrollHeight-n.clientHeight;
   const lane=n.offsetWidth-n.clientWidth-px(style.borderLeftWidth)-px(style.borderRightWidth);
   const bottom=n.offsetHeight-n.clientHeight-px(style.borderTopWidth)-px(style.borderBottomWidth);
@@ -247,6 +247,40 @@ try {
     await test(owner+' expanded Tasks','.task-list');
     await press('Collapse Tasks');
     assert.equal(await offset('.task-list'),compact);
+    if(owner===owners[0]){
+      await press('Expand Roadmap');
+      await press('All history',port('.roadmap-panel'));
+      await press('Reports',port('.roadmap-panel'));
+      await port('.rm-history-month [title="Show year"]').press('Enter');await settled();
+      const feed='.rm-history-feed',annual='.heatmap[data-period=annual]';
+      assert.ok(await port(annual).evaluate(n=>{
+        const day=n.querySelector('[aria-current=date]').getBoundingClientRect(),plot=n.getBoundingClientRect();
+        return day.left>=plot.left && day.right<=plot.right;
+      }),'Project year opens on the active month');
+      await test(owner+' reports',feed);
+      await test(owner+' annual plot',annual,'x');
+      await reveal(annual,feed);
+      const plot=port(annual);
+      const left=await plot.evaluate(n=>{n.scrollLeft=72;return n.scrollLeft;});
+      const top=await offset(feed,93);
+      assert.ok(left>0 && top>0);
+      // Editing replaces the history view from the committed snapshot.
+      // Both independent ranges and the triggering row must be restored.
+      const source=port(feed).locator('button[data-kind=report]').nth(2);
+      await source.press('Enter');
+      const editor=port('dialog[open]');
+      await editor.getByLabel('Reflection for '+owner).fill('Updated field visit notes');
+      await press('Save progress',editor);
+      assert.equal(await plot.evaluate(n=>n.scrollLeft),left);
+      assert.equal(await offset(feed),top);
+      assert.ok(await source.evaluate(n=>n===document.activeElement));
+      await port('.rm-history-month [title="Show month"]').press('Enter');await settled();
+      await viewport(496,780);
+      await test(owner+' stacked history','.rm-history-columns');
+      await press('Collapse Roadmap');
+      await press('Home');await viewport(1440);
+      continue;
+    }
     await press('Expand Progress');
     await test(owner+' reports','.progress-reports');
     await viewport(496,780);

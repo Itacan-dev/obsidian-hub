@@ -36,27 +36,31 @@ export function reportCard(ctx,owner,workspace,{editable=false,archive}={}) {
 }
 
 // Old snapshots lack task IDs and live routes. Link only an unambiguous corresponding activity record.
-function sourceFor(ctx,owner,event,day) {
+function sourceFor(ctx,owner,event,day,scope) {
   if (!ctx.allowsPath(owner)) return null;
-  if (event.taskId) {
-    const task=ctx.tasks.find(event.taskId);
-    return task && ctx.allowsTask(task) ? {task} : null;
+  function taskSource(id) {
+    const task=ctx.tasks.find(id);
+    if(!task || !ctx.allowsTask(task))return null;
+    if(scope?.startsWith('Projects/')){
+      if(task.owner!==scope || task.missingOwner)return null;
+      if(event.action==='step' && (!event.stepId || task.steps.filter(step=>step.id===event.stepId).length!==1))return null;
+    }
+    return {task};
   }
+  if(event.taskId)return taskSource(event.taskId);
   const matches=ctx.progress.activity().filter(row=>!row.removedWorkspace && row.owner===owner && row.day===day &&
     row.at===event.at && row.action===event.action && row.title===event.title && row.step===event.step &&
     (!event.stepId || row.stepId===event.stepId));
   if (matches.length!==1 || matches[0].removed) return null;
   const live=matches[0];
-  if (live.taskId) {
-    const task=ctx.tasks.find(live.taskId);
-    return task && ctx.allowsTask(task) ? {task} : null;
-  }
+  if(live.taskId)return taskSource(live.taskId);
+  if(event.action==='task' || event.action==='step')return null;
   if (!ctx.allowsPath(live.path)) return null;
   if (live.action.startsWith('project-')) return {folder:live.owner};
   return /\.md$/i.test(live.path) ? {file:live.path} : null;
 }
 
-export function evidence(ctx,day,owner,events,{navigate=false}={}) {
+export function evidence(ctx,day,owner,events,{navigate=false,signal,scope}={}) {
   const box=el('details','report-evidence'),summary=el('summary','type-control');
   summary.append(icon('discloseClosed'),'View work done');
   box.append(summary);
@@ -76,10 +80,11 @@ export function evidence(ctx,day,owner,events,{navigate=false}={}) {
       const row=el('li','report-event');
       const symbol=taskEvent(event)?'taskConfigured':event.action.startsWith('project-')?'folder':'note';
       const text=eventLabel(event);
-      const label=navigate && sourceFor(ctx,owner,event,day) ? button(text,async()=>{
-        const live=sourceFor(ctx,owner,event,day);
+      const label=navigate && sourceFor(ctx,owner,event,day,scope) ? button(text,async()=>{
+        if(signal?.aborted)return;
+        const live=sourceFor(ctx,owner,event,day,scope);
         if (!live) throw Error('This source is no longer available.');
-        if (live.task) return taskEditor(ctx,live.task,undefined,owner);
+        if (live.task) return taskEditor(ctx,live.task,undefined,owner,{signal,focusStepId:scope?event.stepId:undefined});
         const opened=live.folder ? await ctx.openFolder(live.folder) : await ctx.openNote(live.file,undefined,'','replace',owner);
         if (opened) box.closest('dialog')?.close();
       },{appearance:'quiet',variant:'report-source type-body'}) : el('span','',text);

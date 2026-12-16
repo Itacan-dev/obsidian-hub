@@ -1,5 +1,15 @@
 # UI convention registry
 
+## Project Roadmap
+
+Product approved RM-01 through RM-10 for implementation on 16 December 2026, with option B for RM-09 and A elsewhere. The later implementation brief governs placement, independent phase transitions and the history layout. [Rendered examples](roadmap/Review.html) · [Adjustment guide](ui.md#adjust-project-roadmap)
+
+| Scope | Rule |
+|---|---|
+| Project dashboard · B2 / C6 | Put Roadmap below Tasks in the existing lower track. Use Files / Tasks / Roadmap in expansion. Home and Resources keep Progress. Use the shared plus menu and expand control, with Today in the label rail and the range selector at the right edge of the month row. |
+| MOTION-04 · Recent work exception | Couple the connector, points, centered group, chevron and list over 190 ms with the host curve. Fade over 120 ms with zero delay. Reversal starts at the current position. Move focus out before making hidden rows inert. Foundations suppress these transitions under effective reduction. Keep the 220 ms host independent. No write waits for a transition. |
+| Reports · COL-10 / INPUT / SEL | The compact Project panel has no monthly count. In history, All work and Reports use the shared choice group. Retain the report calendar, count, viewer, work evidence and editor. Keep undated attributed Plans in the collapsed All work group outside all dated queries. |
+
 ## Scrollbars
 
 Product approved [SB-01 A, SB-02 A, SB-03 A, immediate width, 650 ms and architecture B](scrollbars/approval.md) on 15 December 2026. [Adjustment guide](ui.md#adjust-scrollbars) · [Adoption, native exceptions and checks](scrollbars/README.md)
@@ -273,7 +283,7 @@ Product approved the reviewed visual treatment, dimensions and expansion behavio
 | Convention | Implemented scope |
 | --- | --- |
 | B2 / C5 / MOTION-04 | Retain one scrollable Agenda and one contextual centered Back to today control. Calendar stays continuous. The native projection supplies the groups and eligibility. The Agenda owns default placement, browsing anchors and clock repainting. |
-| B2 / C6 / COL-10 · approved amendment | Compact Progress on Home, Project and Resource shows the current local month. Center Monday–Sunday headings and four to six actual weeks together. Always size for seven columns and six weeks. Count each eligible saved workspace/day record through today, including zero and reflection-only reports. The expanded body retains the selected year and its reports. Both grids share the same projection, semantic fills, accent indicator and accessible day controls. [Adjustment guide](ui.md#adjust-the-progress-heatmap) · [Measurements](monthly-progress/README.md) |
+| B2 / C6 / COL-10 · approved amendment | Compact Progress on Home and Resource shows the current local month. Center Monday–Sunday headings, four to six actual weeks and the report count together below the header. The count follows the last row with 12 px clearance by default. Always size for seven columns and six weeks. Count each eligible saved workspace/day record through today, including zero and reflection-only reports. The expanded body retains the selected year and its reports. Both grids share the same projection, semantic fills, accent indicator and accessible day controls. [Adjustment guide](ui.md#adjust-the-progress-heatmap) · [Measurements](monthly-progress/grouped/README.md) · [Project placement](#project-roadmap) |
 | C0 / MOTION-04 | Only available destinations appear. Progress uses the established 220 ms travel and 110 ms header/body halves. Outgoing inert visuals preserve nested scroll offsets. Expansion sums the two tracks and their gap. |
 | D9 / SEL | Settings hosts historical Tasks, Plans, Oaths and Activity, plus the existing Statistics command. Library appearance and device overrides have separate labels. |
 

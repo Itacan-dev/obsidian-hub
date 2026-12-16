@@ -147,7 +147,7 @@ try {
   assert.deepEqual(await bounds('#navigation'),navigationBounds);
   const fileBounds = await bounds('.files');
   await fileMenu(); assert.equal(await item('New note').isDisabled(),true); await page.keyboard.press('Escape');
-  assert.deepEqual(await page.locator('.workspace-work h2').allTextContents(),['Files','Tasks','Progress']);
+  assert.deepEqual(await page.locator('.workspace-work h2').allTextContents(),['Files','Tasks','Roadmap']);
   await createFile('New folder'); await renameItem('Run one'); await row('Run one').dblclick();
   assert.deepEqual(await bounds('.files'),fileBounds);
   await createFile('New note'); await renameItem('Results'); await row('Results.md').dblclick(); await selectMode(page,'Edit');
@@ -356,7 +356,7 @@ try {
   await measure('openStatistics',async()=>{await db('Statistics').click();await dialog().getByText('Work distribution').waitFor();});
   await db('7 days').click();await dialog().getByLabel('Statistics workspace').selectOption('Projects/Experiment');
   await dialog().getByText(/3 pts/).first().waitFor();await db('Close dialog').click();await db('Close dialog').click();
-  await btn('Workspace').click();await page.locator('.workspace .progress-panel h2').waitFor();
+  await btn('Workspace').click();await page.locator('.workspace :is(.progress-panel,.roadmap-panel) h2').waitFor();
   await btn('Last File').click(); const active=page.locator('.selected-pane');
   // A deliberate return to read a document is eligible even without another edit.
   await selectMode(page,'Read',active);

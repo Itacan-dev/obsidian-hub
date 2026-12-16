@@ -5,6 +5,10 @@ type Attachment = { project: string, folder: string }
 type ProjectStatus = 'Active' | 'Future' | 'Shelved'
 type PlanTarget = { planId?: string, expectedRevision?: number, operationId?: string, expectEmpty?: boolean }
 type PlanEntry = { kind: 'task' | 'note' | 'file' | 'workspace', ref: string }
+type RoadmapItem = { id: string, title: string, start: string } & (
+  { kind: 'phase', end?: string, finished?: boolean } |
+  { kind: 'milestone', achieved?: boolean, achievedDay?: string }
+)
 type PlanStart = { assignedAt: string, timeZone: string, day: string, localTime: string }
 type NewPlan = { newId: string, operationId: string, items: PlanEntry[], note: string }
 type EventPoint = { day: string, time: string, instant?: string }
@@ -128,8 +132,7 @@ export interface OperationInputs {
     cancel: Id
   }
   roadmap: {
-    save: { owner: string, id?: string, kind: 'phase' | 'milestone', title: string, start: string, end?: string, achieved?: boolean, taskIds?: string[] }
-    delete: Id & { owner: string }
+    change: { owner: string, expectedOath?: string | null, changes: {before: RoadmapItem | null, after: RoadmapItem | null}[] }
   }
   progress: {
     save: { day: string, entries: { owner: string, score: number | null, summary: string, expected?: string | null }[] }

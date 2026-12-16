@@ -11,35 +11,45 @@ import {makeReports,project,research,knowledge,today,now,historical,backfill,arc
 
 const tmp=await fs.mkdtemp(path.join(await fs.realpath(os.tmpdir()),'itacan-progress-'));
 const dir=path.join(tmp,'Field library'),file=path.join(dir,'itacan-work.json');
-const out=process.argv.includes('--evidence') && path.resolve('docs/monthly-progress');
+const out=process.argv.includes('--evidence') && path.resolve('docs/monthly-progress/grouped');
 const disk=async()=>JSON.parse(await fs.readFile(file,'utf8'));
 const entry=(owner,score,summary='')=>({owner,score,summary,expected:null});
 
 function measure(panel){
   const q=s=>panel.querySelector(s),box=n=>n.getBoundingClientRect(),size=n=>[box(n).width,box(n).height];
-  const plot=q('.progress-plot'),heat=q('.heatmap'),grid=q('.heat-days'),head=q('.heat-weekdays');
+  const body=q('.progress-body'),summary=q('.progress-summary'),grid=q('.heat-days'),head=q('.heat-weekdays');
   const cells=[...grid.querySelectorAll('button')],first=cells[0],last=cells.at(-1),side=size(first);
   const x=n=>box(n).left+box(n).width/2,y=n=>box(n).top+box(n).height/2;
-  const labels=[...head.children];
-  return {panel:size(panel),plot:size(plot),side,rows:new Set(cells.map(y)).size,slots:grid.childElementCount,
-    first:first.dataset.day,last:last.dataset.day,count:cells.length,summary:q('.progress-summary').textContent,
-    offset:[x(heat)-x(plot),y(heat)-y(plot)],gap:getComputedStyle(grid).gap,radius:getComputedStyle(first).borderRadius,
+  const labels=[...head.children],slots=grid.children;
+  return {panel:size(panel),body:size(body),grid:size(grid),side,rows:new Set(cells.map(y)).size,slots:slots.length,
+    first:first.dataset.day,last:last.dataset.day,count:cells.length,summary:summary.textContent,
+    margins:[box(grid).left-box(panel).left,box(panel).right-box(grid).right],
+    space:[box(head).top-box(body).top,box(body).bottom-box(summary).bottom],
+    offset:[x(grid)-x(body),(box(head).top+box(summary).bottom)/2-y(body)],
+    summaryOffset:x(summary)-x(grid),summaryHeight:box(summary).height,
+    gaps:[box(slots[1]).left-box(slots[0]).right,box(slots[7]).top-box(slots[0]).bottom],
+    columns:labels.map(n=>x(n)-box(panel).left),radius:getComputedStyle(first).borderRadius,
     heading:box(head).height,clearance:box(grid).top-box(head).bottom,
-    summaryGap:box(q('.progress-summary')).top-box(plot).bottom,
+    summaryGap:box(summary).top-box(grid).bottom,
     aligned:labels.length===7 && cells.every(c=>{
       const column=(new Date(c.dataset.day+'T00:00:00Z').getUTCDay()+6)%7;
       return Math.abs(x(c)-x(labels[column]))<0.05;
     }),
     squares:cells.every(c=>size(c).every(v=>v===side[0])),
-    fits:[plot,heat,panel].every(n=>n.scrollWidth<=n.clientWidth+1 && n.scrollHeight<=n.clientHeight+1),
+    fits:[body,head,grid,summary,panel].every(n=>n.scrollWidth<=n.clientWidth+1 && n.scrollHeight<=n.clientHeight+1),
     inert:[...grid.children].filter(c=>!c.dataset.day).every(c=>c.matches('span[aria-hidden=true]') && c.tabIndex<0 && !c.childNodes.length),
     today:getComputedStyle(q('.heat-day[aria-current]')).boxShadow,
     future:q('.heat-day:disabled') && getComputedStyle(q('.heat-day:disabled')).backgroundColor};
 }
-function check(m) {
+function check(m,gap=4,weekday=8,clearance=12) {
   assert.ok(m.aligned && m.squares && m.fits && m.inert && m.offset.every(d=>Math.abs(d)<0.1),JSON.stringify(m));
+  assert.ok(Math.abs(m.summaryOffset)<0.05 && Math.min(...m.space)>=-0.05,JSON.stringify(m));
+  assert.deepEqual(m.gaps,[gap,gap]);
+  assert.equal(m.clearance,weekday);
+  assert.equal(m.summaryGap,clearance);
   assert.equal(m.slots,m.rows*7);
-  const expected=Math.min(68,(m.plot[0]-6*parseFloat(m.gap))/7,(m.plot[1]-m.heading-m.clearance-5*parseFloat(m.gap))/6);
+  const height=m.body[1]-m.heading-weekday-m.summaryHeight-clearance;
+  const expected=Math.min(68,(m.body[0]-6*gap)/7,(height-5*gap)/6);
   assert.ok(Math.abs(m.side[0]-expected)<0.05,JSON.stringify(m));
 }
 let ui;
@@ -48,7 +58,8 @@ try {
   const fixture=await makeReports(dir);
   ui=await desktop(tmp,dir);
   const {app,page,button,action,dialog}=ui;
-  const panel=page.locator('.progress-panel:not(.panel-motion-slot)'),grid=panel.locator('.heat-days');
+  const panel=page.locator('.progress-panel:not(.panel-motion-slot)'),roadmap=page.locator('.workspace .roadmap-panel');
+  const grid=panel.locator('.heat-days').or(roadmap.locator('.rm-history .heat-days'));
   const cell=day=>grid.locator('[data-day="'+day+'"]');
   const session=await page.evaluate(async()=>(await window.itacan.home()).library.session);
   const command=(group,action,data)=>page.evaluate(([session,group,action,data])=>window.itacan[group](session,action,data),[session,group,action,data]);
@@ -71,6 +82,7 @@ try {
   };
   const shot=async(name,area=panel)=>{
     if(!out)return;
+    await area.evaluate(n=>n.scrollIntoView({block:'center',behavior:'instant'}));
     await page.mouse.move(1,1);await settle();
     await area.screenshot({path:path.join(out,name+'.png'),scale:'css'});
   };
@@ -92,6 +104,14 @@ try {
   const open=async day=>{await cell(day).press('Enter');await date(day);};
   const save=()=>close('Save progress');
   const plus=()=>button('Create progress report',panel).click();
+  async function projectReports(){
+    await roadmap.waitFor();
+    assert.equal(await panel.count(),0);
+    await button('Expand Roadmap',roadmap).press('Enter');await settle();
+    await button('All history',roadmap).press('Enter');
+    await button('Reports',roadmap).press('Enter');await settle();
+    assert.equal(await roadmap.locator('.heatmap').getAttribute('data-period'),'monthly');
+  }
   const info={months:[],sizes:[]};
   await size();await panel.waitFor();await page.emulateMedia({reducedMotion:'reduce'});
   const baseline=await geometry();
@@ -209,27 +229,72 @@ try {
 
     for(const [owner,day] of [[project,'2026-12-01'],[research,'2026-12-02']]){
       await page.locator('.collection-card[data-path="'+owner+'"]').click();
-      await page.locator('.workspace .progress-panel').waitFor();
-      check(await geometry());
-      await plus();await date(today);assert.deepEqual(await owners(),[owner]);await close();
+      if(owner===project){
+        await projectReports();
+        await button('All work',roadmap).press('Enter');
+        await cell(today).press('Enter');
+        const step=roadmap.locator('.rm-history-feed button[data-kind="step"]');
+        await step.press('Enter');
+        assert.equal(await dialog().locator('.task-step-text:focus').inputValue(),'Read the downstream gauge');
+        await close();
+        assert.ok(await step.evaluate(n=>n===document.activeElement));
+        await button('Show all dates',roadmap).press('Enter');
+        await focus(today);
+        await button('Reports',roadmap).press('Enter');
+        await button('Add to Roadmap',roadmap).click();
+        await page.getByRole('menuitem',{name:'Log progress',exact:true}).click();
+      }else{
+        await page.locator('.workspace .progress-panel').waitFor();
+        check(await geometry());
+        await plus();
+      }
+      await date(today);assert.deepEqual(await owners(),[owner]);await close();
       await open(day);assert.deepEqual(await owners(),[owner]);assert.equal(await select().count(),0);
       await rate(owner,0);await save();
       assert.deepEqual((await reports(day))[0].evidence,[]);
       const count=(await disk()).reports.filter(r=>r.day.startsWith('2026-12-') && r.owner===owner && !r.removed).length;
-      assert.equal((await geometry()).summary,count+' reports in December');
+      const summary=owner===project?await roadmap.locator('.rm-month-count').textContent():(await geometry()).summary;
+      assert.equal(summary,count+' reports in December');
       await view(day);assert.deepEqual(await owners(),[owner]);await close('Close');
-      await toggle(true);
+      if(owner===project){
+        await focus(day);
+        assert.ok(await cell('2026-12-11').isDisabled());
+        await view(historical);assert.deepEqual(await owners(),[project]);await close('Close');
+        await open(today);assert.deepEqual(await owners(),[project]);await close();
+        await button('Previous month',roadmap).press('Enter');
+        assert.equal(await cell('2026-11-30').count(),1);
+        await button('Next month',roadmap).press('Enter');
+        await roadmap.locator('[title="Show year"]').press('Enter');
+        assert.equal(await grid.locator('button').count(),365);
+        await cell('2026-03-29').press('ArrowDown');await focus('2026-03-30');
+        await page.keyboard.press('ArrowRight');await focus('2026-04-06');
+      }else await toggle(true);
       await open('2026-01-03');assert.deepEqual(await owners(),[owner]);await close();
-      assert.ok(await panel.locator('.progress-row').evaluateAll((nodes,o)=>nodes.every(n=>n.dataset.owner===o),owner));
-      await toggle(false);await button('Home').click();await page.locator('.home .progress-panel').waitFor();
+      if(owner===project){
+        const rows=roadmap.locator('.rm-history-feed button[data-kind="report"]');
+        assert.equal(await rows.count(),count);
+        await rows.first().press('Enter');await note(owner).waitFor();
+        assert.deepEqual(await owners(),[owner]);await close();
+        await button('Collapse Roadmap',roadmap).press('Enter');await settle();
+      }else{
+        assert.ok(await panel.locator('.progress-row').evaluateAll((nodes,o)=>nodes.every(n=>n.dataset.owner===o),owner));
+        await toggle(false);
+      }
+      await button('Home').click();await page.locator('.home .progress-panel').waitFor();
     }
     await open(today);await rate((await owners())[0],1);await save();
     await view(today);assert.equal((await owners()).length,1);await action('Edit progress').click();
     assert.deepEqual(new Set(await owners()),new Set([research,project]));await close();
     const state=await disk(),plan=state.plan,entryIds=[fixture.entryId];
     const oath=(action,data)=>command('oath',action,{...data,operationId:randomUUID()});
+    // A Project may remain permitted while its original history session ends.
+    // Changing the scope must also withdraw the nested report window.
+    await page.locator('.collection-card[data-path="'+project+'"]').click();
+    await projectReports();await view(historical);
     await oath('start',{planId:plan.id,expectedRevision:plan.revision,minutes:1,entryIds,review:oathReview(state,plan,entryIds),nextStart:null});
     await wake();
+    await page.locator('dialog[open]').waitFor({state:'hidden'});
+    await button('Home').click();await page.locator('.home .progress-panel').waitFor();
     // On the Resource-only date the restricted Home must offer just the Project.
     for(const [time,day] of [[now,'2026-12-02'],[now+61000,'2026-12-05']]){
       if(time!==now)await wake(time);
@@ -269,6 +334,31 @@ try {
   if(!process.argv.includes('--layout'))await reportingChecks();
 
   async function layoutChecks(){
+    const references=new Map();
+    async function compareMonth(rows){
+      for(const width of [1440,1920]){
+        await size(width,width===1440?1000:1080);
+        const m=await geometry();check(m);
+        assert.equal(m.rows,rows);assert.equal(m.radius,'6px');
+        // Screenshots scroll Home. Compare each panel in dashboard coordinates.
+        const dashboard=await page.locator('.dashboard-panels').evaluate(root=>{
+          const origin=root.getBoundingClientRect();
+          return [...root.querySelectorAll(':scope > .panel')].map(n=>{
+            const {x,y,width,height}=n.getBoundingClientRect();
+            return [x-origin.x,y-origin.y,width,height];
+          });
+        });
+        const fixed={dashboard,body:m.body,side:m.side,margins:m.margins,columns:m.columns};
+        if(!references.has(width))references.set(width,fixed);
+        assert.deepEqual(fixed,references.get(width));
+        info.months.push({width,...m});
+        console.log(m.first,width,m.side,m.margins,m.space);
+        await shot(width+'-'+rows+'-weeks');
+      }
+      await size();
+    }
+    await advance('2026-12-20');
+    await compareMonth(5);
     await advance('2026-12-31');
     assert.equal(await grid.locator(':disabled').count(),0);
     await advance('2027-01-01');
@@ -277,6 +367,7 @@ try {
     const first='2027-01-01';
     await cell(first).press('ArrowLeft');await focus(first);
     await page.keyboard.press('ArrowRight');await focus(first);
+    await cell(first).blur();
     const dates=()=>grid.locator('button').evaluateAll(nodes=>nodes.map(n=>[n.dataset.day,n.offsetLeft,n.offsetTop]));
     const positions=await dates();
     await advance('2027-01-02');assert.deepEqual(await dates(),positions);
@@ -294,12 +385,10 @@ try {
       }
       await wake();
       const m=await geometry();check(m);
-      assert.equal(m.gap,'8px');assert.equal(m.clearance,8);assert.equal(m.summaryGap,12);
       assert.equal(m.radius,'6px');assert.match(m.summary,/^13 reports in /);
       assert.deepEqual(m.side,empty.side);assert.deepEqual(m.side,baseline.side);
-      assert.deepEqual(m.panel,baseline.panel);assert.deepEqual(m.plot,baseline.plot);
-      info.months.push(m);console.log(month,rows,'weeks',m.side);
-      await shot(rows+'-weeks');
+      assert.deepEqual(m.panel,baseline.panel);assert.deepEqual(m.body,baseline.body);
+      if(rows!==5)await compareMonth(rows);
     }
     const before=await geometry();
     const trial=async changes=>{
@@ -313,15 +402,35 @@ try {
       }
     };
     const spaced=await trial({'square-gap':'11px','weekday-clearance':'14px','summary-clearance':'20px'});
-    check(spaced);assert.ok(spaced.side[0]<before.side[0]);
+    check(spaced,11,14,20);assert.ok(spaced.side[0]<before.side[0]);
     assert.deepEqual(spaced.panel,before.panel);
     const type=await trial({'weekday-font':'var(--type-section)','summary-font':'var(--type-body)'});
-    check(type);assert.ok(type.heading>before.heading && type.side[0]<before.side[0]);
+    check(type);assert.ok(type.heading>before.heading && type.summaryHeight>before.summaryHeight && type.side[0]<before.side[0]);
     const capped=await trial({'square-max':'31px','square-radius':'9px','today-stroke':'4px','future-intensity':'25%','grid-align':'start'});
     assert.deepEqual(capped.side,[31,31]);assert.equal(capped.radius,'9px');
     assert.notEqual(capped.today,before.today);assert.notEqual(capped.future,before.future);
     assert.ok(capped.offset.every(n=>n<0));assert.deepEqual(capped.panel,before.panel);
+    assert.equal(capped.space[0],0);assert.ok(Math.abs(capped.summaryOffset)<0.05);assert.equal(capped.summaryGap,12);
     info.trials={spaced,type,capped,restored:true};
+    info.workspaces=[];
+    await advance('2027-02-20');
+    for(const owner of [project,research]){
+      await page.locator('.collection-card[data-path="'+owner+'"]').click();
+      if(owner===project){
+        await projectReports();
+        const dates=await grid.locator('button').evaluateAll(cells=>cells.map(c=>[c.dataset.day,c.offsetTop,c.disabled]));
+        assert.equal(dates.length,28);assert.equal(new Set(dates.map(d=>d[1])).size,4);
+        assert.equal(dates.filter(d=>d[2]).length,8);
+        info.workspaces.push({owner,rows:4,dates:dates.length});
+        await button('Collapse Roadmap',roadmap).press('Enter');await settle();
+      }else{
+        await page.locator('.workspace .progress-panel').waitFor();await settle();
+        const m=await geometry();check(m);assert.equal(m.rows,4);
+        info.workspaces.push({owner,...m});
+      }
+      await button('Home').click();await page.locator('.home .progress-panel').waitFor();await settle();
+    }
+    await advance('2027-05-20');
     for(const [theme,textSize,density,width] of [['Classic Dark','Standard','Comfortable',1440],
       ['Classic Light','Large','Comfortable',1080],['Classic Dark','Extra large','Compact',380]]){
       await appearance(theme,textSize,density);await size(width,800);

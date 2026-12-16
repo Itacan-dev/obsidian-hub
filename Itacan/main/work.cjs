@@ -11,6 +11,7 @@ const { setPlaylist, rewriteMusicRefs } = require('./music.cjs');
 const { protectFormat, protectWorkFormat } = require('./library-format.cjs');
 const { validateStoredWork } = require('./work-format.cjs');
 const { workspaceContext } = require('../contracts/workspace.cjs');
+const { finishedEntryOwner } = require('../contracts/project-history.cjs');
 const { oathAllows, oathAllowsEventChanges } = require('../contracts/oath-scope.cjs');
 const { recoverMove, serialize } = require('./recovery.cjs');
 const {migrateResearchFolder} = require('./research-resource.cjs');
@@ -87,6 +88,18 @@ function rewriteRefs(state, from, to) {
     if (changed && state.version===2) plan.revision=(plan.revision || 0)+1;
   }
   for (const plan of state.history) for (const entry of plan.entries) {
+    // A managed move may be the last time an old direct file reference
+    // and its captured route agree. Retain only provable attribution.
+    if (plan.reason==='Finished' && !entry.owner && rewrite(entry.ref)!==entry.ref) {
+      const owner=finishedEntryOwner(entry);
+      if (owner?.startsWith('Projects/')) entry.owner=owner;
+    }
+    // Recorded ownership follows a workspace rename, never an individual
+    // source's reassignment. A replacement at a trashed path is a new owner.
+    if (entry.owner===from && !entry.removedWorkspace) {
+      if (to) entry.owner=to;
+      else entry.removedWorkspace=true;
+    }
     if (entry.kind === 'task' || entry.missing) continue;
     const ref = rewrite(entry.ref);
     if (ref===entry.ref) continue;
@@ -295,7 +308,7 @@ class LibraryWork {
           if (state.version!==2 || group==='plan' && action==='hide') return execute();
           return runOnce(state,group,action,data,execute);
         }
-        case 'roadmap': return roadmapAction(state, action, data, this.library);
+        case 'roadmap': return roadmapAction(state, action, data, this.library,now);
         case 'music':
           if (action === 'setPlaylist') return setPlaylist(state,data,this.library);
           break;

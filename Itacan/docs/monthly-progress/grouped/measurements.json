@@ -1,0 +1,886 @@
+{
+  "months": [
+    {
+      "width": 1440,
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        252.3125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 5,
+      "slots": 35,
+      "first": "2026-12-01",
+      "last": "2026-12-31",
+      "count": 31,
+      "summary": "12 reports in December",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        26.046875,
+        26.046875
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": 0,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "width": 1920,
+      "panel": [
+        558.671875,
+        424
+      ],
+      "body": [
+        528.671875,
+        358
+      ],
+      "grid": [
+        356.4375,
+        252.3125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 5,
+      "slots": 35,
+      "first": "2026-12-01",
+      "last": "2026-12-31",
+      "count": 31,
+      "summary": "12 reports in December",
+      "margins": [
+        101.109375,
+        101.125
+      ],
+      "space": [
+        26.046875,
+        26.046875
+      ],
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "summaryOffset": 0,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        123.1328125,
+        175.1953125,
+        227.265625,
+        279.328125,
+        331.390625,
+        383.4453125,
+        435.515625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "width": 1440,
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 4,
+      "slots": 28,
+      "first": "2027-02-01",
+      "last": "2027-02-28",
+      "count": 28,
+      "summary": "13 reports in February",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        52.078125,
+        52.078125
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "width": 1920,
+      "panel": [
+        558.671875,
+        424
+      ],
+      "body": [
+        528.671875,
+        358
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 4,
+      "slots": 28,
+      "first": "2027-02-01",
+      "last": "2027-02-28",
+      "count": 28,
+      "summary": "13 reports in February",
+      "margins": [
+        101.109375,
+        101.125
+      ],
+      "space": [
+        52.078125,
+        52.078125
+      ],
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        123.1328125,
+        175.1953125,
+        227.265625,
+        279.328125,
+        331.390625,
+        383.4453125,
+        435.515625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "width": 1440,
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        0.015625,
+        0.015625
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "width": 1920,
+      "panel": [
+        558.671875,
+        424
+      ],
+      "body": [
+        528.671875,
+        358
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        101.109375,
+        101.125
+      ],
+      "space": [
+        0.015625,
+        0.015625
+      ],
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        123.1328125,
+        175.1953125,
+        227.265625,
+        279.328125,
+        331.390625,
+        383.4453125,
+        435.515625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    }
+  ],
+  "sizes": [
+    {
+      "theme": "Classic Dark",
+      "textSize": "Standard",
+      "density": "Comfortable",
+      "width": 1440,
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        0.015625,
+        0.015625
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.175686 0.175686 0.175686)"
+    },
+    {
+      "theme": "Classic Light",
+      "textSize": "Large",
+      "density": "Comfortable",
+      "width": 1080,
+      "panel": [
+        329,
+        424
+      ],
+      "body": [
+        299,
+        358
+      ],
+      "grid": [
+        298.90625,
+        255.0625
+      ],
+      "side": [
+        35.84375,
+        35.84375
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        15.046875,
+        15.046875
+      ],
+      "space": [
+        22.4375,
+        22.4375
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 19.03125,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        32.9609375,
+        76.8125,
+        120.6484375,
+        164.5,
+        208.3359375,
+        252.1796875,
+        296.03125
+      ],
+      "radius": "6px",
+      "heading": 19.03125,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "theme": "Classic Dark",
+      "textSize": "Extra large",
+      "density": "Compact",
+      "width": 380,
+      "panel": [
+        333,
+        476
+      ],
+      "body": [
+        303,
+        410
+      ],
+      "grid": [
+        302.953125,
+        258.53125
+      ],
+      "side": [
+        36.421875,
+        36.421875
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        15.015625,
+        15.03125
+      ],
+      "space": [
+        44.453125,
+        44.453125
+      ],
+      "offset": [
+        -0.0078125,
+        0
+      ],
+      "summaryOffset": 0,
+      "summaryHeight": 21.28125,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        33.2265625,
+        77.6484375,
+        122.0703125,
+        166.4921875,
+        210.9140625,
+        255.328125,
+        299.75
+      ],
+      "radius": "6px",
+      "heading": 21.28125,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(173, 136, 255) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.175686 0.175686 0.175686)"
+    }
+  ],
+  "trials": {
+    "spaced": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        340.53125,
+        290.3125
+      ],
+      "side": [
+        39.21875,
+        39.21875
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        52.5625,
+        52.5625
+      ],
+      "space": [
+        0.046875,
+        0.046875
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        11,
+        11
+      ],
+      "columns": [
+        72.1640625,
+        122.3828125,
+        172.609375,
+        222.828125,
+        273.046875,
+        323.2578125,
+        373.484375
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 14,
+      "summaryGap": 20,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    "type": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        349.875,
+        298.75
+      ],
+      "side": [
+        43.125,
+        43.125
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        47.890625,
+        47.890625
+      ],
+      "space": [
+        0.03125,
+        0.03125
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": 0,
+      "summaryHeight": 20.296875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        69.4453125,
+        120.5703125,
+        171.6953125,
+        222.8203125,
+        273.953125,
+        325.078125,
+        376.203125
+      ],
+      "radius": "6px",
+      "heading": 18.890625,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    "capped": {
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        265,
+        226
+      ],
+      "side": [
+        31,
+        31
+      ],
+      "rows": 6,
+      "slots": 42,
+      "first": "2027-05-01",
+      "last": "2027-05-31",
+      "count": 31,
+      "summary": "13 reports in May",
+      "margins": [
+        15,
+        165.65625
+      ],
+      "space": [
+        0,
+        78.40625
+      ],
+      "offset": [
+        -75.328125,
+        -39.203125
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        30.4921875,
+        69.4921875,
+        108.5,
+        147.5,
+        186.5,
+        225.4921875,
+        264.5
+      ],
+      "radius": "9px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 4px inset",
+      "future": "color(srgb 0.95098 0.95098 0.95098)"
+    },
+    "restored": true
+  },
+  "workspaces": [
+    {
+      "owner": "Projects/River transects",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 4,
+      "slots": 28,
+      "first": "2027-02-01",
+      "last": "2027-02-28",
+      "count": 28,
+      "summary": "13 reports in February",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        52.078125,
+        52.078125
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    },
+    {
+      "owner": "Resources/Research",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "body": [
+        415.65625,
+        358
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "rows": 4,
+      "slots": 28,
+      "first": "2027-02-01",
+      "last": "2027-02-28",
+      "count": 28,
+      "summary": "0 reports in February",
+      "margins": [
+        44.609375,
+        44.609375
+      ],
+      "space": [
+        52.078125,
+        52.078125
+      ],
+      "offset": [
+        0,
+        0
+      ],
+      "summaryOffset": -0.0078125,
+      "summaryHeight": 16.796875,
+      "gaps": [
+        8,
+        8
+      ],
+      "columns": [
+        66.6328125,
+        118.6953125,
+        170.765625,
+        222.828125,
+        274.890625,
+        326.9453125,
+        379.015625
+      ],
+      "radius": "6px",
+      "heading": 16.796875,
+      "clearance": 8,
+      "summaryGap": 12,
+      "aligned": true,
+      "squares": true,
+      "fits": true,
+      "inert": true,
+      "today": "rgb(120, 80, 203) 0px 0px 0px 2px inset",
+      "future": "color(srgb 0.942745 0.942745 0.942745)"
+    }
+  ],
+  "zone": "Europe/Stockholm"
+}

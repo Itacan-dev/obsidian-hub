@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project Roadmap · Itacan</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--line:#39393d;--ink:#f3f2f6;--sub:#bcbac4;--accent:#b9a2ff}
+body{margin:0;color:var(--ink);background:#19191b;font:15px/1.53 "Segoe UI",system-ui,sans-serif}
+main,header,footer{width:min(1362px,92vw);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:24px 0 16px}
+.brand{font-size:18px;font-weight:600;display:flex;align-items:center;gap:10px}
+.brand svg{color:var(--accent)}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+nav{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:12px}
+nav a,.play{color:var(--sub);padding:7px 14px;font-weight:500;border-radius:6px}
+nav a:hover,.play:hover{color:white;background:#323236;text-decoration:none}
+nav a[aria-current]{background:#6041b4;color:white}
+h1{font-size:clamp(22px,3vw,30px);letter-spacing:-.03em;line-height:1.2;margin:26px 0 6px}
+p{margin:0;color:var(--sub);max-width:84ch}
+[hidden]{display:none!important}
+.layout{display:grid;justify-items:center;align-items:start;gap:32px 24px;margin:26px auto 44px}
+#compact .layout,#editors .layout{grid-template-columns:repeat(auto-fit,minmax(min(100%,416px),1fr))}
+#compact .layout{max-width:946px}
+#layouts .layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 20px}
+#layouts figure:nth-child(-n+2){grid-column:1/-1}
+#layouts figure:nth-child(3){justify-self:end}
+#layouts figure:nth-child(4){justify-self:start}
+figure{margin:0;max-width:100%;min-width:0}
+figure img,.player img{display:block;max-width:100%;height:auto;border-radius:9px;outline:1px solid #ffffff0f}
+figure a{display:block;cursor:zoom-in}
+figcaption{color:var(--sub);margin-top:11px;font-size:14px;max-width:84ch}
+figcaption strong{display:block;color:var(--ink);font-weight:600;font-size:16px;line-height:1.6}
+#compact figure{width:100%}
+#editors figure{width:min(100%,416px)}
+.player{width:min(445px,100%);margin:28px auto 42px}
+.player img{width:100%}
+.controls{display:flex;align-items:center;gap:10px;margin:20px auto}
+.play{background:#39393d;border:none;cursor:pointer;font:inherit;color:white}
+input{accent-color:var(--accent);min-width:0;flex:1}
+output{font-variant-numeric:tabular-nums;min-width:57px;text-align:right}
+.player p{font-size:14px}
+footer{padding:20px 0 36px;color:var(--sub);font-size:14px;border-top:1px solid var(--line)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:680px){nav a{font-size:14px;padding:7px 10px}#layouts .layout{display:flex;flex-direction:column;align-items:center}header{font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><path d="M15 5H6a3.5 3.5 0 0 0 0 7h12a3.5 3.5 0 1 1 0 7H9"/></svg>Itacan · Project Roadmap</div><span>Standalone renderer &nbsp; / &nbsp; 16 December 2026</span></header>
+<main>
+<nav aria-label="Review sections"><a href="#project">Project</a>
+<a href="#compact">Compact</a>
+<a href="#motion">Motion</a>
+<a href="#timeline">Timeline</a>
+<a href="#history">History</a>
+<a href="#editors">Management</a>
+<a href="#layouts">Other layouts</a></nav>
+<section id="project" aria-label="Project">
+<h1>River transects</h1>
+<p>Files and Tasks stay mounted. Roadmap fills the lower track below Tasks.</p>
+<div class="layout"><figure><a href="evidence/project.png" target="_blank" rel="noopener" aria-label="Open full image of Project dashboard"><img src="evidence/project.png" alt="Project dashboard"></a><figcaption><strong>Project dashboard</strong>Classic Dark · Comfortable. The connected sequence shows a reached milestone, a past phase, the current phase and two upcoming points.</figcaption></figure></div>
+</section>
+<section id="compact" aria-label="Compact">
+<h1>Four starting points</h1>
+<p>The same panel responds to the presence of dated work and structure. Tap an image for its original size.</p>
+<div class="layout"><figure><a href="evidence/empty.png" target="_blank" rel="noopener" aria-label="Open full image of Empty Project"><img src="evidence/empty.png" alt="Empty Project"></a><figcaption><strong>Empty Project</strong>The end date can wait.</figcaption></figure>
+<figure><a href="evidence/work.png" target="_blank" rel="noopener" aria-label="Open full image of Work only"><img src="evidence/work.png" alt="Work only"></a><figcaption><strong>Work only</strong>Completing a task opened the drawer automatically.</figcaption></figure>
+<figure><a href="evidence/structure.png" target="_blank" rel="noopener" aria-label="Open full image of Structure only"><img src="evidence/structure.png" alt="Structure only"></a><figcaption><strong>Structure only</strong>An open phase and a quiet prompt.</figcaption></figure>
+<figure><a href="evidence/both.png" target="_blank" rel="noopener" aria-label="Open full image of Structure and work"><img src="evidence/both.png" alt="Structure and work"></a><figcaption><strong>Structure and work</strong>Recent work starts closed.</figcaption></figure>
+<figure><a href="evidence/work-closed.png" target="_blank" rel="noopener" aria-label="Open full image of Work only, folded"><img src="evidence/work-closed.png" alt="Work only, folded"></a><figcaption><strong>Work only, folded</strong>The two starters move together.</figcaption></figure>
+<figure><a href="evidence/both-open.png" target="_blank" rel="noopener" aria-label="Open full image of Structure and work, open"><img src="evidence/both-open.png" alt="Structure and work, open"></a><figcaption><strong>Structure and work, open</strong>The current phase and next milestone stay visible.</figcaption></figure></div>
+</section>
+<section id="motion" aria-label="Motion">
+<h1>Recent work</h1>
+<p>Scrub the 190 ms disclosure. Each still samples the running Electron transition at the indicated time. The replay slows the sequence for inspection.</p>
+<div class="player">
+<img src="evidence/fold-0.png" id="frame" alt="Recent work in the Project panel at the selected instant">
+<div class="controls"><button type="button" class="play">Play</button><input id="scrub" aria-label="Frame" min="0" max="10" value="0" type="range"><output for="scrub">0 ms</output></div>
+<p>Choose Reverse during playback to retrace these frames. The <a href="evidence/measurements.json">live reversal measurement</a> records the drawer height immediately before and after the click.</p>
+</div>
+</section>
+<section id="timeline" aria-label="Timeline">
+<h1>Entire project</h1>
+<p>Every target, phase boundary and recorded day shares the same horizontal scale.</p>
+<div class="layout"><figure><a href="evidence/entire.png" target="_blank" rel="noopener" aria-label="Open full image of Entire project"><img src="evidence/entire.png" alt="Entire project"></a><figcaption><strong>Entire project</strong>The range selector shares only the month row. The overview includes September through February.</figcaption></figure>
+<figure><a href="evidence/weeks.png" target="_blank" rel="noopener" aria-label="Open full image of 12 weeks"><img src="evidence/weeks.png" alt="12 weeks"></a><figcaption><strong>12 weeks</strong>The same Project around Today. Arrows reveal phases beyond the visible dates.</figcaption></figure>
+<figure><a href="evidence/milestone.png" target="_blank" rel="noopener" aria-label="Open full image of Milestone detail"><img src="evidence/milestone.png" alt="Milestone detail"></a><figcaption><strong>Milestone detail</strong>The diamond keeps its target date. Mark reached records a separate actual day.</figcaption></figure>
+<figure><a href="evidence/light.png" target="_blank" rel="noopener" aria-label="Open full image of Classic Light · Compact"><img src="evidence/light.png" alt="Classic Light · Compact"></a><figcaption><strong>Classic Light · Compact</strong>The current outline remains visible with smaller rows and reduced motion.</figcaption></figure></div>
+</section>
+<section id="history" aria-label="History">
+<h1>All history</h1>
+<p>Follow a day, a phase or a finished Plan, then return to the same Project.</p>
+<div class="layout"><figure><a href="evidence/history.png" target="_blank" rel="noopener" aria-label="Open full image of All work"><img src="evidence/history.png" alt="All work"></a><figcaption><strong>All work</strong>The reopened task retains its original day. The mixed Plan shows no shared note.</figcaption></figure>
+<figure><a href="evidence/phase.png" target="_blank" rel="noopener" aria-label="Open full image of Winter fieldwork"><img src="evidence/phase.png" alt="Winter fieldwork"></a><figcaption><strong>Winter fieldwork</strong>The phase name and bar both open this inclusive period.</figcaption></figure>
+<figure><a href="evidence/reports.png" target="_blank" rel="noopener" aria-label="Open full image of Reports · Month"><img src="evidence/reports.png" alt="Reports · Month"></a><figcaption><strong>Reports · Month</strong>Three December reports include zero, a reflection without a score and a rating.</figcaption></figure>
+<figure><a href="evidence/annual.png" target="_blank" rel="noopener" aria-label="Open full image of Reports · Year"><img src="evidence/annual.png" alt="Reports · Year"></a><figcaption><strong>Reports · Year</strong>The calendar scrolls horizontally. The list retains the year’s earlier reports.</figcaption></figure>
+<figure><a href="evidence/unknown.png" target="_blank" rel="noopener" aria-label="Open full image of Date unknown"><img src="evidence/unknown.png" alt="Date unknown"></a><figcaption><strong>Date unknown</strong>The Quay fixture contains an attributed older Plan without a reliable finish day. The group starts collapsed and is shown open here.</figcaption></figure>
+<figure><a href="evidence/plan.png" target="_blank" rel="noopener" aria-label="Open full image of Finished Plan"><img src="evidence/plan.png" alt="Finished Plan"></a><figcaption><strong>Finished Plan</strong>A single-Project occurrence can show its note and open the exact file in the document desk.</figcaption></figure></div>
+</section>
+<section id="editors" aria-label="Management">
+<h1>Editing the roadmap</h1>
+<p>Name a period, hand work over or record when a target was reached.</p>
+<div class="layout"><figure><a href="evidence/new-phase.png" target="_blank" rel="noopener" aria-label="Open full image of Start a phase"><img src="evidence/new-phase.png" alt="Start a phase"></a><figcaption><strong>Start a phase</strong>Name and Enter create an open phase starting today.</figcaption></figure>
+<figure><a href="evidence/handoff.png" target="_blank" rel="noopener" aria-label="Open full image of Start next phase"><img src="evidence/handoff.png" alt="Start next phase"></a><figcaption><strong>Start next phase</strong>The optional predecessor end is visible and unchecked.</figcaption></figure>
+<figure><a href="evidence/edit-milestone.png" target="_blank" rel="noopener" aria-label="Open full image of Target and achievement"><img src="evidence/edit-milestone.png" alt="Target and achievement"></a><figcaption><strong>Target and achievement</strong>The original November target survives the change to a December achievement.</figcaption></figure></div>
+</section>
+<section id="layouts" aria-label="Other layouts">
+<h1>More dates and less room</h1>
+<p>The two narrow panels come from 380 px windows. The second fixture uses 10 December to inspect date navigation.</p>
+<div class="layout"><figure><a href="evidence/long.png" target="_blank" rel="noopener" aria-label="Open full image of 35-year fit"><img src="evidence/long.png" alt="35-year fit"></a><figcaption><strong>35-year fit</strong>The first interval contains a single report from 29 February 1992. Selecting it leads to that exact day.</figcaption></figure>
+<figure><a href="evidence/chooser.png" target="_blank" rel="noopener" aria-label="Open full image of Crowded targets"><img src="evidence/chooser.png" alt="Crowded targets"></a><figcaption><strong>Crowded targets</strong>Seven targets on 25 December open a single keyboard-accessible chooser.</figcaption></figure>
+<figure><a href="evidence/narrow.png" target="_blank" rel="noopener" aria-label="Open full image of Two weeks"><img src="evidence/narrow.png" alt="Two weeks"></a><figcaption><strong>Two weeks</strong>The short range label stays across from Today.</figcaption></figure>
+<figure><a href="evidence/light-compact.png" target="_blank" rel="noopener" aria-label="Open full image of Compact density"><img src="evidence/light-compact.png" alt="Compact density"></a><figcaption><strong>Compact density</strong>The responsive dashboard stacks the panels. The two retained points are centered above the open drawer.</figcaption></figure></div>
+</section>
+</main>
+<footer><span>Disposable libraries · Original PNG captures · Select an image for full size</span><a href="README.md">Implementation and verification ↗</a></footer>
+<script>
+const frame=document.querySelector('#frame'),scrub=document.querySelector('#scrub');
+const output=document.querySelector('output'),play=document.querySelector('.play');
+const samples=[0,20,40,60,80,100,120,140,160,180,190].map(ms=>{
+  const image=new Image();image.src='evidence/fold-'+ms+'.png';return {image,ms};
+});
+let tick,direction=1;
+function display(index){
+  const {image,ms}=samples[index];
+  frame.src=image.src;scrub.value=index;output.textContent=ms+' ms';
+  scrub.setAttribute('aria-valuetext',output.textContent);
+}
+function stop(){clearInterval(tick);tick=null;play.textContent='Play'}
+play.onclick=()=>{
+  if(tick){direction*=-1;return;}
+  direction=+scrub.value===samples.length-1?-1:1;
+  play.textContent='Reverse';
+  tick=setInterval(()=>{
+    const next=+scrub.value+direction;
+    if(next<0||next>=samples.length){stop();return;}
+    display(next);
+    if(next===0||next===samples.length-1)stop();
+  },105);
+};
+scrub.oninput=()=>{stop();display(+scrub.value)};
+const sections=[...document.querySelectorAll('section')];
+function select(){
+  stop();
+  const chosen=sections.find(s=>'#'+s.id===location.hash)||sections[0];
+  for(const s of sections)s.hidden=s!==chosen;
+  for(const a of document.querySelectorAll('nav a')){
+    if(a.hash==='#'+chosen.id)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+  }
+  document.title=chosen.querySelector('h1').textContent+' · Itacan Roadmap';
+  window.scrollTo(0,0);
+}
+addEventListener('hashchange',select);select();display(0);
+</script>
+</body>
+</html>

@@ -37,11 +37,14 @@ const view = document.querySelector('#view');
 const bar = document.querySelector('#navigation');
 const tools = document.querySelector('#capture-bar');
 let library, state, documents, layout, screen;
+let roadmapVisit;
 let navigating = false;
 let recovering = false;
 
 function receiveWork(next) {
   state=next;
+  if(roadmapVisit?.scope!==ctx.roadmaps.scope())roadmapVisit=undefined;
+  screen?.refreshRoadmap?.();
   documents?.refreshSaving();
 }
 // An unrelated write can cross a scheduled boundary, including an Oath
@@ -204,7 +207,7 @@ function allowed(path) {
 }
 tools.append(oathButton.root,quietIconCommand('Quick Add','quickAdd',()=>quickAdd(ctx)),
   quietIconCommand('Inbox','inbox',()=>inbox(ctx)),quietIconCommand('Log progress','logProgress',()=>
-    createProgressReport(ctx,mode==='desk'?deskWorkspaceRoute()?.workspace:ctx.dashboardWorkspace)),
+    createProgressReport(ctx,mode==='desk'?deskWorkspaceRoute()?.workspace:ctx.dashboardWorkspace,screen?.reportDay?.())),
   quietIconCommand('Settings','settings',()=>settingsDialog(ctx)));
 let mode;
 const homeButton = button('Home', () => mode !== 'home' && ctx.refresh());
@@ -330,6 +333,7 @@ async function navigate(route) {
       }
       const owner = ctx.workspaces.contextFor(route.path,route.workspace);
       route.workspace = owner;
+      if(route.fromDesk&&roadmapVisit?.owner===owner)route.roadmapVisit=roadmapVisit;
       if (screen?.owner === owner) {
         if (route.refreshTree) receiveWork(await api.work(library.session));
         await screen.openFolder(route.path, route);
@@ -401,6 +405,9 @@ async function navigate(route) {
     }
     const sameScreen = next === screen;
     if (!sameScreen) {
+      // Desk construction updates the breadcrumb before the old workspace unmounts.
+      if(screen?.roadmapVisit&&route.kind==='note')roadmapVisit=screen.roadmapVisit();
+      else if(route.kind!=='note')roadmapVisit=undefined;
       screen?.dispose?.();
       screen = next;
       const cover=next.root.querySelector('.dashboard-cover');

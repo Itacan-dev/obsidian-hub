@@ -60,12 +60,16 @@ try {
   await page.locator('.pdf-text-layer').getByText('Sampling methods').waitFor();
   assert.equal((await disk()).tasks[0].owner,'Projects/Measurements');
   await btn('Workspace').click();
-  // An existing library may contain a roadmap even after its dashboard route retires.
-  await page.evaluate(async()=>{
-    const {library}=await window.itacan.home();
-    await window.itacan.roadmap(library.session,'save',{owner:'Projects/Measurements',kind:'milestone',title:'Dataset release',start:'2026-12-15'});
-  });
-  assert.equal(await btn('Roadmap').count(),0);
+  // The Project dashboard now owns Roadmap. Create through the normal panel
+  // and verify that the same milestone survives taking and breaking the Oath.
+  await btn('Expand Roadmap').waitFor();
+  await btn('Add to Roadmap').click();
+  await page.getByRole('menuitem',{name:'New milestone'}).click();
+  await dlg().getByLabel('Milestone name',{exact:true}).fill('Dataset release');
+  await db('Create').click();
+  await page.locator('.roadmap-panel .rm-stop').filter({hasText:'Dataset release'}).waitFor();
+  const projection=await page.evaluate(async()=>window.itacan.work((await window.itacan.home()).library.session));
+  assert.equal(projection.roadmaps['Projects/Measurements'][0].title,'Dataset release');
 
   await btn('Home').click();
   await btn('New plan').click();

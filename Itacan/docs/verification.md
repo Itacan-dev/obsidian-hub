@@ -1,8 +1,14 @@
 # Itacan verification
 
+## Project Roadmap · 16 December 2026
+
+[Runbook and outcomes](roadmap/README.md) · [Renderer gallery and disclosure replay](roadmap/Review.html) · [Panel measurements](roadmap/evidence/measurements.json)
+
+Build the development renderer once before running the standalone suites. `test/project-roadmap.test.mjs` reproduces Quay and the permission and persistence cases. `test/roadmap-access.desktop.mjs` inspects actual IPC and revocation. `test/roadmap.desktop.mjs` covers the dashboard, recovery and restart. `test/roadmap-timeline.desktop.mjs` exercises precise navigation, gestures and cancellation. The Project paths in `test/progress.desktop.mjs` and `test/scrollbar-panels.desktop.mjs` now reach the calendar through Roadmap. Historical three-panel Progress images remain evidence of their dated revisions.
+
 ## Monthly Progress and manual reports · 15 December 2026
 
-The [focused Electron check](../test/progress.desktop.mjs) supersedes the earlier rolling-grid and activity-required checks. It measures four, five and six weeks at identical dimensions and verifies both orientations, manual saves, existing reports, scope, Oaths, historical edits, revision retry and restoration of the production styling controls. [Screenshots and measurements](monthly-progress/README.md) · [Summary tests](../test/progress-view.test.mjs) · [Writer tests](../test/work.test.mjs)
+The [focused Electron check](../test/progress.desktop.mjs) supersedes the earlier rolling-grid and activity-required checks. Run with `--layout` for the [centered monthly group](monthly-progress/grouped/README.md). It checks four, five and six weeks at two panel widths, the last-row gap, weekday alignment, dashboard stability, both workspace types and restoration of the styling controls. The [reporting checks](monthly-progress/README.md#reporting-checks) cover both orientations, manual saves, existing reports, scope, Oaths, historical edits and revision retry. [Summary tests](../test/progress-view.test.mjs) · [Writer tests](../test/work.test.mjs)
 
 ## Scrollbars · 15 December 2026
 

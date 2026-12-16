@@ -1,0 +1,2645 @@
+{
+  "results": [
+    {
+      "month": "2026-12",
+      "label": "ordinary",
+      "mode": "current",
+      "image": "ordinary-2026-12-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        277.109375
+      ],
+      "grid": [
+        356.4375,
+        252.3125
+      ],
+      "whitespace": [
+        59.21875,
+        52.09375
+      ],
+      "edges": [
+        29.609375,
+        29.609375,
+        26.046875,
+        26.046875
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "ordinary",
+      "mode": "proposed",
+      "image": "ordinary-2026-12-proposed",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        52.515625,
+        52.515625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        415.609375,
+        319.375
+      ],
+      "grid": [
+        415.609375,
+        294.578125
+      ],
+      "whitespace": [
+        0.046875,
+        9.828125
+      ],
+      "edges": [
+        0.015625,
+        0.03125,
+        4.90625,
+        4.921875
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "current",
+      "image": "wide-2026-12-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        277.109375
+      ],
+      "grid": [
+        356.4375,
+        252.3125
+      ],
+      "whitespace": [
+        172.234375,
+        52.09375
+      ],
+      "edges": [
+        86.109375,
+        86.125,
+        26.046875,
+        26.046875
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "proposed",
+      "image": "wide-2026-12-proposed",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        54.46875,
+        54.46875
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        429.28125,
+        329.140625
+      ],
+      "grid": [
+        429.28125,
+        304.34375
+      ],
+      "whitespace": [
+        99.390625,
+        0.0625
+      ],
+      "edges": [
+        49.6875,
+        49.703125,
+        0.03125,
+        0.03125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "square-gap",
+      "image": null,
+      "change": {
+        "square-gap": 12
+      },
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        51.28125,
+        51.28125
+      ],
+      "gap": [
+        12,
+        12
+      ],
+      "block": [
+        430.96875,
+        329.203125
+      ],
+      "grid": [
+        430.96875,
+        304.40625
+      ],
+      "whitespace": [
+        97.703125,
+        0
+      ],
+      "edges": [
+        48.84375,
+        48.859375,
+        0,
+        0
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "square-max",
+      "image": null,
+      "change": {
+        "square-max": 40
+      },
+      "limit": "cap",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        40,
+        40
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        328,
+        256.796875
+      ],
+      "grid": [
+        328,
+        232
+      ],
+      "whitespace": [
+        200.671875,
+        72.40625
+      ],
+      "edges": [
+        100.328125,
+        100.34375,
+        36.203125,
+        36.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "weekday-clearance",
+      "image": null,
+      "change": {
+        "weekday-clearance": 18
+      },
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        52.46875,
+        52.46875
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        415.28125,
+        329.140625
+      ],
+      "grid": [
+        415.28125,
+        294.34375
+      ],
+      "whitespace": [
+        113.390625,
+        0.0625
+      ],
+      "edges": [
+        56.6875,
+        56.703125,
+        0.03125,
+        0.03125
+      ],
+      "heading": 16.796875,
+      "headingGap": 18,
+      "summaryGap": 12,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2026-12",
+      "label": "wide",
+      "mode": "summary-clearance",
+      "image": null,
+      "change": {
+        "summary-clearance": 22
+      },
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        319.203125
+      ],
+      "side": [
+        52.46875,
+        52.46875
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        415.28125,
+        319.140625
+      ],
+      "grid": [
+        415.28125,
+        294.34375
+      ],
+      "whitespace": [
+        113.390625,
+        0.0625
+      ],
+      "edges": [
+        56.6875,
+        56.703125,
+        0.03125,
+        0.03125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 22,
+      "summary": "13 reports in December",
+      "rows": 5,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "ordinary",
+      "mode": "current",
+      "image": "ordinary-2027-02-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        225.046875
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "whitespace": [
+        59.21875,
+        104.15625
+      ],
+      "edges": [
+        29.609375,
+        29.609375,
+        52.078125,
+        52.078125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "ordinary",
+      "mode": "proposed",
+      "image": "ordinary-2027-02-proposed",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        52.515625,
+        52.515625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        415.609375,
+        258.859375
+      ],
+      "grid": [
+        415.609375,
+        234.0625
+      ],
+      "whitespace": [
+        0.046875,
+        70.34375
+      ],
+      "edges": [
+        0.015625,
+        0.03125,
+        35.171875,
+        35.171875
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "ordinary",
+      "mode": "square-gap",
+      "image": null,
+      "change": {
+        "square-gap": 12
+      },
+      "limit": "width",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        49.09375,
+        49.09375
+      ],
+      "gap": [
+        12,
+        12
+      ],
+      "block": [
+        415.65625,
+        257.171875
+      ],
+      "grid": [
+        415.65625,
+        232.375
+      ],
+      "whitespace": [
+        0,
+        72.03125
+      ],
+      "edges": [
+        0,
+        0,
+        36.015625,
+        36.015625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "wide",
+      "mode": "current",
+      "image": "wide-2027-02-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        225.046875
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "whitespace": [
+        172.234375,
+        104.15625
+      ],
+      "edges": [
+        86.109375,
+        86.125,
+        52.078125,
+        52.078125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "wide",
+      "mode": "proposed",
+      "image": "wide-2027-02-proposed",
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        320.796875
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        4.671875,
+        8.40625
+      ],
+      "edges": [
+        2.328125,
+        2.34375,
+        4.203125,
+        4.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "wide",
+      "mode": "higher-cap",
+      "image": "wide-2027-02-higher-cap",
+      "change": {
+        "square-max": 90
+      },
+      "limit": "width",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        68.65625,
+        68.65625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        528.59375,
+        323.421875
+      ],
+      "grid": [
+        528.59375,
+        298.625
+      ],
+      "whitespace": [
+        0.078125,
+        5.78125
+      ],
+      "edges": [
+        0.03125,
+        0.046875,
+        2.890625,
+        2.890625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "narrow",
+      "mode": "current",
+      "image": "narrow-2027-02-current",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        329,
+        424
+      ],
+      "plot": [
+        299,
+        329.203125
+      ],
+      "side": [
+        35.84375,
+        35.84375
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        298.90625,
+        192.171875
+      ],
+      "grid": [
+        298.90625,
+        167.375
+      ],
+      "whitespace": [
+        0.09375,
+        137.03125
+      ],
+      "edges": [
+        0.046875,
+        0.046875,
+        68.515625,
+        68.515625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1080,
+        800
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "narrow",
+      "mode": "proposed",
+      "image": "narrow-2027-02-proposed",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        329,
+        424
+      ],
+      "plot": [
+        299,
+        329.203125
+      ],
+      "side": [
+        35.84375,
+        35.84375
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        298.90625,
+        192.171875
+      ],
+      "grid": [
+        298.90625,
+        167.375
+      ],
+      "whitespace": [
+        0.09375,
+        137.03125
+      ],
+      "edges": [
+        0.046875,
+        0.046875,
+        68.515625,
+        68.515625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1080,
+        800
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "two-columns",
+      "mode": "current",
+      "image": null,
+      "change": {},
+      "limit": "height",
+      "panel": [
+        414,
+        424
+      ],
+      "plot": [
+        384,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        225.046875
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "whitespace": [
+        27.5625,
+        104.15625
+      ],
+      "edges": [
+        13.78125,
+        13.78125,
+        52.078125,
+        52.078125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        900,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "two-columns",
+      "mode": "proposed",
+      "image": null,
+      "change": {},
+      "limit": "width",
+      "panel": [
+        414,
+        424
+      ],
+      "plot": [
+        384,
+        329.203125
+      ],
+      "side": [
+        48,
+        48
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        384,
+        240.796875
+      ],
+      "grid": [
+        384,
+        216
+      ],
+      "whitespace": [
+        0,
+        88.40625
+      ],
+      "edges": [
+        0,
+        0,
+        44.203125,
+        44.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        900,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "one-column",
+      "mode": "current",
+      "image": null,
+      "change": {},
+      "limit": "height",
+      "panel": [
+        650,
+        424
+      ],
+      "plot": [
+        620,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        225.046875
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "whitespace": [
+        263.5625,
+        104.15625
+      ],
+      "edges": [
+        131.78125,
+        131.78125,
+        52.078125,
+        52.078125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        700,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "one-column",
+      "mode": "proposed",
+      "image": null,
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        650,
+        424
+      ],
+      "plot": [
+        620,
+        329.203125
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        320.796875
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        96,
+        8.40625
+      ],
+      "edges": [
+        48,
+        48,
+        4.203125,
+        4.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        700,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "large",
+      "mode": "current",
+      "image": null,
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        326.96875
+      ],
+      "side": [
+        43.3125,
+        43.3125
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        351.1875,
+        224.28125
+      ],
+      "grid": [
+        351.1875,
+        197.25
+      ],
+      "whitespace": [
+        177.484375,
+        102.6875
+      ],
+      "edges": [
+        88.734375,
+        88.75,
+        51.34375,
+        51.34375
+      ],
+      "heading": 19.03125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Large",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "large",
+      "mode": "proposed",
+      "image": null,
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        326.96875
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        323.03125
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        4.671875,
+        3.9375
+      ],
+      "edges": [
+        2.328125,
+        2.34375,
+        1.96875,
+        1.96875
+      ],
+      "heading": 19.03125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Large",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "extra-large",
+      "mode": "current",
+      "image": "extra-large-2027-02-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        560.671875,
+        424
+      ],
+      "plot": [
+        530.671875,
+        324.71875
+      ],
+      "side": [
+        42.578125,
+        42.578125
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        346.046875,
+        223.59375
+      ],
+      "grid": [
+        346.046875,
+        194.3125
+      ],
+      "whitespace": [
+        184.625,
+        101.125
+      ],
+      "edges": [
+        92.3125,
+        92.3125,
+        50.5625,
+        50.5625
+      ],
+      "heading": 21.28125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Extra large",
+      "theme": "Classic Dark",
+      "density": "Compact",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "extra-large",
+      "mode": "proposed",
+      "image": "extra-large-2027-02-proposed",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        560.671875,
+        424
+      ],
+      "plot": [
+        530.671875,
+        324.71875
+      ],
+      "side": [
+        67.859375,
+        67.859375
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        523.015625,
+        324.71875
+      ],
+      "grid": [
+        523.015625,
+        295.4375
+      ],
+      "whitespace": [
+        7.65625,
+        0
+      ],
+      "edges": [
+        3.828125,
+        3.828125,
+        0,
+        0
+      ],
+      "heading": 21.28125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Extra large",
+      "theme": "Classic Dark",
+      "density": "Compact",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "compact-dark",
+      "mode": "current",
+      "image": "compact-dark-2027-02-current",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        333,
+        476
+      ],
+      "plot": [
+        303,
+        376.71875
+      ],
+      "side": [
+        36.421875,
+        36.421875
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        302.953125,
+        198.96875
+      ],
+      "grid": [
+        302.953125,
+        169.6875
+      ],
+      "whitespace": [
+        0.046875,
+        177.75
+      ],
+      "edges": [
+        0.015625,
+        0.03125,
+        88.875,
+        88.875
+      ],
+      "heading": 21.28125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Extra large",
+      "theme": "Classic Dark",
+      "density": "Compact",
+      "viewport": [
+        380,
+        780
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "compact-dark",
+      "mode": "proposed",
+      "image": "compact-dark-2027-02-proposed",
+      "change": {},
+      "limit": "width",
+      "panel": [
+        333,
+        476
+      ],
+      "plot": [
+        303,
+        376.71875
+      ],
+      "side": [
+        36.421875,
+        36.421875
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        302.953125,
+        198.96875
+      ],
+      "grid": [
+        302.953125,
+        169.6875
+      ],
+      "whitespace": [
+        0.046875,
+        177.75
+      ],
+      "edges": [
+        0.015625,
+        0.03125,
+        88.875,
+        88.875
+      ],
+      "heading": 21.28125,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Extra large",
+      "theme": "Classic Dark",
+      "density": "Compact",
+      "viewport": [
+        380,
+        780
+      ]
+    },
+    {
+      "month": "2027-05",
+      "label": "ordinary",
+      "mode": "current",
+      "image": "ordinary-2027-05-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        329.171875
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "whitespace": [
+        59.21875,
+        0.03125
+      ],
+      "edges": [
+        29.609375,
+        29.609375,
+        0.015625,
+        0.015625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in May",
+      "rows": 6,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2027-05",
+      "label": "ordinary",
+      "mode": "proposed",
+      "image": "ordinary-2027-05-proposed",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        445.65625,
+        424
+      ],
+      "plot": [
+        415.65625,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        329.171875
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "whitespace": [
+        59.21875,
+        0.03125
+      ],
+      "edges": [
+        29.609375,
+        29.609375,
+        0.015625,
+        0.015625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in May",
+      "rows": 6,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    {
+      "month": "2027-05",
+      "label": "wide",
+      "mode": "current",
+      "image": "wide-2027-05-current",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        329.171875
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "whitespace": [
+        172.234375,
+        0.03125
+      ],
+      "edges": [
+        86.109375,
+        86.125,
+        0.015625,
+        0.015625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in May",
+      "rows": 6,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-05",
+      "label": "wide",
+      "mode": "proposed",
+      "image": "wide-2027-05-proposed",
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        329.171875
+      ],
+      "grid": [
+        356.4375,
+        304.375
+      ],
+      "whitespace": [
+        172.234375,
+        0.03125
+      ],
+      "edges": [
+        86.109375,
+        86.125,
+        0.015625,
+        0.015625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in May",
+      "rows": 6,
+      "count": 31,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 11,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-700",
+      "mode": "current",
+      "image": "resource-700-2027-02-current",
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        650,
+        860
+      ],
+      "plot": [
+        620,
+        765.203125
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        320.796875
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        96,
+        444.40625
+      ],
+      "edges": [
+        48,
+        48,
+        222.203125,
+        222.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        700,
+        1400
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-700",
+      "mode": "proposed",
+      "image": "resource-700-2027-02-proposed",
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        650,
+        860
+      ],
+      "plot": [
+        620,
+        765.203125
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        320.796875
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        96,
+        444.40625
+      ],
+      "edges": [
+        48,
+        48,
+        222.203125,
+        222.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        700,
+        1400
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-700",
+      "mode": "higher-cap",
+      "image": "resource-700-2027-02-higher-cap",
+      "change": {
+        "square-max": 90
+      },
+      "limit": "width",
+      "panel": [
+        650,
+        860
+      ],
+      "plot": [
+        620,
+        765.203125
+      ],
+      "side": [
+        81.703125,
+        81.703125
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        619.921875,
+        375.609375
+      ],
+      "grid": [
+        619.921875,
+        350.8125
+      ],
+      "whitespace": [
+        0.078125,
+        389.59375
+      ],
+      "edges": [
+        0.03125,
+        0.046875,
+        194.796875,
+        194.796875
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        700,
+        1400
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-900",
+      "mode": "current",
+      "image": null,
+      "change": {},
+      "limit": "width",
+      "panel": [
+        414,
+        860
+      ],
+      "plot": [
+        384,
+        765.203125
+      ],
+      "side": [
+        48,
+        48
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        384,
+        240.796875
+      ],
+      "grid": [
+        384,
+        216
+      ],
+      "whitespace": [
+        0,
+        524.40625
+      ],
+      "edges": [
+        0,
+        0,
+        262.203125,
+        262.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        900,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-900",
+      "mode": "proposed",
+      "image": null,
+      "change": {},
+      "limit": "width",
+      "panel": [
+        414,
+        860
+      ],
+      "plot": [
+        384,
+        765.203125
+      ],
+      "side": [
+        48,
+        48
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        384,
+        240.796875
+      ],
+      "grid": [
+        384,
+        216
+      ],
+      "whitespace": [
+        0,
+        524.40625
+      ],
+      "edges": [
+        0,
+        0,
+        262.203125,
+        262.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        900,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-900",
+      "mode": "higher-cap",
+      "image": "resource-900-2027-02-higher-cap",
+      "change": {
+        "square-max": 90
+      },
+      "limit": "width",
+      "panel": [
+        414,
+        860
+      ],
+      "plot": [
+        384,
+        765.203125
+      ],
+      "side": [
+        48,
+        48
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        384,
+        240.796875
+      ],
+      "grid": [
+        384,
+        216
+      ],
+      "whitespace": [
+        0,
+        524.40625
+      ],
+      "edges": [
+        0,
+        0,
+        262.203125,
+        262.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        900,
+        900
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-wide",
+      "mode": "current",
+      "image": null,
+      "change": {},
+      "limit": "height",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        44.0625,
+        44.0625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        356.4375,
+        225.046875
+      ],
+      "grid": [
+        356.4375,
+        200.25
+      ],
+      "whitespace": [
+        172.234375,
+        104.15625
+      ],
+      "edges": [
+        86.109375,
+        86.125,
+        52.078125,
+        52.078125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-wide",
+      "mode": "proposed",
+      "image": null,
+      "change": {},
+      "limit": "cap",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        68,
+        68
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        524,
+        320.796875
+      ],
+      "grid": [
+        524,
+        296
+      ],
+      "whitespace": [
+        4.671875,
+        8.40625
+      ],
+      "edges": [
+        2.328125,
+        2.34375,
+        4.203125,
+        4.203125
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "month": "2027-02",
+      "label": "resource-wide",
+      "mode": "higher-cap",
+      "image": "resource-wide-2027-02-higher-cap",
+      "change": {
+        "square-max": 90
+      },
+      "limit": "width",
+      "panel": [
+        558.671875,
+        424
+      ],
+      "plot": [
+        528.671875,
+        329.203125
+      ],
+      "side": [
+        68.65625,
+        68.65625
+      ],
+      "gap": [
+        8,
+        8
+      ],
+      "block": [
+        528.59375,
+        323.421875
+      ],
+      "grid": [
+        528.59375,
+        298.625
+      ],
+      "whitespace": [
+        0.078125,
+        5.78125
+      ],
+      "edges": [
+        0.03125,
+        0.046875,
+        2.890625,
+        2.890625
+      ],
+      "heading": 16.796875,
+      "headingGap": 8,
+      "summaryGap": 12,
+      "summary": "13 reports in February",
+      "rows": 4,
+      "count": 28,
+      "levels": [
+        "2",
+        "3",
+        "0",
+        "1",
+        "4"
+      ],
+      "future": 8,
+      "maxSquareError": 0,
+      "maxGapError": 0,
+      "maxHeadingError": 0.0078125,
+      "overflow": false,
+      "textSize": "Standard",
+      "theme": "Classic Light",
+      "density": "Comfortable",
+      "viewport": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "annual": [
+    "annual",
+    1670,
+    240,
+    29.9375,
+    365,
+    null
+  ],
+  "restored": true,
+  "rendererErrors": []
+}

@@ -2,7 +2,7 @@ const fs = require('node:fs/promises');
 const { today } = require('./plan.cjs');
 const { validDay } = require('../contracts/calendar-time.cjs');
 const { oathAllows } = require('../contracts/oath-scope.cjs');
-const { isArchivedReport, recordedWork, snapshot } = require('../contracts/report-evidence.cjs');
+const { isArchivedReport, liveReport, recordedWork, snapshot } = require('../contracts/report-evidence.cjs');
 
 function recordActivity(state, action, path, details = {}) {
   const at = new Date();
@@ -59,7 +59,7 @@ async function saveReports(state, {day,entries}, library) {
     if (score !== null && (!Number.isInteger(score) || score < 0 || score > 4)) throw Error('Choose a rating from 0 to 4.');
     if (typeof summary !== 'string' || summary.length > 1000) throw Error('Use up to 1000 characters for the reflection.');
     const occurrences=reports.filter(r=>r.owner===owner && r.day===day);
-    const previous=occurrences.find(r=>!isArchivedReport(r));
+    const previous=liveReport(occurrences,owner,day);
     if ((previous?.updated || null) !== expected) throw Error('This report changed. Reopen it to review the latest version.');
     const folder=await library.resolve(owner);
     // On case-insensitive volumes a spelling alias must not create another
@@ -69,7 +69,10 @@ async function saveReports(state, {day,entries}, library) {
     }
     const note = summary.trim();
     if (score === null && !note) {
-      if (previous) reports.splice(reports.indexOf(previous),1);
+      // Clearing the live owner/day must not make an older duplicate reappear.
+      for (const record of occurrences) {
+        if (!isArchivedReport(record)) reports.splice(reports.indexOf(record),1);
+      }
     } else {
       const stamp=new Date(occurrences.reduce((at,r)=>Math.max(at,(Date.parse(r.updated) || 0)+1),Date.now())).toISOString();
       const report=previous || {day,owner,created:stamp};

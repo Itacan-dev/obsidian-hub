@@ -2,6 +2,8 @@ const {choices} = require('../contracts/preferences.cjs');
 const {managedArtwork} = require('./category-artwork.cjs');
 const {civilDay} = require('../contracts/plan-time.cjs');
 const {validEvent} = require('./events.cjs');
+const {validRoadmaps} = require('./project-planning.cjs');
+const {validDay} = require('../contracts/calendar-time.cjs');
 const record = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const text = value => typeof value === 'string';
 const strings = value => Array.isArray(value) && value.every(text);
@@ -20,6 +22,7 @@ function validLayout(layout) {
 
 function plan(value) {
   if (!record(value) || !text(value.id) || !text(value.note) || !/^\d{4}-\d\d-\d\d$/.test(value.day)) return false;
+  if(value.finishedDay!==undefined && (!validDay(value.finishedDay) || value.finishedDay<'0001-01-01'))return false;
   const day = new Date(value.day + 'T00:00:00Z');
   if (!Number.isFinite(+day) || day.toISOString().slice(0,10) !== value.day) return false;
   // Version 0.2 Plans only had id, day, note and entries before they finished.
@@ -27,6 +30,8 @@ function plan(value) {
   if (value.revision !== undefined && (!Number.isSafeInteger(value.revision) || value.revision<0) ||
       value.occurrenceId !== undefined && !text(value.occurrenceId)) return false;
   return Array.isArray(value.entries) && value.entries.every(entry => record(entry) && text(entry.id) &&
+    (entry.owner===undefined || text(entry.owner) && /^(Projects|Resources)\/[^/]+$/.test(entry.owner)) &&
+    (entry.removedWorkspace===undefined || typeof entry.removedWorkspace==='boolean') &&
     ['task','note','file','workspace'].includes(entry.kind) && text(entry.ref) && text(entry.label));
 }
 
@@ -50,6 +55,7 @@ function scheduledPlan(value) {
 function validateStoredWork(state) {
   if (!record(state) || ![1,2].includes(state.version) || !Array.isArray(state.tasks) || !Array.isArray(state.inbox)) throw Error('Unknown library work format.');
   function invalid(field) { throw Error('Invalid library ' + field + '. Preserve the work file for recovery.'); }
+  if(state.roadmaps!==undefined && !validRoadmaps(state.roadmaps))invalid('Project roadmaps');
   const categories = state.projectCategories === undefined ? [] : state.projectCategories;
   if (!Array.isArray(categories) || categories.some(category => !record(category) || !text(category.id) || !category.id ||
       !text(category.name) || !category.name.trim() || !(category.artwork === '' || managedArtwork.test(category.artwork)) ||

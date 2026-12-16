@@ -70,12 +70,23 @@ const ratingTitles={
 
 // Only an explicit creation command can start a card without activity or a
 // previous report. Finish Plan and exit retain their existing offers.
-export async function createProgressReport(ctx,scope,day) {
+export async function createProgressReport(ctx,scope,day,signal) {
   if(!day)await ctx.reloadWork();
-  return progressEditor(ctx,day || localDay(),scope,{manual:true,chooseDay:!day});
+  return progressEditor(ctx,day || localDay(),scope,{manual:true,chooseDay:!day,signal});
+}
+
+// A historical link cannot silently open a replacement at a reused owner/day.
+function checkOccurrence(ctx,day,scope,expected) {
+  if(!expected)return;
+  const live=reporting.liveReport(visibleReports(ctx),scope,day);
+  if(!live || (live.created || live.updated)!==(expected.created || expected.updated)){
+    throw Error('This report is no longer available. Reopen its history.');
+  }
 }
 
 export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
+  if(options.signal?.aborted)return;
+  checkOccurrence(ctx,day,scope,options.expectedReport);
   const body=el('div','report-body'),cards=el('div','report-cards'),rows=new Map();
   body.append(cards);
   const recorded=()=>reporting.recordedWork(ctx.progress.activity(),day);
@@ -161,7 +172,10 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       .map(w=>[w.path,w]));
     const events=recorded().filter(e=>available.has(e.owner));
     const reports=projectReports(visibleReports(ctx),scope).byDay.get(day) || [];
-    const live=new Map(reports.filter(r=>!isArchivedReport(r) && available.has(r.owner)).map(r=>[r.owner,r]));
+    const live=new Map();
+    for(const r of reports){
+      if(!isArchivedReport(r) && available.has(r.owner) && !live.has(r.owner))live.set(r.owner,r);
+    }
     // On a quiet day the Home creation field switches a single card. Edit
     // still opens all eligible saved reports together.
     const choose=options.manual && !scope && !events.length && available.size>0;
@@ -200,7 +214,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
       if (!error.message.includes('This report changed.')) throw error;
       await ctx.reloadWork();
       for (const row of drafts) {
-        const latest=ctx.progress.reports().find(r=>r.owner===row.owner && r.day===day && !isArchivedReport(r));
+          const latest=reporting.liveReport(ctx.progress.reports(),row.owner,day);
         if (latest?.updated===row.initial?.updated) continue;
         if (row.initial && ctx.progress.reports().some(r=>isArchivedReport(r) && r.day===day && r.owner===row.owner &&
           (r.created || r.updated)===(row.initial.created || row.initial.updated))) {
@@ -208,7 +222,7 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
         }
         const saved=el('div','multiline');
         saved.append(el('p','',latest?'Saved rating · '+(latest.score ?? 'Unrated'):'Report removed'),el('p','',latest?.summary || 'No saved reflection'));
-        const choice=await showDialog({title:'Review changed report',description:row.owner,content:saved,actions:[
+          const choice=await showDialog({title:'Review changed report',description:row.owner,content:saved,signal:options.signal,actions:[
           {label:'Use saved version',value:'saved'},{label:'Keep my draft',value:'draft'}
         ]});
         if (!choice) throw error;
@@ -226,18 +240,18 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
     const change=button('',async()=>{
       const chooser=el('div','settings-fields');
       const date=field(chooser,'Report date','date',day);date.required=true;date.max=localDay();
-      const use=await showDialog({title:'Choose report date',symbol:'windowReport',content:chooser,
+      const use=await showDialog({title:'Choose report date',symbol:'windowReport',content:chooser,signal:options.signal,
         actions:[{label:'Cancel',value:false},{label:'Use date',value:true,primary:true}]});
       if(!use || date.value===day)return;
       if([...rows.values()].some(changed) && !await confirmAction('Discard report edits?',
-        'The unsaved changes for '+day+' will be discarded.','Discard edits',{destructive:true}))return;
+          'The unsaved changes for '+day+' will be discarded.','Discard edits',{destructive:true,signal:options.signal}))return;
       nextDay=date.value;body.closest('dialog').close();
     },{appearance:'quiet',variant:'compact-command',symbol:'setDate'});
     change.setAttribute('aria-label','Choose report date');change.setAttribute('aria-description',metadata.textContent);
     change.title='Choose report date';change.append(metadata);metadata=change;
   }
 
-  const result=reportWindow(ctx,body,{description:'Reflect on your progress.',metadata,actions});
+  const result=reportWindow(ctx,body,{description:'Reflect on your progress.',metadata,actions,signal:options.signal});
   document.addEventListener('itacan-work-updated',refreshRows);
   update();
   let saved;
@@ -246,13 +260,15 @@ export async function progressEditor(ctx,day=localDay(),scope=null,options={}) {
   return nextDay?progressEditor(ctx,nextDay,scope,options):saved;
 }
 
-export async function dailyReport(ctx,day,scope=null,archivedRecord=null) {
+export async function dailyReport(ctx,day,scope=null,archivedRecord=null,options={}) {
   const session=ctx.library.session;
   const {renderPreview}=await import('../document/preview.js');
-  if (ctx.library?.session!==session) return;
+  if (ctx.library?.session!==session || options.signal?.aborted) return;
+  checkOccurrence(ctx,day,scope,options.expectedReport);
   const visible=visibleReports(ctx);
   const reports=archivedRecord ? visible.filter(r=>isArchivedReport(r) && r.day===day && r.owner===archivedRecord.owner &&
-    (r.created || r.updated)===(archivedRecord.created || archivedRecord.updated)) : projectReports(visible,scope).byDay.get(day) || [];
+    (r.created || r.updated)===(archivedRecord.created || archivedRecord.updated)) :
+    scope ? [reporting.liveReport(visible,scope,day)].filter(Boolean) : projectReports(visible).byDay.get(day) || [];
   if (!reports.length) return;
   const body=el('div','report-body'),cards=el('div','report-cards');
   body.append(cards);
@@ -275,9 +291,9 @@ export async function dailyReport(ctx,day,scope=null,archivedRecord=null) {
         if (!/^https?:\/\//i.test(link.getAttribute('href'))) link.replaceWith(...link.childNodes);
       }
     }
-    content.append(reflection,evidence(ctx,day,r.owner,r.evidence,{navigate:!!workspace}));cards.append(card);
+    content.append(reflection,evidence(ctx,day,r.owner,r.evidence,{navigate:!!workspace,signal:options.signal,scope}));cards.append(card);
   }
   const actions=editable?[{label:'Edit progress',value:true},{label:'Close'}]:[{label:'Close'}];
-  const edit=await reportWindow(ctx,body,{description:'A summary of your work and progress for the day.',metadata:reportDate(day),actions});
-  if(edit) return progressEditor(ctx,day,scope);
+  const edit=await reportWindow(ctx,body,{description:'A summary of your work and progress for the day.',metadata:reportDate(day),actions,signal:options.signal});
+  if(edit) return progressEditor(ctx,day,scope,options);
 }

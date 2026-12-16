@@ -112,7 +112,7 @@ function taskProperties(task,refresh,expandDue) {
   return root;
 }
 
-function draftSteps(task) {
+function draftSteps(task,focusStepId) {
   const {root,summary,list,count}=taskChecklist();
   root.open=!!task.steps.length;
   function refresh(){
@@ -128,6 +128,7 @@ function draftSteps(task) {
     const handle=reorderHandle('Reorder step');
     const check=taskCheck('Step complete',step.done);
     const input=el('textarea','text-input task-step-text');
+    if(focusStepId && step.id===focusStepId)input.autofocus=true;
     input.rows=1;
     input.value=step.text;input.required=true;input.placeholder='Describe this step…';input.setAttribute('aria-label','Step text');
     const remove=quietIconCommand('Remove step','removeTaskStep',()=>{
@@ -160,7 +161,7 @@ function draftSteps(task) {
   return root;
 }
 
-export async function taskEditor(ctx,original={},captureId,context=ctx.dashboardWorkspace,{expandDue=false}={}) {
+export async function taskEditor(ctx,original={},captureId,context=ctx.dashboardWorkspace,{expandDue=false,focusStepId,signal}={}) {
   const session=ctx.library.session;
   if(original.id && !ctx.allowsTask(original)) throw Error('This task is outside the active Oath.');
   const task=structuredClone(original);
@@ -171,7 +172,7 @@ export async function taskEditor(ctx,original={},captureId,context=ctx.dashboard
   if(task.id)task.steps.forEach((s,i)=>{if(!s.id)s.originalIndex=i;});
   const body=el('div','task-form'),card=el('section','task-preview panel content-card');
   const title=el('textarea','text-input type-body task-edit-title');
-  title.rows=1;title.autofocus=true;title.required=true;title.value=task.title || '';
+  title.rows=1;title.autofocus=!focusStepId;title.required=true;title.value=task.title || '';
   title.placeholder='What needs doing?';title.setAttribute('aria-label','Title');
   title.oninput=()=>{
     task.title=title.value.replace(/[\r\n]+/g,' ');
@@ -184,23 +185,23 @@ export async function taskEditor(ctx,original={},captureId,context=ctx.dashboard
     Object.assign(task,source);delete task.missingLocation;delete task.missingOwner;face.location();permissions();
   })});
   check.onchange=()=>{task.done=check.checked;face.refresh();};
-  face.row.append(draftSteps(task));card.append(face.row);
+  face.row.append(draftSteps(task,focusStepId));card.append(face.row);
   body.append(card,taskProperties(task,face.refresh,expandDue));
   function checkSession() {
     if(ctx.library?.session!==session)throw Error('The library changed. Reopen the task in its library.');
   }
   const actions=[{label:'Cancel',value:false}];
-  const visit=new AbortController();
+  const visit=new AbortController(),lifetime=signal?AbortSignal.any([signal,visit.signal]):visit.signal;
   const protectedTask=()=>ctx.oaths.current()?.taskIds?.includes(task.id);
   if(task.id && !protectedTask())actions.unshift({label:'Delete task',value:true,appearance:'destructive-entry',run:async()=>{
-    if(!await confirmAction('Delete task?',original.title,'Delete',{destructive:true,signal:visit.signal}))return false;
+    if(!await confirmAction('Delete task?',original.title,'Delete',{destructive:true,signal:lifetime}))return false;
     checkSession();await ctx.tasks.remove({id:task.id,expected:original});
   }});
   actions.push({label:task.id?'Save':'Add task',primary:true,value:true,run:()=>{
     checkSession();
     return ctx.tasks.save({...task,captureId,...(task.id?{expected:original}:{})});
   }});
-  const answer=showDialog({title:task.id?'Edit task':'Add task',symbol:'windowTask',content:body,actions,signal:visit.signal});
+  const answer=showDialog({title:task.id?'Edit task':'Add task',symbol:'windowTask',content:body,actions,signal:lifetime});
   function permissions(){
     const form=body.closest('form');
     if(!form)return;

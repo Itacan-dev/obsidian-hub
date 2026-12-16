@@ -1,0 +1,302 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtemp,readFile,writeFile,rm,rename} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import path from 'node:path';
+import {randomUUID} from 'node:crypto';
+import {openLibrary} from '../main/library.cjs';
+import {LibraryWork} from '../main/work.cjs';
+import {visibleWork} from '../main/visible-work.cjs';
+import {moveItem} from '../main/files.cjs';
+import {oathReview} from '../contracts/oath-scope.cjs';
+import {projectHistory} from '../contracts/project-history.cjs';
+import {workOperations} from '../renderer/work-operations.js';
+
+const quay='Projects/Quay',river='Projects/River';
+const field={id:'F',kind:'phase',title:'Fieldwork',start:'2026-12-07',end:'2026-12-09'};
+const analysis={id:'A',kind:'phase',title:'Analysis',start:'2026-12-12',end:'2026-12-15'};
+const mark={id:'M',kind:'milestone',title:'Send',start:'2026-12-20'};
+const add=after=>({before:null,after});
+const invert=changes=>changes.map(({before,after})=>({before:after,after:before}));
+const sources=({tasks,activity,history,reports,scheduledPlans,plan})=>({tasks,activity,history,reports,scheduledPlans,plan});
+
+async function fixture(t) {
+  const prior=process.env.TZ;
+  process.env.TZ='Europe/Stockholm';
+  t.after(()=>{if(prior)process.env.TZ=prior;else delete process.env.TZ;});
+  t.mock.timers.enable({apis:['Date'],now:Date.parse('2026-12-07T00:15:00+01:00')});
+  const root=await mkdtemp(path.join(tmpdir(),'itacan-roadmap-'));
+  t.after(()=>rm(root,{recursive:true,force:true}));
+  const library=await openLibrary(root,true);
+  for(const name of ['Quay','River'])await library.create('Projects',name,'folder');
+  const db=new LibraryWork(library);
+  const task=(action,data)=>db.command('task',action,data);
+  const plan=(action,data)=>db.command('plan',action,{operationId:randomUUID(),...data});
+  const change=(changes,owner=quay)=>db.command('roadmap','change',{owner,changes});
+  const api=async()=>visibleWork(await db.transaction(),library);
+  const reopen=async()=>new LibraryWork(await openLibrary(root)).transaction();
+  return {db,library,task,plan,change,api,reopen,advance:days=>t.mock.timers.tick(days*86400000)};
+}
+
+test('Quay: mixed finish, civil day, backfill, gap, overlap and removal survive reopen',async t=>{
+  const {db,library,task,plan,change,api,reopen,advance}=await fixture(t);
+  const folder=await library.create('Resources/Research','Methods','folder');
+  await db.command('workspace','attach',{project:quay,folder});
+  const {tasks:[T]}=await task('save',{owner:quay,title:'Walk route',steps:[{text:'Pack kit'},{text:'Check route'}]});
+  const {activity,tasks:[saved]}=await task('step',{id:T.id,stepId:T.steps[0].id,expected:T,done:true});
+  assert.equal(activity[0].at,'2026-12-06T23:15:00.000Z');
+  assert.equal(activity[0].day,'2026-12-07');
+  advance(1);
+  const {tasks:[edited]}=await task('save',{...saved,expected:saved,steps:[{...saved.steps[1],done:true},saved.steps[0]]});
+  advance(1);
+  await task('complete',{id:T.id,expected:edited,done:true});
+  advance(3);
+  const {tasks:[,other]}=await task('save',{owner:quay,title:'Sort maps',location:folder});
+  const {plan:p}=await plan('start',{newId:'P4',note:'Private River note',
+    items:[{kind:'task',ref:other.id},{kind:'workspace',ref:river}]});
+  const {history:[finished]}=await plan('finish',{planId:p.id,expectedRevision:p.revision});
+  assert.equal(finished.finishedDay,'2026-12-12');
+  assert.deepEqual(finished.entries.map(e=>e.owner),[quay,river]);
+  assert.equal(finished.entries[0].route,folder);
+  advance(4);
+  await db.command('progress','save',{day:'2026-12-10',entries:[{owner:quay,score:2,summary:'Retro',expected:null}]});
+  const original=await api();
+  const history=projectHistory(original,quay);
+  assert.deepEqual(history.dated.map(row=>[row.kind,row.day.slice(-2)]),
+    [['plan','12'],['report','10'],['task','09'],['step','08'],['step','07']]);
+  assert.equal(history.dated[1].report.created.slice(0,10),'2026-12-15'); // 16 Dec 00:15 local
+  assert.equal(history.byDay.has('2026-12-11'),false);
+  assert.equal(history.dated[0].plan.entries.length,1);
+  assert.doesNotMatch(JSON.stringify(history.dated[0]),/River|Research|Private/);
+  const combined=[...history.dated,...projectHistory(original,river).dated];
+  assert.equal(new Set(combined.map(row=>row.key)).size,5);
+  const legacy=structuredClone(original);
+  delete legacy.history[0].finishedDay;
+  for(const entry of legacy.history[0].entries)delete entry.owner;
+  assert.equal(projectHistory(legacy,quay).dated.length,4);
+  assert.equal(projectHistory(legacy,quay).undated.length,0);
+  assert.equal(projectHistory(legacy,river).undated.length,1);
+  assert.equal(projectHistory(legacy,river).between('2026-01-01').length,0);
+  const counts=state=>state.roadmaps[quay].map(p=>projectHistory(state,quay).between(p.start,p.end).length);
+  assert.deepEqual(counts(await change([add(field),add(analysis)])),[3,1]);
+  const extended={...field,end:analysis.start};
+  const revised=await change([{before:field,after:extended}]);
+  assert.deepEqual(counts(revised),[5,1]);
+  assert.deepEqual(sources(revised),sources(original));
+  await change(invert([add(extended),add(analysis)]));
+  const read=await reopen();
+  assert.deepEqual(read.roadmaps[quay],[]);
+  assert.deepEqual(sources(read),sources(original));
+  assert.equal(projectHistory(read,quay).dated.length,5);
+  await db.command('workspace','detach',{project:quay,folder});
+  await task('attach',{id:other.id,owner:river});
+  await task('delete',{id:T.id});
+  const renamed='Projects/Port';
+  const moved=(await moveItem(db,quay,'Projects','Port')).state;
+  const rows=projectHistory(moved,renamed).dated;
+  assert.equal(rows.length,5);
+  assert.equal(rows[0].plan.entries[0].missing,true);
+  assert.equal(rows[0].plan.entries[0].ref,undefined);
+  await moveItem(db,renamed,null,null,true);
+  await library.create('Projects','Port','folder');
+  assert.deepEqual(projectHistory(await api(),renamed).dated,[]);
+});
+
+test('Oath: hidden data, live owners, stale inverse, fulfillment and release',async t=>{
+  const {db,library,plan,task,change,api}=await fixture(t);
+  const hidden={...mark,id:'Hidden-id',title:'Private diamond'};
+  const {tasks:[T]}=await task('save',{owner:quay,title:'Move me'});
+  await db.command('roadmap','save',{owner:quay,kind:'phase',title:'Old map',start:field.start,taskIds:[T.id]});
+  await task('attach',{id:T.id,owner:river});
+  await change([add(hidden)],river);
+  const {plan:p}=await plan('start',{newId:'hidden-plan-id',note:'Hidden plan note',items:[{kind:'workspace',ref:quay}]});
+  await plan('finish',{planId:p.id,expectedRevision:p.revision});
+  const before=await api();
+  assert.equal(projectHistory(before,quay).dated.length,1);
+  assert.ok(before.roadmaps[river]);
+  t.mock.timers.tick(1000);
+  const {plan:current}=await plan('start',{newId:'Open',items:[{kind:'workspace',ref:quay}]});
+  const entryIds=current.entries.map(e=>e.id);
+  const {oath}=await db.command('oath','start',{planId:current.id,expectedRevision:current.revision,
+    operationId:randomUUID(),minutes:1,entryIds,nextStart:null,review:oathReview(db.latest,current,entryIds)});
+  const restricted=await api();
+  assert.deepEqual(Object.keys(restricted.roadmaps),[quay]);
+  assert.equal(restricted.roadmaps[quay][0].taskIds,undefined);
+  assert.deepEqual(restricted.history,[]);
+  assert.doesNotMatch(JSON.stringify(restricted),/Hidden-id|Private diamond|hidden-plan-id|Hidden plan note/);
+  assert.equal(projectHistory(db.latest,quay).dated.length,0);
+  assert.equal(projectHistory(db.latest,river).dated.length,0);
+  await assert.rejects(change(invert([add(hidden)]),river),/scope/);
+  await assert.rejects(change([add(mark)],river),/scope/);
+  await assert.rejects(db.command('roadmap','change',{owner:quay,expectedOath:null,changes:[add(mark)]}),/Oath changed/);
+  const old=restricted.roadmaps[quay][0];
+  const edit={before:old,after:{...old,title:'Revised'}};
+  const reply=await visibleWork(await change([edit]),library);
+  assert.deepEqual(reply.history,[]);
+  assert.deepEqual(Object.keys(reply.roadmaps),[quay]);
+  assert.deepEqual(db.latest.roadmaps[quay][0].taskIds,[T.id]);
+  await change(invert([add(edit.after)]));
+  await change([add(edit.after)]);
+  assert.deepEqual(db.latest.roadmaps[quay][0].taskIds,[T.id]);
+  t.mock.timers.tick(61000);
+  const fulfilled=await api();
+  assert.ok(fulfilled.oath.fulfilledAt);
+  assert.deepEqual(fulfilled.history,[]);
+  await db.command('oath','end',{id:oath.id,operationId:randomUUID()});
+  const open=await api();
+  assert.equal(open.history.length,1);
+  assert.equal(open.roadmaps[river][0].id,hidden.id);
+  await rename(path.join(library.root,river),path.join(library.root,'Projects','Lost'));
+  assert.equal((await api()).roadmaps[river],undefined);
+  await assert.rejects(change(invert([add(hidden)]),river));
+});
+
+test('Atomic handoffs, independent changes, guarded retry and write failure',async t=>{
+  const {db,change,reopen,advance}=await fixture(t);
+  const started={...field,end:undefined};
+  const once=await change([add(started),add(analysis)]);
+  assert.equal(once.roadmaps[quay][0].end,undefined);
+  await assert.rejects(change([add(started)]),/changed/);
+  const next={...analysis,start:field.start};
+  const close={...field,end:field.start,finished:true};
+  const handoff=[{before:started,after:close},{before:analysis,after:next}];
+  await assert.rejects(change([handoff[0],{before:{...analysis,title:'stale'},after:next}]),/changed/);
+  assert.deepEqual((await reopen()).roadmaps,once.roadmaps);
+  const updated=await change(handoff);
+  assert.equal(updated.revision,once.revision+1);
+  assert.deepEqual(updated.roadmaps[quay],[close,next]);
+  await change([add(mark)]);
+  await change(invert(handoff));
+  const reopened=await reopen();
+  assert.deepEqual(reopened.roadmaps[quay],[once.roadmaps[quay][0],analysis,mark]);
+  const independent=[{before:analysis,after:next}];
+  const committed=await change(independent);
+  assert.equal(committed.roadmaps[quay][0].end,undefined);
+  await assert.rejects(change(invert(handoff)),/changed/);
+  assert.deepEqual((await reopen()).roadmaps,committed.roadmaps);
+  await assert.rejects(change([{before:mark,after:{...mark,achieved:true,achievedDay:'2026-12-08'}}]),/earlier/);
+  const reached={...mark,achieved:true,achievedDay:'2026-12-07'};
+  const reach=[{before:mark,after:reached}];
+  const stop=t.mock.method(db,'persist',async()=>{throw Error('Storage unavailable');});
+  await assert.rejects(change(reach),/Storage/);
+  stop.mock.restore();
+  assert.deepEqual((await reopen()).roadmaps,committed.roadmaps);
+  await change(reach);
+  const moved={...reached,start:'2026-12-24'};
+  await change([{before:reached,after:moved}]);
+  await assert.rejects(change(invert(reach)),/changed/);
+  assert.deepEqual((await reopen()).roadmaps[quay][2],moved);
+  advance(6);
+  await change([{before:moved,after:{...mark,achieved:false}}]);
+  await assert.rejects(change([add({...field,id:'Z',start:'2026-02-29'})]),/type and dates/);
+  await assert.rejects(change([add({...field,id:'P',end:'2026-01-01'})]),/type and dates/);
+  await assert.rejects(change([add({...field,id:'Z',kind:'note'})]),/type and dates/);
+  await assert.rejects(change([add(field)],'Resources/Research'),/scope/);
+  await assert.rejects(change([add(field)],'Projects/quay'));
+  const invalid=JSON.stringify({...db.latest,roadmaps:{[quay]:[field,field]}});
+  await writeFile(db.file,invalid);
+  await assert.rejects(db.transaction(),/roadmaps/);
+  assert.equal(await readFile(db.file,'utf8'),invalid);
+});
+
+test('Disambiguate collisions, later reversals, exact report keys and filtered refresh',async t=>{
+  const {task,advance,db}=await fixture(t);
+  const T=(await task('save',{owner:quay,title:'Read',steps:[{text:'A',done:true},{text:'A',done:true}]})).tasks[0];
+  const check=done=>task('complete',{id:T.id,done});
+  await check(true);
+  await check(false);
+  assert.equal(projectHistory(db.latest,quay).dated.length,2);
+  await check(true);
+  advance(1);
+  await check(false);
+  await check(true);
+  assert.equal(projectHistory(db.latest,quay).dated.length,4);
+  const save=(score,expected=null)=>db.command('progress','save',{day:field.start,entries:[{owner:quay,score,summary:'Review',expected}]});
+  const first=(await save(0)).reports[0];
+  assert.equal(first.evidence.length,3);
+  assert.equal(first.score,0);
+  const get=()=>projectHistory(db.latest,quay);
+  const reportKey=get().dated.find(r=>r.kind==='report').key;
+  await save(null,first.updated);
+  assert.equal(get().dated.find(r=>r.kind==='report').key,reportKey);
+  let snapshot=structuredClone(db.latest);
+  const row=snapshot.activity[0];
+  snapshot.activity.push({...row},{...row,taskId:'other'}, {...row,taskId:'gap',reopened:true},
+    {...row,taskId:'wrong',reopened:true,reopenedOn:'invalid'},
+    {...row,action:'edited'}, {...row,removedWorkspace:true,taskId:'gone'});
+  const api=workOperations(()=>{},()=>snapshot);
+  const h=api.roadmaps.history(quay);
+  assert.equal(h,api.roadmaps.history(quay));
+  assert.equal(h.dated.length,6);
+  assert.equal(h.dated.filter(r=>r.uncertain).length,1);
+  assert.equal(h.dated.find(r=>r.reopenedOn).reopenedOn,'2026-12-08');
+  assert.equal(h.byDay.get(field.start).length,4);
+  snapshot={...snapshot,oath:{status:'active',id:'O',owner:river}};
+  assert.equal(api.roadmaps.scope(),'O');
+  assert.equal(api.roadmaps.history(quay).dated.length,0);
+  snapshot={...snapshot,oath:null};
+  assert.deepEqual(api.roadmaps.history(quay).dated,h.dated);
+  process.env.TZ='America/Los_Angeles';
+  assert.deepEqual(get().dated.map(r=>r.day),['2026-12-08',...Array(4).fill('2026-12-07')]);
+});
+
+test('Managed moves preserve proven direct legacy attribution, excluding ambiguous, removed and reused owners',async t=>{
+  const {db,library,api}=await fixture(t);
+  const old=await library.create(quay,'Checklist','note');
+  const moved=river+'/Transferred.md';
+  const date='2026-12-10',oldEntry={kind:'note',id:'file-id',ref:old,route:old,label:'Checklist.md'};
+  const plan={id:'legacy',note:'Review',day:date,reason:'Finished',finished:date+'T12:00:00Z',entries:[oldEntry]};
+  await db.transaction(state=>{
+    state.history=[plan,{...plan,id:'unknown',entries:[{...oldEntry,ref:moved}]},{...plan,id:'time',reason:'Time ran out'}];
+  });
+  const undated=async owner=>projectHistory(await api(),owner).undated;
+  assert.equal((await undated(quay)).length,1);
+  assert.equal((await undated(river)).length,0);
+  await moveItem(db,old,river,'Transferred.md');
+  const after=await undated(quay);
+  assert.equal(after.length,1);
+  assert.equal(after[0].plan.entries[0].missing,true);
+  assert.equal((await undated(river)).length,0);
+  await moveItem(db,quay,'Projects','Estuary');
+  assert.equal((await undated('Projects/Estuary')).length,1);
+  await library.create('Projects','Quay','folder');
+  assert.equal((await undated(quay)).length,0);
+});
+
+test('Latest live owner/day wins over duplicates and archives, clearing leaves archives alone',async t=>{
+  const {db,reopen}=await fixture(t);
+  const day=field.start;
+  const report={owner:quay,day,score:0,summary:'',updated:day+'T00:01:00Z'};
+  const latest={...report,summary:'Current',updated:day+'T00:03:00Z'};
+  const archive={...report,removedWorkspace:true,summary:'Archived',updated:day+'T00:05:00Z'};
+  await db.transaction(state=>{state.reports=[report,archive,latest];});
+  const rows=projectHistory(db.latest,quay).dated;
+  assert.equal(rows.length,1);
+  assert.equal(rows[0].title,'Current');
+  const save=expected=>db.command('progress','save',{day,entries:[{owner:quay,score:null,summary:'',expected}]});
+  await assert.rejects(save(report.updated),/changed/);
+  await save(latest.updated);
+  assert.deepEqual((await reopen()).reports,[archive]);
+});
+
+test('Repeated local hour, transient changes and long sparse histories stay civil and bounded',()=>{
+  const step={owner:quay,taskId:'T',title:'Task',action:'step',step:'Same title',day:'2026-10-25'};
+  const fold=[{...step,stepId:'A',at:'2026-10-25T00:25:00.000Z'},
+    {...step,stepId:'B',at:'2026-10-25T01:25:00.000Z'}];
+  const start=Date.UTC(2000,0,1);
+  const activity=Array.from({length:20000},(_,i)=>{
+    const at=new Date(start+Math.floor(i/4)*86400000).toISOString();
+    return {action:'task',owner:quay,day:at.slice(0,10),at,taskId:'id'+i,title:'Recorded work'};
+  });
+  const snapshot={activity:[...activity,...fold]};
+  const api=workOperations(()=>{},()=>snapshot);
+  const history=api.roadmaps.history(quay);
+  assert.deepEqual(history.byDay.get(step.day).map(r=>r.stepId),['B','A']);
+  assert.equal(history.dated.length,20002);
+  assert.equal(history.byDay.size,5001);
+  for(let i=0;i<1000;i++) {
+    const day=activity[i*20].day;
+    assert.equal(api.roadmaps.history(quay).between(day,day).length,4);
+  }
+  assert.equal(history.between('2014-01-01','2026-10-24').length,0);
+});

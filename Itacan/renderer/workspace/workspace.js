@@ -4,6 +4,7 @@ import {panelCreate,panelHeader} from '../ui/panel-header.js';
 import {panelExpansion} from '../ui/panel-expansion.js';
 import { menu, menuTrigger, onContext } from '../ui/menu.js';
 import { progressPanel } from '../progress/panel.js';
+import { roadmapPanel } from '../roadmap/panel.js';
 import { taskPanel } from '../tasks/tasks.js';
 import { pickPath } from '../ui/forms.js';
 import { askName, confirmAction } from '../ui/dialog.js';
@@ -371,12 +372,12 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   content.append(location,table);
   browser.append(tree.root,content,preview.pane); files.append(heading.root,browser);
   const tasks = taskPanel(ctx,owner);
-  const progress=progressPanel(ctx,owner);
-  work.append(files,tasks.root,progress.root); root.append(contextSearch(ctx,owner),work);
+  const third=isProject?roadmapPanel(ctx,owner,name=>expansion.request(name),route.roadmapVisit):progressPanel(ctx,owner);
+  work.append(files,tasks.root,third.root); root.append(contextSearch(ctx,owner),work);
   const expansion=panelExpansion(work,[
     {name:'Files',root:files,header:heading,setExpanded:preview.setExpanded},
     {name:'Tasks',root:tasks.root,header:tasks.header,replacement:tasks.list,setExpanded:tasks.setExpanded},
-    {name:'Progress',root:progress.root,header:progress.header,replacement:progress.replacement,setExpanded:progress.setExpanded}
+    {name:isProject?'Roadmap':'Progress',root:third.root,header:third.header,replacement:third.replacement,setExpanded:third.setExpanded}
   ]);
   let folderRequest=0, revealRoute=false;
   let associations=JSON.stringify(ctx.workspaces.attachments(owner));
@@ -448,7 +449,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       const saved=ctx.workspaces.explorer(owner);
       if(saved?.order)order.splice(0,order.length,...saved.order);
       if(saved?.expanded)expanded.splice(0,expanded.length,...saved.expanded);
-      await Promise.all([tree.refresh(),tree.refreshPlan()]);progress.refresh('files');
+      await Promise.all([tree.refresh(),tree.refreshPlan()]);third.refresh('files');
     }
     tree.setSelected(folder);
     const top=list.scrollTop;
@@ -460,7 +461,7 @@ export async function workspaceView(library, folder, ctx, route = {}) {
   }
   function dispose(){
     ++folderRequest;tree.dispose();expansion.dispose();preview.dispose();
-    regionSize.disconnect();heading.dispose();tasks.dispose();progress.dispose();
+    regionSize.disconnect();heading.dispose();tasks.dispose();third.dispose();
   }
   try {
     await openFolder(folder,route);
@@ -472,7 +473,9 @@ export async function workspaceView(library, folder, ctx, route = {}) {
     dispose();
     throw error;
   }
-  return {root,owner,openFolder,refreshTree:()=>Promise.all([tree.refresh(),tree.refreshPlan()]),refresh(group, action, id) {
+  return {root,owner,openFolder,roadmapVisit:third.visit,reportDay:third.selectedDay,workUnavailable:third.workUnavailable,
+    refreshRoadmap:isProject?third.refresh:undefined,
+    refreshTree:()=>Promise.all([tree.refresh(),tree.refreshPlan()]),refresh(group, action, id) {
     if(group==='settings')layoutPanes();
     const nextAssociations=JSON.stringify(ctx.workspaces.attachments(owner)),nextScope=explorerScope(ctx);
     const associationChanged=associations!==nextAssociations,scopeChanged=scope!==nextScope;
@@ -492,10 +495,11 @@ export async function workspaceView(library, folder, ctx, route = {}) {
       }
     }
     if(!group || ['task','plan','oath','files'].includes(group) || associationChanged || scopeChanged)void tree.refreshPlan().catch(report);
-    progress.refresh(group);
+    third.refresh(group);
     if (!group || ['task','plan','oath','settings'].includes(group) || associationChanged || scopeChanged ||
         group==='workspace' && action==='relink-document') tasks.refresh();
   },dispose,mounted(options, lostFocus) {
+    if(options.roadmapVisit)third.mounted?.();
     if (options.rename) rename(options.rename);
     else if (options.selected) [...list.children].find(row=>row.dataset.path===options.selected)?.focus();
     else if (options.fromDesk) list.querySelector('[aria-selected=true]')?.scrollIntoView({block:'nearest',inline:'nearest',container:'nearest'});

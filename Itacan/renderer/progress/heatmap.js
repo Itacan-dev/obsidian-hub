@@ -6,7 +6,7 @@ import './heatmap.css';
 const monthName=new Intl.DateTimeFormat(undefined,{calendar:'gregory',timeZone:'UTC',month:'short'});
 
 // Both layouts use the same accessible cells, intensity scale and roving keys.
-export function createHeatmap(openDay) {
+export function createHeatmap(openDay,{month,contains,decorateDay,localizeYear=false}={}) {
   const heat=el('div','heatmap scroll-measure'),months=el('div','heat-months'),days=el('div','heat-days');
   const weekdays=el('div','heat-weekdays');
   heat.dataset.panelScroll='';
@@ -34,7 +34,8 @@ export function createHeatmap(openDay) {
   }
   function buildYear(first) {
     for (const [i,name] of ['Mon','Wed','Fri'].entries()) {
-      const label=el('small','',name);
+      const label=el('small','',localizeYear?weekdayLabels[i*2].short:name);
+      if(localizeYear)label.setAttribute('aria-label',weekdayLabels[i*2].long);
       label.style.gridRow=i*2+1;
       weekdays.append(label);
     }
@@ -56,7 +57,7 @@ export function createHeatmap(openDay) {
   }
   function refresh(year,today,projection,monthly=false,preferredDay) {
     byDay=projection.byDay;
-    const key=monthly?today.slice(0,7):String(year).padStart(4,'0');
+    const key=monthly?(month || today.slice(0,7)):String(year).padStart(4,'0');
     const wasFocused=days.contains(document.activeElement);
     const selected=preferredDay || days.querySelector('[tabindex="0"]')?.dataset.day;
     if (dateRange!==key) {
@@ -72,13 +73,14 @@ export function createHeatmap(openDay) {
     for (const cell of days.querySelectorAll('.heat-day')) {
       const day=cell.dataset.day,records=byDay.get(day) || [];
       cell.dataset.level=heatLevel(records);
-      cell.disabled=day>today;
-      const description=cell.disabled?'Future date · Reporting unavailable':records.length?
+      cell.disabled=day>today || !!contains && !contains(day);
+      const description=day>today?'Future date · Reporting unavailable':cell.disabled?'Outside this phase':records.length?
         'View progress report'+(records.length>1?'s':'')+' · '+records.map(r=>r.owner+' '+(r.score??'Unrated')).join(', '):'Create progress report';
       cell.title=day+' · '+description;
       cell.setAttribute('aria-label',cell.title);
       if (day===today) cell.setAttribute('aria-current','date'); else cell.removeAttribute('aria-current');
       cell.setAttribute('aria-disabled',String(cell.disabled));
+      decorateDay?.(cell,day,records);
       cell.tabIndex=-1;
       if(!cell.disabled){
         lastAvailable=cell;

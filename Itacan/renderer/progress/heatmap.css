@@ -1,7 +1,7 @@
 /* Compact Progress on all three dashboards. See docs/ui.md for adjustment paths. */
 :root {
   --progress-square-max:68px;
-  --progress-square-gap:var(--s2);
+  --progress-square-gap:var(--s1);
   --progress-square-radius:var(--control-radius);
   --progress-grid-align:center;
   --progress-weekday-font:var(--type-meta);
@@ -22,10 +22,12 @@
 .heatmap[data-period="monthly"] {
   display:grid;row-gap:var(--progress-weekday-clearance);
   font:var(--progress-weekday-font);
-  /* The plot already excludes the summary. Reserve one heading line and size
-     for six weeks, but let the real weeks alone determine the block height. */
+  /* Reserve both text lines and clearances in the full monthly body.
+     Size for six weeks, but let only the real rows contribute to group height. */
+  --grid-height:calc(100cqb - var(--progress-summary-line) - var(--progress-summary-clearance)
+    - 1lh - var(--progress-weekday-clearance));
   --square-side:max(1px,min(var(--progress-square-max),calc((100cqi - 6 * var(--progress-square-gap)) / 7),
-    calc((100cqb - 1lh - var(--progress-weekday-clearance) - 5 * var(--progress-square-gap)) / 6)));
+    calc((var(--grid-height) - 5 * var(--progress-square-gap)) / 6)));
 }
 .heatmap[data-period="monthly"] :is(.heat-weekdays,.heat-days) {
   display:grid;grid-template-columns:repeat(7,var(--square-side));

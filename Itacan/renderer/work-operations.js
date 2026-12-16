@@ -4,6 +4,7 @@ import preferences from '../contracts/preferences.cjs';
 import relevance from '../contracts/plan-relevance.cjs';
 import {calendarProjection} from './home/calendar-projection.js';
 import {compactPlanState} from './plan/compact-state.js';
+import history from '../contracts/project-history.cjs';
 
 // Each query reads the current committed revision. Records keep their identity within that revision.
 /** @template Result
@@ -18,6 +19,19 @@ export function workOperations(dispatch,getState) {
    * @returns {(data: import('../contracts/work-commands').OperationInputs[Group][Action]) => Promise<Result>}
    */
   const operation = (group,action) => data => dispatch(group,action,data);
+  // Reuse a single owner's projection for the lifetime of a committed
+  // snapshot. Replacing the state also invalidates it on same-revision reads.
+  const projections=new WeakMap();
+  const activeScope=() => getState()?.oath?.status==='active' ? getState().oath.id : null;
+  function projectHistory(owner) {
+    const state=getState();
+    if(!state)return history.projectHistory(state,owner);
+    const saved=projections.get(state);
+    if(saved?.owner===owner)return saved.projection;
+    const projection=history.projectHistory(state,owner);
+    projections.set(state,{owner,projection});
+    return projection;
+  }
   return {
     calendar: {
       project: now => {
@@ -125,9 +139,11 @@ export function workOperations(dispatch,getState) {
       cancelScheduled: operation('oath','cancel')
     },
     roadmaps: {
-      entries: owner => getState()?.roadmaps?.[owner] || [],
-      save: operation('roadmap','save'),
-      remove: operation('roadmap','delete')
+      entries: owner => oathScope.oathAllows(getState(),owner) ? getState()?.roadmaps?.[owner] || [] : [],
+      history: projectHistory,
+      revision: () => getState()?.revision || 0,
+      scope: activeScope,
+      change: (owner,changes) => dispatch('roadmap','change',{owner,changes,expectedOath:activeScope()})
     },
     progress: {
       reports: () => getState()?.reports || [],
